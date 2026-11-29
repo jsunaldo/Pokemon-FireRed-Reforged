@@ -746,3 +746,4 @@ const struct Tileset gTileset_HallOfFame =
     .callback = NULL,
 };
 
+#include "hoenn_headers.h"
