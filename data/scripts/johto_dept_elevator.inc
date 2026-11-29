@@ -5,7 +5,52 @@ GoldenrodDeptElevator_EventScript_Ride::
 	special DrawElevatorCurrentFloorWindow
 	message GoldenrodDeptElevator_Text_WhichFloor
 	waitmessage
-	multichoicedefault 0, 0, MULTICHOICE_GOLDENROD_ELEVATOR, VAR_0x8004, FALSE
+	switch VAR_0x8004
+	case 0, GoldenrodDeptElevator_EventScript_Cursor0
+	case 1, GoldenrodDeptElevator_EventScript_Cursor1
+	case 2, GoldenrodDeptElevator_EventScript_Cursor2
+	case 3, GoldenrodDeptElevator_EventScript_Cursor3
+	case 4, GoldenrodDeptElevator_EventScript_Cursor4
+	case 5, GoldenrodDeptElevator_EventScript_Cursor5
+	case 6, GoldenrodDeptElevator_EventScript_Cursor6
+	end
+
+GoldenrodDeptElevator_EventScript_Cursor0::
+	multichoicedefault 0, 0, MULTICHOICE_GOLDENROD_ELEVATOR, 0, FALSE
+	goto GoldenrodDeptElevator_EventScript_Choose
+	end
+
+GoldenrodDeptElevator_EventScript_Cursor1::
+	multichoicedefault 0, 0, MULTICHOICE_GOLDENROD_ELEVATOR, 1, FALSE
+	goto GoldenrodDeptElevator_EventScript_Choose
+	end
+
+GoldenrodDeptElevator_EventScript_Cursor2::
+	multichoicedefault 0, 0, MULTICHOICE_GOLDENROD_ELEVATOR, 2, FALSE
+	goto GoldenrodDeptElevator_EventScript_Choose
+	end
+
+GoldenrodDeptElevator_EventScript_Cursor3::
+	multichoicedefault 0, 0, MULTICHOICE_GOLDENROD_ELEVATOR, 3, FALSE
+	goto GoldenrodDeptElevator_EventScript_Choose
+	end
+
+GoldenrodDeptElevator_EventScript_Cursor4::
+	multichoicedefault 0, 0, MULTICHOICE_GOLDENROD_ELEVATOR, 4, FALSE
+	goto GoldenrodDeptElevator_EventScript_Choose
+	end
+
+GoldenrodDeptElevator_EventScript_Cursor5::
+	multichoicedefault 0, 0, MULTICHOICE_GOLDENROD_ELEVATOR, 5, FALSE
+	goto GoldenrodDeptElevator_EventScript_Choose
+	end
+
+GoldenrodDeptElevator_EventScript_Cursor6::
+	multichoicedefault 0, 0, MULTICHOICE_GOLDENROD_ELEVATOR, 6, FALSE
+	goto GoldenrodDeptElevator_EventScript_Choose
+	end
+
+GoldenrodDeptElevator_EventScript_Choose::
 	switch VAR_RESULT
 	case 0, GoldenrodDeptElevator_EventScript_To0
 	case 1, GoldenrodDeptElevator_EventScript_To1
@@ -15,7 +60,7 @@ GoldenrodDeptElevator_EventScript_Ride::
 	case 5, GoldenrodDeptElevator_EventScript_To5
 	case 6, GoldenrodDeptElevator_EventScript_To6
 	case 7, GoldenrodDeptElevator_EventScript_Cancel
-	case MULTI_B_PRESSED, GoldenrodDeptElevator_EventScript_Cancel
+	case SCR_MENU_CANCEL, GoldenrodDeptElevator_EventScript_Cancel
 	goto GoldenrodDeptElevator_EventScript_Cancel
 	end
 
@@ -138,3 +183,8 @@ GoldenrodDeptElevator_Movement_WalkOut3:
 
 GoldenrodDeptElevator_Text_WhichFloor:
 	.string "Which floor?$"
+
+JohtoCore_Text_NoRoomForTM:
+	.string "Your BAG is full.\n"
+	.string "Make room, then talk to me again\l"
+	.string "and I'll give you the TM.$"

@@ -92,11 +92,6 @@ JohtoCore_Text_PlainBadgeSpeech:
 JohtoCore_Text_ReceivedTMPlain:
 	.string "{PLAYER} received TM45 ATTRACT!$"
 
-JohtoCore_Text_NoRoomForTM:
-	.string "Your BAG is full.\n"
-	.string "Make room, then talk to me again\l"
-	.string "and I'll give you the TM.$"
-
 GoldenrodCity_Gym_Text_LassCarrieSeen:
 	.string "Don't let my POKéMON's cute looks\n"
 	.string "fool you.\p"

@@ -95,11 +95,6 @@ JohtoCore_Text_StormBadgeSpeech:
 JohtoCore_Text_ReceivedTMStorm:
 	.string "{PLAYER} received TM01 FOCUS PUNCH!$"
 
-JohtoCore_Text_NoRoomForTM:
-	.string "Your BAG is full.\n"
-	.string "Make room, then talk to me again\l"
-	.string "and I'll give you the TM.$"
-
 CianwoodGym_Text_BlackbeltNobSeen:
 	.string "Words are useless.\n"
 	.string "Let your fists do the talking!$"

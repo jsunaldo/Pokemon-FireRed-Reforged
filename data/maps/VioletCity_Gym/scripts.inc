@@ -87,11 +87,6 @@ JohtoCore_Text_ZephyrBadgeSpeech:
 JohtoCore_Text_ReceivedTMZephyr:
 	.string "{PLAYER} received TM32 DOUBLE TEAM!$"
 
-JohtoCore_Text_NoRoomForTM:
-	.string "Your BAG is full.\n"
-	.string "Make room, then talk to me again\l"
-	.string "and I'll give you the TM.$"
-
 VioletGym_Text_BirdKeeperAbe_Seen:
 	.string "Let me see if you are good\n"
 	.string "enough to face FALKNER!$"

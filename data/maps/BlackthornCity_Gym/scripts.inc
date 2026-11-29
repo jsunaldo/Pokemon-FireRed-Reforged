@@ -109,11 +109,6 @@ JohtoCore_Text_RisingBadgeSpeech:
 JohtoCore_Text_ReceivedTMRising:
 	.string "{PLAYER} received TM02 DRAGON CLAW!$"
 
-JohtoCore_Text_NoRoomForTM:
-	.string "Your BAG is full.\n"
-	.string "Make room, then talk to me again\l"
-	.string "and I'll give you the TM.$"
-
 BlackthornGym_Text_CooltrainermMikeSeenText:
 	.string "My chance of losing? Not even one\n"
 	.string "percent!$"

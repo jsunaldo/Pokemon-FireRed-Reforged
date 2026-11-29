@@ -102,11 +102,6 @@ JohtoCore_Text_GlacierBadgeSpeech:
 JohtoCore_Text_ReceivedTMGlacier:
 	.string "{PLAYER} received TM07 HAIL!$"
 
-JohtoCore_Text_NoRoomForTM:
-	.string "Your BAG is full.\n"
-	.string "Make room, then talk to me again\l"
-	.string "and I'll give you the TM.$"
-
 MahoganyTown_Gym_Text_SkierClarissaSeen:
 	.string "Check out my parallel turn!$"
 

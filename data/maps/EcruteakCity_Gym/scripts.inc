@@ -99,11 +99,6 @@ JohtoCore_Text_FogBadgeSpeech:
 JohtoCore_Text_ReceivedTMFog:
 	.string "{PLAYER} received TM30 SHADOW BALL!$"
 
-JohtoCore_Text_NoRoomForTM:
-	.string "Your BAG is full.\n"
-	.string "Make room, then talk to me again\l"
-	.string "and I'll give you the TM.$"
-
 SageJeffreySeenText:
 	.string "I spent the spring with my\n"
 	.string "POKéMON.\p"

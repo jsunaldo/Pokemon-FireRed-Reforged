@@ -256,12 +256,19 @@ def do_elevator():
               "\tspecial DrawElevatorCurrentFloorWindow",
               "\tmessage GoldenrodDeptElevator_Text_WhichFloor",
               "\twaitmessage",
-              "\tmultichoicedefault 0, 0, MULTICHOICE_GOLDENROD_ELEVATOR, VAR_0x8004, FALSE",
-              "\tswitch VAR_RESULT"]
+              "\tswitch VAR_0x8004"]
+    for i in range(7):
+        shared.append("\tcase %d, GoldenrodDeptElevator_EventScript_Cursor%d" % (i, i))
+    shared += ["\tend", ""]
+    for i in range(7):
+        shared += ["GoldenrodDeptElevator_EventScript_Cursor%d::" % i,
+                   "\tmultichoicedefault 0, 0, MULTICHOICE_GOLDENROD_ELEVATOR, %d, FALSE" % i,
+                   "\tgoto GoldenrodDeptElevator_EventScript_Choose", "\tend", ""]
+    shared += ["GoldenrodDeptElevator_EventScript_Choose::", "\tswitch VAR_RESULT"]
     for i in range(7):
         shared.append("\tcase %d, GoldenrodDeptElevator_EventScript_To%d" % (i, i))
     shared += ["\tcase 7, GoldenrodDeptElevator_EventScript_Cancel",
-               "\tcase MULTI_B_PRESSED, GoldenrodDeptElevator_EventScript_Cancel",
+               "\tcase SCR_MENU_CANCEL, GoldenrodDeptElevator_EventScript_Cancel",
                "\tgoto GoldenrodDeptElevator_EventScript_Cancel", "\tend", ""]
     for i in range(7):
         m, x, y = DEST[i]
@@ -293,6 +300,7 @@ def do_elevator():
                "GoldenrodDeptElevator_Movement_WalkOut3:", "\twalk_down", "\twalk_down", "\twalk_down", "\tstep_end", "",
                "GoldenrodDeptElevator_Text_WhichFloor:",
                "\t.string \"Which floor?$\"", ""]
+    shared += ["JohtoCore_Text_NoRoomForTM:", "\t.string \"Your BAG is full.\\n\"", "\t.string \"Make room, then talk to me again\\l\"", "\t.string \"and I'll give you the TM.$\"", ""]
     write(ROOT + "/data/scripts/johto_dept_elevator.inc", "\n".join(shared))
     for (name, fidx, (tx, ty), _) in FLOORS:
         label = name + "_EventScript_Elevator"
@@ -429,7 +437,6 @@ def do_gyms():
                 txt.append("%s:\n%s\n" % (name, body))
         txt.append("JohtoCore_Text_%sBadgeSpeech:\n\t.string \"That's the %s, proof that you\\n\"\n\t.string \"beat the %s GYM.\\p\"\n\t.string \"I also want you to have this.$\"\n" % (badge.title(), L["badgename"], GYM_CITY_NAME[L["city"]]))
         txt.append("JohtoCore_Text_ReceivedTM%s:\n\t.string \"{PLAYER} received %s!$\"\n" % (badge.title(), "TM" + L["tm"][-2:] + " " + tmname))
-        txt.append("JohtoCore_Text_NoRoomForTM:\n\t.string \"Your BAG is full.\\n\"\n\t.string \"Make room, then talk to me again\\l\"\n\t.string \"and I'll give you the TM.$\"\n")
         txt += ttexts
         # Whitney's mid text 2 etc handled in mid
         body = "\n".join(s) + "\n" + "\n".join(txt)

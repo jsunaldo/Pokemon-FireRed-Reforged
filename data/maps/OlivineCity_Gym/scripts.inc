@@ -65,8 +65,3 @@ JohtoCore_Text_MineralBadgeSpeech:
 
 JohtoCore_Text_ReceivedTMMineral:
 	.string "{PLAYER} received TM23 IRON TAIL!$"
-
-JohtoCore_Text_NoRoomForTM:
-	.string "Your BAG is full.\n"
-	.string "Make room, then talk to me again\l"
-	.string "and I'll give you the TM.$"

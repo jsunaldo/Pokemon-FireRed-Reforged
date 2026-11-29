@@ -105,11 +105,6 @@ JohtoCore_Text_HiveBadgeSpeech:
 JohtoCore_Text_ReceivedTMHive:
 	.string "{PLAYER} received TM09 BULLET SEED!$"
 
-JohtoCore_Text_NoRoomForTM:
-	.string "Your BAG is full.\n"
-	.string "Make room, then talk to me again\l"
-	.string "and I'll give you the TM.$"
-
 AzaleaTown_Gym_Text_TwinsAmyMay1Seen:
 	.string "AMY: Hi! Are you challenging\n"
 	.string "the LEADER? No way!$"
