@@ -214,6 +214,17 @@ static const struct MenuAction sMultichoiceList_DeptStoreElevator[] = {
     { gOtherText_Exit }
 };
 
+static const struct MenuAction sMultichoiceList_GoldenrodElevator[] = {
+    { gText_6F },
+    { gText_5F },
+    { gText_4F },
+    { gText_3F },
+    { gText_2F },
+    { gText_1F },
+    { gText_B1F },
+    { gOtherText_Exit }
+};
+
 static const struct MenuAction sMultichoiceList_ThirstyGirlFreshWater[] = {
     { gText_FreshWater },
     { gOtherText_Exit }
@@ -593,6 +604,7 @@ static const struct MultichoiceListStruct sMultichoiceLists[] = {
     [MULTICHOICE_JOIN_OR_LEAD]                               = MULTICHOICE(sMultichoiceList_JoinOrLead),
     [MULTICHOICE_TRAINER_TOWER_MODE]                         = MULTICHOICE(sMultichoiceList_TrainerTowerMode),
     [MULTICHOICE_NUZLOCKE_ITEMS]                             = MULTICHOICE(sMultichoiceList_NuzlockeItems),
+    [MULTICHOICE_GOLDENROD_ELEVATOR]                         = MULTICHOICE(sMultichoiceList_GoldenrodElevator),
 };
 
 // From Cool to Berries goes unused

@@ -15,7 +15,17 @@
   "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
   "object_events": [],
   "bg_events": [],
-  "coord_events": [],
+  "coord_events": [
+    {
+      "type": "trigger",
+      "x": 9,
+      "y": 5,
+      "elevation": 0,
+      "var": "VAR_TEMP_0",
+      "var_value": "0",
+      "script": "GoldenrodCity_DepartmentStore_6F_EventScript_Elevator"
+    }
+  ],
   "warp_events": [
     {
       "x": 24,

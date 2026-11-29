@@ -1,5 +1,17 @@
 BlackthornCity_PokemonCenter_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, BlackthornCity_PokemonCenter_OnTransition
 	.byte 0
+
+BlackthornCity_PokemonCenter_OnTransition::
+	setrespawn HEAL_LOCATION_JOHTO_BLACKTHORN
+	end
+
+BlackthornCity_PokemonCenter_EventScript_Nurse::
+	lock
+	faceplayer
+	call EventScript_PkmnCenterNurse
+	release
+	end
 
 BlackthornCity_PokemonCenter_EventScript_Gent::
 	msgbox BlackthornCity_PokemonCenter1FGentlemanText, MSGBOX_NPC

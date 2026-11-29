@@ -8,6 +8,7 @@
 #include "battle.h"
 #include "battle_anim.h"
 #include "item.h"
+#include "johto_core.h"
 #include "item_use.h"
 #include "event_data.h"
 #include "util.h"
@@ -3795,7 +3796,7 @@ static bool8 AllKantoGymsRematched(void)
     return TRUE;
 }
 
-u8 GetLevelCap(void)
+static u8 GetLevelCapBase(void)
 {
     static const u8 sBadgeLevelCaps[NUM_BADGES + 1] = {12, 21, 24, 35, 43, 50, 53, 55, 65};
     u32 badges = 0;
@@ -3824,6 +3825,23 @@ u8 GetLevelCap(void)
             badges++;
     }
     return sBadgeLevelCaps[badges];
+}
+
+// v3.0 Johto core: while the Johto circuit is under way (postgame, Hard Mode) the cap also follows the NEXT gym
+// ace, 65 + (Johto badges + 1), and 74 (the first Elite Four round 2 ace) once all 8 badges are held.
+u8 GetLevelCap(void)
+{
+    u8 cap = GetLevelCapBase();
+    u8 johto = GetJohtoBadgeCount();
+
+    if (cap != MAX_LEVEL && johto != 0)
+    {
+        u8 johtoCap = johto >= NUM_JOHTO_BADGES ? 74 : 65 + johto + 1;
+
+        if (johtoCap > cap)
+            cap = johtoCap;
+    }
+    return cap;
 }
 
 u8 GetMonsStateToDoubles(void)

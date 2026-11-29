@@ -3203,7 +3203,7 @@
     {
       "english": "LEFTOVERS",
       "itemId": "ITEM_LEFTOVERS",
-      "price": 200,
+      "price": 5000,
       "holdEffect": "HOLD_EFFECT_LEFTOVERS",
       "holdEffectParam": 10,
       "description_english": "An item to be held by a POKéMON.\\nThe holding POKéMON gradually\\nregains HP during battle.",

@@ -319,6 +319,8 @@
 // Tiered leader teams: which party set leaders use. 0 or 1 = base (Kanto) teams,
 // 2 = Gen 1-2 teams, 3 = Gen 1-3 teams. See src/data/trainer_tiers.h.
 #define VAR_TEAM_TIER              VAR_EXT(0)
+// v3.0 Johto core uses VAR_EXT(32)..VAR_EXT(63)
+#define VAR_JOHTO_ELEVATOR         VAR_EXT(32) // Goldenrod Dept Store: 1 while stepping out of the elevator after a floor change
 
 #define SPECIAL_VARS_START         0x8000
 

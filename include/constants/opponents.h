@@ -858,7 +858,9 @@
 // Tier trainers (alternate parties for one leader slot) are listed in src/data/trainer_tiers.h.
 #define TRAINER_LEADER_BROCK_TIER2               768 // proof case: dummy Gen 1-2 tier party
 
-#define NUM_TRAINERS                             769
+#include "constants/opponents_johto_core.h"
+
+#define NUM_TRAINERS                             TRAINER_JOHTO_CORE_COUNT_END
 #define MAX_TRAINERS_COUNT                       1600 // gTrainers is padded to this; flag room exists to 1792
 
 #endif  // GUARD_CONSTANTS_OPPONENTS_H

@@ -1578,6 +1578,31 @@
 #define FLAGS_EXT_END               (TRAINER_FLAGS_EXT_START + TRAINER_FLAGS_EXT_COUNT - 1) // 0x14FF
 #define NUM_EXT_FLAG_BYTES          ((FLAGS_EXT_END - FLAGS_EXT_START + 1) / 8)
 
+
+// v3.0 Johto core (branch v3-johto-core). Reserved block: FLAG_EXT_GENERAL(0) .. FLAG_EXT_GENERAL(63).
+// The 8 Johto badges, in HnS gym order. Gym ORDER IS FREE; the number of these flags set is the "Johto badge count".
+#define FLAG_BADGE_JOHTO_ZEPHYR     FLAG_EXT_GENERAL(0)  // Falkner, Violet
+#define FLAG_BADGE_JOHTO_HIVE       FLAG_EXT_GENERAL(1)  // Bugsy, Azalea
+#define FLAG_BADGE_JOHTO_PLAIN      FLAG_EXT_GENERAL(2)  // Whitney, Goldenrod
+#define FLAG_BADGE_JOHTO_FOG        FLAG_EXT_GENERAL(3)  // Morty, Ecruteak
+#define FLAG_BADGE_JOHTO_STORM      FLAG_EXT_GENERAL(4)  // Chuck, Cianwood
+#define FLAG_BADGE_JOHTO_MINERAL    FLAG_EXT_GENERAL(5)  // Jasmine, Olivine
+#define FLAG_BADGE_JOHTO_GLACIER    FLAG_EXT_GENERAL(6)  // Pryce, Mahogany
+#define FLAG_BADGE_JOHTO_RISING     FLAG_EXT_GENERAL(7)  // Clair, Blackthorn
+#define FLAG_BADGE_JOHTO_FIRST      FLAG_BADGE_JOHTO_ZEPHYR
+#define FLAG_BADGE_JOHTO_LAST       FLAG_BADGE_JOHTO_RISING
+#define NUM_JOHTO_BADGES            8
+// Leader TM already given (so a rematch never repeats it)
+#define FLAG_JOHTO_GOT_TM_ZEPHYR    FLAG_EXT_GENERAL(8)
+#define FLAG_JOHTO_GOT_TM_HIVE      FLAG_EXT_GENERAL(9)
+#define FLAG_JOHTO_GOT_TM_PLAIN     FLAG_EXT_GENERAL(10)
+#define FLAG_JOHTO_GOT_TM_FOG       FLAG_EXT_GENERAL(11)
+#define FLAG_JOHTO_GOT_TM_STORM     FLAG_EXT_GENERAL(12)
+#define FLAG_JOHTO_GOT_TM_MINERAL   FLAG_EXT_GENERAL(13)
+#define FLAG_JOHTO_GOT_TM_GLACIER   FLAG_EXT_GENERAL(14)
+#define FLAG_JOHTO_GOT_TM_RISING    FLAG_EXT_GENERAL(15)
+// Goldenrod Dept Store / Cianwood Pharmacy bookkeeping (spare: 16-31)
+
 // Defeated-flag id for any trainer id (C only). Ids 0-767 keep the original range.
 #define TRAINER_FLAG_ID(trainerId)  ((trainerId) < TRAINER_FLAGS_LEGACY_COUNT ? \
                                      TRAINER_FLAGS_START + (trainerId) : \

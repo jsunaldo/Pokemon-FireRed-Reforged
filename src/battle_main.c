@@ -17,6 +17,7 @@
 #include "graphics.h"
 #include "help_system.h"
 #include "item.h"
+#include "johto_core.h"
 #include "link.h"
 #include "link_rfu.h"
 #include "load_save.h"
@@ -1545,6 +1546,8 @@ static void SpriteCB_UnusedDebugSprite_Step(struct Sprite *sprite)
 // exactly those bosses; Giovanni's round-3 team lives in a reused slot.
 static u8 BossLevel(u16 trainerNum, u8 lvl)
 {
+    if (IsJohtoCoreScaledTrainer(trainerNum))
+        return JohtoCoreScaleLevel(trainerNum, lvl);
     if (FlagGet(FLAG_E4_TIER3_CLEARED)
      && ((trainerNum >= TRAINER_JOHTO_FALKNER && trainerNum <= TRAINER_HOENN_FLANNERY)
       || trainerNum == TRAINER_LEADER_GIOVANNI_R3))
