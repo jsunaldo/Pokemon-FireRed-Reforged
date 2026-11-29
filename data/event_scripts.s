@@ -272,6 +272,7 @@ gStdScriptsEnd::
 	.include "data/maps/NavelRock_B1F/scripts.inc"
 	.include "data/maps/NavelRock_Fork/scripts.inc"
 	.include "data/maps/BirthIsland_Exterior/scripts.inc"
+	.include "data/maps/NewBarkTown/scripts.inc"
 	.include "data/maps/JohtoIsle_Falkner/scripts.inc"
 	.include "data/maps/JohtoIsle_Bugsy/scripts.inc"
 	.include "data/maps/JohtoIsle_Whitney/scripts.inc"
@@ -553,6 +554,7 @@ gStdScriptsEnd::
 	.include "data/maps/SevenIsland_SevaultCanyon_House/scripts.inc"
 
 	.include "data/maps/ViridianForest/text.inc"
+	.include "data/maps/NewBarkTown/text.inc"
 	.include "data/maps/JohtoIsle_Falkner/text.inc"
 	.include "data/maps/JohtoIsle_Bugsy/text.inc"
 	.include "data/maps/JohtoIsle_Whitney/text.inc"
