@@ -33,7 +33,9 @@ PokemonMansion_2F_EventScript_ProfOak::
 	lock
 	faceplayer
 	msgbox PokemonMansion_2F_Text_OakChallenge
-	trainerbattle_no_intro TRAINER_PROF_OAK, PokemonMansion_2F_Text_OakDefeat
+	call_if_eq VAR_STARTER_MON, 1, PokemonMansion_2F_EventScript_OakBattleSquirtle
+	call_if_eq VAR_STARTER_MON, 0, PokemonMansion_2F_EventScript_OakBattleBulbasaur
+	call_if_eq VAR_STARTER_MON, 2, PokemonMansion_2F_EventScript_OakBattleCharmander
 	msgbox PokemonMansion_2F_Text_OakAfterBattle
 	closemessage
 	fadescreen FADE_TO_BLACK
@@ -45,3 +47,16 @@ PokemonMansion_2F_EventScript_ProfOak::
 	fadescreen FADE_FROM_BLACK
 	release
 	end
+
+@ Oak fields the two starters the player did NOT pick (VAR_STARTER_MON as the player's own pick: 0 Bulbasaur, 1 Squirtle, 2 Charmander).
+PokemonMansion_2F_EventScript_OakBattleSquirtle::
+	trainerbattle_no_intro TRAINER_PROF_OAK, PokemonMansion_2F_Text_OakDefeat
+	return
+
+PokemonMansion_2F_EventScript_OakBattleBulbasaur::
+	trainerbattle_no_intro TRAINER_PROF_OAK_BULBASAUR, PokemonMansion_2F_Text_OakDefeat
+	return
+
+PokemonMansion_2F_EventScript_OakBattleCharmander::
+	trainerbattle_no_intro TRAINER_PROF_OAK_CHARMANDER, PokemonMansion_2F_Text_OakDefeat
+	return

@@ -50,3 +50,14 @@ OneIsland_KindleRoad_EmberSpa_EventScript_SpaHeal::
 	setvar VAR_TEMP_1, 1
 	releaseall
 	end
+
+@ FRLG Legacy: secret NURSE JOY post-game boss (Yellow Legacy tribute), relaxing at the spa.
+OneIsland_KindleRoad_EmberSpa_EventScript_NurseJoy::
+	goto_if_set FLAG_SYS_GAME_CLEAR, OneIsland_KindleRoad_EmberSpa_EventScript_NurseJoyBattle
+	msgbox OneIsland_KindleRoad_EmberSpa_Text_NurseJoyGreeting, MSGBOX_NPC
+	end
+
+OneIsland_KindleRoad_EmberSpa_EventScript_NurseJoyBattle::
+	trainerbattle_single TRAINER_NURSE_JOY, OneIsland_KindleRoad_EmberSpa_Text_NurseJoyIntro, OneIsland_KindleRoad_EmberSpa_Text_NurseJoyDefeat
+	msgbox OneIsland_KindleRoad_EmberSpa_Text_NurseJoyPostBattle, MSGBOX_AUTOCLOSE
+	end

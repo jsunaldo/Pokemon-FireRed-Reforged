@@ -52,3 +52,22 @@ OneIsland_KindleRoad_EmberSpa_Text_ExplainHM06::
     .string "That shatters boulders as if they\n"
     .string "were made of crackers.$"
 
+
+OneIsland_KindleRoad_EmberSpa_Text_NurseJoyGreeting::
+	.string "I'm taking a break from healing\n"
+	.string "POKéMON. Come back as CHAMPION\l"
+	.string "and I'll show you my own team!$"
+
+OneIsland_KindleRoad_EmberSpa_Text_NurseJoyIntro::
+	.string "I'm on my break at the hot spring,\n"
+	.string "but a good battle beats any rest!$"
+
+OneIsland_KindleRoad_EmberSpa_Text_NurseJoyDefeat::
+	.string "Wonderful! Win or lose, a good\n"
+	.string "battle is the best medicine.$"
+
+OneIsland_KindleRoad_EmberSpa_Text_NurseJoyPostBattle::
+	.string "Thank you for the battle!\p"
+	.string "Now back to soaking. Your\n"
+	.string "POKéMON are always welcome at\l"
+	.string "any POKéMON CENTER.$"
