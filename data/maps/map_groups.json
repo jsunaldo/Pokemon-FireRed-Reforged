@@ -43,7 +43,8 @@
     "gMapGroup_IndoorTwoIslandRoute",
     "gMapGroup_IndoorSixIslandRoute",
     "gMapGroup_IndoorSevenIslandRoute",
-    "gMapGroup_Hoenn"
+    "gMapGroup_Hoenn",
+    "gMapGroup_JohtoHnS"
   ],
   "gMapGroup_Link": [
     "BattleColosseum_2P",
@@ -660,10 +661,16 @@
     "SevenIsland_SevaultCanyon",
     "SevenIsland_TanobyRuins",
     "LittlerootTown",
-    "Route101"
+    "Route101",
+    "NewBarkTown",
+    "Route29"
   ],
   "gMapGroup_Hoenn": [
     "LittlerootTown",
     "Route101"
+  ],
+  "gMapGroup_JohtoHnS": [
+    "NewBarkTown",
+    "Route29"
   ]
 }

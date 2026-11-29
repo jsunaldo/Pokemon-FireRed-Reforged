@@ -747,3 +747,4 @@ const struct Tileset gTileset_HallOfFame =
 };
 
 #include "hoenn_headers.h"
+#include "hns_headers.h"
