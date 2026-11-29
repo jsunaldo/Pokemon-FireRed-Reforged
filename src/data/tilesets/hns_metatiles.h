@@ -50,3 +50,141 @@ const u32 gMetatileAttributes_HnsVioletCity[] = INCBIN_U32("data/tilesets/second
 const u16 gMetatiles_HnsViridianCity[] = INCBIN_U16("data/tilesets/secondary/hns_viridian_city/metatiles.bin");
 const u32 gMetatileAttributes_HnsViridianCity[] = INCBIN_U32("data/tilesets/secondary/hns_viridian_city/metatile_attributes.bin");
 
+const u16 gMetatiles_HnsAzaleaTownGym[] = INCBIN_U16("data/tilesets/secondary/hns_azalea_town_gym/metatiles.bin");
+const u32 gMetatileAttributes_HnsAzaleaTownGym[] = INCBIN_U32("data/tilesets/secondary/hns_azalea_town_gym/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsBarn[] = INCBIN_U16("data/tilesets/secondary/hns_barn/metatiles.bin");
+const u32 gMetatileAttributes_HnsBarn[] = INCBIN_U32("data/tilesets/secondary/hns_barn/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsBellchimeTrail[] = INCBIN_U16("data/tilesets/secondary/hns_bellchime_trail/metatiles.bin");
+const u32 gMetatileAttributes_HnsBellchimeTrail[] = INCBIN_U32("data/tilesets/secondary/hns_bellchime_trail/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsBikeShop[] = INCBIN_U16("data/tilesets/secondary/hns_bike_shop/metatiles.bin");
+const u32 gMetatileAttributes_HnsBikeShop[] = INCBIN_U32("data/tilesets/secondary/hns_bike_shop/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsBlackthornGym[] = INCBIN_U16("data/tilesets/secondary/hns_blackthorn_gym/metatiles.bin");
+const u32 gMetatileAttributes_HnsBlackthornGym[] = INCBIN_U32("data/tilesets/secondary/hns_blackthorn_gym/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsBurnedTower[] = INCBIN_U16("data/tilesets/secondary/hns_burned_tower/metatiles.bin");
+const u32 gMetatileAttributes_HnsBurnedTower[] = INCBIN_U32("data/tilesets/secondary/hns_burned_tower/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsCafe[] = INCBIN_U16("data/tilesets/secondary/hns_cafe/metatiles.bin");
+const u32 gMetatileAttributes_HnsCafe[] = INCBIN_U32("data/tilesets/secondary/hns_cafe/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsCaveDefault[] = INCBIN_U16("data/tilesets/secondary/hns_cave_default/metatiles.bin");
+const u32 gMetatileAttributes_HnsCaveDefault[] = INCBIN_U32("data/tilesets/secondary/hns_cave_default/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsCaveDragonsDen[] = INCBIN_U16("data/tilesets/secondary/hns_cave_dragons_den/metatiles.bin");
+const u32 gMetatileAttributes_HnsCaveDragonsDen[] = INCBIN_U32("data/tilesets/secondary/hns_cave_dragons_den/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsCaveGray[] = INCBIN_U16("data/tilesets/secondary/hns_cave_gray/metatiles.bin");
+const u32 gMetatileAttributes_HnsCaveGray[] = INCBIN_U32("data/tilesets/secondary/hns_cave_gray/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsCaveIce[] = INCBIN_U16("data/tilesets/secondary/hns_cave_ice/metatiles.bin");
+const u32 gMetatileAttributes_HnsCaveIce[] = INCBIN_U32("data/tilesets/secondary/hns_cave_ice/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsCianwoodCityGym[] = INCBIN_U16("data/tilesets/secondary/hns_cianwood_city_gym/metatiles.bin");
+const u32 gMetatileAttributes_HnsCianwoodCityGym[] = INCBIN_U32("data/tilesets/secondary/hns_cianwood_city_gym/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsDepartmentStore[] = INCBIN_U16("data/tilesets/secondary/hns_department_store/metatiles.bin");
+const u32 gMetatileAttributes_HnsDepartmentStore[] = INCBIN_U32("data/tilesets/secondary/hns_department_store/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsDragonsDenShrine[] = INCBIN_U16("data/tilesets/secondary/hns_dragons_den_shrine/metatiles.bin");
+const u32 gMetatileAttributes_HnsDragonsDenShrine[] = INCBIN_U32("data/tilesets/secondary/hns_dragons_den_shrine/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsEcruteakCityGym[] = INCBIN_U16("data/tilesets/secondary/hns_ecruteak_city_gym/metatiles.bin");
+const u32 gMetatileAttributes_HnsEcruteakCityGym[] = INCBIN_U32("data/tilesets/secondary/hns_ecruteak_city_gym/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsEcruteakTheater[] = INCBIN_U16("data/tilesets/secondary/hns_ecruteak_theater/metatiles.bin");
+const u32 gMetatileAttributes_HnsEcruteakTheater[] = INCBIN_U32("data/tilesets/secondary/hns_ecruteak_theater/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsGameCorner[] = INCBIN_U16("data/tilesets/secondary/hns_game_corner/metatiles.bin");
+const u32 gMetatileAttributes_HnsGameCorner[] = INCBIN_U32("data/tilesets/secondary/hns_game_corner/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsGateStandard[] = INCBIN_U16("data/tilesets/secondary/hns_gate_standard/metatiles.bin");
+const u32 gMetatileAttributes_HnsGateStandard[] = INCBIN_U32("data/tilesets/secondary/hns_gate_standard/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsGoldenrodStation[] = INCBIN_U16("data/tilesets/secondary/hns_goldenrod_station/metatiles.bin");
+const u32 gMetatileAttributes_HnsGoldenrodStation[] = INCBIN_U32("data/tilesets/secondary/hns_goldenrod_station/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsGoldenrodUndergroundRocket[] = INCBIN_U16("data/tilesets/secondary/hns_goldenrod_underground_rocket/metatiles.bin");
+const u32 gMetatileAttributes_HnsGoldenrodUndergroundRocket[] = INCBIN_U32("data/tilesets/secondary/hns_goldenrod_underground_rocket/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsGoldenrodUndergroundTunnel[] = INCBIN_U16("data/tilesets/secondary/hns_goldenrod_underground_tunnel/metatiles.bin");
+const u32 gMetatileAttributes_HnsGoldenrodUndergroundTunnel[] = INCBIN_U32("data/tilesets/secondary/hns_goldenrod_underground_tunnel/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsGoldenrodUndergroundStorage[] = INCBIN_U16("data/tilesets/secondary/hns_goldenrod_underground_storage/metatiles.bin");
+const u32 gMetatileAttributes_HnsGoldenrodUndergroundStorage[] = INCBIN_U32("data/tilesets/secondary/hns_goldenrod_underground_storage/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsHouse2[] = INCBIN_U16("data/tilesets/secondary/hns_house_2/metatiles.bin");
+const u32 gMetatileAttributes_HnsHouse2[] = INCBIN_U32("data/tilesets/secondary/hns_house_2/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsHouseLab[] = INCBIN_U16("data/tilesets/secondary/hns_house_lab/metatiles.bin");
+const u32 gMetatileAttributes_HnsHouseLab[] = INCBIN_U32("data/tilesets/secondary/hns_house_lab/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsIlexForest[] = INCBIN_U16("data/tilesets/secondary/hns_ilex_forest/metatiles.bin");
+const u32 gMetatileAttributes_HnsIlexForest[] = INCBIN_U32("data/tilesets/secondary/hns_ilex_forest/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsJohtoBikeShop[] = INCBIN_U16("data/tilesets/secondary/hns_johto_bike_shop/metatiles.bin");
+const u32 gMetatileAttributes_HnsJohtoBikeShop[] = INCBIN_U32("data/tilesets/secondary/hns_johto_bike_shop/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsJohtoMart[] = INCBIN_U16("data/tilesets/secondary/hns_johto_mart/metatiles.bin");
+const u32 gMetatileAttributes_HnsJohtoMart[] = INCBIN_U32("data/tilesets/secondary/hns_johto_mart/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsJohtoBuilding[] = INCBIN_U16("data/tilesets/primary/hns_johto_building/metatiles.bin");
+const u32 gMetatileAttributes_HnsJohtoBuilding[] = INCBIN_U32("data/tilesets/primary/hns_johto_building/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsKantoGeneral[] = INCBIN_U16("data/tilesets/primary/hns_kanto_general/metatiles.bin");
+const u32 gMetatileAttributes_HnsKantoGeneral[] = INCBIN_U32("data/tilesets/primary/hns_kanto_general/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsKantoPokemonCenter[] = INCBIN_U16("data/tilesets/secondary/hns_kanto_pokemon_center/metatiles.bin");
+const u32 gMetatileAttributes_HnsKantoPokemonCenter[] = INCBIN_U32("data/tilesets/secondary/hns_kanto_pokemon_center/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsKurtsHouse[] = INCBIN_U16("data/tilesets/secondary/hns_kurts_house/metatiles.bin");
+const u32 gMetatileAttributes_HnsKurtsHouse[] = INCBIN_U32("data/tilesets/secondary/hns_kurts_house/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsLighthouse[] = INCBIN_U16("data/tilesets/secondary/hns_lighthouse/metatiles.bin");
+const u32 gMetatileAttributes_HnsLighthouse[] = INCBIN_U32("data/tilesets/secondary/hns_lighthouse/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsMtSilverSnow[] = INCBIN_U16("data/tilesets/secondary/hns_mt_silver_snow/metatiles.bin");
+const u32 gMetatileAttributes_HnsMtSilverSnow[] = INCBIN_U32("data/tilesets/secondary/hns_mt_silver_snow/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsNationalPark[] = INCBIN_U16("data/tilesets/secondary/hns_national_park/metatiles.bin");
+const u32 gMetatileAttributes_HnsNationalPark[] = INCBIN_U32("data/tilesets/secondary/hns_national_park/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsPlayersHouse[] = INCBIN_U16("data/tilesets/secondary/hns_players_house/metatiles.bin");
+const u32 gMetatileAttributes_HnsPlayersHouse[] = INCBIN_U32("data/tilesets/secondary/hns_players_house/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsPokemonCenterWhite[] = INCBIN_U16("data/tilesets/secondary/hns_pokemon_center_white/metatiles.bin");
+const u32 gMetatileAttributes_HnsPokemonCenterWhite[] = INCBIN_U32("data/tilesets/secondary/hns_pokemon_center_white/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsPokemonDayCare[] = INCBIN_U16("data/tilesets/secondary/hns_pokemon_day_care/metatiles.bin");
+const u32 gMetatileAttributes_HnsPokemonDayCare[] = INCBIN_U32("data/tilesets/secondary/hns_pokemon_day_care/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsPortIndoor[] = INCBIN_U16("data/tilesets/secondary/hns_port_indoor/metatiles.bin");
+const u32 gMetatileAttributes_HnsPortIndoor[] = INCBIN_U32("data/tilesets/secondary/hns_port_indoor/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsPowerPlantGeneratorRoom[] = INCBIN_U16("data/tilesets/secondary/hns_power_plant_generator_room/metatiles.bin");
+const u32 gMetatileAttributes_HnsPowerPlantGeneratorRoom[] = INCBIN_U32("data/tilesets/secondary/hns_power_plant_generator_room/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsRuinsOfAlphWriting[] = INCBIN_U16("data/tilesets/secondary/hns_ruins_of_alph_writing/metatiles.bin");
+const u32 gMetatileAttributes_HnsRuinsOfAlphWriting[] = INCBIN_U32("data/tilesets/secondary/hns_ruins_of_alph_writing/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsRuinsOfAlphB1F[] = INCBIN_U16("data/tilesets/secondary/hns_ruins_of_alph_b1_f/metatiles.bin");
+const u32 gMetatileAttributes_HnsRuinsOfAlphB1F[] = INCBIN_U32("data/tilesets/secondary/hns_ruins_of_alph_b1_f/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsRuinsOfAlphOutside[] = INCBIN_U16("data/tilesets/secondary/hns_ruins_of_alph_outside/metatiles.bin");
+const u32 gMetatileAttributes_HnsRuinsOfAlphOutside[] = INCBIN_U32("data/tilesets/secondary/hns_ruins_of_alph_outside/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsShopRooftop[] = INCBIN_U16("data/tilesets/secondary/hns_shop_rooftop/metatiles.bin");
+const u32 gMetatileAttributes_HnsShopRooftop[] = INCBIN_U32("data/tilesets/secondary/hns_shop_rooftop/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsSootopolisGym[] = INCBIN_U16("data/tilesets/secondary/hns_sootopolis_gym/metatiles.bin");
+const u32 gMetatileAttributes_HnsSootopolisGym[] = INCBIN_U32("data/tilesets/secondary/hns_sootopolis_gym/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsTrainerSchool[] = INCBIN_U16("data/tilesets/secondary/hns_trainer_school/metatiles.bin");
+const u32 gMetatileAttributes_HnsTrainerSchool[] = INCBIN_U32("data/tilesets/secondary/hns_trainer_school/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsWhirlIslands[] = INCBIN_U16("data/tilesets/secondary/hns_whirl_islands/metatiles.bin");
+const u32 gMetatileAttributes_HnsWhirlIslands[] = INCBIN_U32("data/tilesets/secondary/hns_whirl_islands/metatile_attributes.bin");
+
