@@ -61,6 +61,8 @@ u16 Randomizer_MapTrainerMonSpecies(u16 trainerNum, u8 partyIndex, u16 species);
 void Randomizer_SetLastGift(u16 vanillaSpecies, u16 mappedSpecies);
 u16 Randomizer_RemapGiftText(u16 species);
 void Randomizer_PreviewStarter(void);
+u16 Randomizer_PreviewGiftSpecies(u16 vanilla);
+void Randomizer_PreviewGift(void);
 u16 Randomizer_MapFieldItem(u16 item, u32 locationKey);
 void Randomizer_RandomizeItemBall(void);
 

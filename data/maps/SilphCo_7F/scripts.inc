@@ -127,11 +127,11 @@ SilphCo_7F_EventScript_LaprasGuy::
 
 SilphCo_7F_EventScript_ReceiveLaprasParty::
 	textcolor NPC_TEXT_COLOR_NEUTRAL
+	bufferspeciesname STR_VAR_1, SPECIES_LAPRAS
 	playfanfare MUS_LEVEL_UP
 	message SilphCo_7F_Text_ObtainedLaprasFromEmployee
 	waitmessage
 	waitfanfare
-	bufferspeciesname STR_VAR_1, SPECIES_LAPRAS
 	msgbox Text_GiveNicknameToThisMon, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, SilphCo_7F_EventScript_EndReceiveLapras
 	call EventScript_GetGiftMonPartySlot
@@ -141,11 +141,11 @@ SilphCo_7F_EventScript_ReceiveLaprasParty::
 
 SilphCo_7F_EventScript_ReceiveLaprasPC::
 	textcolor NPC_TEXT_COLOR_NEUTRAL
+	bufferspeciesname STR_VAR_1, SPECIES_LAPRAS
 	playfanfare MUS_LEVEL_UP
 	message SilphCo_7F_Text_ObtainedLaprasFromEmployee
 	waitmessage
 	waitfanfare
-	bufferspeciesname STR_VAR_1, SPECIES_LAPRAS
 	msgbox Text_GiveNicknameToThisMon, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, SilphCo_7F_EventScript_LaprasTransferredToPC
 	call EventScript_NameReceivedBoxMon
@@ -159,10 +159,22 @@ SilphCo_7F_EventScript_LaprasTransferredToPC::
 
 SilphCo_7F_EventScript_EndReceiveLapras::
 	textcolor NPC_TEXT_COLOR_MALE
-	msgbox SilphCo_7F_Text_ExplainLapras
+	@ FRLG Legacy: the Lapras speech only fits a real Lapras (randomizer-aware).
+	setvar VAR_0x8004, SPECIES_LAPRAS
+	special Randomizer_PreviewGift
+	call_if_eq VAR_RESULT, TRUE, SilphCo_7F_EventScript_ExplainRandomMon
+	call_if_ne VAR_RESULT, TRUE, SilphCo_7F_EventScript_ExplainLapras
 	setflag FLAG_GOT_LAPRAS_FROM_SILPH
 	release
 	end
+
+SilphCo_7F_EventScript_ExplainLapras::
+	msgbox SilphCo_7F_Text_ExplainLapras
+	return
+
+SilphCo_7F_EventScript_ExplainRandomMon::
+	msgbox SilphCo_7F_Text_ExplainRandomMon
+	return
 
 SilphCo_7F_EventScript_AlreadyGotLapras::
 	msgbox SilphCo_7F_Text_RocketBossWentToBoardroom

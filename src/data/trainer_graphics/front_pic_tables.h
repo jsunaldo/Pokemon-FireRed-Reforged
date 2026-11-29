@@ -151,6 +151,7 @@ const struct MonCoords gTrainerFrontPicCoords[] =
     {.size = 8, .y_offset = 1}, // TRAINER_PIC_NURSE_JOY (FRLG Legacy)
     {.size = 8, .y_offset = 1}, // TRAINER_PIC_OFFICER_JENNY (FRLG Legacy)
     {.size = 8, .y_offset = 1}, // TRAINER_PIC_JANINE (FRLG Legacy)
+    {.size = 8, .y_offset = 1}, // TRAINER_PIC_NAVEL_MAXIE_ARCHIE (Reforged)
 };
 
 const struct CompressedSpriteSheet gTrainerFrontPicTable[] =
@@ -249,6 +250,7 @@ const struct CompressedSpriteSheet gTrainerFrontPicTable[] =
     TRAINER_SPRITE(NURSE_JOY, gTrainerFrontPic_NurseJoy, 0x800),
     TRAINER_SPRITE(OFFICER_JENNY, gTrainerFrontPic_OfficerJenny, 0x800),
     TRAINER_SPRITE(JANINE, gTrainerFrontPic_Janine, 0x800),
+    TRAINER_SPRITE(NAVEL_MAXIE_ARCHIE, gTrainerFrontPic_NavelMaxieArchie, 0x800),
     TRAINER_SPRITE(BIKER, gTrainerFrontPic_Biker, 0x800),
     TRAINER_SPRITE(BURGLAR, gTrainerFrontPic_Burglar, 0x800),
     TRAINER_SPRITE(ENGINEER, gTrainerFrontPic_Engineer, 0x800),
@@ -404,6 +406,7 @@ const struct CompressedSpritePalette gTrainerFrontPicPaletteTable[] =
     TRAINER_PAL(NURSE_JOY, gTrainerPalette_NurseJoy),
     TRAINER_PAL(OFFICER_JENNY, gTrainerPalette_OfficerJenny),
     TRAINER_PAL(JANINE, gTrainerPalette_Janine),
+    TRAINER_PAL(NAVEL_MAXIE_ARCHIE, gTrainerPalette_NavelMaxieArchie),
     TRAINER_PAL(BIKER, gTrainerPalette_Biker),
     TRAINER_PAL(BURGLAR, gTrainerPalette_Burglar),
     TRAINER_PAL(ENGINEER, gTrainerPalette_Engineer),

@@ -39,6 +39,7 @@ CrownLeague_StevensRoom_EventScript_EnterRoom::
 	setvar VAR_MAP_SCENE_POKEMON_LEAGUE, 51
 	setflag FLAG_CROWN_LEAGUE_CLEARED
 	msgbox CrownLeague_StevensRoom_Text_PostBattle
+	call_if_unset FLAG_RECEIVED_MYSTIC_TICKET, CrownLeague_StevensRoom_EventScript_GiveMysticTicket
 	closemessage
 	delay 20
 	setvar VAR_MAP_SCENE_POKEMON_LEAGUE, 0
@@ -47,6 +48,16 @@ CrownLeague_StevensRoom_EventScript_EnterRoom::
 	waitstate
 	releaseall
 	end
+
+@ First clear only: the MYSTIC TICKET (Navel Rock, Maxie & Archie). Vanilla
+@ only gave it through Mystery Gift, so it was unobtainable before this.
+CrownLeague_StevensRoom_EventScript_GiveMysticTicket::
+	msgbox CrownLeague_StevensRoom_Text_TakeThisTicket
+	giveitem_msg CrownLeague_StevensRoom_Text_ReceivedMysticTicket, ITEM_MYSTIC_TICKET, 1, MUS_OBTAIN_KEY_ITEM
+	setflag FLAG_ENABLE_SHIP_NAVEL_ROCK
+	setflag FLAG_RECEIVED_MYSTIC_TICKET
+	msgbox CrownLeague_StevensRoom_Text_NavelRockHint
+	return
 
 CrownLeague_StevensRoom_Movement_PlayerEnter::
 	walk_up

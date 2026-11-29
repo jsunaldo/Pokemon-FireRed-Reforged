@@ -2439,7 +2439,8 @@ u16 GetInGameTradeSpeciesInfo(void)
     // Returns the requested species.
     const struct InGameTrade * inGameTrade = &sInGameTrades[gSpecialVar_0x8004];
     StringCopy(gStringVar1, gSpeciesNames[inGameTrade->requestedSpecies]);
-    StringCopy(gStringVar2, gSpeciesNames[inGameTrade->species]);
+    // Randomizer: name the species the trade really gives (same key as below).
+    StringCopy(gStringVar2, gSpeciesNames[Randomizer_MapSpeciesAt(inGameTrade->species, RCAT_GIFT, 0xFE000000 | gSpecialVar_0x8004)]);
     return inGameTrade->requestedSpecies;
 }
 
@@ -2451,7 +2452,7 @@ static void BufferInGameTradeMonName(void)
     const struct InGameTrade * inGameTrade = &sInGameTrades[gSpecialVar_0x8004];
     GetMonData(&gPlayerParty[gSpecialVar_0x8005], MON_DATA_NICKNAME, nickname);
     StringCopy_Nickname(gStringVar1, nickname);
-    StringCopy(gStringVar2, gSpeciesNames[inGameTrade->species]);
+    StringCopy(gStringVar2, gSpeciesNames[Randomizer_MapSpeciesAt(inGameTrade->species, RCAT_GIFT, 0xFE000000 | gSpecialVar_0x8004)]);
 }
 
 static void CreateInGameTradePokemonInternal(u8 playerSlot, u8 inGameTradeIdx)
@@ -2510,7 +2511,7 @@ static void GetInGameTradeMail(struct Mail * mail, const struct InGameTrade * in
     mail->trainerId[1] = inGameTrade->otId >> 16;
     mail->trainerId[2] = inGameTrade->otId >> 8;
     mail->trainerId[3] = inGameTrade->otId;
-    mail->species = inGameTrade->species;
+    mail->species = Randomizer_MapSpeciesAt(inGameTrade->species, RCAT_GIFT, 0xFE000000 | gSpecialVar_0x8004);
     mail->itemId = inGameTrade->heldItem;
 }
 

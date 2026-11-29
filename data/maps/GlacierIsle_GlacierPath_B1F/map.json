@@ -19,9 +19,9 @@
       "local_id": "LOCALID_GLACIER_PATH_FAYE",
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_COOLTRAINER_F",
-      "x": 25,
-      "y": 11,
-      "elevation": 3,
+      "x": 13,
+      "y": 8,
+      "elevation": 4,
       "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
       "movement_range_x": 0,
       "movement_range_y": 0,
@@ -33,8 +33,8 @@
   ],
   "warp_events": [
     {
-      "x": 4,
-      "y": 3,
+      "x": 22,
+      "y": 12,
       "elevation": 0,
       "dest_map": "MAP_GLACIER_ISLE_GLACIER_PATH_1F",
       "dest_warp_id": "1"

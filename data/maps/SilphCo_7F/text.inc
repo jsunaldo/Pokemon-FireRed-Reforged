@@ -6,7 +6,7 @@ SilphCo_7F_Text_HaveMonForSavingUs::
     .string "for saving us.$"
 
 SilphCo_7F_Text_ObtainedLaprasFromEmployee::
-    .string "{PLAYER} obtained a LAPRAS from\n"
+    .string "{PLAYER} obtained the {STR_VAR_1} from\n"
     .string "the SILPH employee!$"
 
 SilphCo_7F_Text_ExplainLapras::
@@ -144,3 +144,10 @@ SilphCo_7F_Text_FloorSign::
     .string "SILPH CO. HEAD OFFICE\n"
     .string "7F$"
 
+
+SilphCo_7F_Text_ExplainRandomMon::
+    .string "It's {STR_VAR_1}.\p"
+    .string "We kept it in our lab, but it will\n"
+    .string "be much better off with you.\p"
+    .string "I think you will be a good TRAINER\n"
+    .string "for {STR_VAR_1}!$"

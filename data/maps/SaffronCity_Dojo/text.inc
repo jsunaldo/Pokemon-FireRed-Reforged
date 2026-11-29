@@ -126,3 +126,7 @@ SaffronCity_Dojo_Text_BrickPieceExplain::
 SaffronCity_Dojo_Text_NoRoomForBrickPiece::
 	.string "Hone your BAG as you would your\n"
 	.string "body. Make room and return!$"
+
+SaffronCity_Dojo_Text_YouWantRandomMon::
+    .string "You want this\n"
+    .string "{STR_VAR_1}?$"

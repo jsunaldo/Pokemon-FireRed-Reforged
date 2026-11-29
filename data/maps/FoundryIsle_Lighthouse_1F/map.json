@@ -18,14 +18,14 @@
   "warp_events": [
     {
       "x": 8,
-      "y": 13,
+      "y": 14,
       "elevation": 0,
       "dest_map": "MAP_JOHTO_ISLE_JASMINE",
       "dest_warp_id": "0"
     },
     {
-      "x": 13,
-      "y": 3,
+      "x": 10,
+      "y": 2,
       "elevation": 0,
       "dest_map": "MAP_FOUNDRY_ISLE_LIGHTHOUSE_2F",
       "dest_warp_id": "0"

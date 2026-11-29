@@ -207,7 +207,10 @@
 #define OBJ_EVENT_GFX_CROWN_DRAKE            196
 #define OBJ_EVENT_GFX_CROWN_STEVEN           197
 
-#define NUM_OBJ_EVENT_GFX     198
+#define OBJ_EVENT_GFX_NAVEL_MAXIE            198
+#define OBJ_EVENT_GFX_NAVEL_ARCHIE           199
+
+#define NUM_OBJ_EVENT_GFX     200
 
 // These are dynamic object gfx ids.
 // They correspond with the values of the VAR_OBJ_GFX_ID_X vars.

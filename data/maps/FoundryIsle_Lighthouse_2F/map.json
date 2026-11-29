@@ -17,15 +17,15 @@
   "object_events": [],
   "warp_events": [
     {
-      "x": 13,
-      "y": 3,
+      "x": 12,
+      "y": 2,
       "elevation": 0,
       "dest_map": "MAP_FOUNDRY_ISLE_LIGHTHOUSE_1F",
       "dest_warp_id": "1"
     },
     {
-      "x": 1,
-      "y": 3,
+      "x": 5,
+      "y": 2,
       "elevation": 0,
       "dest_map": "MAP_FOUNDRY_ISLE_LIGHTHOUSE_3F",
       "dest_warp_id": "0"

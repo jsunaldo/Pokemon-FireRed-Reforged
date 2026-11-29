@@ -524,3 +524,9 @@ $(OBJEVENTGFXDIR)/people/crown_drake.4bpp: %.4bpp: %.png
 $(OBJEVENTGFXDIR)/people/crown_steven.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 2 -mheight 4
 
+$(OBJEVENTGFXDIR)/people/navel_maxie.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 2 -mheight 4
+
+$(OBJEVENTGFXDIR)/people/navel_archie.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 2 -mheight 4
+

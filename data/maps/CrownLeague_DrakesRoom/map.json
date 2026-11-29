@@ -1,7 +1,7 @@
 {
   "id": "MAP_CROWN_LEAGUE_DRAKES_ROOM",
   "name": "CrownLeague_DrakesRoom",
-  "layout": "LAYOUT_POKEMON_LEAGUE_LANCES_ROOM",
+  "layout": "LAYOUT_CROWN_LEAGUE_DRAKES_ROOM",
   "music": "MUS_VICTORY_ROAD",
   "region_map_section": "MAPSEC_WYRMSPIRE_ISLE",
   "requires_flash": false,

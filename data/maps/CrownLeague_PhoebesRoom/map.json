@@ -1,7 +1,7 @@
 {
   "id": "MAP_CROWN_LEAGUE_PHOEBES_ROOM",
   "name": "CrownLeague_PhoebesRoom",
-  "layout": "LAYOUT_POKEMON_LEAGUE_AGATHAS_ROOM",
+  "layout": "LAYOUT_CROWN_LEAGUE_PHOEBES_ROOM",
   "music": "MUS_POKE_TOWER",
   "region_map_section": "MAPSEC_WYRMSPIRE_ISLE",
   "requires_flash": false,

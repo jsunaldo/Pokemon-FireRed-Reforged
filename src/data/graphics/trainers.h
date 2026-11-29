@@ -449,6 +449,8 @@ const u32 gTrainerFrontPic_OfficerJenny[] = INCBIN_U32("graphics/trainers/front_
 const u32 gTrainerPalette_OfficerJenny[] = INCBIN_U32("graphics/trainers/palettes/officer_jenny.gbapal.lz");
 const u32 gTrainerFrontPic_Janine[] = INCBIN_U32("graphics/trainers/front_pics/janine_front_pic.4bpp.lz");
 const u32 gTrainerPalette_Janine[] = INCBIN_U32("graphics/trainers/palettes/janine.gbapal.lz");
+const u32 gTrainerFrontPic_NavelMaxieArchie[] = INCBIN_U32("graphics/trainers/front_pics/navel_maxie_archie_front_pic.4bpp.lz");
+const u32 gTrainerPalette_NavelMaxieArchie[] = INCBIN_U32("graphics/trainers/palettes/navel_maxie_archie.gbapal.lz");
 
 const u8 gTrainerBackPic_Red[] = INCBIN_U8("graphics/trainers/back_pics/red_back_pic.4bpp");
 const u8 gTrainerBackPic_Leaf[] = INCBIN_U8("graphics/trainers/back_pics/leaf_back_pic.4bpp");

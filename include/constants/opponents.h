@@ -849,6 +849,10 @@
 #define TRAINER_CROWN_COOLTRAINER_FAYE    TRAINER_COLLECTOR // Crown Isles phase 2 (unused RS slot)
 #define TRAINER_CROWN_DRAGON_TAMER_KANE   TRAINER_RS_PKMN_BREEDER_M // Crown Isles phase 2 (unused RS slot)
 
+// Navel Rock summit (postgame): MAXIE & ARCHIE Lv 100 double battle, in an
+// unused RSE leftover slot FR/LG never references.
+#define TRAINER_NAVEL_MAXIE_ARCHIE       TRAINER_RS_PKMN_BREEDER_F
+
 #define NUM_TRAINERS                             767
 #define MAX_TRAINERS_COUNT                       768
 

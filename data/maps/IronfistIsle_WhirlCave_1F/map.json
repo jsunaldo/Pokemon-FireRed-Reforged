@@ -19,8 +19,8 @@
       "local_id": "LOCALID_WHIRL_CAVE_HANK",
       "type": "object",
       "graphics_id": "OBJ_EVENT_GFX_FISHER",
-      "x": 20,
-      "y": 17,
+      "x": 21,
+      "y": 8,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_UP",
       "movement_range_x": 0,
@@ -33,15 +33,15 @@
   ],
   "warp_events": [
     {
-      "x": 33,
-      "y": 21,
+      "x": 23,
+      "y": 23,
       "elevation": 3,
       "dest_map": "MAP_JOHTO_ISLE_CHUCK",
       "dest_warp_id": "0"
     },
     {
-      "x": 24,
-      "y": 11,
+      "x": 6,
+      "y": 3,
       "elevation": 3,
       "dest_map": "MAP_IRONFIST_ISLE_WHIRL_CAVE_B1F",
       "dest_warp_id": "0"

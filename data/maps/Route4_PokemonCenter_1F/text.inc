@@ -26,7 +26,7 @@ Route4_PokemonCenter_1F_Text_SweetieBuyMagikarpForJust500::
 
 Route4_PokemonCenter_1F_Text_PaidOutrageouslyForMagikarp::
     .string "{PLAYER} paid an outrageous ¥500\n"
-    .string "and bought the MAGIKARP…$"
+    .string "and bought the {STR_VAR_1}…$"
 
 Route4_PokemonCenter_1F_Text_OnlyDoingThisAsFavorToYou::
     .string "No? You say no? I'm only doing this\n"
@@ -52,3 +52,10 @@ Route4_PokemonCenter_1F_Text_ShouldStoreMonsUsingPC::
 Route4_PokemonCenter_1F_Text_ItsANewspaper::
     .string "It's a newspaper.$"
 
+
+Route4_PokemonCenter_1F_Text_BuyRandomMonForJust500::
+    .string "MAN: Hello there!\n"
+    .string "Have I got a deal just for you!\p"
+    .string "I'll let you have a secret POKéMON\n"
+    .string "- {STR_VAR_1} - for just ¥500!\p"
+    .string "So, you'll buy it, am I right?$"

@@ -653,15 +653,15 @@ const struct Trainer gTrainers[] = {
         .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE | AI_SCRIPT_TRY_TO_FAINT | AI_SCRIPT_CHECK_VIABILITY,
         .party = NO_ITEM_DEFAULT_MOVES(sParty_RSPkmnBreederM),
     },
-    [TRAINER_RS_PKMN_BREEDER_F] = {
-        .trainerClass = TRAINER_CLASS_RS_PKMN_BREEDER,
-        .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_FEMALE,
-        .trainerPic = TRAINER_PIC_RS_POKEMON_BREEDER_F,
-        .trainerName = _(""),
-        .items = {},
-        .doubleBattle = FALSE,
-        .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE,
-        .party = NO_ITEM_DEFAULT_MOVES(sParty_RSPkmnBreederF),
+    [TRAINER_NAVEL_MAXIE_ARCHIE] = {
+        .trainerClass = TRAINER_CLASS_NAVEL_MAXIE_ARCHIE, // prints "MAXIE &"
+        .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_MALE,
+        .trainerPic = TRAINER_PIC_NAVEL_MAXIE_ARCHIE,
+        .trainerName = _("ARCHIE"),
+        .items = {ITEM_FULL_RESTORE, ITEM_FULL_RESTORE},
+        .doubleBattle = TRUE,
+        .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE | AI_SCRIPT_TRY_TO_FAINT | AI_SCRIPT_CHECK_VIABILITY,
+        .party = ITEM_CUSTOM_MOVES(sParty_NavelMaxieArchie),
     },
     [TRAINER_RS_PKMN_RANGER_M] = {
         .trainerClass = TRAINER_CLASS_RS_PKMN_RANGER,

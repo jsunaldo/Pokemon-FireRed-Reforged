@@ -169,6 +169,7 @@
 #define TRAINER_PIC_NURSE_JOY             148 // FRLG Legacy: secret post-game boss
 #define TRAINER_PIC_OFFICER_JENNY         149 // FRLG Legacy: secret post-game boss
 #define TRAINER_PIC_JANINE                150 // FRLG Legacy: Fuchsia Gym tribute (YL art)
+#define TRAINER_PIC_NAVEL_MAXIE_ARCHIE    151 // Reforged: Navel Rock summit (EL art, combined)
 
 // The player back pics are assumed to alternate according to the gender values (MALE/FEMALE)
 #define TRAINER_BACK_PIC_RED                    0
@@ -231,6 +232,7 @@
 #define TRAINER_CLASS_RS_PKMN_BREEDER     45
 #define TRAINER_CLASS_RS_PKMN_RANGER      46
 #define TRAINER_CLASS_MAGMA_LEADER        47
+#define TRAINER_CLASS_NAVEL_MAXIE_ARCHIE  TRAINER_CLASS_MAGMA_LEADER // Reforged: prints "MAXIE &"
 #define TRAINER_CLASS_TEAM_MAGMA          48
 #define TRAINER_CLASS_RS_LASS             49
 #define TRAINER_CLASS_RS_BUG_CATCHER      50

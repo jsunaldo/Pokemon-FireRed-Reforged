@@ -15,6 +15,9 @@
 #include "seagallop.h"
 #include "constants/vars.h"
 #include "constants/menu.h"
+#include "randomizer.h"
+#include "data.h"
+#include "constants/species.h"
 
 #define GFXTAG_FOSSIL 7000
 
@@ -732,6 +735,44 @@ bool8 ScriptMenu_MultichoiceWithDefault(u8 left, u8 top, u8 mcId, u8 ignoreBpres
     return TRUE;
 }
 
+// Randomizer: the Game Corner prize list names the species each prize really
+// gives (givemon remaps it). Each line keeps the vanilla cost text, which
+// starts at the first control code after the species name.
+static EWRAM_DATA u8 sRandoPrizeText[5][32] = {0};
+static EWRAM_DATA struct MenuAction sRandoPrizeList[6] = {0};
+
+static const struct MenuAction *GetRandoPrizeList(const struct MenuAction *list)
+{
+    static const u16 sPrizeSpecies[] = {
+#if defined(FIRERED)
+        SPECIES_ABRA, SPECIES_CLEFAIRY, SPECIES_DRATINI, SPECIES_SCYTHER, SPECIES_PORYGON,
+#else
+        SPECIES_ABRA, SPECIES_CLEFAIRY, SPECIES_PINSIR, SPECIES_DRATINI, SPECIES_PORYGON,
+#endif
+    };
+    u8 i;
+    bool8 changed = FALSE;
+
+    for (i = 0; i < ARRAY_COUNT(sPrizeSpecies); i++)
+    {
+        u16 species = Randomizer_PreviewGiftSpecies(sPrizeSpecies[i]);
+        const u8 *suffix = list[i].text;
+        u8 *end;
+
+        if (species != sPrizeSpecies[i])
+            changed = TRUE;
+        while (*suffix != EOS && *suffix != EXT_CTRL_CODE_BEGIN)
+            suffix++;
+        end = StringCopy(sRandoPrizeText[i], gSpeciesNames[species]);
+        StringCopy(end, suffix);
+        sRandoPrizeList[i].text = sRandoPrizeText[i];
+    }
+    if (!changed)
+        return list;
+    sRandoPrizeList[i].text = list[i].text; // NO THANKS
+    return sRandoPrizeList;
+}
+
 static void DrawVerticalMultichoiceMenu(u8 left, u8 top, u8 mcId, u8 ignoreBpress, u8 initPos)
 {
     s32 i;
@@ -748,6 +789,8 @@ static void DrawVerticalMultichoiceMenu(u8 left, u8 top, u8 mcId, u8 ignoreBpres
         ignoreBpress &= 1;
         count = sMultichoiceLists[mcId].count;
         list = sMultichoiceLists[mcId].list;
+        if (mcId == MULTICHOICE_GAME_CORNER_POKEMON_PRIZES)
+            list = GetRandoPrizeList(list);
         strWidth = 0;
         for (i = 0; i < count; i++)
         {

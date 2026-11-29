@@ -3773,6 +3773,7 @@ static void HandleEndTurn_BattleWon(void)
         {
         case TRAINER_CLASS_LEADER:
         case TRAINER_CLASS_CHAMPION:
+        case TRAINER_CLASS_NAVEL_MAXIE_ARCHIE:
             PlayBGM(MUS_VICTORY_GYM_LEADER);
             break;
         case TRAINER_CLASS_BOSS:

@@ -17,3 +17,18 @@ CrownLeague_StevensRoom_Text_PostBattle::
     .string "whenever you want a rematch.\p"
     .string "Until next time!$"
 
+
+CrownLeague_StevensRoom_Text_TakeThisTicket::
+    .string "Before you go, take this.\p"
+    .string "MAXIE and ARCHIE, the leaders of\n"
+    .string "TEAM MAGMA and TEAM AQUA, have been\l"
+    .string "seen together at NAVEL ROCK.\p"
+    .string "If anyone can stop them, it's you.$"
+
+CrownLeague_StevensRoom_Text_ReceivedMysticTicket::
+    .string "{PLAYER} received the\n"
+    .string "MYSTIC TICKET from STEVEN!$"
+
+CrownLeague_StevensRoom_Text_NavelRockHint::
+    .string "Show that ticket to the SEAGALLOP\n"
+    .string "sailor at VERMILION's port.$"

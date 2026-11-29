@@ -429,7 +429,50 @@ static const struct TrainerMonNoItemDefaultMoves sParty_RSPkmnBreederM[] = {
         .species = SPECIES_KINGDRA,
     },
 };
-static const struct TrainerMonNoItemDefaultMoves sParty_RSPkmnBreederF[] = {DUMMY_TRAINER_MON};
+static const struct TrainerMonItemCustomMoves sParty_NavelMaxieArchie[] = {
+    {
+        .iv = 255,
+        .lvl = 100,
+        .species = SPECIES_CAMERUPT,
+        .heldItem = ITEM_QUICK_CLAW,
+        .moves = {MOVE_ERUPTION, MOVE_EARTHQUAKE, MOVE_HEAT_WAVE, MOVE_ROCK_SLIDE},
+    },
+    {
+        .iv = 255,
+        .lvl = 100,
+        .species = SPECIES_SHARPEDO,
+        .heldItem = ITEM_SALAC_BERRY,
+        .moves = {MOVE_EARTHQUAKE, MOVE_CRUNCH, MOVE_SURF, MOVE_FACADE},
+    },
+    {
+        .iv = 255,
+        .lvl = 100,
+        .species = SPECIES_HOUNDOOM,
+        .heldItem = ITEM_WHITE_HERB,
+        .moves = {MOVE_SOLAR_BEAM, MOVE_OVERHEAT, MOVE_SUNNY_DAY, MOVE_CRUNCH},
+    },
+    {
+        .iv = 255,
+        .lvl = 100,
+        .species = SPECIES_GYARADOS,
+        .heldItem = ITEM_CHESTO_BERRY,
+        .moves = {MOVE_REST, MOVE_EARTHQUAKE, MOVE_THUNDER_WAVE, MOVE_HYDRO_PUMP},
+    },
+    {
+        .iv = 255,
+        .lvl = 100,
+        .species = SPECIES_ARCANINE,
+        .heldItem = ITEM_CHESTO_BERRY,
+        .moves = {MOVE_SUNNY_DAY, MOVE_FIRE_BLAST, MOVE_BODY_SLAM, MOVE_REST},
+    },
+    {
+        .iv = 255,
+        .lvl = 100,
+        .species = SPECIES_WAILORD,
+        .heldItem = ITEM_QUICK_CLAW,
+        .moves = {MOVE_WATER_SPOUT, MOVE_RAIN_DANCE, MOVE_EARTHQUAKE, MOVE_ICE_BEAM},
+    },
+};
 static const struct TrainerMonNoItemDefaultMoves sParty_RSPkmnRangerM[] = {DUMMY_TRAINER_MON_IV};
 static const struct TrainerMonNoItemDefaultMoves sParty_RSPkmnRangerF[] = {DUMMY_TRAINER_MON_IV};
 static const struct TrainerMonNoItemDefaultMoves sParty_MagmaLeader[] = {DUMMY_TRAINER_MON};

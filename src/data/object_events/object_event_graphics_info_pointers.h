@@ -179,6 +179,8 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_CrownPhoebe;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_CrownGlacia;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_CrownDrake;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_CrownSteven;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_NavelMaxie;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_NavelArchie;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Gengar;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Machamp;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Dragonite;
@@ -381,6 +383,8 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_CROWN_GLACIA] = &gObjectEventGraphicsInfo_CrownGlacia,
     [OBJ_EVENT_GFX_CROWN_DRAKE] = &gObjectEventGraphicsInfo_CrownDrake,
     [OBJ_EVENT_GFX_CROWN_STEVEN] = &gObjectEventGraphicsInfo_CrownSteven,
+    [OBJ_EVENT_GFX_NAVEL_MAXIE] = &gObjectEventGraphicsInfo_NavelMaxie,
+    [OBJ_EVENT_GFX_NAVEL_ARCHIE] = &gObjectEventGraphicsInfo_NavelArchie,
     [OBJ_EVENT_GFX_GENGAR] = &gObjectEventGraphicsInfo_Gengar,
     [OBJ_EVENT_GFX_MACHAMP] = &gObjectEventGraphicsInfo_Machamp,
     [OBJ_EVENT_GFX_DRAGONITE] = &gObjectEventGraphicsInfo_Dragonite,

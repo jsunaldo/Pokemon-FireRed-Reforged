@@ -17,15 +17,15 @@
   "object_events": [],
   "warp_events": [
     {
-      "x": 15,
-      "y": 20,
+      "x": 13,
+      "y": 18,
       "elevation": 0,
       "dest_map": "MAP_JOHTO_ISLE_FALKNER",
       "dest_warp_id": "0"
     },
     {
-      "x": 4,
-      "y": 3,
+      "x": 6,
+      "y": 5,
       "elevation": 0,
       "dest_map": "MAP_SKYREACH_ISLE_GALE_CAVE_2F",
       "dest_warp_id": "0"

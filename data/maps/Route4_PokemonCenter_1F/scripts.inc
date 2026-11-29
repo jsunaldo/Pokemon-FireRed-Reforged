@@ -25,9 +25,18 @@ Route4_PokemonCenter_1F_EventScript_MagikarpSalesman::
 	faceplayer
 	goto_if_set FLAG_BOUGHT_MAGIKARP, Route4_PokemonCenter_1F_EventScript_AlreadyBoughtMagikarp
 	showmoneybox 0, 0
+	@ FRLG Legacy: name the species this sale really gives (randomizer-aware).
+	setvar VAR_0x8004, SPECIES_MAGIKARP
+	special Randomizer_PreviewGift
+	goto_if_eq VAR_RESULT, TRUE, Route4_PokemonCenter_1F_EventScript_AskBuyRandomMon
 	checkplayergender
 	goto_if_eq VAR_RESULT, MALE, Route4_PokemonCenter_1F_EventScript_AskBuyMagikarpMale
 	goto_if_eq VAR_RESULT, FEMALE, Route4_PokemonCenter_1F_EventScript_AskBuyMagikarpFemale
+	end
+
+Route4_PokemonCenter_1F_EventScript_AskBuyRandomMon::
+	msgbox Route4_PokemonCenter_1F_Text_BuyRandomMonForJust500, MSGBOX_YESNO
+	goto Route4_PokemonCenter_1F_EventScript_TryBuyMagikarp
 	end
 
 Route4_PokemonCenter_1F_EventScript_AskBuyMagikarpMale::
@@ -100,6 +109,7 @@ Route4_PokemonCenter_1F_EventScript_BoughtMagikarp::
 Route4_PokemonCenter_1F_EventScript_PayForMagikarp::
 	removemoney MAGIKARP_PRICE
 	updatemoneybox
+	bufferspeciesname STR_VAR_1, SPECIES_MAGIKARP
 	playfanfare MUS_LEVEL_UP
 	message Route4_PokemonCenter_1F_Text_PaidOutrageouslyForMagikarp
 	waitmessage

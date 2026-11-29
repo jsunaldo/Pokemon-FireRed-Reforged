@@ -97,6 +97,7 @@ static bool8 IsBossTrainerClass(u8 trainerClass)
     case TRAINER_CLASS_AQUA_LEADER: // repurposed as Janine's NINJA class
     case TRAINER_CLASS_NURSE:       // secret postgame boss Nurse Joy
     case TRAINER_CLASS_OFFICER:     // secret postgame boss Officer Jenny
+    case TRAINER_CLASS_NAVEL_MAXIE_ARCHIE: // Navel Rock summit double battle
         return TRUE;
     }
     return FALSE;
@@ -456,6 +457,26 @@ void Randomizer_PreviewStarter(void)
     gSpecialVar_0x8004 = species;
     gSpecialVar_Result = (species != vanilla);
     StringCopy(gStringVar2, gSpeciesNames[species]);
+}
+
+// Any scripted gift (Dojo, Magikarp salesman, Lapras, Eevee, fossils, Game
+// Corner): preview the species givemon will really hand over at this map, so
+// pictures and prompts match the mon received. VAR_0x8004 = vanilla species in,
+// mapped species out; STR_VAR_1 = its name; VAR_RESULT = TRUE when changed.
+u16 Randomizer_PreviewGiftSpecies(u16 vanilla)
+{
+    // Same key ScriptGiveMon uses.
+    return Randomizer_MapSpeciesAt(vanilla, RCAT_GIFT, Randomizer_LocationKey() | vanilla);
+}
+
+void Randomizer_PreviewGift(void)
+{
+    u16 vanilla = gSpecialVar_0x8004;
+    u16 species = Randomizer_PreviewGiftSpecies(vanilla);
+
+    gSpecialVar_0x8004 = species;
+    gSpecialVar_Result = (species != vanilla);
+    StringCopy(gStringVar1, gSpeciesNames[species]);
 }
 
 // Item randomizer: each item location (keyed by map + object, or by the hidden

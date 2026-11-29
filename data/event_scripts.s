@@ -567,6 +567,7 @@ gStdScriptsEnd::
 	.include "data/maps/CrownLeague_GlaciasRoom/text.inc"
 	.include "data/maps/CrownLeague_DrakesRoom/text.inc"
 	.include "data/maps/CrownLeague_StevensRoom/text.inc"
+	.include "data/maps/NavelRock_Summit/text.inc"
 	.include "data/maps/SkyreachIsle_GaleCave_1F/text.inc"
 	.include "data/maps/SkyreachIsle_GaleCave_2F/text.inc"
 	.include "data/maps/SkyreachIsle_House/text.inc"

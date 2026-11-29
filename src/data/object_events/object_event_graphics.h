@@ -324,3 +324,8 @@ const u16 gObjectEventPic_CrownDrake[] = INCBIN_U16("graphics/object_events/pics
 const u16 gObjectEventPal_CrownDrake[] = INCBIN_U16("graphics/object_events/palettes/crown_drake.gbapal");
 const u16 gObjectEventPic_CrownSteven[] = INCBIN_U16("graphics/object_events/pics/people/crown_steven.4bpp");
 const u16 gObjectEventPal_CrownSteven[] = INCBIN_U16("graphics/object_events/palettes/crown_steven.gbapal");
+
+const u16 gObjectEventPic_NavelMaxie[] = INCBIN_U16("graphics/object_events/pics/people/navel_maxie.4bpp");
+const u16 gObjectEventPal_NavelMaxie[] = INCBIN_U16("graphics/object_events/palettes/navel_maxie.gbapal");
+const u16 gObjectEventPic_NavelArchie[] = INCBIN_U16("graphics/object_events/pics/people/navel_archie.4bpp");
+const u16 gObjectEventPal_NavelArchie[] = INCBIN_U16("graphics/object_events/palettes/navel_archie.gbapal");
