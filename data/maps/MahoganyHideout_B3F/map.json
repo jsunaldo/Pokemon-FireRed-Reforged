@@ -1,0 +1,49 @@
+{
+  "id": "MAP_MAHOGANY_HIDEOUT_B3F",
+  "name": "MahoganyHideout_B3F",
+  "layout": "LAYOUT_MAHOGANYHIDEOUT_B3F",
+  "music": "MUS_ROCKET_HIDEOUT",
+  "region_map_section": "MAPSEC_NONE",
+  "requires_flash": false,
+  "allow_cycling": false,
+  "allow_escaping": true,
+  "allow_running": false,
+  "map_type": "MAP_TYPE_INDOOR",
+  "show_map_name": false,
+  "weather": "WEATHER_NONE",
+  "floor_number": 0,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "object_events": [],
+  "bg_events": [],
+  "coord_events": [],
+  "warp_events": [
+    {
+      "x": 3,
+      "y": 2,
+      "elevation": 0,
+      "dest_map": "MAP_MAHOGANY_HIDEOUT_B2F",
+      "dest_warp_id": "1"
+    },
+    {
+      "x": 32,
+      "y": 2,
+      "elevation": 0,
+      "dest_map": "MAP_MAHOGANY_HIDEOUT_B2F",
+      "dest_warp_id": "2"
+    },
+    {
+      "x": 3,
+      "y": 8,
+      "elevation": 0,
+      "dest_map": "MAP_MAHOGANY_HIDEOUT_B2F",
+      "dest_warp_id": "3"
+    },
+    {
+      "x": 29,
+      "y": 18,
+      "elevation": 0,
+      "dest_map": "MAP_MAHOGANY_HIDEOUT_B2F",
+      "dest_warp_id": "4"
+    }
+  ]
+}

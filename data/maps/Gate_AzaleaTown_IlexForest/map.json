@@ -1,0 +1,35 @@
+{
+  "id": "MAP_GATE_AZALEA_TOWN_ILEX_FOREST",
+  "name": "Gate_AzaleaTown_IlexForest",
+  "layout": "LAYOUT_GATE_AZALEA_TOWN_ILEX_FOREST",
+  "music": "MUS_VIRIDIAN_FOREST",
+  "region_map_section": "MAPSEC_NONE",
+  "requires_flash": false,
+  "allow_cycling": true,
+  "allow_escaping": false,
+  "allow_running": true,
+  "map_type": "MAP_TYPE_INDOOR",
+  "show_map_name": false,
+  "weather": "WEATHER_NONE",
+  "floor_number": 0,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "object_events": [],
+  "bg_events": [],
+  "coord_events": [],
+  "warp_events": [
+    {
+      "x": 11,
+      "y": 5,
+      "elevation": 0,
+      "dest_map": "MAP_AZALEA_TOWN",
+      "dest_warp_id": "1"
+    },
+    {
+      "x": 1,
+      "y": 5,
+      "elevation": 0,
+      "dest_map": "MAP_ILEX_FOREST",
+      "dest_warp_id": "0"
+    }
+  ]
+}

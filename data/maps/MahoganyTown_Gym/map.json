@@ -1,0 +1,28 @@
+{
+  "id": "MAP_MAHOGANY_TOWN_GYM",
+  "name": "MahoganyTown_Gym",
+  "layout": "LAYOUT_MAHOGANY_TOWN_GYM",
+  "music": "MUS_GYM",
+  "region_map_section": "MAPSEC_NONE",
+  "requires_flash": false,
+  "allow_cycling": false,
+  "allow_escaping": false,
+  "allow_running": false,
+  "map_type": "MAP_TYPE_INDOOR",
+  "show_map_name": false,
+  "weather": "WEATHER_NONE",
+  "floor_number": 0,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "object_events": [],
+  "bg_events": [],
+  "coord_events": [],
+  "warp_events": [
+    {
+      "x": 12,
+      "y": 28,
+      "elevation": 0,
+      "dest_map": "MAP_MAHOGANYTOWN",
+      "dest_warp_id": "3"
+    }
+  ]
+}

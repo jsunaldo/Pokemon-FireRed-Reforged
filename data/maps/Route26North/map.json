@@ -33,7 +33,7 @@
       "x": 12,
       "y": 5,
       "elevation": 0,
-      "dest_map": "MAP_VIRIDIAN_CITY_HOUSE",
+      "dest_map": "MAP_RECEPTION_GATE",
       "dest_warp_id": "0"
     }
   ]

@@ -1,0 +1,35 @@
+{
+  "id": "MAP_GOLDENROD_CITY_RADIO_TOWER_5F",
+  "name": "GoldenrodCity_RadioTower_5F",
+  "layout": "LAYOUT_GOLDENROD_CITY_RADIO_TOWER_5F",
+  "music": "MUS_POKE_TOWER",
+  "region_map_section": "MAPSEC_NONE",
+  "requires_flash": false,
+  "allow_cycling": false,
+  "allow_escaping": false,
+  "allow_running": false,
+  "map_type": "MAP_TYPE_INDOOR",
+  "show_map_name": false,
+  "weather": "WEATHER_NONE",
+  "floor_number": 0,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "object_events": [],
+  "bg_events": [],
+  "coord_events": [],
+  "warp_events": [
+    {
+      "x": 11,
+      "y": 5,
+      "elevation": 0,
+      "dest_map": "MAP_GOLDENROD_CITY_RADIO_TOWER_4F",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 24,
+      "y": 5,
+      "elevation": 0,
+      "dest_map": "MAP_GOLDENROD_CITY_RADIO_TOWER_4F",
+      "dest_warp_id": "3"
+    }
+  ]
+}

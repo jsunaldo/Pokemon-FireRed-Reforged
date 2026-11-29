@@ -1,0 +1,35 @@
+{
+  "id": "MAP_GOLDENROD_CITY_UNDERGROUND_STORAGE",
+  "name": "GoldenrodCity_UndergroundStorage",
+  "layout": "LAYOUT_GOLDENROD_CITY_UNDERGROUND_STORAGE",
+  "music": "MUS_SILPH",
+  "region_map_section": "MAPSEC_NONE",
+  "requires_flash": false,
+  "allow_cycling": false,
+  "allow_escaping": false,
+  "allow_running": false,
+  "map_type": "MAP_TYPE_INDOOR",
+  "show_map_name": false,
+  "weather": "WEATHER_NONE",
+  "floor_number": 0,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "object_events": [],
+  "bg_events": [],
+  "coord_events": [],
+  "warp_events": [
+    {
+      "x": 19,
+      "y": 2,
+      "elevation": 0,
+      "dest_map": "MAP_GOLDENROD_CITY_DEPARTMENT_STORE_BASEMENT",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 3,
+      "y": 11,
+      "elevation": 0,
+      "dest_map": "MAP_GOLDENROD_CITY_UNDERGROUND_SWITCHES",
+      "dest_warp_id": "0"
+    }
+  ]
+}

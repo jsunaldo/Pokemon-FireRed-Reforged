@@ -1,0 +1,35 @@
+{
+  "id": "MAP_DARK_CAVE_NORTH_SIDE",
+  "name": "DarkCave_NorthSide",
+  "layout": "LAYOUT_DARK_CAVE_NORTH_SIDE",
+  "music": "MUS_SEVII_CAVE",
+  "region_map_section": "MAPSEC_NONE",
+  "requires_flash": true,
+  "allow_cycling": true,
+  "allow_escaping": true,
+  "allow_running": true,
+  "map_type": "MAP_TYPE_UNDERGROUND",
+  "show_map_name": false,
+  "weather": "WEATHER_NONE",
+  "floor_number": 0,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "object_events": [],
+  "bg_events": [],
+  "coord_events": [],
+  "warp_events": [
+    {
+      "x": 45,
+      "y": 9,
+      "elevation": 0,
+      "dest_map": "MAP_ROUTE45",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 6,
+      "y": 38,
+      "elevation": 0,
+      "dest_map": "MAP_DARK_CAVE_SOUTH_SIDE",
+      "dest_warp_id": "1"
+    }
+  ]
+}

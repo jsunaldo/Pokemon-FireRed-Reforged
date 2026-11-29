@@ -96,29 +96,29 @@
       "x": 11,
       "y": 13,
       "elevation": 0,
-      "dest_map": "MAP_VIRIDIAN_CITY_HOUSE",
+      "dest_map": "MAP_GATE_ROUTE40_TRAINER_HILL_COURTYARD",
       "dest_warp_id": "0"
     },
     {
       "x": 11,
       "y": 5,
       "elevation": 0,
-      "dest_map": "MAP_VIRIDIAN_CITY_HOUSE",
-      "dest_warp_id": "0"
+      "dest_map": "MAP_GATE_ROUTE40_TRAINER_HILL_COURTYARD",
+      "dest_warp_id": "1"
     },
     {
       "x": 12,
       "y": 5,
       "elevation": 0,
-      "dest_map": "MAP_VIRIDIAN_CITY_HOUSE",
-      "dest_warp_id": "0"
+      "dest_map": "MAP_GATE_ROUTE40_TRAINER_HILL_COURTYARD",
+      "dest_warp_id": "1"
     },
     {
       "x": 10,
       "y": 5,
       "elevation": 0,
-      "dest_map": "MAP_VIRIDIAN_CITY_HOUSE",
-      "dest_warp_id": "0"
+      "dest_map": "MAP_GATE_ROUTE40_TRAINER_HILL_COURTYARD",
+      "dest_warp_id": "1"
     }
   ]
 }

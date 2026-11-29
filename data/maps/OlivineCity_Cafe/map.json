@@ -1,0 +1,28 @@
+{
+  "id": "MAP_OLIVINE_CITY_CAFE",
+  "name": "OlivineCity_Cafe",
+  "layout": "LAYOUT_OLIVINE_CITY_CAFE",
+  "music": "MUS_PALLET",
+  "region_map_section": "MAPSEC_NONE",
+  "requires_flash": false,
+  "allow_cycling": false,
+  "allow_escaping": false,
+  "allow_running": true,
+  "map_type": "MAP_TYPE_INDOOR",
+  "show_map_name": false,
+  "weather": "WEATHER_NONE",
+  "floor_number": 0,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "object_events": [],
+  "bg_events": [],
+  "coord_events": [],
+  "warp_events": [
+    {
+      "x": 3,
+      "y": 8,
+      "elevation": 0,
+      "dest_map": "MAP_OLIVINE_CITY",
+      "dest_warp_id": "2"
+    }
+  ]
+}

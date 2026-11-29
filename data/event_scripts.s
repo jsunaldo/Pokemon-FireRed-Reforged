@@ -316,6 +316,7 @@ gStdScriptsEnd::
 	.include "data/maps/NavelRock_Harbor/scripts.inc"
 	.include "data/maps/hoenn_map_scripts.inc"
 	.include "data/maps/hns_map_scripts.inc"
+	.include "data/maps/hns_interior_map_scripts.inc"
 	.include "data/maps/PalletTown/scripts.inc"
 	.include "data/maps/ViridianCity/scripts.inc"
 	.include "data/maps/PewterCity/scripts.inc"
