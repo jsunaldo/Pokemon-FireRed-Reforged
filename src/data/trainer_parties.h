@@ -11837,21 +11837,21 @@ static const struct TrainerMonItemCustomMoves sParty_GiovanniR3[] = {  // Tier 3
 static const struct TrainerMonNoItemCustomMoves sParty_Janine[] = {
     {
         .iv = 150,
-        .lvl = 37,
+        .lvl = 40,
         .species = SPECIES_GOLBAT,
-        .moves = {MOVE_WING_ATTACK, MOVE_BITE, MOVE_CONFUSE_RAY, MOVE_TOXIC},
+        .moves = {MOVE_WING_ATTACK, MOVE_CONFUSE_RAY, MOVE_SLUDGE_BOMB, MOVE_TOXIC},
     },
     {
         .iv = 150,
-        .lvl = 37,
-        .species = SPECIES_ARIADOS,
-        .moves = {MOVE_SLUDGE_BOMB, MOVE_LEECH_LIFE, MOVE_PSYBEAM, MOVE_TOXIC},
-    },
-    {
-        .iv = 150,
-        .lvl = 38,
+        .lvl = 40,
         .species = SPECIES_VENOMOTH,
-        .moves = {MOVE_PSYCHIC, MOVE_SLUDGE_BOMB, MOVE_SLEEP_POWDER, MOVE_SILVER_WIND},
+        .moves = {MOVE_PSYCHIC, MOVE_SLUDGE_BOMB, MOVE_SLEEP_POWDER, MOVE_STUN_SPORE},
+    },
+    {
+        .iv = 150,
+        .lvl = 40,
+        .species = SPECIES_NIDOQUEEN,
+        .moves = {MOVE_EARTHQUAKE, MOVE_BODY_SLAM, MOVE_SLUDGE_BOMB, MOVE_DOUBLE_KICK},
     },
 };
 
