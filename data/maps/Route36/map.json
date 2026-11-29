@@ -1,0 +1,66 @@
+{
+  "id": "MAP_ROUTE36",
+  "name": "Route36",
+  "layout": "LAYOUT_ROUTE36",
+  "music": "MUS_ROUTE1",
+  "region_map_section": "MAPSEC_NONE",
+  "requires_flash": false,
+  "map_type": "MAP_TYPE_ROUTE",
+  "allow_cycling": true,
+  "allow_escaping": false,
+  "allow_running": true,
+  "show_map_name": false,
+  "weather": "WEATHER_NONE",
+  "floor_number": 0,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": [
+    {
+      "map": "MAP_ROUTE35",
+      "offset": -16,
+      "direction": "down"
+    },
+    {
+      "map": "MAP_VIOLET_CITY",
+      "offset": 2,
+      "direction": "right"
+    },
+    {
+      "map": "MAP_ROUTE37",
+      "offset": 22,
+      "direction": "up"
+    }
+  ],
+  "object_events": [],
+  "bg_events": [],
+  "coord_events": [],
+  "warp_events": [
+    {
+      "x": 56,
+      "y": 25,
+      "elevation": 0,
+      "dest_map": "MAP_VIRIDIAN_CITY_HOUSE",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 55,
+      "y": 25,
+      "elevation": 0,
+      "dest_map": "MAP_VIRIDIAN_CITY_HOUSE",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 16,
+      "y": 20,
+      "elevation": 0,
+      "dest_map": "MAP_VIRIDIAN_CITY_HOUSE",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 57,
+      "y": 25,
+      "elevation": 0,
+      "dest_map": "MAP_VIRIDIAN_CITY_HOUSE",
+      "dest_warp_id": "0"
+    }
+  ]
+}

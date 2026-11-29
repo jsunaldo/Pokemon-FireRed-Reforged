@@ -5,3 +5,48 @@ const u32 gMetatileAttributes_HnsJohtoGeneral[] = INCBIN_U32("data/tilesets/prim
 const u16 gMetatiles_HnsNewBarkTown[] = INCBIN_U16("data/tilesets/secondary/hns_new_bark_town/metatiles.bin");
 const u32 gMetatileAttributes_HnsNewBarkTown[] = INCBIN_U32("data/tilesets/secondary/hns_new_bark_town/metatile_attributes.bin");
 
+const u16 gMetatiles_HnsAzaleaTown[] = INCBIN_U16("data/tilesets/secondary/hns_azalea_town/metatiles.bin");
+const u32 gMetatileAttributes_HnsAzaleaTown[] = INCBIN_U32("data/tilesets/secondary/hns_azalea_town/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsBlackthorn[] = INCBIN_U16("data/tilesets/secondary/hns_blackthorn/metatiles.bin");
+const u32 gMetatileAttributes_HnsBlackthorn[] = INCBIN_U32("data/tilesets/secondary/hns_blackthorn/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsCherrygroveCity[] = INCBIN_U16("data/tilesets/secondary/hns_cherrygrove_city/metatiles.bin");
+const u32 gMetatileAttributes_HnsCherrygroveCity[] = INCBIN_U32("data/tilesets/secondary/hns_cherrygrove_city/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsCianwoodCity[] = INCBIN_U16("data/tilesets/secondary/hns_cianwood_city/metatiles.bin");
+const u32 gMetatileAttributes_HnsCianwoodCity[] = INCBIN_U32("data/tilesets/secondary/hns_cianwood_city/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsEcruteakCity[] = INCBIN_U16("data/tilesets/secondary/hns_ecruteak_city/metatiles.bin");
+const u32 gMetatileAttributes_HnsEcruteakCity[] = INCBIN_U32("data/tilesets/secondary/hns_ecruteak_city/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsGoldenrod[] = INCBIN_U16("data/tilesets/secondary/hns_goldenrod/metatiles.bin");
+const u32 gMetatileAttributes_HnsGoldenrod[] = INCBIN_U32("data/tilesets/secondary/hns_goldenrod/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsJohtoNorthEast[] = INCBIN_U16("data/tilesets/primary/hns_johto_north_east/metatiles.bin");
+const u32 gMetatileAttributes_HnsJohtoNorthEast[] = INCBIN_U32("data/tilesets/primary/hns_johto_north_east/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsJohtoNorthWest[] = INCBIN_U16("data/tilesets/primary/hns_johto_north_west/metatiles.bin");
+const u32 gMetatileAttributes_HnsJohtoNorthWest[] = INCBIN_U32("data/tilesets/primary/hns_johto_north_west/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsJohtoSouth[] = INCBIN_U16("data/tilesets/primary/hns_johto_south/metatiles.bin");
+const u32 gMetatileAttributes_HnsJohtoSouth[] = INCBIN_U32("data/tilesets/primary/hns_johto_south/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsMahoganyTown[] = INCBIN_U16("data/tilesets/secondary/hns_mahogany_town/metatiles.bin");
+const u32 gMetatileAttributes_HnsMahoganyTown[] = INCBIN_U32("data/tilesets/secondary/hns_mahogany_town/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsOlivineCity[] = INCBIN_U16("data/tilesets/secondary/hns_olivine_city/metatiles.bin");
+const u32 gMetatileAttributes_HnsOlivineCity[] = INCBIN_U32("data/tilesets/secondary/hns_olivine_city/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsRoute32[] = INCBIN_U16("data/tilesets/secondary/hns_route_32/metatiles.bin");
+const u32 gMetatileAttributes_HnsRoute32[] = INCBIN_U32("data/tilesets/secondary/hns_route_32/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsRoute38Farmland[] = INCBIN_U16("data/tilesets/secondary/hns_route38_farmland/metatiles.bin");
+const u32 gMetatileAttributes_HnsRoute38Farmland[] = INCBIN_U32("data/tilesets/secondary/hns_route38_farmland/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsVioletCity[] = INCBIN_U16("data/tilesets/secondary/hns_violet_city/metatiles.bin");
+const u32 gMetatileAttributes_HnsVioletCity[] = INCBIN_U32("data/tilesets/secondary/hns_violet_city/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsViridianCity[] = INCBIN_U16("data/tilesets/secondary/hns_viridian_city/metatiles.bin");
+const u32 gMetatileAttributes_HnsViridianCity[] = INCBIN_U32("data/tilesets/secondary/hns_viridian_city/metatile_attributes.bin");
+
