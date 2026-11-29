@@ -683,9 +683,47 @@ static u8 TrainerBattleLoadArg8(const u8 *ptr)
     return T1_READ_8(ptr);
 }
 
+// Defeated-flag id for any trainer id. Ids 0-767 keep their original flags (0x500-0x7FF);
+// ids 768+ use the v3.0 extension block in SaveBlock2. Out-of-range ids return 0, which
+// FlagGet/FlagSet treat as "no flag".
+static u16 GetTrainerFlagId(u16 trainerId)
+{
+    if (trainerId >= MAX_TRAINERS_COUNT)
+        return 0;
+    return TRAINER_FLAG_ID(trainerId);
+}
+
+// Tiered leader teams (v3.0). A leader slot in a script names its BASE trainer id; when
+// VAR_TEAM_TIER holds a tier with an entry for that base in sTierTrainers, the battle uses
+// the tier's own trainer id instead (own party, own defeated flag). No entry for the
+// current tier means the base trainer is used unchanged.
+struct TierTrainer
+{
+    u16 baseTrainerId;
+    u16 tier;
+    u16 tierTrainerId;
+};
+
+#include "data/trainer_tiers.h"
+
+u16 ResolveTierTrainerId(u16 baseTrainerId)
+{
+    u16 tier = VarGet(VAR_TEAM_TIER);
+    u32 i;
+
+    if (tier < 2)
+        return baseTrainerId;
+    for (i = 0; i < ARRAY_COUNT(sTierTrainers); i++)
+    {
+        if (sTierTrainers[i].baseTrainerId == baseTrainerId && sTierTrainers[i].tier == tier)
+            return sTierTrainers[i].tierTrainerId;
+    }
+    return baseTrainerId;
+}
+
 static u16 GetTrainerAFlag(void)
 {
-    return TRAINER_FLAGS_START + gTrainerBattleOpponent_A;
+    return GetTrainerFlagId(gTrainerBattleOpponent_A);
 }
 
 static bool32 IsPlayerDefeated(u32 battleOutcome)
@@ -784,7 +822,7 @@ static void SetMapVarsToTrainer(void)
     }
 }
 
-const u8 *BattleSetup_ConfigureTrainerBattle(const u8 *data)
+static const u8 *ConfigureTrainerBattleInternal(const u8 *data)
 {
     InitTrainerBattleVariables();
     sTrainerBattleMode = TrainerBattleLoadArg8(data);
@@ -829,6 +867,14 @@ const u8 *BattleSetup_ConfigureTrainerBattle(const u8 *data)
     }
 }
 
+const u8 *BattleSetup_ConfigureTrainerBattle(const u8 *data)
+{
+    const u8 *script = ConfigureTrainerBattleInternal(data);
+
+    gTrainerBattleOpponent_A = ResolveTierTrainerId(gTrainerBattleOpponent_A);
+    return script;
+}
+
 void ConfigureAndSetUpOneTrainerBattle(u8 trainerEventObjId, const u8 *trainerScript)
 {
     gSelectedObjectEvent = trainerEventObjId;
@@ -840,9 +886,9 @@ void ConfigureAndSetUpOneTrainerBattle(u8 trainerEventObjId, const u8 *trainerSc
 
 bool32 GetTrainerFlagFromScriptPointer(const u8 *data)
 {
-    u32 flag = TrainerBattleLoadArg16(data + 2);
+    u32 flag = ResolveTierTrainerId(TrainerBattleLoadArg16(data + 2));
 
-    return FlagGet(TRAINER_FLAGS_START + flag);
+    return FlagGet(GetTrainerFlagId(flag));
 }
 
 void SetUpTrainerMovement(void)
@@ -880,17 +926,17 @@ static void SetBattledTrainerFlag2(void)
 
 bool8 HasTrainerBeenFought(u16 trainerId)
 {
-    return FlagGet(TRAINER_FLAGS_START + trainerId);
+    return FlagGet(GetTrainerFlagId(trainerId));
 }
 
 void SetTrainerFlag(u16 trainerId)
 {
-    FlagSet(TRAINER_FLAGS_START + trainerId);
+    FlagSet(GetTrainerFlagId(trainerId));
 }
 
 void ClearTrainerFlag(u16 trainerId)
 {
-    FlagClear(TRAINER_FLAGS_START + trainerId);
+    FlagClear(GetTrainerFlagId(trainerId));
 }
 
 void StartTrainerBattle(void)

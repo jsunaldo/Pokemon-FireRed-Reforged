@@ -13799,3 +13799,14 @@ static const struct TrainerMonNoItemDefaultMoves sParty_LeaderBlaineT5[] = {
     },
 };
 
+
+// Tiered-team proof case (not a real team): a single level-99 Steelix.
+static const struct TrainerMonItemCustomMoves sParty_LeaderBrockTier2[] = {
+    {
+        .iv = 255,
+        .lvl = 99,
+        .species = SPECIES_STEELIX,
+        .heldItem = ITEM_NONE,
+        .moves = {MOVE_EARTHQUAKE, MOVE_IRON_TAIL, MOVE_ROCK_SLIDE, MOVE_SANDSTORM},
+    },
+};

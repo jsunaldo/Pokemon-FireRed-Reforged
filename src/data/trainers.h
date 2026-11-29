@@ -7663,4 +7663,19 @@ const struct Trainer gTrainers[] = {
         .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE | AI_SCRIPT_TRY_TO_FAINT | AI_SCRIPT_CHECK_VIABILITY,
         .party = ITEM_CUSTOM_MOVES(sParty_LeaderBlaineRematch2),
     },
+    [TRAINER_LEADER_BROCK_TIER2] = { // proof case for tiered teams: used instead of BROCK when VAR_TEAM_TIER == 2
+        .trainerClass = TRAINER_CLASS_LEADER,
+        .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_MALE,
+        .trainerPic = TRAINER_PIC_LEADER_BROCK,
+        .trainerName = _("BROCK"),
+        .items = {},
+        .doubleBattle = FALSE,
+        .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE | AI_SCRIPT_TRY_TO_FAINT | AI_SCRIPT_CHECK_VIABILITY,
+        .party = ITEM_CUSTOM_MOVES(sParty_LeaderBrockTier2),
+    },
+    [MAX_TRAINERS_COUNT - 1] = { // pad the table so any valid trainer id indexes real (empty) data
+        .trainerName = _(""),
+    },
 };
+
+STATIC_ASSERT(MAX_TRAINERS_COUNT <= TRAINER_FLAGS_LEGACY_COUNT + TRAINER_FLAGS_EXT_COUNT, TrainerFlagRoom);

@@ -1357,7 +1357,8 @@
 #define FLAG_BEAT_JOHTO_JASMINE    (TRAINER_FLAGS_START + TRAINER_JOHTO_JASMINE)
 #define FLAG_BEAT_JOHTO_PRYCE    (TRAINER_FLAGS_START + TRAINER_JOHTO_PRYCE)
 #define FLAG_BEAT_JOHTO_CLAIR    (TRAINER_FLAGS_START + TRAINER_JOHTO_CLAIR)
-#define TRAINER_FLAGS_END        (TRAINER_FLAGS_START + MAX_TRAINERS_COUNT - 1) // 0x7FF
+#define TRAINER_FLAGS_LEGACY_COUNT 768 // ids 0-767 keep their original flags at 0x500-0x7FF; higher ids use the extension block
+#define TRAINER_FLAGS_END        (TRAINER_FLAGS_START + TRAINER_FLAGS_LEGACY_COUNT - 1) // 0x7FF
 
 // SYSTEM FLAGS
 
@@ -1563,7 +1564,24 @@
 #define FLAG_0x8FE                                                  (SYS_FLAGS + 0xFE)
 #define FLAG_0x8FF                                                  (SYS_FLAGS + 0xFF)
 
-#define FLAGS_COUNT (FLAG_0x8FF + 1)
+#define FLAGS_COUNT (FLAG_0x8FF + 1) // flags stored in SaveBlock1 (unchanged since v2.x)
+
+// v3.0 EXTENDED FLAGS (stored in SaveBlock2.ext, not SaveBlock1). Existing flag numbers never move.
+//   0x900-0x10FF  2048 general-purpose flags for Johto / Hoenn scripts
+//   0x1100-0x14FF 1024 trainer-defeated flags for trainer ids 768-1791
+#define FLAGS_EXT_START             0x900
+#define FLAGS_EXT_GENERAL_COUNT     2048
+#define FLAG_EXT_GENERAL(n)         (FLAGS_EXT_START + (n))               // n = 0..2047
+#define FLAGS_EXT_GENERAL_END       (FLAGS_EXT_START + FLAGS_EXT_GENERAL_COUNT - 1) // 0x10FF
+#define TRAINER_FLAGS_EXT_START     (FLAGS_EXT_GENERAL_END + 1)           // 0x1100
+#define TRAINER_FLAGS_EXT_COUNT     1024
+#define FLAGS_EXT_END               (TRAINER_FLAGS_EXT_START + TRAINER_FLAGS_EXT_COUNT - 1) // 0x14FF
+#define NUM_EXT_FLAG_BYTES          ((FLAGS_EXT_END - FLAGS_EXT_START + 1) / 8)
+
+// Defeated-flag id for any trainer id (C only). Ids 0-767 keep the original range.
+#define TRAINER_FLAG_ID(trainerId)  ((trainerId) < TRAINER_FLAGS_LEGACY_COUNT ? \
+                                     TRAINER_FLAGS_START + (trainerId) : \
+                                     TRAINER_FLAGS_EXT_START + (trainerId) - TRAINER_FLAGS_LEGACY_COUNT)
 
 // Special Flags (Stored in EWRAM (sSpecialFlags, not in the SaveBlock)
 #define SPECIAL_FLAGS_START           0x4000

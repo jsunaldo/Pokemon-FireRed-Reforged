@@ -324,6 +324,15 @@ struct BattleTowerData // Leftover from R/S
     /*0x04D1, 0x0581*/ u8 filler_4D1[0x317];
 }; /* size = 0x7E8 */
 
+// v3.0 extended event data. Lives in the formerly-unused filler of SaveBlock2, so no
+// save sector grows. flags: 0x900-0x14FF (see constants/flags.h); vars: 0x4100-0x41FF.
+struct SaveExtension
+{
+    u8 flags[NUM_EXT_FLAG_BYTES];      // 384 bytes
+    u16 vars[VARS_EXT_COUNT];          // 512 bytes
+    u8 reserved[0x400 - NUM_EXT_FLAG_BYTES - VARS_EXT_COUNT * sizeof(u16)]; // 128 bytes free
+};
+
 struct SaveBlock2
 {
     /*0x000*/ u8 playerName[PLAYER_NAME_LENGTH + 1];
@@ -354,7 +363,7 @@ struct SaveBlock2
     /*0xAF0*/ struct BerryCrush berryCrush;
     /*0xB00*/ struct PokemonJumpRecords pokeJump;
     /*0xB10*/ struct BerryPickingResults berryPick;
-    /*0xB20*/ u8 filler_B20[0x400];
+    /*0xB20*/ struct SaveExtension ext; // v3.0: was filler_B20[0x400] (unused)
     /*0xF20*/ u32 encryptionKey;
 }; // size: 0xF24
 

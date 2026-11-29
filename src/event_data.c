@@ -13,6 +13,8 @@ static bool8 IsFlagOrVarStoredInQuestLog(u16 idx, u8 a1);
 #define TEMP_FLAGS_SIZE    (NUM_TEMP_FLAGS / 8)
 #define TEMP_VARS_SIZE     (NUM_TEMP_VARS * 2)      // 1/2 var per byte
 
+STATIC_ASSERT(sizeof(struct SaveExtension) == 0x400, SaveExtensionMustFillOldFiller);
+
 EWRAM_DATA u16 gSpecialVar_0x8000 = 0;
 EWRAM_DATA u16 gSpecialVar_0x8001 = 0;
 EWRAM_DATA u16 gSpecialVar_0x8002 = 0;
@@ -43,6 +45,7 @@ void InitEventData(void)
 {
     memset(gSaveBlock1Ptr->flags, 0, sizeof(gSaveBlock1Ptr->flags));
     memset(gSaveBlock1Ptr->vars, 0, sizeof(gSaveBlock1Ptr->vars));
+    memset(&gSaveBlock2Ptr->ext, 0, sizeof(gSaveBlock2Ptr->ext));
     memset(sSpecialFlags, 0, sizeof(sSpecialFlags));
 }
 
@@ -188,6 +191,10 @@ u16 *GetVarPointer(u16 idx)
     u16 *ptr;
     if (idx < VARS_START)
         return NULL;
+    if (idx >= VARS_EXT_START && idx <= VARS_EXT_END)
+        return &gSaveBlock2Ptr->ext.vars[idx - VARS_EXT_START]; // v3.0 extended vars: never stored in the Quest Log
+    if (idx > VARS_EXT_END && idx < SPECIAL_VARS_START)
+        return NULL; // unallocated: reads back as the literal, writes ignored
     if (idx < SPECIAL_VARS_START)
     {
         switch (gQuestLogPlaybackState)
@@ -259,6 +266,13 @@ u8 *GetFlagAddr(u16 idx)
     u8 *ptr;
     if (idx == 0)
         return NULL;
+    if (idx >= FLAGS_EXT_START && idx < SPECIAL_FLAGS_START)
+    {
+        // v3.0 extended flags (general + trainer-defeated); never stored in the Quest Log
+        if (idx > FLAGS_EXT_END)
+            return NULL;
+        return &gSaveBlock2Ptr->ext.flags[(idx - FLAGS_EXT_START) / 8];
+    }
     if (idx < SPECIAL_FLAGS_START)
     {
         switch (gQuestLogPlaybackState)

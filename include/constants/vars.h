@@ -310,6 +310,16 @@
 #define VARS_END                   0x40FF
 #define VARS_COUNT                 (VARS_END - VARS_START + 1)
 
+// v3.0 EXTENDED VARS (stored in SaveBlock2.ext). Existing var numbers never move.
+#define VARS_EXT_START             0x4100
+#define VARS_EXT_COUNT             256
+#define VARS_EXT_END               (VARS_EXT_START + VARS_EXT_COUNT - 1) // 0x41FF
+#define VAR_EXT(n)                 (VARS_EXT_START + (n))                // n = 0..255
+
+// Tiered leader teams: which party set leaders use. 0 or 1 = base (Kanto) teams,
+// 2 = Gen 1-2 teams, 3 = Gen 1-3 teams. See src/data/trainer_tiers.h.
+#define VAR_TEAM_TIER              VAR_EXT(0)
+
 #define SPECIAL_VARS_START         0x8000
 
 #define VAR_0x8000                 0x8000

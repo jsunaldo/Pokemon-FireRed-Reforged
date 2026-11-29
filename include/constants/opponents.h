@@ -775,9 +775,8 @@
 #define TRAINER_CHAMPION_REMATCH_CHARMANDER      741
 #define TRAINER_CUE_BALL_PAXTON                  742
 
-// NOTE: Because each Trainer uses a flag to determine when they are defeated, there is 
-//       only space for 25 additional trainers before trainer flag space overflows.
-//       MAX_TRAINERS_COUNT can be increased but will take up additional saveblock space
+// NOTE (v3.0): ids >= 768 store their defeated flag in SaveBlock2.ext (see constants/flags.h,
+//       TRAINER_FLAG_ID). Do not reference TRAINER_FLAGS_START + id for ids >= 768.
 
 #define TRAINER_LEADER_BROCK_REMATCH                   743
 #define TRAINER_LEADER_MISTY_REMATCH                   744
@@ -853,7 +852,13 @@
 // unused RSE leftover slot FR/LG never references.
 #define TRAINER_NAVEL_MAXIE_ARCHIE       TRAINER_RS_PKMN_BREEDER_F
 
-#define NUM_TRAINERS                             767
-#define MAX_TRAINERS_COUNT                       768
+// v3.0 TRAINER TABLE EXPANSION. Ids 0-767 are unchanged and keep their defeated flags
+// (0x500-0x7FF). Ids 768+ get defeated flags in the SaveBlock2 extension block
+// (TRAINER_FLAGS_EXT_START, room for ids up to 1791). Add new trainers from 768 up.
+// Tier trainers (alternate parties for one leader slot) are listed in src/data/trainer_tiers.h.
+#define TRAINER_LEADER_BROCK_TIER2               768 // proof case: dummy Gen 1-2 tier party
+
+#define NUM_TRAINERS                             769
+#define MAX_TRAINERS_COUNT                       1600 // gTrainers is padded to this; flag room exists to 1792
 
 #endif  // GUARD_CONSTANTS_OPPONENTS_H
