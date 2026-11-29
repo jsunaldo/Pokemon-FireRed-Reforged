@@ -26,7 +26,6 @@ CianwoodShop_Items::
 	.2byte ITEM_THUNDER_STONE
 	.2byte ITEM_SUN_STONE
 	.2byte ITEM_MOON_STONE
-	.2byte ITEM_LEFTOVERS
 	.2byte ITEM_NONE
 	release
 	end

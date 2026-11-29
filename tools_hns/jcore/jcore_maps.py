@@ -224,7 +224,7 @@ def do_marts():
         marts_inc = marts_inc.split("\n\n", 1)[1]
         write(mp(name, "scripts.inc"), base.rstrip("\n") + "\n\n" + marts_inc)
     # Cianwood Pharmacy
-    items = fr_items(CL_MARTS["MartCianwood"], "CianwoodShop") + ["ITEM_LEFTOVERS"]
+    items = fr_items(CL_MARTS["MartCianwood"], "CianwoodShop")  # LEFTOVERS moved to the Olivine Cafe clerk (hand-added; see V3 checklist)
     name = "CianwoodShop"
     append_mart(name, items)
     raw = DROPPED[name]["objects"][0]

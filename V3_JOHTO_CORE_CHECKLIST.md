@@ -7,7 +7,7 @@ Scope: Pokemon Centers, Marts + Goldenrod Dept Store (+elevator), Cianwood Pharm
 2. Headless mGBA checks (harness: scratchpad jcore/ = victor's GDB protocol + a gJT test hook; see tools_hns/jcore/HARNESS.md):
    - [ ] 2a. Heal at 3 different Centers (Violet, Goldenrod, Cianwood): party wounded to 1 HP, talk to nurse, HP full.
    - [ ] 2b. PC at a Center opens (script starts).
-   - [ ] 2c. Buy one item at 3 Marts: Violet, Cherrygrove, Cianwood Pharmacy (LEFTOVERS, price 5000).
+   - [ ] 2c. Buy one item at 3 Marts: Violet, Cherrygrove, Olivine Cafe clerk (LEFTOVERS only, price 5000).
    - [ ] 2d. Dept Store elevator: step in at 1F, floor menu opens, ride 1F -> 3F -> B1F, arrive on the right floor.
    - [ ] 2e. Falkner first (0 Johto badges): enemy ace level read from gEnemyParty = 66; Zephyr flag set.
    - [ ] 2f. A different leader second (Whitney, 1 badge): ace = 67; Plain flag set; count = 2.
