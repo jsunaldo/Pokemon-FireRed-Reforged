@@ -1,0 +1,557 @@
+{
+ "table": {
+  "OBJ_EVENT_GFX_FAT_MAN": "OBJ_EVENT_GFX_FAT_MAN",
+  "OBJ_EVENT_GFX_LASS": "OBJ_EVENT_GFX_LASS",
+  "OBJ_EVENT_GFX_YOUNGSTER": "OBJ_EVENT_GFX_YOUNGSTER",
+  "OBJ_EVENT_GFX_WOMAN_1": "OBJ_EVENT_GFX_WOMAN_1",
+  "OBJ_EVENT_GFX_WOMAN_2": "OBJ_EVENT_GFX_WOMAN_2",
+  "OBJ_EVENT_GFX_WOMAN_3": "OBJ_EVENT_GFX_WOMAN_3",
+  "OBJ_EVENT_GFX_BOY": "OBJ_EVENT_GFX_BOY",
+  "OBJ_EVENT_GFX_HIKER": "OBJ_EVENT_GFX_HIKER",
+  "OBJ_EVENT_GFX_COOLTRAINER_F": "OBJ_EVENT_GFX_COOLTRAINER_F",
+  "OBJ_EVENT_GFX_COOLTRAINER_M": "OBJ_EVENT_GFX_COOLTRAINER_M",
+  "OBJ_EVENT_GFX_FISHER": "OBJ_EVENT_GFX_FISHER",
+  "OBJ_EVENT_GFX_OLD_MAN_1": "OBJ_EVENT_GFX_OLD_MAN_1",
+  "OBJ_EVENT_GFX_OLD_MAN_2": "OBJ_EVENT_GFX_OLD_MAN_2",
+  "OBJ_EVENT_GFX_SUPER_NERD": "OBJ_EVENT_GFX_SCIENTIST",
+  "OBJ_EVENT_GFX_BATTLE_GIRL": "OBJ_EVENT_GFX_CRUSH_GIRL",
+  "OBJ_EVENT_GFX_PSYCHIC_M": "OBJ_EVENT_GFX_MAN",
+  "OBJ_EVENT_GFX_ROCKER": "OBJ_EVENT_GFX_ROCKER",
+  "OBJ_EVENT_GFX_PICNICKER": "OBJ_EVENT_GFX_PICNICKER",
+  "OBJ_EVENT_GFX_CAMPER": "OBJ_EVENT_GFX_CAMPER",
+  "OBJ_EVENT_GFX_SWIMMER_F_WATER": "OBJ_EVENT_GFX_SWIMMER_F_WATER",
+  "OBJ_EVENT_GFX_SWIMMER_M_WATER": "OBJ_EVENT_GFX_SWIMMER_M_WATER",
+  "OBJ_EVENT_GFX_TWIN": "OBJ_EVENT_GFX_LITTLE_GIRL",
+  "OBJ_EVENT_GFX_SAGE": "OBJ_EVENT_GFX_OLD_MAN_2",
+  "OBJ_EVENT_GFX_SAILOR": "OBJ_EVENT_GFX_SAILOR",
+  "OBJ_EVENT_GFX_BALDING_MAN": "OBJ_EVENT_GFX_BALDING_MAN",
+  "OBJ_EVENT_GFX_BLACK_BELT": "OBJ_EVENT_GFX_BLACK_BELT",
+  "OBJ_EVENT_GFX_LITTLE_BOY": "OBJ_EVENT_GFX_LITTLE_BOY",
+  "OBJ_EVENT_GFX_BUG_CATCHER": "OBJ_EVENT_GFX_BUG_CATCHER",
+  "OBJ_EVENT_GFX_BEAUTY": "OBJ_EVENT_GFX_BEAUTY",
+  "OBJ_EVENT_GFX_POLICEMAN": "OBJ_EVENT_GFX_POLICEMAN",
+  "OBJ_EVENT_GFX_KIMONO_GIRL": "OBJ_EVENT_GFX_LASS",
+  "OBJ_EVENT_GFX_KURT": "OBJ_EVENT_GFX_OLD_MAN_1",
+  "OBJ_EVENT_GFX_ROCKET_F": "OBJ_EVENT_GFX_ROCKET_F",
+  "OBJ_EVENT_GFX_ROCKET_M": "OBJ_EVENT_GFX_ROCKET_M",
+  "OBJ_EVENT_GFX_ATTENDANT": "OBJ_EVENT_GFX_CLERK",
+  "OBJ_EVENT_GFX_ENGINEER": "OBJ_EVENT_GFX_WORKER_M",
+  "OBJ_EVENT_GFX_GENTLEMAN": "OBJ_EVENT_GFX_GENTLEMAN",
+  "OBJ_EVENT_GFX_JUGGLER": "OBJ_EVENT_GFX_ROCKER",
+  "OBJ_EVENT_GFX_FIREBREATHER": "OBJ_EVENT_GFX_HIKER",
+  "OBJ_EVENT_GFX_WORKER_M": "OBJ_EVENT_GFX_WORKER_M",
+  "OBJ_EVENT_GFX_WORKER_F": "OBJ_EVENT_GFX_WORKER_F",
+  "OBJ_EVENT_GFX_LANCE": "OBJ_EVENT_GFX_LANCE",
+  "OBJ_EVENT_GFX_PRYCE": "OBJ_EVENT_GFX_JOHTO_PRYCE",
+  "OBJ_EVENT_GFX_EUSINE": "OBJ_EVENT_GFX_MAN",
+  "OBJ_EVENT_GFX_SLOWPOKE_NO_TAIL": "OBJ_EVENT_GFX_SLOWPOKE",
+  "OBJ_EVENT_GFX_SILVER": "OBJ_EVENT_GFX_BLUE",
+  "OBJ_EVENT_GFX_ITEM_BALL": "OBJ_EVENT_GFX_ITEM_BALL",
+  "OBJ_EVENT_GFX_POKE_BALL": "OBJ_EVENT_GFX_ITEM_BALL",
+  "OBJ_EVENT_GFX_BREAKABLE_ROCK": "OBJ_EVENT_GFX_ROCK_SMASH_ROCK",
+  "OBJ_EVENT_GFX_CUTTABLE_TREE": "OBJ_EVENT_GFX_CUT_TREE",
+  "OBJ_EVENT_GFX_ARCHER": null,
+  "OBJ_EVENT_GFX_LIGHT_SPRITE": null,
+  "OBJ_EVENT_GFX_BERRY_TREE": null,
+  "OBJ_EVENT_GFX_WHIRLPOOL": null,
+  "OBJ_EVENT_GFX_LEGENDARY_SHADOW": null,
+  "OBJ_EVENT_GFX_SHINY_GYARADOS": null
+ },
+ "used_mapped": {
+  "OBJ_EVENT_GFX_YOUNGSTER": "OBJ_EVENT_GFX_YOUNGSTER",
+  "OBJ_EVENT_GFX_COOLTRAINER_F": "OBJ_EVENT_GFX_COOLTRAINER_F",
+  "OBJ_EVENT_GFX_BATTLE_GIRL": "OBJ_EVENT_GFX_CRUSH_GIRL",
+  "OBJ_EVENT_GFX_BLACK_BELT": "OBJ_EVENT_GFX_BLACK_BELT",
+  "OBJ_EVENT_GFX_FAT_MAN": "OBJ_EVENT_GFX_FAT_MAN",
+  "OBJ_EVENT_GFX_LASS": "OBJ_EVENT_GFX_LASS",
+  "OBJ_EVENT_GFX_SUPER_NERD": "OBJ_EVENT_GFX_SCIENTIST"
+ },
+ "unmapped_in_scope_maps": {
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_WOOPER": [
+   "NewBarkTown",
+   "Route32"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_PINECO": [
+   "NewBarkTown"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_CORSOLA": [
+   "CherrygroveCity",
+   "OlivineCity"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_STARYU": [
+   "CherrygroveCity",
+   "Route47"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_KRABBY": [
+   "CherrygroveCity",
+   "CianwoodCity",
+   "OlivineCity",
+   "Route40"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_BELLSPROUT": [
+   "Route31",
+   "Route36",
+   "VioletCity"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_POLIWAG": [
+   "EcruteakCity",
+   "Route30",
+   "Route31",
+   "VioletCity"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_HOOTHOOT": [
+   "GoldenrodCity",
+   "Route29",
+   "Route30",
+   "Route31",
+   "VioletCity"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_PIDGEOTTO": [
+   "CianwoodCity",
+   "EcruteakCity",
+   "OlivineCity",
+   "Route37",
+   "Route41",
+   "Route44",
+   "VioletCity"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_GASTLY": [
+   "EcruteakCity",
+   "Route31",
+   "Route32",
+   "Route36",
+   "VioletCity"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_HAUNTER": [
+   "AzaleaTown",
+   "EcruteakCity",
+   "VioletCity"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_PICHU": [
+   "Route31",
+   "VioletCity"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_SPEAROW": [
+   "GoldenrodCity",
+   "Route46",
+   "VioletCity"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_RATTATA": [
+   "EcruteakCity",
+   "Route29",
+   "Route30",
+   "Route33",
+   "Route46",
+   "VioletCity"
+  ],
+  "OBJ_EVENT_GFX_BERRY_TREE": [
+   "AzaleaTown",
+   "Route26",
+   "Route29",
+   "Route30",
+   "Route31",
+   "Route33",
+   "Route35",
+   "Route36",
+   "Route37",
+   "Route38",
+   "Route39",
+   "Route42",
+   "Route43",
+   "Route44",
+   "Route45",
+   "Route46",
+   "Route47",
+   "VioletCity"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_MISDREAVUS": [
+   "EcruteakCity",
+   "OlivineCity",
+   "VioletCity"
+  ],
+  "OBJ_EVENT_GFX_LIGHT_SPRITE": [
+   "BlackthornCity",
+   "EcruteakCity",
+   "GoldenrodCity",
+   "OlivineCity",
+   "Route32",
+   "Route34",
+   "Route37",
+   "Route45",
+   "VioletCity"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_EKANS": [
+   "AzaleaTown",
+   "Route32",
+   "Route33"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_SCYTHER": [
+   "AzaleaTown"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_HERACROSS": [
+   "AzaleaTown",
+   "Route42"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_SNUBBULL": [
+   "GoldenrodCity",
+   "Route34",
+   "Route35"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_PIDGEY": [
+   "GoldenrodCity",
+   "OlivineCity",
+   "Route29",
+   "Route30",
+   "Route31",
+   "Route32"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_CLEFAIRY": [
+   "GoldenrodCity"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_GRIMER": [
+   "GoldenrodCity",
+   "Route34"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_MR_MIME": [
+   "GoldenrodCity"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_HYPNO": [
+   "GoldenrodCity"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_VULPIX": [
+   "EcruteakCity",
+   "Route37",
+   "Route48"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_NOCTOWL": [
+   "EcruteakCity",
+   "Route37",
+   "Route38",
+   "Route39"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_GENGAR": [
+   "EcruteakCity"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_POLIWHIRL": [
+   "EcruteakCity",
+   "Route28",
+   "Route44"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_EEVEE": [
+   "EcruteakCity"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_MISMAGIUS": [
+   "EcruteakCity"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_TENTACOOL": [
+   "OlivineCity",
+   "Route34",
+   "Route40",
+   "Route41"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_MACHOKE": [
+   "OlivineCity"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_FURRET": [
+   "LakeOfRage",
+   "OlivineCity",
+   "Route43"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_SKARMORY": [
+   "LakeOfRage",
+   "OlivineCity",
+   "Route43",
+   "Route45"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_SENTRET": [
+   "OlivineCity",
+   "Route29"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_MACHOP": [
+   "OlivineCity",
+   "Route33"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_SUICUNE": [
+   "CianwoodCity",
+   "Route42"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_SHUCKLE": [
+   "CianwoodCity"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_GEODUDE": [
+   "CianwoodCity",
+   "Route46"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_AIPOM": [
+   "Mahoganytown"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_DELIBIRD": [
+   "Mahoganytown"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_DRAGONAIR": [
+   "BlackthornCity"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_GRAVELER": [
+   "BlackthornCity",
+   "Route45"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_GLIGAR": [
+   "BlackthornCity",
+   "Route42",
+   "Route45"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_URSARING": [
+   "BlackthornCity",
+   "Route45"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_DONPHAN": [
+   "BlackthornCity",
+   "Route45"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_HORSEA": [
+   "BlackthornCity",
+   "Route41"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_REMORAID": [
+   "BlackthornCity",
+   "Route42",
+   "Route45"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_BULBASAUR": [
+   "Route26",
+   "Route26North"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_SQUIRTLE": [
+   "Route26",
+   "Route26North"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_CHARMANDER": [
+   "Route26",
+   "Route26North"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_ARBOK": [
+   "Route26",
+   "Route27",
+   "Route28",
+   "Route42"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_DODRIO": [
+   "Route26",
+   "Route27",
+   "Route28"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_PONYTA": [
+   "Route26",
+   "Route27",
+   "Route28",
+   "Route39"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_RAPIDASH": [
+   "Route26",
+   "Route27",
+   "Route28"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_MURKROW": [
+   "Route26",
+   "Route26North",
+   "Route27"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_CHIKORITA": [
+   "Route27"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_CYNDAQUIL": [
+   "Route27"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_TOTODILE": [
+   "Route27"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_GOLBAT": [
+   "Route28"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_TANGELA": [
+   "Route28",
+   "Route44"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_DODUO": [
+   "Route28",
+   "Route38"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_HOPPIP": [
+   "Route29"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_CATERPIE": [
+   "Route30"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_WEEDLE": [
+   "Route30"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_SPINARAK": [
+   "Route30",
+   "Route31"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_LEDYBA": [
+   "Route30"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_ZUBAT": [
+   "Route30",
+   "Route31",
+   "Route32"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_MAREEP": [
+   "Route31",
+   "Route32"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_QUAGSIRE": [
+   "Route32"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_LAPRAS": [
+   "Route33"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_DITTO": [
+   "Route34",
+   "Route47"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_JIGGLYPUFF": [
+   "Route34"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_MANKEY": [
+   "Route34"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_DROWZEE": [
+   "Route34"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_ABRA": [
+   "Route34",
+   "Route35"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_TENTACRUEL": [
+   "Route34",
+   "Route41"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_GROWLITHE": [
+   "Route35",
+   "Route36",
+   "Route48"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_YANMA": [
+   "Route35"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_PSYDUCK": [
+   "Route35"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_SUDOWOODO": [
+   "Route36"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_HOUNDOUR": [
+   "Route36"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_LEDIAN": [
+   "Route37"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_STANTLER": [
+   "Route37"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_ARIADOS": [
+   "Route37"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_MEOWTH": [
+   "Route38"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_TAUROS": [
+   "Route38",
+   "Route48"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_RATICATE": [
+   "Route38",
+   "Route42",
+   "Route47"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_MAGNEMITE": [
+   "Route38",
+   "Route39"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_MILTANK": [
+   "Route39",
+   "Route47"
+  ],
+  "OBJ_EVENT_GFX_LEGENDARY_SHADOW": [
+   "Route39"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_TEDDIURSA": [
+   "Route40"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_SHELLDER": [
+   "Route40",
+   "Route41"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_CHINCHOU": [
+   "Route41",
+   "Route47"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_LANTURN": [
+   "Route41",
+   "Route47"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_MANTINE": [
+   "Route41"
+  ],
+  "OBJ_EVENT_GFX_WHIRLPOOL": [
+   "Route41"
+  ],
+  "OBJ_EVENT_GFX_ARCHER": [
+   "Route41"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_FEAROW": [
+   "Route42",
+   "Route47"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_VENOMOTH": [
+   "Route43"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_VENONAT": [
+   "Route43"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_GIRAFARIG": [
+   "Route43",
+   "Route48"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_FARFETCHD": [
+   "Route43",
+   "Route47"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_FLAAFFY": [
+   "Route43"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_ELECTABUZZ": [
+   "Route44"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_LICKITUNG": [
+   "Route44"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_WEEPINBELL": [
+   "Route44"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_PHANPY": [
+   "Route46"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_SEEL": [
+   "Route47"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_CHANSEY": [
+   "Route47"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_GLOOM": [
+   "Route47",
+   "Route48"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_SKIPLOOM": [
+   "Route48"
+  ],
+  "OBJ_EVENT_GFX_SHINY_GYARADOS": [
+   "LakeOfRage"
+  ],
+  "OBJ_EVENT_GFX_MON_BASE+SPECIES_DRAGONITE": [
+   "LakeOfRage"
+  ]
+ }
+}

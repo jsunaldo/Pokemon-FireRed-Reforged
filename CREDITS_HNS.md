@@ -6,18 +6,20 @@ HnS ships no LICENSE file in the cloned tree; Jason approved the use (see REGION
 
 ## What the ported maps use
 
-Ported in the Johto spike: **New Bark Town** and **Route 29**.
+Ported so far: the 36 Johto outdoor maps - New Bark Town, Cherrygrove City, Violet City, Azalea Town, Goldenrod City,
+Ecruteak City, Olivine City, Cianwood City, Mahogany Town, Blackthorn City, Route 26 to 48, Route 26 North, Lake of Rage
+(and its low-tide variant).
 
 | Ported asset | Where it came from | Credit group in the HnS list below |
 |---|---|---|
-| Tileset `hns_johto_general` (HnS `johto_general`) | HnS | Art - Tilesets |
-| Tileset `hns_new_bark_town` (HnS `new_bark_town`) | HnS | Art - Tilesets |
-| Map layouts, borders, collision/elevation, event positions, signs, NPC dialogue, wild encounter table | HnS `data/layouts`, `data/maps`, `src/data/wild_encounters.json` | Maps / Mapping References; Gameplay (HnS README: encounters based on Crystal Legacy) |
-| Behaviour conversion, converters | original work in this repo (`tools_legacy/v3/hns_*.py`) | n/a |
+| 4 primary tilesets: `johto_general`, `johto_north_east`, `johto_north_west`, `johto_south` | HnS `data/tilesets/primary` | Art - Tilesets |
+| 13 secondary tilesets: `new_bark_town`, `cherrygrove_city`, `violet_city`, `azalea_town`, `goldenrod`, `ecruteak_city`, `olivine_city`, `cianwood_city`, `mahogany_town`, `blackthorn`, `route_32`, `route38_farmland`, `viridian_city` | HnS `data/tilesets/secondary` | Art - Tilesets |
+| Map layouts, borders, collision/elevation, map connections, event positions, signs, NPC dialogue (plain text NPCs only), wild encounter tables (day tables) | HnS `data/layouts`, `data/maps`, `src/data/wild_encounters.json` | Maps / Mapping References; Gameplay (HnS README: encounters based on Crystal Legacy) |
+| Behaviour conversion, converters | original work in this repo (`tools_hns/*.py`) | n/a |
 
 HnS's README does not say which artist drew which tileset, so the four tileset artists below are listed as the group
 that HnS credits for its tileset art; no per-tileset attribution is claimed here.
-Not used by these two maps: HnS sprites (overworld Pokemon, trainers, Silver), HnS music, HnS engine code
+Not used: HnS sprites (every NPC uses an existing FireRed sprite), HnS music, HnS engine code
 (no HnS C code is copied; pokeemerald-expansion / Modern Emerald are only the origin of HnS itself).
 
 ## HnS credits, copied verbatim from its README

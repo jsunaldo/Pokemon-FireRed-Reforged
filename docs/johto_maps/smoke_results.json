@@ -1,0 +1,758 @@
+{
+ "NewBarkTown": {
+  "ok": true,
+  "pos": [
+   15,
+   16
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 1,
+   "idle": true,
+   "script": false,
+   "group": 44,
+   "num": 0,
+   "locked": false,
+   "battle": false,
+   "tick": 974,
+   "vb": 974,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens/smoke_NewBarkTown.png"
+ },
+ "CherrygroveCity": {
+  "ok": true,
+  "pos": [
+   32,
+   18
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 2,
+   "idle": true,
+   "script": false,
+   "group": 44,
+   "num": 2,
+   "locked": false,
+   "battle": false,
+   "tick": 1215,
+   "vb": 1215,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens/smoke_CherrygroveCity.png"
+ },
+ "VioletCity": {
+  "ok": true,
+  "pos": [
+   29,
+   34
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 3,
+   "idle": true,
+   "script": false,
+   "group": 44,
+   "num": 3,
+   "locked": false,
+   "battle": false,
+   "tick": 1459,
+   "vb": 1459,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens/smoke_VioletCity.png"
+ },
+ "AzaleaTown": {
+  "ok": true,
+  "pos": [
+   31,
+   18
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 4,
+   "idle": true,
+   "script": false,
+   "group": 44,
+   "num": 4,
+   "locked": false,
+   "battle": false,
+   "tick": 1696,
+   "vb": 1696,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens/smoke_AzaleaTown.png"
+ },
+ "GoldenrodCity": {
+  "ok": true,
+  "pos": [
+   29,
+   23
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 5,
+   "idle": true,
+   "script": false,
+   "group": 44,
+   "num": 5,
+   "locked": false,
+   "battle": false,
+   "tick": 1937,
+   "vb": 1937,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens/smoke_GoldenrodCity.png"
+ },
+ "EcruteakCity": {
+  "ok": true,
+  "pos": [
+   33,
+   30
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 6,
+   "idle": true,
+   "script": false,
+   "group": 44,
+   "num": 6,
+   "locked": false,
+   "battle": false,
+   "tick": 2176,
+   "vb": 2176,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens/smoke_EcruteakCity.png"
+ },
+ "OlivineCity": {
+  "ok": true,
+  "pos": [
+   31,
+   36
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 7,
+   "idle": true,
+   "script": false,
+   "group": 44,
+   "num": 7,
+   "locked": false,
+   "battle": false,
+   "tick": 2416,
+   "vb": 2416,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens/smoke_OlivineCity.png"
+ },
+ "CianwoodCity": {
+  "ok": true,
+  "pos": [
+   13,
+   30
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 8,
+   "idle": true,
+   "script": false,
+   "group": 44,
+   "num": 8,
+   "locked": false,
+   "battle": false,
+   "tick": 2658,
+   "vb": 2658,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens/smoke_CianwoodCity.png"
+ },
+ "Mahoganytown": {
+  "ok": true,
+  "pos": [
+   22,
+   14
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 9,
+   "idle": true,
+   "script": false,
+   "group": 44,
+   "num": 9,
+   "locked": false,
+   "battle": false,
+   "tick": 2904,
+   "vb": 2904,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens/smoke_Mahoganytown.png"
+ },
+ "BlackthornCity": {
+  "ok": true,
+  "pos": [
+   29,
+   29
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 10,
+   "idle": true,
+   "script": false,
+   "group": 44,
+   "num": 10,
+   "locked": false,
+   "battle": false,
+   "tick": 3142,
+   "vb": 3142,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens/smoke_BlackthornCity.png"
+ },
+ "Route26": {
+  "ok": true,
+  "pos": [
+   26,
+   42
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 11,
+   "idle": true,
+   "script": false,
+   "group": 44,
+   "num": 11,
+   "locked": false,
+   "battle": false,
+   "tick": 3385,
+   "vb": 3385,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens/smoke_Route26.png"
+ },
+ "Route27": {
+  "ok": true,
+  "pos": [
+   88,
+   20
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 12,
+   "idle": true,
+   "script": false,
+   "group": 44,
+   "num": 12,
+   "locked": false,
+   "battle": false,
+   "tick": 3630,
+   "vb": 3630,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens/smoke_Route27.png"
+ },
+ "Route28": {
+  "ok": true,
+  "pos": [
+   34,
+   7
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 13,
+   "idle": true,
+   "script": false,
+   "group": 44,
+   "num": 13,
+   "locked": false,
+   "battle": false,
+   "tick": 3869,
+   "vb": 3869,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens/smoke_Route28.png"
+ },
+ "Route29": {
+  "ok": true,
+  "pos": [
+   35,
+   16
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 14,
+   "idle": true,
+   "script": false,
+   "group": 44,
+   "num": 1,
+   "locked": false,
+   "battle": false,
+   "tick": 4107,
+   "vb": 4107,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens/smoke_Route29.png"
+ },
+ "Route30": {
+  "ok": true,
+  "pos": [
+   29,
+   31
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 15,
+   "idle": true,
+   "script": false,
+   "group": 44,
+   "num": 14,
+   "locked": false,
+   "battle": false,
+   "tick": 4346,
+   "vb": 4346,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens/smoke_Route30.png"
+ },
+ "Route31": {
+  "ok": true,
+  "pos": [
+   30,
+   11
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 16,
+   "idle": true,
+   "script": false,
+   "group": 44,
+   "num": 15,
+   "locked": false,
+   "battle": false,
+   "tick": 4585,
+   "vb": 4585,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens/smoke_Route31.png"
+ },
+ "Route32": {
+  "ok": true,
+  "pos": [
+   21,
+   51
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 17,
+   "idle": true,
+   "script": false,
+   "group": 44,
+   "num": 16,
+   "locked": false,
+   "battle": false,
+   "tick": 4829,
+   "vb": 4829,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens/smoke_Route32.png"
+ },
+ "Route33": {
+  "ok": true,
+  "pos": [
+   22,
+   20
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 18,
+   "idle": true,
+   "script": false,
+   "group": 44,
+   "num": 17,
+   "locked": false,
+   "battle": false,
+   "tick": 5069,
+   "vb": 5069,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens/smoke_Route33.png"
+ },
+ "Route34": {
+  "ok": true,
+  "pos": [
+   30,
+   47
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 19,
+   "idle": true,
+   "script": false,
+   "group": 44,
+   "num": 18,
+   "locked": false,
+   "battle": false,
+   "tick": 5307,
+   "vb": 5307,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens/smoke_Route34.png"
+ },
+ "Route35": {
+  "ok": true,
+  "pos": [
+   20,
+   24
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 20,
+   "idle": true,
+   "script": false,
+   "group": 44,
+   "num": 19,
+   "locked": false,
+   "battle": false,
+   "tick": 5546,
+   "vb": 5546,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens/smoke_Route35.png"
+ },
+ "Route36": {
+  "ok": true,
+  "pos": [
+   37,
+   15
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 21,
+   "idle": true,
+   "script": false,
+   "group": 44,
+   "num": 20,
+   "locked": false,
+   "battle": false,
+   "tick": 5783,
+   "vb": 5784,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens/smoke_Route36.png"
+ },
+ "Route37": {
+  "ok": true,
+  "pos": [
+   22,
+   19
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 22,
+   "idle": true,
+   "script": false,
+   "group": 44,
+   "num": 21,
+   "locked": false,
+   "battle": false,
+   "tick": 6025,
+   "vb": 6025,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens/smoke_Route37.png"
+ },
+ "Route38": {
+  "ok": true,
+  "pos": [
+   26,
+   25
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 23,
+   "idle": true,
+   "script": false,
+   "group": 44,
+   "num": 22,
+   "locked": false,
+   "battle": false,
+   "tick": 6266,
+   "vb": 6267,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens/smoke_Route38.png"
+ },
+ "Route39": {
+  "ok": true,
+  "pos": [
+   20,
+   27
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 24,
+   "idle": true,
+   "script": false,
+   "group": 44,
+   "num": 23,
+   "locked": false,
+   "battle": false,
+   "tick": 6507,
+   "vb": 6507,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens/smoke_Route39.png"
+ },
+ "Route40": {
+  "ok": true,
+  "pos": [
+   12,
+   3
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 25,
+   "idle": true,
+   "script": false,
+   "group": 44,
+   "num": 24,
+   "locked": false,
+   "battle": false,
+   "tick": 6746,
+   "vb": 6746,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens/smoke_Route40.png"
+ },
+ "Route41": {
+  "ok": true,
+  "pos": [
+   7,
+   68
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 26,
+   "idle": true,
+   "script": false,
+   "group": 44,
+   "num": 25,
+   "locked": false,
+   "battle": false,
+   "tick": 6987,
+   "vb": 6987,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens/smoke_Route41.png"
+ },
+ "Route42": {
+  "ok": true,
+  "pos": [
+   38,
+   13
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 27,
+   "idle": true,
+   "script": false,
+   "group": 44,
+   "num": 26,
+   "locked": false,
+   "battle": false,
+   "tick": 7225,
+   "vb": 7225,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens/smoke_Route42.png"
+ },
+ "Route43": {
+  "ok": true,
+  "pos": [
+   19,
+   27
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 28,
+   "idle": true,
+   "script": false,
+   "group": 44,
+   "num": 27,
+   "locked": false,
+   "battle": false,
+   "tick": 7464,
+   "vb": 7464,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens/smoke_Route43.png"
+ },
+ "Route44": {
+  "ok": true,
+  "pos": [
+   39,
+   24
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 29,
+   "idle": true,
+   "script": false,
+   "group": 44,
+   "num": 28,
+   "locked": false,
+   "battle": false,
+   "tick": 7702,
+   "vb": 7702,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens/smoke_Route44.png"
+ },
+ "Route45": {
+  "ok": true,
+  "pos": [
+   23,
+   57
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 30,
+   "idle": true,
+   "script": false,
+   "group": 44,
+   "num": 29,
+   "locked": false,
+   "battle": false,
+   "tick": 7940,
+   "vb": 7940,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens/smoke_Route45.png"
+ },
+ "Route46": {
+  "ok": true,
+  "pos": [
+   13,
+   23
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 31,
+   "idle": true,
+   "script": false,
+   "group": 44,
+   "num": 30,
+   "locked": false,
+   "battle": false,
+   "tick": 8180,
+   "vb": 8180,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens/smoke_Route46.png"
+ },
+ "Route47": {
+  "ok": true,
+  "pos": [
+   58,
+   33
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 32,
+   "idle": true,
+   "script": false,
+   "group": 44,
+   "num": 31,
+   "locked": false,
+   "battle": false,
+   "tick": 8421,
+   "vb": 8421,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens/smoke_Route47.png"
+ },
+ "Route48": {
+  "ok": true,
+  "pos": [
+   25,
+   15
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 33,
+   "idle": true,
+   "script": false,
+   "group": 44,
+   "num": 32,
+   "locked": false,
+   "battle": false,
+   "tick": 8661,
+   "vb": 8661,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens/smoke_Route48.png"
+ },
+ "Route26North": {
+  "ok": true,
+  "pos": [
+   18,
+   16
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 34,
+   "idle": true,
+   "script": false,
+   "group": 44,
+   "num": 33,
+   "locked": false,
+   "battle": false,
+   "tick": 8899,
+   "vb": 8899,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens/smoke_Route26North.png"
+ },
+ "LakeOfRage": {
+  "ok": true,
+  "pos": [
+   32,
+   36
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 35,
+   "idle": true,
+   "script": false,
+   "group": 44,
+   "num": 34,
+   "locked": false,
+   "battle": false,
+   "tick": 9144,
+   "vb": 9144,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens/smoke_LakeOfRage.png"
+ },
+ "LakeOfRageLowTide": {
+  "ok": true,
+  "pos": [
+   20,
+   23
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 36,
+   "idle": true,
+   "script": false,
+   "group": 44,
+   "num": 35,
+   "locked": false,
+   "battle": false,
+   "tick": 9383,
+   "vb": 9383,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens/smoke_LakeOfRageLowTide.png"
+ }
+}

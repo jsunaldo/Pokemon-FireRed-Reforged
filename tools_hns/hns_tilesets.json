@@ -1,0 +1,1187 @@
+{
+ "primary/johto_general": {
+  "kind": "primary",
+  "dir": "johto_general",
+  "sym": "JohtoGeneral",
+  "hns_sym": "gTileset_Johto_General",
+  "info": {
+   "palette_relocated": {},
+   "palette_above_12_original": [],
+   "palette_merged_into_nearest": {},
+   "tiles_in": 640,
+   "metatiles": 640,
+   "palettes_referenced": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "palette_entries_above_12": [],
+   "primary_entries_using_sec_palette": 0,
+   "limit_ok": true,
+   "behaviours": {
+    "MB_NORMAL": [
+     "0x0",
+     "SAME"
+    ],
+    "MB_TALL_GRASS": [
+     "0x2",
+     "SAME"
+    ],
+    "MB_MOUNTAIN_TOP": [
+     "0xc",
+     "SAME"
+    ],
+    "MB_POND_WATER": [
+     "0x10",
+     "SAME"
+    ],
+    "MB_INTERIOR_DEEP_WATER": [
+     "0x12",
+     "REMAP"
+    ],
+    "MB_WATERFALL": [
+     "0x13",
+     "SAME"
+    ],
+    "MB_OCEAN_WATER": [
+     "0x15",
+     "SAME"
+    ],
+    "MB_SHALLOW_WATER": [
+     "0x17",
+     "SAME"
+    ],
+    "MB_SAND": [
+     "0x21",
+     "SAME"
+    ],
+    "MB_SEAWEED_NO_SURFACING": [
+     "0x22",
+     "REMAP"
+    ],
+    "MB_JUMP_EAST": [
+     "0x38",
+     "SAME"
+    ],
+    "MB_JUMP_WEST": [
+     "0x39",
+     "SAME"
+    ],
+    "MB_JUMP_SOUTH": [
+     "0x3b",
+     "SAME"
+    ],
+    "MB_ROCK_STAIRS": [
+     "0x0",
+     "NONE"
+    ],
+    "MB_NON_ANIMATED_DOOR": [
+     "0x60",
+     "REMAP"
+    ],
+    "MB_EAST_ARROW_WARP": [
+     "0x62",
+     "SAME"
+    ],
+    "MB_WEST_ARROW_WARP": [
+     "0x63",
+     "SAME"
+    ],
+    "MB_SOUTH_ARROW_WARP": [
+     "0x65",
+     "SAME"
+    ],
+    "MB_ANIMATED_DOOR": [
+     "0x69",
+     "REMAP"
+    ],
+    "MB_BRIDGE_OVER_POND_MED": [
+     "0x0",
+     "NONE"
+    ],
+    "MB_CABLE_BOX_RESULTS_1": [
+     "0x8e",
+     "REMAP"
+    ],
+    "MB_HEADBUTT_TREE": [
+     "0x0",
+     "NONE"
+    ]
+   }
+  }
+ },
+ "secondary/new_bark_town": {
+  "kind": "secondary",
+  "dir": "new_bark_town",
+  "sym": "NewBarkTown",
+  "hns_sym": "gTileset_NewBarkTown",
+  "info": {
+   "palette_relocated": {},
+   "palette_above_12_original": [],
+   "palette_merged_into_nearest": {},
+   "tiles_in": 384,
+   "metatiles": 144,
+   "palettes_referenced": [
+    0,
+    1,
+    3,
+    8,
+    10,
+    11,
+    12
+   ],
+   "palette_entries_above_12": [],
+   "limit_ok": true,
+   "entries_using_unsupported_tile_index": 0,
+   "tiles_out": 384,
+   "behaviours": {
+    "MB_NORMAL": [
+     "0x0",
+     "SAME"
+    ],
+    "MB_ROCK_STAIRS": [
+     "0x0",
+     "NONE"
+    ],
+    "MB_ANIMATED_DOOR": [
+     "0x69",
+     "REMAP"
+    ]
+   }
+  }
+ },
+ "secondary/azalea_town": {
+  "kind": "secondary",
+  "dir": "azalea_town",
+  "sym": "AzaleaTown",
+  "hns_sym": "gTileset_AzaleaTown",
+  "info": {
+   "palette_relocated": {},
+   "palette_above_12_original": [],
+   "palette_merged_into_nearest": {},
+   "tiles_in": 144,
+   "metatiles": 384,
+   "palettes_referenced": [
+    0,
+    2,
+    5,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "palette_entries_above_12": [],
+   "limit_ok": true,
+   "entries_using_unsupported_tile_index": 0,
+   "tiles_out": 144,
+   "behaviours": {
+    "MB_NORMAL": [
+     "0x0",
+     "SAME"
+    ],
+    "MB_LADDER": [
+     "0x61",
+     "SAME"
+    ],
+    "MB_CABLE_BOX_RESULTS_1": [
+     "0x8e",
+     "REMAP"
+    ]
+   }
+  }
+ },
+ "secondary/blackthorn": {
+  "kind": "secondary",
+  "dir": "blackthorn",
+  "sym": "Blackthorn",
+  "hns_sym": "gTileset_Blackthorn",
+  "info": {
+   "palette_relocated": {},
+   "palette_above_12_original": [],
+   "palette_merged_into_nearest": {},
+   "tiles_in": 272,
+   "metatiles": 151,
+   "palettes_referenced": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "palette_entries_above_12": [],
+   "limit_ok": true,
+   "entries_using_unsupported_tile_index": 0,
+   "tiles_out": 272,
+   "behaviours": {
+    "MB_NORMAL": [
+     "0x0",
+     "SAME"
+    ],
+    "MB_NON_ANIMATED_DOOR": [
+     "0x60",
+     "REMAP"
+    ],
+    "MB_WEST_ARROW_WARP": [
+     "0x63",
+     "SAME"
+    ],
+    "MB_ANIMATED_DOOR": [
+     "0x69",
+     "REMAP"
+    ]
+   }
+  }
+ },
+ "secondary/cherrygrove_city": {
+  "kind": "secondary",
+  "dir": "cherrygrove_city",
+  "sym": "CherrygroveCity",
+  "hns_sym": "gTileset_CherrygroveCity",
+  "info": {
+   "palette_relocated": {},
+   "palette_above_12_original": [],
+   "palette_merged_into_nearest": {},
+   "tiles_in": 384,
+   "metatiles": 200,
+   "palettes_referenced": [
+    0,
+    1,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    12
+   ],
+   "palette_entries_above_12": [],
+   "limit_ok": true,
+   "entries_using_unsupported_tile_index": 0,
+   "tiles_out": 384,
+   "behaviours": {
+    "MB_NORMAL": [
+     "0x0",
+     "SAME"
+    ],
+    "MB_POND_WATER": [
+     "0x10",
+     "SAME"
+    ],
+    "MB_ANIMATED_DOOR": [
+     "0x69",
+     "REMAP"
+    ]
+   }
+  }
+ },
+ "secondary/cianwood_city": {
+  "kind": "secondary",
+  "dir": "cianwood_city",
+  "sym": "CianwoodCity",
+  "hns_sym": "gTileset_CianwoodCity",
+  "info": {
+   "palette_relocated": {},
+   "palette_above_12_original": [],
+   "palette_merged_into_nearest": {},
+   "tiles_in": 384,
+   "metatiles": 240,
+   "palettes_referenced": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    11,
+    12
+   ],
+   "palette_entries_above_12": [],
+   "limit_ok": true,
+   "entries_using_unsupported_tile_index": 0,
+   "tiles_out": 384,
+   "behaviours": {
+    "MB_NORMAL": [
+     "0x0",
+     "SAME"
+    ],
+    "MB_OCEAN_WATER": [
+     "0x15",
+     "SAME"
+    ],
+    "MB_SHALLOW_WATER": [
+     "0x17",
+     "SAME"
+    ],
+    "MB_SAND": [
+     "0x21",
+     "SAME"
+    ],
+    "MB_NON_ANIMATED_DOOR": [
+     "0x60",
+     "REMAP"
+    ],
+    "MB_WEST_ARROW_WARP": [
+     "0x63",
+     "SAME"
+    ],
+    "MB_ANIMATED_DOOR": [
+     "0x69",
+     "REMAP"
+    ],
+    "MB_WATER_SOUTH_ARROW_WARP": [
+     "0x0",
+     "NONE"
+    ],
+    "MB_BRIDGE_OVER_OCEAN": [
+     "0x0",
+     "NONE"
+    ],
+    "MB_CABLE_BOX_RESULTS_1": [
+     "0x8e",
+     "REMAP"
+    ],
+    "MB_WATER_NORTH_ARROW_WARP": [
+     "0x0",
+     "NONE"
+    ]
+   }
+  }
+ },
+ "secondary/ecruteak_city": {
+  "kind": "secondary",
+  "dir": "ecruteak_city",
+  "sym": "EcruteakCity",
+  "hns_sym": "gTileset_Ecruteak_City",
+  "info": {
+   "palette_relocated": {},
+   "palette_above_12_original": [],
+   "palette_merged_into_nearest": {},
+   "tiles_in": 272,
+   "metatiles": 384,
+   "palettes_referenced": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "palette_entries_above_12": [],
+   "limit_ok": true,
+   "entries_using_unsupported_tile_index": 0,
+   "tiles_out": 272,
+   "behaviours": {
+    "MB_NORMAL": [
+     "0x0",
+     "SAME"
+    ],
+    "MB_TALL_GRASS": [
+     "0x2",
+     "SAME"
+    ],
+    "MB_POND_WATER": [
+     "0x10",
+     "SAME"
+    ],
+    "MB_NON_ANIMATED_DOOR": [
+     "0x60",
+     "REMAP"
+    ],
+    "MB_NORTH_ARROW_WARP": [
+     "0x64",
+     "SAME"
+    ],
+    "MB_SOUTH_ARROW_WARP": [
+     "0x65",
+     "SAME"
+    ],
+    "MB_ANIMATED_DOOR": [
+     "0x69",
+     "REMAP"
+    ]
+   }
+  }
+ },
+ "secondary/goldenrod": {
+  "kind": "secondary",
+  "dir": "goldenrod",
+  "sym": "Goldenrod",
+  "hns_sym": "gTileset_Goldenrod",
+  "info": {
+   "palette_relocated": {},
+   "palette_above_12_original": [],
+   "palette_merged_into_nearest": {},
+   "tiles_in": 384,
+   "metatiles": 384,
+   "palettes_referenced": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "palette_entries_above_12": [],
+   "limit_ok": true,
+   "entries_using_unsupported_tile_index": 0,
+   "tiles_out": 384,
+   "behaviours": {
+    "MB_NORMAL": [
+     "0x0",
+     "SAME"
+    ],
+    "MB_OCEAN_WATER": [
+     "0x15",
+     "SAME"
+    ],
+    "MB_SOUTH_ARROW_WARP": [
+     "0x65",
+     "SAME"
+    ],
+    "MB_ANIMATED_DOOR": [
+     "0x69",
+     "REMAP"
+    ],
+    "MB_UNUSED_BRIDGE": [
+     "0x0",
+     "UNUSED"
+    ]
+   }
+  }
+ },
+ "primary/johto_north_east": {
+  "kind": "primary",
+  "dir": "johto_north_east",
+  "sym": "JohtoNorthEast",
+  "hns_sym": "gTileset_Johto_NorthEast",
+  "info": {
+   "palette_relocated": {},
+   "palette_above_12_original": [],
+   "palette_merged_into_nearest": {},
+   "tiles_in": 640,
+   "metatiles": 640,
+   "palettes_referenced": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    10
+   ],
+   "palette_entries_above_12": [],
+   "primary_entries_using_sec_palette": 2,
+   "limit_ok": true,
+   "behaviours": {
+    "MB_NORMAL": [
+     "0x0",
+     "SAME"
+    ],
+    "MB_TALL_GRASS": [
+     "0x2",
+     "SAME"
+    ],
+    "MB_MOUNTAIN_TOP": [
+     "0xc",
+     "SAME"
+    ],
+    "MB_POND_WATER": [
+     "0x10",
+     "SAME"
+    ],
+    "MB_INTERIOR_DEEP_WATER": [
+     "0x12",
+     "REMAP"
+    ],
+    "MB_DEEP_WATER": [
+     "0x12",
+     "SAME"
+    ],
+    "MB_WATERFALL": [
+     "0x13",
+     "SAME"
+    ],
+    "MB_OCEAN_WATER": [
+     "0x15",
+     "SAME"
+    ],
+    "MB_SHALLOW_WATER": [
+     "0x17",
+     "SAME"
+    ],
+    "MB_SAND": [
+     "0x21",
+     "SAME"
+    ],
+    "MB_SEAWEED_NO_SURFACING": [
+     "0x22",
+     "REMAP"
+    ],
+    "MB_IMPASSABLE_NORTH": [
+     "0x32",
+     "SAME"
+    ],
+    "MB_JUMP_EAST": [
+     "0x38",
+     "SAME"
+    ],
+    "MB_JUMP_WEST": [
+     "0x39",
+     "SAME"
+    ],
+    "MB_JUMP_SOUTH": [
+     "0x3b",
+     "SAME"
+    ],
+    "MB_ROCK_STAIRS": [
+     "0x0",
+     "NONE"
+    ],
+    "MB_EASTWARD_CURRENT": [
+     "0x50",
+     "SAME"
+    ],
+    "MB_NON_ANIMATED_DOOR": [
+     "0x60",
+     "REMAP"
+    ],
+    "MB_EAST_ARROW_WARP": [
+     "0x62",
+     "SAME"
+    ],
+    "MB_WEST_ARROW_WARP": [
+     "0x63",
+     "SAME"
+    ],
+    "MB_SOUTH_ARROW_WARP": [
+     "0x65",
+     "SAME"
+    ],
+    "MB_ANIMATED_DOOR": [
+     "0x69",
+     "REMAP"
+    ],
+    "MB_CABLE_BOX_RESULTS_1": [
+     "0x8e",
+     "REMAP"
+    ],
+    "MB_POKEBLOCK_FEEDER": [
+     "0x0",
+     "NONE"
+    ],
+    "MB_HEADBUTT_TREE": [
+     "0x0",
+     "NONE"
+    ]
+   }
+  }
+ },
+ "primary/johto_north_west": {
+  "kind": "primary",
+  "dir": "johto_north_west",
+  "sym": "JohtoNorthWest",
+  "hns_sym": "gTileset_Johto_NorthWest",
+  "info": {
+   "palette_relocated": {},
+   "palette_above_12_original": [],
+   "palette_merged_into_nearest": {},
+   "tiles_in": 640,
+   "metatiles": 640,
+   "palettes_referenced": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    9,
+    10,
+    12
+   ],
+   "palette_entries_above_12": [],
+   "primary_entries_using_sec_palette": 155,
+   "limit_ok": true,
+   "behaviours": {
+    "MB_NORMAL": [
+     "0x0",
+     "SAME"
+    ],
+    "MB_TALL_GRASS": [
+     "0x2",
+     "SAME"
+    ],
+    "MB_MOUNTAIN_TOP": [
+     "0xc",
+     "SAME"
+    ],
+    "MB_POND_WATER": [
+     "0x10",
+     "SAME"
+    ],
+    "MB_INTERIOR_DEEP_WATER": [
+     "0x12",
+     "REMAP"
+    ],
+    "MB_WATERFALL": [
+     "0x13",
+     "SAME"
+    ],
+    "MB_OCEAN_WATER": [
+     "0x15",
+     "SAME"
+    ],
+    "MB_SHALLOW_WATER": [
+     "0x17",
+     "SAME"
+    ],
+    "MB_SAND": [
+     "0x21",
+     "SAME"
+    ],
+    "MB_SEAWEED_NO_SURFACING": [
+     "0x22",
+     "REMAP"
+    ],
+    "MB_JUMP_EAST": [
+     "0x38",
+     "SAME"
+    ],
+    "MB_JUMP_WEST": [
+     "0x39",
+     "SAME"
+    ],
+    "MB_JUMP_SOUTH": [
+     "0x3b",
+     "SAME"
+    ],
+    "MB_ROCK_STAIRS": [
+     "0x0",
+     "NONE"
+    ],
+    "MB_NON_ANIMATED_DOOR": [
+     "0x60",
+     "REMAP"
+    ],
+    "MB_EAST_ARROW_WARP": [
+     "0x62",
+     "SAME"
+    ],
+    "MB_WEST_ARROW_WARP": [
+     "0x63",
+     "SAME"
+    ],
+    "MB_SOUTH_ARROW_WARP": [
+     "0x65",
+     "SAME"
+    ],
+    "MB_ANIMATED_DOOR": [
+     "0x69",
+     "REMAP"
+    ],
+    "MB_BRIDGE_OVER_POND_MED": [
+     "0x0",
+     "NONE"
+    ],
+    "MB_CABLE_BOX_RESULTS_1": [
+     "0x8e",
+     "REMAP"
+    ]
+   }
+  }
+ },
+ "primary/johto_south": {
+  "kind": "primary",
+  "dir": "johto_south",
+  "sym": "JohtoSouth",
+  "hns_sym": "gTileset_Johto_South",
+  "info": {
+   "palette_relocated": {},
+   "palette_above_12_original": [],
+   "palette_merged_into_nearest": {},
+   "tiles_in": 640,
+   "metatiles": 640,
+   "palettes_referenced": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "palette_entries_above_12": [],
+   "primary_entries_using_sec_palette": 0,
+   "limit_ok": true,
+   "behaviours": {
+    "MB_NORMAL": [
+     "0x0",
+     "SAME"
+    ],
+    "MB_TALL_GRASS": [
+     "0x2",
+     "SAME"
+    ],
+    "MB_SHORT_GRASS": [
+     "0x0",
+     "REMAP"
+    ],
+    "MB_MOUNTAIN_TOP": [
+     "0xc",
+     "SAME"
+    ],
+    "MB_POND_WATER": [
+     "0x10",
+     "SAME"
+    ],
+    "MB_INTERIOR_DEEP_WATER": [
+     "0x12",
+     "REMAP"
+    ],
+    "MB_WATERFALL": [
+     "0x13",
+     "SAME"
+    ],
+    "MB_OCEAN_WATER": [
+     "0x15",
+     "SAME"
+    ],
+    "MB_SHALLOW_WATER": [
+     "0x17",
+     "SAME"
+    ],
+    "MB_SAND": [
+     "0x21",
+     "SAME"
+    ],
+    "MB_SEAWEED_NO_SURFACING": [
+     "0x22",
+     "REMAP"
+    ],
+    "MB_JUMP_EAST": [
+     "0x38",
+     "SAME"
+    ],
+    "MB_JUMP_WEST": [
+     "0x39",
+     "SAME"
+    ],
+    "MB_JUMP_SOUTH": [
+     "0x3b",
+     "SAME"
+    ],
+    "MB_ROCK_STAIRS": [
+     "0x0",
+     "NONE"
+    ],
+    "MB_NON_ANIMATED_DOOR": [
+     "0x60",
+     "REMAP"
+    ],
+    "MB_EAST_ARROW_WARP": [
+     "0x62",
+     "SAME"
+    ],
+    "MB_WEST_ARROW_WARP": [
+     "0x63",
+     "SAME"
+    ],
+    "MB_SOUTH_ARROW_WARP": [
+     "0x65",
+     "SAME"
+    ],
+    "MB_ANIMATED_DOOR": [
+     "0x69",
+     "REMAP"
+    ],
+    "MB_BRIDGE_OVER_POND_MED": [
+     "0x0",
+     "NONE"
+    ],
+    "MB_CABLE_BOX_RESULTS_1": [
+     "0x8e",
+     "REMAP"
+    ],
+    "MB_HEADBUTT_TREE": [
+     "0x0",
+     "NONE"
+    ]
+   }
+  }
+ },
+ "secondary/mahogany_town": {
+  "kind": "secondary",
+  "dir": "mahogany_town",
+  "sym": "MahoganyTown",
+  "hns_sym": "gTileset_MahoganyTown",
+  "info": {
+   "palette_relocated": {},
+   "palette_above_12_original": [],
+   "palette_merged_into_nearest": {},
+   "tiles_in": 384,
+   "metatiles": 318,
+   "palettes_referenced": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "palette_entries_above_12": [],
+   "limit_ok": true,
+   "entries_using_unsupported_tile_index": 0,
+   "tiles_out": 384,
+   "behaviours": {
+    "MB_NORMAL": [
+     "0x0",
+     "SAME"
+    ],
+    "MB_OCEAN_WATER": [
+     "0x15",
+     "SAME"
+    ],
+    "MB_IMPASSABLE_NORTH": [
+     "0x32",
+     "SAME"
+    ],
+    "MB_ANIMATED_DOOR": [
+     "0x69",
+     "REMAP"
+    ]
+   }
+  }
+ },
+ "secondary/olivine_city": {
+  "kind": "secondary",
+  "dir": "olivine_city",
+  "sym": "OlivineCity",
+  "hns_sym": "gTileset_OlivineCity",
+  "info": {
+   "palette_relocated": {},
+   "palette_above_12_original": [],
+   "palette_merged_into_nearest": {},
+   "tiles_in": 240,
+   "metatiles": 340,
+   "palettes_referenced": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "palette_entries_above_12": [],
+   "limit_ok": true,
+   "entries_using_unsupported_tile_index": 0,
+   "tiles_out": 240,
+   "behaviours": {
+    "MB_NORMAL": [
+     "0x0",
+     "SAME"
+    ],
+    "MB_OCEAN_WATER": [
+     "0x15",
+     "SAME"
+    ],
+    "MB_ANIMATED_DOOR": [
+     "0x69",
+     "REMAP"
+    ],
+    "MB_WATER_SOUTH_ARROW_WARP": [
+     "0x0",
+     "NONE"
+    ],
+    "MB_CABLE_BOX_RESULTS_1": [
+     "0x8e",
+     "REMAP"
+    ]
+   }
+  }
+ },
+ "secondary/route_32": {
+  "kind": "secondary",
+  "dir": "route_32",
+  "sym": "Route32",
+  "hns_sym": "gTileset_Route32",
+  "info": {
+   "palette_relocated": {},
+   "palette_above_12_original": [],
+   "palette_merged_into_nearest": {},
+   "tiles_in": 272,
+   "metatiles": 340,
+   "palettes_referenced": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "palette_entries_above_12": [],
+   "limit_ok": true,
+   "entries_using_unsupported_tile_index": 0,
+   "tiles_out": 272,
+   "behaviours": {
+    "MB_NORMAL": [
+     "0x0",
+     "SAME"
+    ],
+    "MB_IMPASSABLE_NORTH": [
+     "0x32",
+     "SAME"
+    ],
+    "MB_JUMP_SOUTH": [
+     "0x3b",
+     "SAME"
+    ],
+    "MB_ANIMATED_DOOR": [
+     "0x69",
+     "REMAP"
+    ],
+    "MB_CABLE_BOX_RESULTS_1": [
+     "0x8e",
+     "REMAP"
+    ]
+   }
+  }
+ },
+ "secondary/route38_farmland": {
+  "kind": "secondary",
+  "dir": "route38_farmland",
+  "sym": "Route38Farmland",
+  "hns_sym": "gTileset_Route38_Farmland",
+  "info": {
+   "palette_relocated": {},
+   "palette_above_12_original": [],
+   "palette_merged_into_nearest": {},
+   "tiles_in": 272,
+   "metatiles": 340,
+   "palettes_referenced": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "palette_entries_above_12": [],
+   "limit_ok": true,
+   "entries_using_unsupported_tile_index": 3,
+   "tiles_out": 272,
+   "behaviours": {
+    "MB_NORMAL": [
+     "0x0",
+     "SAME"
+    ],
+    "MB_TALL_GRASS": [
+     "0x2",
+     "SAME"
+    ],
+    "MB_LONG_GRASS": [
+     "0x2",
+     "REMAP"
+    ],
+    "MB_LONG_GRASS_SOUTH_EDGE": [
+     "0x0",
+     "REMAP"
+    ],
+    "MB_POND_WATER": [
+     "0x10",
+     "SAME"
+    ],
+    "MB_JUMP_EAST": [
+     "0x38",
+     "SAME"
+    ],
+    "MB_JUMP_WEST": [
+     "0x39",
+     "SAME"
+    ],
+    "MB_NON_ANIMATED_DOOR": [
+     "0x60",
+     "REMAP"
+    ],
+    "MB_EAST_ARROW_WARP": [
+     "0x62",
+     "SAME"
+    ],
+    "MB_NORTH_ARROW_WARP": [
+     "0x64",
+     "SAME"
+    ],
+    "MB_SOUTH_ARROW_WARP": [
+     "0x65",
+     "SAME"
+    ],
+    "MB_CABLE_BOX_RESULTS_1": [
+     "0x8e",
+     "REMAP"
+    ]
+   }
+  }
+ },
+ "secondary/violet_city": {
+  "kind": "secondary",
+  "dir": "violet_city",
+  "sym": "VioletCity",
+  "hns_sym": "gTileset_VioletCity",
+  "info": {
+   "palette_relocated": {},
+   "palette_above_12_original": [],
+   "palette_merged_into_nearest": {},
+   "tiles_in": 272,
+   "metatiles": 340,
+   "palettes_referenced": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "palette_entries_above_12": [],
+   "limit_ok": true,
+   "entries_using_unsupported_tile_index": 0,
+   "tiles_out": 272,
+   "behaviours": {
+    "MB_NORMAL": [
+     "0x0",
+     "SAME"
+    ],
+    "MB_JUMP_SOUTH": [
+     "0x3b",
+     "SAME"
+    ],
+    "MB_ROCK_STAIRS": [
+     "0x0",
+     "NONE"
+    ],
+    "MB_EAST_ARROW_WARP": [
+     "0x62",
+     "SAME"
+    ],
+    "MB_ANIMATED_DOOR": [
+     "0x69",
+     "REMAP"
+    ]
+   }
+  }
+ },
+ "secondary/viridian_city": {
+  "kind": "secondary",
+  "dir": "viridian_city",
+  "sym": "ViridianCity",
+  "hns_sym": "gTileset_ViridianCity",
+  "info": {
+   "palette_relocated": {},
+   "palette_above_12_original": [],
+   "palette_merged_into_nearest": {},
+   "tiles_in": 384,
+   "metatiles": 190,
+   "palettes_referenced": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "palette_entries_above_12": [],
+   "limit_ok": true,
+   "entries_using_unsupported_tile_index": 0,
+   "tiles_out": 384,
+   "behaviours": {
+    "MB_NORMAL": [
+     "0x0",
+     "SAME"
+    ],
+    "MB_IMPASSABLE_EAST": [
+     "0x30",
+     "SAME"
+    ],
+    "MB_JUMP_SOUTH": [
+     "0x3b",
+     "SAME"
+    ],
+    "MB_ANIMATED_DOOR": [
+     "0x69",
+     "REMAP"
+    ],
+    "MB_CABLE_BOX_RESULTS_1": [
+     "0x8e",
+     "REMAP"
+    ]
+   }
+  }
+ }
+}

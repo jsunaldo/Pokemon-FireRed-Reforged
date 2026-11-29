@@ -1,0 +1,566 @@
+{
+ "total": 70,
+ "bad": [],
+ "list": [
+  {
+   "from": "NewBarkTown",
+   "dir": "left",
+   "to": "Route29",
+   "offset": -5,
+   "reciprocal": true,
+   "overlap_blocks": 27
+  },
+  {
+   "from": "NewBarkTown",
+   "dir": "right",
+   "to": "Route27",
+   "offset": -11,
+   "reciprocal": true,
+   "overlap_blocks": 29
+  },
+  {
+   "from": "CherrygroveCity",
+   "dir": "right",
+   "to": "Route29",
+   "offset": -6,
+   "reciprocal": true,
+   "overlap_blocks": 26
+  },
+  {
+   "from": "CherrygroveCity",
+   "dir": "up",
+   "to": "Route30",
+   "offset": 9,
+   "reciprocal": true,
+   "overlap_blocks": 56
+  },
+  {
+   "from": "VioletCity",
+   "dir": "right",
+   "to": "Route31",
+   "offset": 36,
+   "reciprocal": true,
+   "overlap_blocks": 19
+  },
+  {
+   "from": "VioletCity",
+   "dir": "down",
+   "to": "Route32",
+   "offset": -4,
+   "reciprocal": true,
+   "overlap_blocks": 38
+  },
+  {
+   "from": "VioletCity",
+   "dir": "left",
+   "to": "Route36",
+   "offset": -2,
+   "reciprocal": true,
+   "overlap_blocks": 28
+  },
+  {
+   "from": "AzaleaTown",
+   "dir": "right",
+   "to": "Route33",
+   "offset": 1,
+   "reciprocal": true,
+   "overlap_blocks": 35
+  },
+  {
+   "from": "GoldenrodCity",
+   "dir": "down",
+   "to": "Route34",
+   "offset": 7,
+   "reciprocal": true,
+   "overlap_blocks": 51
+  },
+  {
+   "from": "GoldenrodCity",
+   "dir": "up",
+   "to": "Route35",
+   "offset": 20,
+   "reciprocal": true,
+   "overlap_blocks": 38
+  },
+  {
+   "from": "EcruteakCity",
+   "dir": "down",
+   "to": "Route37",
+   "offset": 16,
+   "reciprocal": true,
+   "overlap_blocks": 44
+  },
+  {
+   "from": "EcruteakCity",
+   "dir": "left",
+   "to": "Route38",
+   "offset": 19,
+   "reciprocal": true,
+   "overlap_blocks": 42
+  },
+  {
+   "from": "EcruteakCity",
+   "dir": "right",
+   "to": "Route42",
+   "offset": 32,
+   "reciprocal": true,
+   "overlap_blocks": 26
+  },
+  {
+   "from": "OlivineCity",
+   "dir": "left",
+   "to": "Route40",
+   "offset": 32,
+   "reciprocal": true,
+   "overlap_blocks": 40
+  },
+  {
+   "from": "OlivineCity",
+   "dir": "up",
+   "to": "Route39",
+   "offset": -6,
+   "reciprocal": true,
+   "overlap_blocks": 34
+  },
+  {
+   "from": "CianwoodCity",
+   "dir": "right",
+   "to": "Route41",
+   "offset": -10,
+   "reciprocal": true,
+   "overlap_blocks": 61
+  },
+  {
+   "from": "Mahoganytown",
+   "dir": "left",
+   "to": "Route42",
+   "offset": 1,
+   "reciprocal": true,
+   "overlap_blocks": 26
+  },
+  {
+   "from": "Mahoganytown",
+   "dir": "up",
+   "to": "Route43",
+   "offset": 2,
+   "reciprocal": true,
+   "overlap_blocks": 34
+  },
+  {
+   "from": "Mahoganytown",
+   "dir": "right",
+   "to": "Route44",
+   "offset": -2,
+   "reciprocal": true,
+   "overlap_blocks": 28
+  },
+  {
+   "from": "BlackthornCity",
+   "dir": "left",
+   "to": "Route44",
+   "offset": -9,
+   "reciprocal": true,
+   "overlap_blocks": 27
+  },
+  {
+   "from": "BlackthornCity",
+   "dir": "down",
+   "to": "Route45",
+   "offset": -6,
+   "reciprocal": true,
+   "overlap_blocks": 40
+  },
+  {
+   "from": "Route26",
+   "dir": "left",
+   "to": "Route27",
+   "offset": 42,
+   "reciprocal": true,
+   "overlap_blocks": 39
+  },
+  {
+   "from": "Route26",
+   "dir": "up",
+   "to": "Route26North",
+   "offset": 0,
+   "reciprocal": true,
+   "overlap_blocks": 39
+  },
+  {
+   "from": "Route27",
+   "dir": "left",
+   "to": "NewBarkTown",
+   "offset": 11,
+   "reciprocal": true,
+   "overlap_blocks": 29
+  },
+  {
+   "from": "Route27",
+   "dir": "right",
+   "to": "Route26",
+   "offset": -42,
+   "reciprocal": true,
+   "overlap_blocks": 39
+  },
+  {
+   "from": "Route28",
+   "dir": "right",
+   "to": "Route26North",
+   "offset": 29,
+   "reciprocal": true,
+   "overlap_blocks": 7
+  },
+  {
+   "from": "Route29",
+   "dir": "left",
+   "to": "CherrygroveCity",
+   "offset": 6,
+   "reciprocal": true,
+   "overlap_blocks": 26
+  },
+  {
+   "from": "Route29",
+   "dir": "right",
+   "to": "NewBarkTown",
+   "offset": 5,
+   "reciprocal": true,
+   "overlap_blocks": 27
+  },
+  {
+   "from": "Route29",
+   "dir": "up",
+   "to": "Route46",
+   "offset": 24,
+   "reciprocal": true,
+   "overlap_blocks": 27
+  },
+  {
+   "from": "Route30",
+   "dir": "up",
+   "to": "Route31",
+   "offset": -10,
+   "reciprocal": true,
+   "overlap_blocks": 50
+  },
+  {
+   "from": "Route30",
+   "dir": "down",
+   "to": "CherrygroveCity",
+   "offset": -9,
+   "reciprocal": true,
+   "overlap_blocks": 56
+  },
+  {
+   "from": "Route31",
+   "dir": "down",
+   "to": "Route30",
+   "offset": 10,
+   "reciprocal": true,
+   "overlap_blocks": 50
+  },
+  {
+   "from": "Route31",
+   "dir": "left",
+   "to": "VioletCity",
+   "offset": -36,
+   "reciprocal": true,
+   "overlap_blocks": 19
+  },
+  {
+   "from": "Route32",
+   "dir": "up",
+   "to": "VioletCity",
+   "offset": 4,
+   "reciprocal": true,
+   "overlap_blocks": 38
+  },
+  {
+   "from": "Route32",
+   "dir": "down",
+   "to": "Route33",
+   "offset": -1,
+   "reciprocal": true,
+   "overlap_blocks": 42
+  },
+  {
+   "from": "Route33",
+   "dir": "up",
+   "to": "Route32",
+   "offset": 1,
+   "reciprocal": true,
+   "overlap_blocks": 42
+  },
+  {
+   "from": "Route33",
+   "dir": "left",
+   "to": "AzaleaTown",
+   "offset": -1,
+   "reciprocal": true,
+   "overlap_blocks": 35
+  },
+  {
+   "from": "Route34",
+   "dir": "up",
+   "to": "GoldenrodCity",
+   "offset": -7,
+   "reciprocal": true,
+   "overlap_blocks": 51
+  },
+  {
+   "from": "Route35",
+   "dir": "up",
+   "to": "Route36",
+   "offset": 16,
+   "reciprocal": true,
+   "overlap_blocks": 24
+  },
+  {
+   "from": "Route35",
+   "dir": "down",
+   "to": "GoldenrodCity",
+   "offset": -20,
+   "reciprocal": true,
+   "overlap_blocks": 38
+  },
+  {
+   "from": "Route36",
+   "dir": "down",
+   "to": "Route35",
+   "offset": -16,
+   "reciprocal": true,
+   "overlap_blocks": 24
+  },
+  {
+   "from": "Route36",
+   "dir": "right",
+   "to": "VioletCity",
+   "offset": 2,
+   "reciprocal": true,
+   "overlap_blocks": 28
+  },
+  {
+   "from": "Route36",
+   "dir": "up",
+   "to": "Route37",
+   "offset": 22,
+   "reciprocal": true,
+   "overlap_blocks": 44
+  },
+  {
+   "from": "Route37",
+   "dir": "down",
+   "to": "Route36",
+   "offset": -22,
+   "reciprocal": true,
+   "overlap_blocks": 44
+  },
+  {
+   "from": "Route37",
+   "dir": "up",
+   "to": "EcruteakCity",
+   "offset": -16,
+   "reciprocal": true,
+   "overlap_blocks": 44
+  },
+  {
+   "from": "Route38",
+   "dir": "left",
+   "to": "Route39",
+   "offset": 0,
+   "reciprocal": true,
+   "overlap_blocks": 50
+  },
+  {
+   "from": "Route38",
+   "dir": "right",
+   "to": "EcruteakCity",
+   "offset": -19,
+   "reciprocal": true,
+   "overlap_blocks": 42
+  },
+  {
+   "from": "Route39",
+   "dir": "right",
+   "to": "Route38",
+   "offset": 0,
+   "reciprocal": true,
+   "overlap_blocks": 50
+  },
+  {
+   "from": "Route39",
+   "dir": "down",
+   "to": "OlivineCity",
+   "offset": 6,
+   "reciprocal": true,
+   "overlap_blocks": 34
+  },
+  {
+   "from": "Route40",
+   "dir": "right",
+   "to": "OlivineCity",
+   "offset": -32,
+   "reciprocal": true,
+   "overlap_blocks": 40
+  },
+  {
+   "from": "Route40",
+   "dir": "down",
+   "to": "Route41",
+   "offset": -25,
+   "reciprocal": true,
+   "overlap_blocks": 34
+  },
+  {
+   "from": "Route41",
+   "dir": "up",
+   "to": "Route40",
+   "offset": 25,
+   "reciprocal": true,
+   "overlap_blocks": 34
+  },
+  {
+   "from": "Route41",
+   "dir": "left",
+   "to": "CianwoodCity",
+   "offset": 10,
+   "reciprocal": true,
+   "overlap_blocks": 61
+  },
+  {
+   "from": "Route42",
+   "dir": "right",
+   "to": "Mahoganytown",
+   "offset": -1,
+   "reciprocal": true,
+   "overlap_blocks": 26
+  },
+  {
+   "from": "Route42",
+   "dir": "left",
+   "to": "EcruteakCity",
+   "offset": -32,
+   "reciprocal": true,
+   "overlap_blocks": 26
+  },
+  {
+   "from": "Route43",
+   "dir": "down",
+   "to": "Mahoganytown",
+   "offset": -2,
+   "reciprocal": true,
+   "overlap_blocks": 34
+  },
+  {
+   "from": "Route43",
+   "dir": "up",
+   "to": "LakeOfRage",
+   "offset": -16,
+   "reciprocal": true,
+   "overlap_blocks": 34
+  },
+  {
+   "from": "Route43",
+   "dir": "up",
+   "to": "LakeOfRageLowTide",
+   "offset": -16,
+   "reciprocal": true,
+   "overlap_blocks": 34
+  },
+  {
+   "from": "Route44",
+   "dir": "left",
+   "to": "Mahoganytown",
+   "offset": 2,
+   "reciprocal": true,
+   "overlap_blocks": 28
+  },
+  {
+   "from": "Route44",
+   "dir": "right",
+   "to": "BlackthornCity",
+   "offset": 9,
+   "reciprocal": true,
+   "overlap_blocks": 27
+  },
+  {
+   "from": "Route45",
+   "dir": "up",
+   "to": "BlackthornCity",
+   "offset": 6,
+   "reciprocal": true,
+   "overlap_blocks": 40
+  },
+  {
+   "from": "Route45",
+   "dir": "left",
+   "to": "Route46",
+   "offset": 75,
+   "reciprocal": true,
+   "overlap_blocks": 25
+  },
+  {
+   "from": "Route46",
+   "dir": "right",
+   "to": "Route45",
+   "offset": -75,
+   "reciprocal": true,
+   "overlap_blocks": 25
+  },
+  {
+   "from": "Route46",
+   "dir": "down",
+   "to": "Route29",
+   "offset": -24,
+   "reciprocal": true,
+   "overlap_blocks": 27
+  },
+  {
+   "from": "Route47",
+   "dir": "up",
+   "to": "Route48",
+   "offset": 19,
+   "reciprocal": true,
+   "overlap_blocks": 55
+  },
+  {
+   "from": "Route48",
+   "dir": "down",
+   "to": "Route47",
+   "offset": -19,
+   "reciprocal": true,
+   "overlap_blocks": 55
+  },
+  {
+   "from": "Route26North",
+   "dir": "down",
+   "to": "Route26",
+   "offset": 0,
+   "reciprocal": true,
+   "overlap_blocks": 39
+  },
+  {
+   "from": "Route26North",
+   "dir": "left",
+   "to": "Route28",
+   "offset": -29,
+   "reciprocal": true,
+   "overlap_blocks": 7
+  },
+  {
+   "from": "LakeOfRage",
+   "dir": "down",
+   "to": "Route43",
+   "offset": 16,
+   "reciprocal": true,
+   "overlap_blocks": 34
+  },
+  {
+   "from": "LakeOfRageLowTide",
+   "dir": "down",
+   "to": "Route43",
+   "offset": 16,
+   "reciprocal": true,
+   "overlap_blocks": 34
+  }
+ ]
+}

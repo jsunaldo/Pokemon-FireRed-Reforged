@@ -1,0 +1,398 @@
+{
+ "NewBarkTown": {
+  "id": "MAP_NEW_BARK_TOWN",
+  "hns_music": "MUS_HG_NEW_BARK",
+  "hns_mapsec": "MAPSEC_NEW_BARK_TOWN",
+  "fr_music": "MUS_PALLET",
+  "size": [
+   30,
+   39
+  ],
+  "hns_weather": "WEATHER_NONE"
+ },
+ "CherrygroveCity": {
+  "id": "MAP_CHERRYGROVE_CITY",
+  "hns_music": "MUS_HG_CHERRYGROVE",
+  "hns_mapsec": "MAPSEC_CHERRYGROVE_CITY",
+  "fr_music": "MUS_CELADON",
+  "size": [
+   65,
+   42
+  ],
+  "hns_weather": "WEATHER_NONE"
+ },
+ "VioletCity": {
+  "id": "MAP_VIOLET_CITY",
+  "hns_music": "MUS_HG_VIOLET",
+  "hns_mapsec": "MAPSEC_VIOLET_CITY",
+  "fr_music": "MUS_CELADON",
+  "size": [
+   54,
+   55
+  ],
+  "hns_weather": "WEATHER_NONE"
+ },
+ "AzaleaTown": {
+  "id": "MAP_AZALEA_TOWN",
+  "hns_music": "MUS_HG_AZALEA",
+  "hns_mapsec": "MAPSEC_AZALEA_TOWN",
+  "fr_music": "MUS_PALLET",
+  "size": [
+   62,
+   36
+  ],
+  "hns_weather": "WEATHER_NONE"
+ },
+ "GoldenrodCity": {
+  "id": "MAP_GOLDENROD_CITY",
+  "hns_music": "MUS_HG_GOLDENROD",
+  "hns_mapsec": "MAPSEC_GOLDENROD_CITY",
+  "fr_music": "MUS_CELADON",
+  "size": [
+   58,
+   46
+  ],
+  "hns_weather": "WEATHER_NONE"
+ },
+ "EcruteakCity": {
+  "id": "MAP_ECRUTEAK_CITY",
+  "hns_music": "MUS_HG_ECRUTEAK",
+  "hns_mapsec": "MAPSEC_ECRUTEAK_CITY",
+  "fr_music": "MUS_CELADON",
+  "size": [
+   66,
+   61
+  ],
+  "hns_weather": "WEATHER_NONE"
+ },
+ "OlivineCity": {
+  "id": "MAP_OLIVINE_CITY",
+  "hns_music": "MUS_HG_VIOLET",
+  "hns_mapsec": "MAPSEC_OLIVINE_CITY",
+  "fr_music": "MUS_CELADON",
+  "size": [
+   52,
+   72
+  ],
+  "hns_weather": "WEATHER_RAIN"
+ },
+ "CianwoodCity": {
+  "id": "MAP_CIANWOOD_CITY",
+  "hns_music": "MUS_HG_CIANWOOD",
+  "hns_mapsec": "MAPSEC_CIANWOOD_CITY",
+  "fr_music": "MUS_CELADON",
+  "size": [
+   37,
+   61
+  ],
+  "hns_weather": "WEATHER_RAIN"
+ },
+ "Mahoganytown": {
+  "id": "MAP_MAHOGANYTOWN",
+  "hns_music": "MUS_HG_CHERRYGROVE",
+  "hns_mapsec": "MAPSEC_MAHOGANY_TOWN",
+  "fr_music": "MUS_PALLET",
+  "size": [
+   44,
+   28
+  ],
+  "hns_weather": "WEATHER_NONE"
+ },
+ "BlackthornCity": {
+  "id": "MAP_BLACKTHORN_CITY",
+  "hns_music": "MUS_HG_AZALEA",
+  "hns_mapsec": "MAPSEC_BLACKTHORN_CITY",
+  "fr_music": "MUS_CELADON",
+  "size": [
+   59,
+   60
+  ],
+  "hns_weather": "WEATHER_NONE"
+ },
+ "Route26": {
+  "id": "MAP_ROUTE26",
+  "hns_music": "MUS_HG_ROUTE26",
+  "hns_mapsec": "MAPSEC_ROUTE_26",
+  "fr_music": "MUS_ROUTE1",
+  "size": [
+   39,
+   81
+  ],
+  "hns_weather": "WEATHER_NONE"
+ },
+ "Route27": {
+  "id": "MAP_ROUTE27",
+  "hns_music": "MUS_HG_ROUTE26",
+  "hns_mapsec": "MAPSEC_ROUTE_27",
+  "fr_music": "MUS_ROUTE1",
+  "size": [
+   160,
+   40
+  ],
+  "hns_weather": "WEATHER_NONE"
+ },
+ "Route28": {
+  "id": "MAP_ROUTE28",
+  "hns_music": "MUS_HG_ROUTE26",
+  "hns_mapsec": "MAPSEC_ROUTE_28",
+  "fr_music": "MUS_ROUTE1",
+  "size": [
+   67,
+   36
+  ],
+  "hns_weather": "WEATHER_NONE"
+ },
+ "Route29": {
+  "id": "MAP_ROUTE29",
+  "hns_music": "MUS_HG_ROUTE29",
+  "hns_mapsec": "MAPSEC_ROUTE_29",
+  "fr_music": "MUS_ROUTE1",
+  "size": [
+   70,
+   32
+  ],
+  "hns_weather": "WEATHER_NONE"
+ },
+ "Route30": {
+  "id": "MAP_ROUTE30",
+  "hns_music": "MUS_HG_ROUTE30",
+  "hns_mapsec": "MAPSEC_ROUTE_30",
+  "fr_music": "MUS_ROUTE1",
+  "size": [
+   58,
+   58
+  ],
+  "hns_weather": "WEATHER_NONE"
+ },
+ "Route31": {
+  "id": "MAP_ROUTE31",
+  "hns_music": "MUS_HG_ROUTE30",
+  "hns_mapsec": "MAPSEC_ROUTE_31",
+  "fr_music": "MUS_ROUTE1",
+  "size": [
+   60,
+   23
+  ],
+  "hns_weather": "WEATHER_NONE"
+ },
+ "Route32": {
+  "id": "MAP_ROUTE32",
+  "hns_music": "MUS_HG_ROUTE30",
+  "hns_mapsec": "MAPSEC_ROUTE_32",
+  "fr_music": "MUS_ROUTE1",
+  "size": [
+   42,
+   103
+  ],
+  "hns_weather": "WEATHER_NONE"
+ },
+ "Route33": {
+  "id": "MAP_ROUTE33",
+  "hns_music": "MUS_HG_ROUTE30",
+  "hns_mapsec": "MAPSEC_ROUTE_33",
+  "fr_music": "MUS_ROUTE1",
+  "size": [
+   44,
+   40
+  ],
+  "hns_weather": "WEATHER_NONE"
+ },
+ "Route34": {
+  "id": "MAP_ROUTE34",
+  "hns_music": "MUS_HG_ROUTE34",
+  "hns_mapsec": "MAPSEC_ROUTE_34",
+  "fr_music": "MUS_ROUTE1",
+  "size": [
+   60,
+   90
+  ],
+  "hns_weather": "WEATHER_NONE"
+ },
+ "Route35": {
+  "id": "MAP_ROUTE35",
+  "hns_music": "MUS_HG_ROUTE34",
+  "hns_mapsec": "MAPSEC_ROUTE_35",
+  "fr_music": "MUS_ROUTE1",
+  "size": [
+   40,
+   49
+  ],
+  "hns_weather": "WEATHER_NONE"
+ },
+ "Route36": {
+  "id": "MAP_ROUTE36",
+  "hns_music": "MUS_HG_ROUTE34",
+  "hns_mapsec": "MAPSEC_ROUTE_36",
+  "fr_music": "MUS_ROUTE1",
+  "size": [
+   66,
+   30
+  ],
+  "hns_weather": "WEATHER_NONE"
+ },
+ "Route37": {
+  "id": "MAP_ROUTE37",
+  "hns_music": "MUS_HG_ROUTE34",
+  "hns_mapsec": "MAPSEC_ROUTE_37",
+  "fr_music": "MUS_ROUTE1",
+  "size": [
+   44,
+   41
+  ],
+  "hns_weather": "WEATHER_NONE"
+ },
+ "Route38": {
+  "id": "MAP_ROUTE38",
+  "hns_music": "MUS_HG_ROUTE38",
+  "hns_mapsec": "MAPSEC_ROUTE_38",
+  "fr_music": "MUS_ROUTE1",
+  "size": [
+   52,
+   50
+  ],
+  "hns_weather": "WEATHER_NONE"
+ },
+ "Route39": {
+  "id": "MAP_ROUTE39",
+  "hns_music": "MUS_HG_ROUTE38",
+  "hns_mapsec": "MAPSEC_ROUTE_39",
+  "fr_music": "MUS_ROUTE1",
+  "size": [
+   40,
+   54
+  ],
+  "hns_weather": "WEATHER_NONE"
+ },
+ "Route40": {
+  "id": "MAP_ROUTE40",
+  "hns_music": "MUS_HG_ROUTE38",
+  "hns_mapsec": "MAPSEC_ROUTE_40",
+  "fr_music": "MUS_ROUTE1",
+  "size": [
+   34,
+   71
+  ],
+  "hns_weather": "WEATHER_RAIN"
+ },
+ "Route41": {
+  "id": "MAP_ROUTE41",
+  "hns_music": "MUS_HG_ROUTE38",
+  "hns_mapsec": "MAPSEC_ROUTE_41",
+  "fr_music": "MUS_ROUTE1",
+  "size": [
+   74,
+   89
+  ],
+  "hns_weather": "WEATHER_RAIN_THUNDERSTORM"
+ },
+ "Route42": {
+  "id": "MAP_ROUTE42",
+  "hns_music": "MUS_HG_ROUTE42",
+  "hns_mapsec": "MAPSEC_ROUTE_42",
+  "fr_music": "MUS_ROUTE1",
+  "size": [
+   76,
+   26
+  ],
+  "hns_weather": "WEATHER_NONE"
+ },
+ "Route43": {
+  "id": "MAP_ROUTE43",
+  "hns_music": "MUS_HG_ROUTE42",
+  "hns_mapsec": "MAPSEC_ROUTE_43",
+  "fr_music": "MUS_ROUTE1",
+  "size": [
+   34,
+   53
+  ],
+  "hns_weather": "WEATHER_NONE"
+ },
+ "Route44": {
+  "id": "MAP_ROUTE44",
+  "hns_music": "MUS_HG_ROUTE42",
+  "hns_mapsec": "MAPSEC_ROUTE_44",
+  "fr_music": "MUS_ROUTE1",
+  "size": [
+   78,
+   36
+  ],
+  "hns_weather": "WEATHER_NONE"
+ },
+ "Route45": {
+  "id": "MAP_ROUTE45",
+  "hns_music": "MUS_HG_ROUTE42",
+  "hns_mapsec": "MAPSEC_ROUTE_45",
+  "fr_music": "MUS_ROUTE1",
+  "size": [
+   46,
+   100
+  ],
+  "hns_weather": "WEATHER_NONE"
+ },
+ "Route46": {
+  "id": "MAP_ROUTE46",
+  "hns_music": "MUS_HG_ROUTE42",
+  "hns_mapsec": "MAPSEC_ROUTE_46",
+  "fr_music": "MUS_ROUTE1",
+  "size": [
+   27,
+   46
+  ],
+  "hns_weather": "WEATHER_NONE"
+ },
+ "Route47": {
+  "id": "MAP_ROUTE47",
+  "hns_music": "MUS_HG_ROUTE47",
+  "hns_mapsec": "MAPSEC_ROUTE_47",
+  "fr_music": "MUS_ROUTE1",
+  "size": [
+   120,
+   61
+  ],
+  "hns_weather": "WEATHER_NONE"
+ },
+ "Route48": {
+  "id": "MAP_ROUTE48",
+  "hns_music": "MUS_HG_ROUTE47",
+  "hns_mapsec": "MAPSEC_ROUTE_48",
+  "fr_music": "MUS_ROUTE1",
+  "size": [
+   55,
+   32
+  ],
+  "hns_weather": "WEATHER_NONE"
+ },
+ "Route26North": {
+  "id": "MAP_ROUTE26NORTH",
+  "hns_music": "MUS_HG_ROUTE26",
+  "hns_mapsec": "MAPSEC_ROUTE_26",
+  "fr_music": "MUS_ROUTE1",
+  "size": [
+   39,
+   30
+  ],
+  "hns_weather": "WEATHER_NONE"
+ },
+ "LakeOfRage": {
+  "id": "MAP_LAKE_OF_RAGE",
+  "hns_music": "MUS_HG_ROUTE42",
+  "hns_mapsec": "MAPSEC_LAKE_OF_RAGE",
+  "fr_music": "MUS_CELADON",
+  "size": [
+   64,
+   47
+  ],
+  "hns_weather": "WEATHER_RAIN_THUNDERSTORM"
+ },
+ "LakeOfRageLowTide": {
+  "id": "MAP_LAKE_OF_RAGE_LOW_TIDE",
+  "hns_music": "MUS_HG_ROUTE42",
+  "hns_mapsec": "MAPSEC_LAKE_OF_RAGE",
+  "fr_music": "MUS_ROUTE1",
+  "size": [
+   64,
+   47
+  ],
+  "hns_weather": "WEATHER_NONE"
+ }
+}

@@ -1,0 +1,182 @@
+[
+ [
+  "warp+load NewBarkTown",
+  true,
+  "(15, 16)"
+ ],
+ [
+  "warp+load CherrygroveCity",
+  true,
+  "(32, 18)"
+ ],
+ [
+  "warp+load VioletCity",
+  true,
+  "(29, 34)"
+ ],
+ [
+  "warp+load AzaleaTown",
+  true,
+  "(31, 18)"
+ ],
+ [
+  "warp+load GoldenrodCity",
+  true,
+  "(29, 23)"
+ ],
+ [
+  "warp+load EcruteakCity",
+  true,
+  "(33, 30)"
+ ],
+ [
+  "warp+load OlivineCity",
+  true,
+  "(31, 36)"
+ ],
+ [
+  "warp+load CianwoodCity",
+  true,
+  "(13, 30)"
+ ],
+ [
+  "warp+load Mahoganytown",
+  true,
+  "(22, 14)"
+ ],
+ [
+  "warp+load BlackthornCity",
+  true,
+  "(29, 29)"
+ ],
+ [
+  "warp+load Route26",
+  true,
+  "(26, 42)"
+ ],
+ [
+  "warp+load Route27",
+  true,
+  "(88, 20)"
+ ],
+ [
+  "warp+load Route28",
+  true,
+  "(34, 7)"
+ ],
+ [
+  "warp+load Route29",
+  true,
+  "(35, 16)"
+ ],
+ [
+  "warp+load Route30",
+  true,
+  "(29, 31)"
+ ],
+ [
+  "warp+load Route31",
+  true,
+  "(30, 11)"
+ ],
+ [
+  "warp+load Route32",
+  true,
+  "(21, 51)"
+ ],
+ [
+  "warp+load Route33",
+  true,
+  "(22, 20)"
+ ],
+ [
+  "warp+load Route34",
+  true,
+  "(30, 47)"
+ ],
+ [
+  "warp+load Route35",
+  true,
+  "(20, 24)"
+ ],
+ [
+  "warp+load Route36",
+  true,
+  "(37, 15)"
+ ],
+ [
+  "warp+load Route37",
+  true,
+  "(22, 19)"
+ ],
+ [
+  "warp+load Route38",
+  true,
+  "(26, 25)"
+ ],
+ [
+  "warp+load Route39",
+  true,
+  "(20, 27)"
+ ],
+ [
+  "warp+load Route40",
+  true,
+  "(12, 3)"
+ ],
+ [
+  "warp+load Route41",
+  true,
+  "(7, 68)"
+ ],
+ [
+  "warp+load Route42",
+  true,
+  "(38, 13)"
+ ],
+ [
+  "warp+load Route43",
+  true,
+  "(19, 27)"
+ ],
+ [
+  "warp+load Route44",
+  true,
+  "(39, 24)"
+ ],
+ [
+  "warp+load Route45",
+  true,
+  "(23, 57)"
+ ],
+ [
+  "warp+load Route46",
+  true,
+  "(13, 23)"
+ ],
+ [
+  "warp+load Route47",
+  true,
+  "(58, 33)"
+ ],
+ [
+  "warp+load Route48",
+  true,
+  "(25, 15)"
+ ],
+ [
+  "warp+load Route26North",
+  true,
+  "(18, 16)"
+ ],
+ [
+  "warp+load LakeOfRage",
+  true,
+  "(32, 36)"
+ ],
+ [
+  "warp+load LakeOfRageLowTide",
+  true,
+  "(20, 23)"
+ ]
+]

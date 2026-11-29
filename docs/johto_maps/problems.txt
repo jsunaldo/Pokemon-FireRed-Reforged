@@ -1,0 +1,2 @@
+Route28 wild species SPECIES_AMBIPOM -> SPECIES_AIPOM (not in FR)
+Route28 wild species SPECIES_AMBIPOM -> SPECIES_AIPOM (not in FR)

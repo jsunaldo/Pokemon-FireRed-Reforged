@@ -1,0 +1,502 @@
+{
+ "NewBarkTown": {
+  "size_px": [
+   480,
+   624
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "CherrygroveCity": {
+  "size_px": [
+   1040,
+   672
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "VioletCity": {
+  "size_px": [
+   864,
+   880
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "AzaleaTown": {
+  "size_px": [
+   992,
+   576
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "GoldenrodCity": {
+  "size_px": [
+   928,
+   736
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "EcruteakCity": {
+  "size_px": [
+   1056,
+   976
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "OlivineCity": {
+  "size_px": [
+   832,
+   1152
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "CianwoodCity": {
+  "size_px": [
+   592,
+   976
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "Mahoganytown": {
+  "size_px": [
+   704,
+   448
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "BlackthornCity": {
+  "size_px": [
+   944,
+   960
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "Route26": {
+  "size_px": [
+   624,
+   1296
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "Route27": {
+  "size_px": [
+   2560,
+   640
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "Route28": {
+  "size_px": [
+   1072,
+   576
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "Route29": {
+  "size_px": [
+   1120,
+   512
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "Route30": {
+  "size_px": [
+   928,
+   928
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "Route31": {
+  "size_px": [
+   960,
+   368
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "Route32": {
+  "size_px": [
+   672,
+   1648
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "Route33": {
+  "size_px": [
+   704,
+   640
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "Route34": {
+  "size_px": [
+   960,
+   1440
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "Route35": {
+  "size_px": [
+   640,
+   784
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "Route36": {
+  "size_px": [
+   1056,
+   480
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "Route37": {
+  "size_px": [
+   704,
+   656
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "Route38": {
+  "size_px": [
+   832,
+   800
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "Route39": {
+  "size_px": [
+   640,
+   864
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [
+    [
+     0,
+     9,
+     "tile 915 missing"
+    ],
+    [
+     2,
+     9,
+     "tile 915 missing"
+    ],
+    [
+     4,
+     9,
+     "tile 915 missing"
+    ]
+   ],
+   [
+    [
+     0,
+     9,
+     "tile 915 missing"
+    ],
+    [
+     2,
+     9,
+     "tile 915 missing"
+    ],
+    [
+     4,
+     9,
+     "tile 915 missing"
+    ]
+   ]
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "Route40": {
+  "size_px": [
+   544,
+   1136
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "Route41": {
+  "size_px": [
+   1184,
+   1424
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "Route42": {
+  "size_px": [
+   1216,
+   416
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "Route43": {
+  "size_px": [
+   544,
+   848
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "Route44": {
+  "size_px": [
+   1248,
+   576
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "Route45": {
+  "size_px": [
+   736,
+   1600
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "Route46": {
+  "size_px": [
+   432,
+   736
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "Route47": {
+  "size_px": [
+   1920,
+   976
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "Route48": {
+  "size_px": [
+   880,
+   512
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "Route26North": {
+  "size_px": [
+   624,
+   480
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "LakeOfRage": {
+  "size_px": [
+   1024,
+   752
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "LakeOfRageLowTide": {
+  "size_px": [
+   1024,
+   752
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ }
+}

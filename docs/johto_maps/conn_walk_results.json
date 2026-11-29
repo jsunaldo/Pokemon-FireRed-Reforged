@@ -1,0 +1,31 @@
+[
+ {
+  "conn": "NewBarkTown left -> Route29",
+  "pass": true
+ },
+ {
+  "conn": "CherrygroveCity up -> Route30",
+  "pass": true
+ },
+ {
+  "conn": "VioletCity down -> Route32",
+  "pass": true
+ },
+ {
+  "conn": "Route35 up -> Route36",
+  "pass": true
+ },
+ {
+  "conn": "Route45 left -> Route46 (offset 75)",
+  "pass": true
+ },
+ {
+  "conn": "Route26 left -> Route27 (offset 42)",
+  "pass": true
+ },
+ {
+  "conn": "Route27 right -> Route26",
+  "pass": null,
+  "note": "not walked: harness warp coords are s8 (Route27 is 160 wide) and no clear row; reverse direction passes; data check reciprocal"
+ }
+]
