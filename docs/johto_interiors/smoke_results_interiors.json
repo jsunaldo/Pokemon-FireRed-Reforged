@@ -1,0 +1,4527 @@
+{
+ "AzaleaTown_Gym": {
+  "ok": true,
+  "pos": [
+   12,
+   30
+  ],
+  "spot": [
+   12,
+   30
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 1,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 0,
+   "locked": false,
+   "battle": false,
+   "tick": 983,
+   "vb": 983,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_AzaleaTown_Gym.png"
+ },
+ "AzaleaTown_House1": {
+  "ok": true,
+  "pos": [
+   5,
+   5
+  ],
+  "spot": [
+   5,
+   5
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 2,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 1,
+   "locked": false,
+   "battle": false,
+   "tick": 1188,
+   "vb": 1188,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_AzaleaTown_House1.png"
+ },
+ "AzaleaTown_KurtsHouse": {
+  "ok": true,
+  "pos": [
+   12,
+   7
+  ],
+  "spot": [
+   12,
+   7
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 3,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 2,
+   "locked": false,
+   "battle": false,
+   "tick": 1382,
+   "vb": 1382,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_AzaleaTown_KurtsHouse.png"
+ },
+ "AzaleaTown_Mart": {
+  "ok": true,
+  "pos": [
+   7,
+   6
+  ],
+  "spot": [
+   7,
+   6
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 4,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 3,
+   "locked": false,
+   "battle": false,
+   "tick": 1568,
+   "vb": 1568,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_AzaleaTown_Mart.png"
+ },
+ "AzaleaTown_PokemonCenter": {
+  "ok": true,
+  "pos": [
+   8,
+   5
+  ],
+  "spot": [
+   8,
+   5
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 5,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 4,
+   "locked": false,
+   "battle": false,
+   "tick": 1760,
+   "vb": 1761,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_AzaleaTown_PokemonCenter.png"
+ },
+ "BellchimeTrail": {
+  "ok": true,
+  "pos": [
+   35,
+   34
+  ],
+  "spot": [
+   35,
+   34
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 6,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 5,
+   "locked": false,
+   "battle": false,
+   "tick": 1972,
+   "vb": 1972,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_BellchimeTrail.png"
+ },
+ "BlackthornCity_Gym": {
+  "ok": true,
+  "pos": [
+   18,
+   33
+  ],
+  "spot": [
+   18,
+   33
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 7,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 6,
+   "locked": false,
+   "battle": false,
+   "tick": 2177,
+   "vb": 2177,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_BlackthornCity_Gym.png"
+ },
+ "BlackthornCity_House1": {
+  "ok": true,
+  "pos": [
+   6,
+   7
+  ],
+  "spot": [
+   6,
+   7
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 8,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 7,
+   "locked": false,
+   "battle": false,
+   "tick": 2368,
+   "vb": 2368,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_BlackthornCity_House1.png"
+ },
+ "BlackthornCity_House2": {
+  "ok": true,
+  "pos": [
+   6,
+   7
+  ],
+  "spot": [
+   6,
+   7
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 9,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 8,
+   "locked": false,
+   "battle": false,
+   "tick": 2563,
+   "vb": 2564,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_BlackthornCity_House2.png"
+ },
+ "BlackthornCity_House3": {
+  "ok": true,
+  "pos": [
+   6,
+   7
+  ],
+  "spot": [
+   6,
+   7
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 10,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 9,
+   "locked": false,
+   "battle": false,
+   "tick": 2758,
+   "vb": 2758,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_BlackthornCity_House3.png"
+ },
+ "BlackthornCity_Mart": {
+  "ok": true,
+  "pos": [
+   7,
+   6
+  ],
+  "spot": [
+   7,
+   6
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 11,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 10,
+   "locked": false,
+   "battle": false,
+   "tick": 2971,
+   "vb": 2971,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_BlackthornCity_Mart.png"
+ },
+ "BlackthornCity_PokemonCenter": {
+  "ok": true,
+  "pos": [
+   8,
+   5
+  ],
+  "spot": [
+   8,
+   5
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 12,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 11,
+   "locked": false,
+   "battle": false,
+   "tick": 3167,
+   "vb": 3167,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_BlackthornCity_PokemonCenter.png"
+ },
+ "BurnedTower_1F": {
+  "ok": true,
+  "pos": [
+   13,
+   15
+  ],
+  "spot": [
+   13,
+   15
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 13,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 12,
+   "locked": false,
+   "battle": false,
+   "tick": 3395,
+   "vb": 3395,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_BurnedTower_1F.png"
+ },
+ "BurnedTower_B1F": {
+  "ok": true,
+  "pos": [
+   18,
+   12
+  ],
+  "spot": [
+   18,
+   12
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 14,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 13,
+   "locked": false,
+   "battle": false,
+   "tick": 3590,
+   "vb": 3590,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_BurnedTower_B1F.png"
+ },
+ "CherrygroveCity_House1": {
+  "ok": true,
+  "pos": [
+   6,
+   7
+  ],
+  "spot": [
+   6,
+   7
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 15,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 14,
+   "locked": false,
+   "battle": false,
+   "tick": 3812,
+   "vb": 3812,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_CherrygroveCity_House1.png"
+ },
+ "CherrygroveCity_House2": {
+  "ok": true,
+  "pos": [
+   6,
+   7
+  ],
+  "spot": [
+   6,
+   7
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 16,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 15,
+   "locked": false,
+   "battle": false,
+   "tick": 4009,
+   "vb": 4009,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_CherrygroveCity_House2.png"
+ },
+ "CherrygroveCity_House3": {
+  "ok": true,
+  "pos": [
+   6,
+   7
+  ],
+  "spot": [
+   6,
+   7
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 17,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 16,
+   "locked": false,
+   "battle": false,
+   "tick": 4210,
+   "vb": 4210,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_CherrygroveCity_House3.png"
+ },
+ "CherrygroveCity_Mart": {
+  "ok": true,
+  "pos": [
+   7,
+   6
+  ],
+  "spot": [
+   7,
+   6
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 18,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 17,
+   "locked": false,
+   "battle": false,
+   "tick": 4415,
+   "vb": 4415,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_CherrygroveCity_Mart.png"
+ },
+ "CherrygroveCity_PokemonCenter": {
+  "ok": true,
+  "pos": [
+   8,
+   5
+  ],
+  "spot": [
+   8,
+   5
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 19,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 18,
+   "locked": false,
+   "battle": false,
+   "tick": 4618,
+   "vb": 4618,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_CherrygroveCity_PokemonCenter.png"
+ },
+ "CianwoodGym": {
+  "ok": true,
+  "pos": [
+   5,
+   14
+  ],
+  "spot": [
+   5,
+   14
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 20,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 19,
+   "locked": false,
+   "battle": false,
+   "tick": 4816,
+   "vb": 4816,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_CianwoodGym.png"
+ },
+ "CianwoodHouse1": {
+  "ok": true,
+  "pos": [
+   6,
+   7
+  ],
+  "spot": [
+   6,
+   7
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 21,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 20,
+   "locked": false,
+   "battle": false,
+   "tick": 5006,
+   "vb": 5006,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_CianwoodHouse1.png"
+ },
+ "CianwoodHouse2": {
+  "ok": true,
+  "pos": [
+   6,
+   7
+  ],
+  "spot": [
+   6,
+   7
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 22,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 21,
+   "locked": false,
+   "battle": false,
+   "tick": 5209,
+   "vb": 5209,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_CianwoodHouse2.png"
+ },
+ "CianwoodHouse3": {
+  "ok": true,
+  "pos": [
+   6,
+   7
+  ],
+  "spot": [
+   6,
+   7
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 23,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 22,
+   "locked": false,
+   "battle": false,
+   "tick": 5408,
+   "vb": 5408,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_CianwoodHouse3.png"
+ },
+ "CianwoodPokecenter": {
+  "ok": true,
+  "pos": [
+   8,
+   5
+  ],
+  "spot": [
+   8,
+   5
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 24,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 23,
+   "locked": false,
+   "battle": false,
+   "tick": 5613,
+   "vb": 5613,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_CianwoodPokecenter.png"
+ },
+ "CianwoodShop": {
+  "ok": true,
+  "pos": [
+   6,
+   10
+  ],
+  "spot": [
+   6,
+   10
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 25,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 24,
+   "locked": false,
+   "battle": false,
+   "tick": 5821,
+   "vb": 5821,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_CianwoodShop.png"
+ },
+ "CliffEdgeCave": {
+  "ok": true,
+  "pos": [
+   22,
+   14
+  ],
+  "spot": [
+   22,
+   14
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 26,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 25,
+   "locked": false,
+   "battle": false,
+   "tick": 6057,
+   "vb": 6058,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_CliffEdgeCave.png"
+ },
+ "CliffEdgeGate": {
+  "ok": true,
+  "pos": [
+   20,
+   15
+  ],
+  "spot": [
+   20,
+   15
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 27,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 26,
+   "locked": false,
+   "battle": false,
+   "tick": 6264,
+   "vb": 6264,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_CliffEdgeGate.png"
+ },
+ "DarkCave_NorthSide": {
+  "ok": true,
+  "pos": [
+   28,
+   22
+  ],
+  "spot": [
+   28,
+   22
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 28,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 27,
+   "locked": false,
+   "battle": false,
+   "tick": 6468,
+   "vb": 6468,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_DarkCave_NorthSide.png"
+ },
+ "DarkCave_SouthSide": {
+  "ok": true,
+  "pos": [
+   39,
+   21
+  ],
+  "spot": [
+   39,
+   21
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 29,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 28,
+   "locked": false,
+   "battle": false,
+   "tick": 6680,
+   "vb": 6681,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_DarkCave_SouthSide.png"
+ },
+ "DragonsDen_Cavern": {
+  "ok": true,
+  "pos": [
+   31,
+   34
+  ],
+  "spot": [
+   31,
+   34
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 30,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 29,
+   "locked": false,
+   "battle": false,
+   "tick": 6876,
+   "vb": 6876,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_DragonsDen_Cavern.png"
+ },
+ "DragonsDen_Entrance": {
+  "ok": true,
+  "pos": [
+   5,
+   5
+  ],
+  "spot": [
+   5,
+   5
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 31,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 30,
+   "locked": false,
+   "battle": false,
+   "tick": 7084,
+   "vb": 7085,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_DragonsDen_Entrance.png"
+ },
+ "DragonsDen_Shrine": {
+  "ok": true,
+  "pos": [
+   6,
+   9
+  ],
+  "spot": [
+   6,
+   9
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 32,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 31,
+   "locked": false,
+   "battle": false,
+   "tick": 7290,
+   "vb": 7290,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_DragonsDen_Shrine.png"
+ },
+ "EcruteakCity_Gym": {
+  "ok": true,
+  "pos": [
+   11,
+   12
+  ],
+  "spot": [
+   11,
+   12
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 33,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 32,
+   "locked": false,
+   "battle": false,
+   "tick": 7500,
+   "vb": 7500,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_EcruteakCity_Gym.png"
+ },
+ "EcruteakCity_House1": {
+  "ok": true,
+  "pos": [
+   6,
+   7
+  ],
+  "spot": [
+   6,
+   7
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 34,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 33,
+   "locked": false,
+   "battle": false,
+   "tick": 7694,
+   "vb": 7694,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_EcruteakCity_House1.png"
+ },
+ "EcruteakCity_House2": {
+  "ok": true,
+  "pos": [
+   6,
+   7
+  ],
+  "spot": [
+   6,
+   7
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 35,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 34,
+   "locked": false,
+   "battle": false,
+   "tick": 7898,
+   "vb": 7898,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_EcruteakCity_House2.png"
+ },
+ "EcruteakCity_Mart": {
+  "ok": true,
+  "pos": [
+   7,
+   6
+  ],
+  "spot": [
+   7,
+   6
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 36,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 35,
+   "locked": false,
+   "battle": false,
+   "tick": 8097,
+   "vb": 8097,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_EcruteakCity_Mart.png"
+ },
+ "EcruteakCity_PokemonCenter": {
+  "ok": true,
+  "pos": [
+   8,
+   5
+  ],
+  "spot": [
+   8,
+   5
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 37,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 36,
+   "locked": false,
+   "battle": false,
+   "tick": 8293,
+   "vb": 8293,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_EcruteakCity_PokemonCenter.png"
+ },
+ "EcruteakCity_SageOffice1": {
+  "ok": true,
+  "pos": [
+   9,
+   3
+  ],
+  "spot": [
+   9,
+   3
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 38,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 37,
+   "locked": false,
+   "battle": false,
+   "tick": 8490,
+   "vb": 8490,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_EcruteakCity_SageOffice1.png"
+ },
+ "EcruteakCity_SageOffice2": {
+  "ok": true,
+  "pos": [
+   5,
+   8
+  ],
+  "spot": [
+   5,
+   8
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 39,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 38,
+   "locked": false,
+   "battle": false,
+   "tick": 8699,
+   "vb": 8700,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_EcruteakCity_SageOffice2.png"
+ },
+ "EcruteakCity_Theater": {
+  "ok": true,
+  "pos": [
+   10,
+   10
+  ],
+  "spot": [
+   10,
+   10
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 40,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 39,
+   "locked": false,
+   "battle": false,
+   "tick": 8902,
+   "vb": 8902,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_EcruteakCity_Theater.png"
+ },
+ "EmbeddedTower": {
+  "ok": true,
+  "pos": [
+   14,
+   15
+  ],
+  "spot": [
+   14,
+   15
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 41,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 40,
+   "locked": false,
+   "battle": false,
+   "tick": 9135,
+   "vb": 9135,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_EmbeddedTower.png"
+ },
+ "Gate_AzaleaTown_IlexForest": {
+  "ok": true,
+  "pos": [
+   6,
+   5
+  ],
+  "spot": [
+   6,
+   5
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 42,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 41,
+   "locked": false,
+   "battle": false,
+   "tick": 9356,
+   "vb": 9356,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_Gate_AzaleaTown_IlexForest.png"
+ },
+ "Gate_EcruteakCity_Route38": {
+  "ok": true,
+  "pos": [
+   6,
+   5
+  ],
+  "spot": [
+   6,
+   5
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 43,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 42,
+   "locked": false,
+   "battle": false,
+   "tick": 9550,
+   "vb": 9550,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_Gate_EcruteakCity_Route38.png"
+ },
+ "Gate_EcruteakCity_Route42": {
+  "ok": true,
+  "pos": [
+   6,
+   5
+  ],
+  "spot": [
+   6,
+   5
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 44,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 43,
+   "locked": false,
+   "battle": false,
+   "tick": 9755,
+   "vb": 9755,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_Gate_EcruteakCity_Route42.png"
+ },
+ "Gate_GoldenrodCity_Route35": {
+  "ok": true,
+  "pos": [
+   7,
+   6
+  ],
+  "spot": [
+   7,
+   6
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 45,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 44,
+   "locked": false,
+   "battle": false,
+   "tick": 9950,
+   "vb": 9950,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_Gate_GoldenrodCity_Route35.png"
+ },
+ "Gate_IlexForest_Route34": {
+  "ok": true,
+  "pos": [
+   7,
+   6
+  ],
+  "spot": [
+   7,
+   6
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 46,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 45,
+   "locked": false,
+   "battle": false,
+   "tick": 10158,
+   "vb": 10158,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_Gate_IlexForest_Route34.png"
+ },
+ "Gate_MahoganyTown_Route43": {
+  "ok": true,
+  "pos": [
+   7,
+   6
+  ],
+  "spot": [
+   7,
+   6
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 47,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 46,
+   "locked": false,
+   "battle": false,
+   "tick": 10361,
+   "vb": 10361,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_Gate_MahoganyTown_Route43.png"
+ },
+ "Gate_NationalPark": {
+  "ok": true,
+  "pos": [
+   25,
+   9
+  ],
+  "spot": [
+   25,
+   9
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 48,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 47,
+   "locked": false,
+   "battle": false,
+   "tick": 10565,
+   "vb": 10565,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_Gate_NationalPark.png"
+ },
+ "Gate_Route29_Route46": {
+  "ok": true,
+  "pos": [
+   7,
+   6
+  ],
+  "spot": [
+   7,
+   6
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 49,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 48,
+   "locked": false,
+   "battle": false,
+   "tick": 10750,
+   "vb": 10750,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_Gate_Route29_Route46.png"
+ },
+ "Gate_Route31_VioletCity": {
+  "ok": true,
+  "pos": [
+   6,
+   5
+  ],
+  "spot": [
+   6,
+   5
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 50,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 49,
+   "locked": false,
+   "battle": false,
+   "tick": 10947,
+   "vb": 10947,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_Gate_Route31_VioletCity.png"
+ },
+ "Gate_Route40_TrainerHill_Courtyard": {
+  "ok": true,
+  "pos": [
+   7,
+   6
+  ],
+  "spot": [
+   7,
+   6
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 51,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 50,
+   "locked": false,
+   "battle": false,
+   "tick": 11149,
+   "vb": 11150,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_Gate_Route40_TrainerHill_Courtyard.png"
+ },
+ "Gate_Route43": {
+  "ok": true,
+  "pos": [
+   7,
+   6
+  ],
+  "spot": [
+   7,
+   6
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 52,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 51,
+   "locked": false,
+   "battle": false,
+   "tick": 11365,
+   "vb": 11365,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_Gate_Route43.png"
+ },
+ "Gate_RuinsOfAlph_Route32": {
+  "ok": true,
+  "pos": [
+   6,
+   5
+  ],
+  "spot": [
+   6,
+   5
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 53,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 52,
+   "locked": false,
+   "battle": false,
+   "tick": 11566,
+   "vb": 11566,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_Gate_RuinsOfAlph_Route32.png"
+ },
+ "Gate_RuinsOfAlph_Route36": {
+  "ok": true,
+  "pos": [
+   7,
+   6
+  ],
+  "spot": [
+   7,
+   6
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 54,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 53,
+   "locked": false,
+   "battle": false,
+   "tick": 11785,
+   "vb": 11785,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_Gate_RuinsOfAlph_Route36.png"
+ },
+ "GoldenrodCity_BikeShop": {
+  "ok": true,
+  "pos": [
+   5,
+   5
+  ],
+  "spot": [
+   5,
+   5
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 55,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 54,
+   "locked": false,
+   "battle": false,
+   "tick": 11988,
+   "vb": 11988,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_GoldenrodCity_BikeShop.png"
+ },
+ "GoldenrodCity_BillsHouse": {
+  "ok": true,
+  "pos": [
+   6,
+   7
+  ],
+  "spot": [
+   6,
+   7
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 56,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 55,
+   "locked": false,
+   "battle": false,
+   "tick": 12185,
+   "vb": 12186,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_GoldenrodCity_BillsHouse.png"
+ },
+ "GoldenrodCity_DepartmentStoreBasement": {
+  "ok": true,
+  "pos": [
+   11,
+   12
+  ],
+  "spot": [
+   11,
+   12
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 57,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 56,
+   "locked": false,
+   "battle": false,
+   "tick": 12393,
+   "vb": 12393,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_GoldenrodCity_DepartmentStoreBasement.png"
+ },
+ "GoldenrodCity_DepartmentStoreElevator": {
+  "ok": true,
+  "pos": [
+   2,
+   3
+  ],
+  "spot": [
+   2,
+   3
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 58,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 57,
+   "locked": false,
+   "battle": false,
+   "tick": 12593,
+   "vb": 12593,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_GoldenrodCity_DepartmentStoreElevator.png"
+ },
+ "GoldenrodCity_DepartmentStore_1F": {
+  "ok": true,
+  "pos": [
+   16,
+   8
+  ],
+  "spot": [
+   16,
+   8
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 59,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 58,
+   "locked": false,
+   "battle": false,
+   "tick": 12785,
+   "vb": 12785,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_GoldenrodCity_DepartmentStore_1F.png"
+ },
+ "GoldenrodCity_DepartmentStore_2F": {
+  "ok": true,
+  "pos": [
+   16,
+   8
+  ],
+  "spot": [
+   16,
+   8
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 60,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 59,
+   "locked": false,
+   "battle": false,
+   "tick": 12991,
+   "vb": 12991,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_GoldenrodCity_DepartmentStore_2F.png"
+ },
+ "GoldenrodCity_DepartmentStore_3F": {
+  "ok": true,
+  "pos": [
+   17,
+   9
+  ],
+  "spot": [
+   17,
+   9
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 61,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 60,
+   "locked": false,
+   "battle": false,
+   "tick": 13197,
+   "vb": 13197,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_GoldenrodCity_DepartmentStore_3F.png"
+ },
+ "GoldenrodCity_DepartmentStore_4F": {
+  "ok": true,
+  "pos": [
+   17,
+   9
+  ],
+  "spot": [
+   17,
+   9
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 62,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 61,
+   "locked": false,
+   "battle": false,
+   "tick": 13394,
+   "vb": 13394,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_GoldenrodCity_DepartmentStore_4F.png"
+ },
+ "GoldenrodCity_DepartmentStore_5F": {
+  "ok": true,
+  "pos": [
+   16,
+   8
+  ],
+  "spot": [
+   16,
+   8
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 63,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 62,
+   "locked": false,
+   "battle": false,
+   "tick": 13598,
+   "vb": 13598,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_GoldenrodCity_DepartmentStore_5F.png"
+ },
+ "GoldenrodCity_DepartmentStore_6F": {
+  "ok": true,
+  "pos": [
+   16,
+   9
+  ],
+  "spot": [
+   16,
+   9
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 64,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 63,
+   "locked": false,
+   "battle": false,
+   "tick": 13795,
+   "vb": 13795,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_GoldenrodCity_DepartmentStore_6F.png"
+ },
+ "GoldenrodCity_DepartmentStore_7F": {
+  "ok": true,
+  "pos": [
+   16,
+   10
+  ],
+  "spot": [
+   16,
+   10
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 65,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 64,
+   "locked": false,
+   "battle": false,
+   "tick": 13988,
+   "vb": 13988,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_GoldenrodCity_DepartmentStore_7F.png"
+ },
+ "GoldenrodCity_FlowerShop": {
+  "ok": true,
+  "pos": [
+   5,
+   5
+  ],
+  "spot": [
+   5,
+   5
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 66,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 65,
+   "locked": false,
+   "battle": false,
+   "tick": 14190,
+   "vb": 14190,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_GoldenrodCity_FlowerShop.png"
+ },
+ "GoldenrodCity_GameCorner": {
+  "ok": true,
+  "pos": [
+   10,
+   7
+  ],
+  "spot": [
+   10,
+   7
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 67,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 66,
+   "locked": false,
+   "battle": false,
+   "tick": 14389,
+   "vb": 14389,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_GoldenrodCity_GameCorner.png"
+ },
+ "GoldenrodCity_Gym": {
+  "ok": true,
+  "pos": [
+   19,
+   13
+  ],
+  "spot": [
+   19,
+   13
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 68,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 67,
+   "locked": false,
+   "battle": false,
+   "tick": 14590,
+   "vb": 14590,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_GoldenrodCity_Gym.png"
+ },
+ "GoldenrodCity_House1": {
+  "ok": true,
+  "pos": [
+   6,
+   7
+  ],
+  "spot": [
+   6,
+   7
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 69,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 68,
+   "locked": false,
+   "battle": false,
+   "tick": 14787,
+   "vb": 14788,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_GoldenrodCity_House1.png"
+ },
+ "GoldenrodCity_House2": {
+  "ok": true,
+  "pos": [
+   6,
+   7
+  ],
+  "spot": [
+   6,
+   7
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 70,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 69,
+   "locked": false,
+   "battle": false,
+   "tick": 14987,
+   "vb": 14987,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_GoldenrodCity_House2.png"
+ },
+ "GoldenrodCity_House3": {
+  "ok": true,
+  "pos": [
+   6,
+   7
+  ],
+  "spot": [
+   6,
+   7
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 71,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 70,
+   "locked": false,
+   "battle": false,
+   "tick": 15187,
+   "vb": 15187,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_GoldenrodCity_House3.png"
+ },
+ "GoldenrodCity_PokemonCenter": {
+  "ok": true,
+  "pos": [
+   8,
+   5
+  ],
+  "spot": [
+   8,
+   5
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 72,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 71,
+   "locked": false,
+   "battle": false,
+   "tick": 15383,
+   "vb": 15383,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_GoldenrodCity_PokemonCenter.png"
+ },
+ "GoldenrodCity_RadioTower_1F": {
+  "ok": true,
+  "pos": [
+   16,
+   7
+  ],
+  "spot": [
+   16,
+   7
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 73,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 72,
+   "locked": false,
+   "battle": false,
+   "tick": 15588,
+   "vb": 15588,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_GoldenrodCity_RadioTower_1F.png"
+ },
+ "GoldenrodCity_RadioTower_2F": {
+  "ok": true,
+  "pos": [
+   16,
+   6
+  ],
+  "spot": [
+   16,
+   6
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 74,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 73,
+   "locked": false,
+   "battle": false,
+   "tick": 15780,
+   "vb": 15780,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_GoldenrodCity_RadioTower_2F.png"
+ },
+ "GoldenrodCity_RadioTower_3F": {
+  "ok": true,
+  "pos": [
+   16,
+   7
+  ],
+  "spot": [
+   16,
+   7
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 75,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 74,
+   "locked": false,
+   "battle": false,
+   "tick": 15985,
+   "vb": 15985,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_GoldenrodCity_RadioTower_3F.png"
+ },
+ "GoldenrodCity_RadioTower_4F": {
+  "ok": true,
+  "pos": [
+   16,
+   7
+  ],
+  "spot": [
+   16,
+   7
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 76,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 75,
+   "locked": false,
+   "battle": false,
+   "tick": 16189,
+   "vb": 16189,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_GoldenrodCity_RadioTower_4F.png"
+ },
+ "GoldenrodCity_RadioTower_5F": {
+  "ok": true,
+  "pos": [
+   19,
+   8
+  ],
+  "spot": [
+   19,
+   8
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 77,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 76,
+   "locked": false,
+   "battle": false,
+   "tick": 16396,
+   "vb": 16396,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_GoldenrodCity_RadioTower_5F.png"
+ },
+ "GoldenrodCity_TrainStation": {
+  "ok": true,
+  "pos": [
+   77,
+   14
+  ],
+  "spot": [
+   77,
+   14
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 78,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 77,
+   "locked": false,
+   "battle": false,
+   "tick": 16596,
+   "vb": 16596,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_GoldenrodCity_TrainStation.png"
+ },
+ "GoldenrodCity_UndergroundEntrance": {
+  "ok": true,
+  "pos": [
+   19,
+   4
+  ],
+  "spot": [
+   19,
+   4
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 79,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 78,
+   "locked": false,
+   "battle": false,
+   "tick": 16787,
+   "vb": 16787,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_GoldenrodCity_UndergroundEntrance.png"
+ },
+ "GoldenrodCity_UndergroundStorage": {
+  "ok": true,
+  "pos": [
+   14,
+   9
+  ],
+  "spot": [
+   14,
+   9
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 80,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 79,
+   "locked": false,
+   "battle": false,
+   "tick": 16987,
+   "vb": 16987,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_GoldenrodCity_UndergroundStorage.png"
+ },
+ "GoldenrodCity_UndergroundSwitches": {
+  "ok": true,
+  "pos": [
+   30,
+   5
+  ],
+  "spot": [
+   30,
+   5
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 81,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 80,
+   "locked": false,
+   "battle": false,
+   "tick": 17193,
+   "vb": 17193,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_GoldenrodCity_UndergroundSwitches.png"
+ },
+ "GoldenrodCity_UndergroundTunnel": {
+  "ok": true,
+  "pos": [
+   3,
+   18
+  ],
+  "spot": [
+   3,
+   18
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 82,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 81,
+   "locked": false,
+   "battle": false,
+   "tick": 17399,
+   "vb": 17399,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_GoldenrodCity_UndergroundTunnel.png"
+ },
+ "IcePath_1F": {
+  "ok": true,
+  "pos": [
+   25,
+   17
+  ],
+  "spot": [
+   25,
+   17
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 83,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 82,
+   "locked": false,
+   "battle": false,
+   "tick": 17639,
+   "vb": 17639,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_IcePath_1F.png"
+ },
+ "IcePath_B1F": {
+  "ok": true,
+  "pos": [
+   17,
+   24
+  ],
+  "spot": [
+   17,
+   24
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 84,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 83,
+   "locked": false,
+   "battle": false,
+   "tick": 17840,
+   "vb": 17840,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_IcePath_B1F.png"
+ },
+ "IcePath_B2F": {
+  "ok": true,
+  "pos": [
+   17,
+   13
+  ],
+  "spot": [
+   17,
+   13
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 85,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 84,
+   "locked": false,
+   "battle": false,
+   "tick": 18041,
+   "vb": 18041,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_IcePath_B2F.png"
+ },
+ "IcePath_B3F": {
+  "ok": true,
+  "pos": [
+   1,
+   19
+  ],
+  "spot": [
+   1,
+   19
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 86,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 85,
+   "locked": false,
+   "battle": false,
+   "tick": 18240,
+   "vb": 18240,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_IcePath_B3F.png"
+ },
+ "IcePath_B4F": {
+  "ok": true,
+  "pos": [
+   15,
+   14
+  ],
+  "spot": [
+   15,
+   14
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 87,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 86,
+   "locked": false,
+   "battle": false,
+   "tick": 18432,
+   "vb": 18433,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_IcePath_B4F.png"
+ },
+ "IlexForest": {
+  "ok": true,
+  "pos": [
+   42,
+   34
+  ],
+  "spot": [
+   42,
+   34
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 88,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 87,
+   "locked": false,
+   "battle": false,
+   "tick": 18671,
+   "vb": 18671,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_IlexForest.png"
+ },
+ "LakeOfRage_House1": {
+  "ok": true,
+  "pos": [
+   6,
+   7
+  ],
+  "spot": [
+   6,
+   7
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 89,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 88,
+   "locked": false,
+   "battle": false,
+   "tick": 18863,
+   "vb": 18863,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_LakeOfRage_House1.png"
+ },
+ "LakeOfRage_House2": {
+  "ok": true,
+  "pos": [
+   6,
+   7
+  ],
+  "spot": [
+   6,
+   7
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 90,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 89,
+   "locked": false,
+   "battle": false,
+   "tick": 19057,
+   "vb": 19057,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_LakeOfRage_House2.png"
+ },
+ "MahoganyTown_Gym": {
+  "ok": true,
+  "pos": [
+   12,
+   16
+  ],
+  "spot": [
+   12,
+   16
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 91,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 90,
+   "locked": false,
+   "battle": false,
+   "tick": 19259,
+   "vb": 19259,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_MahoganyTown_Gym.png"
+ },
+ "MahoganyTown_House1": {
+  "ok": true,
+  "pos": [
+   6,
+   7
+  ],
+  "spot": [
+   6,
+   7
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 92,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 91,
+   "locked": false,
+   "battle": false,
+   "tick": 19468,
+   "vb": 19468,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_MahoganyTown_House1.png"
+ },
+ "MahoganyTown_PokemonCenter": {
+  "ok": true,
+  "pos": [
+   8,
+   5
+  ],
+  "spot": [
+   8,
+   5
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 93,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 92,
+   "locked": false,
+   "battle": false,
+   "tick": 19678,
+   "vb": 19678,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_MahoganyTown_PokemonCenter.png"
+ },
+ "MahoganyTown_Shop": {
+  "ok": true,
+  "pos": [
+   5,
+   4
+  ],
+  "spot": [
+   5,
+   4
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 94,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 93,
+   "locked": false,
+   "battle": false,
+   "tick": 19879,
+   "vb": 19879,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_MahoganyTown_Shop.png"
+ },
+ "MtMortar_1F_North": {
+  "ok": true,
+  "pos": [
+   20,
+   25
+  ],
+  "spot": [
+   20,
+   25
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 95,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 94,
+   "locked": false,
+   "battle": false,
+   "tick": 20124,
+   "vb": 20124,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_MtMortar_1F_North.png"
+ },
+ "MtMortar_1F_South": {
+  "ok": true,
+  "pos": [
+   64,
+   27
+  ],
+  "spot": [
+   64,
+   27
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 96,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 95,
+   "locked": false,
+   "battle": false,
+   "tick": 20329,
+   "vb": 20329,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_MtMortar_1F_South.png"
+ },
+ "MtMortar_2F": {
+  "ok": true,
+  "pos": [
+   20,
+   20
+  ],
+  "spot": [
+   20,
+   20
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 97,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 96,
+   "locked": false,
+   "battle": false,
+   "tick": 20532,
+   "vb": 20532,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_MtMortar_2F.png"
+ },
+ "MtMortar_B1F": {
+  "ok": true,
+  "pos": [
+   20,
+   17
+  ],
+  "spot": [
+   20,
+   17
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 98,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 97,
+   "locked": false,
+   "battle": false,
+   "tick": 20740,
+   "vb": 20740,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_MtMortar_B1F.png"
+ },
+ "MtSilver_1F_ItemRoom": {
+  "ok": true,
+  "pos": [
+   10,
+   9
+  ],
+  "spot": [
+   10,
+   9
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 99,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 98,
+   "locked": false,
+   "battle": false,
+   "tick": 20954,
+   "vb": 20954,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_MtSilver_1F_ItemRoom.png"
+ },
+ "MtSilver_1F_MoltresRoom": {
+  "ok": true,
+  "pos": [
+   17,
+   13
+  ],
+  "spot": [
+   17,
+   13
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 100,
+   "idle": true,
+   "script": false,
+   "group": 45,
+   "num": 99,
+   "locked": false,
+   "battle": false,
+   "tick": 21145,
+   "vb": 21145,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_MtSilver_1F_MoltresRoom.png"
+ },
+ "MtSilver_1F_WaterfallRoom": {
+  "ok": true,
+  "pos": [
+   30,
+   14
+  ],
+  "spot": [
+   30,
+   14
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 101,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 0,
+   "locked": false,
+   "battle": false,
+   "tick": 21342,
+   "vb": 21342,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_MtSilver_1F_WaterfallRoom.png"
+ },
+ "MtSilver_2F": {
+  "ok": true,
+  "pos": [
+   25,
+   25
+  ],
+  "spot": [
+   25,
+   25
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 102,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 1,
+   "locked": false,
+   "battle": false,
+   "tick": 21534,
+   "vb": 21535,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_MtSilver_2F.png"
+ },
+ "MtSilver_3F": {
+  "ok": true,
+  "pos": [
+   27,
+   13
+  ],
+  "spot": [
+   27,
+   13
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 103,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 2,
+   "locked": false,
+   "battle": false,
+   "tick": 21737,
+   "vb": 21737,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_MtSilver_3F.png"
+ },
+ "MtSilver_MountainSide": {
+  "ok": true,
+  "pos": [
+   29,
+   30
+  ],
+  "spot": [
+   29,
+   30
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 104,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 3,
+   "locked": false,
+   "battle": false,
+   "tick": 21959,
+   "vb": 21959,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_MtSilver_MountainSide.png"
+ },
+ "MtSilver_Outside": {
+  "ok": true,
+  "pos": [
+   23,
+   16
+  ],
+  "spot": [
+   23,
+   16
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 105,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 4,
+   "locked": false,
+   "battle": false,
+   "tick": 22154,
+   "vb": 22154,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_MtSilver_Outside.png"
+ },
+ "MtSilver_PokemonCenter": {
+  "ok": true,
+  "pos": [
+   8,
+   5
+  ],
+  "spot": [
+   8,
+   5
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 106,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 5,
+   "locked": false,
+   "battle": false,
+   "tick": 22351,
+   "vb": 22351,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_MtSilver_PokemonCenter.png"
+ },
+ "MtSilver_Snow": {
+  "ok": true,
+  "pos": [
+   25,
+   30
+  ],
+  "spot": [
+   25,
+   30
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 107,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 6,
+   "locked": false,
+   "battle": false,
+   "tick": 22562,
+   "vb": 22562,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_MtSilver_Snow.png"
+ },
+ "MtSilver_SummitDay": {
+  "ok": true,
+  "pos": [
+   10,
+   13
+  ],
+  "spot": [
+   10,
+   13
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 108,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 7,
+   "locked": false,
+   "battle": false,
+   "tick": 22760,
+   "vb": 22760,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_MtSilver_SummitDay.png"
+ },
+ "NationalPark_BugContest": {
+  "ok": true,
+  "pos": [
+   24,
+   26
+  ],
+  "spot": [
+   24,
+   26
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 109,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 8,
+   "locked": false,
+   "battle": false,
+   "tick": 22971,
+   "vb": 22971,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_NationalPark_BugContest.png"
+ },
+ "NationalPark_Normal": {
+  "ok": true,
+  "pos": [
+   24,
+   26
+  ],
+  "spot": [
+   24,
+   26
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 110,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 9,
+   "locked": false,
+   "battle": false,
+   "tick": 23167,
+   "vb": 23168,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_NationalPark_Normal.png"
+ },
+ "NewBarkTown_House1": {
+  "ok": true,
+  "pos": [
+   6,
+   7
+  ],
+  "spot": [
+   6,
+   7
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 111,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 10,
+   "locked": false,
+   "battle": false,
+   "tick": 23361,
+   "vb": 23361,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_NewBarkTown_House1.png"
+ },
+ "NewBarkTown_House2": {
+  "ok": true,
+  "pos": [
+   6,
+   7
+  ],
+  "spot": [
+   6,
+   7
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 112,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 11,
+   "locked": false,
+   "battle": false,
+   "tick": 23560,
+   "vb": 23560,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_NewBarkTown_House2.png"
+ },
+ "NewBarkTown_Lab": {
+  "ok": true,
+  "pos": [
+   20,
+   7
+  ],
+  "spot": [
+   20,
+   7
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 113,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 12,
+   "locked": false,
+   "battle": false,
+   "tick": 23749,
+   "vb": 23749,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_NewBarkTown_Lab.png"
+ },
+ "NewBarkTown_PlayersHouse_1F": {
+  "ok": true,
+  "pos": [
+   9,
+   5
+  ],
+  "spot": [
+   9,
+   5
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 114,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 13,
+   "locked": false,
+   "battle": false,
+   "tick": 23943,
+   "vb": 23943,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_NewBarkTown_PlayersHouse_1F.png"
+ },
+ "NewBarkTown_PlayersHouse_2F": {
+  "ok": true,
+  "pos": [
+   5,
+   4
+  ],
+  "spot": [
+   5,
+   4
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 115,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 14,
+   "locked": false,
+   "battle": false,
+   "tick": 24139,
+   "vb": 24139,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_NewBarkTown_PlayersHouse_2F.png"
+ },
+ "OlivineCity_Cafe": {
+  "ok": true,
+  "pos": [
+   4,
+   6
+  ],
+  "spot": [
+   4,
+   6
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 116,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 15,
+   "locked": false,
+   "battle": false,
+   "tick": 24331,
+   "vb": 24331,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_OlivineCity_Cafe.png"
+ },
+ "OlivineCity_Gym": {
+  "ok": true,
+  "pos": [
+   8,
+   11
+  ],
+  "spot": [
+   8,
+   11
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 117,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 16,
+   "locked": false,
+   "battle": false,
+   "tick": 24529,
+   "vb": 24529,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_OlivineCity_Gym.png"
+ },
+ "OlivineCity_House1": {
+  "ok": true,
+  "pos": [
+   6,
+   7
+  ],
+  "spot": [
+   6,
+   7
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 118,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 17,
+   "locked": false,
+   "battle": false,
+   "tick": 24726,
+   "vb": 24726,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_OlivineCity_House1.png"
+ },
+ "OlivineCity_House2": {
+  "ok": true,
+  "pos": [
+   6,
+   7
+  ],
+  "spot": [
+   6,
+   7
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 119,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 18,
+   "locked": false,
+   "battle": false,
+   "tick": 24932,
+   "vb": 24932,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_OlivineCity_House2.png"
+ },
+ "OlivineCity_House3": {
+  "ok": true,
+  "pos": [
+   6,
+   7
+  ],
+  "spot": [
+   6,
+   7
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 120,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 19,
+   "locked": false,
+   "battle": false,
+   "tick": 25132,
+   "vb": 25132,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_OlivineCity_House3.png"
+ },
+ "OlivineCity_Lighthouse": {
+  "ok": true,
+  "pos": [
+   78,
+   9
+  ],
+  "spot": [
+   78,
+   9
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 121,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 20,
+   "locked": false,
+   "battle": false,
+   "tick": 25324,
+   "vb": 25324,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_OlivineCity_Lighthouse.png"
+ },
+ "OlivineCity_Mart": {
+  "ok": true,
+  "pos": [
+   7,
+   6
+  ],
+  "spot": [
+   7,
+   6
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 122,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 21,
+   "locked": false,
+   "battle": false,
+   "tick": 25518,
+   "vb": 25518,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_OlivineCity_Mart.png"
+ },
+ "OlivineCity_PokemonCenter": {
+  "ok": true,
+  "pos": [
+   8,
+   5
+  ],
+  "spot": [
+   8,
+   5
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 123,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 22,
+   "locked": false,
+   "battle": false,
+   "tick": 25712,
+   "vb": 25712,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_OlivineCity_PokemonCenter.png"
+ },
+ "OlivineCity_PortInside": {
+  "ok": true,
+  "pos": [
+   9,
+   13
+  ],
+  "spot": [
+   9,
+   13
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 124,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 23,
+   "locked": false,
+   "battle": false,
+   "tick": 25923,
+   "vb": 25923,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_OlivineCity_PortInside.png"
+ },
+ "OlivineCity_PortOutside": {
+  "ok": true,
+  "pos": [
+   15,
+   8
+  ],
+  "spot": [
+   15,
+   8
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 125,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 24,
+   "locked": false,
+   "battle": false,
+   "tick": 26116,
+   "vb": 26116,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_OlivineCity_PortOutside.png"
+ },
+ "ReceptionGate": {
+  "ok": true,
+  "pos": [
+   11,
+   10
+  ],
+  "spot": [
+   11,
+   10
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 126,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 25,
+   "locked": false,
+   "battle": false,
+   "tick": 26309,
+   "vb": 26309,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_ReceptionGate.png"
+ },
+ "MahoganyHideout_B1F": {
+  "ok": true,
+  "pos": [
+   35,
+   16
+  ],
+  "spot": [
+   35,
+   16
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 127,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 26,
+   "locked": false,
+   "battle": false,
+   "tick": 26507,
+   "vb": 26507,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_MahoganyHideout_B1F.png"
+ },
+ "MahoganyHideout_B2F": {
+  "ok": true,
+  "pos": [
+   19,
+   17
+  ],
+  "spot": [
+   19,
+   17
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 128,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 27,
+   "locked": false,
+   "battle": false,
+   "tick": 26709,
+   "vb": 26709,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_MahoganyHideout_B2F.png"
+ },
+ "MahoganyHideout_B3F": {
+  "ok": true,
+  "pos": [
+   15,
+   7
+  ],
+  "spot": [
+   15,
+   7
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 129,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 28,
+   "locked": false,
+   "battle": false,
+   "tick": 26910,
+   "vb": 26910,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_MahoganyHideout_B3F.png"
+ },
+ "Route26_House1": {
+  "ok": true,
+  "pos": [
+   6,
+   7
+  ],
+  "spot": [
+   6,
+   7
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 130,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 29,
+   "locked": false,
+   "battle": false,
+   "tick": 27114,
+   "vb": 27114,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_Route26_House1.png"
+ },
+ "Route26_House2": {
+  "ok": true,
+  "pos": [
+   6,
+   7
+  ],
+  "spot": [
+   6,
+   7
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 131,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 30,
+   "locked": false,
+   "battle": false,
+   "tick": 27304,
+   "vb": 27304,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_Route26_House2.png"
+ },
+ "Route27_House": {
+  "ok": true,
+  "pos": [
+   6,
+   7
+  ],
+  "spot": [
+   6,
+   7
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 132,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 31,
+   "locked": false,
+   "battle": false,
+   "tick": 27509,
+   "vb": 27509,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_Route27_House.png"
+ },
+ "Route28_House": {
+  "ok": true,
+  "pos": [
+   6,
+   7
+  ],
+  "spot": [
+   6,
+   7
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 133,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 32,
+   "locked": false,
+   "battle": false,
+   "tick": 27696,
+   "vb": 27696,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_Route28_House.png"
+ },
+ "Route30_House": {
+  "ok": true,
+  "pos": [
+   2,
+   5
+  ],
+  "spot": [
+   2,
+   5
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 134,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 33,
+   "locked": false,
+   "battle": false,
+   "tick": 27899,
+   "vb": 27899,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_Route30_House.png"
+ },
+ "Route30_MrPokemonsHouse": {
+  "ok": true,
+  "pos": [
+   6,
+   5
+  ],
+  "spot": [
+   6,
+   5
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 135,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 34,
+   "locked": false,
+   "battle": false,
+   "tick": 28105,
+   "vb": 28105,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_Route30_MrPokemonsHouse.png"
+ },
+ "Route32_PokemonCenter": {
+  "ok": true,
+  "pos": [
+   8,
+   5
+  ],
+  "spot": [
+   8,
+   5
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 136,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 35,
+   "locked": false,
+   "battle": false,
+   "tick": 28322,
+   "vb": 28322,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_Route32_PokemonCenter.png"
+ },
+ "Route34_DayCare": {
+  "ok": true,
+  "pos": [
+   7,
+   5
+  ],
+  "spot": [
+   7,
+   5
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 137,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 36,
+   "locked": false,
+   "battle": false,
+   "tick": 28517,
+   "vb": 28517,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_Route34_DayCare.png"
+ },
+ "Route39_Barn": {
+  "ok": true,
+  "pos": [
+   8,
+   11
+  ],
+  "spot": [
+   8,
+   11
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 138,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 37,
+   "locked": false,
+   "battle": false,
+   "tick": 28724,
+   "vb": 28724,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_Route39_Barn.png"
+ },
+ "Route39_FarmHouse": {
+  "ok": true,
+  "pos": [
+   6,
+   7
+  ],
+  "spot": [
+   6,
+   7
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 139,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 38,
+   "locked": false,
+   "battle": false,
+   "tick": 28926,
+   "vb": 28926,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_Route39_FarmHouse.png"
+ },
+ "RuinsOfAlph_B1F": {
+  "ok": true,
+  "pos": [
+   14,
+   16
+  ],
+  "spot": [
+   14,
+   16
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 140,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 39,
+   "locked": false,
+   "battle": false,
+   "tick": 29162,
+   "vb": 29162,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_RuinsOfAlph_B1F.png"
+ },
+ "RuinsOfAlph_Lab": {
+  "ok": true,
+  "pos": [
+   5,
+   6
+  ],
+  "spot": [
+   5,
+   6
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 141,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 40,
+   "locked": false,
+   "battle": false,
+   "tick": 29366,
+   "vb": 29366,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_RuinsOfAlph_Lab.png"
+ },
+ "RuinsOfAlph_Outside": {
+  "ok": true,
+  "pos": [
+   23,
+   24
+  ],
+  "spot": [
+   23,
+   24
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 142,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 41,
+   "locked": false,
+   "battle": false,
+   "tick": 29563,
+   "vb": 29563,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_RuinsOfAlph_Outside.png"
+ },
+ "RuinsOfAlph_PuzzleAndRewardChambers": {
+  "ok": true,
+  "pos": [
+   13,
+   34
+  ],
+  "spot": [
+   13,
+   34
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 143,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 42,
+   "locked": false,
+   "battle": false,
+   "tick": 29758,
+   "vb": 29758,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_RuinsOfAlph_PuzzleAndRewardChambers.png"
+ },
+ "RuinsOfAlph_WordsRoom1": {
+  "ok": true,
+  "pos": [
+   10,
+   8
+  ],
+  "spot": [
+   10,
+   8
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 144,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 43,
+   "locked": false,
+   "battle": false,
+   "tick": 29952,
+   "vb": 29952,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_RuinsOfAlph_WordsRoom1.png"
+ },
+ "RuinsOfAlph_WordsRoom2": {
+  "ok": true,
+  "pos": [
+   10,
+   6
+  ],
+  "spot": [
+   10,
+   6
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 145,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 44,
+   "locked": false,
+   "battle": false,
+   "tick": 30147,
+   "vb": 30147,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_RuinsOfAlph_WordsRoom2.png"
+ },
+ "RuinsOfAlph_WordsRoom3": {
+  "ok": true,
+  "pos": [
+   10,
+   5
+  ],
+  "spot": [
+   10,
+   5
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 146,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 45,
+   "locked": false,
+   "battle": false,
+   "tick": 30349,
+   "vb": 30349,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_RuinsOfAlph_WordsRoom3.png"
+ },
+ "RuinsOfAlph_WordsRoom4": {
+  "ok": true,
+  "pos": [
+   10,
+   6
+  ],
+  "spot": [
+   10,
+   6
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 147,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 46,
+   "locked": false,
+   "battle": false,
+   "tick": 30545,
+   "vb": 30545,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_RuinsOfAlph_WordsRoom4.png"
+ },
+ "SlowpokeWell_B1F": {
+  "ok": true,
+  "pos": [
+   16,
+   16
+  ],
+  "spot": [
+   16,
+   16
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 148,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 47,
+   "locked": false,
+   "battle": false,
+   "tick": 30751,
+   "vb": 30751,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_SlowpokeWell_B1F.png"
+ },
+ "SlowpokeWell_B2F": {
+  "ok": true,
+  "pos": [
+   17,
+   15
+  ],
+  "spot": [
+   17,
+   15
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 149,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 48,
+   "locked": false,
+   "battle": false,
+   "tick": 30942,
+   "vb": 30942,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_SlowpokeWell_B2F.png"
+ },
+ "SproutTower_1F": {
+  "ok": true,
+  "pos": [
+   12,
+   19
+  ],
+  "spot": [
+   12,
+   19
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 150,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 49,
+   "locked": false,
+   "battle": false,
+   "tick": 31162,
+   "vb": 31162,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_SproutTower_1F.png"
+ },
+ "SproutTower_2F": {
+  "ok": true,
+  "pos": [
+   12,
+   19
+  ],
+  "spot": [
+   12,
+   19
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 151,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 50,
+   "locked": false,
+   "battle": false,
+   "tick": 31357,
+   "vb": 31357,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_SproutTower_2F.png"
+ },
+ "SproutTower_3F": {
+  "ok": true,
+  "pos": [
+   12,
+   20
+  ],
+  "spot": [
+   12,
+   20
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 152,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 51,
+   "locked": false,
+   "battle": false,
+   "tick": 31564,
+   "vb": 31564,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_SproutTower_3F.png"
+ },
+ "TinTower_1F": {
+  "ok": true,
+  "pos": [
+   10,
+   8
+  ],
+  "spot": [
+   10,
+   8
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 153,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 52,
+   "locked": false,
+   "battle": false,
+   "tick": 31765,
+   "vb": 31765,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_TinTower_1F.png"
+ },
+ "TinTower_2F": {
+  "ok": true,
+  "pos": [
+   11,
+   9
+  ],
+  "spot": [
+   11,
+   9
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 154,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 53,
+   "locked": false,
+   "battle": false,
+   "tick": 31964,
+   "vb": 31964,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_TinTower_2F.png"
+ },
+ "TinTower_3F": {
+  "ok": true,
+  "pos": [
+   10,
+   8
+  ],
+  "spot": [
+   10,
+   8
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 155,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 54,
+   "locked": false,
+   "battle": false,
+   "tick": 32166,
+   "vb": 32166,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_TinTower_3F.png"
+ },
+ "TinTower_4F": {
+  "ok": true,
+  "pos": [
+   10,
+   9
+  ],
+  "spot": [
+   10,
+   9
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 156,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 55,
+   "locked": false,
+   "battle": false,
+   "tick": 32361,
+   "vb": 32361,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_TinTower_4F.png"
+ },
+ "TinTower_5F": {
+  "ok": true,
+  "pos": [
+   10,
+   9
+  ],
+  "spot": [
+   10,
+   9
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 157,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 56,
+   "locked": false,
+   "battle": false,
+   "tick": 32552,
+   "vb": 32552,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_TinTower_5F.png"
+ },
+ "TinTower_6F": {
+  "ok": true,
+  "pos": [
+   11,
+   9
+  ],
+  "spot": [
+   11,
+   9
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 158,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 57,
+   "locked": false,
+   "battle": false,
+   "tick": 32753,
+   "vb": 32754,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_TinTower_6F.png"
+ },
+ "TinTower_7F": {
+  "ok": true,
+  "pos": [
+   11,
+   8
+  ],
+  "spot": [
+   11,
+   8
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 159,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 58,
+   "locked": false,
+   "battle": false,
+   "tick": 32955,
+   "vb": 32955,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_TinTower_7F.png"
+ },
+ "TinTower_8F": {
+  "ok": true,
+  "pos": [
+   11,
+   8
+  ],
+  "spot": [
+   11,
+   8
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 160,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 59,
+   "locked": false,
+   "battle": false,
+   "tick": 33158,
+   "vb": 33158,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_TinTower_8F.png"
+ },
+ "TinTower_9F": {
+  "ok": true,
+  "pos": [
+   10,
+   8
+  ],
+  "spot": [
+   10,
+   8
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 161,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 60,
+   "locked": false,
+   "battle": false,
+   "tick": 33363,
+   "vb": 33363,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_TinTower_9F.png"
+ },
+ "TinTower_RoofDay": {
+  "ok": true,
+  "pos": [
+   11,
+   10
+  ],
+  "spot": [
+   11,
+   10
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 162,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 61,
+   "locked": false,
+   "battle": false,
+   "tick": 33567,
+   "vb": 33567,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_TinTower_RoofDay.png"
+ },
+ "TohjoFalls_Cavern": {
+  "ok": true,
+  "pos": [
+   39,
+   17
+  ],
+  "spot": [
+   39,
+   17
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 163,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 62,
+   "locked": false,
+   "battle": false,
+   "tick": 33804,
+   "vb": 33804,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_TohjoFalls_Cavern.png"
+ },
+ "TohjoFalls_GiovanniRoom": {
+  "ok": true,
+  "pos": [
+   5,
+   5
+  ],
+  "spot": [
+   5,
+   5
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 164,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 63,
+   "locked": false,
+   "battle": false,
+   "tick": 33997,
+   "vb": 33998,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_TohjoFalls_GiovanniRoom.png"
+ },
+ "UnionCave_1F": {
+  "ok": true,
+  "pos": [
+   24,
+   28
+  ],
+  "spot": [
+   24,
+   28
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 165,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 64,
+   "locked": false,
+   "battle": false,
+   "tick": 34208,
+   "vb": 34208,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_UnionCave_1F.png"
+ },
+ "UnionCave_B1F": {
+  "ok": true,
+  "pos": [
+   23,
+   25
+  ],
+  "spot": [
+   23,
+   25
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 166,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 65,
+   "locked": false,
+   "battle": false,
+   "tick": 34409,
+   "vb": 34409,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_UnionCave_B1F.png"
+ },
+ "UnionCave_B2F": {
+  "ok": true,
+  "pos": [
+   20,
+   25
+  ],
+  "spot": [
+   20,
+   25
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 167,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 66,
+   "locked": false,
+   "battle": false,
+   "tick": 34609,
+   "vb": 34609,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_UnionCave_B2F.png"
+ },
+ "VioletCity_Gym": {
+  "ok": true,
+  "pos": [
+   9,
+   8
+  ],
+  "spot": [
+   9,
+   8
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 168,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 67,
+   "locked": false,
+   "battle": false,
+   "tick": 34822,
+   "vb": 34822,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_VioletCity_Gym.png"
+ },
+ "VioletCity_House1": {
+  "ok": true,
+  "pos": [
+   6,
+   7
+  ],
+  "spot": [
+   6,
+   7
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 169,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 68,
+   "locked": false,
+   "battle": false,
+   "tick": 35015,
+   "vb": 35015,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_VioletCity_House1.png"
+ },
+ "VioletCity_House2": {
+  "ok": true,
+  "pos": [
+   6,
+   7
+  ],
+  "spot": [
+   6,
+   7
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 170,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 69,
+   "locked": false,
+   "battle": false,
+   "tick": 35210,
+   "vb": 35210,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_VioletCity_House2.png"
+ },
+ "VioletCity_Mart": {
+  "ok": true,
+  "pos": [
+   7,
+   6
+  ],
+  "spot": [
+   7,
+   6
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 171,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 70,
+   "locked": false,
+   "battle": false,
+   "tick": 35402,
+   "vb": 35402,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_VioletCity_Mart.png"
+ },
+ "VioletCity_PokemonCenter": {
+  "ok": true,
+  "pos": [
+   8,
+   5
+  ],
+  "spot": [
+   8,
+   5
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 172,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 71,
+   "locked": false,
+   "battle": false,
+   "tick": 35591,
+   "vb": 35591,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_VioletCity_PokemonCenter.png"
+ },
+ "VioletCity_TrainerSchool": {
+  "ok": true,
+  "pos": [
+   8,
+   10
+  ],
+  "spot": [
+   8,
+   10
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 173,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 72,
+   "locked": false,
+   "battle": false,
+   "tick": 35786,
+   "vb": 35786,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_VioletCity_TrainerSchool.png"
+ },
+ "WhirlIslands_1F": {
+  "ok": true,
+  "pos": [
+   34,
+   18
+  ],
+  "spot": [
+   34,
+   18
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 174,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 73,
+   "locked": false,
+   "battle": false,
+   "tick": 36023,
+   "vb": 36023,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_WhirlIslands_1F.png"
+ },
+ "WhirlIslands_B1F": {
+  "ok": true,
+  "pos": [
+   21,
+   4
+  ],
+  "spot": [
+   21,
+   4
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 175,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 74,
+   "locked": false,
+   "battle": false,
+   "tick": 36226,
+   "vb": 36226,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_WhirlIslands_B1F.png"
+ },
+ "WhirlIslands_B1F_Inner": {
+  "ok": true,
+  "pos": [
+   15,
+   15
+  ],
+  "spot": [
+   15,
+   15
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 176,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 75,
+   "locked": false,
+   "battle": false,
+   "tick": 36430,
+   "vb": 36430,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_WhirlIslands_B1F_Inner.png"
+ },
+ "WhirlIslands_B2F": {
+  "ok": true,
+  "pos": [
+   35,
+   14
+  ],
+  "spot": [
+   35,
+   14
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 177,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 76,
+   "locked": false,
+   "battle": false,
+   "tick": 36632,
+   "vb": 36632,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_WhirlIslands_B2F.png"
+ },
+ "WhirlIslands_B3F": {
+  "ok": true,
+  "pos": [
+   35,
+   14
+  ],
+  "spot": [
+   35,
+   14
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 178,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 77,
+   "locked": false,
+   "battle": false,
+   "tick": 36826,
+   "vb": 36826,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_WhirlIslands_B3F.png"
+ },
+ "WhirlIslands_Descent": {
+  "ok": true,
+  "pos": [
+   25,
+   90
+  ],
+  "spot": [
+   25,
+   90
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 179,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 78,
+   "locked": false,
+   "battle": false,
+   "tick": 37029,
+   "vb": 37029,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_WhirlIslands_Descent.png"
+ },
+ "WhirlIslands_LugiaChamber": {
+  "ok": true,
+  "pos": [
+   29,
+   20
+  ],
+  "spot": [
+   29,
+   20
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 180,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 79,
+   "locked": false,
+   "battle": false,
+   "tick": 37228,
+   "vb": 37228,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_WhirlIslands_LugiaChamber.png"
+ },
+ "JohtoOutOfRegionStub": {
+  "ok": true,
+  "pos": [
+   6,
+   7
+  ],
+  "spot": [
+   6,
+   7
+  ],
+  "snap": {
+   "magic": true,
+   "ack": 181,
+   "idle": true,
+   "script": false,
+   "group": 46,
+   "num": 80,
+   "locked": false,
+   "battle": false,
+   "tick": 37439,
+   "vb": 37439,
+   "ow": true
+  },
+  "shot": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/hns_johto/screens_interiors/smoke_int_JohtoOutOfRegionStub.png"
+ }
+}

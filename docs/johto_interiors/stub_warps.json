@@ -1,0 +1,22 @@
+[
+ {
+  "map": "ReceptionGate",
+  "warp_index": 1,
+  "hns_dest": "VictoryRoadKanto_B2F"
+ },
+ {
+  "map": "ReceptionGate",
+  "warp_index": 2,
+  "hns_dest": "VictoryRoadKanto_B2F"
+ },
+ {
+  "map": "ReceptionGate",
+  "warp_index": 4,
+  "hns_dest": "Route22"
+ },
+ {
+  "map": "EcruteakCity",
+  "warp_index": 14,
+  "hns_dest": "BattleFrontier_BattleTowerLobby"
+ }
+]

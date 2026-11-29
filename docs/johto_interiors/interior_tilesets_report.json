@@ -1,0 +1,163 @@
+{
+ "new_tilesets": [
+  "secondary/azalea_town_gym",
+  "secondary/barn",
+  "secondary/bellchime_trail",
+  "secondary/bike_shop",
+  "secondary/blackthorn_gym",
+  "secondary/burned_tower",
+  "secondary/cafe",
+  "secondary/cave_default",
+  "secondary/cave_dragons_den",
+  "secondary/cave_gray",
+  "secondary/cave_ice",
+  "secondary/cianwood_city_gym",
+  "secondary/department_store",
+  "secondary/dragons_den_shrine",
+  "secondary/ecruteak_city_gym",
+  "secondary/ecruteak_theater",
+  "secondary/game_corner",
+  "secondary/gate_standard",
+  "secondary/goldenrod_station",
+  "secondary/goldenrod_underground_rocket",
+  "secondary/goldenrod_underground_tunnel",
+  "secondary/goldenrod_underground_storage",
+  "secondary/house_2",
+  "secondary/house_lab",
+  "secondary/ilex_forest",
+  "secondary/johto_bike_shop",
+  "secondary/johto_mart",
+  "primary/johto_building",
+  "primary/kanto_general",
+  "secondary/kanto_pokemon_center",
+  "secondary/kurts_house",
+  "secondary/lighthouse",
+  "secondary/mt_silver_snow",
+  "secondary/national_park",
+  "secondary/players_house",
+  "secondary/pokemon_center_white",
+  "secondary/pokemon_day_care",
+  "secondary/port_indoor",
+  "secondary/power_plant_generator_room",
+  "secondary/ruins_of_alph_writing",
+  "secondary/ruins_of_alph_b1_f",
+  "secondary/ruins_of_alph_outside",
+  "secondary/shop_rooftop",
+  "secondary/sootopolis_gym",
+  "secondary/trainer_school",
+  "secondary/whirl_islands"
+ ],
+ "palette_over_12": [
+  [
+   "secondary/azalea_town_gym",
+   [
+    13,
+    14,
+    15
+   ],
+   {
+    "13": 11
+   },
+   {
+    "14": [
+     11,
+     0
+    ],
+    "15": [
+     11,
+     0
+    ]
+   }
+  ],
+  [
+   "secondary/cafe",
+   [
+    15
+   ],
+   {
+    "15": 9
+   },
+   {}
+  ],
+  [
+   "secondary/cave_gray",
+   [
+    13,
+    14,
+    15
+   ],
+   {},
+   {
+    "13": [
+     7,
+     61504
+    ],
+    "14": [
+     7,
+     61504
+    ],
+    "15": [
+     7,
+     61504
+    ]
+   }
+  ],
+  [
+   "secondary/cave_ice",
+   [
+    14,
+    15
+   ],
+   {
+    "14": 7
+   },
+   {
+    "15": [
+     7,
+     0
+    ]
+   }
+  ],
+  [
+   "secondary/department_store",
+   [
+    15
+   ],
+   {
+    "15": 11
+   },
+   {}
+  ],
+  [
+   "secondary/goldenrod_underground_tunnel",
+   [
+    15
+   ],
+   {},
+   {
+    "15": [
+     7,
+     1189504
+    ]
+   }
+  ],
+  [
+   "secondary/shop_rooftop",
+   [
+    15
+   ],
+   {
+    "15": 11
+   },
+   {}
+  ]
+ ],
+ "pruned": [
+  [
+   "secondary/sootopolis_gym",
+   496,
+   151,
+   200
+  ]
+ ]
+}

@@ -20,7 +20,7 @@ log('GPUBUF', hex(shot.GPUBUF))
 FR = C.FR
 Gj = json.loads((FR / 'data/maps/map_groups.json').read_text())
 LOC = {}
-for gname in (B.GROUP, I.GROUP):
+for gname in (B.GROUP,) + I.GROUPS:
     gi_ = Gj['group_order'].index(gname)
     for k, nm in enumerate(Gj[gname]): LOC[nm] = (gi_, k)
 MJ = {}
@@ -107,12 +107,33 @@ def door_test(e, A, widx, label):
     for i, q in exits:
         tgt = (q['x'], q['y'])
         if e.pos() == tgt:
-            for d in ('D', 'L', 'R', 'U'):
-                e.keys(DK[d])
+            # arrived ON the warp tile (stairs/ladder/gate): step off to a passable neighbour, then step back on
+            allw = {(q2['x'], q2['y']) for q2 in jb['warp_events']}
+            ad = {0x62: 'R', 0x63: 'L', 0x64: 'U', 0x65: 'D'}.get(GB[tgt][1])
+            if ad:   # arrow-warp tile: press its own direction straight away
+                e.keys(DK[ad])
                 for _ in range(15):
                     time.sleep(0.2)
                     if cur(e) == A: break
                 e.keys(0)
+            for d in (() if cur(e) == A else ('D', 'U', 'L', 'R')):
+                dx, dy = DV[d]; nb = (tgt[0] + dx, tgt[1] + dy)
+                if nb not in GB or GB[nb][0] or nb in allw: continue
+                opp = {'D': 'U', 'U': 'D', 'L': 'R', 'R': 'L'}[d]
+                e.keys(DK[d]); time.sleep(0.45); e.keys(0); e.wait_idle(10, 20)
+                e.keys(DK[opp])
+                for _ in range(15):
+                    time.sleep(0.2)
+                    if cur(e) == A: break
+                e.keys(0)
+                if cur(e) != A:
+                    for d2 in ('R', 'L', 'U', 'D'):   # arrow-warp tiles need the arrow's own direction
+                        e.keys(DK[d2])
+                        for _ in range(12):
+                            time.sleep(0.2)
+                            if cur(e) == A: break
+                        e.keys(0)
+                        if cur(e) == A: break
                 if cur(e) == A: break
         else:
             r = R.walk_to(e, GB, tgt)
@@ -159,7 +180,7 @@ def main():
     e = R.boot()
     res = {}
     if which == 'smoke':
-        names = [n for n in Gj[I.GROUP]]
+        names = [n for g_ in I.GROUPS for n in Gj[g_]]
         part = sys.argv[2:] 
         if part: names = [n for n in names if n in part]
         for n in names:
@@ -171,16 +192,19 @@ def main():
             p = e.shot('smoke_int_' + n) if okk else None
             res[n] = {'ok': okk, 'pos': e.pos(), 'spot': sp, 'snap': st, 'shot': p}
             R.check('warp+load ' + n, okk, str(e.pos()))
+            if not okk: e = R.boot()
         json.dump(res, open(C.OUT / 'smoke_results_interiors.json', 'w'), indent=1, default=str)
     else:
         out = []
+        sel = sys.argv[2:]
         for A, B_, label in DOORS:
+            if sel and A + ':' + B_ not in sel: continue
             try:
                 out.append(door_test(e, A, find_warp(A, B_), label.replace(' ', '_')))
             except Exception as ex:
                 R.check('door %s %s' % (A, B_), False, 'exception %r' % ex)
         json.dump(out, open(C.OUT / 'door_walk_results.json', 'w'), indent=1, default=str)
     json.dump(R.CHECK, open(C.OUT / ('checks_interiors_%s.json' % which), 'w'), indent=1)
-    subprocess.run(['pkill', '-f', 'mGBA -g'])
+    subprocess.run(['pkill', '-f', 'mGBA -g hns.gba'])
 
 main()

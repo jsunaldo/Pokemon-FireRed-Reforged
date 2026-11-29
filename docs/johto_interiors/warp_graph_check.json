@@ -1,0 +1,1494 @@
+{
+ "maps_checked": 217,
+ "stats": {
+  "warps": 753,
+  "real": 748,
+  "stub": 4,
+  "dynamic_elevator": 1,
+  "dev_dropped": 2
+ },
+ "errors": [],
+ "stub_warps": [
+  {
+   "map": "EcruteakCity",
+   "warp_index_fr": 14,
+   "x": 39,
+   "y": 46,
+   "hns_dest": "MAP_BATTLE_FRONTIER_BATTLE_TOWER_LOBBY"
+  },
+  {
+   "map": "ReceptionGate",
+   "warp_index_fr": 1,
+   "x": 11,
+   "y": 1,
+   "hns_dest": "MAP_VICTORY_ROAD_KANTO_B2F"
+  },
+  {
+   "map": "ReceptionGate",
+   "warp_index_fr": 2,
+   "x": 10,
+   "y": 1,
+   "hns_dest": "MAP_VICTORY_ROAD_KANTO_B2F"
+  },
+  {
+   "map": "ReceptionGate",
+   "warp_index_fr": 4,
+   "x": 20,
+   "y": 9,
+   "hns_dest": "MAP_ROUTE22"
+  }
+ ],
+ "hns_one_way_warps": [
+  {
+   "from": "NewBarkTown",
+   "fr_idx": 4,
+   "hns_idx": 5,
+   "to": "TinTower_RoofDay",
+   "to_fr_idx": 0,
+   "hns_return_goes_to": "MAP_TIN_TOWER_8F"
+  },
+  {
+   "from": "GoldenrodCity",
+   "fr_idx": 1,
+   "hns_idx": 1,
+   "to": "Gate_GoldenrodCity_Route35",
+   "to_fr_idx": 0,
+   "hns_return_goes_to": "MAP_GOLDENROD_CITY"
+  },
+  {
+   "from": "EcruteakCity",
+   "fr_idx": 4,
+   "hns_idx": 4,
+   "to": "EcruteakCity_SageOffice2",
+   "to_fr_idx": 0,
+   "hns_return_goes_to": "MAP_BELLCHIME_TRAIL"
+  },
+  {
+   "from": "EcruteakCity",
+   "fr_idx": 5,
+   "hns_idx": 5,
+   "to": "TinTower_1F",
+   "to_fr_idx": 0,
+   "hns_return_goes_to": "MAP_BELLCHIME_TRAIL"
+  },
+  {
+   "from": "Route26",
+   "fr_idx": 0,
+   "hns_idx": 0,
+   "to": "ReceptionGate",
+   "to_fr_idx": 0,
+   "hns_return_goes_to": "MAP_ROUTE26NORTH"
+  },
+  {
+   "from": "Route29",
+   "fr_idx": 1,
+   "hns_idx": 1,
+   "to": "Gate_Route29_Route46",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ROUTE29"
+  },
+  {
+   "from": "Route34",
+   "fr_idx": 1,
+   "hns_idx": 1,
+   "to": "Gate_IlexForest_Route34",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ROUTE34"
+  },
+  {
+   "from": "Route34",
+   "fr_idx": 2,
+   "hns_idx": 2,
+   "to": "Gate_IlexForest_Route34",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ROUTE34"
+  },
+  {
+   "from": "Route34",
+   "fr_idx": 3,
+   "hns_idx": 3,
+   "to": "Gate_IlexForest_Route34",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ROUTE34"
+  },
+  {
+   "from": "Route35",
+   "fr_idx": 1,
+   "hns_idx": 1,
+   "to": "Gate_GoldenrodCity_Route35",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ROUTE35"
+  },
+  {
+   "from": "Route35",
+   "fr_idx": 3,
+   "hns_idx": 3,
+   "to": "Gate_NationalPark",
+   "to_fr_idx": 0,
+   "hns_return_goes_to": "MAP_ROUTE35"
+  },
+  {
+   "from": "Route36",
+   "fr_idx": 1,
+   "hns_idx": 1,
+   "to": "Gate_RuinsOfAlph_Route36",
+   "to_fr_idx": 0,
+   "hns_return_goes_to": "MAP_ROUTE36"
+  },
+  {
+   "from": "Route36",
+   "fr_idx": 3,
+   "hns_idx": 3,
+   "to": "Gate_RuinsOfAlph_Route36",
+   "to_fr_idx": 0,
+   "hns_return_goes_to": "MAP_ROUTE36"
+  },
+  {
+   "from": "Route39",
+   "fr_idx": 2,
+   "hns_idx": 2,
+   "to": "Route39_Barn",
+   "to_fr_idx": 0,
+   "hns_return_goes_to": "MAP_ROUTE39"
+  },
+  {
+   "from": "Route40",
+   "fr_idx": 11,
+   "hns_idx": 11,
+   "to": "Gate_Route40_TrainerHill_Courtyard",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ROUTE40"
+  },
+  {
+   "from": "Route40",
+   "fr_idx": 12,
+   "hns_idx": 12,
+   "to": "Gate_Route40_TrainerHill_Courtyard",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ROUTE40"
+  },
+  {
+   "from": "Route43",
+   "fr_idx": 1,
+   "hns_idx": 1,
+   "to": "Gate_MahoganyTown_Route43",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ROUTE43"
+  },
+  {
+   "from": "Route43",
+   "fr_idx": 4,
+   "hns_idx": 4,
+   "to": "Gate_Route43",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ROUTE43"
+  },
+  {
+   "from": "Route46",
+   "fr_idx": 1,
+   "hns_idx": 1,
+   "to": "Gate_Route29_Route46",
+   "to_fr_idx": 0,
+   "hns_return_goes_to": "MAP_ROUTE46"
+  },
+  {
+   "from": "BellchimeTrail",
+   "fr_idx": 2,
+   "hns_idx": 2,
+   "to": "EcruteakCity_SageOffice2",
+   "to_fr_idx": 0,
+   "hns_return_goes_to": "MAP_BELLCHIME_TRAIL"
+  },
+  {
+   "from": "BellchimeTrail",
+   "fr_idx": 3,
+   "hns_idx": 3,
+   "to": "EcruteakCity_SageOffice2",
+   "to_fr_idx": 0,
+   "hns_return_goes_to": "MAP_BELLCHIME_TRAIL"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 2,
+   "hns_idx": 2,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 3,
+   "hns_idx": 3,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 4,
+   "hns_idx": 4,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 5,
+   "hns_idx": 5,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 6,
+   "hns_idx": 6,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 7,
+   "hns_idx": 7,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 8,
+   "hns_idx": 8,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 9,
+   "hns_idx": 9,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 10,
+   "hns_idx": 10,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 11,
+   "hns_idx": 11,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 12,
+   "hns_idx": 12,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 13,
+   "hns_idx": 13,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 14,
+   "hns_idx": 14,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 15,
+   "hns_idx": 15,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 16,
+   "hns_idx": 16,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 17,
+   "hns_idx": 17,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 18,
+   "hns_idx": 18,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 19,
+   "hns_idx": 19,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 20,
+   "hns_idx": 20,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 21,
+   "hns_idx": 21,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 22,
+   "hns_idx": 22,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 23,
+   "hns_idx": 23,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 24,
+   "hns_idx": 24,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 25,
+   "hns_idx": 25,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 26,
+   "hns_idx": 26,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 27,
+   "hns_idx": 27,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 28,
+   "hns_idx": 28,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 29,
+   "hns_idx": 29,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 30,
+   "hns_idx": 30,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 31,
+   "hns_idx": 31,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 32,
+   "hns_idx": 32,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 33,
+   "hns_idx": 33,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 34,
+   "hns_idx": 34,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 35,
+   "hns_idx": 35,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 36,
+   "hns_idx": 36,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 37,
+   "hns_idx": 37,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 38,
+   "hns_idx": 38,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 39,
+   "hns_idx": 39,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 40,
+   "hns_idx": 40,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 41,
+   "hns_idx": 41,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 42,
+   "hns_idx": 42,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 43,
+   "hns_idx": 43,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 44,
+   "hns_idx": 44,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 45,
+   "hns_idx": 45,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 46,
+   "hns_idx": 46,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 47,
+   "hns_idx": 47,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 48,
+   "hns_idx": 48,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 49,
+   "hns_idx": 49,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 50,
+   "hns_idx": 50,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 51,
+   "hns_idx": 51,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 52,
+   "hns_idx": 52,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 53,
+   "hns_idx": 53,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 54,
+   "hns_idx": 54,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 55,
+   "hns_idx": 55,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 56,
+   "hns_idx": 56,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 57,
+   "hns_idx": 57,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 58,
+   "hns_idx": 58,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 59,
+   "hns_idx": 59,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 60,
+   "hns_idx": 60,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 61,
+   "hns_idx": 61,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 62,
+   "hns_idx": 62,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 63,
+   "hns_idx": 63,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 64,
+   "hns_idx": 64,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 65,
+   "hns_idx": 65,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 66,
+   "hns_idx": 66,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 67,
+   "hns_idx": 67,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 68,
+   "hns_idx": 68,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 69,
+   "hns_idx": 69,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 70,
+   "hns_idx": 70,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 71,
+   "hns_idx": 71,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 72,
+   "hns_idx": 72,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 73,
+   "hns_idx": 73,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 74,
+   "hns_idx": 74,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 75,
+   "hns_idx": 75,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 76,
+   "hns_idx": 76,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 77,
+   "hns_idx": 77,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 78,
+   "hns_idx": 78,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 79,
+   "hns_idx": 79,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 80,
+   "hns_idx": 80,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 81,
+   "hns_idx": 81,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 82,
+   "hns_idx": 82,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 83,
+   "hns_idx": 83,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 84,
+   "hns_idx": 84,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 85,
+   "hns_idx": 85,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 86,
+   "hns_idx": 86,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 87,
+   "hns_idx": 87,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 88,
+   "hns_idx": 88,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 89,
+   "hns_idx": 89,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 90,
+   "hns_idx": 90,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 91,
+   "hns_idx": 91,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 92,
+   "hns_idx": 92,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 93,
+   "hns_idx": 93,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 94,
+   "hns_idx": 94,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 95,
+   "hns_idx": 95,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 96,
+   "hns_idx": 96,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 97,
+   "hns_idx": 97,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 98,
+   "hns_idx": 98,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 99,
+   "hns_idx": 99,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 100,
+   "hns_idx": 100,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 101,
+   "hns_idx": 101,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 102,
+   "hns_idx": 102,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 103,
+   "hns_idx": 103,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 104,
+   "hns_idx": 104,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 105,
+   "hns_idx": 105,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 106,
+   "hns_idx": 106,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "EcruteakCity_Gym",
+   "fr_idx": 107,
+   "hns_idx": 107,
+   "to": "EcruteakCity_Gym",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_ECRUTEAK_CITY_GYM"
+  },
+  {
+   "from": "Gate_NationalPark",
+   "fr_idx": 4,
+   "hns_idx": 4,
+   "to": "NationalPark_BugContest",
+   "to_fr_idx": 0,
+   "hns_return_goes_to": "MAP_GATE_NATIONAL_PARK"
+  },
+  {
+   "from": "GoldenrodCity_DepartmentStore_1F",
+   "fr_idx": 2,
+   "hns_idx": 2,
+   "to": "GoldenrodCity_DepartmentStoreElevator",
+   "to_fr_idx": 0,
+   "hns_return_goes_to": "MAP_DYNAMIC"
+  },
+  {
+   "from": "GoldenrodCity_DepartmentStore_2F",
+   "fr_idx": 2,
+   "hns_idx": 2,
+   "to": "GoldenrodCity_DepartmentStoreElevator",
+   "to_fr_idx": 0,
+   "hns_return_goes_to": "MAP_DYNAMIC"
+  },
+  {
+   "from": "GoldenrodCity_DepartmentStore_3F",
+   "fr_idx": 2,
+   "hns_idx": 2,
+   "to": "GoldenrodCity_DepartmentStoreElevator",
+   "to_fr_idx": 0,
+   "hns_return_goes_to": "MAP_DYNAMIC"
+  },
+  {
+   "from": "GoldenrodCity_DepartmentStore_4F",
+   "fr_idx": 2,
+   "hns_idx": 2,
+   "to": "GoldenrodCity_DepartmentStoreElevator",
+   "to_fr_idx": 0,
+   "hns_return_goes_to": "MAP_DYNAMIC"
+  },
+  {
+   "from": "GoldenrodCity_DepartmentStore_5F",
+   "fr_idx": 2,
+   "hns_idx": 2,
+   "to": "GoldenrodCity_DepartmentStoreElevator",
+   "to_fr_idx": 0,
+   "hns_return_goes_to": "MAP_DYNAMIC"
+  },
+  {
+   "from": "GoldenrodCity_DepartmentStore_6F",
+   "fr_idx": 1,
+   "hns_idx": 1,
+   "to": "GoldenrodCity_DepartmentStoreElevator",
+   "to_fr_idx": 0,
+   "hns_return_goes_to": "MAP_DYNAMIC"
+  },
+  {
+   "from": "IlexForest",
+   "fr_idx": 2,
+   "hns_idx": 2,
+   "to": "Gate_IlexForest_Route34",
+   "to_fr_idx": 0,
+   "hns_return_goes_to": "MAP_ILEX_FOREST"
+  },
+  {
+   "from": "NationalPark_BugContest",
+   "fr_idx": 0,
+   "hns_idx": 0,
+   "to": "Gate_NationalPark",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_NATIONAL_PARK_NORMAL"
+  },
+  {
+   "from": "NationalPark_BugContest",
+   "fr_idx": 1,
+   "hns_idx": 1,
+   "to": "Gate_NationalPark",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_NATIONAL_PARK_NORMAL"
+  },
+  {
+   "from": "NationalPark_BugContest",
+   "fr_idx": 2,
+   "hns_idx": 2,
+   "to": "Gate_NationalPark",
+   "to_fr_idx": 2,
+   "hns_return_goes_to": "MAP_NATIONAL_PARK_NORMAL"
+  },
+  {
+   "from": "NationalPark_BugContest",
+   "fr_idx": 3,
+   "hns_idx": 3,
+   "to": "Gate_NationalPark",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_NATIONAL_PARK_NORMAL"
+  },
+  {
+   "from": "NationalPark_BugContest",
+   "fr_idx": 4,
+   "hns_idx": 4,
+   "to": "Gate_NationalPark",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_NATIONAL_PARK_NORMAL"
+  },
+  {
+   "from": "NationalPark_BugContest",
+   "fr_idx": 5,
+   "hns_idx": 5,
+   "to": "NationalPark_BugContest",
+   "to_fr_idx": 0,
+   "hns_return_goes_to": "MAP_GATE_NATIONAL_PARK"
+  },
+  {
+   "from": "NationalPark_Normal",
+   "fr_idx": 1,
+   "hns_idx": 1,
+   "to": "Gate_NationalPark",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_NATIONAL_PARK_NORMAL"
+  },
+  {
+   "from": "NationalPark_Normal",
+   "fr_idx": 3,
+   "hns_idx": 3,
+   "to": "Gate_NationalPark",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_NATIONAL_PARK_NORMAL"
+  },
+  {
+   "from": "NationalPark_Normal",
+   "fr_idx": 4,
+   "hns_idx": 4,
+   "to": "Gate_NationalPark",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_NATIONAL_PARK_NORMAL"
+  },
+  {
+   "from": "NewBarkTown_PlayersHouse_2F",
+   "fr_idx": 1,
+   "hns_idx": 1,
+   "to": "NewBarkTown_PlayersHouse_2F",
+   "to_fr_idx": 0,
+   "hns_return_goes_to": "MAP_NEW_BARK_TOWN_PLAYERS_HOUSE_1F"
+  },
+  {
+   "from": "OlivineCity_Lighthouse",
+   "fr_idx": 17,
+   "hns_idx": 17,
+   "to": "OlivineCity_Lighthouse",
+   "to_fr_idx": 19,
+   "hns_return_goes_to": "MAP_OLIVINE_CITY_LIGHTHOUSE"
+  },
+  {
+   "from": "OlivineCity_Lighthouse",
+   "fr_idx": 18,
+   "hns_idx": 18,
+   "to": "OlivineCity_Lighthouse",
+   "to_fr_idx": 20,
+   "hns_return_goes_to": "MAP_OLIVINE_CITY_LIGHTHOUSE"
+  },
+  {
+   "from": "OlivineCity_Lighthouse",
+   "fr_idx": 19,
+   "hns_idx": 19,
+   "to": "OlivineCity_Lighthouse",
+   "to_fr_idx": 0,
+   "hns_return_goes_to": "MAP_OLIVINE_CITY"
+  },
+  {
+   "from": "OlivineCity_Lighthouse",
+   "fr_idx": 20,
+   "hns_idx": 20,
+   "to": "OlivineCity_Lighthouse",
+   "to_fr_idx": 0,
+   "hns_return_goes_to": "MAP_OLIVINE_CITY"
+  },
+  {
+   "from": "OlivineCity_Lighthouse",
+   "fr_idx": 21,
+   "hns_idx": 21,
+   "to": "OlivineCity_Lighthouse",
+   "to_fr_idx": 25,
+   "hns_return_goes_to": "MAP_OLIVINE_CITY_LIGHTHOUSE"
+  },
+  {
+   "from": "OlivineCity_Lighthouse",
+   "fr_idx": 22,
+   "hns_idx": 22,
+   "to": "OlivineCity_Lighthouse",
+   "to_fr_idx": 26,
+   "hns_return_goes_to": "MAP_OLIVINE_CITY_LIGHTHOUSE"
+  },
+  {
+   "from": "OlivineCity_Lighthouse",
+   "fr_idx": 23,
+   "hns_idx": 23,
+   "to": "OlivineCity_Lighthouse",
+   "to_fr_idx": 29,
+   "hns_return_goes_to": "MAP_OLIVINE_CITY_LIGHTHOUSE"
+  },
+  {
+   "from": "OlivineCity_Lighthouse",
+   "fr_idx": 24,
+   "hns_idx": 24,
+   "to": "OlivineCity_Lighthouse",
+   "to_fr_idx": 30,
+   "hns_return_goes_to": "MAP_OLIVINE_CITY_LIGHTHOUSE"
+  },
+  {
+   "from": "OlivineCity_Lighthouse",
+   "fr_idx": 25,
+   "hns_idx": 25,
+   "to": "OlivineCity_Lighthouse",
+   "to_fr_idx": 0,
+   "hns_return_goes_to": "MAP_OLIVINE_CITY"
+  },
+  {
+   "from": "OlivineCity_Lighthouse",
+   "fr_idx": 26,
+   "hns_idx": 26,
+   "to": "OlivineCity_Lighthouse",
+   "to_fr_idx": 0,
+   "hns_return_goes_to": "MAP_OLIVINE_CITY"
+  },
+  {
+   "from": "OlivineCity_Lighthouse",
+   "fr_idx": 27,
+   "hns_idx": 27,
+   "to": "OlivineCity_Lighthouse",
+   "to_fr_idx": 31,
+   "hns_return_goes_to": "MAP_OLIVINE_CITY_LIGHTHOUSE"
+  },
+  {
+   "from": "OlivineCity_Lighthouse",
+   "fr_idx": 28,
+   "hns_idx": 28,
+   "to": "OlivineCity_Lighthouse",
+   "to_fr_idx": 32,
+   "hns_return_goes_to": "MAP_OLIVINE_CITY_LIGHTHOUSE"
+  },
+  {
+   "from": "OlivineCity_Lighthouse",
+   "fr_idx": 29,
+   "hns_idx": 29,
+   "to": "OlivineCity_Lighthouse",
+   "to_fr_idx": 0,
+   "hns_return_goes_to": "MAP_OLIVINE_CITY"
+  },
+  {
+   "from": "OlivineCity_Lighthouse",
+   "fr_idx": 30,
+   "hns_idx": 30,
+   "to": "OlivineCity_Lighthouse",
+   "to_fr_idx": 0,
+   "hns_return_goes_to": "MAP_OLIVINE_CITY"
+  },
+  {
+   "from": "OlivineCity_Lighthouse",
+   "fr_idx": 31,
+   "hns_idx": 31,
+   "to": "OlivineCity_Lighthouse",
+   "to_fr_idx": 0,
+   "hns_return_goes_to": "MAP_OLIVINE_CITY"
+  },
+  {
+   "from": "OlivineCity_Lighthouse",
+   "fr_idx": 32,
+   "hns_idx": 32,
+   "to": "OlivineCity_Lighthouse",
+   "to_fr_idx": 0,
+   "hns_return_goes_to": "MAP_OLIVINE_CITY"
+  },
+  {
+   "from": "OlivineCity_Lighthouse",
+   "fr_idx": 33,
+   "hns_idx": 33,
+   "to": "OlivineCity_Lighthouse",
+   "to_fr_idx": 35,
+   "hns_return_goes_to": "MAP_OLIVINE_CITY_LIGHTHOUSE"
+  },
+  {
+   "from": "OlivineCity_Lighthouse",
+   "fr_idx": 34,
+   "hns_idx": 34,
+   "to": "OlivineCity_Lighthouse",
+   "to_fr_idx": 36,
+   "hns_return_goes_to": "MAP_OLIVINE_CITY_LIGHTHOUSE"
+  },
+  {
+   "from": "OlivineCity_Lighthouse",
+   "fr_idx": 35,
+   "hns_idx": 35,
+   "to": "OlivineCity_Lighthouse",
+   "to_fr_idx": 0,
+   "hns_return_goes_to": "MAP_OLIVINE_CITY"
+  },
+  {
+   "from": "OlivineCity_Lighthouse",
+   "fr_idx": 36,
+   "hns_idx": 36,
+   "to": "OlivineCity_Lighthouse",
+   "to_fr_idx": 0,
+   "hns_return_goes_to": "MAP_OLIVINE_CITY"
+  },
+  {
+   "from": "MahoganyHideout_B1F",
+   "fr_idx": 2,
+   "hns_idx": 2,
+   "to": "MahoganyHideout_B1F",
+   "to_fr_idx": 0,
+   "hns_return_goes_to": "MAP_MAHOGANY_TOWN_SHOP"
+  },
+  {
+   "from": "RuinsOfAlph_PuzzleAndRewardChambers",
+   "fr_idx": 5,
+   "hns_idx": 5,
+   "to": "RuinsOfAlph_B1F",
+   "to_fr_idx": 4,
+   "hns_return_goes_to": "MAP_RUINS_OF_ALPH_PUZZLE_AND_REWARD_CHAMBERS"
+  },
+  {
+   "from": "RuinsOfAlph_PuzzleAndRewardChambers",
+   "fr_idx": 7,
+   "hns_idx": 7,
+   "to": "RuinsOfAlph_B1F",
+   "to_fr_idx": 3,
+   "hns_return_goes_to": "MAP_RUINS_OF_ALPH_PUZZLE_AND_REWARD_CHAMBERS"
+  },
+  {
+   "from": "RuinsOfAlph_PuzzleAndRewardChambers",
+   "fr_idx": 9,
+   "hns_idx": 9,
+   "to": "RuinsOfAlph_B1F",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_RUINS_OF_ALPH_PUZZLE_AND_REWARD_CHAMBERS"
+  },
+  {
+   "from": "RuinsOfAlph_PuzzleAndRewardChambers",
+   "fr_idx": 11,
+   "hns_idx": 11,
+   "to": "RuinsOfAlph_B1F",
+   "to_fr_idx": 2,
+   "hns_return_goes_to": "MAP_RUINS_OF_ALPH_PUZZLE_AND_REWARD_CHAMBERS"
+  },
+  {
+   "from": "RuinsOfAlph_PuzzleAndRewardChambers",
+   "fr_idx": 21,
+   "hns_idx": 21,
+   "to": "RuinsOfAlph_WordsRoom1",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_RUINS_OF_ALPH_PUZZLE_AND_REWARD_CHAMBERS"
+  },
+  {
+   "from": "RuinsOfAlph_PuzzleAndRewardChambers",
+   "fr_idx": 23,
+   "hns_idx": 23,
+   "to": "RuinsOfAlph_WordsRoom4",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_RUINS_OF_ALPH_PUZZLE_AND_REWARD_CHAMBERS"
+  },
+  {
+   "from": "RuinsOfAlph_PuzzleAndRewardChambers",
+   "fr_idx": 25,
+   "hns_idx": 25,
+   "to": "RuinsOfAlph_WordsRoom3",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_RUINS_OF_ALPH_PUZZLE_AND_REWARD_CHAMBERS"
+  },
+  {
+   "from": "RuinsOfAlph_PuzzleAndRewardChambers",
+   "fr_idx": 27,
+   "hns_idx": 27,
+   "to": "RuinsOfAlph_WordsRoom2",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_RUINS_OF_ALPH_PUZZLE_AND_REWARD_CHAMBERS"
+  },
+  {
+   "from": "RuinsOfAlph_WordsRoom1",
+   "fr_idx": 0,
+   "hns_idx": 0,
+   "to": "RuinsOfAlph_B1F",
+   "to_fr_idx": 1,
+   "hns_return_goes_to": "MAP_RUINS_OF_ALPH_PUZZLE_AND_REWARD_CHAMBERS"
+  },
+  {
+   "from": "RuinsOfAlph_WordsRoom2",
+   "fr_idx": 0,
+   "hns_idx": 0,
+   "to": "RuinsOfAlph_B1F",
+   "to_fr_idx": 4,
+   "hns_return_goes_to": "MAP_RUINS_OF_ALPH_PUZZLE_AND_REWARD_CHAMBERS"
+  },
+  {
+   "from": "RuinsOfAlph_WordsRoom3",
+   "fr_idx": 0,
+   "hns_idx": 0,
+   "to": "RuinsOfAlph_B1F",
+   "to_fr_idx": 3,
+   "hns_return_goes_to": "MAP_RUINS_OF_ALPH_PUZZLE_AND_REWARD_CHAMBERS"
+  },
+  {
+   "from": "RuinsOfAlph_WordsRoom4",
+   "fr_idx": 0,
+   "hns_idx": 0,
+   "to": "RuinsOfAlph_B1F",
+   "to_fr_idx": 2,
+   "hns_return_goes_to": "MAP_RUINS_OF_ALPH_PUZZLE_AND_REWARD_CHAMBERS"
+  },
+  {
+   "from": "TinTower_8F",
+   "fr_idx": 4,
+   "hns_idx": 4,
+   "to": "TinTower_RoofDay",
+   "to_fr_idx": 0,
+   "hns_return_goes_to": "MAP_TIN_TOWER_8F"
+  }
+ ],
+ "elevator_dynamic_warps": [
+  [
+   "GoldenrodCity_DepartmentStoreElevator",
+   0,
+   "MAP_DYNAMIC (elevator exit; HnS picks the floor by script)"
+  ]
+ ],
+ "dev_hub_warps_dropped": [
+  [
+   "NewBarkTown",
+   4
+  ],
+  [
+   "NewBarkTown",
+   7
+  ]
+ ],
+ "reciprocal_pairs_fr": 571,
+ "one_way_fr": 178
+}

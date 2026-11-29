@@ -1,0 +1,146 @@
+[
+ {
+  "label": "town_house",
+  "from_": "NewBarkTown",
+  "warp": 1,
+  "to": "NewBarkTown_PlayersHouse_1F",
+  "status": "PASS",
+  "detail": "arrive (9, 8) exp (9, 8) | return (20, 12) exp (20, 11)",
+  "run": "doors.out"
+ },
+ {
+  "label": "stairs_1F-2F",
+  "from_": "NewBarkTown_PlayersHouse_1F",
+  "warp": 1,
+  "to": "NewBarkTown_PlayersHouse_2F",
+  "status": "PASS",
+  "detail": "arrive (9, 2) exp (9, 2) | return (10, 2) exp (10, 2)",
+  "run": "doors2.out"
+ },
+ {
+  "label": "pokemon_center",
+  "from_": "CherrygroveCity",
+  "warp": 1,
+  "to": "CherrygroveCity_PokemonCenter",
+  "status": "PASS",
+  "detail": "arrive (7, 8) exp (7, 8) | return (47, 8) exp (47, 7)",
+  "run": "doors.out"
+ },
+ {
+  "label": "mart",
+  "from_": "CherrygroveCity",
+  "warp": 0,
+  "to": "CherrygroveCity_Mart",
+  "status": "PASS",
+  "detail": "arrive (4, 7) exp (4, 7) | return (41, 8) exp (41, 7)",
+  "run": "doors.out"
+ },
+ {
+  "label": "GYM",
+  "from_": "VioletCity",
+  "warp": 7,
+  "to": "VioletCity_Gym",
+  "status": "PASS",
+  "detail": "arrive (9, 19) exp (9, 19) | return (23, 37) exp (23, 36)",
+  "run": "doors.out"
+ },
+ {
+  "label": "dungeon",
+  "from_": "VioletCity",
+  "warp": 1,
+  "to": "SproutTower_1F",
+  "status": "PASS",
+  "detail": "arrive (10, 16) exp (10, 16) | return (30, 14) exp (30, 13)",
+  "run": "doors.out"
+ },
+ {
+  "label": "dungeon_ladder",
+  "from_": "SproutTower_1F",
+  "warp": 1,
+  "to": "SproutTower_2F",
+  "status": "PASS",
+  "detail": "arrive (6, 4) exp (6, 4) | return (19, 4) exp (19, 4)",
+  "run": "doors.out"
+ },
+ {
+  "label": "dept_store",
+  "from_": "GoldenrodCity",
+  "warp": 13,
+  "to": "GoldenrodCity_DepartmentStore_1F",
+  "status": "PASS",
+  "detail": "arrive (15, 11) exp (15, 11) | return (39, 37) exp (39, 36)",
+  "run": "doors.out"
+ },
+ {
+  "label": "dept_store_elevator",
+  "from_": "GoldenrodCity_DepartmentStore_1F",
+  "warp": 2,
+  "to": "GoldenrodCity_DepartmentStoreElevator",
+  "status": "FAIL",
+  "detail": "never entered []",
+  "run": "doors.out"
+ },
+ {
+  "label": "dungeon",
+  "from_": "Route32",
+  "warp": 1,
+  "to": "UnionCave_1F",
+  "status": "PASS",
+  "detail": "arrive (32, 7) exp (32, 7) | return (17, 92) exp (17, 91)",
+  "run": "doors.out"
+ },
+ {
+  "label": "dungeon_ladder",
+  "from_": "UnionCave_1F",
+  "warp": 1,
+  "to": "UnionCave_B1F",
+  "status": "PASS",
+  "detail": "arrive (9, 22) exp (9, 22) | return (10, 30) exp (10, 30)",
+  "run": "doors2.out"
+ },
+ {
+  "label": "gate",
+  "from_": "Route29",
+  "warp": 0,
+  "to": "Gate_Route29_Route46",
+  "status": "PASS",
+  "detail": "arrive (7, 9) exp (7, 9) | return (34, 11) exp (34, 10)",
+  "run": "doors.out"
+ },
+ {
+  "label": "gate",
+  "from_": "AzaleaTown",
+  "warp": 1,
+  "to": "Gate_AzaleaTown_IlexForest",
+  "status": "PASS",
+  "detail": "arrive (11, 5) exp (11, 5) | return (8, 16) exp (8, 16)",
+  "run": "doors3.out"
+ },
+ {
+  "label": "GYM_2",
+  "from_": "EcruteakCity",
+  "warp": 13,
+  "to": "EcruteakCity_Gym",
+  "status": "PASS",
+  "detail": "arrive (10, 46) exp (10, 46) | return (20, 49) exp (20, 48)",
+  "run": "doors.out"
+ },
+ {
+  "label": "lighthouse",
+  "from_": "OlivineCity",
+  "warp": 0,
+  "to": "OlivineCity_Lighthouse",
+  "status": "PASS",
+  "detail": "arrive (14, 18) exp (14, 18) | return (39, 50) exp (39, 49)",
+  "run": "doors.out"
+ },
+ {
+  "label": "pokemon_center_2",
+  "from_": "EcruteakCity",
+  "warp": 11,
+  "to": "EcruteakCity_PokemonCenter",
+  "status": "PASS",
+  "detail": "arrive (7, 8) exp (7, 8) | return (39, 48) exp (39, 47)",
+  "run": "doors.out"
+ }
+]

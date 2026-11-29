@@ -1,0 +1,2554 @@
+{
+ "AzaleaTown_Gym": {
+  "group": "Azalea",
+  "size_px": [
+   384,
+   960
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "AzaleaTown_House1": {
+  "group": "Azalea",
+  "size_px": [
+   176,
+   160
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "AzaleaTown_KurtsHouse": {
+  "group": "Azalea",
+  "size_px": [
+   400,
+   160
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "AzaleaTown_Mart": {
+  "group": "Azalea",
+  "size_px": [
+   224,
+   144
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "AzaleaTown_PokemonCenter": {
+  "group": "Azalea",
+  "size_px": [
+   256,
+   160
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "BellchimeTrail": {
+  "group": "Ecruteak",
+  "size_px": [
+   1120,
+   1104
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "BlackthornCity_Gym": {
+  "group": "Blackthorn",
+  "size_px": [
+   656,
+   960
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "BlackthornCity_House1": {
+  "group": "Blackthorn",
+  "size_px": [
+   208,
+   160
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "BlackthornCity_House2": {
+  "group": "Blackthorn",
+  "size_px": [
+   208,
+   160
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "BlackthornCity_House3": {
+  "group": "Blackthorn",
+  "size_px": [
+   208,
+   160
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "BlackthornCity_Mart": {
+  "group": "Blackthorn",
+  "size_px": [
+   224,
+   144
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "BlackthornCity_PokemonCenter": {
+  "group": "Blackthorn",
+  "size_px": [
+   256,
+   160
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "BurnedTower_1F": {
+  "group": "BurnedTower",
+  "size_px": [
+   432,
+   400
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "BurnedTower_B1F": {
+  "group": "BurnedTower",
+  "size_px": [
+   448,
+   304
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "CherrygroveCity_House1": {
+  "group": "Cherrygrove",
+  "size_px": [
+   208,
+   160
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "CherrygroveCity_House2": {
+  "group": "Cherrygrove",
+  "size_px": [
+   208,
+   160
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "CherrygroveCity_House3": {
+  "group": "Cherrygrove",
+  "size_px": [
+   208,
+   160
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "CherrygroveCity_Mart": {
+  "group": "Cherrygrove",
+  "size_px": [
+   224,
+   144
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "CherrygroveCity_PokemonCenter": {
+  "group": "Cherrygrove",
+  "size_px": [
+   256,
+   160
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "CianwoodGym": {
+  "group": "Cianwood",
+  "size_px": [
+   336,
+   272
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "CianwoodHouse1": {
+  "group": "Cianwood",
+  "size_px": [
+   208,
+   160
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "CianwoodHouse2": {
+  "group": "Cianwood",
+  "size_px": [
+   208,
+   160
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "CianwoodHouse3": {
+  "group": "Cianwood",
+  "size_px": [
+   208,
+   160
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "CianwoodPokecenter": {
+  "group": "Cianwood",
+  "size_px": [
+   256,
+   160
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "CianwoodShop": {
+  "group": "Cianwood",
+  "size_px": [
+   256,
+   240
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "CliffEdgeCave": {
+  "group": "TohjoFalls_CliffEdge_Embedded",
+  "size_px": [
+   704,
+   544
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "CliffEdgeGate": {
+  "group": "TohjoFalls_CliffEdge_Embedded",
+  "size_px": [
+   640,
+   464
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "DarkCave_NorthSide": {
+  "group": "DarkCave",
+  "size_px": [
+   912,
+   704
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "DarkCave_SouthSide": {
+  "group": "DarkCave",
+  "size_px": [
+   1248,
+   800
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "DragonsDen_Cavern": {
+  "group": "DragonsDen",
+  "size_px": [
+   960,
+   864
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "DragonsDen_Entrance": {
+  "group": "DragonsDen",
+  "size_px": [
+   160,
+   288
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "DragonsDen_Shrine": {
+  "group": "DragonsDen",
+  "size_px": [
+   224,
+   288
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "EcruteakCity_Gym": {
+  "group": "Ecruteak",
+  "size_px": [
+   272,
+   768
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "EcruteakCity_House1": {
+  "group": "Ecruteak",
+  "size_px": [
+   208,
+   160
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "EcruteakCity_House2": {
+  "group": "Ecruteak",
+  "size_px": [
+   208,
+   160
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "EcruteakCity_Mart": {
+  "group": "Ecruteak",
+  "size_px": [
+   224,
+   144
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "EcruteakCity_PokemonCenter": {
+  "group": "Ecruteak",
+  "size_px": [
+   256,
+   160
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "EcruteakCity_SageOffice1": {
+  "group": "Ecruteak",
+  "size_px": [
+   304,
+   160
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "EcruteakCity_SageOffice2": {
+  "group": "Ecruteak",
+  "size_px": [
+   160,
+   272
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "EcruteakCity_Theater": {
+  "group": "Ecruteak",
+  "size_px": [
+   336,
+   304
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "EmbeddedTower": {
+  "group": "TohjoFalls_CliffEdge_Embedded",
+  "size_px": [
+   464,
+   496
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "Gate_AzaleaTown_IlexForest": {
+  "group": "Gates_and_route_houses",
+  "size_px": [
+   208,
+   144
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "Gate_EcruteakCity_Route38": {
+  "group": "Gates_and_route_houses",
+  "size_px": [
+   208,
+   144
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "Gate_EcruteakCity_Route42": {
+  "group": "Gates_and_route_houses",
+  "size_px": [
+   208,
+   144
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "Gate_GoldenrodCity_Route35": {
+  "group": "Gates_and_route_houses",
+  "size_px": [
+   240,
+   192
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "Gate_IlexForest_Route34": {
+  "group": "Gates_and_route_houses",
+  "size_px": [
+   240,
+   192
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "Gate_MahoganyTown_Route43": {
+  "group": "Gates_and_route_houses",
+  "size_px": [
+   240,
+   192
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "Gate_NationalPark": {
+  "group": "Gates_and_route_houses",
+  "size_px": [
+   800,
+   288
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "Gate_Route29_Route46": {
+  "group": "Gates_and_route_houses",
+  "size_px": [
+   240,
+   192
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "Gate_Route31_VioletCity": {
+  "group": "Gates_and_route_houses",
+  "size_px": [
+   208,
+   144
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "Gate_Route40_TrainerHill_Courtyard": {
+  "group": "Gates_and_route_houses",
+  "size_px": [
+   240,
+   192
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "Gate_Route43": {
+  "group": "Gates_and_route_houses",
+  "size_px": [
+   240,
+   192
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "Gate_RuinsOfAlph_Route32": {
+  "group": "Gates_and_route_houses",
+  "size_px": [
+   208,
+   144
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "Gate_RuinsOfAlph_Route36": {
+  "group": "Gates_and_route_houses",
+  "size_px": [
+   240,
+   192
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "GoldenrodCity_BikeShop": {
+  "group": "Goldenrod_town",
+  "size_px": [
+   176,
+   160
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "GoldenrodCity_BillsHouse": {
+  "group": "Goldenrod_town",
+  "size_px": [
+   208,
+   160
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "GoldenrodCity_DepartmentStoreBasement": {
+  "group": "Goldenrod_DeptStore",
+  "size_px": [
+   480,
+   384
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "GoldenrodCity_DepartmentStoreElevator": {
+  "group": "Goldenrod_DeptStore",
+  "size_px": [
+   80,
+   112
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "GoldenrodCity_DepartmentStore_1F": {
+  "group": "Goldenrod_DeptStore",
+  "size_px": [
+   512,
+   256
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "GoldenrodCity_DepartmentStore_2F": {
+  "group": "Goldenrod_DeptStore",
+  "size_px": [
+   512,
+   304
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "GoldenrodCity_DepartmentStore_3F": {
+  "group": "Goldenrod_DeptStore",
+  "size_px": [
+   528,
+   256
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "GoldenrodCity_DepartmentStore_4F": {
+  "group": "Goldenrod_DeptStore",
+  "size_px": [
+   512,
+   304
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "GoldenrodCity_DepartmentStore_5F": {
+  "group": "Goldenrod_DeptStore",
+  "size_px": [
+   528,
+   256
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "GoldenrodCity_DepartmentStore_6F": {
+  "group": "Goldenrod_DeptStore",
+  "size_px": [
+   512,
+   304
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "GoldenrodCity_DepartmentStore_7F": {
+  "group": "Goldenrod_DeptStore",
+  "size_px": [
+   512,
+   304
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "GoldenrodCity_FlowerShop": {
+  "group": "Goldenrod_town",
+  "size_px": [
+   208,
+   176
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "GoldenrodCity_GameCorner": {
+  "group": "Goldenrod_town",
+  "size_px": [
+   368,
+   240
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "GoldenrodCity_Gym": {
+  "group": "Goldenrod_town",
+  "size_px": [
+   544,
+   432
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "GoldenrodCity_House1": {
+  "group": "Goldenrod_town",
+  "size_px": [
+   208,
+   160
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "GoldenrodCity_House2": {
+  "group": "Goldenrod_town",
+  "size_px": [
+   208,
+   160
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "GoldenrodCity_House3": {
+  "group": "Goldenrod_town",
+  "size_px": [
+   208,
+   160
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "GoldenrodCity_PokemonCenter": {
+  "group": "Goldenrod_town",
+  "size_px": [
+   256,
+   160
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "GoldenrodCity_RadioTower_1F": {
+  "group": "Goldenrod_RadioTower",
+  "size_px": [
+   512,
+   256
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "GoldenrodCity_RadioTower_2F": {
+  "group": "Goldenrod_RadioTower",
+  "size_px": [
+   512,
+   256
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "GoldenrodCity_RadioTower_3F": {
+  "group": "Goldenrod_RadioTower",
+  "size_px": [
+   512,
+   256
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "GoldenrodCity_RadioTower_4F": {
+  "group": "Goldenrod_RadioTower",
+  "size_px": [
+   512,
+   256
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "GoldenrodCity_RadioTower_5F": {
+  "group": "Goldenrod_RadioTower",
+  "size_px": [
+   544,
+   256
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "GoldenrodCity_TrainStation": {
+  "group": "Goldenrod_town",
+  "size_px": [
+   2464,
+   448
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "GoldenrodCity_UndergroundEntrance": {
+  "group": "Goldenrod_Underground",
+  "size_px": [
+   448,
+   160
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "GoldenrodCity_UndergroundStorage": {
+  "group": "Goldenrod_Underground",
+  "size_px": [
+   480,
+   304
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "GoldenrodCity_UndergroundSwitches": {
+  "group": "Goldenrod_Underground",
+  "size_px": [
+   960,
+   288
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "GoldenrodCity_UndergroundTunnel": {
+  "group": "Goldenrod_Underground",
+  "size_px": [
+   256,
+   576
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "IcePath_1F": {
+  "group": "IcePath",
+  "size_px": [
+   848,
+   560
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "IcePath_B1F": {
+  "group": "IcePath",
+  "size_px": [
+   560,
+   800
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "IcePath_B2F": {
+  "group": "IcePath",
+  "size_px": [
+   544,
+   448
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "IcePath_B3F": {
+  "group": "IcePath",
+  "size_px": [
+   416,
+   448
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "IcePath_B4F": {
+  "group": "IcePath",
+  "size_px": [
+   480,
+   448
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "IlexForest": {
+  "group": "IlexForest",
+  "size_px": [
+   1312,
+   1168
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "LakeOfRage_House1": {
+  "group": "Mahogany_LakeOfRage",
+  "size_px": [
+   208,
+   160
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "LakeOfRage_House2": {
+  "group": "Mahogany_LakeOfRage",
+  "size_px": [
+   208,
+   160
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "MahoganyTown_Gym": {
+  "group": "Mahogany_LakeOfRage",
+  "size_px": [
+   400,
+   480
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "MahoganyTown_House1": {
+  "group": "Mahogany_LakeOfRage",
+  "size_px": [
+   208,
+   160
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "MahoganyTown_PokemonCenter": {
+  "group": "Mahogany_LakeOfRage",
+  "size_px": [
+   256,
+   160
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "MahoganyTown_Shop": {
+  "group": "Mahogany_LakeOfRage",
+  "size_px": [
+   160,
+   192
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "MtMortar_1F_North": {
+  "group": "MtMortar",
+  "size_px": [
+   640,
+   800
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "MtMortar_1F_South": {
+  "group": "MtMortar",
+  "size_px": [
+   1152,
+   864
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "MtMortar_2F": {
+  "group": "MtMortar",
+  "size_px": [
+   640,
+   640
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "MtMortar_B1F": {
+  "group": "MtMortar",
+  "size_px": [
+   640,
+   576
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "MtSilver_1F_ItemRoom": {
+  "group": "MtSilver",
+  "size_px": [
+   320,
+   320
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "MtSilver_1F_MoltresRoom": {
+  "group": "MtSilver",
+  "size_px": [
+   560,
+   560
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "MtSilver_1F_WaterfallRoom": {
+  "group": "MtSilver",
+  "size_px": [
+   960,
+   800
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "MtSilver_2F": {
+  "group": "MtSilver",
+  "size_px": [
+   816,
+   816
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "MtSilver_3F": {
+  "group": "MtSilver",
+  "size_px": [
+   880,
+   400
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "MtSilver_MountainSide": {
+  "group": "MtSilver",
+  "size_px": [
+   880,
+   976
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "MtSilver_Outside": {
+  "group": "MtSilver",
+  "size_px": [
+   704,
+   576
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "MtSilver_PokemonCenter": {
+  "group": "MtSilver",
+  "size_px": [
+   256,
+   160
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "MtSilver_Snow": {
+  "group": "MtSilver",
+  "size_px": [
+   880,
+   1024
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "MtSilver_SummitDay": {
+  "group": "MtSilver",
+  "size_px": [
+   336,
+   432
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "NationalPark_BugContest": {
+  "group": "NationalPark",
+  "size_px": [
+   768,
+   896
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "NationalPark_Normal": {
+  "group": "NationalPark",
+  "size_px": [
+   768,
+   896
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "NewBarkTown_House1": {
+  "group": "NewBark",
+  "size_px": [
+   208,
+   160
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "NewBarkTown_House2": {
+  "group": "NewBark",
+  "size_px": [
+   208,
+   160
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "NewBarkTown_Lab": {
+  "group": "NewBark",
+  "size_px": [
+   640,
+   224
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "NewBarkTown_PlayersHouse_1F": {
+  "group": "NewBark",
+  "size_px": [
+   272,
+   160
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "NewBarkTown_PlayersHouse_2F": {
+  "group": "NewBark",
+  "size_px": [
+   176,
+   144
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "OlivineCity_Cafe": {
+  "group": "Olivine",
+  "size_px": [
+   128,
+   160
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "OlivineCity_Gym": {
+  "group": "Olivine",
+  "size_px": [
+   272,
+   352
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "OlivineCity_House1": {
+  "group": "Olivine",
+  "size_px": [
+   208,
+   160
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "OlivineCity_House2": {
+  "group": "Olivine",
+  "size_px": [
+   208,
+   160
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "OlivineCity_House3": {
+  "group": "Olivine",
+  "size_px": [
+   208,
+   160
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "OlivineCity_Lighthouse": {
+  "group": "Olivine",
+  "size_px": [
+   2720,
+   320
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "OlivineCity_Mart": {
+  "group": "Olivine",
+  "size_px": [
+   224,
+   144
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "OlivineCity_PokemonCenter": {
+  "group": "Olivine",
+  "size_px": [
+   256,
+   160
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "OlivineCity_PortInside": {
+  "group": "Olivine",
+  "size_px": [
+   288,
+   448
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "OlivineCity_PortOutside": {
+  "group": "Olivine",
+  "size_px": [
+   512,
+   368
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "ReceptionGate": {
+  "group": "Gates_and_route_houses",
+  "size_px": [
+   352,
+   336
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "RocketHideout_B1F": {
+  "group": "Mahogany_LakeOfRage",
+  "size_px": [
+   1056,
+   528
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "RocketHideout_B2F": {
+  "group": "Mahogany_LakeOfRage",
+  "size_px": [
+   608,
+   480
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "RocketHideout_B3F": {
+  "group": "Mahogany_LakeOfRage",
+  "size_px": [
+   576,
+   352
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "Route26_House1": {
+  "group": "Gates_and_route_houses",
+  "size_px": [
+   208,
+   160
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "Route26_House2": {
+  "group": "Gates_and_route_houses",
+  "size_px": [
+   208,
+   160
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "Route27_House": {
+  "group": "Gates_and_route_houses",
+  "size_px": [
+   208,
+   160
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "Route28_House": {
+  "group": "Gates_and_route_houses",
+  "size_px": [
+   208,
+   160
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "Route30_House": {
+  "group": "Gates_and_route_houses",
+  "size_px": [
+   176,
+   160
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "Route30_MrPokemonsHouse": {
+  "group": "Gates_and_route_houses",
+  "size_px": [
+   208,
+   160
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "Route32_PokemonCenter": {
+  "group": "Gates_and_route_houses",
+  "size_px": [
+   256,
+   160
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "Route34_DayCare": {
+  "group": "Gates_and_route_houses",
+  "size_px": [
+   224,
+   176
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "Route39_Barn": {
+  "group": "Gates_and_route_houses",
+  "size_px": [
+   272,
+   352
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "Route39_FarmHouse": {
+  "group": "Gates_and_route_houses",
+  "size_px": [
+   208,
+   160
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "RuinsOfAlph_B1F": {
+  "group": "RuinsOfAlph",
+  "size_px": [
+   464,
+   512
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "RuinsOfAlph_Lab": {
+  "group": "Gates_and_route_houses",
+  "size_px": [
+   160,
+   144
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "RuinsOfAlph_Outside": {
+  "group": "RuinsOfAlph",
+  "size_px": [
+   736,
+   768
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "RuinsOfAlph_PuzzleAndRewardChambers": {
+  "group": "RuinsOfAlph",
+  "size_px": [
+   416,
+   1088
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "RuinsOfAlph_WordsRoom1": {
+  "group": "RuinsOfAlph",
+  "size_px": [
+   320,
+   272
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "RuinsOfAlph_WordsRoom2": {
+  "group": "RuinsOfAlph",
+  "size_px": [
+   320,
+   208
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "RuinsOfAlph_WordsRoom3": {
+  "group": "RuinsOfAlph",
+  "size_px": [
+   320,
+   208
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "RuinsOfAlph_WordsRoom4": {
+  "group": "RuinsOfAlph",
+  "size_px": [
+   320,
+   208
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "SlowpokeWell_B1F": {
+  "group": "SlowpokeWell",
+  "size_px": [
+   512,
+   512
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "SlowpokeWell_B2F": {
+  "group": "SlowpokeWell",
+  "size_px": [
+   544,
+   480
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "SproutTower_1F": {
+  "group": "SproutTower",
+  "size_px": [
+   400,
+   400
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "SproutTower_2F": {
+  "group": "SproutTower",
+  "size_px": [
+   400,
+   400
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "SproutTower_3F": {
+  "group": "SproutTower",
+  "size_px": [
+   400,
+   400
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "TinTower_1F": {
+  "group": "TinTower",
+  "size_px": [
+   336,
+   304
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "TinTower_2F": {
+  "group": "TinTower",
+  "size_px": [
+   352,
+   304
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "TinTower_3F": {
+  "group": "TinTower",
+  "size_px": [
+   336,
+   288
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "TinTower_4F": {
+  "group": "TinTower",
+  "size_px": [
+   352,
+   288
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "TinTower_5F": {
+  "group": "TinTower",
+  "size_px": [
+   352,
+   288
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "TinTower_6F": {
+  "group": "TinTower",
+  "size_px": [
+   352,
+   288
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "TinTower_7F": {
+  "group": "TinTower",
+  "size_px": [
+   352,
+   288
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "TinTower_8F": {
+  "group": "TinTower",
+  "size_px": [
+   352,
+   288
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "TinTower_9F": {
+  "group": "TinTower",
+  "size_px": [
+   336,
+   288
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "TinTower_RoofDay": {
+  "group": "TinTower",
+  "size_px": [
+   368,
+   336
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "TohjoFalls_Cavern": {
+  "group": "TohjoFalls_CliffEdge_Embedded",
+  "size_px": [
+   1248,
+   480
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "TohjoFalls_GiovanniRoom": {
+  "group": "TohjoFalls_CliffEdge_Embedded",
+  "size_px": [
+   176,
+   176
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "UnionCave_1F": {
+  "group": "UnionCave",
+  "size_px": [
+   768,
+   960
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "UnionCave_B1F": {
+  "group": "UnionCave",
+  "size_px": [
+   768,
+   768
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "UnionCave_B2F": {
+  "group": "UnionCave",
+  "size_px": [
+   640,
+   800
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "VioletCity_Gym": {
+  "group": "Violet",
+  "size_px": [
+   304,
+   336
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "VioletCity_House1": {
+  "group": "Violet",
+  "size_px": [
+   208,
+   160
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "VioletCity_House2": {
+  "group": "Violet",
+  "size_px": [
+   208,
+   160
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "VioletCity_Mart": {
+  "group": "Violet",
+  "size_px": [
+   224,
+   144
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "VioletCity_PokemonCenter": {
+  "group": "Violet",
+  "size_px": [
+   256,
+   160
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "VioletCity_TrainerSchool": {
+  "group": "Violet",
+  "size_px": [
+   160,
+   336
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [
+    [
+     0,
+     1,
+     "tile 704 missing"
+    ],
+    [
+     0,
+     1,
+     "tile 704 missing"
+    ],
+    [
+     1,
+     1,
+     "tile 704 missing"
+    ]
+   ],
+   [
+    [
+     0,
+     1,
+     "tile 704 missing"
+    ],
+    [
+     0,
+     1,
+     "tile 704 missing"
+    ],
+    [
+     1,
+     1,
+     "tile 704 missing"
+    ]
+   ]
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "WhirlIslands_1F": {
+  "group": "WhirlIslands",
+  "size_px": [
+   960,
+   960
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "WhirlIslands_B1F": {
+  "group": "WhirlIslands",
+  "size_px": [
+   1376,
+   1280
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "WhirlIslands_B1F_Inner": {
+  "group": "WhirlIslands",
+  "size_px": [
+   480,
+   480
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "WhirlIslands_B2F": {
+  "group": "WhirlIslands",
+  "size_px": [
+   1120,
+   432
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "WhirlIslands_B3F": {
+  "group": "WhirlIslands",
+  "size_px": [
+   1120,
+   432
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "WhirlIslands_Descent": {
+  "group": "WhirlIslands",
+  "size_px": [
+   1120,
+   1616
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ },
+ "WhirlIslands_LugiaChamber": {
+  "group": "WhirlIslands",
+  "size_px": [
+   944,
+   640
+  ],
+  "diff_pixels": 0,
+  "render_errors": [
+   [],
+   []
+  ],
+  "block_ids_equal": true,
+  "attr_mismatch_blocks": 0
+ }
+}

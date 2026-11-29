@@ -21,6 +21,9 @@ import hns_port_tilesets as H
 
 FR, HNS, OUT = B.FR, B.HNS, B.OUT
 GROUP = "gMapGroup_JohtoHnSInterior"
+GROUP2 = "gMapGroup_JohtoHnSInterior2"   # map numbers are s8 in the engine (warp/save data): max 127 per group, so the 181 maps are split
+SPLIT = 100
+GROUPS = (GROUP, GROUP2)
 STUB = "JohtoOutOfRegionStub"
 STUB_ID = "MAP_JOHTO_OUT_OF_REGION_STUB"
 RENAME = {"RocketHideout_B1F": "MahoganyHideout_B1F", "RocketHideout_B2F": "MahoganyHideout_B2F",
@@ -476,10 +479,12 @@ def main():
     lp.write_text(json.dumps(L, indent=2) + "\n")
     gp = FR / "data/maps/map_groups.json"
     G = json.loads(gp.read_text())
-    if GROUP not in G["group_order"]:
-        G["group_order"].append(GROUP)
+    for g_ in GROUPS:
+        if g_ not in G["group_order"]:
+            G["group_order"].append(g_)
     names = [FR_NAME(n) for n in inn] + [STUB]
-    G[GROUP] = names
+    G[GROUP] = names[:SPLIT]
+    G[GROUP2] = names[SPLIT:]
     for nm, m in list(maps_state.items()):
         if m.get("connections") and m["name"] not in G["connections_include_order"]:
             G["connections_include_order"].append(m["name"])

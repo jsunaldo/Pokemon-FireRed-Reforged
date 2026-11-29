@@ -45,7 +45,8 @@
     "gMapGroup_IndoorSevenIslandRoute",
     "gMapGroup_Hoenn",
     "gMapGroup_JohtoHnS",
-    "gMapGroup_JohtoHnSInterior"
+    "gMapGroup_JohtoHnSInterior",
+    "gMapGroup_JohtoHnSInterior2"
   ],
   "gMapGroup_Link": [
     "BattleColosseum_2P",
@@ -847,7 +848,9 @@
     "MtMortar_2F",
     "MtMortar_B1F",
     "MtSilver_1F_ItemRoom",
-    "MtSilver_1F_MoltresRoom",
+    "MtSilver_1F_MoltresRoom"
+  ],
+  "gMapGroup_JohtoHnSInterior2": [
     "MtSilver_1F_WaterfallRoom",
     "MtSilver_2F",
     "MtSilver_3F",

@@ -1,0 +1,907 @@
+[
+ [
+  "warp+load AzaleaTown_Gym",
+  true,
+  "(12, 30)"
+ ],
+ [
+  "warp+load AzaleaTown_House1",
+  true,
+  "(5, 5)"
+ ],
+ [
+  "warp+load AzaleaTown_KurtsHouse",
+  true,
+  "(12, 7)"
+ ],
+ [
+  "warp+load AzaleaTown_Mart",
+  true,
+  "(7, 6)"
+ ],
+ [
+  "warp+load AzaleaTown_PokemonCenter",
+  true,
+  "(8, 5)"
+ ],
+ [
+  "warp+load BellchimeTrail",
+  true,
+  "(35, 34)"
+ ],
+ [
+  "warp+load BlackthornCity_Gym",
+  true,
+  "(18, 33)"
+ ],
+ [
+  "warp+load BlackthornCity_House1",
+  true,
+  "(6, 7)"
+ ],
+ [
+  "warp+load BlackthornCity_House2",
+  true,
+  "(6, 7)"
+ ],
+ [
+  "warp+load BlackthornCity_House3",
+  true,
+  "(6, 7)"
+ ],
+ [
+  "warp+load BlackthornCity_Mart",
+  true,
+  "(7, 6)"
+ ],
+ [
+  "warp+load BlackthornCity_PokemonCenter",
+  true,
+  "(8, 5)"
+ ],
+ [
+  "warp+load BurnedTower_1F",
+  true,
+  "(13, 15)"
+ ],
+ [
+  "warp+load BurnedTower_B1F",
+  true,
+  "(18, 12)"
+ ],
+ [
+  "warp+load CherrygroveCity_House1",
+  true,
+  "(6, 7)"
+ ],
+ [
+  "warp+load CherrygroveCity_House2",
+  true,
+  "(6, 7)"
+ ],
+ [
+  "warp+load CherrygroveCity_House3",
+  true,
+  "(6, 7)"
+ ],
+ [
+  "warp+load CherrygroveCity_Mart",
+  true,
+  "(7, 6)"
+ ],
+ [
+  "warp+load CherrygroveCity_PokemonCenter",
+  true,
+  "(8, 5)"
+ ],
+ [
+  "warp+load CianwoodGym",
+  true,
+  "(5, 14)"
+ ],
+ [
+  "warp+load CianwoodHouse1",
+  true,
+  "(6, 7)"
+ ],
+ [
+  "warp+load CianwoodHouse2",
+  true,
+  "(6, 7)"
+ ],
+ [
+  "warp+load CianwoodHouse3",
+  true,
+  "(6, 7)"
+ ],
+ [
+  "warp+load CianwoodPokecenter",
+  true,
+  "(8, 5)"
+ ],
+ [
+  "warp+load CianwoodShop",
+  true,
+  "(6, 10)"
+ ],
+ [
+  "warp+load CliffEdgeCave",
+  true,
+  "(22, 14)"
+ ],
+ [
+  "warp+load CliffEdgeGate",
+  true,
+  "(20, 15)"
+ ],
+ [
+  "warp+load DarkCave_NorthSide",
+  true,
+  "(28, 22)"
+ ],
+ [
+  "warp+load DarkCave_SouthSide",
+  true,
+  "(39, 21)"
+ ],
+ [
+  "warp+load DragonsDen_Cavern",
+  true,
+  "(31, 34)"
+ ],
+ [
+  "warp+load DragonsDen_Entrance",
+  true,
+  "(5, 5)"
+ ],
+ [
+  "warp+load DragonsDen_Shrine",
+  true,
+  "(6, 9)"
+ ],
+ [
+  "warp+load EcruteakCity_Gym",
+  true,
+  "(11, 12)"
+ ],
+ [
+  "warp+load EcruteakCity_House1",
+  true,
+  "(6, 7)"
+ ],
+ [
+  "warp+load EcruteakCity_House2",
+  true,
+  "(6, 7)"
+ ],
+ [
+  "warp+load EcruteakCity_Mart",
+  true,
+  "(7, 6)"
+ ],
+ [
+  "warp+load EcruteakCity_PokemonCenter",
+  true,
+  "(8, 5)"
+ ],
+ [
+  "warp+load EcruteakCity_SageOffice1",
+  true,
+  "(9, 3)"
+ ],
+ [
+  "warp+load EcruteakCity_SageOffice2",
+  true,
+  "(5, 8)"
+ ],
+ [
+  "warp+load EcruteakCity_Theater",
+  true,
+  "(10, 10)"
+ ],
+ [
+  "warp+load EmbeddedTower",
+  true,
+  "(14, 15)"
+ ],
+ [
+  "warp+load Gate_AzaleaTown_IlexForest",
+  true,
+  "(6, 5)"
+ ],
+ [
+  "warp+load Gate_EcruteakCity_Route38",
+  true,
+  "(6, 5)"
+ ],
+ [
+  "warp+load Gate_EcruteakCity_Route42",
+  true,
+  "(6, 5)"
+ ],
+ [
+  "warp+load Gate_GoldenrodCity_Route35",
+  true,
+  "(7, 6)"
+ ],
+ [
+  "warp+load Gate_IlexForest_Route34",
+  true,
+  "(7, 6)"
+ ],
+ [
+  "warp+load Gate_MahoganyTown_Route43",
+  true,
+  "(7, 6)"
+ ],
+ [
+  "warp+load Gate_NationalPark",
+  true,
+  "(25, 9)"
+ ],
+ [
+  "warp+load Gate_Route29_Route46",
+  true,
+  "(7, 6)"
+ ],
+ [
+  "warp+load Gate_Route31_VioletCity",
+  true,
+  "(6, 5)"
+ ],
+ [
+  "warp+load Gate_Route40_TrainerHill_Courtyard",
+  true,
+  "(7, 6)"
+ ],
+ [
+  "warp+load Gate_Route43",
+  true,
+  "(7, 6)"
+ ],
+ [
+  "warp+load Gate_RuinsOfAlph_Route32",
+  true,
+  "(6, 5)"
+ ],
+ [
+  "warp+load Gate_RuinsOfAlph_Route36",
+  true,
+  "(7, 6)"
+ ],
+ [
+  "warp+load GoldenrodCity_BikeShop",
+  true,
+  "(5, 5)"
+ ],
+ [
+  "warp+load GoldenrodCity_BillsHouse",
+  true,
+  "(6, 7)"
+ ],
+ [
+  "warp+load GoldenrodCity_DepartmentStoreBasement",
+  true,
+  "(11, 12)"
+ ],
+ [
+  "warp+load GoldenrodCity_DepartmentStoreElevator",
+  true,
+  "(2, 3)"
+ ],
+ [
+  "warp+load GoldenrodCity_DepartmentStore_1F",
+  true,
+  "(16, 8)"
+ ],
+ [
+  "warp+load GoldenrodCity_DepartmentStore_2F",
+  true,
+  "(16, 8)"
+ ],
+ [
+  "warp+load GoldenrodCity_DepartmentStore_3F",
+  true,
+  "(17, 9)"
+ ],
+ [
+  "warp+load GoldenrodCity_DepartmentStore_4F",
+  true,
+  "(17, 9)"
+ ],
+ [
+  "warp+load GoldenrodCity_DepartmentStore_5F",
+  true,
+  "(16, 8)"
+ ],
+ [
+  "warp+load GoldenrodCity_DepartmentStore_6F",
+  true,
+  "(16, 9)"
+ ],
+ [
+  "warp+load GoldenrodCity_DepartmentStore_7F",
+  true,
+  "(16, 10)"
+ ],
+ [
+  "warp+load GoldenrodCity_FlowerShop",
+  true,
+  "(5, 5)"
+ ],
+ [
+  "warp+load GoldenrodCity_GameCorner",
+  true,
+  "(10, 7)"
+ ],
+ [
+  "warp+load GoldenrodCity_Gym",
+  true,
+  "(19, 13)"
+ ],
+ [
+  "warp+load GoldenrodCity_House1",
+  true,
+  "(6, 7)"
+ ],
+ [
+  "warp+load GoldenrodCity_House2",
+  true,
+  "(6, 7)"
+ ],
+ [
+  "warp+load GoldenrodCity_House3",
+  true,
+  "(6, 7)"
+ ],
+ [
+  "warp+load GoldenrodCity_PokemonCenter",
+  true,
+  "(8, 5)"
+ ],
+ [
+  "warp+load GoldenrodCity_RadioTower_1F",
+  true,
+  "(16, 7)"
+ ],
+ [
+  "warp+load GoldenrodCity_RadioTower_2F",
+  true,
+  "(16, 6)"
+ ],
+ [
+  "warp+load GoldenrodCity_RadioTower_3F",
+  true,
+  "(16, 7)"
+ ],
+ [
+  "warp+load GoldenrodCity_RadioTower_4F",
+  true,
+  "(16, 7)"
+ ],
+ [
+  "warp+load GoldenrodCity_RadioTower_5F",
+  true,
+  "(19, 8)"
+ ],
+ [
+  "warp+load GoldenrodCity_TrainStation",
+  true,
+  "(77, 14)"
+ ],
+ [
+  "warp+load GoldenrodCity_UndergroundEntrance",
+  true,
+  "(19, 4)"
+ ],
+ [
+  "warp+load GoldenrodCity_UndergroundStorage",
+  true,
+  "(14, 9)"
+ ],
+ [
+  "warp+load GoldenrodCity_UndergroundSwitches",
+  true,
+  "(30, 5)"
+ ],
+ [
+  "warp+load GoldenrodCity_UndergroundTunnel",
+  true,
+  "(3, 18)"
+ ],
+ [
+  "warp+load IcePath_1F",
+  true,
+  "(25, 17)"
+ ],
+ [
+  "warp+load IcePath_B1F",
+  true,
+  "(17, 24)"
+ ],
+ [
+  "warp+load IcePath_B2F",
+  true,
+  "(17, 13)"
+ ],
+ [
+  "warp+load IcePath_B3F",
+  true,
+  "(1, 19)"
+ ],
+ [
+  "warp+load IcePath_B4F",
+  true,
+  "(15, 14)"
+ ],
+ [
+  "warp+load IlexForest",
+  true,
+  "(42, 34)"
+ ],
+ [
+  "warp+load LakeOfRage_House1",
+  true,
+  "(6, 7)"
+ ],
+ [
+  "warp+load LakeOfRage_House2",
+  true,
+  "(6, 7)"
+ ],
+ [
+  "warp+load MahoganyTown_Gym",
+  true,
+  "(12, 16)"
+ ],
+ [
+  "warp+load MahoganyTown_House1",
+  true,
+  "(6, 7)"
+ ],
+ [
+  "warp+load MahoganyTown_PokemonCenter",
+  true,
+  "(8, 5)"
+ ],
+ [
+  "warp+load MahoganyTown_Shop",
+  true,
+  "(5, 4)"
+ ],
+ [
+  "warp+load MtMortar_1F_North",
+  true,
+  "(20, 25)"
+ ],
+ [
+  "warp+load MtMortar_1F_South",
+  true,
+  "(64, 27)"
+ ],
+ [
+  "warp+load MtMortar_2F",
+  true,
+  "(20, 20)"
+ ],
+ [
+  "warp+load MtMortar_B1F",
+  true,
+  "(20, 17)"
+ ],
+ [
+  "warp+load MtSilver_1F_ItemRoom",
+  true,
+  "(10, 9)"
+ ],
+ [
+  "warp+load MtSilver_1F_MoltresRoom",
+  true,
+  "(17, 13)"
+ ],
+ [
+  "warp+load MtSilver_1F_WaterfallRoom",
+  true,
+  "(30, 14)"
+ ],
+ [
+  "warp+load MtSilver_2F",
+  true,
+  "(25, 25)"
+ ],
+ [
+  "warp+load MtSilver_3F",
+  true,
+  "(27, 13)"
+ ],
+ [
+  "warp+load MtSilver_MountainSide",
+  true,
+  "(29, 30)"
+ ],
+ [
+  "warp+load MtSilver_Outside",
+  true,
+  "(23, 16)"
+ ],
+ [
+  "warp+load MtSilver_PokemonCenter",
+  true,
+  "(8, 5)"
+ ],
+ [
+  "warp+load MtSilver_Snow",
+  true,
+  "(25, 30)"
+ ],
+ [
+  "warp+load MtSilver_SummitDay",
+  true,
+  "(10, 13)"
+ ],
+ [
+  "warp+load NationalPark_BugContest",
+  true,
+  "(24, 26)"
+ ],
+ [
+  "warp+load NationalPark_Normal",
+  true,
+  "(24, 26)"
+ ],
+ [
+  "warp+load NewBarkTown_House1",
+  true,
+  "(6, 7)"
+ ],
+ [
+  "warp+load NewBarkTown_House2",
+  true,
+  "(6, 7)"
+ ],
+ [
+  "warp+load NewBarkTown_Lab",
+  true,
+  "(20, 7)"
+ ],
+ [
+  "warp+load NewBarkTown_PlayersHouse_1F",
+  true,
+  "(9, 5)"
+ ],
+ [
+  "warp+load NewBarkTown_PlayersHouse_2F",
+  true,
+  "(5, 4)"
+ ],
+ [
+  "warp+load OlivineCity_Cafe",
+  true,
+  "(4, 6)"
+ ],
+ [
+  "warp+load OlivineCity_Gym",
+  true,
+  "(8, 11)"
+ ],
+ [
+  "warp+load OlivineCity_House1",
+  true,
+  "(6, 7)"
+ ],
+ [
+  "warp+load OlivineCity_House2",
+  true,
+  "(6, 7)"
+ ],
+ [
+  "warp+load OlivineCity_House3",
+  true,
+  "(6, 7)"
+ ],
+ [
+  "warp+load OlivineCity_Lighthouse",
+  true,
+  "(78, 9)"
+ ],
+ [
+  "warp+load OlivineCity_Mart",
+  true,
+  "(7, 6)"
+ ],
+ [
+  "warp+load OlivineCity_PokemonCenter",
+  true,
+  "(8, 5)"
+ ],
+ [
+  "warp+load OlivineCity_PortInside",
+  true,
+  "(9, 13)"
+ ],
+ [
+  "warp+load OlivineCity_PortOutside",
+  true,
+  "(15, 8)"
+ ],
+ [
+  "warp+load ReceptionGate",
+  true,
+  "(11, 10)"
+ ],
+ [
+  "warp+load MahoganyHideout_B1F",
+  true,
+  "(35, 16)"
+ ],
+ [
+  "warp+load MahoganyHideout_B2F",
+  true,
+  "(19, 17)"
+ ],
+ [
+  "warp+load MahoganyHideout_B3F",
+  true,
+  "(15, 7)"
+ ],
+ [
+  "warp+load Route26_House1",
+  true,
+  "(6, 7)"
+ ],
+ [
+  "warp+load Route26_House2",
+  true,
+  "(6, 7)"
+ ],
+ [
+  "warp+load Route27_House",
+  true,
+  "(6, 7)"
+ ],
+ [
+  "warp+load Route28_House",
+  true,
+  "(6, 7)"
+ ],
+ [
+  "warp+load Route30_House",
+  true,
+  "(2, 5)"
+ ],
+ [
+  "warp+load Route30_MrPokemonsHouse",
+  true,
+  "(6, 5)"
+ ],
+ [
+  "warp+load Route32_PokemonCenter",
+  true,
+  "(8, 5)"
+ ],
+ [
+  "warp+load Route34_DayCare",
+  true,
+  "(7, 5)"
+ ],
+ [
+  "warp+load Route39_Barn",
+  true,
+  "(8, 11)"
+ ],
+ [
+  "warp+load Route39_FarmHouse",
+  true,
+  "(6, 7)"
+ ],
+ [
+  "warp+load RuinsOfAlph_B1F",
+  true,
+  "(14, 16)"
+ ],
+ [
+  "warp+load RuinsOfAlph_Lab",
+  true,
+  "(5, 6)"
+ ],
+ [
+  "warp+load RuinsOfAlph_Outside",
+  true,
+  "(23, 24)"
+ ],
+ [
+  "warp+load RuinsOfAlph_PuzzleAndRewardChambers",
+  true,
+  "(13, 34)"
+ ],
+ [
+  "warp+load RuinsOfAlph_WordsRoom1",
+  true,
+  "(10, 8)"
+ ],
+ [
+  "warp+load RuinsOfAlph_WordsRoom2",
+  true,
+  "(10, 6)"
+ ],
+ [
+  "warp+load RuinsOfAlph_WordsRoom3",
+  true,
+  "(10, 5)"
+ ],
+ [
+  "warp+load RuinsOfAlph_WordsRoom4",
+  true,
+  "(10, 6)"
+ ],
+ [
+  "warp+load SlowpokeWell_B1F",
+  true,
+  "(16, 16)"
+ ],
+ [
+  "warp+load SlowpokeWell_B2F",
+  true,
+  "(17, 15)"
+ ],
+ [
+  "warp+load SproutTower_1F",
+  true,
+  "(12, 19)"
+ ],
+ [
+  "warp+load SproutTower_2F",
+  true,
+  "(12, 19)"
+ ],
+ [
+  "warp+load SproutTower_3F",
+  true,
+  "(12, 20)"
+ ],
+ [
+  "warp+load TinTower_1F",
+  true,
+  "(10, 8)"
+ ],
+ [
+  "warp+load TinTower_2F",
+  true,
+  "(11, 9)"
+ ],
+ [
+  "warp+load TinTower_3F",
+  true,
+  "(10, 8)"
+ ],
+ [
+  "warp+load TinTower_4F",
+  true,
+  "(10, 9)"
+ ],
+ [
+  "warp+load TinTower_5F",
+  true,
+  "(10, 9)"
+ ],
+ [
+  "warp+load TinTower_6F",
+  true,
+  "(11, 9)"
+ ],
+ [
+  "warp+load TinTower_7F",
+  true,
+  "(11, 8)"
+ ],
+ [
+  "warp+load TinTower_8F",
+  true,
+  "(11, 8)"
+ ],
+ [
+  "warp+load TinTower_9F",
+  true,
+  "(10, 8)"
+ ],
+ [
+  "warp+load TinTower_RoofDay",
+  true,
+  "(11, 10)"
+ ],
+ [
+  "warp+load TohjoFalls_Cavern",
+  true,
+  "(39, 17)"
+ ],
+ [
+  "warp+load TohjoFalls_GiovanniRoom",
+  true,
+  "(5, 5)"
+ ],
+ [
+  "warp+load UnionCave_1F",
+  true,
+  "(24, 28)"
+ ],
+ [
+  "warp+load UnionCave_B1F",
+  true,
+  "(23, 25)"
+ ],
+ [
+  "warp+load UnionCave_B2F",
+  true,
+  "(20, 25)"
+ ],
+ [
+  "warp+load VioletCity_Gym",
+  true,
+  "(9, 8)"
+ ],
+ [
+  "warp+load VioletCity_House1",
+  true,
+  "(6, 7)"
+ ],
+ [
+  "warp+load VioletCity_House2",
+  true,
+  "(6, 7)"
+ ],
+ [
+  "warp+load VioletCity_Mart",
+  true,
+  "(7, 6)"
+ ],
+ [
+  "warp+load VioletCity_PokemonCenter",
+  true,
+  "(8, 5)"
+ ],
+ [
+  "warp+load VioletCity_TrainerSchool",
+  true,
+  "(8, 10)"
+ ],
+ [
+  "warp+load WhirlIslands_1F",
+  true,
+  "(34, 18)"
+ ],
+ [
+  "warp+load WhirlIslands_B1F",
+  true,
+  "(21, 4)"
+ ],
+ [
+  "warp+load WhirlIslands_B1F_Inner",
+  true,
+  "(15, 15)"
+ ],
+ [
+  "warp+load WhirlIslands_B2F",
+  true,
+  "(35, 14)"
+ ],
+ [
+  "warp+load WhirlIslands_B3F",
+  true,
+  "(35, 14)"
+ ],
+ [
+  "warp+load WhirlIslands_Descent",
+  true,
+  "(25, 90)"
+ ],
+ [
+  "warp+load WhirlIslands_LugiaChamber",
+  true,
+  "(29, 20)"
+ ],
+ [
+  "warp+load JohtoOutOfRegionStub",
+  true,
+  "(6, 7)"
+ ]
+]
