@@ -252,10 +252,8 @@ JohtoSafariGate_Lobby_Text_WelcomeToSafariZone::
 	.string "Welcome to the JOHTO SAFARI ZONE!$"
 
 JohtoSafariGate_Lobby_Text_PassStampedChoose::
-	.string "Is that a RANGER PASS with the\n"
-	.string "JOHTO stamp? Then you're a regular\l"
-	.string "ranger around here!\p"
-	.string "SAFARI GAME or FREE ROAM?$"
+	.string "Your RANGER PASS has the JOHTO\n"
+	.string "stamp! SAFARI GAME or FREE ROAM?$"
 
 JohtoSafariGate_Lobby_Text_FreeRoamGoRight::
 	.string "FREE ROAM it is!\p"

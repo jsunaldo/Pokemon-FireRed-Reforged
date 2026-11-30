@@ -112,6 +112,9 @@ def walk(mname, goal, limit=400, stop=None):
     return False, 'step limit'
 
 
+def clear_sv4(): poke(sym('gStringVar4'), b'\xff' * 8)
+
+
 def hold(key, secs=1.2):
     """hold a direction like a player does (a 2-frame tap only turns the player or misses an arrow warp)"""
     poke(GKEYS, key.to_bytes(2, 'little')); time.sleep(secs); poke(GKEYS, (0).to_bytes(2, 'little')); time.sleep(0.3)
@@ -145,13 +148,18 @@ def to_grass_and_battle(mname, start_goal=None, timeout=150):
     return False
 
 
-def finish_battle():
+def finish_battle(timeout=400):
+    """autopilot only (extra taps fight it); post-battle text is advanced with A once the battle is over"""
+    autopilot(True)
     t0 = time.time()
-    while time.time() - t0 < 120:
+    while time.time() - t0 < timeout:
         s = S()
-        if not s['battle'] and s['idle']: return True
-        tap(A, 0.15)
-    return False
+        if s['magic'] == 0x4A545354 and s['idle'] and not s['battle']: break
+        if s['magic'] == 0x4A545354 and not s['battle'] and not s['idle']:
+            autopilot(False); tap(A, 0.4); autopilot(True)
+        time.sleep(0.5)
+    autopilot(False)
+    return not S()['battle']
 
 
 # ------------------------------------------------------------------------------------------------------------------
@@ -179,7 +187,7 @@ def t_safari_game():
     setvar('VAR_SAFARI_WHICH', 0); setvar('VAR_MAP_SCENE_FUCHSIA_CITY_SAFARI_ZONE_ENTRANCE', 0)
     m0 = S()['money']
     goto('JohtoSafariGate_Lobby', 9, 3, 'UP')
-    tap(UP, 0.5)
+    clear_sv4(); tap(UP, 0.5)
     ok = press_until(lambda: cur()[0] == 'JohtoSafari_Entrance' and S()['idle'] and u8('gNumSafariBalls') == 30, A, 120)
     time.sleep(1.5); wait_idle()
     s = S()
@@ -211,11 +219,11 @@ def t_safari_game():
 
 def t_safari_exit():
     """retire from the safari game through the lobby warp (ExitEarly prompt) and check the state resets"""
+    goto('JohtoSafari_Entrance', 14, 8, 'DOWN')
     setflag('FLAG_SYS_SAFARI_MODE', True); setvar('VAR_SAFARI_WHICH', 1); setvar('VAR_MAP_SCENE_FUCHSIA_CITY_SAFARI_ZONE_ENTRANCE', 2)
     poke(sym('gNumSafariBalls'), bytes([12])); poke(sym('gSafariZoneStepCounter'), (300).to_bytes(2, 'little'))
-    goto('JohtoSafari_Entrance', 14, 8, 'DOWN')
     hold(DOWN, 2.0)                      # onto the (14,9) south-arrow warp and keep pressing down
-    time.sleep(2); wait_idle(1, 60)
+    time.sleep(2)
     n, pos = cur()
     log('after door: %s %s' % (n, pos))
     # ExitEarly: "leave early?" -> YES (A), then the attendant text, walk down
@@ -230,7 +238,7 @@ def t_free_roam():
     setvar('VAR_SAFARI_WHICH', 0); setvar('VAR_MAP_SCENE_FUCHSIA_CITY_SAFARI_ZONE_ENTRANCE', 0)
     m0 = S()['money']
     goto('JohtoSafariGate_Lobby', 9, 3, 'UP')
-    tap(UP, 0.5)
+    clear_sv4(); tap(UP, 0.5)
     # message "SAFARI GAME or FREE ROAM?" then the 2-entry menu: check the prompt text, move DOWN to FREE ROAM, confirm
     seen = []
     t0 = time.time()
@@ -240,7 +248,7 @@ def t_free_roam():
             seen.append(t); break
         tap(A, 0.12)
     check('free roam: gate asks SAFARI GAME or FREE ROAM once the Johto stamp is set', bool(seen), (seen[0].replace('\n', ' / ') if seen else sv4())[:90])
-    time.sleep(3.0); tap(DOWN, 0.4); tap(A, 0.4)
+    time.sleep(2.5); tap(DOWN, 0.5); tap(A, 0.4)
     ok = press_until(lambda: cur()[0] == 'JohtoSafari_Entrance' and S()['idle'], A, 60)
     time.sleep(1.5); wait_idle()
     check('free roam: in the zone with no safari flag, no balls, no money spent',
@@ -252,7 +260,7 @@ def t_free_roam():
     bt = u32('gBattleTypeFlags'); en = S()['eSp'][0]
     check('free roam: normal wild battle (not a safari battle), step counter idle', got and not (bt & (1 << 7)) and u16('gSafariZoneStepCounter') == st,
           'battle=%s type=%#x enemy %d steps counter %d' % (got, bt, en, u16('gSafariZoneStepCounter')))
-    autopilot(True); finish_battle(); autopilot(False); time.sleep(1); wait_idle(1, 90)
+    finish_battle(); time.sleep(1); wait_idle(1, 90)
     # walk back out through the entrance door; FreeRoamReturn must clear the state and not re-prompt
     goto('JohtoSafari_Entrance', 14, 8, 'DOWN'); hold(DOWN, 2.0)
     time.sleep(3); wait_idle(1, 60)
@@ -277,8 +285,7 @@ def t_warden_kanto():
     ef = [x for x in s['eFirst'] if x]; sp = [x for x in s['eSp'] if x]
     check('kanto warden: battle starts with 6 mons, ace at the progress level cap', got and len(sp) == 6 and max(ef) == cap,
           'species %s levels %s cap %d' % (sp, ef, cap))
-    ok = press_until(lambda: not S()['battle'] and S()['idle'], A, 240)
-    autopilot(False)
+    ok = finish_battle()
     time.sleep(1.5)
     ok2 = press_until(lambda: items('ITEM_RANGER_PASS') >= 1 and S()['idle'], A, 60)
     check('kanto warden: win gives the Kanto stamp and the RANGER PASS', ok and ok2 and flag('FLAG_RANGER_STAMP_KANTO'), 'stamp=%s pass=%d' % (flag('FLAG_RANGER_STAMP_KANTO'), items('ITEM_RANGER_PASS')))
@@ -303,8 +310,7 @@ def t_baoba():
     ef = [x for x in s['eFirst'] if x]; sp = [x for x in s['eSp'] if x]
     check('baoba: battle starts with 6 mons, ace at the progress level cap', got and len(sp) == 6 and max(ef) == cap,
           'species %s levels %s cap %d' % (sp, ef, cap))
-    ok = press_until(lambda: not S()['battle'] and S()['idle'], A, 240)
-    autopilot(False); time.sleep(1.5)
+    ok = finish_battle(); time.sleep(1.5)
     ok2 = press_until(lambda: items('ITEM_RANGER_PASS') >= 1 and S()['idle'], A, 60)
     check('baoba: win gives the Johto stamp (and a pass, since there was none)', ok and ok2, 'stamp=%s pass=%d' % (flag('FLAG_RANGER_STAMP_JOHTO'), items('ITEM_RANGER_PASS')))
     return ef
@@ -314,7 +320,7 @@ def t_fuchsia():
     setflag('FLAG_SYS_SAFARI_MODE', False); setvar('VAR_SAFARI_WHICH', 0)
     setflag('FLAG_RANGER_STAMP_KANTO', False)
     goto('FuchsiaCity_SafariZone_Entrance', 4, 4, 'UP')
-    tap(UP, 0.5)
+    clear_sv4(); tap(UP, 0.5)
     t0 = time.time(); txt = ''
     while time.time() - t0 < 30:
         txt = sv4()
@@ -324,14 +330,14 @@ def t_fuchsia():
     tap(B, 0.4); time.sleep(1); press_until(lambda: S()['idle'], B, 20)
     setflag('FLAG_RANGER_STAMP_KANTO', True)
     goto('FuchsiaCity_SafariZone_Entrance', 4, 4, 'UP')
-    tap(UP, 0.5)
+    clear_sv4(); tap(UP, 0.5)
     t0 = time.time(); txt = ''
     while time.time() - t0 < 30:
         txt = sv4()
         if 'FREE ROAM' in txt and 'SAFARI GAME' in txt: break
         tap(A, 0.12)
     check('fuchsia gate: Kanto stamp set -> SAFARI GAME or FREE ROAM', 'FREE ROAM' in txt and 'SAFARI GAME' in txt, txt.replace('\n', ' / ')[:70])
-    time.sleep(3.0); tap(DOWN, 0.4); tap(A, 0.4)
+    time.sleep(2.5); tap(DOWN, 0.5); tap(A, 0.4)
     ok = press_until(lambda: cur()[0] == 'SafariZone_Center' and S()['idle'], A, 60)
     time.sleep(1.5)
     check('fuchsia gate: FREE ROAM walks into the Safari Zone with no safari flag', ok and not flag('FLAG_SYS_SAFARI_MODE') and var('VAR_SAFARI_WHICH') == 3,
@@ -342,7 +348,7 @@ def t_fuchsia():
     n, pos = cur()
     check('fuchsia gate: exit from free roam works (lobby, state cleared)', n == 'FuchsiaCity_SafariZone_Entrance' and var('VAR_SAFARI_WHICH') == 0 and S()['idle'], '%s %s' % (n, pos))
     # safari game from Fuchsia still works and returns to Fuchsia (VAR_SAFARI_WHICH 0)
-    goto('FuchsiaCity_SafariZone_Entrance', 4, 4, 'UP'); tap(UP, 0.5)
+    goto('FuchsiaCity_SafariZone_Entrance', 4, 4, 'UP'); clear_sv4(); tap(UP, 0.5)
     t0 = time.time()
     while time.time() - t0 < 30:
         if 'FREE ROAM' in sv4() and 'SAFARI GAME' in sv4(): break
@@ -355,7 +361,7 @@ def t_fuchsia():
 
 
 def main():
-    jt.start(wait=int(sys.argv[1]) if len(sys.argv) > 1 else 1800); log('booting...'); boot()
+    jt.start(2349, wait=int(sys.argv[1]) if len(sys.argv) > 1 else 1800); log('booting...'); boot()
     command(1)
     only = os.environ.get('ONLY')
     try:

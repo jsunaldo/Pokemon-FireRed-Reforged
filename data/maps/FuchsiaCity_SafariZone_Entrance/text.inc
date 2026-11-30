@@ -72,10 +72,8 @@ FuchsiaCity_SafariZone_Entrance_Text_SorryYoureARegularHere::
     .string "Sorry, you're a regular here!$"
 
 FuchsiaCity_SafariZone_Entrance_Text_PassStampedChoose::
-    .string "Is that a RANGER PASS with the\n"
-    .string "KANTO stamp? You're a regular\l"
-    .string "ranger around here!\p"
-    .string "SAFARI GAME or FREE ROAM?$"
+    .string "Your RANGER PASS has the KANTO\n"
+    .string "stamp! SAFARI GAME or FREE ROAM?$"
 
 FuchsiaCity_SafariZone_Entrance_Text_FreeRoamGoRight::
     .string "FREE ROAM it is!\p"
