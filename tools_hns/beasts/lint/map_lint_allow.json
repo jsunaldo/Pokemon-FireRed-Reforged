@@ -74,7 +74,7 @@
     {
       "map": "MtSilver_SuicuneGrotto",
       "check": "copy6x6",
-      "why": "12 of 900 6x6 windows match vanilla Rock Tunnel/Altering Cave/Union Cave/Dark Cave only along straight wall-to-floor edge strips (floor 281 / rim / 291 fill); the floor plan is original and every 2x2 window is valid",
+      "why": "151 6x6 windows match vanilla (New Bark/Route 27-36/Pewter/Viridian/Lake of Rage): 148 are plain straight strips (tree wall | grass, rock | tree wall, tree belt over shore), 3 are the plain grass corner where the east and south tree walls meet (36..37,28..29); every 2x2 window is valid and the floor plan is original",
       "approved": false
     }
   ]
