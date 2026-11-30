@@ -79,6 +79,7 @@ CeruleanCity_Gym_EventScript_MistyRematch::
 	cleartrainerflag TRAINER_LEADER_MISTY_REMATCH
 	trainerbattle_no_intro TRAINER_LEADER_MISTY_REMATCH, CeruleanCity_Gym_Text_MistyRematchDefeat
 	setflag FLAG_KANTO_REMATCH_MISTY
+	setflag FLAG_TIER_KANTO_2_G12
 	msgbox CeruleanCity_Gym_Text_MistyRematchPost
 	release
 	end
@@ -92,6 +93,7 @@ CeruleanCity_Gym_EventScript_MistyRematch2::
 	cleartrainerflag TRAINER_LEADER_MISTY_REMATCH2
 	trainerbattle_no_intro TRAINER_LEADER_MISTY_REMATCH2, CeruleanCity_Gym_Text_MistyRematchDefeat
 	setflag FLAG_KANTO_REMATCH_MISTY
+	setflag FLAG_TIER_KANTO_2_G12
 	msgbox CeruleanCity_Gym_Text_MistyRematchPost
 	release
 	end
@@ -100,6 +102,7 @@ CeruleanCity_Gym_EventScript_MistyRematch3::
 	cleartrainerflag TRAINER_LEADER_MISTY_R3
 	trainerbattle_no_intro TRAINER_LEADER_MISTY_R3, CeruleanCity_Gym_Text_MistyRematchDefeat
 	setflag FLAG_KANTO_REMATCH_MISTY
+	setflag FLAG_TIER_KANTO_2_G123
 	msgbox CeruleanCity_Gym_Text_MistyRematchPost
 	release
 	end
@@ -112,6 +115,7 @@ CeruleanCity_Gym_EventScript_MistyRematchChoice::
 	cleartrainerflag TRAINER_LEADER_MISTY_REMATCH
 	trainerbattle_no_intro TRAINER_LEADER_MISTY_REMATCH, CeruleanCity_Gym_Text_MistyRematchDefeat
 	setflag FLAG_KANTO_REMATCH_MISTY
+	setflag FLAG_TIER_KANTO_2_G12
 	msgbox CeruleanCity_Gym_Text_MistyRematchPost
 	release
 	end

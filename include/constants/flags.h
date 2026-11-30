@@ -1668,7 +1668,7 @@
 
 // v3.0 E4 round 2 + rematch infrastructure (branch v3-e4-round2). Uses FLAG_EXT_GENERAL(180..189) of the region-link block.
 #define FLAG_E4_ROUND2_CLEARED      FLAG_EXT_GENERAL(180) // beat Lance at Indigo Plateau (E4 round 2). Gates the Gen 1-3 (round 3) rematches and the Hoenn level-cap branch; gives the Hoenn Ticket
-#define FLAG_HIDE_FUCHSIA_JANINE_TRIBUTE FLAG_EXT_GENERAL(181) // set while Janine is the Fuchsia Gym leader (game clear): hides the old tribute-trainer Janine
+#define FLAG_HIDE_FUCHSIA_KOGA   FLAG_EXT_GENERAL(181) // set from game clear on: Koga has left the Fuchsia Gym (he joins the E4 in round 2); Janine takes his place
 #define FLAG_HIDE_TOWER_AGATHA      FLAG_EXT_GENERAL(182) // Agatha at the Pokemon Tower summit (rematch): shown from E4 round 2 on
 #define FLAG_HIDE_SILVER_RED        FLAG_EXT_GENERAL(183) // Red at the Mt. Silver summit: shown once E4 round 2 is cleared
 

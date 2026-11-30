@@ -119,6 +119,7 @@ CeladonCity_Gym_EventScript_ErikaRematch::
 	cleartrainerflag TRAINER_LEADER_ERIKA_REMATCH
 	trainerbattle_no_intro TRAINER_LEADER_ERIKA_REMATCH, CeladonCity_Gym_Text_ErikaRematchDefeat
 	setflag FLAG_KANTO_REMATCH_ERIKA
+	setflag FLAG_TIER_KANTO_4_G12
 	msgbox CeladonCity_Gym_Text_ErikaRematchPost
 	release
 	end
@@ -132,6 +133,7 @@ CeladonCity_Gym_EventScript_ErikaRematch2::
 	cleartrainerflag TRAINER_LEADER_ERIKA_REMATCH2
 	trainerbattle_no_intro TRAINER_LEADER_ERIKA_REMATCH2, CeladonCity_Gym_Text_ErikaRematchDefeat
 	setflag FLAG_KANTO_REMATCH_ERIKA
+	setflag FLAG_TIER_KANTO_4_G12
 	msgbox CeladonCity_Gym_Text_ErikaRematchPost
 	release
 	end
@@ -140,6 +142,7 @@ CeladonCity_Gym_EventScript_ErikaRematch3::
 	cleartrainerflag TRAINER_LEADER_ERIKA_R3
 	trainerbattle_no_intro TRAINER_LEADER_ERIKA_R3, CeladonCity_Gym_Text_ErikaRematchDefeat
 	setflag FLAG_KANTO_REMATCH_ERIKA
+	setflag FLAG_TIER_KANTO_4_G123
 	msgbox CeladonCity_Gym_Text_ErikaRematchPost
 	release
 	end
@@ -152,6 +155,7 @@ CeladonCity_Gym_EventScript_ErikaRematchChoice::
 	cleartrainerflag TRAINER_LEADER_ERIKA_REMATCH
 	trainerbattle_no_intro TRAINER_LEADER_ERIKA_REMATCH, CeladonCity_Gym_Text_ErikaRematchDefeat
 	setflag FLAG_KANTO_REMATCH_ERIKA
+	setflag FLAG_TIER_KANTO_4_G12
 	msgbox CeladonCity_Gym_Text_ErikaRematchPost
 	release
 	end

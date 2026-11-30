@@ -297,6 +297,7 @@ VermilionCity_Gym_EventScript_LtSurgeRematch::
 	cleartrainerflag TRAINER_LEADER_LT_SURGE_REMATCH
 	trainerbattle_no_intro TRAINER_LEADER_LT_SURGE_REMATCH, VermilionCity_Gym_Text_LtSurgeRematchDefeat
 	setflag FLAG_KANTO_REMATCH_LT_SURGE
+	setflag FLAG_TIER_KANTO_3_G12
 	msgbox VermilionCity_Gym_Text_LtSurgeRematchPost
 	release
 	end
@@ -310,6 +311,7 @@ VermilionCity_Gym_EventScript_LtSurgeRematch2::
 	cleartrainerflag TRAINER_LEADER_LT_SURGE_REMATCH2
 	trainerbattle_no_intro TRAINER_LEADER_LT_SURGE_REMATCH2, VermilionCity_Gym_Text_LtSurgeRematchDefeat
 	setflag FLAG_KANTO_REMATCH_LT_SURGE
+	setflag FLAG_TIER_KANTO_3_G12
 	msgbox VermilionCity_Gym_Text_LtSurgeRematchPost
 	release
 	end
@@ -318,6 +320,7 @@ VermilionCity_Gym_EventScript_LtSurgeRematch3::
 	cleartrainerflag TRAINER_LEADER_LT_SURGE_R3
 	trainerbattle_no_intro TRAINER_LEADER_LT_SURGE_R3, VermilionCity_Gym_Text_LtSurgeRematchDefeat
 	setflag FLAG_KANTO_REMATCH_LT_SURGE
+	setflag FLAG_TIER_KANTO_3_G123
 	msgbox VermilionCity_Gym_Text_LtSurgeRematchPost
 	release
 	end
@@ -330,6 +333,7 @@ VermilionCity_Gym_EventScript_LtSurgeRematchChoice::
 	cleartrainerflag TRAINER_LEADER_LT_SURGE_REMATCH
 	trainerbattle_no_intro TRAINER_LEADER_LT_SURGE_REMATCH, VermilionCity_Gym_Text_LtSurgeRematchDefeat
 	setflag FLAG_KANTO_REMATCH_LT_SURGE
+	setflag FLAG_TIER_KANTO_3_G12
 	msgbox VermilionCity_Gym_Text_LtSurgeRematchPost
 	release
 	end

@@ -3,7 +3,15 @@ PokemonLeague_LancesRoom_MapScripts::
 	map_script MAP_SCRIPT_ON_LOAD, PokemonLeague_LancesRoom_OnLoad
 	map_script MAP_SCRIPT_ON_WARP_INTO_MAP_TABLE, PokemonLeague_LancesRoom_OnWarp
 	map_script MAP_SCRIPT_ON_FRAME_TABLE, PokemonLeague_LancesRoom_OnFrame
+	map_script MAP_SCRIPT_ON_TRANSITION, PokemonLeague_LancesRoom_OnTransition
 	.byte 0
+
+PokemonLeague_LancesRoom_OnTransition::
+	setvar VAR_OBJ_GFX_ID_1, OBJ_EVENT_GFX_DRAGONITE
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_LANCE
+	special CheckE4Round2Era
+	call_if_eq VAR_RESULT, TRUE, PokemonLeague_LancesRoom_EventScript_SetR2Gfx
+	end
 
 PokemonLeague_LancesRoom_OnResume::
 	setvar VAR_0x8004, 3
@@ -13,6 +21,7 @@ PokemonLeague_LancesRoom_OnResume::
 PokemonLeague_LancesRoom_OnLoad::
 	call_if_eq VAR_MAP_SCENE_POKEMON_LEAGUE, 4, PokemonLeague_LancesRoom_EventScript_CloseEntry
 	call_if_set FLAG_DEFEATED_LANCE, PokemonLeague_LancesRoom_EventScript_SetDoorOpen
+	call_if_set FLAG_E4_ROUND2_CLEARED, PokemonLeague_LancesRoom_EventScript_SetDoorOpen
 	end
 
 PokemonLeague_LancesRoom_EventScript_CloseEntry::
@@ -99,6 +108,8 @@ PokemonLeague_LancesRoom_Movement_WalkThroughCorridor::
 PokemonLeague_LancesRoom_EventScript_Lance::
 	lock
 	faceplayer
+	special CheckE4Round2Era
+	goto_if_eq VAR_RESULT, TRUE, PokemonLeague_LancesRoom_EventScript_Round2
 	famechecker FAMECHECKER_LANCE, FCPICKSTATE_COLORED, UpdatePickStateFromSpecialVar8005
 	goto_if_set FLAG_DEFEATED_LANCE, PokemonLeague_LancesRoom_EventScript_PostBattle
 	famechecker FAMECHECKER_LANCE, 0
@@ -168,3 +179,33 @@ PokemonLeague_LancesRoom_Movement_LanceMoveOutOfWayRight::
 	walk_right
 	walk_in_place_faster_left
 	step_end
+
+@ ---- v3 Elite Four round 2: KAREN holds this room ----
+PokemonLeague_LancesRoom_EventScript_SetR2Gfx::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_COOLTRAINER_F
+	setvar VAR_OBJ_GFX_ID_1, OBJ_EVENT_GFX_GENGAR
+	return
+
+PokemonLeague_LancesRoom_EventScript_Round2::
+	goto_if_set FLAG_E4_ROUND2_CLEARED, PokemonLeague_LancesRoom_EventScript_R2Cleared
+	goto_if_set FLAG_DEFEATED_LANCE, PokemonLeague_LancesRoom_EventScript_R2PostBattle
+	msgbox PokemonLeague_LancesRoom_Text_R2Intro
+	setflag FLAG_TEMP_3
+	setflag FLAG_TEMP_5
+	trainerbattle_no_intro TRAINER_E4R2_KAREN, PokemonLeague_LancesRoom_Text_R2Defeat
+	clearflag FLAG_TEMP_5
+	setflag FLAG_DEFEATED_LANCE
+	call PokemonLeague_EventScript_OpenDoor
+	msgbox PokemonLeague_LancesRoom_Text_R2PostBattle
+	release
+	end
+
+PokemonLeague_LancesRoom_EventScript_R2PostBattle::
+	msgbox PokemonLeague_LancesRoom_Text_R2PostBattle
+	release
+	end
+
+PokemonLeague_LancesRoom_EventScript_R2Cleared::
+	msgbox PokemonLeague_LancesRoom_Text_R2Cleared
+	release
+	end

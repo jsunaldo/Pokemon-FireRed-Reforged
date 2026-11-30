@@ -3,7 +3,14 @@ PokemonLeague_AgathasRoom_MapScripts::
 	map_script MAP_SCRIPT_ON_LOAD, PokemonLeague_AgathasRoom_OnLoad
 	map_script MAP_SCRIPT_ON_WARP_INTO_MAP_TABLE, PokemonLeague_AgathasRoom_OnWarp
 	map_script MAP_SCRIPT_ON_FRAME_TABLE, PokemonLeague_AgathasRoom_OnFrame
+	map_script MAP_SCRIPT_ON_TRANSITION, PokemonLeague_AgathasRoom_OnTransition
 	.byte 0
+
+PokemonLeague_AgathasRoom_OnTransition::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_AGATHA
+	special CheckE4Round2Era
+	call_if_eq VAR_RESULT, TRUE, PokemonLeague_AgathasRoom_EventScript_SetR2Gfx
+	end
 
 PokemonLeague_AgathasRoom_OnResume::
 	setvar VAR_0x8004, 2
@@ -12,6 +19,7 @@ PokemonLeague_AgathasRoom_OnResume::
 
 PokemonLeague_AgathasRoom_OnLoad::
 	call_if_set FLAG_DEFEATED_AGATHA, PokemonLeague_AgathasRoom_EventScript_SetDoorOpen
+	call_if_set FLAG_E4_ROUND2_CLEARED, PokemonLeague_AgathasRoom_EventScript_SetDoorOpen
 	call_if_eq VAR_MAP_SCENE_POKEMON_LEAGUE, 3, PokemonLeague_AgathasRoom_EventScript_CloseEntry
 	end
 
@@ -45,6 +53,8 @@ PokemonLeague_AgathasRoom_EventScript_EnterRoom::
 PokemonLeague_AgathasRoom_EventScript_Agatha::
 	lock
 	faceplayer
+	special CheckE4Round2Era
+	goto_if_eq VAR_RESULT, TRUE, PokemonLeague_AgathasRoom_EventScript_Round2
 	famechecker FAMECHECKER_AGATHA, FCPICKSTATE_COLORED, UpdatePickStateFromSpecialVar8005
 	goto_if_set FLAG_DEFEATED_AGATHA, PokemonLeague_AgathasRoom_EventScript_PostBattle
 	famechecker FAMECHECKER_AGATHA, 0
@@ -90,5 +100,34 @@ PokemonLeague_AgathasRoom_EventScript_DefeatedAgatha::
 	setflag FLAG_DEFEATED_AGATHA
 	call PokemonLeague_EventScript_OpenDoor
 	msgbox PokemonLeague_AgathasRoom_Text_PostBattle
+	release
+	end
+
+@ ---- v3 Elite Four round 2: BRUNO holds this room ----
+PokemonLeague_AgathasRoom_EventScript_SetR2Gfx::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_BRUNO
+	return
+
+PokemonLeague_AgathasRoom_EventScript_Round2::
+	goto_if_set FLAG_E4_ROUND2_CLEARED, PokemonLeague_AgathasRoom_EventScript_R2Cleared
+	goto_if_set FLAG_DEFEATED_AGATHA, PokemonLeague_AgathasRoom_EventScript_R2PostBattle
+	msgbox PokemonLeague_AgathasRoom_Text_R2Intro
+	setflag FLAG_TEMP_3
+	setflag FLAG_TEMP_5
+	trainerbattle_no_intro TRAINER_E4R2_BRUNO, PokemonLeague_AgathasRoom_Text_R2Defeat
+	clearflag FLAG_TEMP_5
+	setflag FLAG_DEFEATED_AGATHA
+	call PokemonLeague_EventScript_OpenDoor
+	msgbox PokemonLeague_AgathasRoom_Text_R2PostBattle
+	release
+	end
+
+PokemonLeague_AgathasRoom_EventScript_R2PostBattle::
+	msgbox PokemonLeague_AgathasRoom_Text_R2PostBattle
+	release
+	end
+
+PokemonLeague_AgathasRoom_EventScript_R2Cleared::
+	msgbox PokemonLeague_AgathasRoom_Text_R2Cleared
 	release
 	end
