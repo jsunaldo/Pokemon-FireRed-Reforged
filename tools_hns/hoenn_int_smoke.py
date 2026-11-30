@@ -193,7 +193,11 @@ if __name__ == '__main__':
             jt.log('WALK DONE', sum(1 for x in r if x['ok']), '/', len(r))
         if what in ('retryshots', 'shots'):
             # screenshots of every map (the first smoke run's screenshots used a stale GPU register address: BGs missing)
-            for n in INTERIORS:
+            seen_l, rep = set(), []
+            for n in INTERIORS:                      # one screenshot per distinct layout
+                if MAPS[n]['layout'] not in seen_l:
+                    seen_l.add(MAPS[n]['layout']); rep.append(n)
+            for n in rep:
                 x, y, how = spot(n)
                 try:
                     s = warp(n, x, y); time.sleep(0.6)
