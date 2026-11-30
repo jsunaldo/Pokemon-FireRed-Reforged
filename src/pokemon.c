@@ -1,6 +1,7 @@
 #define IS_POKEMON_C
 
 #include "global.h"
+#include "constants/maps.h"
 #include "gflib.h"
 #include "random.h"
 #include "text.h"
@@ -5954,9 +5955,12 @@ static u8 GetMusicRegion(void)
 {
     u8 group = gSaveBlock1Ptr->location.mapGroup;
 
-    if (group >= 44 && group <= 46)
+    // Map groups by a member map, so the switch survives new groups being added.
+    if (group == MAP_GROUP(MAP_NEW_BARK_TOWN) || group == MAP_GROUP(MAP_AZALEA_TOWN_GYM)
+     || group == MAP_GROUP(MAP_MT_SILVER_1F_WATERFALL_ROOM) || group == MAP_GROUP(MAP_JOHTO_SAFARI_GATE))
         return 1;
-    if (group == 43 || (group >= 47 && group <= 49))
+    if (group == MAP_GROUP(MAP_LITTLEROOT_TOWN) || group == MAP_GROUP(MAP_CAVE_OF_ORIGIN_ENTRANCE)
+     || group == MAP_GROUP(MAP_MOSSDEEP_CITY_SPACE_CENTER_1F) || group == MAP_GROUP(MAP_SLATEPORT_CITY_STERNS_SHIPYARD_1F))
         return 2;
     return 0;
 }
