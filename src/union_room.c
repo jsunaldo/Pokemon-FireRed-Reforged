@@ -3605,7 +3605,9 @@ static void Task_InitUnionRoom(u8 taskId)
 
 bool16 BufferUnionRoomPlayerName(void)
 {
-    if (sUnionRoomPlayerName[0] != EOS)
+    // v3: the buffer is zero-initialised and only reset to EOS by the cable-club
+    // map scripts, which Johto Centers don't run; treat an unset buffer as empty.
+    if (sUnionRoomPlayerName[0] != EOS && sUnionRoomPlayerName[0] != 0)
     {
         StringCopy(gStringVar1, sUnionRoomPlayerName);
         sUnionRoomPlayerName[0] = EOS;
