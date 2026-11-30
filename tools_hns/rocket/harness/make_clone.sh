@@ -16,6 +16,10 @@ s=s.replace('        else\n            DoCB1_Overworld(gMain.newKeys, gMain.held
 assert 'FrlTest_OverworldFrame();' in s
 open('src/overworld.c','w').write(s)
 PY
+cat >> src/script.c <<'EOC'
+u32 gJTScriptPtr, gJTScriptText; u8 gJTScriptStatus;
+void FrlTest_ScriptSnap(void) { gJTScriptPtr = (u32)sGlobalScriptContext.scriptPtr; gJTScriptStatus = sGlobalScriptContextStatus; gJTScriptText = sGlobalScriptContext.data[0]; }
+EOC
 make clean >/dev/null 2>&1 || true
 DEVKITARM=/opt/devkitpro/devkitARM make modern -j8 > $H/build.log 2>&1
 grep -n "error" $H/build.log | grep -v gba_transfer | head || true

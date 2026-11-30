@@ -65,8 +65,11 @@ static void Setup(void)
     SetMoney(&gSaveBlock1Ptr->money, 500000);
 }
 
+extern void FrlTest_ScriptSnap(void);
+
 void FrlTest_OverworldFrame(void)
 {
+    FrlTest_ScriptSnap();
     u16 i, b = 0;
     s16 x, y;
 

@@ -40,15 +40,15 @@ save('MahoganyHideout_B1F', hj)
 R = 'RT_'
 def gr(lid, gfx, x, y, face, sight, script):
     return obj(lid, gfx, x, y, script, F(face), 'FLAG_HIDE_RADIO_TOWER_ROCKETS', True, sight)
-apply('GoldenrodCity_RadioTower_1F', [gr('RT1_GRUNT', G + 'ROCKET_M', 14, 7, 'RIGHT', 4, 'GoldenrodCity_RadioTower_1F_EventScript_Grunt')])
-apply('GoldenrodCity_RadioTower_2F', [gr('RT2_GRUNT_M', G + 'ROCKET_M', 19, 7, 'LEFT', 3, 'GoldenrodCity_RadioTower_2F_EventScript_GruntM'),
-                                      gr('RT2_GRUNT_F', G + 'ROCKET_F', 12, 9, 'RIGHT', 3, 'GoldenrodCity_RadioTower_2F_EventScript_GruntF')])
-apply('GoldenrodCity_RadioTower_3F', [gr('RT3_GRUNT_A', G + 'ROCKET_M', 13, 7, 'RIGHT', 3, 'GoldenrodCity_RadioTower_3F_EventScript_GruntA'),
+apply('GoldenrodCity_RadioTower_1F', [gr('RT1_GRUNT', G + 'ROCKET_M', 14, 7, 'LEFT', 4, 'GoldenrodCity_RadioTower_1F_EventScript_Grunt')])
+apply('GoldenrodCity_RadioTower_2F', [gr('RT2_GRUNT_M', G + 'ROCKET_M', 19, 7, 'RIGHT', 3, 'GoldenrodCity_RadioTower_2F_EventScript_GruntM'),
+                                      gr('RT2_GRUNT_F', G + 'ROCKET_F', 12, 9, 'UP', 3, 'GoldenrodCity_RadioTower_2F_EventScript_GruntF')])
+apply('GoldenrodCity_RadioTower_3F', [gr('RT3_GRUNT_A', G + 'ROCKET_M', 13, 7, 'LEFT', 3, 'GoldenrodCity_RadioTower_3F_EventScript_GruntA'),
                                       gr('RT3_GRUNT_B', G + 'ROCKET_M', 24, 10, 'LEFT', 4, 'GoldenrodCity_RadioTower_3F_EventScript_GruntB')],
       [trig(29, 6, 'VAR_ROCKET_ARC', 3, 'RA_GoldenrodCity_RadioTower_3F_EventScript_CardReader')])
 apply('GoldenrodCity_RadioTower_4F', [gr('RT4_GRUNT_M', G + 'ROCKET_M', 11, 11, 'UP', 3, 'GoldenrodCity_RadioTower_4F_EventScript_GruntM'),
                                       gr('RT4_EXEC', G + 'ROCKET_M', 16, 8, 'LEFT', 3, 'GoldenrodCity_RadioTower_4F_EventScript_Executive'),
-                                      gr('RT4_GRUNT_F', G + 'ROCKET_F', 28, 9, 'UP', 4, 'GoldenrodCity_RadioTower_4F_EventScript_GruntF')])
+                                      gr('RT4_GRUNT_F', G + 'ROCKET_F', 29, 9, 'LEFT', 4, 'GoldenrodCity_RadioTower_4F_EventScript_GruntF')])
 apply('GoldenrodCity_RadioTower_5F', [
     obj('RT5_FAKE_DIRECTOR', G + 'GENTLEMAN', 11, 9, 'GoldenrodCity_RadioTower_5F_EventScript_FakeDirector', F('DOWN'), 'FLAG_HIDE_RADIO_TOWER_ROCKETS'),
     obj('RT5_DIRECTOR', G + 'GENTLEMAN', 11, 9, 'GoldenrodCity_RadioTower_5F_EventScript_Director', F('DOWN'), 'FLAG_HIDE_RADIO_TOWER_DIRECTOR'),

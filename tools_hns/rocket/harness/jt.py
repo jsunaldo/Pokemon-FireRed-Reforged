@@ -124,15 +124,21 @@ def start(port=2345, wait=3600):
     t0 = time.time()
     while not port_free(port):
         if time.time() - t0 > wait: raise RuntimeError('port %d busy' % port)
-        time.sleep(0.25)
+        time.sleep(0.05)
     sav = H + '/test_%d.sav' % port  # own scratch dir (link); mGBA writes <rom>.sav next to the rom
     if os.path.exists(sav): os.remove(sav)
     if os.path.exists(H + '/base.sav'): subprocess.run(['cp', H + '/base.sav', sav], check=True)
     rom = H + '/test_%d.gba' % port
     subprocess.run(['cp', CL + '/pokefirered_modern.gba', rom], check=True)
-    proc = subprocess.Popen(['/Applications/mGBA.app/Contents/MacOS/mGBA', '-C', 'gdb.port=%d' % port, '-g', rom], stdout=open(H + '/mgba_%d.out' % port, 'w'), stderr=subprocess.STDOUT)
-    log('mGBA pid', proc.pid, 'port', port)
-    time.sleep(5)
+    for attempt in range(60):
+        proc = subprocess.Popen(['/Applications/mGBA.app/Contents/MacOS/mGBA', '-C', 'gdb.port=%d' % port, '-g', rom], stdout=open(H + '/mgba_%d.out' % port, 'w'), stderr=subprocess.STDOUT)
+        log('mGBA pid', proc.pid, 'port', port)
+        time.sleep(3)
+        owner = subprocess.run(['lsof', '-nP', '-iTCP:%d' % port, '-sTCP:LISTEN', '-t'], capture_output=True, text=True).stdout.split()
+        cmdl = subprocess.run(['ps', '-o', 'command=', '-p', owner[0]], capture_output=True, text=True).stdout if owner else ''
+        if owner and '/scratchpad/rocket/' in cmdl: break
+        log('port %d owned by %s (%s), not mine: backing off' % (port, owner, cmdl.strip()[-40:])); proc.kill(); time.sleep(0.5)
+        while not port_free(port): time.sleep(0.05)
     g = Gdb(port); g.go()
     return proc.pid
 def savebase():
@@ -179,4 +185,17 @@ def sv4():
     for c in peek(sym('gStringVar4'), 260):
         if c == 0xFF: break
         out += _CM.get(c, '?')
+    return out
+
+def text_where():
+    """Label of the msgbox text currently being shown (script ctx data[0] = last loadword pointer)."""
+    return where_ptr(u(peek(sym('gJTScriptText'), 4), 0, 4))
+
+def text_read(n=500):
+    """Decoded text of the msgbox being shown (script ctx data[0] points at it)."""
+    ptr = u(peek(sym('gJTScriptText'), 4), 0, 4)
+    out = ''
+    for c in peek(ptr, n):
+        if c == 0xFF: break
+        out += {0xFE: '/', 0xFA: '/', 0xFB: '//'}.get(c, _CM.get(c, '?'))
     return out
