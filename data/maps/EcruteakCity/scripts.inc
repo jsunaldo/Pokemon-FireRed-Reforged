@@ -1,4 +1,5 @@
 EcruteakCity_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, EcruteakCity_OnTransition
 	.byte 0
 
 @ ---- v3-npc ambient NPCs (tools_hns/npc/specs) BEGIN ----

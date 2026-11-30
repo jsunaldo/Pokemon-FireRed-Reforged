@@ -1,0 +1,34 @@
+13:29:19 PASS suicune_hidden_before_release hide flag=1
+13:29:25 PASS raikou_hidden_before_release hide flag=1
+13:29:31 PASS entei_hidden_before_release hide flag=1
+13:29:36 PASS eusine_hidden_before_release hide flag=1
+13:29:45 PASS kimono_naoko_declines_before_release battle=0 text=['We cannot dance or battle now.?The beasts of the BURNED TOWER?are still bound beneath it.']
+13:29:52 PASS kimono_sayo_declines_before_release battle=0 text=['Our dance is not ready yet.?Not while the tower’s beasts?remain trapped in the dark.']
+13:29:59 PASS kimono_kuni_declines_before_release battle=0 text=['Not today. Our hearts are with?the beasts beneath the BURNED?TOWER.']
+13:30:05 PASS kimono_miki_declines_before_release battle=0 text=['Please come back later.?We cannot battle while the tower?still holds its secret.']
+13:30:16 PASS kimono_zuki_declines_before_release battle=0 text=['I am sorry. We do not battle?while the BURNED TOWER’s beasts?are not free.']
+13:30:34 PASS morty_no_entei_hint_before_release ['I see...?Your journey has taken you to?far-off places.?You’ve witnessed more than I?ever have.?I envy you for that...']
+13:33:35 PASS release_scene_sets_flag FLAG_BEASTS_RELEASED=1
+13:33:35 PASS release_scene_hides_cutscene_beasts FLAG_BEASTS_HIDE_CUTSCENE=1
+13:33:35 PASS release_scene_end_text ['The three beasts burst from the?ashes and fled into the wild!?Someone is calling from outside?the tower.']
+13:33:50 PASS release_scene_not_replayed idle on re-entry
+13:33:56 PASS eusine_visible_after_release hide flag=0
+13:34:39 PASS eusine_hint_suicune ['EUSINE: AAAAA! Did you see it??SUICUNE shot out of the tower?and was gone like the wind.?For ten years I chased that?beast. Today I finally saw it!?I followed its trail to the?north as far as I could.?It leads up MT. SILVER,
+13:35:09 PASS morty_hint_entei ['MORTY: I felt a stirring from the?BURNED TOWER earlier.?The three beasts are free.?ENTEI, the one that burns with?the old fire, fled to the?summit of MT. MORTAR.?I can see what others cannot,?and I see you meeting it.?Go and me
+13:36:01 PASS kimono_naoko_battles_after_release species 196 level 59 (expected 196/59, johto badges 1)
+13:36:36 PASS kimono_naoko_defeated_flag ['Oh, you are very strong.']
+13:36:36 PASS kimono_naoko_no_hint_until_all_five ['Oh, you are very strong.']
+13:37:35 PASS kimono_sayo_battles_after_release species 135 level 59 (expected 135/59, johto badges 1)
+13:38:04 PASS kimono_sayo_defeated_flag ['Oh, so close! I almost had you.']
+13:38:04 PASS kimono_sayo_no_hint_until_all_five ['Oh, so close! I almost had you.']
+13:38:38 PASS kimono_kuni_battles_after_release species 134 level 59 (expected 134/59, johto badges 1)
+13:39:07 PASS kimono_kuni_defeated_flag ['You’re stronger than you look.']
+13:39:07 PASS kimono_kuni_no_hint_until_all_five ['You’re stronger than you look.']
+13:39:24 PASS kimono_miki_battles_after_release species 136 level 59 (expected 136/59, johto badges 1)
+13:39:55 PASS kimono_miki_defeated_flag ['Ooh, you’re good at POKéMON too.']
+13:39:55 PASS kimono_miki_no_hint_until_all_five ['Ooh, you’re good at POKéMON too.']
+13:40:17 PASS kimono_zuki_battles_after_release species 197 level 59 (expected 197/59, johto badges 1)
+13:40:46 PASS kimono_zuki_defeated_flag ['I don’t have any POKéMON left.']
+13:40:46 FAIL kimono_hint_raikou_after_all_five ['I don’t have any POKéMON left.']
+13:41:06 PASS kimono_hint_repeats ['You have danced with all five?of us. Then let me tell you.?When the beasts woke, RAIKOU?ran north. We heard thunder.?It went to a storm-lashed peak?above the LAKE OF RAGE, off?ROUTE 43.?The lightning never leaves that?place.
+13:41:06 DONE 33 checks, 1 failed ['kimono_hint_raikou_after_all_five']

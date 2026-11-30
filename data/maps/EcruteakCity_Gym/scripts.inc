@@ -4,6 +4,7 @@ EcruteakCity_Gym_MapScripts::
 EcruteakCity_Gym_EventScript_Morty::
 	trainerbattle_single TRAINER_JOHTO_LEADER_MORTY, MortyIntroText, MortyWinLossText, EcruteakCity_Gym_EventScript_Defeated, NO_MUSIC
 	goto_if_unset FLAG_JOHTO_GOT_TM_FOG, EcruteakCity_Gym_EventScript_GiveTM
+	goto_if_set FLAG_BEASTS_RELEASED, BeastStory_MortyEntei
 	msgbox MortyFightDoneText
 	release
 	end
@@ -24,6 +25,7 @@ EcruteakCity_Gym_EventScript_GiveTM::
 	giveitem_msg JohtoCore_Text_ReceivedTMFog, ITEM_TM30
 	setflag FLAG_JOHTO_GOT_TM_FOG
 	msgbox MortyText_ShadowBallSpeech
+	goto_if_set FLAG_BEASTS_RELEASED, BeastStory_MortyEntei
 	release
 	end
 

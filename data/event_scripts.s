@@ -1083,6 +1083,7 @@ EventScript_ResetAllMapFlags::
 	.include "data/scripts/rocket_arc.inc"
 	.include "data/scripts/johto_reach.inc"
 	.include "data/scripts/johto_legends.inc"
+	.include "data/scripts/johto_beast_story.inc"
 	.include "data/scripts/johto_cast.inc"
 	.include "data/scripts/obtain_item.inc"
 	.include "data/scripts/pc.inc"

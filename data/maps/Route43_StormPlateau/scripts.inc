@@ -1,8 +1,11 @@
 Route43_StormPlateau_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, BeastStory_Raikou_OnTransition
+	map_script MAP_SCRIPT_ON_RESUME, BeastStory_Raikou_OnResume
 	.byte 0
 
-@ TODO (later job): Raikou battle + FLAG_HIDE_* release flag. The object's flag is 0 for now.
+@ Hidden until the Burned Tower release (FLAG_BEASTS_RELEASED); static Lv 40 battle in data/scripts/johto_beast_story.inc.
 Route43_StormPlateau_EventScript_Raikou::
+	goto BeastStory_Raikou
 	end
 
 Route43_StormPlateau_EventScript_ThunderStone::

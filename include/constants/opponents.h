@@ -867,6 +867,7 @@
 #include "constants/opponents_entei.h"
 #include "constants/opponents_johto_rocket.h"
 #include "constants/opponents_e4r2.h"
+#include "constants/opponents_beast_story.h"
 #include "constants/opponents_johto_cast.h"
 #include "constants/opponents_storm_plateau.h"
 
