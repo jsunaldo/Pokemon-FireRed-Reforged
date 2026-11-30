@@ -1985,4 +1985,8 @@
 #define FLAG_JITEM_TRADED_RED_SCALE                  FLAG_EXT_GENERAL(832)  // Mr. POKeMON swapped the RED SCALE for a LUCKY EGG
 #define FLAG_JITEM_GOT_CLEAR_BELL                    FLAG_EXT_GENERAL(833)  // Radio Tower DIRECTOR gave the CLEAR BELL
 
+// ---- v3-beast-suicune hidden items (reserved FLAG_EXT_GENERAL 976..983) ----
+#define FLAG_JHID_MTSILVER_SUICUNEGROTTO_01          FLAG_EXT_GENERAL(976)  // Mystic Water, Suicune's rise
+#define FLAG_JHID_MTSILVER_SUICUNEGROTTO_02          FLAG_EXT_GENERAL(977)  // Big Pearl, tip of the point
+
 #endif // GUARD_CONSTANTS_FLAGS_H

@@ -30,8 +30,13 @@ def solve(P, W, H, domains, regions, border, bw=2, bh=2, pref=None, max_nodes=40
                 cellwins[c].append(len(wins))
             wins.append(cells)
 
+    idx_edge = getattr(P, "idx_edge", idx)
+    inside = lambda c: 0 <= c[0] < W and 0 <= c[1] < H
+    edge_win = [not all(inside(c) for c in cells) for cells in wins]
+
     def revise(d, wi):
         cells = wins[wi]
+        idx = idx_edge if edge_win[wi] else P.idx
         D = [d[c] for c in cells]
         k = min(range(4), key=lambda i: len(D[i]))
         keep = [set(), set(), set(), set()]

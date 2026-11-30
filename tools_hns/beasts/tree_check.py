@@ -11,7 +11,8 @@ somewhere in vanilla (e.g. a forest edge against a cliff). This check works per 
      contains >= 2 of the remaining tree tiles is a tree part (tips over grass / sand / cliff, canopies,
      trunks, forest fill, lake islets ...).
   2. Partner rules are LEARNED from every vanilla layout (upstream + the v3 HnS ports, see kit.vanilla_layouts)
-     on any HnS outdoor primary, metatiles keyed by their rendered look so identical art pools across tilesets, leaving the checked layout itself out: for each tree part t and each
+     in the same pool (all HnS outdoor primaries together, keyed by metatile content since they share their tree
+     metatiles; any other primary on its own): for each tree part t and each
      direction d, how often the in-map neighbour is a tree part, and which ids occur there.
   3. A cell is flagged when
        missing : t's neighbour in direction d is NOT a tree part, but in vanilla t has a tree-part neighbour
@@ -21,6 +22,11 @@ somewhere in vanilla (e.g. a forest edge against a cliff). This check works per 
                  (two halves of different trees glued together).
      A neighbour off the map edge is fine when the layout's border block is itself tree (the tree continues
      off-map the way vanilla borders do); otherwise it is flagged as missing too.
+  4. A hit on a cell whose tile and neighbour are unchanged from the map's own vanilla layout is original art
+     (vanilla draws some rare joins); it is counted but not listed. Bare trunks (022 023), which share no 8x8
+     tile with the forest block, are learned as tree parts from vanilla too: blocked >= 95% and directly under
+     or over a tree part >= 97% of the time.
+  Builders can call tree_safe_windows(P) to drop every 2x2 window with a broken tree pair from the solver.
 
     python3 tree_check.py MAP [MAP ...]          # report hits
     python3 tree_check.py --johto                # every Johto outdoor town/route map on this branch
@@ -62,11 +68,17 @@ def _meta_tiles(pair, mid):
     return {e & 0x3FF for e in struct.unpack("<8H", meta[i * 16:i * 16 + 16]) if e & 0x3FF}
 
 
+def pool(primary):
+    """Rule pool for a primary tileset: the HnS outdoor primaries share their tree art and pool together; any
+    other primary (e.g. Kanto's gTileset_General) learns from its own vanilla maps."""
+    return "HNS" if primary in OUTDOOR_PRIMARIES else primary
+
+
 def corpus(primary, exclude=()):
-    """vanilla layouts on `primary` (None = every HnS outdoor primary), minus `exclude`."""
+    """vanilla layouts in `primary`'s rule pool, minus `exclude`."""
+    g = pool(primary)
     return [l for lid, l in kit.vanilla_layouts().items()
-            if (l.pair[0] == primary if primary else l.pair[0] in OUTDOOR_PRIMARIES)
-            and lid.split(":")[-1] not in exclude and l.W * l.H and l.blocks]
+            if pool(l.pair[0]) == g and lid.split(":")[-1] not in exclude and l.W * l.H and l.blocks]
 
 
 _LOOK = {}
@@ -79,7 +91,7 @@ def look(pair, mid):
     if k not in _LOOK:
         if mid < 640:
             meta, i = _meta(pair, mid)
-            _LOOK[k] = ("P", meta[i * 16:i * 16 + 16]) if (i + 1) * 16 <= len(meta) else ("P?", mid)
+            _LOOK[k] = ("P", pool(pair[0]), meta[i * 16:i * 16 + 16]) if (i + 1) * 16 <= len(meta) else ("P?", mid)
         else:
             _LOOK[k] = ("S", pair[1], mid)
     return _LOOK[k]
@@ -105,7 +117,7 @@ def tree_tiles(primary):
     return frozenset(t - ground), seed
 
 
-def is_tree(pair, mid, _cache={}):
+def _art_tree(pair, mid, _cache={}):
     k = (pair, mid)
     if k not in _cache:
         tt, _ = tree_tiles(pair[0])
@@ -114,11 +126,48 @@ def is_tree(pair, mid, _cache={}):
 
 
 @lru_cache(None)
-def rules(exclude):
+def trunk_parts(pl):
+    """Tree parts the art test misses (a bare trunk over grass, 022 023, shares no 8x8 tile with the forest
+    block): metatile looks that in vanilla are blocked >= 95% of the time and sit directly under (or over) an
+    art-tree part >= 97% of the time. Iterated to a fixpoint. Rock is never adjacent to trees that reliably."""
+    found = set()
+    for _ in range(3):
+        n, blocked, vert = Counter(), Counter(), Counter()
+        for l in corpus(OUTDOOR_PRIMARIES[0] if pl == "HNS" else pl):
+            pair = l.pair
+            for y in range(l.H):
+                for x in range(l.W):
+                    a = l.mid(x, y)
+                    if _art_tree(pair, a):
+                        continue
+                    la = look(pair, a)
+                    if la in found:
+                        continue
+                    n[la] += 1
+                    blocked[la] += l.col(x, y) != 0
+                    up = y > 0 and (_art_tree(pair, l.mid(x, y - 1)) or look(pair, l.mid(x, y - 1)) in found)
+                    dn = y + 1 < l.H and (_art_tree(pair, l.mid(x, y + 1)) or look(pair, l.mid(x, y + 1)) in found)
+                    vert[la] += bool(up or dn)
+        new = {la for la in n if n[la] >= MIN_N and blocked[la] / n[la] >= 0.95 and vert[la] / n[la] >= MUST}
+        if new <= found:
+            break
+        found |= new
+    return frozenset(found)
+
+
+def is_tree(pair, mid, _cache={}):
+    k = (pair, mid)
+    if k not in _cache:
+        _cache[k] = _art_tree(pair, mid) or look(pair, mid) in trunk_parts(pool(pair[0]))
+    return _cache[k]
+
+
+@lru_cache(None)
+def rules(g, exclude):
     """(dir_total, dir_tree, dir_pairs): per (tree look, dir) counts over the vanilla corpus (every HnS outdoor
     primary) minus `exclude`; neighbours are recorded by look too."""
     tot, tre, pairs = Counter(), Counter(), defaultdict(set)
-    for l in corpus(None, exclude):
+    for l in corpus(g if g != "HNS" else OUTDOOR_PRIMARIES[0], exclude):
         pair = l.pair
         for y in range(l.H):
             for x in range(l.W):
@@ -142,9 +191,9 @@ def check(name):
     mj = kit.map_json(name)
     lay = kit.current_layout(mj["layout"])
     pair = lay.pair
-    if pair[0] not in OUTDOOR_PRIMARIES:
-        return None
-    tot, tre, pairs = rules(())
+    if not tree_tiles(pair[0])[0]:
+        return None                      # no forest border on this tileset: nothing to learn trees from
+    tot, tre, pairs = rules(pool(pair[0]), ())
     van = kit.vanilla_layouts()
     vl = van.get("v3:" + mj["layout"]) or van.get(mj["layout"])
     if vl and (vl.W, vl.H) != (lay.W, lay.H):
@@ -176,6 +225,52 @@ def check(name):
                 elif must:
                     hits.append((x, y, a, d, b, f"missing ({tre[(la, d)]}/{n} vanilla have a tree part {d})", orig))
     return hits
+
+
+OPP = {"N": "S", "S": "N", "W": "E", "E": "W"}
+
+
+def bad_pair(pair, a, d, b):
+    """True if metatile b directly `d` of tree-or-not metatile a breaks a learned tree rule (either way round).
+    Used by builders to drop such 2x2 windows from the solver, so trees come out whole by construction."""
+    tot, tre, pairs = rules(pool(pair[0]), ())
+    for (u, dd, v) in ((a, d, b), (b, OPP[d], a)):
+        if not is_tree(pair, u):
+            continue
+        lu = look(pair, u)
+        n = tot[(lu, dd)]
+        if is_tree(pair, v):
+            if n and look(pair, v) not in pairs[(lu, dd)]:
+                return True
+        elif n >= MIN_N and tre[(lu, dd)] / n >= MUST:
+            return True
+    return False
+
+
+def tree_safe_windows(P):
+    """Filter a tilesolve.Pair's 2x2 window set (TL, TR, BL, BR) to windows without a broken tree pair."""
+    pair = P.pair
+    keep = set()
+    memo = {}
+
+    def bad(a, d, b):
+        k = (a, d, b)
+        if k not in memo:
+            memo[k] = bad_pair(pair, a, d, b)
+        return memo[k]
+    for t in P.S:
+        a, b, c, e = t
+        if not (bad(a, "E", b) or bad(c, "E", e) or bad(a, "S", c) or bad(b, "S", e)):
+            keep.add(t)
+    # windows that reach off the map keep the full vanilla set: the border block's trees meet the map's first
+    # row the way vanilla's do, and the tree rules only judge cells inside the map (bandsolve uses idx_edge there)
+    P.S_edge, P.idx_edge = P.S, P.idx
+    P.S = keep
+    P.idx = [defaultdict(list) for _ in range(4)]
+    for t in keep:
+        for i in range(4):
+            P.idx[i][t[i]].append(t)
+    return P
 
 
 def johto_outdoor_maps():
@@ -219,7 +314,7 @@ def main(argv):
         seen.append(n)
         h = check(n)
         if h is None:
-            print(f"{n}: not an HnS outdoor tileset, skipped")
+            print(f"{n}: no forest-border tileset (no trees to learn), skipped")
             continue
         g = group(h)
         nv = len({(x, y) for (x, y, a, d, b, why, orig) in h if orig})
@@ -229,8 +324,8 @@ def main(argv):
             print(f"   ({x},{y}) {a:03X}  " + "; ".join(why))
     if rep:
         out = ["# Tree check report", "",
-               "Generated by `tools_hns/beasts/tree_check.py` (rules learned from vanilla maps on the same primary "
-               "tileset, the checked map left out). Each hit is a tree metatile whose required partner is missing "
+               "Generated by `tools_hns/beasts/tree_check.py` (tree parts and partner rules learned from the vanilla "
+               "maps: upstream FRLG + the v3 base HnS ports; the HnS outdoor primaries pool their evidence). Each hit is a tree metatile whose required partner is missing "
                "(`missing`: half a canopy, a tip without its canopy, a trunk without its canopy) or is a piece of a "
                "different tree (`mismatch`). `N:071` = the neighbour to the north is metatile 071. Cells whose tile and "
                "neighbour are unchanged from the map's vanilla layout (upstream / v3 base) are original art and only "

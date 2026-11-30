@@ -44,6 +44,10 @@ FLEX = sorted(set(WATER) | set(TREE) | set(GRASS) | set(TALL) | {0x272, 0x308, 0
               0x30E, 0x30F, 0x314, 0x315, 0x316, 0x317, 0x01E, 0x01F, 0x026, 0x027})
 CLASSES["K"] = sorted(set(TREE) | set(GRASS) - {0x133, 0x134, 0x2E3, 0x2E4} | set(TALL))
 CLASSES["J"] = sorted(set(ROCKX) | set(TREE) | set(GRASS) - {0x133, 0x134, 0x2E3, 0x2E4} | set(TALL))
+# plateau end against the border forest: plain rock, its straight right edge (072/075 over 07A) or whole trees
+CLASSES["E"] = sorted({0x071, 0x072, 0x075, 0x079, 0x07A} | set(TREE))
+CLASSES["5"] = [0x075]
+CLASSES["2"] = [0x072]
 
 MASK = None  # filled in by design() below
 
@@ -106,6 +110,7 @@ def build(seed=1, dry=False, log=print, max_nodes=15000):
 
 
 MEADOW_WIDE = True
+TREE_SAFE = True
 SOFT = False
 SCAN = True
 
@@ -208,6 +213,9 @@ def _build(M, EV, seed, log, max_nodes):
     H, W = len(M), len(M[0])
     assert all(len(r) == W for r in M), [len(r) for r in M]
     P = T.Pair(PAIR)
+    if TREE_SAFE:
+        import tree_check
+        tree_check.tree_safe_windows(P)      # no window that would cut a tree in half (rules learned from vanilla)
     dom = domains(M, EV)
     pref_v = {}
     rnd = random.Random(seed)
@@ -275,6 +283,8 @@ def write(M, EV, W, H, blocks):
     o["x"], o["y"] = EV["suicune"]
     o["elevation"] = 3
     o["movement_type"] = EV.get("suicune_facing", "MOVEMENT_TYPE_FACE_UP")
+    mj["bg_events"] = [{"type": "hidden_item", "x": x, "y": y, "elevation": 3, "item": item, "flag": flag,
+                        "quantity": 1, "underfoot": False} for (x, y, item, flag) in EV.get("hidden", ())]
     w = mj["warp_events"][0]
     w["x"], w["y"] = EV["door"]
     w["elevation"] = 0
