@@ -31,7 +31,7 @@ sys.path.insert(0, str(HERE / "lint" / "crown_v2"))
 import kit  # noqa: E402
 
 FR = kit.FR
-GROUPS = ("gMapGroup_JohtoHnS", "gMapGroup_JohtoHnSInterior", "gMapGroup_JohtoHnSInterior2")
+GROUPS = ("gMapGroup_JohtoHnS", "gMapGroup_JohtoHnSInterior", "gMapGroup_JohtoHnSInterior2", "gMapGroup_JohtoSafari")
 START = ("OlivineCity_PortOutside", 15, 7)
 
 DIRS = (((1, 0), "E"), ((-1, 0), "W"), ((0, -1), "N"), ((0, 1), "S"))
