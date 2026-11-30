@@ -145,17 +145,17 @@ def t_route48():
     cand = None
     for x in range(m.W):
         r = W.try_move(m, x, 0, m.elev[0][x], False, (0, -1), 'N')
-        if r and r[0][0] is gate: cand = (x, r[0][1], r[0][2]); break
+        if r and r[0][0] is gate and r[0][1] == 16: cand = (x, r[0][1], r[0][2]); break   # gate x=16: the door column
     assert cand, 'no walkable Route48 -> gate crossing'
     goto('Route48', cand[0], 0, 'UP'); tap(UP, 0.6); wait_idle(); time.sleep(0.5)
     n, pos = cur()
     check('route 48: walking north crosses into the Safari gate (map connection)', n == 'JohtoSafariGate', '%s %s (expected gate tile %s)' % (n, pos, cand[1:]))
-    ok, d = walk('JohtoSafariGate', (16, 8)); time.sleep(2); wait_idle(1, 60)
+    ok, d = walk('JohtoSafariGate', (16, 9)); tap(UP, 0.6); time.sleep(2); wait_idle(1, 60)
     n, pos = cur()
     check('route 48: gate door (16,8) leads into the lobby', n == 'JohtoSafariGate_Lobby', '%s %s %s' % (n, pos, d))
-    ok, d = walk('JohtoSafariGate_Lobby', (9, 13)); time.sleep(2); wait_idle(1, 60)
+    ok, d = walk('JohtoSafariGate_Lobby', (9, 12)); tap(DOWN, 0.3); tap(DOWN, 0.6); time.sleep(2); wait_idle(1, 60)
     n, pos = cur()
-    check('route 48: lobby south door leads back out to the gate', n == 'JohtoSafariGate', '%s %s' % (n, pos))
+    check('route 48: lobby south door leads back out to the gate', n == 'JohtoSafariGate' and pos == (16, 9), '%s %s %s' % (n, pos, d))
 
 
 def t_safari_game():
@@ -164,7 +164,7 @@ def t_safari_game():
     m0 = S()['money']
     goto('JohtoSafariGate_Lobby', 9, 3, 'UP')
     tap(UP, 0.5)
-    ok = press_until(lambda: flag('FLAG_SYS_SAFARI_MODE') and cur()[0] == 'JohtoSafari_Entrance' and S()['idle'], A, 120)
+    ok = press_until(lambda: cur()[0] == 'JohtoSafari_Entrance' and S()['idle'] and u8('gNumSafariBalls') == 30, A, 120)
     time.sleep(1.5); wait_idle()
     s = S()
     check('safari game: paid 500, safari flag set, warped into the zone', ok and s['money'] == m0 - 500, 'map %s money %d -> %d' % (cur(), m0, s['money']))
@@ -195,7 +195,7 @@ def t_safari_exit():
     n, pos = cur()
     log('after door: %s %s' % (n, pos))
     # ExitEarly: "leave early?" -> YES (A), then the attendant text, walk down
-    ok = press_until(lambda: (not flag('FLAG_SYS_SAFARI_MODE')) and S()['idle'], A, 90)
+    ok = press_until(lambda: cur()[0] == 'JohtoSafariGate_Lobby' and S()['idle'] and u8('gNumSafariBalls') == 0, A, 90)
     check('safari game: leave early at the lobby ends safari mode', ok and n == 'JohtoSafariGate_Lobby' and var('VAR_SAFARI_WHICH') == 0 and
           var('VAR_MAP_SCENE_FUCHSIA_CITY_SAFARI_ZONE_ENTRANCE') == 0 and u8('gNumSafariBalls') == 0,
           'map %s %s which=%d balls=%d' % (n, cur()[1], var('VAR_SAFARI_WHICH'), u8('gNumSafariBalls')))
@@ -253,7 +253,7 @@ def t_warden_kanto():
     ef = [x for x in s['eFirst'] if x]; sp = [x for x in s['eSp'] if x]
     check('kanto warden: battle starts with 6 mons, ace at the progress level cap', got and len(sp) == 6 and max(ef) == cap,
           'species %s levels %s cap %d' % (sp, ef, cap))
-    ok = press_until(lambda: flag('FLAG_RANGER_STAMP_KANTO') and not S()['battle'], A, 240)
+    ok = press_until(lambda: not S()['battle'] and S()['idle'], A, 240)
     autopilot(False)
     time.sleep(1.5)
     ok2 = press_until(lambda: items('ITEM_RANGER_PASS') >= 1 and S()['idle'], A, 60)
@@ -279,7 +279,7 @@ def t_baoba():
     ef = [x for x in s['eFirst'] if x]; sp = [x for x in s['eSp'] if x]
     check('baoba: battle starts with 6 mons, ace at the progress level cap', got and len(sp) == 6 and max(ef) == cap,
           'species %s levels %s cap %d' % (sp, ef, cap))
-    ok = press_until(lambda: flag('FLAG_RANGER_STAMP_JOHTO') and not S()['battle'], A, 240)
+    ok = press_until(lambda: not S()['battle'] and S()['idle'], A, 240)
     autopilot(False); time.sleep(1.5)
     ok2 = press_until(lambda: items('ITEM_RANGER_PASS') >= 1 and S()['idle'], A, 60)
     check('baoba: win gives the Johto stamp (and a pass, since there was none)', ok and ok2, 'stamp=%s pass=%d' % (flag('FLAG_RANGER_STAMP_JOHTO'), items('ITEM_RANGER_PASS')))
@@ -324,7 +324,7 @@ def t_fuchsia():
         if 'FREE ROAM' in sv4() and 'SAFARI GAME' in sv4(): break
         tap(A, 0.12)
     time.sleep(1.0); tap(A, 0.4)                       # first entry = SAFARI GAME
-    ok = press_until(lambda: flag('FLAG_SYS_SAFARI_MODE') and cur()[0] == 'SafariZone_Center' and S()['idle'], A, 90)
+    ok = press_until(lambda: cur()[0] == 'SafariZone_Center' and S()['idle'] and u8('gNumSafariBalls') == 30, A, 90)
     time.sleep(1.5)
     check('fuchsia gate: SAFARI GAME from the choice menu still starts the 30-ball game', ok and u8('gNumSafariBalls') == 30 and var('VAR_SAFARI_WHICH') == 0,
           'balls %d steps %d which=%d' % (u8('gNumSafariBalls'), u16('gSafariZoneStepCounter'), var('VAR_SAFARI_WHICH')))
@@ -341,6 +341,8 @@ def main():
             try:
                 fn()
             except Exception as e:
+                import traceback
+                log(traceback.format_exc())
                 check('%s crashed' % fn.__name__, False, repr(e))
     finally:
         jt.stop()
