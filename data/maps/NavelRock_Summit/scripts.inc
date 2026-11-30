@@ -1,4 +1,4 @@
-@ Reforged: Ho-Oh now lives on the Crown Isles (Bell Tower roof, Hollow Isle).
+@ v3: Ho-Oh (formerly on the Crown Isles) returns to its Johto home (Bell Tower) in a later job.
 @ Postgame: MAXIE & ARCHIE wait at the summit for a Lv 100 double battle,
 @ rematchable every visit (trainerbattle_no_intro ignores the trainer flag).
 NavelRock_Summit_MapScripts::

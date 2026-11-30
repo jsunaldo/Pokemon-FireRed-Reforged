@@ -47,7 +47,10 @@ CeladonCity_Restaurant_Text_ReceivedLeftovers::
 CeladonCity_Restaurant_Text_ChefLeftoversExplain::
     .string "A POKéMON holding LEFTOVERS nibbles\n"
     .string "on them in battle to restore\l"
-    .string "a little HP every turn.$"
+    .string "a little HP every turn.\p"
+    .string "I picked mine up at a little café\n"
+    .string "in OLIVINE CITY, over in JOHTO.\l"
+    .string "Best LEFTOVERS anywhere!$"
 
 CeladonCity_Restaurant_Text_ChefNoRoom::
     .string "Your BAG is full! Make some room\n"

@@ -12,21 +12,9 @@
 #define SEAGALLOP_CINNABAR_ISLAND  8
 #define SEAGALLOP_NAVEL_ROCK       9
 #define SEAGALLOP_BIRTH_ISLAND    10
-// Reforged: the eight CROWN ISLES (map folders JohtoIsle_<Leader>), in circuit order.
-#define SEAGALLOP_CROWN_SKYREACH  11
-#define SEAGALLOP_CROWN_CHITIN    12
-#define SEAGALLOP_CROWN_MEADOWMOO 13
-#define SEAGALLOP_CROWN_HOLLOW    14
-#define SEAGALLOP_CROWN_IRONFIST  15
-#define SEAGALLOP_CROWN_FOUNDRY   16
-#define SEAGALLOP_CROWN_GLACIER   17
-#define SEAGALLOP_CROWN_WYRMSPIRE 18
+// v3.0 region link: the S.S. AQUA's Johto port (Vermilion <-> Olivine). Hoenn (Slateport) takes id 12 later.
+#define SEAGALLOP_OLIVINE_CITY    11
 
-#define SEAGALLOP_CROWN_FIRST     SEAGALLOP_CROWN_SKYREACH
-#define NUM_CROWN_ISLES           8
-#define IS_SEAGALLOP_CROWN(id)    ((id) >= SEAGALLOP_CROWN_FIRST && (id) < SEAGALLOP_CROWN_FIRST + NUM_CROWN_ISLES)
-
-#define SEAGALLOP_CROWN_LIST     253 // menu entry: open the CROWN ISLES list
 #define SEAGALLOP_MORE           254
 
 #endif //GUARD_CONSTANTS_SEAGALLOP_H

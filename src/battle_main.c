@@ -1541,7 +1541,7 @@ static void SpriteCB_UnusedDebugSprite_Step(struct Sprite *sprite)
 }
 
 // Reforged: once the final League is cleared (Champion Lv 100), every gym
-// leader (Kanto round 3, Crown Isles Johto + Hoenn), the Elite Four round 3 and
+// leader (Kanto round 3, Johto + Hoenn; the Crown Isles are gone in v3), the Elite Four round 3 and
 // the Champion round 3 bring their full teams at Lv 100. Trainer ids 1..28 are
 // exactly those bosses; Giovanni's round-3 team lives in a reused slot.
 static u8 BossLevel(u16 trainerNum, u8 lvl)

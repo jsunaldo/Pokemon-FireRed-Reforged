@@ -2146,12 +2146,9 @@ static const u8 sChampionRoomLightingTimers[] = {
      8
 };
 
-// Reforged: the Crown League's Champion room reuses the Champion room layout,
-// so it gets the Champion room's light cycle too.
 static bool8 IsChampionsRoomLighting(void)
 {
-    return (gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_POKEMON_LEAGUE_CHAMPIONS_ROOM) && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_POKEMON_LEAGUE_CHAMPIONS_ROOM))
-        || (gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_CROWN_LEAGUE_STEVENS_ROOM) && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_CROWN_LEAGUE_STEVENS_ROOM));
+    return gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_POKEMON_LEAGUE_CHAMPIONS_ROOM) && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_POKEMON_LEAGUE_CHAMPIONS_ROOM);
 }
 
 void DoPokemonLeagueLightingEffect(void)

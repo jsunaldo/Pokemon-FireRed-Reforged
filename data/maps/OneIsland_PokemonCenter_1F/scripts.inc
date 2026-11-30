@@ -198,6 +198,7 @@ OneIsland_PokemonCenter_1F_EventScript_BillGoTakeStroll::
 OneIsland_PokemonCenter_1F_EventScript_Celio::
 	lock
 	faceplayer
+	goto_if_ge VAR_MAP_SCENE_ONE_ISLAND_POKEMON_CENTER_1F, 6, OneIsland_PokemonCenter_1F_EventScript_CelioCheckJohtoTicket
 	goto_if_eq VAR_MAP_SCENE_ONE_ISLAND_POKEMON_CENTER_1F, 7, OneIsland_PokemonCenter_1F_EventScript_CelioGiveBillFact
 	goto_if_eq VAR_MAP_SCENE_ONE_ISLAND_POKEMON_CENTER_1F, 6, OneIsland_PokemonCenter_1F_EventScript_CelioJustGivenSapphire
 	goto_if_set FLAG_RECOVERED_SAPPHIRE, OneIsland_PokemonCenter_1F_EventScript_GiveCelioSapphire
@@ -212,6 +213,18 @@ OneIsland_PokemonCenter_1F_EventScript_Celio::
 	applymovement LOCALID_CELIO, Common_Movement_FaceOriginalDirection
 	waitmovement 0
 	release
+	end
+
+@ v3: the JOHTO TICKET is handed over right after the Sapphire. If the BAG was full then, Celio gives it on the next talk.
+OneIsland_PokemonCenter_1F_EventScript_CelioCheckJohtoTicket::
+	goto_if_set FLAG_GOT_JOHTO_TICKET, OneIsland_PokemonCenter_1F_EventScript_CelioAfterSapphire
+	call EventScript_GiveJohtoTicket
+	release
+	end
+
+OneIsland_PokemonCenter_1F_EventScript_CelioAfterSapphire::
+	goto_if_eq VAR_MAP_SCENE_ONE_ISLAND_POKEMON_CENTER_1F, 7, OneIsland_PokemonCenter_1F_EventScript_CelioGiveBillFact
+	goto OneIsland_PokemonCenter_1F_EventScript_CelioJustGivenSapphire
 	end
 
 OneIsland_PokemonCenter_1F_EventScript_CelioGiveBillFact::
@@ -272,6 +285,7 @@ OneIsland_PokemonCenter_1F_EventScript_GiveCelioSapphire::
 	applymovement LOCALID_CELIO, Common_Movement_FacePlayer
 	waitmovement 0
 	msgbox OneIsland_PokemonCenter_1F_Text_ManagedToLinkWithHoennThankYou
+	call EventScript_GiveJohtoTicket
 	special SetPostgameFlags
 	setflag FLAG_SYS_CAN_LINK_WITH_RS
 	setflag FLAG_HIDE_CERULEAN_CAVE_GUARD

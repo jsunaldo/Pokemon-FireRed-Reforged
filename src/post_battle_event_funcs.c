@@ -51,7 +51,8 @@ bool8 EnterHallOfFame(void)
     }
     // Reforged: every Hall of Fame entry hands over the AURORA TICKET if the
     // player doesn't have it yet (vanilla rev 0 only gave it by Mystery Gift).
-    // The MYSTIC TICKET comes from Steven after the Crown League instead.
+    // (The MYSTIC TICKET used to come from Steven after the Crown League; the Crown League is gone in v3.
+    // Navel Rock / Birth Island are retired in a later v3 job.)
     if (!FlagGet(FLAG_RECEIVED_AURORA_TICKET) && !CheckBagHasItem(ITEM_AURORA_TICKET, 1))
     {
         AddBagItem(ITEM_AURORA_TICKET, 1);

@@ -10,9 +10,11 @@
 #include "strings.h"
 #include "field_effect.h"
 #include "event_scripts.h"
+#include "item.h"
+#include "constants/items.h"
+#include "constants/flags.h"
 #include "constants/songs.h"
 #include "constants/seagallop.h"
-#include "seagallop.h"
 #include "constants/vars.h"
 #include "constants/menu.h"
 #include "randomizer.h"
@@ -1417,22 +1419,16 @@ u16 GetSelectedSeagallopDestination(void)
     return SEAGALLOP_VERMILION_CITY;
 }
 
-// Reforged: the Seagallop menu once the CROWN ISLES are open (FLAG_E4_REMATCH_CLEARED).
-// Used by Vermilion, every Sevii harbor and every Crown Isle captain.
+// v3.0: the Vermilion sailor's Seagallop menu once the player holds the JOHTO TICKET.
 //   VAR_0x8004 = origin port (SEAGALLOP_*)
 //   VAR_0x8005 = page (wraps)
-//   VAR_0x8007 = 0: ports list (CROWN ISLES first, then Vermilion, One-Seven Island)
-//                1: the unlocked Crown Isles
-// Ports follow the same pass rules as the old menus. Up to 5 destinations fit on
+// Lists OLIVINE CITY (S.S. AQUA) first, then Vermilion/One-Seven Island by the old pass rules, then
+// NAVEL ROCK / BIRTH ISLAND when their tickets are in the bag. Up to 5 destinations fit on
 // one page (+ EXIT); longer lists split evenly into pages of 4 or fewer + OTHER + EXIT.
-#define SEAGALLOP_LIST_MAX_DESTS 10
+#define SEAGALLOP_LIST_MAX_DESTS 11
 #define SEAGALLOP_LIST_MAX_ITEMS 6
 
-static const u8 sText_CrownIsles[] = _("CROWN ISLES");
-static const u8 *const sCrownIsleNames[NUM_CROWN_ISLES] = {
-    gText_SkyreachIsle, gText_ChitinIsle, gText_MeadowmooIsle, gText_HollowIsle,
-    gText_IronfistIsle, gText_FoundryIsle, gText_GlacierIsle, gText_WyrmspireIsle,
-};
+static const u8 sText_OlivineCity[] = _("OLIVINE CITY");
 
 static bool8 IsSeagallopPortAllowed(u8 dest, u8 origin)
 {
@@ -1442,11 +1438,15 @@ static bool8 IsSeagallopPortAllowed(u8 dest, u8 origin)
         return FALSE;
     switch (dest)
     {
+    case SEAGALLOP_OLIVINE_CITY:
+        return origin == SEAGALLOP_VERMILION_CITY && CheckBagHasItem(ITEM_JOHTO_TICKET, 1);
+    case SEAGALLOP_NAVEL_ROCK:
+        return origin == SEAGALLOP_VERMILION_CITY && FlagGet(FLAG_ENABLE_SHIP_NAVEL_ROCK) && CheckBagHasItem(ITEM_MYSTIC_TICKET, 1);
+    case SEAGALLOP_BIRTH_ISLAND:
+        return origin == SEAGALLOP_VERMILION_CITY && FlagGet(FLAG_ENABLE_SHIP_BIRTH_ISLAND) && CheckBagHasItem(ITEM_AURORA_TICKET, 1);
     case SEAGALLOP_VERMILION_CITY:
         return passScene >= 5 || VarGet(VAR_MAP_SCENE_CINNABAR_ISLAND) >= 4;
     case SEAGALLOP_ONE_ISLAND:
-        // The old isle sailors always sailed back to ONE ISLAND.
-        return passScene >= 1 || IS_SEAGALLOP_CROWN(origin);
     case SEAGALLOP_TWO_ISLAND:
     case SEAGALLOP_THREE_ISLAND:
         return passScene >= 1;
@@ -1461,31 +1461,17 @@ static u8 GetSeagallopListDests(u8 *dests)
     u8 count = 0;
     u8 i;
 
-    if (gSpecialVar_0x8007 == 1)
+    if (IsSeagallopPortAllowed(SEAGALLOP_OLIVINE_CITY, origin))
+        dests[count++] = SEAGALLOP_OLIVINE_CITY;
+    for (i = SEAGALLOP_VERMILION_CITY; i <= SEAGALLOP_SEVEN_ISLAND; i++)
     {
-        for (i = 0; i < NUM_CROWN_ISLES; i++)
-        {
-            if (SEAGALLOP_CROWN_FIRST + i != origin && IsCrownIsleUnlocked(i))
-                dests[count++] = SEAGALLOP_CROWN_FIRST + i;
-        }
+        if (IsSeagallopPortAllowed(i, origin))
+            dests[count++] = i;
     }
-    else
-    {
-        // CROWN ISLES only when it would list at least one other isle.
-        for (i = 0; i < NUM_CROWN_ISLES; i++)
-        {
-            if (SEAGALLOP_CROWN_FIRST + i != origin && IsCrownIsleUnlocked(i))
-            {
-                dests[count++] = SEAGALLOP_CROWN_LIST;
-                break;
-            }
-        }
-        for (i = SEAGALLOP_VERMILION_CITY; i <= SEAGALLOP_SEVEN_ISLAND; i++)
-        {
-            if (IsSeagallopPortAllowed(i, origin))
-                dests[count++] = i;
-        }
-    }
+    if (IsSeagallopPortAllowed(SEAGALLOP_NAVEL_ROCK, origin))
+        dests[count++] = SEAGALLOP_NAVEL_ROCK;
+    if (IsSeagallopPortAllowed(SEAGALLOP_BIRTH_ISLAND, origin))
+        dests[count++] = SEAGALLOP_BIRTH_ISLAND;
     return count;
 }
 
@@ -1516,14 +1502,16 @@ static u8 GetSeagallopListPage(u8 *items)
 
 static const u8 *GetSeagallopListItemName(u8 item)
 {
-    if (item == SEAGALLOP_CROWN_LIST)
-        return sText_CrownIsles;
     if (item == SEAGALLOP_MORE)
         return gText_Other;
     if (item == SCR_MENU_CANCEL)
         return gOtherText_Exit;
-    if (IS_SEAGALLOP_CROWN(item))
-        return sCrownIsleNames[item - SEAGALLOP_CROWN_FIRST];
+    if (item == SEAGALLOP_OLIVINE_CITY)
+        return sText_OlivineCity;
+    if (item == SEAGALLOP_NAVEL_ROCK)
+        return gText_NavelRock;
+    if (item == SEAGALLOP_BIRTH_ISLAND)
+        return gText_BirthIsland;
     return sSeagallopDestStrings[item];
 }
 
@@ -1558,7 +1546,7 @@ void DrawSeagallopListMenu(void)
     ScheduleBgCopyTilemapToVram(0);
 }
 
-// Returns a SEAGALLOP_* destination, SEAGALLOP_CROWN_LIST, SEAGALLOP_MORE or SCR_MENU_CANCEL.
+// Returns a SEAGALLOP_* destination, SEAGALLOP_MORE or SCR_MENU_CANCEL.
 u16 GetSelectedSeagallopListItem(void)
 {
     u8 items[SEAGALLOP_LIST_MAX_ITEMS];

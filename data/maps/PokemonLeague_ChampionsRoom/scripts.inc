@@ -235,12 +235,10 @@ PokemonLeague_ChampionsRoom_EventScript_Rematch3::
 	return
 
 @ Reforged: after a rematch win, Oak points the player at what opened next.
-@ Second-ever win (E4 rematch) -> the CROWN ISLES; final League -> Lv 100 rematches.
+@ Final League -> Lv 100 rematches. (The Crown Isles message for the second win was removed in v3;
+@ the E4 round 2 work will add its own Oak line.)
 PokemonLeague_ChampionsRoom_EventScript_OakNextChallenge::
 	goto_if_set FLAG_E4_TIER3_CLEARED, PokemonLeague_ChampionsRoom_EventScript_OakFinal
-	goto_if_set FLAG_JOHTO_CIRCUIT_CLEARED, EventScript_Return
-	goto_if_unset FLAG_E4_REMATCH_CLEARED, EventScript_Return
-	msgbox PokemonLeague_ChampionsRoom_Text_OakCrownIsles
 	return
 
 PokemonLeague_ChampionsRoom_EventScript_OakFinal::

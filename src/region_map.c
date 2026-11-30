@@ -526,8 +526,9 @@ static const u8 *const sTextColorTable[] = {
 
 #define IS_CROWN_ISLE_MAPSEC(mapsec) ((mapsec) >= MAPSEC_SKYREACH_ISLE && (mapsec) <= MAPSEC_WYRMSPIRE_ISLE)
 
-// Reforged: CROWN ISLES art in graphics/region_map/sevii_123.bin, tilemap tile
-// centers (mapsec grid x,y + 4). Keep in sync with region_map_sections.json.
+// v3: the CROWN ISLES are removed. Their art is still baked into graphics/region_map/sevii_123.bin, so the
+// tiles are always covered with open sea and the isle mapsecs are never selectable. Tilemap tile
+// centers (mapsec grid x,y + 4). TODO: repaint sevii_123.bin without the isles and delete this.
 static const u8 sCrownIsleTileCenters[][2] = {
     {9, 8}, {11, 5}, {13, 7}, {15, 4}, {19, 4}, {21, 7}, {23, 5}, {25, 8},
 };
@@ -950,14 +951,6 @@ static const u8 sMapFlyDestinations[][3] = {
     [MAPSEC_RIXY_CHAMBER        - KANTO_MAPSEC_START] = {MAP(MAP_PALLET_TOWN),                           HEAL_LOCATION_NONE},
     [MAPSEC_VIAPOIS_CHAMBER     - KANTO_MAPSEC_START] = {MAP(MAP_PALLET_TOWN),                           HEAL_LOCATION_NONE},
     [MAPSEC_EMBER_SPA           - KANTO_MAPSEC_START] = {MAP(MAP_PALLET_TOWN),                           HEAL_LOCATION_NONE},
-    [MAPSEC_SKYREACH_ISLE    - KANTO_MAPSEC_START] = {MAP(MAP_JOHTO_ISLE_FALKNER), HEAL_LOCATION_CROWN_SKYREACH},
-    [MAPSEC_CHITIN_ISLE      - KANTO_MAPSEC_START] = {MAP(MAP_JOHTO_ISLE_BUGSY), HEAL_LOCATION_CROWN_CHITIN},
-    [MAPSEC_MEADOWMOO_ISLE   - KANTO_MAPSEC_START] = {MAP(MAP_JOHTO_ISLE_WHITNEY), HEAL_LOCATION_CROWN_MEADOWMOO},
-    [MAPSEC_HOLLOW_ISLE      - KANTO_MAPSEC_START] = {MAP(MAP_JOHTO_ISLE_MORTY), HEAL_LOCATION_CROWN_HOLLOW},
-    [MAPSEC_IRONFIST_ISLE    - KANTO_MAPSEC_START] = {MAP(MAP_JOHTO_ISLE_CHUCK), HEAL_LOCATION_CROWN_IRONFIST},
-    [MAPSEC_FOUNDRY_ISLE     - KANTO_MAPSEC_START] = {MAP(MAP_JOHTO_ISLE_JASMINE), HEAL_LOCATION_CROWN_FOUNDRY},
-    [MAPSEC_GLACIER_ISLE     - KANTO_MAPSEC_START] = {MAP(MAP_JOHTO_ISLE_PRYCE), HEAL_LOCATION_CROWN_GLACIER},
-    [MAPSEC_WYRMSPIRE_ISLE   - KANTO_MAPSEC_START] = {MAP(MAP_JOHTO_ISLE_CLAIR), HEAL_LOCATION_CROWN_WYRMSPIRE},
 };
 
 static void RegionMap_DarkenPalette(u16 *pal, u16 size, u16 tint)
@@ -1049,9 +1042,8 @@ static void InitRegionMapType(void)
     {
         sRegionMap->permissions[i] = sRegionMapPermissions[sRegionMap->type][i];
     }
-    // Reforged: the FR/LG Fly map only shows the page you're on. Once the CROWN
-    // ISLES are open (postgame) it gets the Town Map's page switch, so Kanto,
-    // Sevii and the isles can all be reached by Fly from anywhere.
+    // Reforged: the FR/LG Fly map only shows the page you're on. Once the E4 rematch is cleared (postgame)
+    // it gets the Town Map's page switch, so Kanto and Sevii can both be reached by Fly from anywhere.
     if (sRegionMap->type == REGIONMAP_TYPE_FLY && FlagGet(FLAG_E4_REMATCH_CLEARED))
         sRegionMap->permissions[MAPPERM_HAS_SWITCH_BUTTON] = TRUE;
     if (!FlagGet(FLAG_SYS_SEVII_MAP_123))
@@ -1551,9 +1543,8 @@ static void BufferRegionMapBg(u8 bg, u16 *map)
         FillBgTilemapBufferRect_Palette0(0, 0x003, 13, 11, 3, 2);
     if (whichMap == REGIONMAP_SEVII67 && !FlagGet(FLAG_WORLD_MAP_BIRTH_ISLAND_EXTERIOR))
         FillBgTilemapBufferRect_Palette0(0, 0x003, 21, 16, 3, 3);
-    // Reforged: the CROWN ISLES (baked into sevii_123.bin) stay open sea until
-    // the E4 rematch is cleared. Centers in tilemap tiles; each isle art is <= 3x3.
-    if (whichMap == REGIONMAP_SEVII123 && !FlagGet(FLAG_E4_REMATCH_CLEARED))
+    // v3: the CROWN ISLES (baked into sevii_123.bin) are always open sea. Centers in tilemap tiles; each isle art is <= 3x3.
+    if (whichMap == REGIONMAP_SEVII123)
     {
         u8 i;
         for (i = 0; i < ARRAY_COUNT(sCrownIsleTileCenters); i++)
@@ -2968,7 +2959,7 @@ static u16 GetMapsecUnderCursor(void)
     mapsec = GetSelectedMapSection(GetSelectedRegionMap(), LAYER_MAP, sMapCursor->y, sMapCursor->x);
     if ((mapsec == MAPSEC_NAVEL_ROCK || mapsec == MAPSEC_BIRTH_ISLAND) && !FlagGet(FLAG_WORLD_MAP_NAVEL_ROCK_EXTERIOR))
         mapsec = MAPSEC_NONE;
-    if (IS_CROWN_ISLE_MAPSEC(mapsec) && !FlagGet(FLAG_E4_REMATCH_CLEARED))
+    if (IS_CROWN_ISLE_MAPSEC(mapsec))
         mapsec = MAPSEC_NONE;
     return mapsec;
 }
@@ -3042,10 +3033,8 @@ static u8 GetMapsecType(u8 mapsec)
     case MAPSEC_FOUNDRY_ISLE:
     case MAPSEC_GLACIER_ISLE:
     case MAPSEC_WYRMSPIRE_ISLE:
-        // Reforged: shown once the isles open; Fly needs a first visit (ferry)
-        if (!FlagGet(FLAG_E4_REMATCH_CLEARED))
-            return MAPSECTYPE_NONE;
-        return FlagGet(FLAG_WORLD_MAP_CROWN_SKYREACH + (mapsec - MAPSEC_SKYREACH_ISLE)) ? MAPSECTYPE_VISITED : MAPSECTYPE_NOT_VISITED;
+        // v3: the Crown Isles are removed
+        return MAPSECTYPE_NONE;
     case MAPSEC_NONE:
         return MAPSECTYPE_NONE;
     default:

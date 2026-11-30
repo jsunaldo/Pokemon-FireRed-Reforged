@@ -445,7 +445,11 @@
 #define ITEM_RUBY 373
 #define ITEM_SAPPHIRE 374
 
-#define ITEMS_COUNT 375
+// v3.0 region link
+#define ITEM_JOHTO_TICKET 375
+#define ITEM_HOENN_TICKET 376
+
+#define ITEMS_COUNT 377
 
 #define ITEM_TO_BERRY(itemId)(((itemId - FIRST_BERRY_INDEX) + 1))
 #define MAIL_NONE 0xFF

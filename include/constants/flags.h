@@ -51,16 +51,6 @@
 #define FLAG_0x025               0x025
 #define FLAG_0x026               0x026
 #define FLAG_0x027               0x027
-// Reforged: Town Map "visited" bits for the eight CROWN ISLES (Fly targets),
-// set by each isle's ON_TRANSITION script. Circuit order, Skyreach first.
-#define FLAG_WORLD_MAP_CROWN_SKYREACH   FLAG_0x020
-#define FLAG_WORLD_MAP_CROWN_CHITIN     FLAG_0x021
-#define FLAG_WORLD_MAP_CROWN_MEADOWMOO  FLAG_0x022
-#define FLAG_WORLD_MAP_CROWN_HOLLOW     FLAG_0x023
-#define FLAG_WORLD_MAP_CROWN_IRONFIST   FLAG_0x024
-#define FLAG_WORLD_MAP_CROWN_FOUNDRY    FLAG_0x025
-#define FLAG_WORLD_MAP_CROWN_GLACIER    FLAG_0x026
-#define FLAG_WORLD_MAP_CROWN_WYRMSPIRE  FLAG_0x027
 
 // Hide/show flags
 #define FLAG_HIDE_BULBASAUR_BALL                           0x028
@@ -204,23 +194,14 @@
 #define FLAG_0x0B0               0x0B0
 #define FLAG_GOT_RESTAURANT_LEFTOVERS FLAG_0x0B0  // Reforged: Celadon chef's gift
 #define FLAG_0x0B1               0x0B1
-#define FLAG_CROWN_LEAGUE_CLEARED FLAG_0x0B1  // Reforged: beat Champion STEVEN in the Crown League (Wyrmspire)
 #define FLAG_0x0B2               0x0B2
-#define FLAG_GOT_HOLLOW_SPELL_TAG FLAG_0x0B2  // Reforged: Hollow Isle house: SPELL TAG
 #define FLAG_0x0B3               0x0B3
-#define FLAG_GOT_IRONFIST_FOCUS_BAND FLAG_0x0B3  // Reforged: Ironfist Isle house: FOCUS BAND
 #define FLAG_0x0B4               0x0B4
-#define FLAG_GOT_CHITIN_SILVER_POWDER FLAG_0x0B4  // Reforged: Chitin Isle forest gate: SILVER POWDER
 #define FLAG_0x0B5               0x0B5
-#define FLAG_GOT_SKYREACH_SHARP_BEAK FLAG_0x0B5  // Reforged: Skyreach Isle house: SHARP BEAK
 #define FLAG_0x0B6               0x0B6
-#define FLAG_GOT_MEADOWMOO_SHELL_BELL FLAG_0x0B6  // Reforged: Meadowmoo Isle house: SHELL BELL
 #define FLAG_0x0B7               0x0B7
-#define FLAG_GOT_FOUNDRY_MAGNET FLAG_0x0B7  // Reforged: Foundry Isle house: MAGNET
 #define FLAG_0x0B8               0x0B8
-#define FLAG_GOT_GLACIER_BRIGHT_POWDER FLAG_0x0B8  // Reforged: Glacier Isle hut: BRIGHTPOWDER
 #define FLAG_0x0B9               0x0B9
-#define FLAG_GOT_WYRMSPIRE_DRAGON_FANG FLAG_0x0B9  // Reforged: Wyrmspire Isle house: DRAGON FANG
 #define FLAG_0x0BA               0x0BA
 #define FLAG_0x0BB               0x0BB
 #define FLAG_0x0BC               0x0BC
@@ -1249,7 +1230,8 @@
 #define FLAG_FOUGHT_MANSION_MEW         0x4AB
 #define FLAG_HARD_MODE                  0x4AC
 #define FLAG_GOT_FOSSIL_MON_GIFT        0x4AD // FRLG Legacy: Fuchsia fossil-mon gift
-#define FLAG_JOHTO_CIRCUIT_CLEARED        0x4AE // Johto Isles all cleared
+#define FLAG_JOHTO_CIRCUIT_CLEARED        0x4AE // was "Johto Isles all cleared". Nothing sets it since the Crown Isles were removed (v3);
+                                                // Kanto round-3 rematches and the level cap still read it: rework in the tier-team job
 #define FLAG_HIDE_SUPPLY_GENTLEMAN      0x4AF // Randomizer SUPPLY MAN = OFF
 
 // Boss clear flags, 1200
@@ -1602,6 +1584,10 @@
 #define FLAG_JOHTO_GOT_TM_GLACIER   FLAG_EXT_GENERAL(14)
 #define FLAG_JOHTO_GOT_TM_RISING    FLAG_EXT_GENERAL(15)
 // Goldenrod Dept Store / Cianwood Pharmacy bookkeeping (spare: 16-31)
+
+// v3.0 region link (branch v3-region-link). Reserved block: FLAG_EXT_GENERAL(128) .. FLAG_EXT_GENERAL(191), VAR_EXT(96..127).
+#define FLAG_GOT_JOHTO_TICKET       FLAG_EXT_GENERAL(128) // Celio gave the JOHTO TICKET (S.S. AQUA, Vermilion <-> Olivine)
+#define FLAG_GOT_HOENN_TICKET       FLAG_EXT_GENERAL(129) // EventScript_GiveHoennTicket ran (E4 round 2 hook)
 
 // Defeated-flag id for any trainer id (C only). Ids 0-767 keep the original range.
 #define TRAINER_FLAG_ID(trainerId)  ((trainerId) < TRAINER_FLAGS_LEGACY_COUNT ? \
