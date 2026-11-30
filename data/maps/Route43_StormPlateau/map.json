@@ -17,8 +17,8 @@
     {
       "local_id": "LOCALID_ROUTE43_STORM_PLATEAU_RAIKOU",
       "graphics_id": "OBJ_EVENT_GFX_RAIKOU",
-      "x": 14,
-      "y": 5,
+      "x": 8,
+      "y": 3,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 0,
@@ -33,8 +33,8 @@
   "coord_events": [],
   "warp_events": [
     {
-      "x": 20,
-      "y": 45,
+      "x": 37,
+      "y": 35,
       "elevation": 0,
       "dest_map": "MAP_ROUTE43",
       "dest_warp_id": "5"

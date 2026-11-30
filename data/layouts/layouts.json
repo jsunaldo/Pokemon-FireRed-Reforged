@@ -7030,8 +7030,8 @@
     {
       "id": "LAYOUT_ROUTE43_STORM_PLATEAU",
       "name": "Route43_StormPlateau_Layout",
-      "width": 40,
-      "height": 56,
+      "width": 52,
+      "height": 50,
       "border_width": 2,
       "border_height": 2,
       "primary_tileset": "gTileset_HnsJohtoNorthEast",
