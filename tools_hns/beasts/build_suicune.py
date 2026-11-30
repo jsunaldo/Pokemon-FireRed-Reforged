@@ -16,16 +16,16 @@ CLASSES["P"] = dict(domain=PLAT, elev=3, col=0)
 LEG = {"#": "W", ".": "F", "~": "~", "P": "P"}
 
 
-SPANS = {   # y: [(x0, x1), ...] floor spans (inclusive); '~' = pool, '#' = pillar carve-outs below
-    3: [(10, 21)], 4: [(8, 23)], 5: [(6, 25)], 6: [(5, 26)], 7: [(4, 26)], 8: [(4, 26)], 9: [(4, 26)],
-    10: [(4, 26)], 11: [(4, 26)], 12: [(4, 26)], 13: [(4, 26)],
-    14: [(22, 26)], 15: [(22, 26)], 16: [(22, 26)],
-    17: [(9, 26)], 18: [(9, 26)], 19: [(9, 26)],
-    20: [(9, 12), (21, 26)], 21: [(9, 12), (21, 26)], 22: [(9, 12), (21, 26)], 23: [(9, 12), (22, 25)],
-    24: [(9, 12)], 25: [(9, 12)],
+SPANS = {   # y: [(x0, x1), ...] floor spans (inclusive)
+    3: [(11, 21)], 4: [(8, 24)], 5: [(6, 26)], 6: [(5, 27)], 7: [(4, 27)], 8: [(4, 26)], 9: [(4, 26)],
+    10: [(4, 27)], 11: [(4, 28)], 12: [(4, 28)], 13: [(4, 27)],
+    14: [(22, 27)], 15: [(22, 28)], 16: [(23, 28)],
+    17: [(9, 28)], 18: [(8, 28)], 19: [(8, 28)], 20: [(8, 27)],
+    21: [(9, 13), (21, 27)], 22: [(9, 13), (22, 28)], 23: [(9, 12), (22, 28)], 24: [(9, 12), (23, 27)],
+    25: [(9, 12)],
 }
 POOL = (4, 9, 12, 13)          # x0, y0, x1, y1 (inclusive)
-PILLARS = [(17, 8, 19, 9), (22, 11, 23, 12), (14, 18, 15, 18)]
+PILLARS = [(17, 8, 19, 9), (23, 5, 25, 6), (24, 9, 25, 10), (14, 18, 16, 19), (23, 18, 25, 19)]
 DAIS = []
 CHANNEL = (13, 12, 19, 13)
 
@@ -64,14 +64,61 @@ def fixed_cells():
     return {(x, y): (0x287, 0, 3), (x - 1, y + 1): (0x2C8, 1, 0), (x, y + 1): (0x2C9, 1, 0), (x + 1, y + 1): (0x2CA, 1, 0)}
 
 
-if __name__ == "__main__":
+def path_cells(rows, a, b, width=1):
+    """Shortest 4-connected path a->b over floor cells of the mask, plus `width` cells either side."""
+    from collections import deque
+    prev = {a: None}
+    q = deque([a])
+    while q:
+        c = q.popleft()
+        if c == b:
+            break
+        for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1)):
+            n = (c[0] + dx, c[1] + dy)
+            if n not in prev and 0 <= n[1] < len(rows) and 0 <= n[0] < len(rows[0]) and rows[n[1]][n[0]] in ".":
+                prev[n] = c
+                q.append(n)
+    out, c = set(), b
+    while c is not None:
+        out.add(c)
+        for dx in range(-width, width + 1):
+            for dy in range(-width, width + 1):
+                n = (c[0] + dx, c[1] + dy)
+                if 0 <= n[1] < len(rows) and 0 <= n[0] < len(rows[0]) and rows[n[1]][n[0]] == ".":
+                    out.add(n)
+        c = prev.get(c)
+    return out
+
+
+def build():
     rows = mask()
     fx = fixed_cells()
-    hard = set()
-    for (x, y) in [EXIT, SUICUNE, (SUICUNE[0], SUICUNE[1] + 1), (SUICUNE[0], SUICUNE[1] - 1)]:
-        hard.add((x, y))
-    blocks, ids = design.build(PAIR, rows, LEG, CLASSES, fixed=fx, hard=hard)
+    hard = {EXIT, SUICUNE, (SUICUNE[0], SUICUNE[1] + 1), (SUICUNE[0], SUICUNE[1] - 1)}
+    hard |= path_cells(rows, EXIT, (SUICUNE[0], SUICUNE[1] - 1))
+    decor = {}
+    for y, r in enumerate(rows):
+        for x, ch in enumerate(r):
+            nb = [rows[y + dy][x + dx] for dx in (-2, -1, 0, 1, 2) for dy in (-2, -1, 0, 1, 2) if (dx or dy) and 0 <= y + dy < H_ and 0 <= x + dx < W_]
+            if ch == "." and nb.count(".") >= 17 and (x * 7 + y * 13 + (x * y) % 5) % 6 == 0 and abs(x - SUICUNE[0]) + abs(y - SUICUNE[1]) > 2:
+                decor[(x, y)] = 0x282 if (x + y) % 2 else 0x283
+    blocks, ids = design.build(PAIR, rows, LEG, CLASSES, fixed=fx, hard=hard, decor=decor)
     lid = lib.register_layout(NAME, W_, H_, *PAIR, blocks, (0x291,) * 4)
-    lib.write_map_json(NAME, lid, "MUS_SEVII_CAVE", "MAPSEC_MT_SILVER")
+    obj = {"local_id": "LOCALID_MT_SILVER_SUICUNE_GROTTO_SUICUNE", "graphics_id": "OBJ_EVENT_GFX_SUICUNE",
+           "x": SUICUNE[0], "y": SUICUNE[1], "elevation": 3, "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+           "movement_range_x": 0, "movement_range_y": 0, "trainer_type": "TRAINER_TYPE_NONE",
+           "trainer_sight_or_berry_tree_id": "0", "script": "MtSilver_SuicuneGrotto_EventScript_Suicune", "flag": "0"}
+    warp = {"x": EXIT[0], "y": EXIT[1], "elevation": 0, "dest_map": "MAP_MT_SILVER_1F_WATERFALL_ROOM", "dest_warp_id": "7"}
+    lib.write_map_json(NAME, lid, "MUS_SEVII_CAVE", "MAPSEC_MT_SILVER", objects=[obj], warps=[warp])
+    d = lib.ROOT / "data/maps" / NAME
+    (d / "scripts.inc").write_text(
+        f"{NAME}_MapScripts::\n\t.byte 0\n\n"
+        "@ TODO (later job): Suicune battle + FLAG_HIDE_* release flag. The object's flag is 0 for now.\n"
+        f"{NAME}_EventScript_Suicune::\n\tend\n")
+    (d / "text.inc").write_text("@ no text yet\n")
     lib.add_to_group(NAME)
-    print("ok", lid)
+    lib.add_includes([NAME])
+    return lid
+
+
+if __name__ == "__main__":
+    print("ok", build())

@@ -515,6 +515,9 @@ gStdScriptsEnd::
 	.include "data/maps/SixIsland_WaterPath_House1/scripts.inc"
 	.include "data/maps/SixIsland_WaterPath_House2/scripts.inc"
 	.include "data/maps/SevenIsland_SevaultCanyon_House/scripts.inc"
+	.include "data/maps/MtMortar_EnteiChamber/scripts.inc"
+	.include "data/maps/Route43_StormPlateau/scripts.inc"
+	.include "data/maps/MtSilver_SuicuneGrotto/scripts.inc"
 
 	.include "data/maps/ViridianForest/text.inc"
 	.include "data/maps/NavelRock_Summit/text.inc"
@@ -807,6 +810,9 @@ gStdScriptsEnd::
 	.include "data/maps/SixIsland_WaterPath_House1/text.inc"
 	.include "data/maps/SixIsland_WaterPath_House2/text.inc"
 	.include "data/maps/SevenIsland_SevaultCanyon_House/text.inc"
+	.include "data/maps/MtMortar_EnteiChamber/text.inc"
+	.include "data/maps/Route43_StormPlateau/text.inc"
+	.include "data/maps/MtSilver_SuicuneGrotto/text.inc"
 
 	.include "data/scripts/std_msgbox.inc"
 	.include "data/scripts/trainer_battle.inc"

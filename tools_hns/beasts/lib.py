@@ -246,3 +246,8 @@ def _guess_attr(P, mid, blocks, W, x, y):
     if best:
         return best
     return P.block(mid)[1:]
+
+
+def baseline_json(path):
+    """A data file as of the v3 baseline commit (for idempotent edits of existing maps)."""
+    return json.loads(kit.git_blobs([path], kit.BASE_COMMIT)[path])

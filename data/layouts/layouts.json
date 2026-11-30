@@ -7026,6 +7026,30 @@
       "secondary_tileset": "gTileset_HnsCaveGray",
       "border_filepath": "data/layouts/MtSilver_SuicuneGrotto/border.bin",
       "blockdata_filepath": "data/layouts/MtSilver_SuicuneGrotto/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE43_STORM_PLATEAU",
+      "name": "Route43_StormPlateau_Layout",
+      "width": 40,
+      "height": 36,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_HnsJohtoNorthEast",
+      "secondary_tileset": "gTileset_HnsMahoganyTown",
+      "border_filepath": "data/layouts/Route43_StormPlateau/border.bin",
+      "blockdata_filepath": "data/layouts/Route43_StormPlateau/map.bin"
+    },
+    {
+      "id": "LAYOUT_MT_MORTAR_ENTEI_CHAMBER",
+      "name": "MtMortar_EnteiChamber_Layout",
+      "width": 40,
+      "height": 36,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_MtEmber",
+      "border_filepath": "data/layouts/MtMortar_EnteiChamber/border.bin",
+      "blockdata_filepath": "data/layouts/MtMortar_EnteiChamber/map.bin"
     }
   ]
 }

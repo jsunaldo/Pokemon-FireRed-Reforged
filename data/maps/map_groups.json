@@ -810,7 +810,9 @@
     "MtMortar_B1F",
     "MtSilver_1F_ItemRoom",
     "MtSilver_1F_MoltresRoom",
-    "MtSilver_SuicuneGrotto"
+    "MtSilver_SuicuneGrotto",
+    "Route43_StormPlateau",
+    "MtMortar_EnteiChamber"
   ],
   "gMapGroup_JohtoHnSInterior2": [
     "MtSilver_1F_WaterfallRoom",

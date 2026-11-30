@@ -53,7 +53,7 @@ def soften(rows, legend, classes, hard=(), floor_cls="F", wall_cls="W", water_cl
     return out, cls
 
 
-def build(pair, rows, legend, classes, fixed=None, border=(0x291,) * 4, pref=None, seed=0, log=print, soft=True, hard=(), flex=0):
+def build(pair, rows, legend, classes, fixed=None, border=(0x291,) * 4, pref=None, seed=0, log=print, soft=True, hard=(), flex=0, decor=None):
     """rows: list[str]; legend: char->class; classes: class->dict(domain=[ids], elev=int, col=int|None)
     fixed: {(x,y): (mid, col, elev)} exact cells (also pinned for the solver).
     Returns (blocks(list raw u16), grid of ids)."""
@@ -70,7 +70,8 @@ def build(pair, rows, legend, classes, fixed=None, border=(0x291,) * 4, pref=Non
         dom, cls_at = soften(rows, legend, classes, hard=hard)
         own = {c: set(classes[cls_at[c]]["domain"]) for c in cls_at}
         if pref is None:
-            pref = lambda c, v: 1 if v in own[c] else 0
+            decor_ = decor or {}
+            pref = lambda c, v: 2 if decor_.get(c) == v else (1 if v in own[c] and v not in (0x282, 0x283) else 0)
     else:
         dom, cls_at = {}, {}
         for y, r in enumerate(rows):
