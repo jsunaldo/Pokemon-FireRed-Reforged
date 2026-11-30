@@ -9510,6 +9510,18 @@
       "secondary_tileset": "gTileset_HnsCianwoodCity",
       "border_filepath": "data/layouts/JohtoSafari_Top_Right/border.bin",
       "blockdata_filepath": "data/layouts/JohtoSafari_Top_Right/map.bin"
+    },
+    {
+      "id": "LAYOUT_SPACE_ASTEROID",
+      "name": "SpaceAsteroid_Layout",
+      "width": 34,
+      "height": 33,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_GeneralSpace",
+      "secondary_tileset": "gTileset_SeviiIslands67",
+      "border_filepath": "data/layouts/SpaceAsteroid/border.bin",
+      "blockdata_filepath": "data/layouts/SpaceAsteroid/map.bin"
     }
   ]
 }

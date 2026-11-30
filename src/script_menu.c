@@ -1450,9 +1450,8 @@ static bool8 IsSeagallopPortAllowed(u8 dest, u8 origin)
     case SEAGALLOP_OLIVINE_CITY:
         return origin == SEAGALLOP_VERMILION_CITY && CheckBagHasItem(ITEM_JOHTO_TICKET, 1);
     case SEAGALLOP_NAVEL_ROCK:
-        return origin == SEAGALLOP_VERMILION_CITY && FlagGet(FLAG_ENABLE_SHIP_NAVEL_ROCK) && CheckBagHasItem(ITEM_MYSTIC_TICKET, 1);
     case SEAGALLOP_BIRTH_ISLAND:
-        return origin == SEAGALLOP_VERMILION_CITY && FlagGet(FLAG_ENABLE_SHIP_BIRTH_ISLAND) && CheckBagHasItem(ITEM_AURORA_TICKET, 1);
+        return FALSE; // v3.0: Navel Rock and Birth Island are retired (no ferry, whatever tickets are in the bag)
     case SEAGALLOP_VERMILION_CITY:
         return passScene >= 5 || VarGet(VAR_MAP_SCENE_CINNABAR_ISLAND) >= 4;
     case SEAGALLOP_ONE_ISLAND:

@@ -2025,4 +2025,11 @@
 #define FLAG_BLACKTHORN_BRIDGE_3                     FLAG_EXT_GENERAL(882)
 #define FLAG_BLACKTHORN_BRIDGE_4                     FLAG_EXT_GENERAL(883)
 
+// ---- v3-deoxys flags (FLAG_EXT_GENERAL 1800..1823 reserved): the Deoxys space trip (SpaceAsteroid) ----
+#define FLAG_SPACE_FOUGHT_DEOXYS                     FLAG_EXT_GENERAL(1800) // Deoxys defeated or caught (never returns); fleeing leaves it
+#define FLAG_SPACE_HIDE_DEOXYS                       FLAG_EXT_GENERAL(1801) // hides the Deoxys object; SpaceAsteroid's OnTransition sets it once fought
+#define FLAG_JITEM_SPACE_ASTEROID_01                 FLAG_EXT_GENERAL(1802) // STAR PIECE, west hollow of the middle shelf
+#define FLAG_JHID_SPACE_ASTEROID_01                  FLAG_EXT_GENERAL(1803) // hidden STARDUST, landing shelf
+#define FLAG_SPACE_SEEN_LAUNCH_INTRO                 FLAG_EXT_GENERAL(1804) // the Space Center scientist has explained the launch once
+
 #endif // GUARD_CONSTANTS_FLAGS_H

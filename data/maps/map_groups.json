@@ -1244,7 +1244,8 @@
     "HoennVictoryRoad_1F",
     "VictoryRoad_B1F",
     "VictoryRoad_B2F",
-    "HoennOutOfRegionStub"
+    "HoennOutOfRegionStub",
+    "SpaceAsteroid"
   ],
   "gMapGroup_JohtoSafari": [
     "JohtoSafariGate",
