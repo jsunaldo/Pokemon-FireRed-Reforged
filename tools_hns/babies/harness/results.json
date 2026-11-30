@@ -1,0 +1,22 @@
+{
+ "bill_eevee_gift": {
+  "ok": true,
+  "detail": "flag=1 message=['aaaaa obtained?the eevee!']"
+ },
+ "kiyo_tyrogue_gift": {
+  "ok": true,
+  "detail": "flag=1 message=['aaaaa obtained?the tyrogue!']"
+ },
+ "sudowoodo_battle": {
+  "ok": true,
+  "detail": "battle=1 enemy species=185 level=20"
+ },
+ "sudowoodo_gone_after_win": {
+  "ok": true,
+  "detail": "FLAG_JOHTO_SUDOWOODO_GONE=1"
+ },
+ "porygon_prize_dialogue": {
+  "ok": true,
+  "detail": "STR_VAR_1='PORYGON' (no coins: refused)"
+ }
+}
