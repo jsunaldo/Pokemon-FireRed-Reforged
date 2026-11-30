@@ -1,7 +1,12 @@
-# Route-trainer headless harness
+# E4 round 2 headless harness
 
-Copy of the region-link harness (wt-link/tools_hns/link/harness) with two extra test-hook commands in `frl_jtest.c`
-(14 = forget a defeated trainer, 15 = read Kanto badge count / level cap / trainer flag). Test build only.
-- `make_clone.sh`: clean rebuild of a scratch clone with the hook. `run_rt.py`: the acceptance run (levels from gEnemyParty).
-- mGBA's `-g` stub always listens on 2345; `jt.start()` waits until it is free and `jt.stop()` kills only its own PID.
-- Paths: edit `H` / `WT` in jt.py, consts.py, run_rt.py and make_clone.sh.
+Derived from the route-trainer harness (wt-rt). Test build only: `make_clone.sh` rsyncs this worktree into a scratch clone, patches in
+`frl_jtest.c` (hook: gJT mailbox + key injection) and builds it. Extra hook command here: **16** = read progress cap / level cap / Hoenn
+badge count / "four E4 r2 members beaten".
+- `jt.py`: mGBA gdb stub driver. The stub port 2345 is shared with other agents; `start()` waits for the port and now refuses to attach unless the
+  listener on 2345 is its own mGBA (another agent's emulator grabbing the port first caused resets/timeouts). Kill only your own PID.
+- `run_e4r2.py`: helpers (`stage()` sets badges/flags, `fight_npc()`, `finish_battle()`, `caps()`).
+- `main_ab.py` ladder (A), `main_cd.py` / `main_c2.py` / `main_lance.py` Indigo rooms (B), `main_ef.py` rematch posts (C).
+- Gotchas: `command()` only acks when the overworld is idle, so never call it while a script runs. A-tap spacing under 0.3 s can skip dialogue.
+  The champion room's scene starts from warp tile (6,19), not (6,15).
+Paths: edit `H` in jt.py/consts.py/make_clone.sh (scratch dir) and `WT`.

@@ -10,15 +10,18 @@ def main():
         time.sleep(1.0); s = S(); sp = [v for v in s['eSp'] if v]; lv = [s['eFirst'][i] for i in range(len(sp))]
         check('B4_lance_ace_80', max(lv) == 80, 'levels %s species %s' % (lv, sp))
         finish_battle()
+        m = None
         for i in range(60):
-            tap(A, 0.4); s = S()
-            log('post', i, mapname(s['group'], s['num']), s['x'], s['y'], 'idle', s['idle'], 'script', s['script'], repr(sv4()[:40]))
-            if mapname(s['group'], s['num']) == 'PokemonLeague_HallOfFame': break
-            if i > 40: break
-        s = S(); m = mapname(s['group'], s['num'])
-        check('B4_cleared_flag', getf('FLAG_E4_ROUND2_CLEARED') == 1, '')
-        check('B4_hoenn_ticket', getf('FLAG_GOT_HOENN_TICKET') == 1, 'FLAG_GOT_HOENN_TICKET')
-        check('B4_warp_to_hof', m == 'PokemonLeague_HallOfFame', m)
+            tap(A, 0.4)
+            try: m = loc()
+            except Exception as e: m = 'err %s' % e
+            lv = live()
+            log('post', i, m, 'live[cleared,ticketflag,ticketbag,champflag]=', lv, repr(sv4()[:30]))
+            if m == 'PokemonLeague_HallOfFame': break
+        lv = live()
+        check('B4_cleared_flag', lv[0] == 1, 'FLAG_E4_ROUND2_CLEARED live=%s' % lv)
+        check('B4_hoenn_ticket', lv[1] == 1 and lv[2] == 1, 'FLAG_GOT_HOENN_TICKET and ITEM_HOENN_TICKET in bag, live=%s' % lv)
+        check('B4_warp_to_hof', m == 'PokemonLeague_HallOfFame', str(m))
     finally:
         jt.stop()
     log('DONE')

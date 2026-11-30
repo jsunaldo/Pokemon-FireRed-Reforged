@@ -31,7 +31,7 @@ class Gdb:
                 self.s = socket.create_connection(('127.0.0.1', port)); break
             except OSError:
                 time.sleep(0.2)
-        self.s.settimeout(15); self.buf = b''; self.running = False
+        self.s.settimeout(60); self.buf = b''; self.running = False
     def _recv(self):
         while True:
             while b'#' not in self.buf or len(self.buf) < self.buf.index(b'#') + 3:
@@ -53,9 +53,18 @@ class Gdb:
             if r[:1] not in ('S', 'T'): return r
     def halt(self):
         if self.running:
-            self.s.sendall(b'\x03')
-            while self._recv()[:1] not in ('S', 'T'): pass
-            self.running = False
+            for attempt in range(8):   # mGBA sometimes ignores a ^C while busy loading: resend
+                self.s.sendall(b'\x03')
+                try:
+                    self.s.settimeout(8)
+                    while self._recv()[:1] not in ('S', 'T'): pass
+                    self.s.settimeout(60)
+                    self.running = False
+                    return
+                except socket.timeout:
+                    self.buf = b''
+            self.s.settimeout(60)
+            raise RuntimeError('gdb halt failed')
     def go(self):
         if not self.running:
             self.s.sendall(f'$c#{sum(b"c") & 0xff:02x}'.encode()); self.running = True
@@ -78,6 +87,11 @@ def S():
                 eSp=[u(b, 52 + 2 * i, 2) for i in range(6)], eLv=[u(b, 64 + 2 * i, 2) for i in range(6)],
                 eFirst=[u(b, 76 + 2 * i, 2) for i in range(6)], pHp=[u(b, 88 + 2 * i, 2) for i in range(6)],
                 pMax=[u(b, 100 + 2 * i, 2) for i in range(6)], item=u(b, 114, 2), tick=u(b, 116, 4))
+def live():
+    b = peek(GJT + 120, 8); return [u(b, 2 * i, 2) for i in range(4)]
+def loc():
+    """(mapGroup, mapNum) from gSaveBlock1Ptr->location: valid even while the overworld callback is not running (HoF screen)."""
+    p = u(peek(sym('gSaveBlock1Ptr'), 4), 0, 4); b = peek(p + 4, 2); return mapname(b[0], b[1])
 def alive():
     s = S(); return s['magic'] == 0x4A545354
 def tap(k, wait=0.35):
@@ -166,6 +180,10 @@ def where_ptr(addr):
 GSP, GSS = None, None
 def script_where():
     global GSP, GSS
+    try:
+        sym('gJTScriptPtr')
+    except Exception:
+        return ('n/a', 0)
     if GSP is None:
         GSP = sym('gJTScriptPtr'); GSS = sym('gJTScriptStatus')
     p = u(peek(GSP, 4), 0, 4); st = peek(GSS, 1)[0]

@@ -29,10 +29,18 @@ NEW = [
 REUSE = [
     ("JANINE_R3",     "sParty_KogaR3",       "JANINE",  "LEADER",     "JANINE",                "FEMALE"),
     ("BLUE_R3",       "sParty_ChampionR3",   "BLUE",    "LEADER",     "CHAMPION_RIVAL",        "INTENSE"),
-    ("LORELEI_HOUSE", "sParty_EliteFourLorelei2", "LORELEI", "ELITE_FOUR", "ELITE_FOUR_LORELEI", "FEMALE"),
     ("LORELEI_HOUSE_R3", "sParty_LoreleiR3", "LORELEI", "ELITE_FOUR", "ELITE_FOUR_LORELEI",    "FEMALE"),
-    ("AGATHA_TOWER",  "sParty_EliteFourAgatha2", "AGATHA", "ELITE_FOUR", "ELITE_FOUR_AGATHA",  "ELITE_FOUR"),
     ("AGATHA_TOWER_R3", "sParty_AgathaR3",   "AGATHA",  "ELITE_FOUR", "ELITE_FOUR_AGATHA",     "ELITE_FOUR"),
+]
+
+# Lorelei / Agatha have no Crystal Legacy team, and the existing v2 rematch teams (EliteFourLorelei2 / Agatha2) contain Gen 3
+# species, so their Gen 1-2 tier is built here from their own Kanto cast + Gen 2 additions (default level-up moves).
+# Levels are placeholders: the ace is rescaled to the level cap at battle time and the rest keeps these gaps.
+GEN12 = [
+    ("LORELEI_HOUSE", "LORELEI", "ELITE_FOUR", "ELITE_FOUR_LORELEI", "FEMALE",
+     [("DEWGONG", 58), ("CLOYSTER", 58), ("SLOWKING", 59), ("JYNX", 59), ("PILOSWINE", 59), ("LAPRAS", 61)]),
+    ("AGATHA_TOWER", "AGATHA", "ELITE_FOUR", "ELITE_FOUR_AGATHA", "ELITE_FOUR",
+     [("ARBOK", 58), ("CROBAT", 59), ("MISDREAVUS", 58), ("HAUNTER", 59), ("GENGAR", 60), ("GENGAR", 61)]),
 ]
 
 def music(m):
@@ -71,6 +79,15 @@ for key, jk, name, cls, pic, mus in NEW:
     ids.append("#define %-34s %d" % (cname, nid))
     rows.append(row(cname, cls, pic, name, mus, "ITEM_CUSTOM_MOVES(%s)" % pname, AI))
     md.append("- %s (id %d) = %s: %s" % (key, nid, jk, ", ".join("%s L%d" % (m["species"], m["level"]) for m in mons)))
+    nid += 1
+for key, name, cls, pic, mus, mons in GEN12:
+    pname = "sParty_E4R2_" + key.title().replace("_", "")
+    lines = ["    { .iv = 250, .lvl = %d, .species = SPECIES_%s, .heldItem = ITEM_NONE }," % (lv, sp) for sp, lv in mons]
+    parties.append("static const struct TrainerMonItemDefaultMoves %s[] = {\n%s\n};\n" % (pname, "\n".join(lines)))
+    cname = "TRAINER_" + key
+    ids.append("#define %-34s %d" % (cname, nid))
+    rows.append(row(cname, cls, pic, name, mus, "ITEM_DEFAULT_MOVES(%s)" % pname, AI))
+    md.append("- %s (id %d) = hand-built Gen 1-2 team (default moves): %s" % (key, nid, ", ".join("%s L%d" % m for m in mons)))
     nid += 1
 for key, party, name, cls, pic, mus in REUSE:
     cname = "TRAINER_" + key

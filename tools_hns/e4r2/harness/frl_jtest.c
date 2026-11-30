@@ -38,6 +38,7 @@ struct JT
     u16 pHp[6], pMax[6];
     u16 itemId, itemCount;
     u32 tick;
+    u16 live[4];  // updated every overworld frame, also while a script runs: [0] E4R2 cleared, [1] Hoenn ticket flag, [2] ticket in bag, [3] FLAG_DEFEATED_CHAMP
 };
 struct JT gJT;
 u16 gJTKeys, gJTTap;
@@ -88,6 +89,8 @@ void FrlTest_OverworldFrame(void)
         gJT.pHp[i] = GetMonData(&gPlayerParty[i], MON_DATA_HP);
         gJT.pMax[i] = GetMonData(&gPlayerParty[i], MON_DATA_MAX_HP);
     }
+    gJT.live[0] = FlagGet(FLAG_E4_ROUND2_CLEARED); gJT.live[1] = FlagGet(FLAG_GOT_HOENN_TICKET);
+    gJT.live[2] = CheckBagHasItem(ITEM_HOENN_TICKET, 1); gJT.live[3] = FlagGet(FLAG_DEFEATED_CHAMP);
     gJT.idle = !ArePlayerFieldControlsLocked() && !ScriptContext_IsEnabled();
     gJT.script = ScriptContext_IsEnabled();
     if (!gJT.idle || gJT.cmd == 0)

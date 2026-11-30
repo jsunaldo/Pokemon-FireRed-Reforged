@@ -7,11 +7,11 @@
 #define TRAINER_RED_SILVER                 1305
 #define TRAINER_BLUE_G12                   1306
 #define TRAINER_JANINE_G12                 1307
-#define TRAINER_JANINE_R3                  1308
-#define TRAINER_BLUE_R3                    1309
-#define TRAINER_LORELEI_HOUSE              1310
-#define TRAINER_LORELEI_HOUSE_R3           1311
-#define TRAINER_AGATHA_TOWER               1312
+#define TRAINER_LORELEI_HOUSE              1308
+#define TRAINER_AGATHA_TOWER               1309
+#define TRAINER_JANINE_R3                  1310
+#define TRAINER_BLUE_R3                    1311
+#define TRAINER_LORELEI_HOUSE_R3           1312
 #define TRAINER_AGATHA_TOWER_R3            1313
 #define TRAINER_E4R2_FIRST                 1300
 #define TRAINER_E4R2_LAST                  1313

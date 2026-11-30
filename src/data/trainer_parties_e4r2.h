@@ -70,3 +70,21 @@ static const struct TrainerMonItemCustomMoves sParty_E4R2_JanineG12[] = {
     { .iv = 250, .lvl = 63, .species = SPECIES_CROBAT, .heldItem = ITEM_NONE, .moves = {MOVE_PURSUIT, MOVE_SLUDGE_BOMB, MOVE_TOXIC, MOVE_CONFUSE_RAY} },
     { .iv = 250, .lvl = 64, .species = SPECIES_VENOMOTH, .heldItem = ITEM_BRIGHT_POWDER, .moves = {MOVE_GIGA_DRAIN, MOVE_PSYCHIC, MOVE_TOXIC, MOVE_DOUBLE_TEAM} },
 };
+
+static const struct TrainerMonItemDefaultMoves sParty_E4R2_LoreleiHouse[] = {
+    { .iv = 250, .lvl = 58, .species = SPECIES_DEWGONG, .heldItem = ITEM_NONE },
+    { .iv = 250, .lvl = 58, .species = SPECIES_CLOYSTER, .heldItem = ITEM_NONE },
+    { .iv = 250, .lvl = 59, .species = SPECIES_SLOWKING, .heldItem = ITEM_NONE },
+    { .iv = 250, .lvl = 59, .species = SPECIES_JYNX, .heldItem = ITEM_NONE },
+    { .iv = 250, .lvl = 59, .species = SPECIES_PILOSWINE, .heldItem = ITEM_NONE },
+    { .iv = 250, .lvl = 61, .species = SPECIES_LAPRAS, .heldItem = ITEM_NONE },
+};
+
+static const struct TrainerMonItemDefaultMoves sParty_E4R2_AgathaTower[] = {
+    { .iv = 250, .lvl = 58, .species = SPECIES_ARBOK, .heldItem = ITEM_NONE },
+    { .iv = 250, .lvl = 59, .species = SPECIES_CROBAT, .heldItem = ITEM_NONE },
+    { .iv = 250, .lvl = 58, .species = SPECIES_MISDREAVUS, .heldItem = ITEM_NONE },
+    { .iv = 250, .lvl = 59, .species = SPECIES_HAUNTER, .heldItem = ITEM_NONE },
+    { .iv = 250, .lvl = 60, .species = SPECIES_GENGAR, .heldItem = ITEM_NONE },
+    { .iv = 250, .lvl = 61, .species = SPECIES_GENGAR, .heldItem = ITEM_NONE },
+};

@@ -33,7 +33,12 @@ def stage(kanto=8, johto=0, hoenn=0, clear=True, hard=False, e4r2=False, tier3=F
         setf(tflag(t), four)
 def goto(name, x, y, face=None):
     g_, n_ = mapid(name)
-    wait_idle(); command(2, g_, n_, x, y)
+    try: wait_idle()
+    except RuntimeError as e:
+        log('goto: not idle before warp (%s); mashing A/B' % e)
+        for _ in range(30): tap(A, 0.3); tap(B, 0.3)
+        wait_idle()
+    command(2, g_, n_, x, y)
     t0 = time.time()
     while time.time() - t0 < 40:
         s = S()
