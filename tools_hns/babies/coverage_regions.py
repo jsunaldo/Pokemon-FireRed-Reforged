@@ -36,7 +36,14 @@ EVENT = {
         "SUDOWOODO": "static battle at the Route 36 tree (Squirtbottle flow)",
     },
     "Hoenn": {},
-    "Kanto/Sevii": {},
+    "Kanto/Sevii": {
+        "LAPRAS": "gift, Silph Co.",
+        "PORYGON": "prize, Celadon Game Corner",
+        "AERODACTYL": "fossil revival",
+        "SNORLAX": "static (two)",
+        "ARTICUNO": "static, Seafoam", "ZAPDOS": "static, Power Plant", "MOLTRES": "static, Mt. Ember/Victory Road",
+        "MEWTWO": "static, Cerulean Cave", "MEW": "postgame quest",
+    },
 }
 
 
