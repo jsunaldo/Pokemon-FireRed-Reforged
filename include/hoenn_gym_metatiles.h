@@ -29,5 +29,7 @@
 #define METATILE_MauvilleGym_RedBeamH4_On                708
 #define METATILE_MauvilleGym_RedBeamV1_On                709
 #define METATILE_MauvilleGym_RedBeamV2_On                710
+#define METATILE_PetalburgGym_RoomEntrance_Left          775
+#define METATILE_PetalburgGym_RoomEntrance_Right         776
 
 #endif

@@ -31,6 +31,18 @@ GYMS = [
 ]
 TMFLAG = {g["map"]: "FLAG_HOENN_GOT_TM_" + g["bname"].upper() for g in GYMS}
 
+# NPCs the interiors job dropped (story-flagged in Emerald): label suffix, gfx, x, y
+ADD_OBJECTS = {
+    "MauvilleCity_Gym": [("Wattson", "OBJ_EVENT_GFX_HOENN_WATTSON", 5, 2, "MOVEMENT_TYPE_FACE_DOWN")],
+    "PetalburgCity_Gym": [("Norman", "OBJ_EVENT_GFX_HOENN_NORMAN", 4, 2, "MOVEMENT_TYPE_FACE_DOWN"), ("GymGuide", "OBJ_EVENT_GFX_MAN", 3, 109, "MOVEMENT_TYPE_FACE_DOWN")],
+    "SootopolisCity_Gym_1F": [("Wallace", "OBJ_EVENT_GFX_HOENN_WALLACE", 8, 2, "MOVEMENT_TYPE_FACE_DOWN")],
+}
+
+def add_object(d, script, gfx, x, y, mov, ttype="TRAINER_TYPE_NONE", sight="0"):
+    d["object_events"].append(collections.OrderedDict([("graphics_id", gfx), ("x", x), ("y", y), ("elevation", 3), ("movement_type", mov),
+        ("movement_range_x", 0), ("movement_range_y", 0), ("trainer_type", ttype), ("trainer_sight_or_berry_tree_id", sight),
+        ("script", script), ("flag", "0"), ("type", "object")]))
+
 def blocks_of(text):
     """split a scripts.inc into (label, text) blocks (a block runs until the next label)"""
     out, cur, lab = [], [], None
@@ -81,7 +93,16 @@ def main():
         lines.append("%sGymStatue::\n\tlockall\n\tgoto_if_set %s, %sGymStatueCertified\n\tmsgbox %s, MSGBOX_DEFAULT\n\treleaseall\n\tend\n" % (pre, g["badge"], pre, T("GymStatue")))
         lines.append("%sGymStatueCertified::\n\tmsgbox %s, MSGBOX_DEFAULT\n\treleaseall\n\tend\n" % (pre, T(g.get("statuecert", "GymStatueCertified"))))
         # puzzle hooks
-        ms_lines, extra_blocks, extra_texts = GP.puzzle(m, d)
+        for suffix, gfx, x, y, mov in ADD_OBJECTS.get(m, []):
+            if not any(o["script"] == pre + suffix for o in d["object_events"]):
+                add_object(d, pre + suffix, gfx, x, y, mov)
+        res = GP.puzzle(m, d)
+        ms_lines, extra_blocks, extra_texts = res[:3]
+        edits = res[3] if len(res) > 3 else []
+        if m == "SootopolisCity_Gym_1F":      # Juan: a trainer inside Wallace's gym (like Koga in Janine's)
+            add_object(d, pre + "Juan", "OBJ_EVENT_GFX_HOENN_JUAN", 6, 3, "MOVEMENT_TYPE_FACE_RIGHT", "TRAINER_TYPE_NORMAL", "2")
+            extra_blocks = list(extra_blocks) + ["%sJuan::\n\ttrainerbattle_single TRAINER_HG_JUAN, %s, %s\n\tmsgbox %s, MSGBOX_AUTOCLOSE\n\tend\n" % (pre, T("JuanIntro"), T("JuanDefeat"), T("JuanPostBattle"))]
+            texts += [T("JuanIntro"), T("JuanDefeat"), T("JuanPostBattle")]
         # leader object: Mossdeep has two (Tate, Liza)
         if g.get("double"):
             for o in d["object_events"]:
@@ -91,8 +112,12 @@ def main():
             if b["script"].startswith(pre + "SignStub"):
                 b["script"] = pre + "GymStatue"
         gtexts = [el.text_block(t) for t in texts]
+        kept_text = "".join(b for _, b in kept)
+        for old, new in edits:
+            kept_text, n = re.subn(old, new, kept_text)
+            assert n == 1, (m, old, n)
         header = "%s_MapScripts::\n%s\t.byte 0\n" % (m, "".join("\t" + x + "\n" for x in ms_lines))
-        body = header + "\n" + "\n".join(lines) + "\n" + "".join(extra_blocks) + "\n" + "".join(b for _, b in kept) + "\n" + "\n".join(gtexts) + "\n" + "".join(extra_texts)
+        body = header + "\n" + "\n".join(lines) + "\n" + "".join(extra_blocks) + "\n" + kept_text + "\n" + "\n".join(gtexts) + "\n" + "".join(extra_texts)
         open(spath, "w").write(body)
         with open(mpath, "w") as f:
             json.dump(d, f, indent=2); f.write("\n")

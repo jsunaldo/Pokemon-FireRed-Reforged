@@ -55,6 +55,10 @@ SootopolisCity_Gym_1F_EventScript_GymStatueCertified::
 	releaseall
 	end
 
+SootopolisCity_Gym_1F_EventScript_Juan::
+	trainerbattle_single TRAINER_HG_JUAN, SootopolisCity_Gym_1F_Text_JuanIntro, SootopolisCity_Gym_1F_Text_JuanDefeat
+	msgbox SootopolisCity_Gym_1F_Text_JuanPostBattle, MSGBOX_AUTOCLOSE
+	end
 
 
 SootopolisCity_Gym_1F_Text_WallaceIntro:
@@ -64,10 +68,6 @@ SootopolisCity_Gym_1F_Text_WallaceIntro:
 	.string "The GYM LEADER of SOOTOPOLIS.\p"
 	.string "There's something about you...\n"
 	.string "A difference in your demeanor.\p"
-	.string "I think I sense that in you.\p"
-	.string "What happened on top of the SKY\n"
-	.string "PILLAR, and what you did, I will likely\l"
-	.string "learn through our upcoming battle.\p"
 	.string "Now, show me. Show me the power you\n"
 	.string "wield with your POKéMON.\p"
 	.string "And I, in turn, shall present you with\n"
@@ -86,8 +86,14 @@ SootopolisCity_Gym_1F_Text_WallaceDefeat:
 SootopolisCity_Gym_1F_Text_WallacePostBattle:
 	.string "WALLACE: Wonderful!\n"
 	.string "Your battle was a work of art.\p"
-	.string "Come back any time, and wear the\n"
-	.string "RAIN BADGE with pride.$"
+	.string "The TRAINERS who have gathered all\n"
+	.string "the GYM BADGES of HOENN should make\l"
+	.string "way to the ultimate destination.\p"
+	.string "The POKéMON LEAGUE.\p"
+	.string "Travel to the easternmost reaches\n"
+	.string "of HOENN, to the island EVER GRANDE.\p"
+	.string "There, you shall find the POKéMON\n"
+	.string "LEAGUE.$"
 
 SootopolisCity_Gym_1F_Text_ReceivedRainBadgeWallace:
 	.string "{PLAYER} received the RAIN BADGE\n"
@@ -144,4 +150,31 @@ SootopolisCity_Gym_1F_Text_GymStatueWallaceCertified:
 	.string "SOOTOPOLIS CITY POKéMON GYM\p"
 	.string "WALLACE'S CERTIFIED TRAINERS:\n"
 	.string "{PLAYER}$"
+
+SootopolisCity_Gym_1F_Text_JuanIntro:
+	.string "Let me ask you.\n"
+	.string "Did you know?\l"
+	.string "Ah, I should not be so coy.\p"
+	.string "It was I who taught WALLACE everything\n"
+	.string "there is to know about POKéMON.\p"
+	.string "I stand in his GYM to test those\n"
+	.string "who would face him.\p"
+	.string "Ah, but enough chatter.\n"
+	.string "Let us begin our match, shall we?\p"
+	.string "Please, you shall bear witness to\n"
+	.string "our artistry.\p"
+	.string "A grand illusion of water sculpted\n"
+	.string "by POKéMON and myself!$"
+
+SootopolisCity_Gym_1F_Text_JuanDefeat:
+	.string "Ahahaha, excellent!\n"
+	.string "Very well, you are the winner.\p"
+	.string "From you, I sense the brilliant shine\n"
+	.string "of skill that will overcome all.\p"
+	.string "Go on. WALLACE awaits you.$"
+
+SootopolisCity_Gym_1F_Text_JuanPostBattle:
+	.string "WALLACE has surpassed his teacher.\p"
+	.string "Go on to him, and show him an\n"
+	.string "elegant battle.$"
 

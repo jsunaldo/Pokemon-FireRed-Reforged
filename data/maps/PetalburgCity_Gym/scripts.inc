@@ -1,4 +1,5 @@
 PetalburgCity_Gym_MapScripts::
+	map_script MAP_SCRIPT_ON_LOAD, PetalburgCity_Gym_OnLoad
 	.byte 0
 
 PetalburgCity_Gym_EventScript_Norman::
@@ -55,33 +56,275 @@ PetalburgCity_Gym_EventScript_GymStatueCertified::
 	releaseall
 	end
 
+PetalburgCity_Gym_EventScript_SetEntranceRoomDoorMetatiles::
+	setmetatile 6, 85, 775, FALSE
+	setmetatile 7, 85, 776, FALSE
+	setmetatile 1, 98, 775, FALSE
+	setmetatile 2, 98, 776, FALSE
+	return
+
+PetalburgCity_Gym_EventScript_SetSpeedRoomDoorMetatiles::
+	setmetatile 6, 46, 775, FALSE
+	setmetatile 7, 46, 776, FALSE
+	setmetatile 1, 59, 775, FALSE
+	setmetatile 2, 59, 776, FALSE
+	return
+
+PetalburgCity_Gym_EventScript_SetAccuracyRoomDoorMetatiles::
+	setmetatile 6, 59, 775, FALSE
+	setmetatile 7, 59, 776, FALSE
+	setmetatile 1, 72, 775, FALSE
+	setmetatile 2, 72, 776, FALSE
+	return
+
+PetalburgCity_Gym_EventScript_SetConfusionRoomDoorMetatiles::
+	setmetatile 1, 20, 775, FALSE
+	setmetatile 2, 20, 776, FALSE
+	return
+
+PetalburgCity_Gym_EventScript_SetDefenseRoomDoorMetatiles::
+	setmetatile 6, 20, 775, FALSE
+	setmetatile 7, 20, 776, FALSE
+	setmetatile 1, 33, 775, FALSE
+	setmetatile 2, 33, 776, FALSE
+	return
+
+PetalburgCity_Gym_EventScript_SetRecoveryRoomDoorMetatiles::
+	setmetatile 6, 33, 775, FALSE
+	setmetatile 7, 33, 776, FALSE
+	return
+
+PetalburgCity_Gym_EventScript_SetStrengthRoomDoorMetatiles::
+	setmetatile 1, 7, 775, FALSE
+	setmetatile 2, 7, 776, FALSE
+	return
+
+PetalburgCity_Gym_EventScript_SetOHKORoomDoorMetatiles::
+	setmetatile 6, 7, 775, FALSE
+	setmetatile 7, 7, 776, FALSE
+	return
+
+PetalburgCity_Gym_EventScript_OpenSpeedRoomDoors::
+	call PetalburgCity_Gym_EventScript_SetSpeedRoomDoorMetatiles
+	special DrawWholeMapView
+	playse SE_UNLOCK
+	release
+	end
+
+PetalburgCity_Gym_EventScript_OpenAccuracyRoomDoors::
+	call PetalburgCity_Gym_EventScript_SetAccuracyRoomDoorMetatiles
+	special DrawWholeMapView
+	playse SE_UNLOCK
+	release
+	end
+
+PetalburgCity_Gym_EventScript_OpenConfusionRoomDoors::
+	call PetalburgCity_Gym_EventScript_SetConfusionRoomDoorMetatiles
+	special DrawWholeMapView
+	playse SE_UNLOCK
+	release
+	end
+
+PetalburgCity_Gym_EventScript_OpenDefenseRoomDoors::
+	call PetalburgCity_Gym_EventScript_SetDefenseRoomDoorMetatiles
+	special DrawWholeMapView
+	playse SE_UNLOCK
+	release
+	end
+
+PetalburgCity_Gym_EventScript_OpenRecoveryRoomDoors::
+	call PetalburgCity_Gym_EventScript_SetRecoveryRoomDoorMetatiles
+	special DrawWholeMapView
+	playse SE_UNLOCK
+	release
+	end
+
+PetalburgCity_Gym_EventScript_OpenStrengthRoomDoors::
+	call PetalburgCity_Gym_EventScript_SetStrengthRoomDoorMetatiles
+	special DrawWholeMapView
+	playse SE_UNLOCK
+	release
+	end
+
+PetalburgCity_Gym_EventScript_OpenOHKORoomDoors::
+	call PetalburgCity_Gym_EventScript_SetOHKORoomDoorMetatiles
+	special DrawWholeMapView
+	playse SE_UNLOCK
+	release
+	end
+
+PetalburgCity_Gym_OnLoad:
+	call PetalburgCity_Gym_EventScript_SetEntranceRoomDoorMetatiles
+	call_if_set 5216, PetalburgCity_Gym_EventScript_SetSpeedRoomDoorMetatiles
+	call_if_set 5215, PetalburgCity_Gym_EventScript_SetAccuracyRoomDoorMetatiles
+	call_if_set 5217, PetalburgCity_Gym_EventScript_SetConfusionRoomDoorMetatiles
+	call_if_set 5218, PetalburgCity_Gym_EventScript_SetDefenseRoomDoorMetatiles
+	call_if_set 5219, PetalburgCity_Gym_EventScript_SetRecoveryRoomDoorMetatiles
+	call_if_set 5220, PetalburgCity_Gym_EventScript_SetStrengthRoomDoorMetatiles
+	call_if_set 5221, PetalburgCity_Gym_EventScript_SetOHKORoomDoorMetatiles
+	end
+
+PetalburgCity_Gym_EventScript_DoorLocked::
+	msgbox PetalburgCity_Gym_Text_DoorAppearsLocked, MSGBOX_DEFAULT
+	releaseall
+	end
+
+PetalburgCity_Gym_EventScript_EnterRoom::
+	closemessage
+	delay 30
+	warpdoor MAP_PETALBURG_CITY_GYM, VAR_0x8008, VAR_0x8009
+	waitstate
+	releaseall
+	end
+
+PetalburgCity_Gym_EventScript_DontEnterRoom::
+	releaseall
+	end
+
+PetalburgCity_Gym_EventScript_SpeedRoomDoor::
+	lockall
+	setvar VAR_0x8008, 7
+	setvar VAR_0x8009, 85
+	msgbox PetalburgCity_Gym_Text_EnterSpeedRoom, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, YES, PetalburgCity_Gym_EventScript_EnterRoom
+	goto_if_eq VAR_RESULT, NO, PetalburgCity_Gym_EventScript_DontEnterRoom
+	end
+
+PetalburgCity_Gym_EventScript_AccuracyRoomDoor::
+	lockall
+	setvar VAR_0x8008, 1
+	setvar VAR_0x8009, 98
+	msgbox PetalburgCity_Gym_Text_EnterAccuracyRoom, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, YES, PetalburgCity_Gym_EventScript_EnterRoom
+	goto_if_eq VAR_RESULT, NO, PetalburgCity_Gym_EventScript_DontEnterRoom
+	end
+
+PetalburgCity_Gym_EventScript_ConfusionRoomDoor::
+	lockall
+	goto_if_unset 5216, PetalburgCity_Gym_EventScript_DoorLocked
+	setvar VAR_0x8008, 7
+	setvar VAR_0x8009, 46
+	msgbox PetalburgCity_Gym_Text_EnterConfusionRoom, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, YES, PetalburgCity_Gym_EventScript_EnterRoom
+	goto_if_eq VAR_RESULT, NO, PetalburgCity_Gym_EventScript_DontEnterRoom
+	end
+
+PetalburgCity_Gym_EventScript_LeftDefenseRoomDoor::
+	lockall
+	goto_if_unset 5216, PetalburgCity_Gym_EventScript_DoorLocked
+	setvar VAR_0x8008, 1
+	setvar VAR_0x8009, 59
+	msgbox PetalburgCity_Gym_Text_EnterDefenseRoom, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, YES, PetalburgCity_Gym_EventScript_EnterRoom
+	goto_if_eq VAR_RESULT, NO, PetalburgCity_Gym_EventScript_DontEnterRoom
+	end
+
+PetalburgCity_Gym_EventScript_RightDefenseRoomDoor::
+	lockall
+	goto_if_unset 5215, PetalburgCity_Gym_EventScript_DoorLocked
+	setvar VAR_0x8008, 7
+	setvar VAR_0x8009, 59
+	msgbox PetalburgCity_Gym_Text_EnterDefenseRoom, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, YES, PetalburgCity_Gym_EventScript_EnterRoom
+	goto_if_eq VAR_RESULT, NO, PetalburgCity_Gym_EventScript_DontEnterRoom
+	end
+
+PetalburgCity_Gym_EventScript_RecoveryRoomDoor::
+	lockall
+	goto_if_unset 5215, PetalburgCity_Gym_EventScript_DoorLocked
+	setvar VAR_0x8008, 1
+	setvar VAR_0x8009, 72
+	msgbox PetalburgCity_Gym_Text_EnterRecoveryRoom, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, YES, PetalburgCity_Gym_EventScript_EnterRoom
+	goto_if_eq VAR_RESULT, NO, PetalburgCity_Gym_EventScript_DontEnterRoom
+	end
+
+PetalburgCity_Gym_EventScript_LeftStrengthRoomDoor::
+	lockall
+	goto_if_unset 5217, PetalburgCity_Gym_EventScript_DoorLocked
+	setvar VAR_0x8008, 1
+	setvar VAR_0x8009, 20
+	msgbox PetalburgCity_Gym_Text_EnterStrengthRoom, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, YES, PetalburgCity_Gym_EventScript_EnterRoom
+	goto_if_eq VAR_RESULT, NO, PetalburgCity_Gym_EventScript_DontEnterRoom
+	end
+
+PetalburgCity_Gym_EventScript_RightStrengthRoomDoor::
+	lockall
+	goto_if_unset 5218, PetalburgCity_Gym_EventScript_DoorLocked
+	setvar VAR_0x8008, 7
+	setvar VAR_0x8009, 20
+	msgbox PetalburgCity_Gym_Text_EnterStrengthRoom, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, YES, PetalburgCity_Gym_EventScript_EnterRoom
+	goto_if_eq VAR_RESULT, NO, PetalburgCity_Gym_EventScript_DontEnterRoom
+	end
+
+PetalburgCity_Gym_EventScript_LeftOHKORoomDoor::
+	lockall
+	goto_if_unset 5218, PetalburgCity_Gym_EventScript_DoorLocked
+	setvar VAR_0x8008, 1
+	setvar VAR_0x8009, 33
+	msgbox PetalburgCity_Gym_Text_EnterOHKORoom, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, YES, PetalburgCity_Gym_EventScript_EnterRoom
+	goto_if_eq VAR_RESULT, NO, PetalburgCity_Gym_EventScript_DontEnterRoom
+	end
+
+PetalburgCity_Gym_EventScript_RightOHKORoomDoor::
+	lockall
+	goto_if_unset 5219, PetalburgCity_Gym_EventScript_DoorLocked
+	setvar VAR_0x8008, 7
+	setvar VAR_0x8009, 33
+	msgbox PetalburgCity_Gym_Text_EnterOHKORoom, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, YES, PetalburgCity_Gym_EventScript_EnterRoom
+	goto_if_eq VAR_RESULT, NO, PetalburgCity_Gym_EventScript_DontEnterRoom
+	end
+
+PetalburgCity_Gym_EventScript_LeftGymLeadersRoomDoor::
+	lockall
+	goto_if_unset 5220, PetalburgCity_Gym_EventScript_DoorLocked
+	setvar VAR_0x8008, 1
+	setvar VAR_0x8009, 7
+	msgbox PetalburgCity_Gym_Text_EnterGymLeadersRoom, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, YES, PetalburgCity_Gym_EventScript_EnterRoom
+	goto_if_eq VAR_RESULT, NO, PetalburgCity_Gym_EventScript_DontEnterRoom
+	end
+
+PetalburgCity_Gym_EventScript_RightGymLeadersRoomDoor::
+	lockall
+	goto_if_unset 5221, PetalburgCity_Gym_EventScript_DoorLocked
+	setvar VAR_0x8008, 7
+	setvar VAR_0x8009, 7
+	msgbox PetalburgCity_Gym_Text_EnterGymLeadersRoom, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, YES, PetalburgCity_Gym_EventScript_EnterRoom
+	goto_if_eq VAR_RESULT, NO, PetalburgCity_Gym_EventScript_DontEnterRoom
+	end
 
 PetalburgCity_Gym_EventScript_Mary::
-	trainerbattle_single TRAINER_HG_MARY, PetalburgCity_Gym_Text_MaryIntro, PetalburgCity_Gym_Text_MaryDefeat
+	trainerbattle_single TRAINER_HG_MARY, PetalburgCity_Gym_Text_MaryIntro, PetalburgCity_Gym_Text_MaryDefeat, PetalburgCity_Gym_EventScript_OpenAccuracyRoomDoors
 	msgbox PetalburgCity_Gym_Text_MaryPostBattle, MSGBOX_AUTOCLOSE
 	end
 PetalburgCity_Gym_EventScript_Randall::
-	trainerbattle_single TRAINER_HG_RANDALL, PetalburgCity_Gym_Text_RandallIntro, PetalburgCity_Gym_Text_RandallDefeat
+	trainerbattle_single TRAINER_HG_RANDALL, PetalburgCity_Gym_Text_RandallIntro, PetalburgCity_Gym_Text_RandallDefeat, PetalburgCity_Gym_EventScript_OpenSpeedRoomDoors
 	msgbox PetalburgCity_Gym_Text_RandallPostBattle, MSGBOX_AUTOCLOSE
 	end
 PetalburgCity_Gym_EventScript_Parker::
-	trainerbattle_single TRAINER_HG_PARKER, PetalburgCity_Gym_Text_ParkerIntro, PetalburgCity_Gym_Text_ParkerDefeat
+	trainerbattle_single TRAINER_HG_PARKER, PetalburgCity_Gym_Text_ParkerIntro, PetalburgCity_Gym_Text_ParkerDefeat, PetalburgCity_Gym_EventScript_OpenConfusionRoomDoors
 	msgbox PetalburgCity_Gym_Text_ParkerPostBattle, MSGBOX_AUTOCLOSE
 	end
 PetalburgCity_Gym_EventScript_Alexia::
-	trainerbattle_single TRAINER_HG_ALEXIA, PetalburgCity_Gym_Text_AlexiaIntro, PetalburgCity_Gym_Text_AlexiaDefeat
+	trainerbattle_single TRAINER_HG_ALEXIA, PetalburgCity_Gym_Text_AlexiaIntro, PetalburgCity_Gym_Text_AlexiaDefeat, PetalburgCity_Gym_EventScript_OpenDefenseRoomDoors
 	msgbox PetalburgCity_Gym_Text_AlexiaPostBattle, MSGBOX_AUTOCLOSE
 	end
 PetalburgCity_Gym_EventScript_George::
-	trainerbattle_single TRAINER_HG_GEORGE, PetalburgCity_Gym_Text_GeorgeIntro, PetalburgCity_Gym_Text_GeorgeDefeat
+	trainerbattle_single TRAINER_HG_GEORGE, PetalburgCity_Gym_Text_GeorgeIntro, PetalburgCity_Gym_Text_GeorgeDefeat, PetalburgCity_Gym_EventScript_OpenRecoveryRoomDoors
 	msgbox PetalburgCity_Gym_Text_GeorgePostBattle, MSGBOX_AUTOCLOSE
 	end
 PetalburgCity_Gym_EventScript_Jody::
-	trainerbattle_single TRAINER_HG_JODY, PetalburgCity_Gym_Text_JodyIntro, PetalburgCity_Gym_Text_JodyDefeat
+	trainerbattle_single TRAINER_HG_JODY, PetalburgCity_Gym_Text_JodyIntro, PetalburgCity_Gym_Text_JodyDefeat, PetalburgCity_Gym_EventScript_OpenStrengthRoomDoors
 	msgbox PetalburgCity_Gym_Text_JodyPostBattle, MSGBOX_AUTOCLOSE
 	end
 PetalburgCity_Gym_EventScript_Berke::
-	trainerbattle_single TRAINER_HG_BERKE, PetalburgCity_Gym_Text_BerkeIntro, PetalburgCity_Gym_Text_BerkeDefeat
+	trainerbattle_single TRAINER_HG_BERKE, PetalburgCity_Gym_Text_BerkeIntro, PetalburgCity_Gym_Text_BerkeDefeat, PetalburgCity_Gym_EventScript_OpenOHKORoomDoors
 	msgbox PetalburgCity_Gym_Text_BerkePostBattle, MSGBOX_AUTOCLOSE
 	end
 PetalburgCity_Gym_Text_MaryIntro:
@@ -257,3 +500,32 @@ PetalburgCity_Gym_Text_GymStatueCertified:
 	.string "NORMAN'S CERTIFIED TRAINERS:\n"
 	.string "{PLAYER}$"
 
+PetalburgCity_Gym_Text_DoorAppearsLocked:
+	.string "This door appears to be locked\n"
+	.string "right now...$"
+PetalburgCity_Gym_Text_EnterSpeedRoom:
+	.string "“SPEED ROOM,” the sign says.\p"
+	.string "Do you want to go through?$"
+PetalburgCity_Gym_Text_EnterAccuracyRoom:
+	.string "“ACCURACY ROOM,” the sign says.\p"
+	.string "Do you want to go through?$"
+PetalburgCity_Gym_Text_EnterConfusionRoom:
+	.string "“CONFUSION ROOM,” the sign says.\p"
+	.string "Do you want to go through?$"
+PetalburgCity_Gym_Text_EnterDefenseRoom:
+	.string "“DEFENSE ROOM,” the sign says.\p"
+	.string "Do you want to go through?$"
+PetalburgCity_Gym_Text_EnterRecoveryRoom:
+	.string "“RECOVERY ROOM,” the sign says.\p"
+	.string "Do you want to go through?$"
+PetalburgCity_Gym_Text_EnterStrengthRoom:
+	.string "“STRENGTH ROOM,” the sign says.\p"
+	.string "Do you want to go through?$"
+PetalburgCity_Gym_Text_EnterOHKORoom:
+	.string "“ONE-HIT KO ROOM,” the sign says.\p"
+	.string "Do you want to go through?$"
+PetalburgCity_Gym_Text_EnterGymLeadersRoom:
+	.string "“GYM LEADER'S ROOM\p"
+	.string "“See for yourself what POKéMON await\n"
+	.string "you!” the sign says.\p"
+	.string "Do you want to go through?$"

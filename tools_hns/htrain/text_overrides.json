@@ -112,7 +112,53 @@
  "SootopolisCity_Gym_1F_Text_WallacePostBattle": [
   ".string \"WALLACE: Wonderful!\\n\"",
   ".string \"Your battle was a work of art.\\p\"",
-  ".string \"Come back any time, and wear the\\n\"",
-  ".string \"RAIN BADGE with pride.$\""
+  ".string \"The TRAINERS who have gathered all\\n\"",
+  ".string \"the GYM BADGES of HOENN should make\\l\"",
+  ".string \"way to the ultimate destination.\\p\"",
+  ".string \"The POK\u00e9MON LEAGUE.\\p\"",
+  ".string \"Travel to the easternmost reaches\\n\"",
+  ".string \"of HOENN, to the island EVER GRANDE.\\p\"",
+  ".string \"There, you shall find the POK\u00e9MON\\n\"",
+  ".string \"LEAGUE.$\""
+ ],
+ "SootopolisCity_Gym_1F_Text_JuanIntro": [
+  ".string \"Let me ask you.\\n\"",
+  ".string \"Did you know?\\l\"",
+  ".string \"Ah, I should not be so coy.\\p\"",
+  ".string \"It was I who taught WALLACE everything\\n\"",
+  ".string \"there is to know about POK\u00e9MON.\\p\"",
+  ".string \"I stand in his GYM to test those\\n\"",
+  ".string \"who would face him.\\p\"",
+  ".string \"Ah, but enough chatter.\\n\"",
+  ".string \"Let us begin our match, shall we?\\p\"",
+  ".string \"Please, you shall bear witness to\\n\"",
+  ".string \"our artistry.\\p\"",
+  ".string \"A grand illusion of water sculpted\\n\"",
+  ".string \"by POK\u00e9MON and myself!$\""
+ ],
+ "SootopolisCity_Gym_1F_Text_JuanDefeat": [
+  ".string \"Ahahaha, excellent!\\n\"",
+  ".string \"Very well, you are the winner.\\p\"",
+  ".string \"From you, I sense the brilliant shine\\n\"",
+  ".string \"of skill that will overcome all.\\p\"",
+  ".string \"Go on. WALLACE awaits you.$\""
+ ],
+ "SootopolisCity_Gym_1F_Text_JuanPostBattle": [
+  ".string \"WALLACE has surpassed his teacher.\\p\"",
+  ".string \"Go on to him, and show him an\\n\"",
+  ".string \"elegant battle.$\""
+ ],
+ "SootopolisCity_Gym_1F_Text_WallaceIntro": [
+  ".string \"Allow me to formally introduce\\n\"",
+  ".string \"myself.\\p\"",
+  ".string \"I am WALLACE.\\n\"",
+  ".string \"The GYM LEADER of SOOTOPOLIS.\\p\"",
+  ".string \"There's something about you...\\n\"",
+  ".string \"A difference in your demeanor.\\p\"",
+  ".string \"Now, show me. Show me the power you\\n\"",
+  ".string \"wield with your POK\u00e9MON.\\p\"",
+  ".string \"And I, in turn, shall present you with\\n\"",
+  ".string \"a performance of illusions in water\\l\"",
+  ".string \"by me and my POK\u00e9MON!$\""
  ]
 }
