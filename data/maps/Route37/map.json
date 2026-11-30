@@ -69,8 +69,8 @@
   "bg_events": [
     {
       "type": "hidden_item",
-      "x": 16,
-      "y": 0,
+      "x": 17,
+      "y": 11,
       "elevation": 3,
       "item": "ITEM_ETHER",
       "flag": "FLAG_JHID_ROUTE37_01",
@@ -93,14 +93,14 @@
       "y": 10,
       "elevation": 0,
       "dest_map": "MAP_ECRUTEAK_CITY",
-      "dest_warp_id": "7"
+      "dest_warp_id": "5"
     },
     {
       "x": 18,
       "y": 10,
       "elevation": 0,
       "dest_map": "MAP_ECRUTEAK_CITY",
-      "dest_warp_id": "8"
+      "dest_warp_id": "6"
     }
   ]
 }
