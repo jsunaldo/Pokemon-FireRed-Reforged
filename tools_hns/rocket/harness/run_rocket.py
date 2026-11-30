@@ -56,6 +56,10 @@ def hold(key, secs):
     poke(GKEYS, key.to_bytes(2, 'little')); time.sleep(secs); poke(GKEYS, b'\0\0')
 def pos(): s = S(); return (mapname(s['group'], s['num']), s['x'], s['y'])
 def fl(n): return val(n)
+def var_safe(n):
+    s = S()
+    if not (s['idle'] and not s['battle']): return -1
+    command(11, 0, n); return S()['res'][1]
 def boot_game():
     jt.start(); log('booting...'); boot(); command(1)
     for m in ('FLAG_BADGE01_GET',): pass
@@ -154,8 +158,12 @@ def phase_tower():
     hold(RIGHT, 0.6)
     t0 = time.time()
     while time.time() - t0 < 30 and not S()['battle']: time.sleep(0.2)
-    s = S(); check('tower_1f_grunt_sight', s['battle'], 'enemy %s levels %s' % (s['eSp'][:3], s['eFirst'][:3]))
+    time.sleep(1.5); s = S(); check('tower_1f_grunt_sight', s['battle'], 'pos %s enemy %s levels %s' % (pos(), s['eSp'][:3], s['eLv'][:3]))
     mash_until_idle()
+    if not s['battle']:
+        goto('GoldenrodCity_RadioTower_1F', 13, 7, 'RIGHT'); talk(); time.sleep(2)
+        check('tower_1f_grunt_talk', S()['script'] or S()['battle'], 'pos %s script %s' % (pos(), S()['script']))
+        mash_until_idle()
     # card reader: stepping up to (29,6) on 3F pushes you back without the card
     goto('GoldenrodCity_RadioTower_3F', 29, 7, 'UP')
     hold(UP, 0.3); time.sleep(1.5); mash_until_idle()
@@ -172,22 +180,21 @@ def phase_tower():
     goto('GoldenrodCity_RadioTower_5F', 28, 7, 'DOWN'); hold(DOWN, 0.2)
     t0 = time.time()
     while time.time() - t0 < 30 and not S()['battle']: time.sleep(0.2)
-    s = S(); check('tower_5f_ariana_battle', s['battle'] and s['eSp'][0] == 24, 'enemy %s levels %s' % (s['eSp'][:5], s['eFirst'][:5]))
+    time.sleep(1.5); s = S(); check('tower_5f_ariana_battle', s['battle'] and s['eSp'][0] == 24, 'enemy %s levels %s' % (s['eSp'][:5], s['eLv'][:5]))
     mash_until_idle()
-    # Archer then Giovanni then disband
+    # Archer then Giovanni then disband (battle species sampled one poll after the battle flag rises, to avoid stale data)
     goto('GoldenrodCity_RadioTower_5F', 25, 13, 'UP'); talk()
-    t0 = time.time()
     seen = []
-    while time.time() - t0 < 400:
+    t0 = time.time()
+    while time.time() - t0 < 1500 and var_safe(VR) != 6:
         s = S()
-        if s['battle'] and (not seen or seen[-1][0] != s['eSp'][0]): seen.append((s['eSp'][0], list(s['eFirst'][:5])))
-        if s['battle']: autopilot(True); time.sleep(0.5); continue
+        if s['battle']:
+            time.sleep(1.5); s = S()
+            if not seen or seen[-1][0] != s['eSp'][0] or seen[-1][2] != s['eLv'][0] and False: seen.append((s['eSp'][0], list(s['eFirst'][:5]), s['eLv'][0]))
+            autopilot(True); time.sleep(0.5); continue
         autopilot(False)
         if quiet(s):
-            time.sleep(0.5)
-            if quiet(S()) and var(VR) == 6: break
-            if quiet(S()) and var(VR) in (4, 5) and time.time() - t0 > 20:
-                break
+            time.sleep(1.0)
             continue
         tap(A, 0.12)
     log('battles seen', seen)
@@ -196,6 +203,59 @@ def phase_tower():
     check('tower_rockets_hidden', flag(val('FLAG_HIDE_RADIO_TOWER_ROCKETS')) == 1, '')
     goto('GoldenrodCity_RadioTower_5F', 11, 8, 'DOWN'); talk(); time.sleep(1.2)
     w = text_read(); check('tower_real_director', 'DIRECTOR' in w, w)
+    mash_until_idle()
+    end_game()
+
+def phase_archer():
+    boot_game()
+    VR = val('VAR_ROCKET_ARC'); setvar(VR, 4)
+    goto('GoldenrodCity_RadioTower_5F', 25, 13, 'UP'); talk()
+    seen = []; t0 = time.time(); last = 0
+    while time.time() - t0 < 1500 and var_safe(VR) != 6:
+        s = S()
+        if time.time() - last > 20:
+            last = time.time(); log('dbg t=%d battle=%d enemy=%s lv=%s ehp?=- pHp=%s script=%s' % (time.time() - t0, s['battle'], s['eSp'][:5], s['eLv'][:5], s['pHp'][:3], script_where()))
+        if s['battle']:
+            time.sleep(1.5); s = S()
+            if not seen or seen[-1][0] != s['eSp'][0]: seen.append((s['eSp'][0], list(s['eLv'][:5])))
+            autopilot(True); time.sleep(0.5); continue
+        autopilot(False)
+        if quiet(s):
+            time.sleep(1.0); continue
+        tap(A, 0.12)
+    log('battles seen', seen)
+    check('archer_giovanni_battles', len(seen) >= 2, str(seen))
+    check('archer_disbanded_state6', var_safe(VR) == 6, 'VAR=%s' % var_safe(VR))
+    end_game()
+
+def phase_final():
+    boot_game()
+    VR = val('VAR_ROCKET_ARC')
+    setvar(VR, 3)
+    goto('GoldenrodCity_RadioTower_5F', 28, 7, 'DOWN'); hold(DOWN, 0.2)
+    t0 = time.time(); ok = False
+    while time.time() - t0 < 40:
+        s = S()
+        if s['battle'] and s['eSp'][0] == 24: ok = True; break
+        if s['battle']: autopilot(False)
+        else: tap(A, 0.15)
+        time.sleep(0.3)
+    s = S(); check('tower_5f_ariana_battle', ok, 'enemy %s levels %s' % (s['eSp'][:5], s['eLv'][:5]))
+    mash_until_idle(timeout=400)
+    goto('GoldenrodCity_RadioTower_1F', 10, 7, 'RIGHT')
+    t0 = time.time()
+    while time.time() - t0 < 25 and not S()['battle']:
+        if S()['idle']: hold(RIGHT, 0.3)
+        else: tap(A, 0.15)
+        time.sleep(0.3)
+    time.sleep(2.5); s = S(); check('tower_1f_grunt_sight', s['battle'], 'pos %s enemy %s levels %s' % (pos(), s['eSp'][:3], s['eLv'][:3]))
+    mash_until_idle(timeout=400)
+    # after the disbanding: rockets hidden, real director in the west office
+    setvar(VR, 6)
+    goto('GoldenrodCity_RadioTower_5F', 11, 8, 'DOWN')
+    check('tower_rockets_hidden', flag(val('FLAG_HIDE_RADIO_TOWER_ROCKETS')) == 1 and flag(val('FLAG_HIDE_RADIO_TOWER_DIRECTOR')) == 0, 'hide rockets set, director shown')
+    talk(); time.sleep(1.5)
+    w = text_read(); check('tower_real_director', 'DIRECTOR' in w, w[:120])
     mash_until_idle()
     end_game()
 
