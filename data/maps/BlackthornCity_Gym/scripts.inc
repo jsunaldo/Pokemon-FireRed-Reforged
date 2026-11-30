@@ -13,8 +13,8 @@ BlackthornCity_Gym_OnLoad::
 	end
 
 BlackthornCity_Gym_EventScript_TriggerBridge1::
-	goto_if_set FLAG_BLACKTHORN_BRIDGE_1, BlackthornCity_Gym_EventScript_BridgeDone
 	lockall
+	goto_if_set FLAG_BLACKTHORN_BRIDGE_1, BlackthornCity_Gym_EventScript_BridgeDone
 	call BlackthornCity_Gym_BuildBridge1
 	playse SE_BANG
 	special DrawWholeMapView
@@ -50,8 +50,8 @@ BlackthornCity_Gym_BuildBridge1::
 	return
 
 BlackthornCity_Gym_EventScript_TriggerBridge2::
-	goto_if_set FLAG_BLACKTHORN_BRIDGE_2, BlackthornCity_Gym_EventScript_BridgeDone
 	lockall
+	goto_if_set FLAG_BLACKTHORN_BRIDGE_2, BlackthornCity_Gym_EventScript_BridgeDone
 	call BlackthornCity_Gym_BuildBridge2
 	playse SE_BANG
 	special DrawWholeMapView
@@ -93,8 +93,8 @@ BlackthornCity_Gym_BuildBridge2::
 	return
 
 BlackthornCity_Gym_EventScript_TriggerBridge3::
-	goto_if_set FLAG_BLACKTHORN_BRIDGE_3, BlackthornCity_Gym_EventScript_BridgeDone
 	lockall
+	goto_if_set FLAG_BLACKTHORN_BRIDGE_3, BlackthornCity_Gym_EventScript_BridgeDone
 	call BlackthornCity_Gym_BuildBridge3
 	playse SE_BANG
 	special DrawWholeMapView
@@ -134,8 +134,8 @@ BlackthornCity_Gym_BuildBridge3::
 	return
 
 BlackthornCity_Gym_EventScript_TriggerBridge4::
-	goto_if_set FLAG_BLACKTHORN_BRIDGE_4, BlackthornCity_Gym_EventScript_BridgeDone
 	lockall
+	goto_if_set FLAG_BLACKTHORN_BRIDGE_4, BlackthornCity_Gym_EventScript_BridgeDone
 	call BlackthornCity_Gym_BuildBridge4
 	playse SE_BANG
 	special DrawWholeMapView
@@ -162,6 +162,7 @@ BlackthornCity_Gym_BuildBridge4::
 	return
 
 BlackthornCity_Gym_EventScript_BridgeDone::
+	releaseall
 	end
 
 BlackthornCity_Gym_EventScript_Clair::
