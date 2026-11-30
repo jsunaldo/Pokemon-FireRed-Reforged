@@ -289,3 +289,16 @@ EventScript_FailSweetScent::
 
 Text_LooksLikeNothingHere::
 	.string "Looks like there's nothing here…$"
+
+@ The KEY ITEMS pocket was full when an HM replacement tool was handed over (VAR_0x8000 = item).
+@ The tool is not lost: every Continue hands over the tool for each HM already received.
+EventScript_FieldToolNoRoom::
+	bufferitemname STR_VAR_1, VAR_0x8000
+	msgbox Text_FieldToolNoRoom
+	return
+
+Text_FieldToolNoRoom::
+	.string "Your KEY ITEMS pocket is full, so\n"
+	.string "the {STR_VAR_1} could not be given.\p"
+	.string "It is handed over the next time you\n"
+	.string "load your save, once there is room.$"

@@ -4,6 +4,7 @@
 #include "cable_club.h"
 #include "credits.h"
 #include "event_data.h"
+#include "field_tools.h"
 #include "event_object_movement.h"
 #include "event_scripts.h"
 #include "field_camera.h"
@@ -1695,6 +1696,8 @@ void CB2_ContinueSavedGame(void)
     StopMapMusic();
     ResetSafariZoneFlag_();
     LoadSaveblockMapHeader();
+    // Saves from before the HM replacement tools existed: hand over the tool for every HM already received.
+    FieldTool_GrantMissing();
     // EWRAM is volatile: rebuild the randomizer permutation from the saved seed
     // on every continue (also covers soft reset and quest-log reload paths).
     Randomizer_BuildTables();
