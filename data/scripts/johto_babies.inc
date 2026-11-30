@@ -230,7 +230,7 @@ GoldenrodCity_FlowerShop_Text_NoBadge:
 GoldenrodCity_FlowerShop_Text_GiveCan:
 	.string "You beat WHITNEY? Then it should\n"
 	.string "be fine.\p"
-	.string "Take this WAILMER PAIL, our best\n"
+	.string "Take this SQUIRTBOTTLE, our best\n"
 	.string "watering can.\p"
 	.string "Use it on the odd tree on\n"
 	.string "ROUTE 36. Be careful!$"
@@ -298,10 +298,10 @@ Route36_Text_OddTree:
 	.string "A weird tree is blocking the way.$"
 
 Route36_Text_UseCan:
-	.string "Use the WAILMER PAIL?$"
+	.string "Use the SQUIRTBOTTLE?$"
 
 Route36_Text_UsedCan:
-	.string "{PLAYER} used the WAILMER PAIL.$"
+	.string "{PLAYER} used the SQUIRTBOTTLE.$"
 
 Route36_Text_TreeAttacked:
 	.string "The weird tree doesn't like the\n"
