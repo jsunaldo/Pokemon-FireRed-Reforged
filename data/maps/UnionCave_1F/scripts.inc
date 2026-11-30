@@ -60,7 +60,7 @@ UnionCave_1F_Text_FirebreatherBillBeaten:
 	.string "I flamed out!$"
 
 UnionCave_1F_Text_FirebreatherBillAfter:
-	.string "On weekends, you can hear strange\n"
+	.string "Now and then you can hear strange\n"
 	.string "roars from deep in the cave.$"
 
 UnionCave_1F_Text_PokemaniacLarrySeen:
@@ -73,8 +73,9 @@ UnionCave_1F_Text_PokemaniacLarryBeaten:
 	.string "Ugh. My poor POKéMON...$"
 
 UnionCave_1F_Text_PokemaniacLarryAfter:
-	.string "Every Friday, you can hear POKéMON\n"
-	.string "roars from deep inside the cave.$"
+	.string "Once in a while you can hear\n"
+	.string "POKéMON roars from deep inside\l"
+	.string "the cave.$"
 
 UnionCave_1F_Text_FirebreatherRaySeen:
 	.string "If it's light, a cave isn't scary.\p"

@@ -90,8 +90,8 @@ Route39_Text_PokefanFJaimeBeaten:
 	.string "Oh, how disappointing...$"
 
 Route39_Text_PokefanFJaimeAfter:
-	.string "I met UMBREON at night right\n"
-	.string "here on ROUTE 39.\p"
+	.string "I met an UMBREON right here\n"
+	.string "on ROUTE 39.\p"
 	.string "I'm not sure why, but it\n"
 	.string "seems to like it when I\l"
 	.string "train here.\p"

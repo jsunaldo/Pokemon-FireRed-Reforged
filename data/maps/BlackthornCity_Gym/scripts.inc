@@ -85,12 +85,12 @@ DragonsDen_Cavern_Text_ClairDescribeDragonclaw:
 
 BlackthornGym_Text_ClairText_League:
 	.string "What's the matter?\p"
-	.string "Aren't you headed to the POKéMON\n"
-	.string "LEAGUE?\p"
-	.string "Don't you know where it is?\p"
-	.string "From here, go to NEW BARK TOWN.\p"
-	.string "Then SURF east. The route there is\n"
-	.string "very tough.\p"
+	.string "Aren't you headed back to the\n"
+	.string "POKéMON LEAGUE?\p"
+	.string "I know you've been before. You're\n"
+	.string "KANTO's CHAMPION, after all.\p"
+	.string "That's exactly why I wanted to\n"
+	.string "face you.\p"
 	.string "Don't you dare lose at the POKéMON\n"
 	.string "LEAGUE!\p"
 	.string "If you do, I'll feel even worse\n"
