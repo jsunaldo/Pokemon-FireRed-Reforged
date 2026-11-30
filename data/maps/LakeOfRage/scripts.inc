@@ -114,59 +114,46 @@ LakeOfRage_Text_LanceCallsOut:
 	.string "LANCE: {PLAYER}! Over here!$"
 
 LakeOfRage_Text_LanceForcedToEvolve:
-	.string "LANCE: {PLAYER}, I thought it might
-"
+	.string "LANCE: {PLAYER}, I thought it might\n"
 	.string "be you. I saw how you handled that\l"
 	.string "red GYARADOS.\p"
-	.string "This lake is full of GYARADOS and
-"
+	.string "This lake is full of GYARADOS and\n"
 	.string "nothing else...\p"
-	.string "So the MAGIKARP here are being
-"
+	.string "So the MAGIKARP here are being\n"
 	.string "forced to evolve.$"
 
 LakeOfRage_Text_LanceIntro:
-	.string "LANCE: This man tipped me off to
-"
+	.string "LANCE: This man tipped me off to\n"
 	.string "the rumors. He is a local, and he\l"
 	.string "insisted on coming along.\p"
-	.string "He has barely said a word, but he
-"
+	.string "He has barely said a word, but he\n"
 	.string "knows these waters well.\p"
-	.string "...Something about the old man's
-"
+	.string "...Something about the old man's\n"
 	.string "stance seems oddly familiar.$"
 
 LakeOfRage_Text_LanceAsk:
-	.string "LANCE: You are the strongest trainer
-"
+	.string "LANCE: You are the strongest trainer\n"
 	.string "I know. I would not ask lightly.\p"
-	.string "TEAM ROCKET broke up only recently.
-"
+	.string "TEAM ROCKET broke up only recently.\n"
 	.string "If a few of them are still at it,\l"
 	.string "this is exactly their kind of work.\p"
 	.string "Will you help us investigate?$"
 
 LakeOfRage_Text_LanceRadioSignal:
-	.string "LANCE: Good. It seems the MAGIKARP
-"
+	.string "LANCE: Good. It seems the MAGIKARP\n"
 	.string "are being forced to evolve by a\l"
 	.string "strange radio signal.\p"
-	.string "The signal is coming from MAHOGANY
-"
+	.string "The signal is coming from MAHOGANY\n"
 	.string "TOWN, close by.\p"
-	.string "We will be waiting for you there,
-"
+	.string "We will be waiting for you there,\n"
 	.string "{PLAYER}.$"
 
 LakeOfRage_Text_LanceRefused:
-	.string "LANCE: I see. If you change your
-"
+	.string "LANCE: I see. If you change your\n"
 	.string "mind, please come back and help us.$"
 
 LakeOfRage_Text_LanceAskAgain:
-	.string "LANCE: Hm? Have you decided to help
-"
+	.string "LANCE: Hm? Have you decided to help\n"
 	.string "us after all?$"
 
 LakeOfRage_Text_GioBefore:

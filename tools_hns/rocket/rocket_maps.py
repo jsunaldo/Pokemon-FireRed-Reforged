@@ -52,7 +52,7 @@ apply('GoldenrodCity_RadioTower_4F', [gr('RT4_GRUNT_M', G + 'ROCKET_M', 11, 11, 
 apply('GoldenrodCity_RadioTower_5F', [
     obj('RT5_FAKE_DIRECTOR', G + 'GENTLEMAN', 11, 9, 'GoldenrodCity_RadioTower_5F_EventScript_FakeDirector', F('DOWN'), 'FLAG_HIDE_RADIO_TOWER_ROCKETS'),
     obj('RT5_DIRECTOR', G + 'GENTLEMAN', 11, 9, 'GoldenrodCity_RadioTower_5F_EventScript_Director', F('DOWN'), 'FLAG_HIDE_RADIO_TOWER_DIRECTOR'),
-    obj('RT5_ARIANA', G + 'ROCKET_F', 28, 10, 'GoldenrodCity_RadioTower_5F_EventScript_Ariana', F('LEFT'), 'FLAG_HIDE_RADIO_TOWER_ROCKETS', True, 3),
+    obj('RT5_ARIANA', G + 'ROCKET_F', 28, 10, 'GoldenrodCity_RadioTower_5F_EventScript_Ariana', F('UP'), 'FLAG_HIDE_RADIO_TOWER_ROCKETS', True, 4),
     obj('RT5_ARCHER', G + 'ROCKET_M', 25, 12, 'GoldenrodCity_RadioTower_5F_EventScript_Archer', F('UP'), 'FLAG_HIDE_RADIO_TOWER_ROCKETS'),
     obj('RT5_GIOVANNI', G + 'GIOVANNI', 28, 12, 'GoldenrodCity_RadioTower_5F_EventScript_GiovanniIdle', F('LEFT'), 'FLAG_HIDE_RADIO_TOWER_GIOVANNI'),
 ])
@@ -66,12 +66,12 @@ apply('AzaleaTown', [
     obj('AZ_LASS', G + 'LASS', 27, 18, 'AzaleaTown_EventScript_Lass', F('DOWN')),
 ])
 # Whirlpools: one 64x64 whirlpool + three invisible blockers fill each 2x2 patch of water (HnS placement).
-def whirl(m, spots):
+def whirl(m, spots, pre):
     objs = []
     for i, (x, y) in enumerate(spots):
-        objs.append(obj('WP%d' % i, G + 'WHIRLPOOL', x, y, 'EventScript_Whirlpool', F('DOWN')))
+        objs.append(obj(pre + 'WP%d' % i, G + 'WHIRLPOOL', x, y, 'EventScript_Whirlpool', F('DOWN')))
         for k, (dx, dy) in enumerate([(0, -1), (1, -1), (1, 0)]):
-            objs.append(obj('WP%d_%d' % (i, k), G + 'INVISIBLE', x + dx, y + dy, 'EventScript_Whirlpool', F('DOWN')))
+            objs.append(obj(pre + 'WP%d_%d' % (i, k), G + 'INVISIBLE', x + dx, y + dy, 'EventScript_Whirlpool', F('DOWN')))
     return objs
-apply('Route41', whirl('Route41', [(27, 66), (17, 42), (42, 46), (52, 53), (58, 76), (7, 41)]))
-apply('DragonsDen_Cavern', whirl('DragonsDen_Cavern', [(24, 22), (15, 39)]))
+apply('Route41', whirl('Route41', [(27, 66), (17, 42), (42, 46), (52, 53), (58, 76), (7, 41)], 'R41_'))
+apply('DragonsDen_Cavern', whirl('DragonsDen_Cavern', [(24, 22), (15, 39)], 'DD_'))

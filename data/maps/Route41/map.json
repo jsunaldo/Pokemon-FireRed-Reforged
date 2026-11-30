@@ -157,7 +157,7 @@
       "flag": "0"
     },
     {
-      "local_id": "LOCALID_RA_WP0",
+      "local_id": "LOCALID_RA_R41_WP0",
       "graphics_id": "OBJ_EVENT_GFX_WHIRLPOOL",
       "x": 27,
       "y": 66,
@@ -171,7 +171,7 @@
       "flag": "0"
     },
     {
-      "local_id": "LOCALID_RA_WP0_0",
+      "local_id": "LOCALID_RA_R41_WP0_0",
       "graphics_id": "OBJ_EVENT_GFX_INVISIBLE",
       "x": 27,
       "y": 65,
@@ -185,7 +185,7 @@
       "flag": "0"
     },
     {
-      "local_id": "LOCALID_RA_WP0_1",
+      "local_id": "LOCALID_RA_R41_WP0_1",
       "graphics_id": "OBJ_EVENT_GFX_INVISIBLE",
       "x": 28,
       "y": 65,
@@ -199,7 +199,7 @@
       "flag": "0"
     },
     {
-      "local_id": "LOCALID_RA_WP0_2",
+      "local_id": "LOCALID_RA_R41_WP0_2",
       "graphics_id": "OBJ_EVENT_GFX_INVISIBLE",
       "x": 28,
       "y": 66,
@@ -213,7 +213,7 @@
       "flag": "0"
     },
     {
-      "local_id": "LOCALID_RA_WP1",
+      "local_id": "LOCALID_RA_R41_WP1",
       "graphics_id": "OBJ_EVENT_GFX_WHIRLPOOL",
       "x": 17,
       "y": 42,
@@ -227,7 +227,7 @@
       "flag": "0"
     },
     {
-      "local_id": "LOCALID_RA_WP1_0",
+      "local_id": "LOCALID_RA_R41_WP1_0",
       "graphics_id": "OBJ_EVENT_GFX_INVISIBLE",
       "x": 17,
       "y": 41,
@@ -241,7 +241,7 @@
       "flag": "0"
     },
     {
-      "local_id": "LOCALID_RA_WP1_1",
+      "local_id": "LOCALID_RA_R41_WP1_1",
       "graphics_id": "OBJ_EVENT_GFX_INVISIBLE",
       "x": 18,
       "y": 41,
@@ -255,7 +255,7 @@
       "flag": "0"
     },
     {
-      "local_id": "LOCALID_RA_WP1_2",
+      "local_id": "LOCALID_RA_R41_WP1_2",
       "graphics_id": "OBJ_EVENT_GFX_INVISIBLE",
       "x": 18,
       "y": 42,
@@ -269,7 +269,7 @@
       "flag": "0"
     },
     {
-      "local_id": "LOCALID_RA_WP2",
+      "local_id": "LOCALID_RA_R41_WP2",
       "graphics_id": "OBJ_EVENT_GFX_WHIRLPOOL",
       "x": 42,
       "y": 46,
@@ -283,7 +283,7 @@
       "flag": "0"
     },
     {
-      "local_id": "LOCALID_RA_WP2_0",
+      "local_id": "LOCALID_RA_R41_WP2_0",
       "graphics_id": "OBJ_EVENT_GFX_INVISIBLE",
       "x": 42,
       "y": 45,
@@ -297,7 +297,7 @@
       "flag": "0"
     },
     {
-      "local_id": "LOCALID_RA_WP2_1",
+      "local_id": "LOCALID_RA_R41_WP2_1",
       "graphics_id": "OBJ_EVENT_GFX_INVISIBLE",
       "x": 43,
       "y": 45,
@@ -311,7 +311,7 @@
       "flag": "0"
     },
     {
-      "local_id": "LOCALID_RA_WP2_2",
+      "local_id": "LOCALID_RA_R41_WP2_2",
       "graphics_id": "OBJ_EVENT_GFX_INVISIBLE",
       "x": 43,
       "y": 46,
@@ -325,7 +325,7 @@
       "flag": "0"
     },
     {
-      "local_id": "LOCALID_RA_WP3",
+      "local_id": "LOCALID_RA_R41_WP3",
       "graphics_id": "OBJ_EVENT_GFX_WHIRLPOOL",
       "x": 52,
       "y": 53,
@@ -339,7 +339,7 @@
       "flag": "0"
     },
     {
-      "local_id": "LOCALID_RA_WP3_0",
+      "local_id": "LOCALID_RA_R41_WP3_0",
       "graphics_id": "OBJ_EVENT_GFX_INVISIBLE",
       "x": 52,
       "y": 52,
@@ -353,7 +353,7 @@
       "flag": "0"
     },
     {
-      "local_id": "LOCALID_RA_WP3_1",
+      "local_id": "LOCALID_RA_R41_WP3_1",
       "graphics_id": "OBJ_EVENT_GFX_INVISIBLE",
       "x": 53,
       "y": 52,
@@ -367,7 +367,7 @@
       "flag": "0"
     },
     {
-      "local_id": "LOCALID_RA_WP3_2",
+      "local_id": "LOCALID_RA_R41_WP3_2",
       "graphics_id": "OBJ_EVENT_GFX_INVISIBLE",
       "x": 53,
       "y": 53,
@@ -381,7 +381,7 @@
       "flag": "0"
     },
     {
-      "local_id": "LOCALID_RA_WP4",
+      "local_id": "LOCALID_RA_R41_WP4",
       "graphics_id": "OBJ_EVENT_GFX_WHIRLPOOL",
       "x": 58,
       "y": 76,
@@ -395,7 +395,7 @@
       "flag": "0"
     },
     {
-      "local_id": "LOCALID_RA_WP4_0",
+      "local_id": "LOCALID_RA_R41_WP4_0",
       "graphics_id": "OBJ_EVENT_GFX_INVISIBLE",
       "x": 58,
       "y": 75,
@@ -409,7 +409,7 @@
       "flag": "0"
     },
     {
-      "local_id": "LOCALID_RA_WP4_1",
+      "local_id": "LOCALID_RA_R41_WP4_1",
       "graphics_id": "OBJ_EVENT_GFX_INVISIBLE",
       "x": 59,
       "y": 75,
@@ -423,7 +423,7 @@
       "flag": "0"
     },
     {
-      "local_id": "LOCALID_RA_WP4_2",
+      "local_id": "LOCALID_RA_R41_WP4_2",
       "graphics_id": "OBJ_EVENT_GFX_INVISIBLE",
       "x": 59,
       "y": 76,
@@ -437,7 +437,7 @@
       "flag": "0"
     },
     {
-      "local_id": "LOCALID_RA_WP5",
+      "local_id": "LOCALID_RA_R41_WP5",
       "graphics_id": "OBJ_EVENT_GFX_WHIRLPOOL",
       "x": 7,
       "y": 41,
@@ -451,7 +451,7 @@
       "flag": "0"
     },
     {
-      "local_id": "LOCALID_RA_WP5_0",
+      "local_id": "LOCALID_RA_R41_WP5_0",
       "graphics_id": "OBJ_EVENT_GFX_INVISIBLE",
       "x": 7,
       "y": 40,
@@ -465,7 +465,7 @@
       "flag": "0"
     },
     {
-      "local_id": "LOCALID_RA_WP5_1",
+      "local_id": "LOCALID_RA_R41_WP5_1",
       "graphics_id": "OBJ_EVENT_GFX_INVISIBLE",
       "x": 8,
       "y": 40,
@@ -479,7 +479,7 @@
       "flag": "0"
     },
     {
-      "local_id": "LOCALID_RA_WP5_2",
+      "local_id": "LOCALID_RA_R41_WP5_2",
       "graphics_id": "OBJ_EVENT_GFX_INVISIBLE",
       "x": 8,
       "y": 41,

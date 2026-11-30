@@ -67,7 +67,7 @@
       "flag": "0"
     },
     {
-      "local_id": "LOCALID_RA_WP0",
+      "local_id": "LOCALID_RA_DD_WP0",
       "graphics_id": "OBJ_EVENT_GFX_WHIRLPOOL",
       "x": 24,
       "y": 22,
@@ -81,7 +81,7 @@
       "flag": "0"
     },
     {
-      "local_id": "LOCALID_RA_WP0_0",
+      "local_id": "LOCALID_RA_DD_WP0_0",
       "graphics_id": "OBJ_EVENT_GFX_INVISIBLE",
       "x": 24,
       "y": 21,
@@ -95,7 +95,7 @@
       "flag": "0"
     },
     {
-      "local_id": "LOCALID_RA_WP0_1",
+      "local_id": "LOCALID_RA_DD_WP0_1",
       "graphics_id": "OBJ_EVENT_GFX_INVISIBLE",
       "x": 25,
       "y": 21,
@@ -109,7 +109,7 @@
       "flag": "0"
     },
     {
-      "local_id": "LOCALID_RA_WP0_2",
+      "local_id": "LOCALID_RA_DD_WP0_2",
       "graphics_id": "OBJ_EVENT_GFX_INVISIBLE",
       "x": 25,
       "y": 22,
@@ -123,7 +123,7 @@
       "flag": "0"
     },
     {
-      "local_id": "LOCALID_RA_WP1",
+      "local_id": "LOCALID_RA_DD_WP1",
       "graphics_id": "OBJ_EVENT_GFX_WHIRLPOOL",
       "x": 15,
       "y": 39,
@@ -137,7 +137,7 @@
       "flag": "0"
     },
     {
-      "local_id": "LOCALID_RA_WP1_0",
+      "local_id": "LOCALID_RA_DD_WP1_0",
       "graphics_id": "OBJ_EVENT_GFX_INVISIBLE",
       "x": 15,
       "y": 38,
@@ -151,7 +151,7 @@
       "flag": "0"
     },
     {
-      "local_id": "LOCALID_RA_WP1_1",
+      "local_id": "LOCALID_RA_DD_WP1_1",
       "graphics_id": "OBJ_EVENT_GFX_INVISIBLE",
       "x": 16,
       "y": 38,
@@ -165,7 +165,7 @@
       "flag": "0"
     },
     {
-      "local_id": "LOCALID_RA_WP1_2",
+      "local_id": "LOCALID_RA_DD_WP1_2",
       "graphics_id": "OBJ_EVENT_GFX_INVISIBLE",
       "x": 16,
       "y": 39,
