@@ -1,0 +1,2316 @@
+{
+ "MB_SECRET_BASE_WALL": {
+  "fr_behavior": "MB_NORMAL",
+  "status": "NONE",
+  "note": "secret base wall (secret bases cut)",
+  "total_blocks": 23,
+  "maps": {
+   "PetalburgCity": {
+    "blocks": 4,
+    "first_xy": [
+     [
+      6,
+      5
+     ],
+     [
+      8,
+      5
+     ],
+     [
+      11,
+      19
+     ],
+     [
+      21,
+      24
+     ]
+    ]
+   },
+   "SlateportCity": {
+    "blocks": 6,
+    "first_xy": [
+     [
+      6,
+      19
+     ],
+     [
+      22,
+      44
+     ],
+     [
+      25,
+      44
+     ],
+     [
+      26,
+      44
+     ],
+     [
+      27,
+      44
+     ],
+     [
+      28,
+      44
+     ]
+    ]
+   },
+   "LavaridgeTown": {
+    "blocks": 2,
+    "first_xy": [
+     [
+      13,
+      15
+     ],
+     [
+      17,
+      15
+     ]
+    ]
+   },
+   "Route109": {
+    "blocks": 2,
+    "first_xy": [
+     [
+      11,
+      5
+     ],
+     [
+      13,
+      5
+     ]
+    ]
+   },
+   "Route111": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      27,
+      18
+     ]
+    ]
+   },
+   "Route114": {
+    "blocks": 2,
+    "first_xy": [
+     [
+      26,
+      36
+     ],
+     [
+      28,
+      36
+     ]
+    ]
+   },
+   "Route116": {
+    "blocks": 2,
+    "first_xy": [
+     [
+      37,
+      8
+     ],
+     [
+      39,
+      8
+     ]
+    ]
+   },
+   "Route117": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      52,
+      5
+     ]
+    ]
+   },
+   "Route119": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      34,
+      109
+     ]
+    ]
+   },
+   "Route123": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      23,
+      6
+     ]
+    ]
+   },
+   "Route124": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      71,
+      48
+     ]
+    ]
+   }
+  }
+ },
+ "MB_LONG_GRASS": {
+  "fr_behavior": "MB_TALL_GRASS",
+  "status": "REMAP",
+  "note": "long grass (Emerald field effect: tall-grass mask for bikes/sprites) -> plain tall grass",
+  "total_blocks": 1201,
+  "maps": {
+   "Route119": {
+    "blocks": 765,
+    "first_xy": [
+     [
+      34,
+      10
+     ],
+     [
+      34,
+      11
+     ],
+     [
+      34,
+      12
+     ],
+     [
+      34,
+      13
+     ],
+     [
+      34,
+      14
+     ],
+     [
+      34,
+      15
+     ]
+    ]
+   },
+   "Route120": {
+    "blocks": 436,
+    "first_xy": [
+     [
+      22,
+      6
+     ],
+     [
+      23,
+      6
+     ],
+     [
+      24,
+      6
+     ],
+     [
+      25,
+      6
+     ],
+     [
+      26,
+      6
+     ],
+     [
+      27,
+      6
+     ]
+    ]
+   }
+  }
+ },
+ "MB_DEEP_SAND": {
+  "fr_behavior": "MB_SAND",
+  "status": "REMAP",
+  "note": "deep sand (slow walking + footprints) -> sand",
+  "total_blocks": 690,
+  "maps": {
+   "Route111": {
+    "blocks": 690,
+    "first_xy": [
+     [
+      23,
+      37
+     ],
+     [
+      24,
+      37
+     ],
+     [
+      25,
+      37
+     ],
+     [
+      32,
+      37
+     ],
+     [
+      33,
+      37
+     ],
+     [
+      19,
+      38
+     ]
+    ]
+   }
+  }
+ },
+ "MB_SHORT_GRASS": {
+  "fr_behavior": "MB_NORMAL",
+  "status": "REMAP",
+  "note": "short grass (cosmetic, no encounters) -> normal",
+  "total_blocks": 198,
+  "maps": {
+   "VerdanturfTown": {
+    "blocks": 129,
+    "first_xy": [
+     [
+      7,
+      2
+     ],
+     [
+      8,
+      2
+     ],
+     [
+      9,
+      2
+     ],
+     [
+      8,
+      3
+     ],
+     [
+      9,
+      3
+     ],
+     [
+      10,
+      3
+     ]
+    ]
+   },
+   "EverGrandeCity": {
+    "blocks": 46,
+    "first_xy": [
+     [
+      17,
+      44
+     ],
+     [
+      17,
+      45
+     ],
+     [
+      18,
+      45
+     ],
+     [
+      19,
+      45
+     ],
+     [
+      17,
+      46
+     ],
+     [
+      18,
+      46
+     ]
+    ]
+   },
+   "Route110": {
+    "blocks": 2,
+    "first_xy": [
+     [
+      33,
+      25
+     ],
+     [
+      34,
+      27
+     ]
+    ]
+   },
+   "Route117": {
+    "blocks": 21,
+    "first_xy": [
+     [
+      0,
+      6
+     ],
+     [
+      0,
+      8
+     ],
+     [
+      1,
+      8
+     ],
+     [
+      3,
+      8
+     ],
+     [
+      5,
+      8
+     ],
+     [
+      7,
+      8
+     ]
+    ]
+   }
+  }
+ },
+ "MB_LONG_GRASS_SOUTH_EDGE": {
+  "fr_behavior": "MB_NORMAL",
+  "status": "REMAP",
+  "note": "long grass edge -> normal",
+  "total_blocks": 287,
+  "maps": {
+   "Route119": {
+    "blocks": 133,
+    "first_xy": [
+     [
+      33,
+      23
+     ],
+     [
+      34,
+      23
+     ],
+     [
+      35,
+      23
+     ],
+     [
+      31,
+      25
+     ],
+     [
+      32,
+      25
+     ],
+     [
+      36,
+      25
+     ]
+    ]
+   },
+   "Route120": {
+    "blocks": 154,
+    "first_xy": [
+     [
+      29,
+      8
+     ],
+     [
+      25,
+      9
+     ],
+     [
+      26,
+      9
+     ],
+     [
+      27,
+      9
+     ],
+     [
+      35,
+      9
+     ],
+     [
+      20,
+      10
+     ]
+    ]
+   }
+  }
+ },
+ "MB_SOOTOPOLIS_DEEP_WATER": {
+  "fr_behavior": "MB_DEEP_WATER",
+  "status": "REMAP",
+  "note": "Sootopolis deep water (only passable by Dive) -> deep water (Surf only, no Dive)",
+  "total_blocks": 19,
+  "maps": {
+   "SootopolisCity": {
+    "blocks": 19,
+    "first_xy": [
+     [
+      27,
+      53
+     ],
+     [
+      28,
+      53
+     ],
+     [
+      29,
+      53
+     ],
+     [
+      25,
+      54
+     ],
+     [
+      26,
+      54
+     ],
+     [
+      27,
+      54
+     ]
+    ]
+   }
+  }
+ },
+ "MB_STAIRS_OUTSIDE_ABANDONED_SHIP": {
+  "fr_behavior": "MB_NORMAL",
+  "status": "NONE",
+  "note": "Abandoned Ship stairs",
+  "total_blocks": 1,
+  "maps": {
+   "Route108": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      29,
+      6
+     ]
+    ]
+   }
+  }
+ },
+ "MB_ASHGRASS": {
+  "fr_behavior": "MB_TALL_GRASS",
+  "status": "REMAP",
+  "note": "ash grass (collect Soot) -> tall grass; no soot, ash puff effect lost",
+  "total_blocks": 270,
+  "maps": {
+   "Route113": {
+    "blocks": 270,
+    "first_xy": [
+     [
+      43,
+      2
+     ],
+     [
+      44,
+      2
+     ],
+     [
+      45,
+      2
+     ],
+     [
+      46,
+      2
+     ],
+     [
+      47,
+      2
+     ],
+     [
+      48,
+      2
+     ]
+    ]
+   }
+  }
+ },
+ "MB_REFLECTION_UNDER_BRIDGE": {
+  "fr_behavior": "MB_NORMAL",
+  "status": "NONE",
+  "note": "water reflection under bridge -> normal (no reflection)",
+  "total_blocks": 38,
+  "maps": {
+   "Route104": {
+    "blocks": 38,
+    "first_xy": [
+     [
+      24,
+      9
+     ],
+     [
+      25,
+      9
+     ],
+     [
+      24,
+      10
+     ],
+     [
+      25,
+      10
+     ],
+     [
+      24,
+      11
+     ],
+     [
+      25,
+      11
+     ]
+    ]
+   }
+  }
+ },
+ "MB_JUMP_SOUTHEAST": {
+  "fr_behavior": "MB_JUMP_SOUTH",
+  "status": "REMAP",
+  "note": "diagonal ledge end -> south hop",
+  "total_blocks": 16,
+  "maps": {
+   "Route101": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      6,
+      7
+     ]
+    ]
+   },
+   "Route102": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      34,
+      8
+     ]
+    ]
+   },
+   "Route111": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      20,
+      13
+     ]
+    ]
+   },
+   "Route112": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      12,
+      45
+     ]
+    ]
+   },
+   "Route113": {
+    "blocks": 4,
+    "first_xy": [
+     [
+      80,
+      7
+     ],
+     [
+      55,
+      8
+     ],
+     [
+      68,
+      10
+     ],
+     [
+      59,
+      15
+     ]
+    ]
+   },
+   "Route118": {
+    "blocks": 7,
+    "first_xy": [
+     [
+      20,
+      2
+     ],
+     [
+      19,
+      4
+     ],
+     [
+      16,
+      5
+     ],
+     [
+      15,
+      6
+     ],
+     [
+      5,
+      14
+     ],
+     [
+      9,
+      14
+     ]
+    ]
+   },
+   "Route120": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      21,
+      63
+     ]
+    ]
+   }
+  }
+ },
+ "MB_JUMP_SOUTHWEST": {
+  "fr_behavior": "MB_JUMP_SOUTH",
+  "status": "REMAP",
+  "note": "diagonal ledge end -> south hop",
+  "total_blocks": 23,
+  "maps": {
+   "LilycoveCity": {
+    "blocks": 2,
+    "first_xy": [
+     [
+      49,
+      17
+     ],
+     [
+      46,
+      20
+     ]
+    ]
+   },
+   "Route103": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      13,
+      6
+     ]
+    ]
+   },
+   "Route104": {
+    "blocks": 2,
+    "first_xy": [
+     [
+      28,
+      55
+     ],
+     [
+      30,
+      57
+     ]
+    ]
+   },
+   "Route113": {
+    "blocks": 3,
+    "first_xy": [
+     [
+      26,
+      8
+     ],
+     [
+      15,
+      9
+     ],
+     [
+      29,
+      10
+     ]
+    ]
+   },
+   "Route114": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      24,
+      37
+     ]
+    ]
+   },
+   "Route115": {
+    "blocks": 3,
+    "first_xy": [
+     [
+      29,
+      67
+     ],
+     [
+      22,
+      69
+     ],
+     [
+      15,
+      71
+     ]
+    ]
+   },
+   "Route116": {
+    "blocks": 2,
+    "first_xy": [
+     [
+      16,
+      7
+     ],
+     [
+      21,
+      12
+     ]
+    ]
+   },
+   "Route118": {
+    "blocks": 8,
+    "first_xy": [
+     [
+      29,
+      2
+     ],
+     [
+      31,
+      5
+     ],
+     [
+      32,
+      7
+     ],
+     [
+      35,
+      10
+     ],
+     [
+      36,
+      11
+     ],
+     [
+      37,
+      12
+     ]
+    ]
+   },
+   "Route123": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      29,
+      11
+     ]
+    ]
+   }
+  }
+ },
+ "MB_WATER_DOOR": {
+  "fr_behavior": "MB_NORMAL",
+  "status": "NONE",
+  "note": "door entered from water -> normal tile (warp event still fires)",
+  "total_blocks": 2,
+  "maps": {
+   "LilycoveCity": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      70,
+      5
+     ]
+    ]
+   },
+   "Route120": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      19,
+      23
+     ]
+    ]
+   }
+  }
+ },
+ "MB_DEEP_SOUTH_WARP": {
+  "fr_behavior": "MB_SOUTH_ARROW_WARP",
+  "status": "REMAP",
+  "note": "south warp out of deep water -> south arrow warp",
+  "total_blocks": 2,
+  "maps": {
+   "Route104": {
+    "blocks": 2,
+    "first_xy": [
+     [
+      10,
+      30
+     ],
+     [
+      11,
+      30
+     ]
+    ]
+   }
+  }
+ },
+ "MB_BRIDGE_OVER_OCEAN": {
+  "fr_behavior": "MB_NORMAL",
+  "status": "NONE",
+  "note": "bridge over ocean (Surf under / walk over, reflections) -> normal ground; walkable, Surf-under lost",
+  "total_blocks": 608,
+  "maps": {
+   "Route110": {
+    "blocks": 592,
+    "first_xy": [
+     [
+      19,
+      6
+     ],
+     [
+      20,
+      6
+     ],
+     [
+      21,
+      6
+     ],
+     [
+      22,
+      6
+     ],
+     [
+      23,
+      6
+     ],
+     [
+      24,
+      6
+     ]
+    ]
+   },
+   "Route119": {
+    "blocks": 16,
+    "first_xy": [
+     [
+      16,
+      33
+     ],
+     [
+      17,
+      33
+     ],
+     [
+      18,
+      33
+     ],
+     [
+      19,
+      33
+     ],
+     [
+      20,
+      33
+     ],
+     [
+      16,
+      34
+     ]
+    ]
+   }
+  }
+ },
+ "MB_BRIDGE_OVER_POND_MED": {
+  "fr_behavior": "MB_NORMAL",
+  "status": "NONE",
+  "note": "bridge over pond -> normal",
+  "total_blocks": 17,
+  "maps": {
+   "Route120": {
+    "blocks": 17,
+    "first_xy": [
+     [
+      13,
+      17
+     ],
+     [
+      24,
+      67
+     ],
+     [
+      25,
+      67
+     ],
+     [
+      26,
+      67
+     ],
+     [
+      27,
+      67
+     ],
+     [
+      28,
+      67
+     ]
+    ]
+   }
+  }
+ },
+ "MB_BRIDGE_OVER_POND_HIGH": {
+  "fr_behavior": "MB_NORMAL",
+  "status": "NONE",
+  "note": "bridge over pond -> normal",
+  "total_blocks": 35,
+  "maps": {
+   "Route120": {
+    "blocks": 35,
+    "first_xy": [
+     [
+      8,
+      15
+     ],
+     [
+      10,
+      15
+     ],
+     [
+      11,
+      15
+     ],
+     [
+      12,
+      15
+     ],
+     [
+      14,
+      15
+     ],
+     [
+      15,
+      15
+     ]
+    ]
+   }
+  }
+ },
+ "MB_PACIFIDLOG_VERTICAL_LOG_TOP": {
+  "fr_behavior": "MB_NORMAL",
+  "status": "NONE",
+  "note": "Pacifidlog log bridge -> normal",
+  "total_blocks": 10,
+  "maps": {
+   "PacifidlogTown": {
+    "blocks": 10,
+    "first_xy": [
+     [
+      3,
+      16
+     ],
+     [
+      16,
+      16
+     ],
+     [
+      8,
+      19
+     ],
+     [
+      8,
+      21
+     ],
+     [
+      8,
+      23
+     ],
+     [
+      17,
+      24
+     ]
+    ]
+   }
+  }
+ },
+ "MB_PACIFIDLOG_VERTICAL_LOG_BOTTOM": {
+  "fr_behavior": "MB_NORMAL",
+  "status": "NONE",
+  "note": "Pacifidlog log bridge -> normal",
+  "total_blocks": 10,
+  "maps": {
+   "PacifidlogTown": {
+    "blocks": 10,
+    "first_xy": [
+     [
+      3,
+      17
+     ],
+     [
+      16,
+      17
+     ],
+     [
+      8,
+      20
+     ],
+     [
+      8,
+      22
+     ],
+     [
+      8,
+      24
+     ],
+     [
+      17,
+      25
+     ]
+    ]
+   }
+  }
+ },
+ "MB_PACIFIDLOG_HORIZONTAL_LOG_LEFT": {
+  "fr_behavior": "MB_NORMAL",
+  "status": "NONE",
+  "note": "Pacifidlog log bridge -> normal",
+  "total_blocks": 9,
+  "maps": {
+   "PacifidlogTown": {
+    "blocks": 9,
+    "first_xy": [
+     [
+      4,
+      17
+     ],
+     [
+      12,
+      17
+     ],
+     [
+      14,
+      17
+     ],
+     [
+      4,
+      26
+     ],
+     [
+      6,
+      26
+     ],
+     [
+      9,
+      27
+     ]
+    ]
+   }
+  }
+ },
+ "MB_PACIFIDLOG_HORIZONTAL_LOG_RIGHT": {
+  "fr_behavior": "MB_NORMAL",
+  "status": "NONE",
+  "note": "Pacifidlog log bridge -> normal",
+  "total_blocks": 9,
+  "maps": {
+   "PacifidlogTown": {
+    "blocks": 9,
+    "first_xy": [
+     [
+      5,
+      17
+     ],
+     [
+      13,
+      17
+     ],
+     [
+      15,
+      17
+     ],
+     [
+      5,
+      26
+     ],
+     [
+      7,
+      26
+     ],
+     [
+      10,
+      27
+     ]
+    ]
+   }
+  }
+ },
+ "MB_FORTREE_BRIDGE": {
+  "fr_behavior": "MB_NORMAL",
+  "status": "NONE",
+  "note": "Fortree wooden bridge -> normal",
+  "total_blocks": 27,
+  "maps": {
+   "FortreeCity": {
+    "blocks": 27,
+    "first_xy": [
+     [
+      13,
+      4
+     ],
+     [
+      14,
+      4
+     ],
+     [
+      20,
+      4
+     ],
+     [
+      21,
+      4
+     ],
+     [
+      22,
+      4
+     ],
+     [
+      28,
+      4
+     ]
+    ]
+   }
+  }
+ },
+ "MB_BRIDGE_OVER_POND_MED_EDGE_1": {
+  "fr_behavior": "MB_NORMAL",
+  "status": "NONE",
+  "note": "bridge edge -> normal",
+  "total_blocks": 2,
+  "maps": {
+   "Route120": {
+    "blocks": 2,
+    "first_xy": [
+     [
+      23,
+      67
+     ],
+     [
+      23,
+      68
+     ]
+    ]
+   }
+  }
+ },
+ "MB_BRIDGE_OVER_POND_MED_EDGE_2": {
+  "fr_behavior": "MB_NORMAL",
+  "status": "NONE",
+  "note": "bridge edge -> normal",
+  "total_blocks": 2,
+  "maps": {
+   "Route120": {
+    "blocks": 2,
+    "first_xy": [
+     [
+      32,
+      67
+     ],
+     [
+      32,
+      68
+     ]
+    ]
+   }
+  }
+ },
+ "MB_BRIDGE_OVER_POND_HIGH_EDGE_1": {
+  "fr_behavior": "MB_NORMAL",
+  "status": "NONE",
+  "note": "bridge edge -> normal",
+  "total_blocks": 2,
+  "maps": {
+   "Route120": {
+    "blocks": 2,
+    "first_xy": [
+     [
+      9,
+      15
+     ],
+     [
+      26,
+      15
+     ]
+    ]
+   }
+  }
+ },
+ "MB_BRIDGE_OVER_POND_HIGH_EDGE_2": {
+  "fr_behavior": "MB_NORMAL",
+  "status": "NONE",
+  "note": "bridge edge -> normal",
+  "total_blocks": 2,
+  "maps": {
+   "Route120": {
+    "blocks": 2,
+    "first_xy": [
+     [
+      9,
+      16
+     ],
+     [
+      26,
+      16
+     ]
+    ]
+   }
+  }
+ },
+ "MB_BIKE_BRIDGE_OVER_BARRIER": {
+  "fr_behavior": "MB_NORMAL",
+  "status": "NONE",
+  "note": "bike bridge over barrier -> normal",
+  "total_blocks": 6,
+  "maps": {
+   "Route110": {
+    "blocks": 6,
+    "first_xy": [
+     [
+      11,
+      38
+     ],
+     [
+      12,
+      38
+     ],
+     [
+      13,
+      38
+     ],
+     [
+      16,
+      68
+     ],
+     [
+      17,
+      68
+     ],
+     [
+      18,
+      68
+     ]
+    ]
+   }
+  }
+ },
+ "MB_SECRET_BASE_SPOT_RED_CAVE": {
+  "fr_behavior": "MB_NORMAL",
+  "status": "NONE",
+  "note": "secret base entrance (cut) -> normal",
+  "total_blocks": 15,
+  "maps": {
+   "Route111": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      35,
+      1
+     ]
+    ]
+   },
+   "Route113": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      49,
+      8
+     ]
+    ]
+   },
+   "Route115": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      20,
+      53
+     ]
+    ]
+   },
+   "Route118": {
+    "blocks": 3,
+    "first_xy": [
+     [
+      29,
+      5
+     ],
+     [
+      67,
+      6
+     ],
+     [
+      47,
+      14
+     ]
+    ]
+   },
+   "Route121": {
+    "blocks": 2,
+    "first_xy": [
+     [
+      40,
+      11
+     ],
+     [
+      18,
+      13
+     ]
+    ]
+   },
+   "Route123": {
+    "blocks": 3,
+    "first_xy": [
+     [
+      47,
+      3
+     ],
+     [
+      49,
+      3
+     ],
+     [
+      57,
+      5
+     ]
+    ]
+   },
+   "Route125": {
+    "blocks": 4,
+    "first_xy": [
+     [
+      53,
+      10
+     ],
+     [
+      55,
+      11
+     ],
+     [
+      7,
+      25
+     ],
+     [
+      24,
+      32
+     ]
+    ]
+   }
+  }
+ },
+ "MB_SECRET_BASE_SPOT_BROWN_CAVE": {
+  "fr_behavior": "MB_NORMAL",
+  "status": "NONE",
+  "note": "secret base entrance (cut) -> normal",
+  "total_blocks": 12,
+  "maps": {
+   "Route114": {
+    "blocks": 5,
+    "first_xy": [
+     [
+      9,
+      47
+     ],
+     [
+      30,
+      51
+     ],
+     [
+      32,
+      57
+     ],
+     [
+      11,
+      62
+     ],
+     [
+      19,
+      70
+     ]
+    ]
+   },
+   "Route115": {
+    "blocks": 7,
+    "first_xy": [
+     [
+      32,
+      6
+     ],
+     [
+      23,
+      8
+     ],
+     [
+      26,
+      15
+     ],
+     [
+      21,
+      18
+     ],
+     [
+      25,
+      24
+     ],
+     [
+      32,
+      39
+     ]
+    ]
+   }
+  }
+ },
+ "MB_SECRET_BASE_SPOT_YELLOW_CAVE": {
+  "fr_behavior": "MB_NORMAL",
+  "status": "NONE",
+  "note": "secret base entrance (cut) -> normal",
+  "total_blocks": 11,
+  "maps": {
+   "Route111": {
+    "blocks": 5,
+    "first_xy": [
+     [
+      27,
+      27
+     ],
+     [
+      35,
+      31
+     ],
+     [
+      33,
+      34
+     ],
+     [
+      24,
+      36
+     ],
+     [
+      34,
+      50
+     ]
+    ]
+   },
+   "Route115": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      8,
+      30
+     ]
+    ]
+   },
+   "Route127": {
+    "blocks": 5,
+    "first_xy": [
+     [
+      61,
+      21
+     ],
+     [
+      45,
+      24
+     ],
+     [
+      67,
+      63
+     ],
+     [
+      59,
+      67
+     ],
+     [
+      59,
+      72
+     ]
+    ]
+   }
+  }
+ },
+ "MB_SECRET_BASE_SPOT_TREE_LEFT": {
+  "fr_behavior": "MB_NORMAL",
+  "status": "NONE",
+  "note": "secret base entrance (cut) -> normal",
+  "total_blocks": 7,
+  "maps": {
+   "Route110": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      16,
+      25
+     ]
+    ]
+   },
+   "Route111": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      13,
+      19
+     ]
+    ]
+   },
+   "Route114": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      11,
+      27
+     ]
+    ]
+   },
+   "Route115": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      7,
+      20
+     ]
+    ]
+   },
+   "Route118": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      46,
+      5
+     ]
+    ]
+   },
+   "Route119": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      18,
+      76
+     ]
+    ]
+   },
+   "Route121": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      42,
+      7
+     ]
+    ]
+   }
+  }
+ },
+ "MB_SECRET_BASE_SPOT_SHRUB": {
+  "fr_behavior": "MB_NORMAL",
+  "status": "NONE",
+  "note": "secret base entrance (cut) -> normal",
+  "total_blocks": 13,
+  "maps": {
+   "Route119": {
+    "blocks": 8,
+    "first_xy": [
+     [
+      5,
+      2
+     ],
+     [
+      6,
+      2
+     ],
+     [
+      4,
+      15
+     ],
+     [
+      5,
+      15
+     ],
+     [
+      34,
+      24
+     ],
+     [
+      31,
+      73
+     ]
+    ]
+   },
+   "Route120": {
+    "blocks": 5,
+    "first_xy": [
+     [
+      26,
+      10
+     ],
+     [
+      31,
+      23
+     ],
+     [
+      38,
+      54
+     ],
+     [
+      5,
+      76
+     ],
+     [
+      29,
+      85
+     ]
+    ]
+   }
+  }
+ },
+ "MB_SECRET_BASE_SPOT_BLUE_CAVE": {
+  "fr_behavior": "MB_NORMAL",
+  "status": "NONE",
+  "note": "secret base entrance (cut) -> normal",
+  "total_blocks": 10,
+  "maps": {
+   "Route116": {
+    "blocks": 4,
+    "first_xy": [
+     [
+      71,
+      4
+     ],
+     [
+      56,
+      6
+     ],
+     [
+      79,
+      11
+     ],
+     [
+      55,
+      15
+     ]
+    ]
+   },
+   "Route119": {
+    "blocks": 3,
+    "first_xy": [
+     [
+      16,
+      28
+     ],
+     [
+      16,
+      81
+     ],
+     [
+      26,
+      81
+     ]
+    ]
+   },
+   "Route120": {
+    "blocks": 3,
+    "first_xy": [
+     [
+      18,
+      12
+     ],
+     [
+      28,
+      62
+     ],
+     [
+      30,
+      62
+     ]
+    ]
+   }
+  }
+ },
+ "MB_SECRET_BASE_SPOT_TREE_RIGHT": {
+  "fr_behavior": "MB_NORMAL",
+  "status": "NONE",
+  "note": "secret base entrance (cut) -> normal",
+  "total_blocks": 7,
+  "maps": {
+   "Route110": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      17,
+      25
+     ]
+    ]
+   },
+   "Route111": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      14,
+      19
+     ]
+    ]
+   },
+   "Route114": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      12,
+      27
+     ]
+    ]
+   },
+   "Route115": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      8,
+      20
+     ]
+    ]
+   },
+   "Route118": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      47,
+      5
+     ]
+    ]
+   },
+   "Route119": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      19,
+      76
+     ]
+    ]
+   },
+   "Route121": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      43,
+      7
+     ]
+    ]
+   }
+  }
+ },
+ "MB_BERRY_TREE_SOIL": {
+  "fr_behavior": "MB_NORMAL",
+  "status": "NONE",
+  "note": "berry soil patch (berry planting cut; objects dropped) -> normal",
+  "total_blocks": 87,
+  "maps": {
+   "Route102": {
+    "blocks": 2,
+    "first_xy": [
+     [
+      24,
+      2
+     ],
+     [
+      25,
+      2
+     ]
+    ]
+   },
+   "Route103": {
+    "blocks": 3,
+    "first_xy": [
+     [
+      58,
+      5
+     ],
+     [
+      59,
+      5
+     ],
+     [
+      60,
+      5
+     ]
+    ]
+   },
+   "Route104": {
+    "blocks": 10,
+    "first_xy": [
+     [
+      34,
+      6
+     ],
+     [
+      35,
+      6
+     ],
+     [
+      36,
+      6
+     ],
+     [
+      3,
+      22
+     ],
+     [
+      3,
+      23
+     ],
+     [
+      3,
+      24
+     ]
+    ]
+   },
+   "Route110": {
+    "blocks": 3,
+    "first_xy": [
+     [
+      5,
+      11
+     ],
+     [
+      6,
+      11
+     ],
+     [
+      7,
+      11
+     ]
+    ]
+   },
+   "Route111": {
+    "blocks": 4,
+    "first_xy": [
+     [
+      18,
+      5
+     ],
+     [
+      19,
+      5
+     ],
+     [
+      22,
+      5
+     ],
+     [
+      23,
+      5
+     ]
+    ]
+   },
+   "Route112": {
+    "blocks": 4,
+    "first_xy": [
+     [
+      27,
+      6
+     ],
+     [
+      28,
+      6
+     ],
+     [
+      29,
+      6
+     ],
+     [
+      30,
+      6
+     ]
+    ]
+   },
+   "Route114": {
+    "blocks": 3,
+    "first_xy": [
+     [
+      31,
+      43
+     ],
+     [
+      31,
+      44
+     ],
+     [
+      31,
+      45
+     ]
+    ]
+   },
+   "Route115": {
+    "blocks": 5,
+    "first_xy": [
+     [
+      12,
+      5
+     ],
+     [
+      13,
+      5
+     ],
+     [
+      14,
+      5
+     ],
+     [
+      31,
+      64
+     ],
+     [
+      31,
+      65
+     ]
+    ]
+   },
+   "Route116": {
+    "blocks": 4,
+    "first_xy": [
+     [
+      18,
+      2
+     ],
+     [
+      19,
+      2
+     ],
+     [
+      20,
+      2
+     ],
+     [
+      21,
+      2
+     ]
+    ]
+   },
+   "Route117": {
+    "blocks": 3,
+    "first_xy": [
+     [
+      41,
+      13
+     ],
+     [
+      42,
+      13
+     ],
+     [
+      43,
+      13
+     ]
+    ]
+   },
+   "Route118": {
+    "blocks": 3,
+    "first_xy": [
+     [
+      35,
+      5
+     ],
+     [
+      36,
+      5
+     ],
+     [
+      37,
+      5
+     ]
+    ]
+   },
+   "Route119": {
+    "blocks": 7,
+    "first_xy": [
+     [
+      24,
+      5
+     ],
+     [
+      25,
+      5
+     ],
+     [
+      26,
+      5
+     ],
+     [
+      8,
+      23
+     ],
+     [
+      9,
+      23
+     ],
+     [
+      29,
+      90
+     ]
+    ]
+   },
+   "Route120": {
+    "blocks": 10,
+    "first_xy": [
+     [
+      34,
+      24
+     ],
+     [
+      35,
+      24
+     ],
+     [
+      36,
+      24
+     ],
+     [
+      4,
+      79
+     ],
+     [
+      5,
+      79
+     ],
+     [
+      6,
+      79
+     ]
+    ]
+   },
+   "Route121": {
+    "blocks": 8,
+    "first_xy": [
+     [
+      14,
+      2
+     ],
+     [
+      15,
+      2
+     ],
+     [
+      16,
+      2
+     ],
+     [
+      17,
+      2
+     ],
+     [
+      64,
+      14
+     ],
+     [
+      65,
+      14
+     ]
+    ]
+   },
+   "Route123": {
+    "blocks": 18,
+    "first_xy": [
+     [
+      81,
+      1
+     ],
+     [
+      82,
+      1
+     ],
+     [
+      83,
+      1
+     ],
+     [
+      11,
+      3
+     ],
+     [
+      12,
+      3
+     ],
+     [
+      14,
+      3
+     ]
+    ]
+   }
+  }
+ },
+ "MB_MUDDY_SLOPE": {
+  "fr_behavior": "MB_NORMAL",
+  "status": "NONE",
+  "note": "mud slope (Mach Bike only) -> normal",
+  "total_blocks": 8,
+  "maps": {
+   "Route111": {
+    "blocks": 4,
+    "first_xy": [
+     [
+      29,
+      6
+     ],
+     [
+      29,
+      7
+     ],
+     [
+      17,
+      36
+     ],
+     [
+      17,
+      37
+     ]
+    ]
+   },
+   "Route115": {
+    "blocks": 2,
+    "first_xy": [
+     [
+      28,
+      8
+     ],
+     [
+      28,
+      9
+     ]
+    ]
+   },
+   "Route119": {
+    "blocks": 2,
+    "first_xy": [
+     [
+      6,
+      54
+     ],
+     [
+      6,
+      55
+     ]
+    ]
+   }
+  }
+ },
+ "MB_ISOLATED_VERTICAL_RAIL": {
+  "fr_behavior": "MB_NORMAL",
+  "status": "NONE",
+  "note": "Acro Bike rail -> normal",
+  "total_blocks": 3,
+  "maps": {
+   "Route119": {
+    "blocks": 3,
+    "first_xy": [
+     [
+      6,
+      10
+     ],
+     [
+      7,
+      10
+     ],
+     [
+      8,
+      10
+     ]
+    ]
+   }
+  }
+ },
+ "MB_ISOLATED_HORIZONTAL_RAIL": {
+  "fr_behavior": "MB_NORMAL",
+  "status": "NONE",
+  "note": "Acro Bike rail -> normal",
+  "total_blocks": 4,
+  "maps": {
+   "Route119": {
+    "blocks": 4,
+    "first_xy": [
+     [
+      10,
+      6
+     ],
+     [
+      17,
+      17
+     ],
+     [
+      21,
+      92
+     ],
+     [
+      21,
+      93
+     ]
+    ]
+   }
+  }
+ },
+ "MB_VERTICAL_RAIL": {
+  "fr_behavior": "MB_NORMAL",
+  "status": "NONE",
+  "note": "Acro Bike rail -> normal",
+  "total_blocks": 14,
+  "maps": {
+   "Route119": {
+    "blocks": 14,
+    "first_xy": [
+     [
+      5,
+      7
+     ],
+     [
+      5,
+      8
+     ],
+     [
+      5,
+      9
+     ],
+     [
+      5,
+      10
+     ],
+     [
+      9,
+      10
+     ],
+     [
+      5,
+      11
+     ]
+    ]
+   }
+  }
+ },
+ "MB_HORIZONTAL_RAIL": {
+  "fr_behavior": "MB_NORMAL",
+  "status": "NONE",
+  "note": "Acro Bike rail -> normal",
+  "total_blocks": 34,
+  "maps": {
+   "Route119": {
+    "blocks": 34,
+    "first_xy": [
+     [
+      8,
+      5
+     ],
+     [
+      9,
+      5
+     ],
+     [
+      10,
+      5
+     ],
+     [
+      10,
+      7
+     ],
+     [
+      11,
+      7
+     ],
+     [
+      12,
+      7
+     ]
+    ]
+   }
+  }
+ }
+}

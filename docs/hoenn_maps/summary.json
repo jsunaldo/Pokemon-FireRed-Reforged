@@ -1,0 +1,23 @@
+{
+ "maps": 50,
+ "wild_tables": 42,
+ "item_balls": 89,
+ "trainer_placeholders": 296,
+ "npcs": {
+  "stub": 64,
+  "ported": 83
+ },
+ "hidden_items_not_ported": 61,
+ "warps": {
+  "placeholder": 181
+ },
+ "warp_kinds": {
+  "house": 105,
+  "center": 16,
+  "mart": 11,
+  "gym": 8,
+  "cave": 41
+ },
+ "next_item_flag": 1133,
+ "problems": 4
+}

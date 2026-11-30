@@ -1985,4 +1985,6 @@
 #define FLAG_JITEM_TRADED_RED_SCALE                  FLAG_EXT_GENERAL(832)  // Mr. POKeMON swapped the RED SCALE for a LUCKY EGG
 #define FLAG_JITEM_GOT_CLEAR_BELL                    FLAG_EXT_GENERAL(833)  // Radio Tower DIRECTOR gave the CLEAR BELL
 
+#include "constants/flags_hoenn_maps.h"
+
 #endif // GUARD_CONSTANTS_FLAGS_H

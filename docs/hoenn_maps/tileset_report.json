@@ -1,0 +1,473 @@
+{
+ "tilesets": {
+  "primary/general": {
+   "tiles": 512,
+   "metatiles": 512,
+   "pals_used": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "merge": null,
+   "fr_primary_pal6": "blank"
+  },
+  "secondary/dewford": {
+   "emerald": "gTileset_Dewford",
+   "maps": [
+    "DewfordTown",
+    "Route105",
+    "Route106",
+    "Route107"
+   ],
+   "metatiles_in": 379,
+   "metatiles_out": 65,
+   "tiles_in": 512,
+   "tiles_out": 41,
+   "pals_used": [
+    8
+   ],
+   "pal_to_fr": {
+    "8": 7,
+    "6": 7,
+    "7": 7,
+    "9": 7,
+    "10": 7,
+    "11": 7,
+    "12": 7
+   },
+   "dup_tiles": 0,
+   "dangling_tile_refs": 0,
+   "merge": null
+  },
+  "secondary/ever_grande": {
+   "emerald": "gTileset_EverGrande",
+   "maps": [
+    "EverGrandeCity"
+   ],
+   "metatiles_in": 168,
+   "metatiles_out": 135,
+   "tiles_in": 320,
+   "tiles_out": 145,
+   "pals_used": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "pal_to_fr": {
+    "8": 7,
+    "9": 8,
+    "10": 9,
+    "11": 10,
+    "6": 7,
+    "7": 7,
+    "12": 7
+   },
+   "dup_tiles": 0,
+   "dangling_tile_refs": 0,
+   "merge": null
+  },
+  "secondary/fallarbor": {
+   "emerald": "gTileset_Fallarbor",
+   "maps": [
+    "FallarborTown",
+    "Route113",
+    "Route114",
+    "Route115"
+   ],
+   "metatiles_in": 367,
+   "metatiles_out": 244,
+   "tiles_in": 448,
+   "tiles_out": 206,
+   "pals_used": [
+    6,
+    7,
+    8,
+    9,
+    11
+   ],
+   "pal_to_fr": {
+    "6": 7,
+    "7": 8,
+    "8": 9,
+    "9": 10,
+    "11": 11,
+    "10": 7,
+    "12": 7
+   },
+   "dup_tiles": 0,
+   "dangling_tile_refs": 0,
+   "merge": null
+  },
+  "secondary/fortree": {
+   "emerald": "gTileset_Fortree",
+   "maps": [
+    "FortreeCity",
+    "Route119",
+    "Route120"
+   ],
+   "metatiles_in": 280,
+   "metatiles_out": 225,
+   "tiles_in": 496,
+   "tiles_out": 165,
+   "pals_used": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "pal_to_fr": {
+    "8": 7,
+    "9": 8,
+    "10": 9,
+    "11": 10,
+    "6": 7,
+    "7": 7,
+    "12": 7
+   },
+   "dup_tiles": 0,
+   "dangling_tile_refs": 0,
+   "merge": null
+  },
+  "secondary/lavaridge": {
+   "emerald": "gTileset_Lavaridge",
+   "maps": [
+    "LavaridgeTown",
+    "Route112"
+   ],
+   "metatiles_in": 441,
+   "metatiles_out": 120,
+   "tiles_in": 464,
+   "tiles_out": 91,
+   "pals_used": [
+    7,
+    8,
+    10
+   ],
+   "pal_to_fr": {
+    "7": 7,
+    "8": 8,
+    "10": 9,
+    "6": 7,
+    "9": 7,
+    "11": 7,
+    "12": 7
+   },
+   "dup_tiles": 0,
+   "dangling_tile_refs": 0,
+   "merge": null
+  },
+  "secondary/lilycove": {
+   "emerald": "gTileset_Lilycove",
+   "maps": [
+    "LilycoveCity",
+    "Route121",
+    "Route122",
+    "Route123"
+   ],
+   "metatiles_in": 351,
+   "metatiles_out": 234,
+   "tiles_in": 432,
+   "tiles_out": 229,
+   "pals_used": [
+    7,
+    8,
+    9
+   ],
+   "pal_to_fr": {
+    "7": 7,
+    "8": 8,
+    "9": 9,
+    "6": 7,
+    "10": 7,
+    "11": 7,
+    "12": 7
+   },
+   "dup_tiles": 0,
+   "dangling_tile_refs": 0,
+   "merge": null
+  },
+  "secondary/mauville_a": {
+   "emerald": "gTileset_Mauville",
+   "maps": [
+    "MauvilleCity",
+    "Route111",
+    "Route118"
+   ],
+   "metatiles_in": 510,
+   "metatiles_out": 172,
+   "tiles_in": 512,
+   "tiles_out": 242,
+   "pals_used": [
+    6,
+    7,
+    10,
+    11
+   ],
+   "pal_to_fr": {
+    "6": 7,
+    "7": 8,
+    "10": 9,
+    "11": 10,
+    "8": 7,
+    "9": 7,
+    "12": 7
+   },
+   "dup_tiles": 0,
+   "dangling_tile_refs": 0,
+   "merge": null
+  },
+  "secondary/mauville_b": {
+   "emerald": "gTileset_Mauville",
+   "maps": [
+    "VerdanturfTown",
+    "Route110",
+    "Route117"
+   ],
+   "metatiles_in": 510,
+   "metatiles_out": 264,
+   "tiles_in": 512,
+   "tiles_out": 263,
+   "pals_used": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "pal_to_fr": {
+    "6": 7,
+    "7": 8,
+    "8": 9,
+    "9": 10,
+    "10": 7,
+    "11": 7,
+    "12": 7
+   },
+   "dup_tiles": 0,
+   "dangling_tile_refs": 0,
+   "merge": null
+  },
+  "secondary/mossdeep": {
+   "emerald": "gTileset_Mossdeep",
+   "maps": [
+    "MossdeepCity",
+    "Route124",
+    "Route125",
+    "Route126",
+    "Route127",
+    "Route128",
+    "Route129"
+   ],
+   "metatiles_in": 454,
+   "metatiles_out": 324,
+   "tiles_in": 512,
+   "tiles_out": 206,
+   "pals_used": [
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "pal_to_fr": {
+    "7": 7,
+    "8": 8,
+    "9": 9,
+    "10": 10,
+    "11": 11,
+    "6": 7,
+    "12": 7
+   },
+   "dup_tiles": 0,
+   "dangling_tile_refs": 0,
+   "merge": null
+  },
+  "secondary/pacifidlog": {
+   "emerald": "gTileset_Pacifidlog",
+   "maps": [
+    "PacifidlogTown",
+    "Route131",
+    "Route132",
+    "Route133",
+    "Route134",
+    "Route130"
+   ],
+   "metatiles_in": 203,
+   "metatiles_out": 53,
+   "tiles_in": 512,
+   "tiles_out": 74,
+   "pals_used": [
+    8,
+    9,
+    10
+   ],
+   "pal_to_fr": {
+    "8": 7,
+    "9": 8,
+    "10": 9,
+    "6": 7,
+    "7": 7,
+    "11": 7,
+    "12": 7
+   },
+   "dup_tiles": 0,
+   "dangling_tile_refs": 0,
+   "merge": null
+  },
+  "secondary/petalburg": {
+   "emerald": "gTileset_Petalburg",
+   "maps": [
+    "LittlerootTown",
+    "OldaleTown",
+    "PetalburgCity",
+    "Route101",
+    "Route102",
+    "Route103"
+   ],
+   "metatiles_in": 144,
+   "metatiles_out": 99,
+   "tiles_in": 160,
+   "tiles_out": 123,
+   "pals_used": [
+    6,
+    8,
+    9,
+    10
+   ],
+   "pal_to_fr": {
+    "6": 7,
+    "8": 8,
+    "9": 9,
+    "10": 10,
+    "7": 7,
+    "11": 7,
+    "12": 7
+   },
+   "dup_tiles": 0,
+   "dangling_tile_refs": 8,
+   "merge": null
+  },
+  "secondary/rustboro": {
+   "emerald": "gTileset_Rustboro",
+   "maps": [
+    "RustboroCity",
+    "Route104",
+    "Route116"
+   ],
+   "metatiles_in": 350,
+   "metatiles_out": 252,
+   "tiles_in": 512,
+   "tiles_out": 263,
+   "pals_used": [
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "pal_to_fr": {
+    "7": 7,
+    "8": 8,
+    "9": 9,
+    "10": 10,
+    "11": 11,
+    "6": 7,
+    "12": 7
+   },
+   "dup_tiles": 0,
+   "dangling_tile_refs": 0,
+   "merge": null
+  },
+  "secondary/slateport_a": {
+   "emerald": "gTileset_Slateport",
+   "maps": [
+    "SlateportCity"
+   ],
+   "metatiles_in": 406,
+   "metatiles_out": 270,
+   "tiles_in": 512,
+   "tiles_out": 325,
+   "pals_used": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "pal_to_fr": {
+    "6": 7,
+    "7": 8,
+    "8": 9,
+    "9": 10,
+    "10": 11,
+    "11": 12,
+    "12": 7
+   },
+   "dup_tiles": 0,
+   "dangling_tile_refs": 0,
+   "merge": null
+  },
+  "secondary/slateport_b": {
+   "emerald": "gTileset_Slateport",
+   "maps": [
+    "Route108",
+    "Route109"
+   ],
+   "metatiles_in": 406,
+   "metatiles_out": 57,
+   "tiles_in": 512,
+   "tiles_out": 98,
+   "pals_used": [
+    6,
+    8,
+    10,
+    11
+   ],
+   "pal_to_fr": {
+    "6": 7,
+    "8": 8,
+    "10": 9,
+    "11": 10,
+    "7": 7,
+    "9": 7,
+    "12": 7
+   },
+   "dup_tiles": 0,
+   "dangling_tile_refs": 0,
+   "merge": null
+  },
+  "secondary/sootopolis": {
+   "emerald": "gTileset_Sootopolis",
+   "maps": [
+    "SootopolisCity"
+   ],
+   "metatiles_in": 254,
+   "metatiles_out": 132,
+   "tiles_in": 336,
+   "tiles_out": 118,
+   "pals_used": [
+    6,
+    7
+   ],
+   "pal_to_fr": {
+    "6": 7,
+    "7": 8,
+    "8": 7,
+    "9": 7,
+    "10": 7,
+    "11": 7,
+    "12": 7
+   },
+   "dup_tiles": 0,
+   "dangling_tile_refs": 0,
+   "merge": null
+  }
+ },
+ "reassigned": {
+  "Route130": "gTileset_Pacifidlog"
+ }
+}

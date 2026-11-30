@@ -10,6 +10,116 @@ const struct Tileset gTileset_HoennGeneral =
     .callback = NULL,
 };
 
+const struct Tileset gTileset_HoennDewford =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_HoennDewford,
+    .palettes = gTilesetPalettes_HoennDewford,
+    .metatiles = gMetatiles_HoennDewford,
+    .metatileAttributes = gMetatileAttributes_HoennDewford,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_HoennEverGrande =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_HoennEverGrande,
+    .palettes = gTilesetPalettes_HoennEverGrande,
+    .metatiles = gMetatiles_HoennEverGrande,
+    .metatileAttributes = gMetatileAttributes_HoennEverGrande,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_HoennFallarbor =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_HoennFallarbor,
+    .palettes = gTilesetPalettes_HoennFallarbor,
+    .metatiles = gMetatiles_HoennFallarbor,
+    .metatileAttributes = gMetatileAttributes_HoennFallarbor,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_HoennFortree =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_HoennFortree,
+    .palettes = gTilesetPalettes_HoennFortree,
+    .metatiles = gMetatiles_HoennFortree,
+    .metatileAttributes = gMetatileAttributes_HoennFortree,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_HoennLavaridge =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_HoennLavaridge,
+    .palettes = gTilesetPalettes_HoennLavaridge,
+    .metatiles = gMetatiles_HoennLavaridge,
+    .metatileAttributes = gMetatileAttributes_HoennLavaridge,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_HoennLilycove =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_HoennLilycove,
+    .palettes = gTilesetPalettes_HoennLilycove,
+    .metatiles = gMetatiles_HoennLilycove,
+    .metatileAttributes = gMetatileAttributes_HoennLilycove,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_HoennMauvilleA =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_HoennMauvilleA,
+    .palettes = gTilesetPalettes_HoennMauvilleA,
+    .metatiles = gMetatiles_HoennMauvilleA,
+    .metatileAttributes = gMetatileAttributes_HoennMauvilleA,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_HoennMauvilleB =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_HoennMauvilleB,
+    .palettes = gTilesetPalettes_HoennMauvilleB,
+    .metatiles = gMetatiles_HoennMauvilleB,
+    .metatileAttributes = gMetatileAttributes_HoennMauvilleB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_HoennMossdeep =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_HoennMossdeep,
+    .palettes = gTilesetPalettes_HoennMossdeep,
+    .metatiles = gMetatiles_HoennMossdeep,
+    .metatileAttributes = gMetatileAttributes_HoennMossdeep,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_HoennPacifidlog =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_HoennPacifidlog,
+    .palettes = gTilesetPalettes_HoennPacifidlog,
+    .metatiles = gMetatiles_HoennPacifidlog,
+    .metatileAttributes = gMetatileAttributes_HoennPacifidlog,
+    .callback = NULL,
+};
+
 const struct Tileset gTileset_HoennPetalburg =
 {
     .isCompressed = TRUE,
@@ -18,6 +128,50 @@ const struct Tileset gTileset_HoennPetalburg =
     .palettes = gTilesetPalettes_HoennPetalburg,
     .metatiles = gMetatiles_HoennPetalburg,
     .metatileAttributes = gMetatileAttributes_HoennPetalburg,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_HoennRustboro =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_HoennRustboro,
+    .palettes = gTilesetPalettes_HoennRustboro,
+    .metatiles = gMetatiles_HoennRustboro,
+    .metatileAttributes = gMetatileAttributes_HoennRustboro,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_HoennSlateportA =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_HoennSlateportA,
+    .palettes = gTilesetPalettes_HoennSlateportA,
+    .metatiles = gMetatiles_HoennSlateportA,
+    .metatileAttributes = gMetatileAttributes_HoennSlateportA,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_HoennSlateportB =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_HoennSlateportB,
+    .palettes = gTilesetPalettes_HoennSlateportB,
+    .metatiles = gMetatiles_HoennSlateportB,
+    .metatileAttributes = gMetatileAttributes_HoennSlateportB,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_HoennSootopolis =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_HoennSootopolis,
+    .palettes = gTilesetPalettes_HoennSootopolis,
+    .metatiles = gMetatiles_HoennSootopolis,
+    .metatileAttributes = gMetatileAttributes_HoennSootopolis,
     .callback = NULL,
 };
 
