@@ -100,7 +100,7 @@
       "x": 6,
       "y": 39,
       "elevation": 0,
-      "var": "0",
+      "var": "VAR_TEMP_0",
       "var_value": "0",
       "script": "AzaleaTown_Gym_EventScript_Pad_6_39"
     },
@@ -109,7 +109,7 @@
       "x": 11,
       "y": 39,
       "elevation": 0,
-      "var": "0",
+      "var": "VAR_TEMP_0",
       "var_value": "0",
       "script": "AzaleaTown_Gym_EventScript_Pad_11_39"
     },
@@ -118,7 +118,7 @@
       "x": 16,
       "y": 39,
       "elevation": 0,
-      "var": "0",
+      "var": "VAR_TEMP_0",
       "var_value": "0",
       "script": "AzaleaTown_Gym_EventScript_Pad_16_39"
     },
@@ -127,7 +127,7 @@
       "x": 6,
       "y": 27,
       "elevation": 0,
-      "var": "0",
+      "var": "VAR_TEMP_0",
       "var_value": "0",
       "script": "AzaleaTown_Gym_EventScript_Pad_6_27"
     },
@@ -136,7 +136,7 @@
       "x": 11,
       "y": 27,
       "elevation": 0,
-      "var": "0",
+      "var": "VAR_TEMP_0",
       "var_value": "0",
       "script": "AzaleaTown_Gym_EventScript_Pad_11_27"
     },
@@ -145,7 +145,7 @@
       "x": 16,
       "y": 27,
       "elevation": 0,
-      "var": "0",
+      "var": "VAR_TEMP_0",
       "var_value": "0",
       "script": "AzaleaTown_Gym_EventScript_Pad_16_27"
     },
@@ -154,7 +154,7 @@
       "x": 6,
       "y": 23,
       "elevation": 0,
-      "var": "0",
+      "var": "VAR_TEMP_0",
       "var_value": "0",
       "script": "AzaleaTown_Gym_EventScript_Pad_6_23"
     },
@@ -163,7 +163,7 @@
       "x": 11,
       "y": 23,
       "elevation": 0,
-      "var": "0",
+      "var": "VAR_TEMP_0",
       "var_value": "0",
       "script": "AzaleaTown_Gym_EventScript_Pad_11_23"
     },
@@ -172,7 +172,7 @@
       "x": 16,
       "y": 23,
       "elevation": 0,
-      "var": "0",
+      "var": "VAR_TEMP_0",
       "var_value": "0",
       "script": "AzaleaTown_Gym_EventScript_Pad_16_23"
     },
@@ -181,7 +181,7 @@
       "x": 6,
       "y": 11,
       "elevation": 0,
-      "var": "0",
+      "var": "VAR_TEMP_0",
       "var_value": "0",
       "script": "AzaleaTown_Gym_EventScript_Pad_6_11"
     },
@@ -190,7 +190,7 @@
       "x": 11,
       "y": 11,
       "elevation": 0,
-      "var": "0",
+      "var": "VAR_TEMP_0",
       "var_value": "0",
       "script": "AzaleaTown_Gym_EventScript_Pad_11_11"
     },
@@ -199,7 +199,7 @@
       "x": 16,
       "y": 11,
       "elevation": 0,
-      "var": "0",
+      "var": "VAR_TEMP_0",
       "var_value": "0",
       "script": "AzaleaTown_Gym_EventScript_Pad_16_11"
     }
