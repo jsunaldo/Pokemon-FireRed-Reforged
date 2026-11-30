@@ -507,7 +507,13 @@ static const u8 gInitialMovementTypeFacingDirections[MOVEMENT_TYPES_COUNT] = {
 #define OBJ_EVENT_PAL_TAG_E4_KAREN 0x1164 // own palette, ace hook (HnS art port)
 #define OBJ_EVENT_PAL_TAG_EUSINE 0x1165 // own palette, ace hook (HnS art port)
 #define OBJ_EVENT_PAL_TAG_KIMONO_GIRL 0x1166 // own palette, ace hook (HnS art port)
-#define OBJ_EVENT_PAL_TAG_ACE_LAST OBJ_EVENT_PAL_TAG_KIMONO_GIRL
+#define OBJ_EVENT_PAL_TAG_LEG_SUICUNE 0x1167 // own palette, ace hook (HnS art port)
+#define OBJ_EVENT_PAL_TAG_LEG_RAIKOU 0x1168 // own palette, ace hook (HnS art port)
+#define OBJ_EVENT_PAL_TAG_LEG_ENTEI 0x1169 // own palette, ace hook (HnS art port)
+#define OBJ_EVENT_PAL_TAG_LEG_CELEBI 0x116A // own palette, ace hook (HnS art port)
+#define OBJ_EVENT_PAL_TAG_LEG_HO_OH 0x116B // own palette, ace hook (HnS art port)
+#define OBJ_EVENT_PAL_TAG_LEG_LUGIA 0x116C // own palette, ace hook (HnS art port)
+#define OBJ_EVENT_PAL_TAG_ACE_LAST OBJ_EVENT_PAL_TAG_LEG_LUGIA
 #define OBJ_EVENT_PAL_TAG_GENGAR 0x1130
 #define OBJ_EVENT_PAL_TAG_MACHAMP 0x1131
 #define OBJ_EVENT_PAL_TAG_DRAGONITE 0x1132
@@ -598,6 +604,12 @@ static const struct SpritePalette sObjectEventSpritePalettes[] = {
     {gObjectEventPal_E4Karen, OBJ_EVENT_PAL_TAG_E4_KAREN},
     {gObjectEventPal_Eusine, OBJ_EVENT_PAL_TAG_EUSINE},
     {gObjectEventPal_KimonoGirl, OBJ_EVENT_PAL_TAG_KIMONO_GIRL},
+    {gObjectEventPal_Suicune, OBJ_EVENT_PAL_TAG_LEG_SUICUNE},
+    {gObjectEventPal_Raikou, OBJ_EVENT_PAL_TAG_LEG_RAIKOU},
+    {gObjectEventPal_Entei, OBJ_EVENT_PAL_TAG_LEG_ENTEI},
+    {gObjectEventPal_Celebi, OBJ_EVENT_PAL_TAG_LEG_CELEBI},
+    {gObjectEventPal_HoOh, OBJ_EVENT_PAL_TAG_LEG_HO_OH},
+    {gObjectEventPal_Lugia, OBJ_EVENT_PAL_TAG_LEG_LUGIA},
     {gObjectEventPal_Gengar, OBJ_EVENT_PAL_TAG_GENGAR},
     {gObjectEventPal_Machamp, OBJ_EVENT_PAL_TAG_MACHAMP},
     {gObjectEventPal_Dragonite, OBJ_EVENT_PAL_TAG_DRAGONITE},

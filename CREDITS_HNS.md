@@ -92,3 +92,12 @@ Converters: `tools_hns/ui/make_region_pages.py` (art, palettes, tilemaps), `tool
 | Overworld sheets: Will, Karen, Eusine, Kimono Girl (`e4_will`, `e4_karen`, `eusine`, `kimono_girl` in `graphics/object_events/pics/people`) | HnS `graphics/object_events/pics/people/elite_four/{will,karen}.png`, `people/special/{eusine,kimono}.png`, copied unchanged | Art |
 
 Port script: `tools_hns/art/port_hns_art.py`. Gold, Silver and Elm have no HnS battle art and remain on stand-in pics.
+
+
+## v3 legendary overworld sprites (branch v3-dog-sprites)
+
+| Asset | Where it came from | Credit group |
+|---|---|---|
+| Overworld sheets: Suicune, Raikou, Entei, Celebi (192x32, six 32x32 frames) and Ho-Oh, Lugia (384x64, six 64x64 frames), `graphics/object_events/pics/pokemon/{suicune,raikou,entei,celebi,ho_oh,lugia}.png` + `graphics/object_events/palettes/*.pal` | HnS `graphics/object_events/pics/pokemon/{suicune,raikou,entei,celebi,ho_oh,lugia}.png`, copied unchanged (each keeps its own palette) | Art - Overworld Pokemon sprites |
+
+Port script: `tools_hns/art/port_hns_legends.py`; contact sheet: `tools_hns/art/legend_sheet.png`.
