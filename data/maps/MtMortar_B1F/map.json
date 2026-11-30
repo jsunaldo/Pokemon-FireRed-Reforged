@@ -147,6 +147,13 @@
       "elevation": 0,
       "dest_map": "MAP_MT_MORTAR_1F_SOUTH",
       "dest_warp_id": "8"
+    },
+    {
+      "x": 11,
+      "y": 1,
+      "elevation": 0,
+      "dest_map": "MAP_MT_MORTAR_ENTEI_CHAMBER",
+      "dest_warp_id": "0"
     }
   ]
 }
