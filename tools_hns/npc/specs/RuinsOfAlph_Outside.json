@@ -1,0 +1,35 @@
+{
+ "map": "RuinsOfAlph_Outside",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_YOUNGSTER",
+   "x": 25,
+   "y": 21,
+   "movement": "MOVEMENT_TYPE_FACE_UP",
+   "rx": 0,
+   "ry": 0,
+   "script": "RuinsOfAlph_Outside_EventScript_Youngster1"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_FISHER",
+   "x": 28,
+   "y": 32,
+   "movement": "MOVEMENT_TYPE_FACE_DOWN",
+   "rx": 0,
+   "ry": 0,
+   "script": "RuinsOfAlph_Outside_EventScript_Fisher1"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_FISHER",
+   "x": 29,
+   "y": 32,
+   "movement": "MOVEMENT_TYPE_FACE_DOWN",
+   "rx": 0,
+   "ry": 0,
+   "script": "RuinsOfAlph_Outside_EventScript_Fisher2"
+  }
+ ],
+ "asm": "\nRuinsOfAlph_Outside_EventScript_Youngster1::\n\tmsgbox RuinsOfAlph_Outside_Text_Youngster1, MSGBOX_NPC\n\tend\n\nRuinsOfAlph_Outside_Text_Youngster1:\n\t.string \"There are many kinds of UNOWN, so\\n\"\n\t.string \"we use them for our secret codes.$\"\n\nRuinsOfAlph_Outside_EventScript_Fisher1::\n\tmsgbox RuinsOfAlph_Outside_Text_Fisher1, MSGBOX_NPC\n\tend\n\nRuinsOfAlph_Outside_Text_Fisher1:\n\t.string \"While exploring the RUINS, we\\n\"\n\t.string \"suddenly noticed an odd presence.\\p\"\n\t.string \"We all got scared and ran away.\\n\"\n\t.string \"You should be careful too.$\"\n\nRuinsOfAlph_Outside_EventScript_Fisher2::\n\tmsgbox RuinsOfAlph_Outside_Text_Fisher2, MSGBOX_NPC\n\tend\n\nRuinsOfAlph_Outside_Text_Fisher2:\n\t.string \"The RUINS hide a huge secret!\\p\"\n\t.string \"I think so, anyway.$\"\n",
+ "gifts": [],
+ "skips": []
+}

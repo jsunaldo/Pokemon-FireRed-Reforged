@@ -1,0 +1,24 @@
+{
+ "map": "Route30_House",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_BALDING_MAN",
+   "x": 4,
+   "y": 4,
+   "movement": "MOVEMENT_TYPE_NONE",
+   "rx": 0,
+   "ry": 0,
+   "script": "Route30_House_EventScript_BaldMan"
+  }
+ ],
+ "asm": "\nRoute30_House_EventScript_BaldMan::\n\tlock\n\tfaceplayer\n\tgoto_if_set FLAG_JNPC_ROUTE30_BERRYMAN, Route30_House_EventScript_BaldMan_Done\n\tmsgbox Route30_House_Text_BaldMan_Intro, MSGBOX_DEFAULT\n\tcheckitemspace ITEM_CHERI_BERRY, 1\n\tgoto_if_eq VAR_RESULT, FALSE, Route30_House_EventScript_BaldMan_NoRoom\n\tgiveitem ITEM_CHERI_BERRY, 1\n\tsetflag FLAG_JNPC_ROUTE30_BERRYMAN\n\trelease\n\tend\n\nRoute30_House_EventScript_BaldMan_NoRoom:\n\tmsgbox Route30_House_Text_BaldMan_NoRoomText, MSGBOX_DEFAULT\n\trelease\n\tend\n\nRoute30_House_EventScript_BaldMan_Done:\n\tmsgbox Route30_House_Text_BaldMan_After, MSGBOX_DEFAULT\n\trelease\n\tend\n\nRoute30_House_Text_BaldMan_Intro:\n\t.string \"When you follow that path up north,\\n\"\n\t.string \"you will see MR. POKéMON's house.\\p\"\n\t.string \"But before you go, allow me to\\n\"\n\t.string \"tell you about BERRIES!\\p\"\n\t.string \"POKéMON get healthier by eating\\n\"\n\t.string \"BERRIES.\\p\"\n\t.string \"They can even eat BERRIES\\n\"\n\t.string \"they're holding in battle.\\p\"\n\t.string \"Here. I'll share one with you!$\"\n\nRoute30_House_Text_BaldMan_NoRoomText:\n\t.string \"Oh, your BAG is full.\\p\"\n\t.string \"Come back when you've made\\n\"\n\t.string \"room and I'll give it to you.$\"\n\nRoute30_House_Text_BaldMan_After:\n\t.string \"Check trees for BERRIES.\\n\"\n\t.string \"They grow back after a few hours.$\"\n",
+ "gifts": [
+  {
+   "npc": "Route30_House_EventScript_BaldMan",
+   "item": "ITEM_CHERI_BERRY",
+   "qty": 1,
+   "flag": "FLAG_JNPC_ROUTE30_BERRYMAN"
+  }
+ ],
+ "skips": []
+}

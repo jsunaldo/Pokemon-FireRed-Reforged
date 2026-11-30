@@ -35,3 +35,24 @@ GoldenrodCity_DepartmentStore_3F_Items::
 	.2byte ITEM_NONE
 	release
 	end
+
+@ ---- v3-npc ambient NPCs (tools_hns/npc/specs) BEGIN ----
+GoldenrodCity_DepartmentStore_3F_EventScript_Nerd::
+	msgbox GoldenrodCity_DepartmentStore_3F_Text_Nerd, MSGBOX_NPC
+	end
+
+GoldenrodCity_DepartmentStore_3F_Text_Nerd:
+	.string "I, I, I'm really impatient!\p"
+	.string "I use X SPEED in battle to speed up\n"
+	.string "my POKéMON.$"
+
+GoldenrodCity_DepartmentStore_3F_EventScript_Rocker::
+	msgbox GoldenrodCity_DepartmentStore_3F_Text_Rocker, MSGBOX_NPC
+	end
+
+GoldenrodCity_DepartmentStore_3F_Text_Rocker:
+	.string "Hey! When you battle, do you use\n"
+	.string "X SPECIAL?\p"
+	.string "It's awesome. It really jacks up\n"
+	.string "SPECIAL ATTACK!$"
+@ ---- v3-npc END ----

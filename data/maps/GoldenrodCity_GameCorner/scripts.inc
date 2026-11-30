@@ -1,3 +1,63 @@
 GoldenrodCity_GameCorner_MapScripts::
 	.byte 0
 
+@ ---- v3-npc ambient NPCs (tools_hns/npc/specs) BEGIN ----
+GoldenrodCity_GameCorner_EventScript_PokefanM::
+	msgbox GoldenrodCity_GameCorner_Text_PokefanM, MSGBOX_NPC
+	end
+
+GoldenrodCity_GameCorner_Text_PokefanM:
+	.string "I just love this new slot machine.\p"
+	.string "It's more of a challenge than the\n"
+	.string "ones in CELADON.$"
+
+GoldenrodCity_GameCorner_EventScript_PokefanF::
+	msgbox GoldenrodCity_GameCorner_Text_PokefanF, MSGBOX_NPC
+	end
+
+GoldenrodCity_GameCorner_Text_PokefanF:
+	.string "Roulette is my game.\p"
+	.string "I prefer it over the slots because\n"
+	.string "it's easier to figure the odds.\p"
+	.string "But the payout is much lower.$"
+
+GoldenrodCity_GameCorner_EventScript_Gentleman::
+	msgbox GoldenrodCity_GameCorner_Text_Gentleman, MSGBOX_NPC
+	end
+
+GoldenrodCity_GameCorner_Text_Gentleman:
+	.string "I wanted ICE BEAM for my POKéMON.\p"
+	.string "It was hard to get enough coins for\n"
+	.string "it, but it was worth it.$"
+
+GoldenrodCity_GameCorner_EventScript_Pharmacist::
+	msgbox GoldenrodCity_GameCorner_Text_Pharmacist, MSGBOX_NPC
+	end
+
+GoldenrodCity_GameCorner_Text_Pharmacist:
+	.string "I always play this slot machine.\p"
+	.string "It pays out more than others,\n"
+	.string "I think.$"
+
+GoldenrodCity_GameCorner_EventScript_CooltrainerM::
+	msgbox GoldenrodCity_GameCorner_Text_CooltrainerM, MSGBOX_NPC
+	end
+
+GoldenrodCity_GameCorner_Text_CooltrainerM:
+	.string "Life is a gamble. I'm going to pull\n"
+	.string "till I drop!$"
+
+GoldenrodCity_GameCorner_EventScript_Woman::
+	msgbox GoldenrodCity_GameCorner_Text_Woman, MSGBOX_NPC
+	end
+
+GoldenrodCity_GameCorner_Text_Woman:
+	.string "I can't stop winning!$"
+
+GoldenrodCity_GameCorner_EventScript_Hiker::
+	msgbox GoldenrodCity_GameCorner_Text_Hiker, MSGBOX_NPC
+	end
+
+GoldenrodCity_GameCorner_Text_Hiker:
+	.string "Wahahah! The coins keep rolling in!$"
+@ ---- v3-npc END ----

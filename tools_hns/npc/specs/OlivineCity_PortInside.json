@@ -1,0 +1,13 @@
+{
+ "map": "OlivineCity_PortInside",
+ "objects": [],
+ "asm": "",
+ "gifts": [],
+ "skips": [
+  {
+   "index": 0,
+   "script": "OlivinePort_EventScript_Sailor",
+   "why": "engine (S.S. Aqua ferry)"
+  }
+ ]
+}

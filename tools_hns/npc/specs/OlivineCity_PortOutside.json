@@ -1,0 +1,26 @@
+{
+ "map": "OlivineCity_PortOutside",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_FISHER",
+   "x": 12,
+   "y": 5,
+   "movement": "MOVEMENT_TYPE_FACE_UP",
+   "rx": 0,
+   "ry": 0,
+   "script": "OlivineCity_PortOutside_EventScript_Fisherman1"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_FISHER",
+   "x": 21,
+   "y": 6,
+   "movement": "MOVEMENT_TYPE_NONE",
+   "rx": 0,
+   "ry": 0,
+   "script": "OlivineCity_PortOutside_EventScript_Fisherman2"
+  }
+ ],
+ "asm": "OlivineCity_PortOutside_EventScript_Fisherman1::\n\tmsgbox OlivineCity_PortOutside_Text_Fisherman1, MSGBOX_NPC\n\tend\n\nOlivineCity_PortOutside_Text_Fisherman1:\n\t.string \"FAST SHIP S.S.AQUA used to sail\\n\"\n\t.string \"to KANTO only now and then.\\p\"\n\t.string \"But now, it sails almost constantly!$\"\n\nOlivineCity_PortOutside_EventScript_Fisherman2::\n\tmsgbox OlivineCity_PortOutside_Text_Fisherman2, MSGBOX_NPC\n\tend\n\nOlivineCity_PortOutside_Text_Fisherman2:\n\t.string \"Aw yeah, I'm fishin'.$\"\n",
+ "gifts": [],
+ "skips": []
+}

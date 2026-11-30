@@ -1,0 +1,23 @@
+{
+ "map": "Route36",
+ "objects": [],
+ "asm": "",
+ "gifts": [],
+ "skips": [
+  {
+   "index": 0,
+   "script": "Route36_EventScript_Lass",
+   "why": "excluded beast aura text"
+  },
+  {
+   "index": 1,
+   "script": "Route36_EventScript_Arthur",
+   "why": "clock weekday"
+  },
+  {
+   "index": 2,
+   "script": "Route36_EventScript_RockSmashGuy",
+   "why": "plot HM key item"
+  }
+ ]
+}

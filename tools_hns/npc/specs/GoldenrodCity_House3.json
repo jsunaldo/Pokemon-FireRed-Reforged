@@ -1,0 +1,32 @@
+{
+ "map": "GoldenrodCity_House3",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_FAT_MAN",
+   "x": 7,
+   "y": 4,
+   "movement": "MOVEMENT_TYPE_FACE_DOWN",
+   "rx": 0,
+   "ry": 0,
+   "script": "GoldenrodCity_House3_EventScript_PokefanM"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_LITTLE_GIRL",
+   "x": 7,
+   "y": 7,
+   "movement": "MOVEMENT_TYPE_WANDER_AROUND",
+   "rx": 1,
+   "ry": 1,
+   "script": "GoldenrodCity_House3_EventScript_Twin"
+  }
+ ],
+ "asm": "GoldenrodCity_House3_EventScript_PokefanM::\n\tmsgbox GoldenrodCity_House3_Text_PokefanM, MSGBOX_NPC\n\tend\n\nGoldenrodCity_House3_Text_PokefanM:\n\t.string \"I keep losing in battles, and my\\n\"\n\t.string \"POK\u00e9MON end up fainting.\\p\"\n\t.string \"Maybe that's why my POK\u00e9MON don't\\n\"\n\t.string \"like me much...$\"\n\nGoldenrodCity_House3_EventScript_Twin::\n\tmsgbox GoldenrodCity_House3_Text_Twin, MSGBOX_NPC\n\tend\n\nGoldenrodCity_House3_Text_Twin:\n\t.string \"When I use an item on my POK\u00e9MON,\\n\"\n\t.string \"it acts really glad!$\"\n",
+ "gifts": [],
+ "skips": [
+  {
+   "index": 0,
+   "script": "VerdanturfTown_FriendshipRatersHouse_EventScript_FriendshipRater",
+   "why": "engine friendship special missing"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "map": "Gate_EcruteakCity_Route42",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_POLICEMAN",
+   "x": 6,
+   "y": 2,
+   "movement": "MOVEMENT_TYPE_NONE",
+   "rx": 0,
+   "ry": 0,
+   "script": "Gate_EcruteakCity_Route42_EventScript_Officer"
+  }
+ ],
+ "asm": "Gate_EcruteakCity_Route42_EventScript_Officer::\n\tmsgbox Gate_EcruteakCity_Route42_Text_Officer, MSGBOX_NPC\n\tend\n\nGate_EcruteakCity_Route42_Text_Officer:\n\t.string \"MT.MORTAR is like a maze\\n\"\n\t.string \"inside.\\p\"\n\t.string \"Be careful. Don't get lost\\n\"\n\t.string \"in there.$\"\n",
+ "gifts": [],
+ "skips": []
+}

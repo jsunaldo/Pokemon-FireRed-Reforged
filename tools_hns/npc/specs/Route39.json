@@ -1,0 +1,23 @@
+{
+ "map": "Route39",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_WOMAN_3",
+   "x": 37,
+   "y": 30,
+   "movement": "MOVEMENT_TYPE_LOOK_AROUND",
+   "rx": 0,
+   "ry": 0,
+   "script": "Route39_EventScript_Woman"
+  }
+ ],
+ "asm": "Route39_EventScript_Woman::\n\tmsgbox Route39_Text_Woman, MSGBOX_NPC\n\tend\n\nRoute39_Text_Woman:\n\t.string \"That shadow... Maybe it was a giant\\n\"\n\t.string \"PIDGEY?$\"\n",
+ "gifts": [],
+ "skips": [
+  {
+   "index": 1,
+   "script": "NULL",
+   "why": "phone (match call)"
+  }
+ ]
+}

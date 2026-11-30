@@ -1,0 +1,28 @@
+{
+ "map": "GoldenrodCity_DepartmentStore_6F",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_BUG_CATCHER",
+   "x": 11,
+   "y": 8,
+   "movement": "MOVEMENT_TYPE_FACE_RIGHT",
+   "rx": 0,
+   "ry": 0,
+   "script": "GoldenrodCity_DepartmentStore_6F_EventScript_Nerd"
+  }
+ ],
+ "asm": "GoldenrodCity_DepartmentStore_6F_EventScript_Nerd::\n\tmsgbox GoldenrodCity_DepartmentStore_6F_Text_Nerd, MSGBOX_NPC\n\tend\n\nGoldenrodCity_DepartmentStore_6F_Text_Nerd:\n\t.string \"If you're tired, try the vending\\n\"\n\t.string \"machine's drinks.\\p\"\n\t.string \"Your POK\u00e9MON will love them too.$\"\n",
+ "gifts": [],
+ "skips": [
+  {
+   "index": 1,
+   "script": "GoldenrodDeptStore6_EventScript_Lass",
+   "why": "radio"
+  },
+  {
+   "index": 2,
+   "script": "GoldenrodCity_DepartmentStore_6F_EventScript_Jose",
+   "why": "mon-gift trade"
+  }
+ ]
+}

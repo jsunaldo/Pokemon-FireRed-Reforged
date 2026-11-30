@@ -12,3 +12,31 @@ GoldenrodCity_DepartmentStoreBasement_EventScript_Elevator::
 	goto GoldenrodDeptElevator_EventScript_Ride
 	end
 
+@ ---- v3-npc ambient NPCs (tools_hns/npc/specs) BEGIN ----
+GoldenrodCity_DepartmentStoreBasement_EventScript_BlackBelt2::
+	msgbox GoldenrodCity_DepartmentStoreBasement_Text_BlackBelt2, MSGBOX_NPC
+	end
+
+GoldenrodCity_DepartmentStoreBasement_Text_BlackBelt2:
+	.string "I lose my passion for work if\n"
+	.string "someone's watching.\p"
+	.string "Come on, kid, scoot!$"
+
+GoldenrodCity_DepartmentStoreBasement_EventScript_BlackBelt1::
+	msgbox GoldenrodCity_DepartmentStoreBasement_Text_BlackBelt1, MSGBOX_NPC
+	end
+
+GoldenrodCity_DepartmentStoreBasement_Text_BlackBelt1:
+	.string "Hey, kid! You're holding us up!\p"
+	.string "Our policy is to work behind the\n"
+	.string "scenes where no one can see us!$"
+
+GoldenrodCity_DepartmentStoreBasement_EventScript_BlackBelt3::
+	msgbox GoldenrodCity_DepartmentStoreBasement_Text_BlackBelt3, MSGBOX_NPC
+	end
+
+GoldenrodCity_DepartmentStoreBasement_Text_BlackBelt3:
+	.string "Oohah! Oohah!\p"
+	.string "The stuff on the ground's junk.\n"
+	.string "Take it if you want it!$"
+@ ---- v3-npc END ----

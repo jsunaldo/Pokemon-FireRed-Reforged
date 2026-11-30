@@ -1,0 +1,13 @@
+{
+ "map": "Route34",
+ "objects": [],
+ "asm": "",
+ "gifts": [],
+ "skips": [
+  {
+   "index": 11,
+   "script": "Route34_EventScript_DaycareMan",
+   "why": "excluded Day-Care"
+  }
+ ]
+}

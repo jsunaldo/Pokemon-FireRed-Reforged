@@ -1,0 +1,26 @@
+{
+ "map": "Route39_Barn",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_LITTLE_GIRL",
+   "x": 12,
+   "y": 5,
+   "movement": "MOVEMENT_TYPE_NONE",
+   "rx": 0,
+   "ry": 0,
+   "script": "Route39_Barn_EventScript_Twins"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_LITTLE_GIRL",
+   "x": 14,
+   "y": 5,
+   "movement": "MOVEMENT_TYPE_NONE",
+   "rx": 0,
+   "ry": 0,
+   "script": "Route39_Barn_EventScript_Twins"
+  }
+ ],
+ "asm": "Route39_Barn_EventScript_Twins::\n\tmsgbox Route39_Barn_Text_Twins, MSGBOX_NPC\n\tend\n\nRoute39_Barn_Text_Twins:\n\t.string \"MOOMOO is all better!\\n\"\n\t.string \"She's eating up a storm.$\"\n",
+ "gifts": [],
+ "skips": []
+}

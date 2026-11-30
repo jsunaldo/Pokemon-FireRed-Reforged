@@ -18,3 +18,16 @@ Route33_Text_HikerAnthony2Beaten:
 Route33_Text_HikerAnthony2After:
 	.string "We HIKERS are at our best\n"
 	.string "in the mountains.$"
+
+@ ---- v3-npc ambient NPCs (tools_hns/npc/specs) BEGIN ----
+Route33_EventScript_Lass::
+	msgbox Route33_Text_Lass, MSGBOX_NPC
+	end
+
+Route33_Text_Lass:
+	.string "Pant, pant...\p"
+	.string "That cave was bigger than\n"
+	.string "I'd expected.\p"
+	.string "I got too tired exploring\n"
+	.string "for MARILL, so I came outside.$"
+@ ---- v3-npc END ----

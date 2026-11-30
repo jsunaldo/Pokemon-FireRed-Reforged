@@ -1,0 +1,24 @@
+{
+ "map": "Route28_House",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_COOLTRAINER_F",
+   "x": 4,
+   "y": 4,
+   "movement": "MOVEMENT_TYPE_FACE_DOWN_AND_RIGHT",
+   "rx": 0,
+   "ry": 0,
+   "script": "Route28_House_EventScript_Celebrity"
+  }
+ ],
+ "asm": "\nRoute28_House_EventScript_Celebrity::\n\tlock\n\tfaceplayer\n\tgoto_if_set FLAG_JNPC_ROUTE28_CELEBRITY, Route28_House_EventScript_Celebrity_Done\n\tmsgbox Route28_House_Text_Celebrity_Intro, MSGBOX_DEFAULT\n\tcheckitemspace ITEM_TM47_STEEL_WING, 1\n\tgoto_if_eq VAR_RESULT, FALSE, Route28_House_EventScript_Celebrity_NoRoom\n\tgiveitem ITEM_TM47_STEEL_WING, 1\n\tsetflag FLAG_JNPC_ROUTE28_CELEBRITY\n\trelease\n\tend\n\nRoute28_House_EventScript_Celebrity_NoRoom:\n\tmsgbox Route28_House_Text_Celebrity_NoRoomText, MSGBOX_DEFAULT\n\trelease\n\tend\n\nRoute28_House_EventScript_Celebrity_Done:\n\tmsgbox Route28_House_Text_Celebrity_After, MSGBOX_DEFAULT\n\trelease\n\tend\n\nRoute28_House_Text_Celebrity_Intro:\n\t.string \"Oh, dear. You've found me.\\p\"\n\t.string \"Please don't tell anyone about me.\\p\"\n\t.string \"I'll give you this for keeping my\\n\"\n\t.string \"secret. Please?$\"\n\nRoute28_House_Text_Celebrity_NoRoomText:\n\t.string \"Oh, your BAG is full.\\p\"\n\t.string \"Come back when you've made\\n\"\n\t.string \"room and I'll give it to you.$\"\n\nRoute28_House_Text_Celebrity_After:\n\t.string \"It's tough being a top celebrity.\\p\"\n\t.string \"Everywhere I go, people chase me.\\p\"\n\t.string \"I just want to be left alone.$\"\n",
+ "gifts": [
+  {
+   "npc": "Route28_House_EventScript_Celebrity",
+   "item": "ITEM_TM47_STEEL_WING",
+   "qty": 1,
+   "flag": "FLAG_JNPC_ROUTE28_CELEBRITY"
+  }
+ ],
+ "skips": []
+}

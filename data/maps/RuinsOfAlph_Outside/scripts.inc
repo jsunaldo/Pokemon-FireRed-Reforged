@@ -36,3 +36,31 @@ RuinsOfAlph_Outside_Text_SuperNerdStan_After:
 	.string "It's also not known if the POKéMON\n"
 	.string "statues have any meaning.\p"
 	.string "It's all one big mystery...$"
+
+@ ---- v3-npc ambient NPCs (tools_hns/npc/specs) BEGIN ----
+RuinsOfAlph_Outside_EventScript_Youngster1::
+	msgbox RuinsOfAlph_Outside_Text_Youngster1, MSGBOX_NPC
+	end
+
+RuinsOfAlph_Outside_Text_Youngster1:
+	.string "There are many kinds of UNOWN, so\n"
+	.string "we use them for our secret codes.$"
+
+RuinsOfAlph_Outside_EventScript_Fisher1::
+	msgbox RuinsOfAlph_Outside_Text_Fisher1, MSGBOX_NPC
+	end
+
+RuinsOfAlph_Outside_Text_Fisher1:
+	.string "While exploring the RUINS, we\n"
+	.string "suddenly noticed an odd presence.\p"
+	.string "We all got scared and ran away.\n"
+	.string "You should be careful too.$"
+
+RuinsOfAlph_Outside_EventScript_Fisher2::
+	msgbox RuinsOfAlph_Outside_Text_Fisher2, MSGBOX_NPC
+	end
+
+RuinsOfAlph_Outside_Text_Fisher2:
+	.string "The RUINS hide a huge secret!\p"
+	.string "I think so, anyway.$"
+@ ---- v3-npc END ----

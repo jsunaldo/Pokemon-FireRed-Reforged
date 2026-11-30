@@ -18,3 +18,39 @@ Route31_Text_BugCatcherWade1_After:
 	.string "you have six with you.\p"
 	.string "If you catch one, it'll go to\n"
 	.string "your BOX automatically.$"
+
+@ ---- v3-npc ambient NPCs (tools_hns/npc/specs) BEGIN ----
+Route31_EventScript_Youngster::
+	msgbox Route31_Text_Youngster, MSGBOX_NPC
+	end
+
+Route31_Text_Youngster:
+	.string "DARK CAVE is pitch black.\p"
+	.string "If POKéMON could light it up,\n"
+	.string "I'd explore it.$"
+
+Route31_EventScript_SleepyMan::
+	msgbox Route31_Text_SleepyMan, MSGBOX_NPC
+	end
+
+Route31_Text_SleepyMan:
+	.string "Hnuurg... Huh?\p"
+	.string "I walked too far today looking\n"
+	.string "for POKéMON.\p"
+	.string "My feet hurt and I'm sleepy.\p"
+	.string "If I were a wild POKéMON, I'd\n"
+	.string "be easy to catch.\p"
+	.string "Zzzz.$"
+
+Route31_EventScript_Boy::
+	msgbox Route31_Text_Boy, MSGBOX_NPC
+	end
+
+Route31_Text_Boy:
+	.string "I found a good POKéMON in DARK\n"
+	.string "CAVE.\p"
+	.string "I'm going to raise it to take\n"
+	.string "on FALKNER.\p"
+	.string "He's the leader of VIOLET\n"
+	.string "CITY's GYM.$"
+@ ---- v3-npc END ----

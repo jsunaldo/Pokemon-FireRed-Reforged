@@ -1,0 +1,26 @@
+{
+ "map": "OlivineCity_Gym",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_COOLTRAINER_F",
+   "x": 5,
+   "y": 10,
+   "movement": "MOVEMENT_TYPE_FACE_RIGHT",
+   "rx": 0,
+   "ry": 0,
+   "script": "OlivineCity_Gym_EventScript_Lass"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_GENTLEMAN",
+   "x": 11,
+   "y": 14,
+   "movement": "MOVEMENT_TYPE_FACE_LEFT",
+   "rx": 0,
+   "ry": 0,
+   "script": "OlivineCity_Gym_EventScript_Gent"
+  }
+ ],
+ "asm": "OlivineCity_Gym_EventScript_Lass::\n\tmsgbox OlivineCity_Gym_Text_Lass, MSGBOX_NPC\n\tend\n\nOlivineCity_Gym_Text_Lass:\n\t.string \"Giggle... A CHAMPION from KANTO!\\p\"\n\t.string \"JASMINE is gentle, but her STEEL\\n\"\n\t.string \"POK\u00e9MON are tough. Good luck!$\"\n\nOlivineCity_Gym_EventScript_Gent::\n\tmsgbox OlivineCity_Gym_Text_Gent, MSGBOX_NPC\n\tend\n\nOlivineCity_Gym_Text_Gent:\n\t.string \"I knew you'd come here.\\p\"\n\t.string \"JASMINE is a GYM LEADER. Battle\\n\"\n\t.string \"is battle, even for a CHAMPION.\\p\"\n\t.string \"Go for it!$\"\n",
+ "gifts": [],
+ "skips": []
+}

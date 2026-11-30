@@ -1,0 +1,13 @@
+{
+ "map": "CianwoodHouse3",
+ "objects": [],
+ "asm": "",
+ "gifts": [],
+ "skips": [
+  {
+   "index": 0,
+   "script": "CianwoodCity_EventScript_Kirk",
+   "why": "mon-gift"
+  }
+ ]
+}

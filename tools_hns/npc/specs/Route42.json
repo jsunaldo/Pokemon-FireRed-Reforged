@@ -1,0 +1,18 @@
+{
+ "map": "Route42",
+ "objects": [],
+ "asm": "",
+ "gifts": [],
+ "skips": [
+  {
+   "index": 3,
+   "script": "Route42_EventScript_Tully",
+   "why": "trainer"
+  },
+  {
+   "index": 18,
+   "script": "NULL",
+   "why": "plot (Eusine/beasts)"
+  }
+ ]
+}

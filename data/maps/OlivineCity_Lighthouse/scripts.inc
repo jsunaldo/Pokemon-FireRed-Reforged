@@ -161,3 +161,24 @@ OlivineLighthouse_Text_SailorErnestAfter:
 	.string "strong.\p"
 	.string "A LEADER also needs to be\n"
 	.string "compassionate.$"
+
+@ ---- v3-npc ambient NPCs (tools_hns/npc/specs) BEGIN ----
+OlivineCity_Lighthouse_EventScript_PokefanF::
+	msgbox OlivineCity_Lighthouse_Text_PokefanF, MSGBOX_NPC
+	end
+
+OlivineCity_Lighthouse_Text_PokefanF:
+	.string "In the past, POKéMON used to light\n"
+	.string "the sea around OLIVINE at night.\p"
+	.string "The LIGHTHOUSE was built in honor\n"
+	.string "of those noble POKéMON.$"
+
+OlivineCity_Lighthouse_EventScript_Sailor1F::
+	msgbox OlivineCity_Lighthouse_Text_Sailor1F, MSGBOX_NPC
+	end
+
+OlivineCity_Lighthouse_Text_Sailor1F:
+	.string "People train at this LIGHTHOUSE.\p"
+	.string "It's not easy to climb with all\n"
+	.string "the trainers waiting inside.$"
+@ ---- v3-npc END ----

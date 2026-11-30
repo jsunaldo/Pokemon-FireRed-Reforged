@@ -1,0 +1,24 @@
+{
+ "map": "OlivineCity_House3",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_FISHER",
+   "x": 4,
+   "y": 4,
+   "movement": "MOVEMENT_TYPE_NONE",
+   "rx": 0,
+   "ry": 0,
+   "script": "OlivineCity_House3_EventScript_FishingGuru"
+  }
+ ],
+ "asm": "OlivineCity_House3_EventScript_FishingGuru::\n\tlock\n\tfaceplayer\n\tcheckitem ITEM_GOOD_ROD\n\tgoto_if_eq VAR_RESULT, TRUE, OlivineCity_House3_EventScript_FishingGuruHave\n\tgoto_if_set FLAG_JNPC_OLIVINEHOUSE3_FISHER, OlivineCity_House3_EventScript_FishingGuruHave\n\tcheckitemspace ITEM_GOOD_ROD, 1\n\tgoto_if_eq VAR_RESULT, FALSE, OlivineCity_House3_EventScript_FishingGuruNoRoom\n\tmsgbox OlivineCity_House3_Text_Offer, MSGBOX_DEFAULT\n\tgiveitem ITEM_GOOD_ROD, 1\n\tsetflag FLAG_JNPC_OLIVINEHOUSE3_FISHER\n\tmsgbox OlivineCity_House3_Text_Gave, MSGBOX_DEFAULT\n\trelease\n\tend\n\nOlivineCity_House3_EventScript_FishingGuruHave::\n\tmsgbox OlivineCity_House3_Text_Have, MSGBOX_DEFAULT\n\trelease\n\tend\n\nOlivineCity_House3_EventScript_FishingGuruNoRoom::\n\tmsgbox OlivineCity_House3_Text_NoRoom, MSGBOX_DEFAULT\n\trelease\n\tend\n\nOlivineCity_House3_Text_Offer:\n\t.string \"OLIVINE is on the sea!\\p\"\n\t.string \"And if it's on the sea, there\\n\"\n\t.string \"are bound to be fish!\\p\"\n\t.string \"I've fished here for 30 years.\\n\"\n\t.string \"A CHAMPION ought to know the\\l\"\n\t.string \"sea's bounty. Take this ROD!$\"\n\nOlivineCity_House3_Text_Gave:\n\t.string \"Fish aren't only found in the\\n\"\n\t.string \"sea, they're wherever there's\\l\"\n\t.string \"water.$\"\n\nOlivineCity_House3_Text_Have:\n\t.string \"How are things?\\n\"\n\t.string \"Did you land the big one?$\"\n\nOlivineCity_House3_Text_NoRoom:\n\t.string \"Your PACK is full. Make some\\n\"\n\t.string \"room and come see me again.$\"\n",
+ "gifts": [
+  {
+   "npc": "OlivineCity_House3_EventScript_FishingGuru",
+   "item": "ITEM_GOOD_ROD",
+   "qty": 1,
+   "flag": "FLAG_JNPC_OLIVINEHOUSE3_FISHER"
+  }
+ ],
+ "skips": []
+}

@@ -1,0 +1,26 @@
+{
+ "map": "OlivineCity_Lighthouse",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_WOMAN_3",
+   "x": 19,
+   "y": 9,
+   "movement": "MOVEMENT_TYPE_LOOK_AROUND",
+   "rx": 0,
+   "ry": 0,
+   "script": "OlivineCity_Lighthouse_EventScript_PokefanF"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_SAILOR",
+   "x": 5,
+   "y": 3,
+   "movement": "MOVEMENT_TYPE_LOOK_AROUND",
+   "rx": 0,
+   "ry": 0,
+   "script": "OlivineCity_Lighthouse_EventScript_Sailor1F"
+  }
+ ],
+ "asm": "OlivineCity_Lighthouse_EventScript_PokefanF::\n\tmsgbox OlivineCity_Lighthouse_Text_PokefanF, MSGBOX_NPC\n\tend\n\nOlivineCity_Lighthouse_Text_PokefanF:\n\t.string \"In the past, POK\u00e9MON used to light\\n\"\n\t.string \"the sea around OLIVINE at night.\\p\"\n\t.string \"The LIGHTHOUSE was built in honor\\n\"\n\t.string \"of those noble POK\u00e9MON.$\"\n\nOlivineCity_Lighthouse_EventScript_Sailor1F::\n\tmsgbox OlivineCity_Lighthouse_Text_Sailor1F, MSGBOX_NPC\n\tend\n\nOlivineCity_Lighthouse_Text_Sailor1F:\n\t.string \"People train at this LIGHTHOUSE.\\p\"\n\t.string \"It's not easy to climb with all\\n\"\n\t.string \"the trainers waiting inside.$\"\n",
+ "gifts": [],
+ "skips": []
+}

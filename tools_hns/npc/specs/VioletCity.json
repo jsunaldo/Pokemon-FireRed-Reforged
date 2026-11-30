@@ -1,0 +1,55 @@
+{
+ "map": "VioletCity",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_WOMAN_2",
+   "x": 32,
+   "y": 48,
+   "movement": "MOVEMENT_TYPE_WANDER_AROUND",
+   "rx": 2,
+   "ry": 2,
+   "script": "VioletCity_EventScript_Lass"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_BOY",
+   "x": 28,
+   "y": 25,
+   "movement": "MOVEMENT_TYPE_LOOK_AROUND",
+   "rx": 1,
+   "ry": 1,
+   "script": "VioletCity_EventScript_Boy"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_OLD_MAN_2",
+   "x": 28,
+   "y": 36,
+   "movement": "MOVEMENT_TYPE_WANDER_AROUND",
+   "rx": 1,
+   "ry": 1,
+   "script": "VioletCity_EventScript_Gramps"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_YOUNGSTER",
+   "x": 10,
+   "y": 27,
+   "movement": "MOVEMENT_TYPE_WANDER_AROUND",
+   "rx": 0,
+   "ry": 0,
+   "script": "VioletCity_EventScript_Youngster"
+  }
+ ],
+ "asm": "\nVioletCity_EventScript_Lass::\n\tmsgbox VioletCity_Text_Lass, MSGBOX_NPC\n\tend\n\nVioletCity_Text_Lass:\n\t.string \"Ghosts are rumored to appear\\n\"\n\t.string \"in SPROUT TOWER.\\p\"\n\t.string \"Normal-type moves can't touch\\n\"\n\t.string \"them, so bring something else.$\"\n\nVioletCity_EventScript_Boy::\n\tmsgbox VioletCity_Text_Boy, MSGBOX_NPC\n\tend\n\nVioletCity_Text_Boy:\n\t.string \"Hey, you're a POKéMON trainer?\\p\"\n\t.string \"If you head to the ACADEMY,\\n\"\n\t.string \"you might learn something new!$\"\n\nVioletCity_EventScript_Gramps::\n\tmsgbox VioletCity_Text_Gramps, MSGBOX_NPC\n\tend\n\nVioletCity_Text_Gramps:\n\t.string \"FALKNER, from the VIOLET\\n\"\n\t.string \"POKéMON GYM, is a fine trainer!\\p\"\n\t.string \"He inherited his father's gym\\n\"\n\t.string \"and has done a great job with\\l\"\n\t.string \"it.$\"\n\nVioletCity_EventScript_Youngster::\n\tmsgbox VioletCity_Text_Youngster, MSGBOX_NPC\n\tend\n\nVioletCity_Text_Youngster:\n\t.string \"I saw a wiggly tree up ahead!\\p\"\n\t.string \"If you touch it, it squirms\\n\"\n\t.string \"and dances! Cool!$\"\n",
+ "gifts": [],
+ "skips": [
+  {
+   "index": 3,
+   "script": "VioletCity_EventScript_Earl",
+   "why": "plot (guided tour to school)"
+  },
+  {
+   "index": 30,
+   "script": "(null)",
+   "why": "plot (kimono girl)"
+  }
+ ]
+}

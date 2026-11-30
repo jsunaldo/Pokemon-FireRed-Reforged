@@ -1,0 +1,43 @@
+{
+ "map": "IlexForest",
+ "objects": [],
+ "asm": "",
+ "gifts": [],
+ "skips": [
+  {
+   "index": 0,
+   "script": "IlexForest_EventScript_Boss",
+   "why": "plot"
+  },
+  {
+   "index": 1,
+   "script": "IlexForest_EventScript_Apprentice",
+   "why": "plot"
+  },
+  {
+   "index": 4,
+   "script": "IlexForest_EventScript_Picnicker",
+   "why": "excluded Celebi"
+  },
+  {
+   "index": 5,
+   "script": "IlexForest_EventScript_HeadbuttMoveTutor",
+   "why": "engine tutor missing, headbutt"
+  },
+  {
+   "index": 33,
+   "script": "",
+   "why": "excluded Celebi"
+  },
+  {
+   "index": 35,
+   "script": "",
+   "why": "excluded Celebi"
+  },
+  {
+   "index": 36,
+   "script": "VerdanturfTown_PokemonCenter_1F_EventScript_FuryCutterTutor",
+   "why": "engine tutor missing"
+  }
+ ]
+}

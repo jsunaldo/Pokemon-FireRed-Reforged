@@ -65,3 +65,23 @@ Route30_Text_YoungsterMikeyAfter:
 	.string "really tough.\p"
 	.string "I'm going to battle other\n"
 	.string "people to get better.$"
+
+@ ---- v3-npc ambient NPCs (tools_hns/npc/specs) BEGIN ----
+Route30_EventScript_Boy::
+	msgbox Route30_Text_Boy, MSGBOX_NPC
+	end
+
+Route30_Text_Boy:
+	.string "Everyone's having fun\n"
+	.string "battling!\p"
+	.string "You should too!$"
+
+Route30_EventScript_Girl::
+	msgbox Route30_Text_Girl, MSGBOX_NPC
+	end
+
+Route30_Text_Girl:
+	.string "I'm not a trainer.\p"
+	.string "But if you look one in the\n"
+	.string "eyes, prepare to battle.$"
+@ ---- v3-npc END ----

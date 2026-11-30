@@ -1,3 +1,56 @@
 CianwoodCity_MapScripts::
 	.byte 0
 
+@ ---- v3-npc ambient NPCs (tools_hns/npc/specs) BEGIN ----
+CianwoodCity_EventScript_PokefanM::
+	msgbox CianwoodCity_Text_PokefanM, MSGBOX_NPC
+	end
+
+CianwoodCity_Text_PokefanM:
+	.string "Boulders to the north of town can\n"
+	.string "be broken.\p"
+	.string "They may be hiding something.\p"
+	.string "A PICKAXE would make short work\n"
+	.string "of them.$"
+
+CianwoodCity_EventScript_Youngster::
+	msgbox CianwoodCity_Text_Youngster, MSGBOX_NPC
+	end
+
+CianwoodCity_Text_Youngster:
+	.string "With a FLY WHISTLE, you can get back\n"
+	.string "to OLIVINE instantly.$"
+
+CianwoodCity_EventScript_Lass::
+	msgbox CianwoodCity_Text_Lass, MSGBOX_NPC
+	end
+
+CianwoodCity_Text_Lass:
+	.string "CHUCK, the GYM LEADER, spars with\n"
+	.string "his fighting POKéMON.$"
+
+CianwoodCity_EventScript_ChucksWife::
+	lock
+	faceplayer
+	goto_if_set FLAG_BADGE_JOHTO_STORM, CianwoodCity_EventScript_ChucksWifeBeaten
+	msgbox CianwoodCity_Text_ChucksWifeCrossedSea, MSGBOX_DEFAULT
+	release
+	end
+
+CianwoodCity_EventScript_ChucksWifeBeaten::
+	msgbox CianwoodCity_Text_ChucksWifeChubby, MSGBOX_DEFAULT
+	release
+	end
+
+CianwoodCity_Text_ChucksWifeCrossedSea:
+	.string "You crossed the sea to get here?\p"
+	.string "That must have been hard.\p"
+	.string "If you take on my husband, go\n"
+	.string "easy on him. He bruises easily!$"
+
+CianwoodCity_Text_ChucksWifeChubby:
+	.string "My husband lost to you, so he needs\n"
+	.string "to train harder.\p"
+	.string "That's good, since he was getting\n"
+	.string "a little chubby.$"
+@ ---- v3-npc END ----

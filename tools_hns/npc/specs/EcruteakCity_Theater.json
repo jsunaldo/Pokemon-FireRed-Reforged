@@ -1,0 +1,96 @@
+{
+ "map": "EcruteakCity_Theater",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_LASS",
+   "x": 7,
+   "y": 2,
+   "movement": "MOVEMENT_TYPE_NONE",
+   "rx": 0,
+   "ry": 0,
+   "script": "EcruteakCity_Theater_EventScript_KimonoGirl"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_LASS",
+   "x": 5,
+   "y": 3,
+   "movement": "MOVEMENT_TYPE_NONE",
+   "rx": 0,
+   "ry": 0,
+   "script": "EcruteakCity_Theater_EventScript_KimonoGirl"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_LASS",
+   "x": 13,
+   "y": 2,
+   "movement": "MOVEMENT_TYPE_NONE",
+   "rx": 0,
+   "ry": 0,
+   "script": "EcruteakCity_Theater_EventScript_KimonoGirl"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_LASS",
+   "x": 15,
+   "y": 3,
+   "movement": "MOVEMENT_TYPE_NONE",
+   "rx": 0,
+   "ry": 0,
+   "script": "EcruteakCity_Theater_EventScript_KimonoGirl"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_LASS",
+   "x": 10,
+   "y": 3,
+   "movement": "MOVEMENT_TYPE_NONE",
+   "rx": 0,
+   "ry": 0,
+   "script": "EcruteakCity_Theater_EventScript_Zuki"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_OLD_WOMAN",
+   "x": 7,
+   "y": 11,
+   "movement": "MOVEMENT_TYPE_FACE_UP",
+   "rx": 0,
+   "ry": 0,
+   "script": "EcruteakCity_Theater_EventScript_Granny"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_OLD_MAN_1",
+   "x": 3,
+   "y": 9,
+   "movement": "MOVEMENT_TYPE_FACE_UP",
+   "rx": 0,
+   "ry": 0,
+   "script": "EcruteakCity_Theater_EventScript_Gramps"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_LITTLE_GIRL",
+   "x": 5,
+   "y": 11,
+   "movement": "MOVEMENT_TYPE_FACE_UP",
+   "rx": 0,
+   "ry": 0,
+   "script": "EcruteakCity_Theater_EventScript_Girl"
+  }
+ ],
+ "asm": "EcruteakCity_Theater_EventScript_KimonoGirl::\n\tmsgbox EcruteakCity_Theater_Text_KimonoDone, MSGBOX_NPC\n\tend\n\nEcruteakCity_Theater_Text_KimonoDone:\n\t.string \"We are rehearsing a dance.$\"\n\nEcruteakCity_Theater_EventScript_Zuki::\n\tmsgbox EcruteakCity_Theater_Text_Zuki, MSGBOX_NPC\n\tend\n\nEcruteakCity_Theater_Text_Zuki:\n\t.string \"For KIMONO GIRLS like me,\\n\"\n\t.string \"dancing is everything.\\p\"\n\t.string \"I have never gone a day\\n\"\n\t.string \"without a dance practice.\\p\"\n\t.string \"POK\u00e9MON are the same.\\n\"\n\t.string \"They grow with you little\\l\"\n\t.string \"by little each day.$\"\n\nEcruteakCity_Theater_EventScript_Granny::\n\tmsgbox EcruteakCity_Theater_Text_Granny, MSGBOX_NPC\n\tend\n\nEcruteakCity_Theater_Text_Granny:\n\t.string \"That gentleman is always with his\\n\"\n\t.string \"PSYDUCK.\\p\"\n\t.string \"He says he wants a POK\u00e9MON that\\n\"\n\t.string \"can swim and dance.\\p\"\n\t.string \"Is he trying to make a POK\u00e9MON\\n\"\n\t.string \"that stars in synchronized\\l\"\n\t.string \"swimming?$\"\n\nEcruteakCity_Theater_EventScript_Gramps::\n\tmsgbox EcruteakCity_Theater_Text_Gramps, MSGBOX_NPC\n\tend\n\nEcruteakCity_Theater_Text_Gramps:\n\t.string \"The KIMONO GIRLS are so\\n\"\n\t.string \"beautiful...\\p\"\n\t.string \"But they have to go through\\n\"\n\t.string \"rigorous training.\\l\"\n\t.string \"And they have to learn to follow\\l\"\n\t.string \"customs before appearing in\\l\"\n\t.string \"public.\\p\"\n\t.string \"But if you love something,\\n\"\n\t.string \"anything is possible.$\"\n\nEcruteakCity_Theater_EventScript_Girl::\n\tmsgbox EcruteakCity_Theater_Text_Girl, MSGBOX_NPC\n\tend\n\nEcruteakCity_Theater_Text_Girl:\n\t.string \"The KIMONO GIRLS are my big\\n\"\n\t.string \"sisters! I'll be like them one\\l\"\n\t.string \"day!$\"\n",
+ "gifts": [],
+ "skips": [
+  {
+   "index": 6,
+   "script": "EcruteakCity_Theater_EventScript_SurfGuy",
+   "why": "hm (Surf gift)"
+  },
+  {
+   "index": 7,
+   "script": "EcruteakCity_Theater_EventScript_Boy",
+   "why": "plot"
+  },
+  {
+   "index": 11,
+   "script": "EcruteakCity_Theater_EventScript_Rocket",
+   "why": "plot/trainer"
+  }
+ ]
+}
