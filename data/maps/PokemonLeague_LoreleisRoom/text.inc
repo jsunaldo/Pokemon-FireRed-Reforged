@@ -39,3 +39,18 @@ PokemonLeague_LoreleisRoom_Text_RematchLocked::
 	.string "command KANTO.\p"
 	.string "Defeat all eight GYM LEADERS in\n"
 	.string "rematch, then return to us.$"
+
+PokemonLeague_LoreleisRoom_Text_R2Intro::
+    .string "WILL: I am WILL of the ELITE FOUR.\p"
+    .string "I trained in JOHTO, and now I have come\nhome to the INDIGO PLATEAU.\p"
+    .string "My POKéMON have already seen how this\nbattle ends. They saw you losing.$"
+
+PokemonLeague_LoreleisRoom_Text_R2Defeat::
+    .string "My POKéMON saw it wrong?\n…How could that be?$"
+
+PokemonLeague_LoreleisRoom_Text_R2PostBattle::
+    .string "Not even my POKéMON saw you coming.\p"
+    .string "Go on. The next room is KOGA's.$"
+
+PokemonLeague_LoreleisRoom_Text_R2Cleared::
+    .string "WILL: I still see a strong future\nfor you. Keep climbing.$"

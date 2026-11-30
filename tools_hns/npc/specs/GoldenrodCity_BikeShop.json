@@ -1,0 +1,23 @@
+{
+ "map": "GoldenrodCity_BikeShop",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_BALDING_MAN",
+   "x": 4,
+   "y": 4,
+   "movement": "MOVEMENT_TYPE_FACE_UP",
+   "rx": 0,
+   "ry": 0,
+   "script": "GoldenrodCity_BikeShop_EventScript_Clerk"
+  }
+ ],
+ "asm": "GoldenrodCity_BikeShop_EventScript_Clerk::\n\tmsgbox GoldenrodCity_BikeShop_Text_Clerk, MSGBOX_NPC\n\tend\n\nGoldenrodCity_BikeShop_Text_Clerk:\n\t.string \"Business has been slow since we\\n\"\n\t.string \"moved here from KANTO.\\p\"\n\t.string \"But a KANTO CHAMPION on a BIKE\\n\"\n\t.string \"is the best advertising I could get!$\"\n",
+ "gifts": [],
+ "skips": [
+  {
+   "index": 1,
+   "script": "GoldenrodCity_BikeShop_EventScript_Clerk2",
+   "why": "engine gear-change tip"
+  }
+ ]
+}

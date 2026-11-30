@@ -1,0 +1,32 @@
+{
+ "map": "NewBarkTown",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_FAT_MAN",
+   "x": 20,
+   "y": 18,
+   "movement": "MOVEMENT_TYPE_FACE_DOWN",
+   "rx": 0,
+   "ry": 0,
+   "script": "NewBarkTown_EventScript_FatMan"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_LASS",
+   "x": 9,
+   "y": 16,
+   "movement": "MOVEMENT_TYPE_FACE_DOWN_LEFT_AND_RIGHT",
+   "rx": 1,
+   "ry": 1,
+   "script": "NewBarkTown_EventScript_Lass"
+  }
+ ],
+ "asm": "\nNewBarkTown_EventScript_FatMan::\n\tmsgbox NewBarkTown_Text_FatMan, MSGBOX_NPC\n\tend\n\nNewBarkTown_Text_FatMan:\n\t.string \"Yo! That's PROF.ELM's LAB over\\n\"\n\t.string \"there.\\p\"\n\t.string \"He's famous for his research\\n\"\n\t.string \"on POKéMON evolution.$\"\n\nNewBarkTown_EventScript_Lass::\n\tmsgbox NewBarkTown_Text_Lass, MSGBOX_NPC\n\tend\n\nNewBarkTown_Text_Lass:\n\t.string \"NEW BARK TOWN is a quiet place.\\p\"\n\t.string \"Wild POKéMON jump out of the\\n\"\n\t.string \"grass on the way to the next\\l\"\n\t.string \"town, but a trainer as strong\\l\"\n\t.string \"as you shouldn't worry.$\"\n",
+ "gifts": [],
+ "skips": [
+  {
+   "index": 2,
+   "script": "NewBarkTown_EventScript_Silver",
+   "why": "plot (rival scene)"
+  }
+ ]
+}

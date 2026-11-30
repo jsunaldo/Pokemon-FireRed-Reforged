@@ -1,0 +1,15 @@
+{
+  "_doc": "map_lint.py config. surf_allowed: maps where SURF may be needed to reach a target (spec criterion 6: only where the old design required it). starts: override the BFS start tiles (default: warp 0; JohtoIsle exteriors: the ferry arrival tile from crown_isles_docks.json). entry_movement: maps whose scripts walk the player in on arrival (the BFS starts where that walk ends; scripts can't change, so keep the corridor).",
+  "surf_allowed": {
+    "WyrmspireIsle_DragonsDen": "old design: the island trainer is reached by SURF",
+    "IronfistIsle_WhirlCave_1F": "old design: water already planned in the Whirl Cave",
+    "IronfistIsle_WhirlCave_B1F": "old design: water already planned in the Whirl Cave"
+  },
+  "starts": {},
+  "entry_movement": {
+    "CrownLeague_SidneysRoom": "Common_Movement_WalkUp5",
+    "CrownLeague_PhoebesRoom": "Common_Movement_WalkUp5",
+    "CrownLeague_GlaciasRoom": "Common_Movement_WalkUp5",
+    "CrownLeague_DrakesRoom": "PokemonLeague_LancesRoom_Movement_WalkThroughCorridor"
+  }
+}

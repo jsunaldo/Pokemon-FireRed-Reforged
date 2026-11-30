@@ -1,0 +1,23 @@
+{
+ "map": "Gate_Route43",
+ "objects": [],
+ "asm": "",
+ "gifts": [],
+ "skips": [
+  {
+   "index": 0,
+   "script": "Gate_Route43_Rocket_EventScript_Rockets",
+   "why": "plot (Rocket)"
+  },
+  {
+   "index": 1,
+   "script": "Gate_Route43_Rocket_EventScript_Rockets",
+   "why": "plot (Rocket)"
+  },
+  {
+   "index": 2,
+   "script": "Gate_Route43_Rocket_EventScript_Policeman",
+   "why": "blocked tile + Rocket plot"
+  }
+ ]
+}

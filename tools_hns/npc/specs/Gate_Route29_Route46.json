@@ -1,0 +1,26 @@
+{
+ "map": "Gate_Route29_Route46",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_POLICEMAN",
+   "x": 5,
+   "y": 6,
+   "movement": "MOVEMENT_TYPE_FACE_RIGHT",
+   "rx": 0,
+   "ry": 0,
+   "script": "Gate_Route29_Route46_EventScript_Officer"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_YOUNGSTER",
+   "x": 9,
+   "y": 4,
+   "movement": "MOVEMENT_TYPE_WANDER_AROUND",
+   "rx": 1,
+   "ry": 1,
+   "script": "Gate_Route29_Route46_EventScript_Youngster"
+  }
+ ],
+ "asm": "\nGate_Route29_Route46_EventScript_Officer::\n\tmsgbox Gate_Route29_Route46_Text_Officer, MSGBOX_NPC\n\tend\n\nGate_Route29_Route46_Text_Officer:\n\t.string \"You can't climb ledges.\\p\"\n\t.string \"But you can jump down from\\n\"\n\t.string \"them to take a shortcut.$\"\n\nGate_Route29_Route46_EventScript_Youngster::\n\tmsgbox Gate_Route29_Route46_Text_Youngster, MSGBOX_NPC\n\tend\n\nGate_Route29_Route46_Text_Youngster:\n\t.string \"Different kinds of POKéMON\\n\"\n\t.string \"appear past here.\\p\"\n\t.string \"If you want to catch them all,\\n\"\n\t.string \"you have to look everywhere.$\"\n",
+ "gifts": [],
+ "skips": []
+}

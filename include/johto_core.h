@@ -12,4 +12,14 @@ u8 JohtoRouteScaleLevel(u16 trainerNum, u8 lvl);
 u8 GetKantoBadgeCount(void);
 u8 KantoRouteScaleLevel(u16 trainerNum, u8 lvl);
 
+// v3.0 E4 round 2 + rematches (src/johto_core.c)
+u8 GetHoennBadgeCount(void);
+bool8 E4Round2FourBeaten(void);
+bool8 IsE4Round2Trainer(u16 trainerNum);
+bool8 IsCapScaledRematchTrainer(u16 trainerNum);
+u8 E4Round2ScaleLevel(u16 trainerNum, u8 lvl);
+// v3.0 Johto cast (Gold, Silver, Elm): rematch-style, the ace sits at GetLevelCap() (100 when uncapped).
+bool8 IsJohtoCastTrainer(u16 trainerNum);
+
+
 #endif // GUARD_JOHTO_CORE_H

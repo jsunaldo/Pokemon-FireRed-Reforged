@@ -1,0 +1,26 @@
+{
+ "map": "GoldenrodCity_House2",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_BALDING_MAN",
+   "x": 5,
+   "y": 4,
+   "movement": "MOVEMENT_TYPE_FACE_RIGHT",
+   "rx": 0,
+   "ry": 0,
+   "script": "GoldenrodCity_House2_EventScript_Man"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_WOMAN_2",
+   "x": 8,
+   "y": 4,
+   "movement": "MOVEMENT_TYPE_FACE_LEFT",
+   "rx": 0,
+   "ry": 0,
+   "script": "GoldenrodCity_House2_EventScript_Woman"
+  }
+ ],
+ "asm": "GoldenrodCity_House2_EventScript_Man::\n\tmsgbox GoldenrodCity_House2_Text_Man, MSGBOX_NPC\n\tend\n\nGoldenrodCity_House2_Text_Man:\n\t.string \"Once while I was battling, my\\n\"\n\t.string \"POK\u00e9MON couldn't make any moves.\\p\"\n\t.string \"The POWER POINTS, or PP, of its\\n\"\n\t.string \"moves were all gone.$\"\n\nGoldenrodCity_House2_EventScript_Woman::\n\tmsgbox GoldenrodCity_House2_Text_Woman, MSGBOX_NPC\n\tend\n\nGoldenrodCity_House2_Text_Woman:\n\t.string \"Sometimes, a healthy POK\u00e9MON may be\\n\"\n\t.string \"unable to use its moves.\\p\"\n\t.string \"If that happens, heal it at a\\n\"\n\t.string \"POK\u00e9MON CENTER or use an item.$\"\n",
+ "gifts": [],
+ "skips": []
+}

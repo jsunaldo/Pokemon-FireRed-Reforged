@@ -1,0 +1,37 @@
+{
+ "map": "Mahoganytown",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_OLD_MAN_1",
+   "x": 7,
+   "y": 13,
+   "movement": "MOVEMENT_TYPE_WANDER_AROUND",
+   "rx": 1,
+   "ry": 1,
+   "script": "MahoganyTown_EventScript_Gramps"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_WOMAN_1",
+   "x": 24,
+   "y": 8,
+   "movement": "MOVEMENT_TYPE_WANDER_AROUND",
+   "rx": 0,
+   "ry": 0,
+   "script": "MahoganyTown_EventScript_Lass"
+  }
+ ],
+ "asm": "MahoganyTown_EventScript_Gramps::\n\tmsgbox MahoganyTown_Text_GrampsClearedRocketHideout, MSGBOX_NPC\n\tend\n\nMahoganyTown_Text_GrampsClearedRocketHideout:\n\t.string \"MAGIKARP have returned to LAKE\\n\"\n\t.string \"OF RAGE.\\p\"\n\t.string \"That should be good news for the\\n\"\n\t.string \"anglers there.$\"\n\nMahoganyTown_EventScript_Lass::\n\tmsgbox MahoganyTown_Text_Lass, MSGBOX_NPC\n\tend\n\nMahoganyTown_Text_Lass:\n\t.string \"Visit Grandma's shop. She sells\\n\"\n\t.string \"stuff that nobody else has.$\"\n\n",
+ "gifts": [],
+ "skips": [
+  {
+   "index": 2,
+   "script": "MahoganyTown_EventScript_Merchant",
+   "why": "none-fits (RAGECANDYBAR sale)"
+  },
+  {
+   "index": 3,
+   "script": "MahoganyTown_EventScript_Fisher",
+   "why": "plot (hide flag, Lake of Rage)"
+  }
+ ]
+}

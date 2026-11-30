@@ -43,3 +43,16 @@ RuinsOfAlph_PuzzleAndRewardChambers_Text_Aerodactyl:
 RuinsOfAlph_PuzzleAndRewardChambers_Text_Statue:
 	.string "It's a replica of an ancient\n"
 	.string "POKéMON.$"
+
+@ ---- v3-johto-items NPCs (tools_hns/items/specs) BEGIN ----
+RuinsOfAlph_PuzzleAndRewardChambers_EventScript_Receptionist::
+	msgbox RuinsOfAlph_PuzzleAndRewardChambers_Text_Receptionist, MSGBOX_NPC
+	end
+
+RuinsOfAlph_PuzzleAndRewardChambers_Text_Receptionist:
+	.string "Welcome to the chambers.\p"
+	.string "The ancients drew a POKéMON on\n"
+	.string "each of these walls.\p"
+	.string "Scientists in the lab are examining\n"
+	.string "some newly found patterns.$"
+@ ---- v3-johto-items NPCs END ----

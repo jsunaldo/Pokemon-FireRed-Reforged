@@ -1,0 +1,28 @@
+{
+ "map": "BlackthornCity",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_BOY",
+   "x": 25,
+   "y": 27,
+   "movement": "MOVEMENT_TYPE_FACE_DOWN_LEFT_AND_RIGHT",
+   "rx": 0,
+   "ry": 0,
+   "script": "BlackthornCity_EventScript_GymBoy"
+  }
+ ],
+ "asm": "BlackthornCity_EventScript_GymBoy::\n\tlock\n\tfaceplayer\n\tgoto_if_set FLAG_BADGE_JOHTO_RISING, BlackthornCity_EventScript_GymBoyBeaten\n\tmsgbox BlackthornCity_Text_ClairIsIn, MSGBOX_DEFAULT\n\trelease\n\tend\n\nBlackthornCity_EventScript_GymBoyBeaten::\n\tmsgbox BlackthornCity_Text_ClairIsBeaten, MSGBOX_DEFAULT\n\trelease\n\tend\n\nBlackthornCity_Text_ClairIsIn:\n\t.string \"CLAIR, our GYM LEADER, is waiting\\n\"\n\t.string \"for you.\\p\"\n\t.string \"It would be impossible for a run-\\n\"\n\t.string \"of-the-mill trainer to win.\\p\"\n\t.string \"But you are KANTO's CHAMPION.\\n\"\n\t.string \"She'll want to see that.$\"\n\nBlackthornCity_Text_ClairIsBeaten:\n\t.string \"You defeated CLAIR?\\p\"\n\t.string \"That's amazing!\\p\"\n\t.string \"I've never heard of her losing to\\n\"\n\t.string \"anyone other than LANCE.$\"\n\n",
+ "gifts": [],
+ "skips": [
+  {
+   "index": 2,
+   "script": "BlackthornCity_EventScript_Santos",
+   "why": "clock (weekday)"
+  },
+  {
+   "index": 6,
+   "script": "BlackThornCity_EventScript_Sage",
+   "why": "excluded (Dragon's Den)"
+  }
+ ]
+}

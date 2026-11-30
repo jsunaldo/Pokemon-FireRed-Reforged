@@ -50,3 +50,21 @@ PokemonLeague_LancesRoom_Text_PostBattle::
     .string "He is the real POKéMON LEAGUE\n"
     .string "CHAMPION.$"
 
+
+PokemonLeague_LancesRoom_Text_R2Intro::
+    .string "KAREN: I am KAREN of the ELITE FOUR.\p"
+    .string "Strong or weak, the POKéMON that win\n"
+    .string "are the ones their trainers trust.\p"
+    .string "Let us see whom your POKéMON trust.$"
+
+PokemonLeague_LancesRoom_Text_R2Defeat::
+    .string "Hmm. They trust you very much.$"
+
+PokemonLeague_LancesRoom_Text_R2PostBattle::
+    .string "You have earned the right to see\n"
+    .string "the CHAMPION.\p"
+    .string "LANCE is waiting beyond that door.$"
+
+PokemonLeague_LancesRoom_Text_R2Cleared::
+    .string "KAREN: Trust your POKéMON, as they\n"
+    .string "trust you.$"

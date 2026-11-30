@@ -1,0 +1,26 @@
+{
+ "map": "NewBarkTown_House1",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_WOMAN_1",
+   "x": 5,
+   "y": 4,
+   "movement": "MOVEMENT_TYPE_FACE_DOWN_AND_RIGHT",
+   "rx": 0,
+   "ry": 0,
+   "script": "NewBarkTown_House1_EventScript_Daughter"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_WOMAN_2",
+   "x": 8,
+   "y": 4,
+   "movement": "MOVEMENT_TYPE_FACE_DOWN_AND_LEFT",
+   "rx": 0,
+   "ry": 0,
+   "script": "NewBarkTown_House1_EventScript_Mother"
+  }
+ ],
+ "asm": "\nNewBarkTown_House1_EventScript_Daughter::\n\tmsgbox NewBarkTown_House1_Text_Daughter, MSGBOX_NPC\n\tend\n\nNewBarkTown_House1_Text_Daughter:\n\t.string \"PIKACHU is an evolved POKéMON.\\p\"\n\t.string \"I was amazed by PROF.ELM's\\n\"\n\t.string \"findings.\\p\"\n\t.string \"He's so famous for his research\\n\"\n\t.string \"on POKéMON evolution.\\p\"\n\t.string \"I wish I could be a researcher\\n\"\n\t.string \"like him.$\"\n\nNewBarkTown_House1_EventScript_Mother::\n\tmsgbox NewBarkTown_House1_Text_Mother, MSGBOX_NPC\n\tend\n\nNewBarkTown_House1_Text_Mother:\n\t.string \"My daughter is adamant about\\n\"\n\t.string \"becoming PROF.ELM's assistant.\\p\"\n\t.string \"She really loves POKéMON!\\p\"\n\t.string \"But then, so do I!$\"\n",
+ "gifts": [],
+ "skips": []
+}

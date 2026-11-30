@@ -1,0 +1,17 @@
+{
+ "map": "CliffEdgeCave",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_BALDING_MAN",
+   "x": 34,
+   "y": 8,
+   "movement": "MOVEMENT_TYPE_FACE_DOWN",
+   "rx": 0,
+   "ry": 0,
+   "script": "CliffEdgeCave_EventScript_BaldMan"
+  }
+ ],
+ "asm": "\nCliffEdgeCave_EventScript_BaldMan::\n\tmsgbox CliffEdgeCave_Text_BaldMan, MSGBOX_NPC\n\tend\n\nCliffEdgeCave_Text_BaldMan:\n\t.string \"If you see a fork in the road\\n\"\n\t.string \"inside a cave, most likely one\\l\"\n\t.string \"way is right and the other leads\\l\"\n\t.string \"to a dead end.\\p\"\n\t.string \"But people can't help trying both.$\"\n\n",
+ "gifts": [],
+ "skips": []
+}

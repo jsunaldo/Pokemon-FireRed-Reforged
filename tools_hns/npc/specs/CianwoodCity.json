@@ -1,0 +1,55 @@
+{
+ "map": "CianwoodCity",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_FAT_MAN",
+   "x": 20,
+   "y": 36,
+   "movement": "MOVEMENT_TYPE_WANDER_AROUND",
+   "rx": 1,
+   "ry": 1,
+   "script": "CianwoodCity_EventScript_PokefanM"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_YOUNGSTER",
+   "x": 27,
+   "y": 41,
+   "movement": "MOVEMENT_TYPE_WANDER_AROUND",
+   "rx": 1,
+   "ry": 1,
+   "script": "CianwoodCity_EventScript_Youngster"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_LASS",
+   "x": 20,
+   "y": 54,
+   "movement": "MOVEMENT_TYPE_WANDER_AROUND",
+   "rx": 1,
+   "ry": 1,
+   "script": "CianwoodCity_EventScript_Lass"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_WOMAN_3",
+   "x": 18,
+   "y": 47,
+   "movement": "MOVEMENT_TYPE_WANDER_AROUND",
+   "rx": 1,
+   "ry": 1,
+   "script": "CianwoodCity_EventScript_ChucksWife"
+  }
+ ],
+ "asm": "CianwoodCity_EventScript_PokefanM::\n\tmsgbox CianwoodCity_Text_PokefanM, MSGBOX_NPC\n\tend\n\nCianwoodCity_Text_PokefanM:\n\t.string \"Boulders to the north of town can\\n\"\n\t.string \"be broken.\\p\"\n\t.string \"They may be hiding something.\\p\"\n\t.string \"A PICKAXE would make short work\\n\"\n\t.string \"of them.$\"\n\nCianwoodCity_EventScript_Youngster::\n\tmsgbox CianwoodCity_Text_Youngster, MSGBOX_NPC\n\tend\n\nCianwoodCity_Text_Youngster:\n\t.string \"With a FLY WHISTLE, you can get back\\n\"\n\t.string \"to OLIVINE instantly.$\"\n\nCianwoodCity_EventScript_Lass::\n\tmsgbox CianwoodCity_Text_Lass, MSGBOX_NPC\n\tend\n\nCianwoodCity_Text_Lass:\n\t.string \"CHUCK, the GYM LEADER, spars with\\n\"\n\t.string \"his fighting POK\u00e9MON.$\"\n\nCianwoodCity_EventScript_ChucksWife::\n\tlock\n\tfaceplayer\n\tgoto_if_set FLAG_BADGE_JOHTO_STORM, CianwoodCity_EventScript_ChucksWifeBeaten\n\tmsgbox CianwoodCity_Text_ChucksWifeCrossedSea, MSGBOX_DEFAULT\n\trelease\n\tend\n\nCianwoodCity_EventScript_ChucksWifeBeaten::\n\tmsgbox CianwoodCity_Text_ChucksWifeChubby, MSGBOX_DEFAULT\n\trelease\n\tend\n\nCianwoodCity_Text_ChucksWifeCrossedSea:\n\t.string \"You crossed the sea to get here?\\p\"\n\t.string \"That must have been hard.\\p\"\n\t.string \"If you take on my husband, go\\n\"\n\t.string \"easy on him. He bruises easily!$\"\n\nCianwoodCity_Text_ChucksWifeChubby:\n\t.string \"My husband lost to you, so he needs\\n\"\n\t.string \"to train harder.\\p\"\n\t.string \"That's good, since he was getting\\n\"\n\t.string \"a little chubby.$\"\n\n",
+ "gifts": [],
+ "skips": [
+  {
+   "index": 1,
+   "script": "Eusine",
+   "why": "plot"
+  },
+  {
+   "index": 20,
+   "script": "CianwoodCity_EventScript_Engineer",
+   "why": "plot"
+  }
+ ]
+}

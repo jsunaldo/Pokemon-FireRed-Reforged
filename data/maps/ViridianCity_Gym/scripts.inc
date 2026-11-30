@@ -1,7 +1,19 @@
 ViridianCity_Gym_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, ViridianCity_Gym_OnTransition
 	.byte 0
 
+@ v3 E4 round 2: once the game is cleared Giovanni has left for good and BLUE takes the gym (Gen 1-2 rematch tier).
+ViridianCity_Gym_OnTransition::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_GIOVANNI
+	setvar VAR_OBJ_GFX_ID_1, OBJ_EVENT_GFX_RHYDON
+	goto_if_unset FLAG_SYS_GAME_CLEAR, ViridianCity_Gym_OnTransitionEnd
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_BLUE
+	setvar VAR_OBJ_GFX_ID_1, OBJ_EVENT_GFX_ALAKAZAM
+ViridianCity_Gym_OnTransitionEnd::
+	end
+
 ViridianCity_Gym_EventScript_Giovanni::
+	goto_if_set FLAG_SYS_GAME_CLEAR, ViridianCity_Gym_EventScript_BlueLeader
 	famechecker FAMECHECKER_GIOVANNI, FCPICKSTATE_COLORED, UpdatePickStateFromSpecialVar8005
 	goto_if_set FLAG_DEFEATED_LEADER_GIOVANNI, ViridianCity_Gym_EventScript_GiovanniAfterBattle
 	trainerbattle_single TRAINER_LEADER_GIOVANNI, ViridianCity_Gym_Text_GiovanniIntro, ViridianCity_Gym_Text_GiovanniDefeat, ViridianCity_Gym_EventScript_DefeatedGiovanni, NO_MUSIC
@@ -20,7 +32,7 @@ ViridianCity_Gym_EventScript_GiovanniAfterBattle::
 ViridianCity_Gym_EventScript_GiovanniRematch::
 	msgbox ViridianCity_Gym_Text_GiovanniRematchAsk, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, ViridianCity_Gym_EventScript_GiovanniRematchDeclined
-	goto_if_set FLAG_JOHTO_CIRCUIT_CLEARED, ViridianCity_Gym_EventScript_GiovanniRematch3
+	goto_if_set FLAG_E4_ROUND2_CLEARED, ViridianCity_Gym_EventScript_GiovanniRematch3
 	goto_if_set FLAG_E4_REMATCH_CLEARED, ViridianCity_Gym_EventScript_GiovanniRematchChoice
 	goto ViridianCity_Gym_EventScript_GiovanniRematch2
 	cleartrainerflag TRAINER_LEADER_GIOVANNI_REMATCH
@@ -152,4 +164,33 @@ ViridianCity_Gym_EventScript_GymStatue::
 ViridianCity_Gym_EventScript_GymStatuePostVictory::
 	msgbox ViridianCity_Gym_Text_GymStatuePlayerWon
 	releaseall
+	end
+
+@ ---- v3: BLUE, Viridian Gym leader (rematch). Ace = the current level cap; Gen 1-2 team (Crystal Legacy), Gen 1-3 after E4 round 2. ----
+ViridianCity_Gym_EventScript_BlueLeader::
+	lock
+	faceplayer
+	msgbox ViridianCity_Gym_Text_BlueRematchAsk, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, ViridianCity_Gym_EventScript_BlueRematchNo
+	goto_if_set FLAG_E4_ROUND2_CLEARED, ViridianCity_Gym_EventScript_BlueRematch3
+	cleartrainerflag TRAINER_BLUE_G12
+	trainerbattle_no_intro TRAINER_BLUE_G12, ViridianCity_Gym_Text_BlueRematchDefeat
+	setflag FLAG_KANTO_REMATCH_GIOVANNI
+	setflag FLAG_TIER_KANTO_8_G12
+	msgbox ViridianCity_Gym_Text_BlueRematchPost
+	release
+	end
+
+ViridianCity_Gym_EventScript_BlueRematch3::
+	cleartrainerflag TRAINER_BLUE_R3
+	trainerbattle_no_intro TRAINER_BLUE_R3, ViridianCity_Gym_Text_BlueRematchDefeat
+	setflag FLAG_KANTO_REMATCH_GIOVANNI
+	setflag FLAG_TIER_KANTO_8_G123
+	msgbox ViridianCity_Gym_Text_BlueRematchPost
+	release
+	end
+
+ViridianCity_Gym_EventScript_BlueRematchNo::
+	msgbox ViridianCity_Gym_Text_BlueRematchNo
+	release
 	end

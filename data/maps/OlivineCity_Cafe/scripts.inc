@@ -18,3 +18,25 @@ OlivineCity_Cafe_Items::
 	.2byte ITEM_NONE
 	release
 	end
+
+@ ---- v3-npc ambient NPCs (tools_hns/npc/specs) BEGIN ----
+OlivineCity_Cafe_EventScript_SailorA::
+	msgbox OlivineCity_Cafe_Text_SailorA, MSGBOX_NPC
+	end
+
+OlivineCity_Cafe_Text_SailorA:
+	.string "On the sea, the only thing you\n"
+	.string "can count on is your own self!\p"
+	.string "I'm so proud of my buff bod!\n"
+	.string "You should train like me!$"
+
+OlivineCity_Cafe_EventScript_SailorB::
+	msgbox OlivineCity_Cafe_Text_SailorB, MSGBOX_NPC
+	end
+
+OlivineCity_Cafe_Text_SailorB:
+	.string "Whenever I roll into this town,\n"
+	.string "I always visit the OLIVINE CAFE.\p"
+	.string "Everything on the menu makes me\n"
+	.string "feel stronger. I can't stop eating!$"
+@ ---- v3-npc END ----

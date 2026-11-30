@@ -8,6 +8,7 @@
 #include "region_map.h"
 #include "party_menu.h"
 #include "help_system.h"
+#include "item_use.h"
 #include "field_effect.h"
 #include "new_menu_helpers.h"
 #include "menu.h"
@@ -299,6 +300,7 @@ static EWRAM_DATA struct PlayerIcon * sPlayerIcon = NULL;
 static EWRAM_DATA struct MapIcons * sMapIcons = NULL;
 static EWRAM_DATA struct RegionMapGpuRegs * sRegionMapGpuRegs[3] = {};
 static EWRAM_DATA struct FlyMap * sFlyMap = NULL;
+EWRAM_DATA bool8 gFlyMapOpenedByFieldTool = FALSE; // FLY WHISTLE: cancelling returns to the field, not the party menu
 
 static void InitRegionMapType(void);
 static void CB2_OpenRegionMap(void);
@@ -4463,8 +4465,11 @@ static void FreeFlyMap(u8 taskId)
     FreeAllWindowBuffers();
     if (sFlyMap->selectedDestination == TRUE)
         SetMainCallback2(CB2_ReturnToField);
+    else if (gFlyMapOpenedByFieldTool)
+        ReturnToFieldFromFlyMapCancel();
     else
         SetMainCallback2(CB2_ReturnToPartyMenuFromFlyMap);
+    gFlyMapOpenedByFieldTool = FALSE;
     FREE_IF_NOT_NULL(sFlyMap);
 }
 

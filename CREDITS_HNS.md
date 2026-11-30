@@ -83,3 +83,12 @@ Converters: `tools_hns/ui/make_region_pages.py` (art, palettes, tilemaps), `tool
 **MearaTheDigger · Kingofrocks · Ferropexola · Scarred-Healer13 · ShigyNinja · Liquid Justice · aktatertot · Faintful · piobrando · Shortino · Chronotakular · NoVa x CerberuS · Czarwardy · Phantonomy · TeggyDave · HenryChess · Inner Rhymes · Astralaria · GPie · BillyNaing · Penkachu · Emma M · Casper · Marzi · leob0505 · Sayu · RavePossum · Brick · KinoKuma · BlackBelt Jiraiya**
 
 
+
+## v3 character art port (branch v3-johto-art)
+
+| Asset | Where it came from | Credit group |
+|---|---|---|
+| Battle front pics: Will, Karen, Eusine, Kimono Girl, and the 8 Johto Gym Leaders (Falkner, Bugsy, Whitney, Morty, Chuck, Jasmine, Pryce, Clair), `graphics/trainers/front_pics/*_front_pic.png` + `graphics/trainers/palettes/*.pal` | HnS `graphics/trainers/front_pics` (`elite_four_will`, `elite_four_karen`, `eusine`, `kimono_girl`, `leader_*`), copied unchanged | Art |
+| Overworld sheets: Will, Karen, Eusine, Kimono Girl (`e4_will`, `e4_karen`, `eusine`, `kimono_girl` in `graphics/object_events/pics/people`) | HnS `graphics/object_events/pics/people/elite_four/{will,karen}.png`, `people/special/{eusine,kimono}.png`, copied unchanged | Art |
+
+Port script: `tools_hns/art/port_hns_art.py`. Gold, Silver and Elm have no HnS battle art and remain on stand-in pics.

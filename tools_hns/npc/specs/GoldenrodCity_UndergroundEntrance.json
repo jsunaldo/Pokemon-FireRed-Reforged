@@ -1,0 +1,26 @@
+{
+ "map": "GoldenrodCity_UndergroundEntrance",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_PICNICKER",
+   "x": 5,
+   "y": 5,
+   "movement": "MOVEMENT_TYPE_LOOK_AROUND",
+   "rx": 0,
+   "ry": 0,
+   "script": "GoldenrodCity_UndergroundEntrance_EventScript_Teacher"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_CAMPER",
+   "x": 22,
+   "y": 5,
+   "movement": "MOVEMENT_TYPE_LOOK_AROUND",
+   "rx": 0,
+   "ry": 0,
+   "script": "GoldenrodCity_UndergroundEntrance_EventScript_SuperNerd"
+  }
+ ],
+ "asm": "GoldenrodCity_UndergroundEntrance_EventScript_Teacher::\n\tmsgbox GoldenrodCity_UndergroundEntrance_Text_Teacher, MSGBOX_NPC\n\tend\n\nGoldenrodCity_UndergroundEntrance_Text_Teacher:\n\t.string \"There are some shops downstairs.\\n\"\n\t.string \"But there are also trainers.\\p\"\n\t.string \"I'm scared to go down there.$\"\n\nGoldenrodCity_UndergroundEntrance_EventScript_SuperNerd::\n\tmsgbox GoldenrodCity_UndergroundEntrance_Text_SuperNerd, MSGBOX_NPC\n\tend\n\nGoldenrodCity_UndergroundEntrance_Text_SuperNerd:\n\t.string \"I was challenged to a battle\\n\"\n\t.string \"downstairs.\\p\"\n\t.string \"It's rough down there. You'd\\n\"\n\t.string \"better be careful.$\"\n",
+ "gifts": [],
+ "skips": []
+}

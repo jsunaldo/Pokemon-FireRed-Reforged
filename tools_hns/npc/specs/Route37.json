@@ -1,0 +1,13 @@
+{
+ "map": "Route37",
+ "objects": [],
+ "asm": "",
+ "gifts": [],
+ "skips": [
+  {
+   "index": 3,
+   "script": "Route37_EventScript_Sunny",
+   "why": "clock weekday"
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "map": "EcruteakCity_SageOffice1",
+ "objects": [],
+ "asm": "",
+ "gifts": [],
+ "skips": [
+  {
+   "index": 0,
+   "script": "EcruteakCity_SageOffice2_EventScript_SageB",
+   "why": "tin-tower"
+  },
+  {
+   "index": 1,
+   "script": "EcruteakCity_SageOffice2_EventScript_SageC",
+   "why": "tin-tower"
+  },
+  {
+   "index": 2,
+   "script": "EcruteakCity_SageOffice2_EventScript_SageA",
+   "why": "tin-tower"
+  }
+ ]
+}

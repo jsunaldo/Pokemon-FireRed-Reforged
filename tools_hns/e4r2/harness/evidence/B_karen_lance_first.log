@@ -1,0 +1,36 @@
+06:19:12 mGBA pid 29220 port 2345
+06:19:17 booting...
+Traceback (most recent call last):
+  File "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/wt-e4r2/tools_hns/e4r2/harness/main_c2.py", line 56, in <module>
+    main()
+  File "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/wt-e4r2/tools_hns/e4r2/harness/main_c2.py", line 13, in main
+    jt.start(); log('booting...'); boot()
+  File "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/e4r2/jt.py", line 144, in boot
+    s = S()
+  File "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/e4r2/jt.py", line 74, in S
+    b = peek(GJT, 120)
+  File "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/e4r2/jt.py", line 70, in peek
+    def peek(a, n): g.halt(); v = g.read(a, n); g.go(); return v
+  File "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/e4r2/jt.py", line 57, in halt
+    while self._recv()[:1] not in ('S', 'T'): pass
+  File "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/e4r2/jt.py", line 38, in _recv
+    self.buf += self.s.recv(65536)
+socket.timeout: timed out
+06:22:33 mGBA pid 54778 port 2345
+06:22:38 booting...
+06:22:56 fight_npc PokemonLeague_LancesRoom at 6 9 facing 2 idle 1
+06:22:59 fight_npc taps 6 battle 1 idle 0 script 1 'KAREN: I am KAREN of the ELITE FOUR.?Str'
+06:23:00 PASS B2_e4r2_karen levels [76, 75, 76, 76, 75, 77] species [197, 94, 53, 198, 242, 229] expected ace 77
+06:23:41 PASS B2_e4r2_karen_flags room flag + trainer flag set after the win
+06:23:42 PASS B4_cap_after_four {'progress': 80, 'cap': 100, 'hoenn': 0, 'four': 1}
+06:24:05 PASS B4_lance_ace_80 levels [79, 78, 79, 78, 79, 80] species [248, 149, 130, 6, 142, 149]
+06:27:36 after Lance map PokemonLeague_ChampionsRoom
+Traceback (most recent call last):
+  File "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/wt-e4r2/tools_hns/e4r2/harness/main_c2.py", line 56, in <module>
+    main()
+  File "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/wt-e4r2/tools_hns/e4r2/harness/main_c2.py", line 43, in main
+    check('B4_cleared_flag', getf('FLAG_E4_ROUND2_CLEARED') == 1, '')
+  File "<string>", line 22, in getf
+  File "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/e4r2/jt.py", line 96, in command
+    if time.time() - t0 > 60: raise RuntimeError('command %d not acked' % c)
+RuntimeError: command 11 not acked

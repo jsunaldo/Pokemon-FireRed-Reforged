@@ -1,0 +1,68 @@
+{
+ "map": "AzaleaTown",
+ "objects": [],
+ "asm": "",
+ "gifts": [],
+ "skips": [
+  {
+   "index": 0,
+   "script": "AzaleaTown_EventScript_Rocket1",
+   "why": "excluded Rocket"
+  },
+  {
+   "index": 1,
+   "script": "AzaleaTown_EventScript_Gramps",
+   "why": "exists"
+  },
+  {
+   "index": 2,
+   "script": "AzaleaTown_EventScript_Rocket2",
+   "why": "excluded Rocket"
+  },
+  {
+   "index": 3,
+   "script": "AzaleaTown_EventScript_Youngster",
+   "why": "exists"
+  },
+  {
+   "index": 4,
+   "script": "AzaleaTown_EventScript_Lass",
+   "why": "exists"
+  },
+  {
+   "index": 5,
+   "script": "",
+   "why": "excluded Silver"
+  },
+  {
+   "index": 8,
+   "script": "AzaleaTown_EventScript_Slowpoke",
+   "why": "excluded overworld mon"
+  },
+  {
+   "index": 9,
+   "script": "AzaleaTown_EventScript_Slowpoke",
+   "why": "excluded overworld mon"
+  },
+  {
+   "index": 10,
+   "script": "AzaleaTown_EventScript_Slowpoke",
+   "why": "excluded overworld mon"
+  },
+  {
+   "index": 11,
+   "script": "AzaleaTown_EventScript_Slowpoke",
+   "why": "excluded overworld mon"
+  },
+  {
+   "index": 15,
+   "script": "AzaleaTown_EventScript_Slowpoke",
+   "why": "excluded overworld mon"
+  },
+  {
+   "index": 17,
+   "script": "",
+   "why": "excluded Kurt"
+  }
+ ]
+}

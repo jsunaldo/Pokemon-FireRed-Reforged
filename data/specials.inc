@@ -15,6 +15,8 @@ gSpecials::
 	def_special Randomizer_PreviewGift
 	def_special SetChampionAceEeveelution
 	def_special CheckAllKantoGymsRematched
+	def_special CheckE4Round2Unlocked
+	def_special CheckE4Round2Era
 	def_special HealPlayerParty
 	def_special SetCableClubWarp
 	def_special DoCableClubWarp
@@ -464,4 +466,5 @@ gSpecials::
 	def_special IsNationalDexPostgame
 	def_special DrawSeagallopListMenu
 	def_special GetSelectedSeagallopListItem
+	def_special CreateRedGyarados
 gSpecialsEnd::

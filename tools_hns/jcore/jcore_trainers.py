@@ -16,14 +16,14 @@ CL = os.path.expanduser("~/Pokemon Legacy Sources/Pokemon_Crystal_Legacy/data/tr
 
 # (key, CL group, CL name, display name, class, pic, female, double, role)
 LEADERS = [
-    ("FALKNER", "FalknerGroup", "FALKNER", "FALKNER", "LEADER", "BIRD_KEEPER", 0),
-    ("BUGSY", "BugsyGroup", "BUGSY", "BUGSY", "LEADER", "BUG_CATCHER", 0),
-    ("WHITNEY", "WhitneyGroup", "WHITNEY", "WHITNEY", "LEADER", "LASS", 1),
-    ("MORTY", "MortyGroup", "MORTY", "MORTY", "LEADER", "CHANNELER", 0),
-    ("CHUCK", "ChuckGroup", "CHUCK", "CHUCK", "LEADER", "BLACK_BELT", 0),
-    ("JASMINE", "JasmineGroup", "JASMINE", "JASMINE", "LEADER", "LADY", 1),
-    ("PRYCE", "PryceGroup", "PRYCE", "PRYCE", "LEADER", "GENTLEMAN", 0),
-    ("CLAIR", "ClairGroup", "CLAIR", "CLAIR", "LEADER", "COOLTRAINER_F", 1),
+    ("FALKNER", "FalknerGroup", "FALKNER", "FALKNER", "LEADER", "LEADER_FALKNER", 0),
+    ("BUGSY", "BugsyGroup", "BUGSY", "BUGSY", "LEADER", "LEADER_BUGSY", 0),
+    ("WHITNEY", "WhitneyGroup", "WHITNEY", "WHITNEY", "LEADER", "LEADER_WHITNEY", 1),
+    ("MORTY", "MortyGroup", "MORTY", "MORTY", "LEADER", "LEADER_MORTY", 0),
+    ("CHUCK", "ChuckGroup", "CHUCK", "CHUCK", "LEADER", "LEADER_CHUCK", 0),
+    ("JASMINE", "JasmineGroup", "JASMINE", "JASMINE", "LEADER", "LEADER_JASMINE", 1),
+    ("PRYCE", "PryceGroup", "PRYCE", "PRYCE", "LEADER", "LEADER_PRYCE", 0),
+    ("CLAIR", "ClairGroup", "CLAIR", "CLAIR", "LEADER", "LEADER_CLAIR", 1),
 ]
 # gym trainers: key, CL group, CL name, display, class, pic, female, double
 GYM = [

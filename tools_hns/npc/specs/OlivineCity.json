@@ -1,0 +1,52 @@
+{
+ "map": "OlivineCity",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_SAILOR",
+   "x": 33,
+   "y": 46,
+   "movement": "MOVEMENT_TYPE_FACE_LEFT",
+   "rx": 1,
+   "ry": 1,
+   "script": "OlivineCity_EventScript_Sailor2"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_SAILOR",
+   "x": 11,
+   "y": 44,
+   "movement": "MOVEMENT_TYPE_WANDER_AROUND",
+   "rx": 1,
+   "ry": 1,
+   "script": "OlivineCity_EventScript_Sailor1"
+  }
+ ],
+ "asm": "OlivineCity_EventScript_Sailor2::\n\tmsgbox OlivineCity_Text_Sailor2, MSGBOX_NPC\n\tend\n\nOlivineCity_Text_Sailor2:\n\t.string \"The LEAGUE has JASMINE pegged\\n\"\n\t.string \"as the sixth strongest GYM LEADER!\\p\"\n\t.string \"Hah! That's a load of crud.\\p\"\n\t.string \"There's no way PRYCE could hurt\\n\"\n\t.string \"JASMINE's STEEL-type POK\u00e9MON!\\p\"\n\t.string \"She's something to be feared,\\n\"\n\t.string \"that's for sure!$\"\n\nOlivineCity_EventScript_Sailor1::\n\tmsgbox OlivineCity_Text_Sailor1, MSGBOX_NPC\n\tend\n\nOlivineCity_Text_Sailor1:\n\t.string \"Dark roads are dangerous at night.\\p\"\n\t.string \"But in the pitch-black of night,\\n\"\n\t.string \"the sea is even more treacherous!\\p\"\n\t.string \"Without the beacon of the\\n\"\n\t.string \"LIGHTHOUSE to guide it,\\l\"\n\t.string \"no ship can sail.$\"\n",
+ "gifts": [],
+ "skips": [
+  {
+   "index": 0,
+   "script": "OlivineCity_EventScript_Youngster",
+   "why": "phone (Pokegear)"
+  },
+  {
+   "index": 3,
+   "script": "NULL",
+   "why": "plot (Silver)"
+  },
+  {
+   "index": 19,
+   "script": "NULL",
+   "why": "none-fits (no script)"
+  },
+  {
+   "index": 21,
+   "script": "OlivineCity_EventScript_EonTicketWoman",
+   "why": "radio/engine (ticket)"
+  },
+  {
+   "index": 22,
+   "script": "FallarborTown_Mart_EventScript_MetronomeTutor",
+   "why": "engine (tutor script not in ROM)"
+  }
+ ]
+}

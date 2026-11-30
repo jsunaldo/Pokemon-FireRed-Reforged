@@ -1,0 +1,28 @@
+{
+ "map": "TinTower_1F",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_OLD_MAN_2",
+   "x": 14,
+   "y": 5,
+   "movement": "MOVEMENT_TYPE_WANDER_AROUND",
+   "rx": 1,
+   "ry": 1,
+   "script": "TinTower_1F_EventScript_SageC"
+  }
+ ],
+ "asm": "\nTinTower_1F_EventScript_SageC::\n\tmsgbox TinTower_1F_Text_SageC, MSGBOX_NPC\n\tend\n\nTinTower_1F_Text_SageC:\n\t.string \"The two TOWERS are said to have\\n\"\n\t.string \"been built to foster friendship\\l\"\n\t.string \"and hope between POK\u00e9MON and\\l\"\n\t.string \"people.\\p\"\n\t.string \"That was 700 years ago, but the\\n\"\n\t.string \"ideal still remains important\\l\"\n\t.string \"today.$\"\n\n",
+ "gifts": [],
+ "skips": [
+  {
+   "index": 0,
+   "script": "TinTower_1F_EventScript_SageB",
+   "why": "excluded (burned-tower legend)"
+  },
+  {
+   "index": 1,
+   "script": "TinTower_1F_EventScript_SageA",
+   "why": "excluded (legendary beasts)"
+  }
+ ]
+}

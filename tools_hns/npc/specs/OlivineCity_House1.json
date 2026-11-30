@@ -1,0 +1,13 @@
+{
+ "map": "OlivineCity_House1",
+ "objects": [],
+ "asm": "",
+ "gifts": [],
+ "skips": [
+  {
+   "index": 0,
+   "script": "OlivineCity_House1_EventScript_Tim",
+   "why": "mon-gift (in-game trade)"
+  }
+ ]
+}

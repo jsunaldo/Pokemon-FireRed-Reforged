@@ -1,0 +1,136 @@
+{
+ "map": "GoldenrodCity",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_LASS",
+   "x": 25,
+   "y": 13,
+   "movement": "MOVEMENT_TYPE_LOOK_AROUND",
+   "rx": 1,
+   "ry": 1,
+   "script": "GoldenrodCity_EventScript_Lass"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_HIKER",
+   "x": 20,
+   "y": 30,
+   "movement": "MOVEMENT_TYPE_LOOK_AROUND",
+   "rx": 2,
+   "ry": 2,
+   "script": "GoldenrodCity_EventScript_Hiker"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_OLD_MAN_1",
+   "x": 17,
+   "y": 36,
+   "movement": "MOVEMENT_TYPE_WANDER_AROUND",
+   "rx": 1,
+   "ry": 1,
+   "script": "GoldenrodCity_EventScript_Gramps"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_BOY",
+   "x": 39,
+   "y": 22,
+   "movement": "MOVEMENT_TYPE_FACE_DOWN",
+   "rx": 0,
+   "ry": 0,
+   "script": "GoldenrodCity_EventScript_Youngster"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_YOUNGSTER",
+   "x": 30,
+   "y": 21,
+   "movement": "MOVEMENT_TYPE_WANDER_AROUND",
+   "rx": 2,
+   "ry": 2,
+   "script": "GoldenrodCity_EventScript_Youngster2"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_CRUSH_GIRL",
+   "x": 20,
+   "y": 25,
+   "movement": "MOVEMENT_TYPE_WANDER_AROUND",
+   "rx": 1,
+   "ry": 1,
+   "script": "GoldenrodCity_EventScript_CooltrainerF"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_FAT_MAN",
+   "x": 7,
+   "y": 23,
+   "movement": "MOVEMENT_TYPE_FACE_LEFT",
+   "rx": 0,
+   "ry": 0,
+   "script": "GoldenrodCity_EventScript_PokefanM"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_WOMAN_2",
+   "x": 30,
+   "y": 39,
+   "movement": "MOVEMENT_TYPE_LOOK_AROUND",
+   "rx": 0,
+   "ry": 0,
+   "script": "GoldenrodCity_EventScript_Woman"
+  }
+ ],
+ "asm": "GoldenrodCity_EventScript_Lass::\n\tmsgbox GoldenrodCity_Text_Lass, MSGBOX_NPC\n\tend\n\nGoldenrodCity_Text_Lass:\n\t.string \"That man inside rates your\\n\"\n\t.string \"POK\u00e9MON nicknames.\\p\"\n\t.string \"He can even rename them.$\"\n\nGoldenrodCity_EventScript_Hiker::\n\tmsgbox GoldenrodCity_Text_Hiker, MSGBOX_NPC\n\tend\n\nGoldenrodCity_Text_Hiker:\n\t.string \"I went into the GAME CORNER with\\n\"\n\t.string \"50 COINS. That was hours ago!\\p\"\n\t.string \"How long was I in there?!$\"\n\nGoldenrodCity_EventScript_Gramps::\n\tmsgbox GoldenrodCity_Text_Gramps, MSGBOX_NPC\n\tend\n\nGoldenrodCity_Text_Gramps:\n\t.string \"Whew! This town is so big,\\n\"\n\t.string \"I can't find anything at all.$\"\n\nGoldenrodCity_EventScript_Youngster::\n\tmsgbox GoldenrodCity_Text_Youngster, MSGBOX_NPC\n\tend\n\nGoldenrodCity_Text_Youngster:\n\t.string \"I know there's a new BIKE SHOP,\\n\"\n\t.string \"but I can't find it anywhere.$\"\n\nGoldenrodCity_EventScript_Youngster2::\n\tmsgbox GoldenrodCity_Text_Youngster2, MSGBOX_NPC\n\tend\n\nGoldenrodCity_Text_Youngster2:\n\t.string \"E-he-he-he...\\p\"\n\t.string \"I got in trouble for playing in\\n\"\n\t.string \"the DEPT.STORE basement.$\"\n\nGoldenrodCity_EventScript_CooltrainerF::\n\tmsgbox GoldenrodCity_Text_CooltrainerF, MSGBOX_NPC\n\tend\n\nGoldenrodCity_Text_CooltrainerF:\n\t.string \"I heard TEAM ROCKET really did\\n\"\n\t.string \"disband.\\p\"\n\t.string \"I can hardly believe it!$\"\n\nGoldenrodCity_EventScript_PokefanM::\n\tmsgbox GoldenrodCity_Text_PokefanM, MSGBOX_NPC\n\tend\n\nGoldenrodCity_Text_PokefanM:\n\t.string \"They built the new RADIO TOWER\\n\"\n\t.string \"to replace the old creaky one.$\"\n\nGoldenrodCity_EventScript_Woman::\n\tmsgbox GoldenrodCity_Text_Woman, MSGBOX_NPC\n\tend\n\nGoldenrodCity_Text_Woman:\n\t.string \"I used to train in WHITNEY's GYM,\\n\"\n\t.string \"but her crying gave me a headache.$\"\n",
+ "gifts": [],
+ "skips": [
+  {
+   "index": 2,
+   "script": "GoldenrodCity_EventScript_Rocket6",
+   "why": "excluded Rocket"
+  },
+  {
+   "index": 4,
+   "script": "GoldenrodCity_EventScript_Rocket4",
+   "why": "excluded Rocket"
+  },
+  {
+   "index": 5,
+   "script": "GoldenrodCity_EventScript_Rocket5",
+   "why": "excluded Rocket"
+  },
+  {
+   "index": 9,
+   "script": "GoldenrodCity_EventScript_Rocket1",
+   "why": "excluded Rocket"
+  },
+  {
+   "index": 10,
+   "script": "GoldenrodCity_EventScript_RocketScout",
+   "why": "excluded Rocket"
+  },
+  {
+   "index": 12,
+   "script": "GoldenrodCity_EventScript_Rocket2",
+   "why": "excluded Rocket"
+  },
+  {
+   "index": 13,
+   "script": "GoldenrodCity_EventScript_Rocket3",
+   "why": "excluded Rocket"
+  },
+  {
+   "index": 28,
+   "script": "GoldenrodCity_EventScript_Rocket5",
+   "why": "excluded Rocket"
+  },
+  {
+   "index": 29,
+   "script": "GoldenrodCity_EventScript_Rocket5",
+   "why": "excluded Rocket"
+  },
+  {
+   "index": 30,
+   "script": "GoldenrodCity_EventScript_Rocket5",
+   "why": "excluded Rocket"
+  },
+  {
+   "index": 33,
+   "script": "GoldenrodCity_EventScript_Beauty",
+   "why": "plot"
+  }
+ ]
+}

@@ -199,3 +199,20 @@ FuchsiaCity_Gym_Text_KogaRematchChoice::
 	.string "POKéMON only?\p"
 	.string "Say no, and I will bring my full\n"
 	.string "team.$"
+
+FuchsiaCity_Gym_Text_JanineRematchAsk::
+    .string "JANINE: My father went back to the\n"
+    .string "POKéMON LEAGUE, so the GYM is mine.\p"
+    .string "I will not go easy on you.\n"
+    .string "Shall we battle?$"
+
+FuchsiaCity_Gym_Text_JanineRematchDefeat::
+    .string "I lost?\n"
+    .string "You really are tough!$"
+
+FuchsiaCity_Gym_Text_JanineRematchPost::
+    .string "JANINE: I'll train even harder.\n"
+    .string "Come back any time!$"
+
+FuchsiaCity_Gym_Text_JanineRematchNo::
+    .string "JANINE: Whenever you are ready.$"

@@ -1,0 +1,55 @@
+{
+ "map": "Route29",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_OLD_MAN_2",
+   "x": 61,
+   "y": 16,
+   "movement": "MOVEMENT_TYPE_LOOK_AROUND",
+   "rx": 2,
+   "ry": 2,
+   "script": "Route29_EventScript_OldMan"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_YOUNGSTER",
+   "x": 35,
+   "y": 22,
+   "movement": "MOVEMENT_TYPE_LOOK_AROUND",
+   "rx": 2,
+   "ry": 2,
+   "script": "Route29_EventScript_Youngster"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_WOMAN_1",
+   "x": 6,
+   "y": 22,
+   "movement": "MOVEMENT_TYPE_LOOK_AROUND",
+   "rx": 0,
+   "ry": 0,
+   "script": "Route29_EventScript_Girl"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_LASS",
+   "x": 37,
+   "y": 14,
+   "movement": "MOVEMENT_TYPE_LOOK_AROUND",
+   "rx": 0,
+   "ry": 0,
+   "script": "Route29_EventScript_Lass"
+  }
+ ],
+ "asm": "\nRoute29_EventScript_OldMan::\n\tmsgbox Route29_Text_OldMan, MSGBOX_NPC\n\tend\n\nRoute29_Text_OldMan:\n\t.string \"POKéMON hide in the grass.\\n\"\n\t.string \"Who knows when they'll pop out.\\p\"\n\t.string \"If you want to learn more, go to\\n\"\n\t.string \"the ACADEMY in VIOLET CITY!$\"\n\nRoute29_EventScript_Youngster::\n\tmsgbox Route29_Text_Youngster, MSGBOX_NPC\n\tend\n\nRoute29_Text_Youngster:\n\t.string \"Yo. How are your POKéMON?\\p\"\n\t.string \"If they're weak and not ready\\n\"\n\t.string \"for battle, keep out of the grass.$\"\n\nRoute29_EventScript_Girl::\n\tmsgbox Route29_Text_Girl, MSGBOX_NPC\n\tend\n\nRoute29_Text_Girl:\n\t.string \"I wanted to take a break, so I\\n\"\n\t.string \"saved to record my progress.$\"\n\nRoute29_EventScript_Lass::\n\tmsgbox Route29_Text_Lass, MSGBOX_NPC\n\tend\n\nRoute29_Text_Lass:\n\t.string \"See those ledges?\\n\"\n\t.string \"It's scary to jump off them.\\p\"\n\t.string \"But you can go to NEW BARK\\n\"\n\t.string \"without walking through the grass.$\"\n",
+ "gifts": [],
+ "skips": [
+  {
+   "index": 2,
+   "script": "Route29_EventScript_Boy",
+   "why": "clock (day/night)"
+  },
+  {
+   "index": 3,
+   "script": "Route29_EventScript_Tuscany",
+   "why": "clock (weekday)"
+  }
+ ]
+}

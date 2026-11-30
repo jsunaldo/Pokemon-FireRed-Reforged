@@ -1,0 +1,44 @@
+{
+ "map": "GoldenrodCity_DepartmentStore_7F",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_SCIENTIST",
+   "x": 22,
+   "y": 11,
+   "movement": "MOVEMENT_TYPE_NONE",
+   "rx": 0,
+   "ry": 0,
+   "script": "GoldenrodCity_DepartmentStore_7F_EventScript_Nerd"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_WOMAN_2",
+   "x": 19,
+   "y": 8,
+   "movement": "MOVEMENT_TYPE_WANDER_AROUND",
+   "rx": 1,
+   "ry": 1,
+   "script": "GoldenrodCity_DepartmentStore_7F_EventScript_PokefanF"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_FAT_MAN",
+   "x": 11,
+   "y": 6,
+   "movement": "MOVEMENT_TYPE_FACE_UP",
+   "rx": 0,
+   "ry": 0,
+   "script": "GoldenrodCity_DepartmentStore_7F_EventScript_PokefanM"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_BUG_CATCHER",
+   "x": 12,
+   "y": 10,
+   "movement": "MOVEMENT_TYPE_NONE",
+   "rx": 0,
+   "ry": 0,
+   "script": "GoldenrodCity_DepartmentStore_7F_EventScript_Bugcatcher"
+  }
+ ],
+ "asm": "GoldenrodCity_DepartmentStore_7F_EventScript_Nerd::\n\tmsgbox GoldenrodCity_DepartmentStore_7F_Text_Nerd, MSGBOX_NPC\n\tend\n\nGoldenrodCity_DepartmentStore_7F_Text_Nerd:\n\t.string \"Will you quit bothering me?$\"\n\nGoldenrodCity_DepartmentStore_7F_EventScript_PokefanF::\n\tmsgbox GoldenrodCity_DepartmentStore_7F_Text_PokefanF, MSGBOX_NPC\n\tend\n\nGoldenrodCity_DepartmentStore_7F_Text_PokefanF:\n\t.string \"Whew, I'm tired.\\p\"\n\t.string \"I sometimes come up to the rooftop\\n\"\n\t.string \"to take a break from shopping.$\"\n\nGoldenrodCity_DepartmentStore_7F_EventScript_PokefanM::\n\tmsgbox GoldenrodCity_DepartmentStore_7F_Text_PokefanM, MSGBOX_NPC\n\tend\n\nGoldenrodCity_DepartmentStore_7F_Text_PokefanM:\n\t.string \"There's something I really want,\\n\"\n\t.string \"but I don't have the cash for it.\\p\"\n\t.string \"Maybe I'll sell off the BERRIES I've\\n\"\n\t.string \"collected...$\"\n\nGoldenrodCity_DepartmentStore_7F_EventScript_Bugcatcher::\n\tmsgbox GoldenrodCity_DepartmentStore_7F_Text_Bugcatcher, MSGBOX_NPC\n\tend\n\nGoldenrodCity_DepartmentStore_7F_Text_Bugcatcher:\n\t.string \"My POK\u00e9MON always get paralyzed or\\n\"\n\t.string \"poisoned when the chips are down.\\p\"\n\t.string \"So I came to buy some FULL HEAL.\\n\"\n\t.string \"I wonder if there's any left?$\"\n",
+ "gifts": [],
+ "skips": []
+}

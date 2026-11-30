@@ -1,0 +1,26 @@
+{
+ "map": "CherrygroveCity_House1",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_BALDING_MAN",
+   "x": 4,
+   "y": 4,
+   "movement": "MOVEMENT_TYPE_FACE_DOWN_AND_RIGHT",
+   "rx": 0,
+   "ry": 0,
+   "script": "CherrygroveCity_House1_EventScript_Baldingman"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_LITTLE_BOY",
+   "x": 8,
+   "y": 6,
+   "movement": "MOVEMENT_TYPE_WANDER_AROUND",
+   "rx": 2,
+   "ry": 2,
+   "script": "CherrygroveCity_House1_EventScript_Kid"
+  }
+ ],
+ "asm": "\nCherrygroveCity_House1_EventScript_Baldingman::\n\tmsgbox CherrygroveCity_House1_Text_Baldingman, MSGBOX_NPC\n\tend\n\nCherrygroveCity_House1_Text_Baldingman:\n\t.string \"Collecting BADGES all over\\n\"\n\t.string \"JOHTO, are you?\\p\"\n\t.string \"There are plenty of POKéMON\\n\"\n\t.string \"GYMS out there for a trainer\\l\"\n\t.string \"of your caliber.$\"\n\nCherrygroveCity_House1_EventScript_Kid::\n\tmsgbox CherrygroveCity_House1_Text_Kid, MSGBOX_NPC\n\tend\n\nCherrygroveCity_House1_Text_Kid:\n\t.string \"When I get older, I'm going to\\n\"\n\t.string \"be a GYM LEADER!\\p\"\n\t.string \"I make my POKéMON battle with\\n\"\n\t.string \"my friend's to make them\\l\"\n\t.string \"tougher!$\"\n",
+ "gifts": [],
+ "skips": []
+}

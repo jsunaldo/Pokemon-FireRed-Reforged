@@ -1,0 +1,27 @@
+09:45:53 mGBA pid 27701 port 2345
+09:45:58 booting...
+Traceback (most recent call last):
+  File "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/wt-e4r2/tools_hns/e4r2/harness/main_g2.py", line 30, in <module>
+    main()
+  File "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/wt-e4r2/tools_hns/e4r2/harness/main_g2.py", line 18, in main
+    jt.start(); log('booting...'); boot(); command(1)
+  File "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/e4r2/jt.py", line 160, in boot
+    s = S()
+  File "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/e4r2/jt.py", line 83, in S
+    b = peek(GJT, 120)
+  File "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/e4r2/jt.py", line 79, in peek
+    def peek(a, n): g.halt(); v = g.read(a, n); g.go(); return v
+  File "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/e4r2/jt.py", line 67, in halt
+    raise RuntimeError('gdb halt failed')
+RuntimeError: gdb halt failed
+09:47:50 mGBA pid 29602 port 2345
+09:47:55 booting...
+09:48:13 fight_npc FuchsiaCity_Gym at 7 14 facing 2 idle 1
+09:48:15 fight_npc taps 4 battle 1 idle 0 script 1 'JANINE: My father went back to the?POKéM'
+09:48:16 PASS C4_janine_cap69 levels [68, 67, 66, 67, 68, 69] species [110, 89, 73, 31, 169, 49] expected ace 69
+09:48:48 PASS C4_janine_tier_pip FLAG_TIER_KANTO_5_G12
+09:48:50 fight_npc ViridianCity_Gym at 2 3 facing 2 idle 1
+09:48:56 fight_npc taps 5 battle 1 idle 0 script 1 'BLUE: Gramps’ favorite ended up with?thi'
+09:48:57 PASS C5_blue_cap69 levels [69, 68, 67, 68, 68, 69] species [144, 65, 112, 103, 130, 59] expected ace 69
+09:49:33 PASS C5_blue_tier_pip FLAG_TIER_KANTO_8_G12
+09:49:33 DONE 4 checks, 0 failed []

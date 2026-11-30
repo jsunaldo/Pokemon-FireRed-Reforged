@@ -8,9 +8,12 @@
 #include "party_menu.h"
 #include "pokedex.h"
 #include "randomizer.h"
+#include "johto_core.h"
+#include "constants/flags.h"
 #include "script_pokemon_util.h"
 #include "constants/items.h"
 #include "constants/pokemon.h"
+#include "constants/species.h"
 
 static void CB2_ReturnFromChooseHalfParty(void);
 static void CB2_ReturnFromChooseBattleTowerParty(void);
@@ -93,6 +96,21 @@ void CheckAllKantoGymsRematched(void)
             break;
         }
     }
+}
+
+// v3.0 E4 round 2. VAR_RESULT = TRUE while the Indigo Plateau runs round 2: post-game, all 8 Johto badges, Lance not yet beaten.
+void CheckE4Round2Unlocked(void)
+{
+    gSpecialVar_Result = FlagGet(FLAG_SYS_GAME_CLEAR) && GetJohtoBadgeCount() >= NUM_JOHTO_BADGES
+                      && !FlagGet(FLAG_E4_ROUND2_CLEARED);
+}
+
+// VAR_RESULT = TRUE from the moment round 2 unlocks, also after it is cleared: Lorelei and Agatha have left the
+// League for their rematch posts, and the Round 2 cast holds the Indigo rooms.
+void CheckE4Round2Era(void)
+{
+    gSpecialVar_Result = FlagGet(FLAG_SYS_GAME_CLEAR) && (GetJohtoBadgeCount() >= NUM_JOHTO_BADGES
+                      || FlagGet(FLAG_E4_ROUND2_CLEARED));
 }
 
 u8 ScriptGiveMon(u16 species, u8 level, u16 item, u32 unused1, u32 unused2, u8 unused3)
@@ -195,6 +213,17 @@ void CreateScriptedWildMon(u16 species, u8 level, u16 item)
         heldItem[1] = item >> 8;
         SetMonData(&gEnemyParty[0], MON_DATA_HELD_ITEM, heldItem);
     }
+}
+
+// v3 Rocket arc: the shiny ("red") Gyarados at Lake of Rage. Personality = the player's OT id makes it shiny
+// (GET_SHINY_VALUE xors the two halves of both). Species is not randomized: it is a story encounter.
+void CreateRedGyarados(void)
+{
+    u32 otId = gSaveBlock2Ptr->playerTrainerId[0] | (gSaveBlock2Ptr->playerTrainerId[1] << 8)
+             | (gSaveBlock2Ptr->playerTrainerId[2] << 16) | ((u32)gSaveBlock2Ptr->playerTrainerId[3] << 24);
+
+    ZeroEnemyPartyMons();
+    CreateMon(&gEnemyParty[0], SPECIES_GYARADOS, 50, 32, TRUE, otId, OT_ID_PLAYER_ID, 0);
 }
 
 void ScriptSetMonMoveSlot(u8 monIndex, u16 move, u8 slot)

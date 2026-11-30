@@ -1,0 +1,24 @@
+{
+ "map": "Route27_House",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_OLD_WOMAN",
+   "x": 4,
+   "y": 4,
+   "movement": "MOVEMENT_TYPE_FACE_RIGHT",
+   "rx": 0,
+   "ry": 0,
+   "script": "Route27_House_EventScript_Woman"
+  }
+ ],
+ "asm": "\nRoute27_House_EventScript_Woman::\n\tlock\n\tfaceplayer\n\tgoto_if_set FLAG_JNPC_ROUTE27_WOMAN, Route27_House_EventScript_Woman_Done\n\tmsgbox Route27_House_Text_Woman_Intro, MSGBOX_DEFAULT\n\tcheckitemspace ITEM_TM37_SANDSTORM, 1\n\tgoto_if_eq VAR_RESULT, FALSE, Route27_House_EventScript_Woman_NoRoom\n\tgiveitem ITEM_TM37_SANDSTORM, 1\n\tsetflag FLAG_JNPC_ROUTE27_WOMAN\n\trelease\n\tend\n\nRoute27_House_EventScript_Woman_NoRoom:\n\tmsgbox Route27_House_Text_Woman_NoRoomText, MSGBOX_DEFAULT\n\trelease\n\tend\n\nRoute27_House_EventScript_Woman_Done:\n\tmsgbox Route27_House_Text_Woman_After, MSGBOX_DEFAULT\n\trelease\n\tend\n\nRoute27_House_Text_Woman_Intro:\n\t.string \"Ah, a trainer with POKéMON that\\n\"\n\t.string \"trust you very much.\\p\"\n\t.string \"It's nice to see a good trainer.\\p\"\n\t.string \"Here. A gift for your journey.\\p\"\n\t.string \"TM37 is SANDSTORM. It hurts\\n\"\n\t.string \"both sides in battle, so it's\\l\"\n\t.string \"for advanced trainers only.$\"\n\nRoute27_House_Text_Woman_NoRoomText:\n\t.string \"Oh, your BAG is full.\\p\"\n\t.string \"Come back when you've made\\n\"\n\t.string \"room and I'll give it to you.$\"\n\nRoute27_House_Text_Woman_After:\n\t.string \"Trust is the tie that binds\\n\"\n\t.string \"POKéMON and trainers.\\p\"\n\t.string \"Use that TM if you dare. Good\\n\"\n\t.string \"luck!$\"\n",
+ "gifts": [
+  {
+   "npc": "Route27_House_EventScript_Woman",
+   "item": "ITEM_TM37_SANDSTORM",
+   "qty": 1,
+   "flag": "FLAG_JNPC_ROUTE27_WOMAN"
+  }
+ ],
+ "skips": []
+}

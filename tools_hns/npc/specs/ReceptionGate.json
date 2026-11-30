@@ -1,0 +1,18 @@
+{
+ "map": "ReceptionGate",
+ "objects": [],
+ "asm": "",
+ "gifts": [],
+ "skips": [
+  {
+   "index": 1,
+   "script": "ReceptionGate_EventScript_SilverGuard",
+   "why": "link-area"
+  },
+  {
+   "index": 2,
+   "script": "ReceptionGate_EventScript_KantoGuard",
+   "why": "link-area"
+  }
+ ]
+}

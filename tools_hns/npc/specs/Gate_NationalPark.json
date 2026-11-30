@@ -1,0 +1,43 @@
+{
+ "map": "Gate_NationalPark",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_ROCKER",
+   "x": 11,
+   "y": 4,
+   "movement": "MOVEMENT_TYPE_FACE_RIGHT",
+   "rx": 0,
+   "ry": 0,
+   "script": "Gate_NationalPark_EventScript_Rocker"
+  }
+ ],
+ "asm": "Gate_NationalPark_EventScript_Rocker::\n\tmsgbox Gate_NationalPark_Text_Rocker, MSGBOX_NPC\n\tend\n\nGate_NationalPark_Text_Rocker:\n\t.string \"I love bird POK\u00e9MON! I once spotted\\n\"\n\t.string \"a DARK-type bird in the PARK!$\"\n",
+ "gifts": [],
+ "skips": [
+  {
+   "index": 0,
+   "script": "Route35NationalParkGate_EventScript_Policeman",
+   "why": "contest"
+  },
+  {
+   "index": 1,
+   "script": "Route35NationalParkGate_EventScript_Policeman",
+   "why": "contest"
+  },
+  {
+   "index": 5,
+   "script": "Route35NationalParkGate_EventScript_BC1",
+   "why": "contest"
+  },
+  {
+   "index": 6,
+   "script": "Route35NationalParkGate_EventScript_BC2",
+   "why": "contest"
+  },
+  {
+   "index": 7,
+   "script": "Route35NationalParkGate_EventScript_Beauty",
+   "why": "contest"
+  }
+ ]
+}

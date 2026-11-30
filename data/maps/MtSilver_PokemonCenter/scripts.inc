@@ -13,3 +13,20 @@ MtSilver_PokemonCenter_EventScript_Nurse::
 	release
 	end
 
+@ ---- v3-johto-items NPCs (tools_hns/items/specs) BEGIN ----
+MtSilver_PokemonCenter_EventScript_Meara::
+	msgbox MtSilver_PokemonCenter_Text_Meara, MSGBOX_NPC
+	end
+
+MtSilver_PokemonCenter_Text_Meara:
+	.string "I'm a researcher from the PEWTER\n"
+	.string "CITY museum.\p"
+	.string "An unusual amount of artifacts have\n"
+	.string "been discovered in this area, so\l"
+	.string "I've come here to investigate.\p"
+	.string "There are no records of a\n"
+	.string "civilization around the mountain,\l"
+	.string "but the artifacts are almost\l"
+	.string "certainly man-made.\p"
+	.string "It is really quite mysterious.$"
+@ ---- v3-johto-items NPCs END ----

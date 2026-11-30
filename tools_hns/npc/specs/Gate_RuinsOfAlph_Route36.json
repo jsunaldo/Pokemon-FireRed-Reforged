@@ -1,0 +1,32 @@
+{
+ "map": "Gate_RuinsOfAlph_Route36",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_OLD_MAN_2",
+   "x": 9,
+   "y": 4,
+   "movement": "MOVEMENT_TYPE_WANDER_DOWN_AND_UP",
+   "rx": 1,
+   "ry": 1,
+   "script": "Gate_RuinsOfAlph_Route36_EventScript_PokefanM"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_YOUNGSTER",
+   "x": 5,
+   "y": 7,
+   "movement": "MOVEMENT_TYPE_WANDER_DOWN_AND_UP",
+   "rx": 1,
+   "ry": 1,
+   "script": "Gate_RuinsOfAlph_Route36_EventScript_Youngster"
+  }
+ ],
+ "asm": "Gate_RuinsOfAlph_Route36_EventScript_PokefanM::\n\tmsgbox Gate_RuinsOfAlph_Route36_Text_PokefanM, MSGBOX_NPC\n\tend\n\nGate_RuinsOfAlph_Route36_Text_PokefanM:\n\t.string \"Studying the RUINS, are you?\\p\"\n\t.string \"You have a scholar's eyes.$\"\n\nGate_RuinsOfAlph_Route36_EventScript_Youngster::\n\tmsgbox Gate_RuinsOfAlph_Route36_Text_Youngster, MSGBOX_NPC\n\tend\n\nGate_RuinsOfAlph_Route36_Text_Youngster:\n\t.string \"There are drawings on stone\\n\"\n\t.string \"panels.\\p\"\n\t.string \"I tried moving them.\\n\"\n\t.string \"I wonder what they are.$\"\n",
+ "gifts": [],
+ "skips": [
+  {
+   "index": 0,
+   "script": "Gate_RuinsOfAlph_Route36_EventScript_Officer",
+   "why": "blocked tile"
+  }
+ ]
+}

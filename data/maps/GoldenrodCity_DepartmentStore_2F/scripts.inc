@@ -44,3 +44,23 @@ GoldenrodCity_DepartmentStore_2F_Items::
 	.2byte ITEM_NONE
 	release
 	end
+
+@ ---- v3-npc ambient NPCs (tools_hns/npc/specs) BEGIN ----
+GoldenrodCity_DepartmentStore_2F_EventScript_Gent::
+	msgbox GoldenrodCity_DepartmentStore_2F_Text_Gent, MSGBOX_NPC
+	end
+
+GoldenrodCity_DepartmentStore_2F_Text_Gent:
+	.string "This DEPT.STORE makes me realize\n"
+	.string "that GOLDENROD is a big city.\p"
+	.string "The selection here is unmatched\n"
+	.string "anywhere else.$"
+
+GoldenrodCity_DepartmentStore_2F_EventScript_CooltrainerF::
+	msgbox GoldenrodCity_DepartmentStore_2F_Text_CooltrainerF, MSGBOX_NPC
+	end
+
+GoldenrodCity_DepartmentStore_2F_Text_CooltrainerF:
+	.string "I got my ABRA at the GAME CORNER.\p"
+	.string "Now it's my best partner.$"
+@ ---- v3-npc END ----

@@ -616,6 +616,12 @@ FourIsland_IcefallCave_1F_EventScript_ItemUltraBall::
 
 FourIsland_IcefallCave_1F_EventScript_ItemHM07::
 	finditem ITEM_HM07
+	@ HM replacement tool: only once the HM was really picked up (VAR_0x8007 = it had room)
+	goto_if_ne VAR_0x8007, TRUE, FourIsland_IcefallCave_1F_EventScript_ItemHM07End
+	lockall
+	givefieldtool ITEM_ASCENDER
+	releaseall
+FourIsland_IcefallCave_1F_EventScript_ItemHM07End::
 	end
 
 FourIsland_IcefallCave_B1F_EventScript_ItemFullRestore::

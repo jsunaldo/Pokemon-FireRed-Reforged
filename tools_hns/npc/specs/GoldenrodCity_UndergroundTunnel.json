@@ -1,0 +1,28 @@
+{
+ "map": "GoldenrodCity_UndergroundTunnel",
+ "objects": [],
+ "asm": "",
+ "gifts": [],
+ "skips": [
+  {
+   "index": 1,
+   "script": "LavaridgeTown_HerbShop_EventScript_Clerk",
+   "why": "clerk shop"
+  },
+  {
+   "index": 2,
+   "script": "GoldenrodUnderground_EventScript_Brother_Haircut1",
+   "why": "clock daily haircut special missing"
+  },
+  {
+   "index": 3,
+   "script": "GoldenrodUnderground_EventScript_Brother_Haircut2",
+   "why": "clock daily haircut special missing"
+  },
+  {
+   "index": 11,
+   "script": "",
+   "why": "none-fits no script"
+  }
+ ]
+}

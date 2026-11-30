@@ -39,3 +39,21 @@ PokemonLeague_AgathasRoom_Text_PostBattle::
     .string "I have nothing else to say.\n"
     .string "Run along now, child!$"
 
+
+PokemonLeague_AgathasRoom_Text_R2Intro::
+    .string "BRUNO: I am BRUNO of the ELITE FOUR.\p"
+    .string "I have kept training since you last\n"
+    .string "saw me. So have my POKéMON.\p"
+    .string "Hoo hah! Show me what the road through\n"
+    .string "JOHTO has made of you!$"
+
+PokemonLeague_AgathasRoom_Text_R2Defeat::
+    .string "Why? How could I lose?$"
+
+PokemonLeague_AgathasRoom_Text_R2PostBattle::
+    .string "My job is done.\n"
+    .string "KAREN is next. Do not take her lightly.$"
+
+PokemonLeague_AgathasRoom_Text_R2Cleared::
+    .string "BRUNO: Training never ends.\n"
+    .string "Hoo hah!$"

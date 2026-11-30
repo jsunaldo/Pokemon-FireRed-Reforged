@@ -1,0 +1,41 @@
+{
+ "map": "GoldenrodCity_DepartmentStore_1F",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_WOMAN_3",
+   "x": 11,
+   "y": 9,
+   "movement": "MOVEMENT_TYPE_FACE_LEFT",
+   "rx": 0,
+   "ry": 0,
+   "script": "GoldenrodCity_DepartmentStore_1F_EventScript_PokefanF"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_LITTLE_BOY",
+   "x": 10,
+   "y": 9,
+   "movement": "MOVEMENT_TYPE_FACE_RIGHT",
+   "rx": 0,
+   "ry": 0,
+   "script": "GoldenrodCity_DepartmentStore_1F_EventScript_BugCatcher"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_GENTLEMAN",
+   "x": 21,
+   "y": 9,
+   "movement": "MOVEMENT_TYPE_WANDER_AROUND",
+   "rx": 1,
+   "ry": 1,
+   "script": "GoldenrodCity_DepartmentStore_1F_EventScript_Gentleman"
+  }
+ ],
+ "asm": "GoldenrodCity_DepartmentStore_1F_EventScript_PokefanF::\n\tmsgbox GoldenrodCity_DepartmentStore_1F_Text_PokefanF, MSGBOX_NPC\n\tend\n\nGoldenrodCity_DepartmentStore_1F_Text_PokefanF:\n\t.string \"I'm raring to shop again today!$\"\n\nGoldenrodCity_DepartmentStore_1F_EventScript_BugCatcher::\n\tmsgbox GoldenrodCity_DepartmentStore_1F_Text_BugCatcher, MSGBOX_NPC\n\tend\n\nGoldenrodCity_DepartmentStore_1F_Text_BugCatcher:\n\t.string \"My dad is good at bargain hunting.\\p\"\n\t.string \"He always buys stuff at lower\\n\"\n\t.string \"prices.$\"\n\nGoldenrodCity_DepartmentStore_1F_EventScript_Gentleman::\n\tmsgbox GoldenrodCity_DepartmentStore_1F_Text_Gentleman, MSGBOX_NPC\n\tend\n\nGoldenrodCity_DepartmentStore_1F_Text_Gentleman:\n\t.string \"The DEPT.STORE has a decent\\n\"\n\t.string \"selection.\\p\"\n\t.string \"But some items are only available\\n\"\n\t.string \"as GAME CORNER prizes.$\"\n",
+ "gifts": [],
+ "skips": [
+  {
+   "index": 3,
+   "script": "GoldenrodDeptStore1_EventScript_Receptionist",
+   "why": "blocked counter tile"
+  }
+ ]
+}

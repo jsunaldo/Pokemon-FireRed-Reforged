@@ -14,7 +14,18 @@
   "floor_number": 0,
   "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
   "object_events": [],
-  "bg_events": [],
+  "bg_events": [
+    {
+      "type": "hidden_item",
+      "x": 1,
+      "y": 8,
+      "elevation": 3,
+      "item": "ITEM_CARBOS",
+      "flag": "FLAG_JHID_TINTOWER_5F_01",
+      "quantity": 1,
+      "underfoot": false
+    }
+  ],
   "coord_events": [],
   "warp_events": [
     {

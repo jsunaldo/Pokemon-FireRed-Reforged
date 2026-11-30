@@ -1,0 +1,18 @@
+{
+ "map": "Route38",
+ "objects": [],
+ "asm": "",
+ "gifts": [],
+ "skips": [
+  {
+   "index": 6,
+   "script": "NULL",
+   "why": "none-fits (no script)"
+  },
+  {
+   "index": 7,
+   "script": "NULL",
+   "why": "none-fits (no script)"
+  }
+ ]
+}

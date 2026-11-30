@@ -64,8 +64,9 @@ AzaleaTown_Gym_Text_BugsyIntro:
 	.string "My research is going to make me the\n"
 	.string "authority on bug POKéMON!\p"
 	.string "For example, did you know\n"
-	.string "that the move CUT is\l"
-	.string "actually a BUG-type move?\p"
+	.string "that the move FURY CUTTER is\l"
+	.string "a BUG-type move that grows\l"
+	.string "stronger every time it hits?\p"
 	.string "Let me demonstrate all I've\n"
 	.string "learned from my studies.$"
 

@@ -68,3 +68,25 @@ Route40_Text_SwimmermRandallBeaten:
 Route40_Text_SwimmermRandallAfter:
 	.string "Swimming exercises your\n"
 	.string "entire body. It's healthy.$"
+
+@ ---- v3-npc ambient NPCs (tools_hns/npc/specs) BEGIN ----
+Route40_EventScript_Youngster::
+	msgbox Route40_Text_Youngster, MSGBOX_NPC
+	end
+
+Route40_Text_Youngster:
+	.string "Have you gone to the TRAINER\n"
+	.string "HILL?\p"
+	.string "I think a lot of tough trainers\n"
+	.string "have gathered there already.\p"
+	.string "But since you're KANTO's CHAMPION\n"
+	.string "you shouldn't do badly at all.$"
+
+Route40_EventScript_Woman1::
+	msgbox Route40_Text_Woman1, MSGBOX_NPC
+	end
+
+Route40_Text_Woman1:
+	.string "Although you can't see it from here,\n"
+	.string "CIANWOOD is across the sea.$"
+@ ---- v3-npc END ----

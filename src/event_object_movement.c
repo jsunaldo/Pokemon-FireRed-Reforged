@@ -501,6 +501,13 @@ static const u8 gInitialMovementTypeFacingDirections[MOVEMENT_TYPES_COUNT] = {
 #define OBJ_EVENT_PAL_TAG_CROWN_STEVEN 0x115E // own palette, ace hook
 #define OBJ_EVENT_PAL_TAG_NAVEL_MAXIE 0x115F // own palette, ace hook
 #define OBJ_EVENT_PAL_TAG_NAVEL_ARCHIE 0x1160 // own palette, ace hook
+#define OBJ_EVENT_PAL_TAG_SHINY_GYARADOS 0x1161 // own palette, ace hook (v3 Rocket arc)
+#define OBJ_EVENT_PAL_TAG_WHIRLPOOL 0x1162 // own palette, ace hook (v3 Rocket arc)
+#define OBJ_EVENT_PAL_TAG_E4_WILL 0x1163 // own palette, ace hook (HnS art port)
+#define OBJ_EVENT_PAL_TAG_E4_KAREN 0x1164 // own palette, ace hook (HnS art port)
+#define OBJ_EVENT_PAL_TAG_EUSINE 0x1165 // own palette, ace hook (HnS art port)
+#define OBJ_EVENT_PAL_TAG_KIMONO_GIRL 0x1166 // own palette, ace hook (HnS art port)
+#define OBJ_EVENT_PAL_TAG_ACE_LAST OBJ_EVENT_PAL_TAG_KIMONO_GIRL
 #define OBJ_EVENT_PAL_TAG_GENGAR 0x1130
 #define OBJ_EVENT_PAL_TAG_MACHAMP 0x1131
 #define OBJ_EVENT_PAL_TAG_DRAGONITE 0x1132
@@ -585,6 +592,12 @@ static const struct SpritePalette sObjectEventSpritePalettes[] = {
     {gObjectEventPal_CrownSteven, OBJ_EVENT_PAL_TAG_CROWN_STEVEN},
     {gObjectEventPal_NavelMaxie, OBJ_EVENT_PAL_TAG_NAVEL_MAXIE},
     {gObjectEventPal_NavelArchie, OBJ_EVENT_PAL_TAG_NAVEL_ARCHIE},
+    {gObjectEventPal_ShinyGyarados, OBJ_EVENT_PAL_TAG_SHINY_GYARADOS},
+    {gObjectEventPal_Whirlpool, OBJ_EVENT_PAL_TAG_WHIRLPOOL},
+    {gObjectEventPal_E4Will, OBJ_EVENT_PAL_TAG_E4_WILL},
+    {gObjectEventPal_E4Karen, OBJ_EVENT_PAL_TAG_E4_KAREN},
+    {gObjectEventPal_Eusine, OBJ_EVENT_PAL_TAG_EUSINE},
+    {gObjectEventPal_KimonoGirl, OBJ_EVENT_PAL_TAG_KIMONO_GIRL},
     {gObjectEventPal_Gengar, OBJ_EVENT_PAL_TAG_GENGAR},
     {gObjectEventPal_Machamp, OBJ_EVENT_PAL_TAG_MACHAMP},
     {gObjectEventPal_Dragonite, OBJ_EVENT_PAL_TAG_DRAGONITE},
@@ -1697,7 +1710,7 @@ static u8 TrySetupObjectEventSprite(const struct ObjectEventTemplate *objectEven
     // slot would show the wrong colors. Load it into a free (non-reserved) sprite
     // palette slot and point the sprite there so it shows its real colors.
     if (graphicsInfo->paletteTag >= OBJ_EVENT_PAL_TAG_GENGAR
-     && graphicsInfo->paletteTag <= OBJ_EVENT_PAL_TAG_NAVEL_ARCHIE)
+     && graphicsInfo->paletteTag <= OBJ_EVENT_PAL_TAG_ACE_LAST)
     {
         u8 acePalSlot;
         LoadObjectEventPalette(graphicsInfo->paletteTag);
@@ -2055,7 +2068,7 @@ static void SpawnObjectEventOnReturnToField(u8 objectEventId, s16 x, s16 y)
         if ((graphicsInfo->paletteTag >= OBJ_EVENT_PAL_TAG_GENGAR
           && graphicsInfo->paletteTag <= OBJ_EVENT_PAL_TAG_JANINE)
          || (graphicsInfo->paletteTag >= OBJ_EVENT_PAL_TAG_GROUDON
-          && graphicsInfo->paletteTag <= OBJ_EVENT_PAL_TAG_NAVEL_ARCHIE))
+          && graphicsInfo->paletteTag <= OBJ_EVENT_PAL_TAG_ACE_LAST))
         {
             u8 acePalSlot;
             LoadObjectEventPalette(graphicsInfo->paletteTag);

@@ -1,0 +1,33 @@
+05:24:54 mGBA pid 17933 port 2345
+05:24:59 booting...
+05:25:25 PASS A1_preclear_0badges {'progress': 12, 'cap': 100, 'hoenn': 0, 'four': 0}
+05:25:33 PASS A1_preclear_3badges {'progress': 35, 'cap': 100, 'hoenn': 0, 'four': 0}
+05:25:42 PASS A1_preclear_8badges {'progress': 65, 'cap': 100, 'hoenn': 0, 'four': 0}
+05:25:51 PASS A2_johto_0 {'progress': 66, 'cap': 100, 'hoenn': 0, 'four': 0}
+05:25:59 PASS A2_johto_1 {'progress': 67, 'cap': 100, 'hoenn': 0, 'four': 0}
+05:26:08 PASS A2_johto_2 {'progress': 68, 'cap': 100, 'hoenn': 0, 'four': 0}
+05:26:17 PASS A2_johto_3 {'progress': 69, 'cap': 100, 'hoenn': 0, 'four': 0}
+05:26:26 PASS A2_johto_4 {'progress': 70, 'cap': 100, 'hoenn': 0, 'four': 0}
+05:26:34 PASS A2_johto_5 {'progress': 71, 'cap': 100, 'hoenn': 0, 'four': 0}
+05:26:43 PASS A2_johto_6 {'progress': 72, 'cap': 100, 'hoenn': 0, 'four': 0}
+05:26:52 PASS A2_johto_7 {'progress': 73, 'cap': 100, 'hoenn': 0, 'four': 0}
+05:27:00 PASS A3_eight_four_unbeaten {'progress': 78, 'cap': 100, 'hoenn': 0, 'four': 0}
+05:27:09 PASS A3_four_beaten {'progress': 80, 'cap': 100, 'hoenn': 0, 'four': 1}
+05:27:18 PASS A4_hoenn_0 {'progress': 81, 'cap': 100, 'hoenn': 0, 'four': 0}
+05:27:27 PASS A4_hoenn_4 {'progress': 85, 'cap': 100, 'hoenn': 4, 'four': 0}
+05:27:35 PASS A4_hoenn_7 {'progress': 88, 'cap': 100, 'hoenn': 7, 'four': 0}
+05:27:44 PASS A4_hoenn_8 {'progress': 93, 'cap': 100, 'hoenn': 8, 'four': 0}
+05:27:53 PASS A5_tier3 {'progress': 100, 'cap': 100, 'hoenn': 8, 'four': 0}
+05:28:01 PASS A6_hard_pre {'progress': 35, 'cap': 35, 'hoenn': 0, 'four': 0}
+05:28:10 PASS A6_normal_pre {'progress': 35, 'cap': 100, 'hoenn': 0, 'four': 0}
+05:28:19 PASS A6_hard_johto2 {'progress': 68, 'cap': 68, 'hoenn': 0, 'four': 0}
+05:28:28 PASS A6_normal_johto2 {'progress': 68, 'cap': 100, 'hoenn': 0, 'four': 0}
+05:28:36 PASS A6_hard_e4r2 {'progress': 78, 'cap': 78, 'hoenn': 0, 'four': 0}
+05:28:45 PASS A6_normal_e4r2 {'progress': 78, 'cap': 100, 'hoenn': 0, 'four': 0}
+05:28:54 PASS A6_hard_hoenn3 {'progress': 84, 'cap': 84, 'hoenn': 3, 'four': 0}
+05:29:02 PASS A6_normal_hoenn3 {'progress': 84, 'cap': 100, 'hoenn': 3, 'four': 0}
+05:29:11 PASS A6_hard_league {'progress': 93, 'cap': 93, 'hoenn': 8, 'four': 0}
+05:29:20 PASS A6_normal_league {'progress': 93, 'cap': 100, 'hoenn': 8, 'four': 0}
+05:29:29 PASS A6_hard_final {'progress': 100, 'cap': 100, 'hoenn': 8, 'four': 0}
+05:29:37 PASS A6_normal_final {'progress': 100, 'cap': 100, 'hoenn': 8, 'four': 0}
+05:29:37 DONE 30 checks, 0 failed []

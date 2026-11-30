@@ -1,0 +1,44 @@
+09:01:52 mGBA pid 32120 port 2345
+09:01:57 booting...
+09:02:16 fight_npc FourIsland_LoreleisHouse at 7 5 facing 2 idle 1
+09:02:19 fight_npc taps 5 battle 1 idle 0 script 1 'LORELEI: The ELITE FOUR has new faces?no'
+09:02:20 PASS C2_lorelei_cap78 levels [75, 75, 76, 76, 76, 78] species [87, 91, 199, 124, 221, 131] expected ace 78
+09:02:58 fight_npc PokemonTower_7F at 12 10 facing 2 idle 1
+09:03:03 fight_npc taps 7 battle 1 idle 0 script 1 'AGATHA: Heh heh heh.?The young ones run '
+09:03:04 PASS C3_agatha_cap78 levels [75, 76, 75, 76, 77, 78] species [24, 169, 200, 93, 94, 94] expected ace 78
+09:03:50 fight_npc FourIsland_LoreleisHouse at 7 5 facing 2 idle 1
+09:04:00 fight_npc taps 8 battle 1 idle 0 script 1 'LORELEI: The ELITE FOUR has new faces?no'
+09:04:01 PASS C2_lorelei_cap80 levels [77, 77, 78, 78, 78, 80] species [87, 91, 199, 124, 221, 131] expected ace 80
+09:10:16 not idle not idle: map=FourIsland_LoreleisHouse pos=(7,5) idle=0 script=1 battle=1 at=('n/a', 0)
+Traceback (most recent call last):
+  File "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/wt-e4r2/tools_hns/e4r2/harness/main_rest.py", line 62, in <module>
+    main()
+  File "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/wt-e4r2/tools_hns/e4r2/harness/main_rest.py", line 22, in main
+    stage(johto=8, hoenn=2, e4r2=True)
+  File "<string>", line 27, in stage
+  File "<string>", line 20, in setf
+  File "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/e4r2/jt.py", line 110, in command
+    if time.time() - t0 > 60: raise RuntimeError('command %d not acked' % c)
+RuntimeError: command 4 not acked
+09:16:48 mGBA pid 63217 port 2345
+09:16:53 booting...
+09:17:12 fight_npc FourIsland_LoreleisHouse at 7 5 facing 2 idle 1
+09:17:15 fight_npc taps 5 battle 1 idle 0 script 1 'LORELEI: The ELITE FOUR has new faces?no'
+09:17:16 PASS C2_lorelei_cap78 levels [75, 75, 76, 76, 76, 78] species [87, 91, 199, 124, 221, 131] expected ace 78
+09:17:57 fight_npc PokemonTower_7F at 12 10 facing 2 idle 1
+09:18:09 fight_npc taps 8 battle 1 idle 0 script 1 'AGATHA: Heh heh heh.?The young ones run '
+09:18:10 PASS C3_agatha_cap78 levels [75, 76, 75, 76, 77, 78] species [24, 169, 200, 93, 94, 94] expected ace 78
+09:19:06 fight_npc FourIsland_LoreleisHouse at 7 5 facing 2 idle 1
+09:19:20 fight_npc taps 7 battle 1 idle 0 script 1 'LORELEI: The ELITE FOUR has new faces?no'
+09:19:21 PASS C2_lorelei_cap80 levels [77, 77, 78, 78, 78, 80] species [87, 91, 199, 124, 221, 131] expected ace 80
+09:25:36 not idle not idle: map=FourIsland_LoreleisHouse pos=(7,5) idle=0 script=1 battle=1 at=('n/a', 0)
+Traceback (most recent call last):
+  File "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/wt-e4r2/tools_hns/e4r2/harness/main_rest.py", line 62, in <module>
+    check('B4_warp_to_hof', m == 'PokemonLeague_HallOfFame', str(m))
+  File "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/wt-e4r2/tools_hns/e4r2/harness/main_rest.py", line 22, in main
+    for f in ('FLAG_HIDE_TOWER_ROCKET_1', 'FLAG_HIDE_TOWER_ROCKET_2', 'FLAG_HIDE_TOWER_ROCKET_3'): setf(f, True)   # test save: keep the Tower's Rocket sight triggers out of the way
+  File "<string>", line 27, in stage
+  File "<string>", line 20, in setf
+  File "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/e4r2/jt.py", line 110, in command
+    if time.time() - t0 > 60:
+RuntimeError: command 4 not acked
