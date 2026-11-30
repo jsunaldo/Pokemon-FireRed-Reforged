@@ -1,0 +1,94 @@
+{
+ "celio_johto_ticket": {
+  "ok": true,
+  "detail": "before item/flag=(0, 0) after item=1 flag=1 scene=6"
+ },
+ "celio_text": {
+  "ok": true,
+  "detail": ".?It\u2019s a ticket for the S.S. AQUA! | Obtained the JOHTO TICKET! | AAAAA put the JOHTO TICKET?in the KEY ITEMS POCKET. | The S.S. AQUA sails from?VERMILION CITY to OLIVINE CITY?in the JOHTO region.?Show the JOHTO TICKET to the sailor?at the VERMILION CITY pier."
+ },
+ "celio_no_duplicate": {
+  "ok": true,
+  "detail": "ticket count 1 after talking again"
+ },
+ "verm_to_olivine_ferry_scene": {
+  "ok": true,
+  "detail": "callbacks seen during the trip: ['CB2_LoadMap', 'CB2_OverworldBasic', 'DoSeagallopFerryScene']"
+ },
+ "verm_to_olivine_lands_at_port": {
+  "ok": true,
+  "detail": "map=OlivineCity_PortOutside pos=(15,7)"
+ },
+ "verm_menu_text": {
+  "ok": true,
+  "detail": "Ahoy, there!?Where do you want to sail? | Ticket checked!?All aboard the S.S. AQUA!"
+ },
+ "olivine_to_verm_ferry_scene": {
+  "ok": true,
+  "detail": "callbacks seen: ['CB2_LoadMap', 'CB2_OverworldBasic', 'DoSeagallopFerryScene']"
+ },
+ "olivine_to_verm_lands": {
+  "ok": true,
+  "detail": "map=VermilionCity pos=(23,32)"
+ },
+ "olivine_sailor_text": {
+  "ok": true,
+  "detail": "Welcome aboard the S.S. AQUA!?Shall I take you back to?VERMILION CITY? | Ticket checked!?All aboard the S.S. AQUA!"
+ },
+ "crown_route_gone_menu": {
+  "ok": true,
+  "detail": "entry 2 of the Vermilion list took us to OneIsland_Harbor"
+ },
+ "crown_symbols_absent_from_rom": {
+  "ok": true,
+  "detail": "found: []"
+ },
+ "crown_maps_absent_from_map_groups": {
+  "ok": true,
+  "detail": "map_groups.json"
+ },
+ "ticket_removed": {
+  "ok": true,
+  "detail": "count 0"
+ },
+ "no_ticket_sailor_refuses": {
+  "ok": true,
+  "detail": "'Sorry, but you can\u2019t board the?S.S. AQUA without a JOHTO TICKET.'"
+ },
+ "no_ticket_stays_in_vermilion": {
+  "ok": true,
+  "detail": "map=VermilionCity"
+ },
+ "four_island_no_leftovers": {
+  "ok": true,
+  "detail": "FourIsland_Mart_Items=[2, 19, 20, 24, 16, 23, 85, 84] (LEFTOVERS=200)"
+ },
+ "olivine_cafe_has_leftovers": {
+  "ok": true,
+  "detail": "OlivineCity_Cafe_Items=[200]"
+ },
+ "chef_first_visit_flow": {
+  "ok": true,
+  "detail": "leftovers 0 -> 1"
+ },
+ "chef_olivine_line": {
+  "ok": true,
+  "detail": "s here?every week!?Here, take these. Our LEFTOVERS?are too good to waste! | AAAAA received LEFTOVERS! | AAAAA put the LEFTOVERS?in the ITEMS POCKET. | A POK\u00e9MON holding LEFTOVERS nibbles?on them in battle to restore?a little HP every turn.?I picked mine up at a little caf\u00e9?in OLIVINE CITY, over in JOHTO.?Best LEFTOVERS anywhere!"
+ },
+ "chef_repeat_visit_line": {
+  "ok": true,
+  "detail": "A POK\u00e9MON holding LEFTOVERS nibbles?on them in battle to restore?a little HP every turn.?I picked mine up at a little caf\u00e9?in OLIVINE CITY, over in JOHTO.?Best LEFTOVERS anywhere!"
+ },
+ "hoenn_ticket_before": {
+  "ok": true,
+  "detail": "item 0 flag 0"
+ },
+ "hoenn_ticket_hook": {
+  "ok": true,
+  "detail": "item 1 flag 1"
+ },
+ "hoenn_ticket_no_duplicate": {
+  "ok": true,
+  "detail": "item 1"
+ }
+}

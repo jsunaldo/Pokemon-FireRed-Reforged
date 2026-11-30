@@ -1,0 +1,23 @@
+21:34:33 PASS celio_johto_ticket before item/flag=(0, 0) after item=1 flag=1 scene=6
+21:34:33 PASS celio_text .?It’s a ticket for the S.S. AQUA! | Obtained the JOHTO TICKET! | AAAAA put the JOHTO TICKET?in the KEY ITEMS POCKET. | The S.S. AQUA sails from?VERMILION CITY to OLIVINE CITY?in the JOHTO region.?Show the JOHTO TICKET to the sailor?at the VERMILION CITY pier.
+21:34:44 PASS celio_no_duplicate ticket count 1 after talking again
+21:35:57 PASS verm_to_olivine_ferry_scene callbacks seen during the trip: ['CB2_LoadMap', 'CB2_OverworldBasic', 'DoSeagallopFerryScene']
+21:35:57 PASS verm_to_olivine_lands_at_port map=OlivineCity_PortOutside pos=(15,7)
+21:35:57 PASS verm_menu_text Ahoy, there!?Where do you want to sail? | Ticket checked!?All aboard the S.S. AQUA!
+21:37:18 PASS olivine_to_verm_ferry_scene callbacks seen: ['CB2_LoadMap', 'CB2_OverworldBasic', 'DoSeagallopFerryScene']
+21:37:18 PASS olivine_to_verm_lands map=VermilionCity pos=(23,32)
+21:37:18 PASS olivine_sailor_text Welcome aboard the S.S. AQUA!?Shall I take you back to?VERMILION CITY? | Ticket checked!?All aboard the S.S. AQUA!
+21:38:43 PASS crown_route_gone_menu entry 2 of the Vermilion list took us to OneIsland_Harbor
+21:38:43 PASS crown_symbols_absent_from_rom found: []
+21:38:43 PASS crown_maps_absent_from_map_groups map_groups.json
+21:38:46 PASS ticket_removed count 0
+21:38:52 PASS no_ticket_sailor_refuses 'Sorry, but you can’t board the?S.S. AQUA without a JOHTO TICKET.'
+21:38:57 PASS no_ticket_stays_in_vermilion map=VermilionCity
+21:38:57 PASS four_island_no_leftovers FourIsland_Mart_Items=[2, 19, 20, 24, 16, 23, 85, 84] (LEFTOVERS=200)
+21:38:57 PASS olivine_cafe_has_leftovers OlivineCity_Cafe_Items=[200]
+21:39:36 PASS chef_first_visit_flow leftovers 0 -> 1
+21:39:36 PASS chef_olivine_line s here?every week!?Here, take these. Our LEFTOVERS?are too good to waste! | AAAAA received LEFTOVERS! | AAAAA put the LEFTOVERS?in the ITEMS POCKET. | A POKéMON holding LEFTOVERS nibbles?on them in battle to restore?a little HP every turn.?I picked mine up at a little café?in OLIVINE CITY, over in JOHTO.?Best LEFTOVERS anywhere!
+21:39:43 PASS chef_repeat_visit_line A POKéMON holding LEFTOVERS nibbles?on them in battle to restore?a little HP every turn.?I picked mine up at a little café?in OLIVINE CITY, over in JOHTO.?Best LEFTOVERS anywhere!
+21:39:46 PASS hoenn_ticket_before item 0 flag 0
+21:40:12 PASS hoenn_ticket_hook item 1 flag 1
+21:40:15 PASS hoenn_ticket_no_duplicate item 1
