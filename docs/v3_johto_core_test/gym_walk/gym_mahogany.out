@@ -1,0 +1,63 @@
+20:30:37 mGBA pid 436 port 2345
+20:31:02 mahogany entered at (12, 28) goal (12, 5) ice True
+20:31:02 PAUSE mahogany_entrance
+20:31:03 step (12, 28) UP planlen 21
+20:31:04 step (12, 27) RIGHT planlen 20
+20:31:06 step (13, 27) RIGHT planlen 19
+20:31:07 step (14, 27) RIGHT planlen 18
+20:31:07 step (15, 27) RIGHT planlen 17
+20:31:09 step (17, 27) UP planlen 16
+20:31:09 settle: tap A 17 24 1 ('EventScript_DoTrainerBattleFromApproach+0x1', 0)
+20:31:10 settle: tap A 17 24 0 ('EventScript_DoTrainerBattleFromApproach+0x8', 1)
+20:31:10 settle: tap A 17 24 0 ('EventScript_DoTrainerBattleFromApproach+0x8', 1)
+20:31:10 settle: tap A 17 24 0 ('EventScript_DoTrainerBattleFromApproach+0x8', 1)
+20:31:11 settle: tap A 17 24 0 ('EventScript_DoTrainerBattleFromApproach+0x8', 1)
+20:31:11 settle: tap A 17 24 1 ('EventScript_DoTrainerBattle+0x4', 0)
+20:31:11 settle: tap A 17 24 1 ('EventScript_DoTrainerBattle+0x5', 0)
+20:31:12 settle: tap A 17 24 1 ('EventScript_DoTrainerBattle+0x14', 1)
+20:31:12 settle: tap A 17 24 1 ('EventScript_DoTrainerBattle+0x14', 1)
+20:31:12 settle: tap A 17 24 1 ('EventScript_DoTrainerBattle+0x14', 1)
+20:31:13 settle: tap A 17 24 1 ('EventScript_DoTrainerBattle+0x14', 1)
+20:31:13 settle: tap A 17 24 1 ('EventScript_DoTrainerBattle+0x14', 1)
+20:31:13 settle: tap A 17 24 1 ('EventScript_DoTrainerBattle+0x14', 1)
+20:31:14 settle: tap A 17 24 1 ('EventScript_DoTrainerBattle+0x14', 1)
+20:31:14 settle: tap A 17 24 1 ('EventScript_DoTrainerBattle+0x14', 1)
+20:31:46 settle: tap A 17 24 1 ('EventScript_DoTrainerBattle+0x14', 1)
+20:31:46 settle: tap A 17 24 0 ('EventScript_DoTrainerBattle+0x14', 1)
+20:31:46 settle: tap A 17 24 0 ('EventScript_DoTrainerBattle+0x14', 1)
+20:31:48 step (17, 24) LEFT planlen 15
+20:31:50 step (13, 24) UP planlen 14
+20:31:51 step (13, 21) UP planlen 13
+20:31:52 step (13, 20) UP planlen 12
+20:31:53 step (13, 19) UP planlen 11
+20:31:54 step (13, 18) UP planlen 10
+20:31:55 step (13, 17) UP planlen 9
+20:31:55 step (13, 16) UP planlen 8
+20:31:56 step (13, 15) UP planlen 7
+20:31:57 step (13, 13) LEFT planlen 6
+20:31:59 step (8, 13) UP planlen 5
+20:32:01 settle: tap A 8 4 1 ('EventScript_DoTrainerBattleFromApproach+0x1', 0)
+20:32:01 settle: tap A 8 4 0 ('EventScript_DoTrainerBattleFromApproach+0x8', 1)
+20:32:02 settle: tap A 8 4 0 ('EventScript_DoTrainerBattleFromApproach+0x8', 1)
+20:32:02 settle: tap A 8 4 0 ('EventScript_DoTrainerBattleFromApproach+0x8', 1)
+20:32:02 settle: tap A 8 4 0 ('EventScript_DoTrainerBattleFromApproach+0x8', 1)
+20:32:03 settle: tap A 8 4 1 ('EventScript_DoTrainerBattle+0x5', 0)
+20:32:03 settle: tap A 8 4 1 ('EventScript_DoTrainerBattle+0x14', 1)
+20:32:03 settle: tap A 8 4 1 ('EventScript_DoTrainerBattle+0x14', 1)
+20:32:04 settle: tap A 8 4 1 ('EventScript_DoTrainerBattle+0x14', 1)
+20:32:04 settle: tap A 8 4 1 ('EventScript_DoTrainerBattle+0x14', 1)
+20:32:04 settle: tap A 8 4 1 ('EventScript_DoTrainerBattle+0x14', 1)
+20:32:05 settle: tap A 8 4 1 ('EventScript_DoTrainerBattle+0x14', 1)
+20:32:05 settle: tap A 8 4 1 ('EventScript_DoTrainerBattle+0x14', 1)
+20:32:06 settle: tap A 8 4 1 ('EventScript_DoTrainerBattle+0x14', 1)
+20:32:25 settle: tap A 8 4 0 ('EventScript_DoTrainerBattle+0x14', 1)
+20:32:25 settle: tap A 8 4 0 ('EventScript_DoTrainerBattle+0x14', 1)
+20:32:26 step (8, 4) RIGHT planlen 4
+20:32:28 step (10, 4) DOWN planlen 3
+20:32:30 step (10, 5) RIGHT planlen 2
+20:32:32 step (11, 5) RIGHT planlen 1
+20:32:33 mahogany reached goal (12, 5) steps 21 trace [(12, 28), (12, 27), (13, 27), (14, 27), (15, 27), (17, 27), (17, 24), (13, 24), (13, 21), (13, 20), (13, 19), (13, 18), (13, 17), (13, 16), (13, 15), (13, 13), (8, 13), (8, 4), (10, 4), (10, 5), (11, 5), (12, 5)]
+20:32:33 PAUSE mahogany_goal
+20:32:46 mahogany battle started True enemy [64, 65, 64, 66, 0, 0] badges 0
+20:32:46 PAUSE mahogany_battle
+20:32:56 PASS gym_mahogany walked 21 steps to leader front, battle started=True

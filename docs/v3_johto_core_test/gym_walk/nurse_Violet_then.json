@@ -1,0 +1,10 @@
+{
+ "heal_Violet_then": {
+  "ok": true,
+  "detail": "party[0] 343/343 after nurse (was 1)"
+ },
+ "heal_Kanto_after": {
+  "ok": true,
+  "detail": "party[0] 343/343 after nurse (was 1)"
+ }
+}
