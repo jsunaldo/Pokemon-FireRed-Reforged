@@ -359,7 +359,7 @@ def main():
     command(1)
     only = os.environ.get('ONLY')
     try:
-        for fn in (t_route48, t_safari_game, t_safari_exit, t_free_roam, t_warden_kanto, t_baoba, t_fuchsia):
+        for fn in (t_warden_kanto, t_baoba, t_fuchsia, t_free_roam, t_safari_exit, t_safari_game, t_route48):
             if only and fn.__name__ not in only.split(','): continue
             log('--- %s' % fn.__name__)
             recover()
