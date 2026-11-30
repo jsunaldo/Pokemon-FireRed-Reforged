@@ -102,6 +102,7 @@ bool8 IsJohtoRouteScaledTrainer(u16 trainerNum)
 {
     return (trainerNum >= TRAINER_JOHTO_ROUTE_FIRST && trainerNum <= TRAINER_JOHTO_ROUTE_LAST)
         || trainerNum == TRAINER_KARATE_KING_KIYO
+        || (trainerNum >= TRAINER_STORM_PLATEAU_FIRST && trainerNum <= TRAINER_STORM_PLATEAU_LAST)
         || (trainerNum >= TRAINER_ROCKET_FIRST && trainerNum <= TRAINER_ROCKET_LAST);
 }
 

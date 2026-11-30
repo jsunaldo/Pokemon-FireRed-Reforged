@@ -7,7 +7,7 @@ import ctxdom as C, csolve, tilesolve as T, rk
 P = T.Pair(C.PAIR)
 U = C.ROCK | C.SAND | C.GREEN
 CLS = {"#": C.ROCK, ".": C.SAND | C.GREEN, ",": C.SAND | C.GREEN, "g": C.GRASS, "S": C.STAIR, "L": C.LEDGE,
-       "d": C.DEADTREE, "D": C.CAVE}
+       "d": C.DEADTREE, "D": C.CAVE, "s": C.SAND}
 def on(rows, x, y, v):
     return v in CLS[rows[y][x]]
 FIXED = {}
@@ -24,7 +24,10 @@ def attempt(rows, ids, fixed, cx, cy, r, ring, base, own_w=300.0):
         elif d <= r:
             dom[(x, y)] = set(CLS[rows[y][x]])
         elif d <= r + ring:
-            dom[(x, y)] = (U | C.GRASS) if rows[y][x] in "#.,g" else set(CLS[rows[y][x]]) | {v}
+            if os.environ.get("STRICT") == "1":
+                dom[(x, y)] = set(CLS[rows[y][x]]) | {v}
+            else:
+                dom[(x, y)] = (U | C.GRASS) if rows[y][x] in "#.,gs" else set(CLS[rows[y][x]]) | {v}
         else:
             dom[(x, y)] = {v}
     def wt(x, y, v):
@@ -41,7 +44,7 @@ def attempt(rows, ids, fixed, cx, cy, r, ring, base, own_w=300.0):
         return None
 def repair(rows, ids, fixed, rounds=3, log=print, seed=0):
     H, W = len(rows), len(rows[0])
-    base, _ = C.domains(rows, fixed=fixed, loose={(x, y) for x in range(W) for y in range(H)})
+    base, _ = C.domains([r.replace("s", ".") for r in rows], fixed=fixed, loose={(x, y) for x in range(W) for y in range(H)})
     rnd = random.Random(seed)
     for rd in range(rounds):
         off = offcells(rows, ids)
