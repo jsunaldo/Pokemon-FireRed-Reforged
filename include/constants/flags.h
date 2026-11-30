@@ -1985,4 +1985,10 @@
 #define FLAG_JITEM_TRADED_RED_SCALE                  FLAG_EXT_GENERAL(832)  // Mr. POKeMON swapped the RED SCALE for a LUCKY EGG
 #define FLAG_JITEM_GOT_CLEAR_BELL                    FLAG_EXT_GENERAL(833)  // Radio Tower DIRECTOR gave the CLEAR BELL
 
+// ---- v3-johto-gyms flags (FLAG_EXT_GENERAL 880-911 reserved) ----
+#define FLAG_BLACKTHORN_BRIDGE_1                     FLAG_EXT_GENERAL(880)  // Blackthorn Gym lava bridges built (persist: rebuilt on map load)
+#define FLAG_BLACKTHORN_BRIDGE_2                     FLAG_EXT_GENERAL(881)
+#define FLAG_BLACKTHORN_BRIDGE_3                     FLAG_EXT_GENERAL(882)
+#define FLAG_BLACKTHORN_BRIDGE_4                     FLAG_EXT_GENERAL(883)
+
 #endif // GUARD_CONSTANTS_FLAGS_H

@@ -65,6 +65,126 @@
     "RuinsOfAlph_PuzzleAndRewardChambers",
     18
    ]
+  },
+  {
+   "name": "AzaleaPad_6_39",
+   "src_map": "AzaleaTown_Gym",
+   "src_x": 6,
+   "src_y": 39,
+   "dst_map": "AzaleaTown_Gym",
+   "dst_x": 11,
+   "dst_y": 27,
+   "consume": true
+  },
+  {
+   "name": "AzaleaPad_11_39",
+   "src_map": "AzaleaTown_Gym",
+   "src_x": 11,
+   "src_y": 39,
+   "dst_map": "AzaleaTown_Gym",
+   "dst_x": 16,
+   "dst_y": 27,
+   "consume": true
+  },
+  {
+   "name": "AzaleaPad_16_39",
+   "src_map": "AzaleaTown_Gym",
+   "src_x": 16,
+   "src_y": 39,
+   "dst_map": "AzaleaTown_Gym",
+   "dst_x": 6,
+   "dst_y": 27,
+   "consume": true
+  },
+  {
+   "name": "AzaleaPad_6_27",
+   "src_map": "AzaleaTown_Gym",
+   "src_x": 6,
+   "src_y": 27,
+   "dst_map": "AzaleaTown_Gym",
+   "dst_x": 16,
+   "dst_y": 39,
+   "consume": true
+  },
+  {
+   "name": "AzaleaPad_11_27",
+   "src_map": "AzaleaTown_Gym",
+   "src_x": 11,
+   "src_y": 27,
+   "dst_map": "AzaleaTown_Gym",
+   "dst_x": 6,
+   "dst_y": 39,
+   "consume": true
+  },
+  {
+   "name": "AzaleaPad_16_27",
+   "src_map": "AzaleaTown_Gym",
+   "src_x": 16,
+   "src_y": 27,
+   "dst_map": "AzaleaTown_Gym",
+   "dst_x": 11,
+   "dst_y": 39,
+   "consume": true
+  },
+  {
+   "name": "AzaleaPad_6_23",
+   "src_map": "AzaleaTown_Gym",
+   "src_x": 6,
+   "src_y": 23,
+   "dst_map": "AzaleaTown_Gym",
+   "dst_x": 6,
+   "dst_y": 11,
+   "consume": true
+  },
+  {
+   "name": "AzaleaPad_11_23",
+   "src_map": "AzaleaTown_Gym",
+   "src_x": 11,
+   "src_y": 23,
+   "dst_map": "AzaleaTown_Gym",
+   "dst_x": 16,
+   "dst_y": 11,
+   "consume": true
+  },
+  {
+   "name": "AzaleaPad_16_23",
+   "src_map": "AzaleaTown_Gym",
+   "src_x": 16,
+   "src_y": 23,
+   "dst_map": "AzaleaTown_Gym",
+   "dst_x": 11,
+   "dst_y": 11,
+   "consume": true
+  },
+  {
+   "name": "AzaleaPad_6_11",
+   "src_map": "AzaleaTown_Gym",
+   "src_x": 6,
+   "src_y": 11,
+   "dst_map": "AzaleaTown_Gym",
+   "dst_x": 6,
+   "dst_y": 23,
+   "consume": true
+  },
+  {
+   "name": "AzaleaPad_11_11",
+   "src_map": "AzaleaTown_Gym",
+   "src_x": 11,
+   "src_y": 11,
+   "dst_map": "AzaleaTown_Gym",
+   "dst_x": 16,
+   "dst_y": 23,
+   "consume": true
+  },
+  {
+   "name": "AzaleaPad_16_11",
+   "src_map": "AzaleaTown_Gym",
+   "src_x": 16,
+   "src_y": 11,
+   "dst_map": "AzaleaTown_Gym",
+   "dst_x": 11,
+   "dst_y": 23,
+   "consume": true
   }
  ]
 }

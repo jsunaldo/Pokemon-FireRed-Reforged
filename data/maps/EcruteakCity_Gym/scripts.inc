@@ -1,6 +1,16 @@
 EcruteakCity_Gym_MapScripts::
 	.byte 0
 
+@ Invisible floor (HnS): the walkable path is the unmarked tiles; every tile beside it is a pit (a coord event on each),
+@ and falling returns the player to the entrance, like HnS's warp-to-warp-1 pits and Crystal's invisible floor.
+EcruteakCity_Gym_EventScript_Pit::
+	lockall
+	playse SE_FALL
+	delay 20
+	warpsilent MAP_ECRUTEAK_CITY_GYM, 10, 43
+	waitstate
+	end
+
 EcruteakCity_Gym_EventScript_Morty::
 	trainerbattle_single TRAINER_JOHTO_LEADER_MORTY, MortyIntroText, MortyWinLossText, EcruteakCity_Gym_EventScript_Defeated, NO_MUSIC
 	goto_if_unset FLAG_JOHTO_GOT_TM_FOG, EcruteakCity_Gym_EventScript_GiveTM

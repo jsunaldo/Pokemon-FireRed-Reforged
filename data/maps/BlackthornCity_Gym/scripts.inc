@@ -1,5 +1,168 @@
 BlackthornCity_Gym_MapScripts::
+	map_script MAP_SCRIPT_ON_LOAD, BlackthornCity_Gym_OnLoad
 	.byte 0
+
+@ Lava bridges (HnS): four trigger rows each build the next bridge across the lava (setmetatile); progress is kept in
+@ FLAG_BLACKTHORN_BRIDGE_1..4 and rebuilt on map load.  Lava is non-collision at elevation 2, platforms are elevation 3,
+@ bridge cells are elevation 0, so the player cannot step onto lava until a bridge exists.
+BlackthornCity_Gym_OnLoad::
+	call_if_set FLAG_BLACKTHORN_BRIDGE_1, BlackthornCity_Gym_BuildBridge1
+	call_if_set FLAG_BLACKTHORN_BRIDGE_2, BlackthornCity_Gym_BuildBridge2
+	call_if_set FLAG_BLACKTHORN_BRIDGE_3, BlackthornCity_Gym_BuildBridge3
+	call_if_set FLAG_BLACKTHORN_BRIDGE_4, BlackthornCity_Gym_BuildBridge4
+	end
+
+BlackthornCity_Gym_EventScript_TriggerBridge1::
+	goto_if_set FLAG_BLACKTHORN_BRIDGE_1, BlackthornCity_Gym_EventScript_BridgeDone
+	lockall
+	call BlackthornCity_Gym_BuildBridge1
+	playse SE_BANG
+	special DrawWholeMapView
+	setflag FLAG_BLACKTHORN_BRIDGE_1
+	releaseall
+	end
+
+BlackthornCity_Gym_BuildBridge1::
+	setmetatile 19, 47, 0x35A, FALSE
+	setmetatile 19, 48, 0x35A, FALSE
+	setmetatile 19, 49, 0x35A, FALSE
+	setmetatile 19, 50, 0x35A, FALSE
+	setmetatile 19, 51, 0x35A, FALSE
+	setmetatile 19, 52, 0x35A, FALSE
+	setmetatile 19, 53, 0x35A, FALSE
+	setmetatile 19, 54, 0x35A, FALSE
+	setmetatile 20, 47, 0x35A, FALSE
+	setmetatile 20, 48, 0x35A, FALSE
+	setmetatile 20, 49, 0x35A, FALSE
+	setmetatile 20, 50, 0x35A, FALSE
+	setmetatile 20, 51, 0x35A, FALSE
+	setmetatile 20, 52, 0x35A, FALSE
+	setmetatile 20, 53, 0x35A, FALSE
+	setmetatile 20, 54, 0x35A, FALSE
+	setmetatile 21, 47, 0x35A, FALSE
+	setmetatile 21, 48, 0x35A, FALSE
+	setmetatile 21, 49, 0x35A, FALSE
+	setmetatile 21, 50, 0x35A, FALSE
+	setmetatile 21, 51, 0x35A, FALSE
+	setmetatile 21, 52, 0x35A, FALSE
+	setmetatile 21, 53, 0x35A, FALSE
+	setmetatile 21, 54, 0x35A, FALSE
+	return
+
+BlackthornCity_Gym_EventScript_TriggerBridge2::
+	goto_if_set FLAG_BLACKTHORN_BRIDGE_2, BlackthornCity_Gym_EventScript_BridgeDone
+	lockall
+	call BlackthornCity_Gym_BuildBridge2
+	playse SE_BANG
+	special DrawWholeMapView
+	setflag FLAG_BLACKTHORN_BRIDGE_2
+	releaseall
+	end
+
+BlackthornCity_Gym_BuildBridge2::
+	setmetatile 17, 35, 0x35A, FALSE
+	setmetatile 17, 36, 0x35A, FALSE
+	setmetatile 17, 37, 0x35A, FALSE
+	setmetatile 17, 38, 0x35A, FALSE
+	setmetatile 17, 39, 0x35A, FALSE
+	setmetatile 17, 40, 0x35A, FALSE
+	setmetatile 18, 35, 0x35A, FALSE
+	setmetatile 18, 36, 0x35A, FALSE
+	setmetatile 18, 37, 0x35A, FALSE
+	setmetatile 18, 38, 0x35A, FALSE
+	setmetatile 18, 39, 0x35A, FALSE
+	setmetatile 18, 40, 0x35A, FALSE
+	setmetatile 19, 35, 0x35A, FALSE
+	setmetatile 19, 36, 0x35A, FALSE
+	setmetatile 19, 37, 0x35A, FALSE
+	setmetatile 19, 38, 0x35A, FALSE
+	setmetatile 19, 39, 0x35A, FALSE
+	setmetatile 19, 40, 0x35A, FALSE
+	setmetatile 20, 32, 0x359, FALSE
+	setmetatile 21, 32, 0x359, FALSE
+	setmetatile 22, 32, 0x359, FALSE
+	setmetatile 20, 35, 0x361, TRUE
+	setmetatile 21, 35, 0x361, TRUE
+	setmetatile 22, 35, 0x361, TRUE
+	setmetatile 20, 33, 0x35A, FALSE
+	setmetatile 20, 34, 0x35A, FALSE
+	setmetatile 21, 33, 0x35A, FALSE
+	setmetatile 21, 34, 0x35A, FALSE
+	setmetatile 22, 33, 0x35A, FALSE
+	setmetatile 22, 34, 0x35A, FALSE
+	return
+
+BlackthornCity_Gym_EventScript_TriggerBridge3::
+	goto_if_set FLAG_BLACKTHORN_BRIDGE_3, BlackthornCity_Gym_EventScript_BridgeDone
+	lockall
+	call BlackthornCity_Gym_BuildBridge3
+	playse SE_BANG
+	special DrawWholeMapView
+	setflag FLAG_BLACKTHORN_BRIDGE_3
+	releaseall
+	end
+
+BlackthornCity_Gym_BuildBridge3::
+	setmetatile 17, 26, 0x359, FALSE
+	setmetatile 18, 26, 0x359, FALSE
+	setmetatile 19, 26, 0x359, FALSE
+	setmetatile 20, 26, 0x359, FALSE
+	setmetatile 21, 26, 0x359, FALSE
+	setmetatile 22, 26, 0x359, FALSE
+	setmetatile 23, 26, 0x359, FALSE
+	setmetatile 17, 29, 0x361, TRUE
+	setmetatile 18, 29, 0x361, TRUE
+	setmetatile 19, 29, 0x361, TRUE
+	setmetatile 20, 29, 0x361, TRUE
+	setmetatile 21, 29, 0x361, TRUE
+	setmetatile 22, 29, 0x361, TRUE
+	setmetatile 23, 29, 0x361, TRUE
+	setmetatile 17, 27, 0x35A, FALSE
+	setmetatile 17, 28, 0x35A, FALSE
+	setmetatile 18, 27, 0x35A, FALSE
+	setmetatile 18, 28, 0x35A, FALSE
+	setmetatile 19, 27, 0x35A, FALSE
+	setmetatile 19, 28, 0x35A, FALSE
+	setmetatile 20, 27, 0x35A, FALSE
+	setmetatile 20, 28, 0x35A, FALSE
+	setmetatile 21, 27, 0x35A, FALSE
+	setmetatile 21, 28, 0x35A, FALSE
+	setmetatile 22, 27, 0x35A, FALSE
+	setmetatile 22, 28, 0x35A, FALSE
+	setmetatile 23, 27, 0x35A, FALSE
+	setmetatile 23, 28, 0x35A, FALSE
+	return
+
+BlackthornCity_Gym_EventScript_TriggerBridge4::
+	goto_if_set FLAG_BLACKTHORN_BRIDGE_4, BlackthornCity_Gym_EventScript_BridgeDone
+	lockall
+	call BlackthornCity_Gym_BuildBridge4
+	playse SE_BANG
+	special DrawWholeMapView
+	setflag FLAG_BLACKTHORN_BRIDGE_4
+	releaseall
+	end
+
+BlackthornCity_Gym_BuildBridge4::
+	setmetatile 19, 11, 0x35A, FALSE
+	setmetatile 19, 12, 0x35A, FALSE
+	setmetatile 19, 13, 0x35A, FALSE
+	setmetatile 19, 14, 0x35A, FALSE
+	setmetatile 19, 15, 0x35A, FALSE
+	setmetatile 20, 11, 0x35A, FALSE
+	setmetatile 20, 12, 0x35A, FALSE
+	setmetatile 20, 13, 0x35A, FALSE
+	setmetatile 20, 14, 0x35A, FALSE
+	setmetatile 20, 15, 0x35A, FALSE
+	setmetatile 21, 11, 0x35A, FALSE
+	setmetatile 21, 12, 0x35A, FALSE
+	setmetatile 21, 13, 0x35A, FALSE
+	setmetatile 21, 14, 0x35A, FALSE
+	setmetatile 21, 15, 0x35A, FALSE
+	return
+
+BlackthornCity_Gym_EventScript_BridgeDone::
+	end
 
 BlackthornCity_Gym_EventScript_Clair::
 	trainerbattle_single TRAINER_JOHTO_LEADER_CLAIR, BlackthornGym_Text_ClairIntroText, BlackthornGym_Text_ClairWinText, BlackthornCity_Gym_EventScript_Defeated, NO_MUSIC
