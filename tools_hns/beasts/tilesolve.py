@@ -56,7 +56,7 @@ class Pair:
 
 
 class Fail(Exception):
-    pass
+    cells = ()
 
 
 def solve(pair, W, H, domains, border=(0x291,) * 4, bw=2, bh=2, pref=None, seed=0, max_nodes=20000, log=print):
@@ -121,15 +121,17 @@ def solve(pair, W, H, domains, border=(0x291,) * 4, bw=2, bh=2, pref=None, seed=
     if not propagate(dom, range(len(wins))):
         wi = fail_info[0]
         cells = wins[wi]
-        raise Fail("no assignment satisfies the vanilla windows for this mask (initial propagation); wiped window at "
-                   + str(cells) + " domains " + str([sorted(f"{v:03X}" for v in dom[c])[:12] for c in cells]))
+        e = Fail("no assignment satisfies the vanilla windows for this mask (initial propagation); wiped window at "
+                 + str(cells) + " domains " + str([sorted(f"{v:03X}" for v in dom[c])[:12] for c in cells]))
+        e.cells = cells
+        raise e
     nodes = [0]
     keys_free = sorted((c for c in dom if 0 <= c[0] < W and 0 <= c[1] < H), key=lambda c: (c[1], c[0]))
 
     def order(c, vals):
         vals = list(vals)
         if pref:
-            vals.sort(key=lambda v: (-pref(c, v), -P.use[v], v))
+            vals.sort(key=lambda v: (-pref(c, v), rnd.random() if seed else -P.use[v], v))
         else:
             vals.sort(key=lambda v: (-P.use[v], v))
         return vals
@@ -139,10 +141,13 @@ def solve(pair, W, H, domains, border=(0x291,) * 4, bw=2, bh=2, pref=None, seed=
         if nodes[0] > max_nodes:
             raise Fail("node limit")
         best = None
+        bl = 10 ** 9
         for c in keys_free:
-            if len(d[c]) > 1:
-                best = c
-                break
+            n = len(d[c])
+            if 1 < n < bl:
+                best, bl = c, n
+                if n == 2:
+                    break
         if best is None:
             return d
         for v in order(best, d[best]):
