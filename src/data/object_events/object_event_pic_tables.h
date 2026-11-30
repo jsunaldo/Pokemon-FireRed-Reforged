@@ -2307,3 +2307,35 @@ static const struct SpriteFrameImage sPicTable_NavelArchie[] = {
     overworld_frame(gObjectEventPic_NavelArchie, 2, 4, 7),
     overworld_frame(gObjectEventPic_NavelArchie, 2, 4, 8),
 };
+
+static const struct SpriteFrameImage sPicTable_ShinyGyarados[] = {
+    overworld_frame(gObjectEventPic_ShinyGyarados, 4, 4, 0),
+    overworld_frame(gObjectEventPic_ShinyGyarados, 4, 4, 0),
+    overworld_frame(gObjectEventPic_ShinyGyarados, 4, 4, 0),
+    overworld_frame(gObjectEventPic_ShinyGyarados, 4, 4, 0),
+    overworld_frame(gObjectEventPic_ShinyGyarados, 4, 4, 0),
+    overworld_frame(gObjectEventPic_ShinyGyarados, 4, 4, 0),
+    overworld_frame(gObjectEventPic_ShinyGyarados, 4, 4, 0),
+    overworld_frame(gObjectEventPic_ShinyGyarados, 4, 4, 0),
+    overworld_frame(gObjectEventPic_ShinyGyarados, 4, 4, 0),
+};
+
+static const struct SpriteFrameImage sPicTable_Whirlpool[] = {
+    overworld_frame(gObjectEventPic_Whirlpool, 8, 8, 0),
+    overworld_frame(gObjectEventPic_Whirlpool, 8, 8, 1),
+    overworld_frame(gObjectEventPic_Whirlpool, 8, 8, 2),
+    overworld_frame(gObjectEventPic_Whirlpool, 8, 8, 3),
+    overworld_frame(gObjectEventPic_Whirlpool, 8, 8, 4),
+};
+
+static const struct SpriteFrameImage sPicTable_Invisible[] = {
+    overworld_frame(gObjectEventPic_Invisible, 2, 2, 0),
+    overworld_frame(gObjectEventPic_Invisible, 2, 2, 0),
+    overworld_frame(gObjectEventPic_Invisible, 2, 2, 0),
+    overworld_frame(gObjectEventPic_Invisible, 2, 2, 0),
+    overworld_frame(gObjectEventPic_Invisible, 2, 2, 0),
+    overworld_frame(gObjectEventPic_Invisible, 2, 2, 0),
+    overworld_frame(gObjectEventPic_Invisible, 2, 2, 0),
+    overworld_frame(gObjectEventPic_Invisible, 2, 2, 0),
+    overworld_frame(gObjectEventPic_Invisible, 2, 2, 0),
+};

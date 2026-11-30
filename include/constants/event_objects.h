@@ -210,7 +210,13 @@
 #define OBJ_EVENT_GFX_NAVEL_MAXIE            198
 #define OBJ_EVENT_GFX_NAVEL_ARCHIE           199
 
-#define NUM_OBJ_EVENT_GFX     200
+// v3.0 Rocket arc (branch v3-rocket)
+#define OBJ_EVENT_GFX_SHINY_GYARADOS         200 // Lake of Rage red Gyarados (HnS sprite)
+#define OBJ_EVENT_GFX_WHIRLPOOL              201 // Route 41 / Dragon's Den whirlpool (HnS sprite, 64x64, 5 frames)
+
+#define OBJ_EVENT_GFX_INVISIBLE              202 // 16x16 blank blocker (fills the other tiles of a whirlpool)
+
+#define NUM_OBJ_EVENT_GFX     203
 
 // These are dynamic object gfx ids.
 // They correspond with the values of the VAR_OBJ_GFX_ID_X vars.

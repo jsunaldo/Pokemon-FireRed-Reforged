@@ -1342,3 +1342,24 @@ static const struct StepAnimTable sStepAnimTables[] = {
     },
     {}
 };
+
+// v3 Rocket arc: whirlpool spins through its 5 frames forever, whatever the facing/movement anim asked for.
+static const union AnimCmd sAnim_WhirlpoolSpin[] = {
+    ANIMCMD_FRAME(0, 8),
+    ANIMCMD_FRAME(1, 8),
+    ANIMCMD_FRAME(2, 8),
+    ANIMCMD_FRAME(3, 8),
+    ANIMCMD_FRAME(4, 8),
+    ANIMCMD_JUMP(0),
+};
+
+static const union AnimCmd *const sAnimTable_Whirlpool[] = {
+    [ANIM_STD_FACE_SOUTH] = sAnim_WhirlpoolSpin,
+    [ANIM_STD_FACE_NORTH] = sAnim_WhirlpoolSpin,
+    [ANIM_STD_FACE_WEST] = sAnim_WhirlpoolSpin,
+    [ANIM_STD_FACE_EAST] = sAnim_WhirlpoolSpin,
+    [ANIM_STD_GO_SOUTH] = sAnim_WhirlpoolSpin,
+    [ANIM_STD_GO_NORTH] = sAnim_WhirlpoolSpin,
+    [ANIM_STD_GO_WEST] = sAnim_WhirlpoolSpin,
+    [ANIM_STD_GO_EAST] = sAnim_WhirlpoolSpin,
+};

@@ -1585,6 +1585,20 @@
 #define FLAG_JOHTO_GOT_TM_RISING    FLAG_EXT_GENERAL(15)
 // Goldenrod Dept Store / Cianwood Pharmacy bookkeeping (spare: 16-31)
 
+// v3.0 Johto Rocket arc (branch v3-rocket). Takes FLAG_EXT_GENERAL(16..27). Story state lives in VAR_ROCKET_ARC.
+#define FLAG_ROCKET_LANCE_REFUSED       FLAG_EXT_GENERAL(16) // told Lance "no" at Lake of Rage (he asks again)
+#define FLAG_HIDE_LAKE_RAGE_LANCE       FLAG_EXT_GENERAL(17) // Lance at the lake (set by the map's OnTransition unless the state needs him)
+#define FLAG_HIDE_LAKE_RAGE_GIOVANNI    FLAG_EXT_GENERAL(18) // "old man" (Giovanni in disguise) at the lake
+#define FLAG_HIDE_LAKE_RAGE_GYARADOS    FLAG_EXT_GENERAL(19) // the red Gyarados, set once beaten
+#define FLAG_HIDE_MAHOGANY_SHOP_LANCE   FLAG_EXT_GENERAL(20) // Lance / Ariana in the Mahogany shop scene
+#define FLAG_HIDE_MAHOGANY_SHOP_ARIANA  FLAG_EXT_GENERAL(21)
+#define FLAG_HIDE_RADIO_TOWER_ROCKETS   FLAG_EXT_GENERAL(22) // every takeover object in the Radio Tower (grunts, fake director, Archer, Ariana)
+#define FLAG_HIDE_RADIO_TOWER_GIOVANNI  FLAG_EXT_GENERAL(23)
+#define FLAG_HIDE_RADIO_TOWER_DIRECTOR  FLAG_EXT_GENERAL(24) // the real Director (visible after Rocket disbands)
+#define FLAG_GOT_WHIRL_PADDLE           FLAG_EXT_GENERAL(25)
+#define FLAG_GOT_RADIO_TOWER_CARD_KEY   FLAG_EXT_GENERAL(26)
+#define FLAG_ROCKET_SHOP_SEALED         FLAG_EXT_GENERAL(27) // Mahogany shop stairs to the hideout are sealed (Lance scene done)
+
 // v3.0 region link (branch v3-region-link). Reserved block: FLAG_EXT_GENERAL(128) .. FLAG_EXT_GENERAL(191), VAR_EXT(96..127).
 #define FLAG_GOT_JOHTO_TICKET       FLAG_EXT_GENERAL(128) // Celio gave the JOHTO TICKET (S.S. AQUA, Vermilion <-> Olivine)
 #define FLAG_GOT_HOENN_TICKET       FLAG_EXT_GENERAL(129) // EventScript_GiveHoennTicket ran (E4 round 2 hook)

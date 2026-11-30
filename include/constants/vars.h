@@ -321,6 +321,17 @@
 #define VAR_TEAM_TIER              VAR_EXT(0)
 // v3.0 Johto core uses VAR_EXT(32)..VAR_EXT(63)
 #define VAR_JOHTO_ELEVATOR         VAR_EXT(32) // Goldenrod Dept Store: 1 while stepping out of the elevator after a floor change
+// v3.0 Johto Rocket arc (branch v3-rocket) takes VAR_EXT(40)..VAR_EXT(41).
+#define VAR_ROCKET_ARC             VAR_EXT(40) // 0 none, 1 red Gyarados beaten, 2 agreed to help Lance, 3 Mahogany done (tower taken over),
+                                               // 4 fake director beaten (Card Key), 5 Archer beaten (Giovanni scene), 6 Rocket disbanded
+#define VAR_ROCKET_TEMP            VAR_EXT(41) // scratch for the scenes (facing / position)
+#define ROCKET_ARC_GYARADOS_DONE   1
+#define ROCKET_ARC_HELPING_LANCE   2
+#define ROCKET_ARC_MAHOGANY_DONE   3
+#define ROCKET_ARC_CARD_KEY        4
+#define ROCKET_ARC_ARCHER_DOWN     5
+#define ROCKET_ARC_DISBANDED       6
+
 // v3.0 UI (branch v3-ui) reserves VAR_EXT(64)..VAR_EXT(95)
 // Fly "visited" bits (set in C the first time the player stands in that town; see region_map.c)
 #define VAR_UI_JOHTO_FLY           VAR_EXT(64) // bit n = Johto town n visited (order of JOHTO_FLY_* in region_map.h)

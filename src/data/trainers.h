@@ -7675,6 +7675,7 @@ const struct Trainer gTrainers[] = {
     },
     #include "trainers_johto_core.h"
     #include "trainers_johto_route.h"
+    #include "trainers_johto_rocket.h"
     [MAX_TRAINERS_COUNT - 1] = { // pad the table so any valid trainer id indexes real (empty) data
         .trainerName = _(""),
     },
