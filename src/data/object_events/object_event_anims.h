@@ -1083,6 +1083,52 @@ const union AnimCmd *const sAnimTable_FollowerPokemon[] = {
     [ANIM_STD_GO_FASTEST_EAST] = sAnim_FollowRunEast,
 };
 
+// v3 legendary 6-frame sheets (same idle/walk pair layout as the followers) with per-tile alternation.
+// The follower table restarts its 2-cmd loop on every step, so at walk_faster (4 frames per tile) the second pose was
+// never reached and the legs froze. These walk anims are 4 cmds (walk, idle, walk, idle) and the table is registered in
+// sStepAnimTables with {1, 3, 0, 2}, exactly like the standard NPC table, so each new tile continues the cycle.
+#define LEG_WALK_ANIM(name, walk, idle, d, ...) \
+    static const union AnimCmd name[] = { ANIMCMD_FRAME(walk, d, __VA_ARGS__), ANIMCMD_FRAME(idle, d, __VA_ARGS__), ANIMCMD_FRAME(walk, d, __VA_ARGS__), ANIMCMD_FRAME(idle, d, __VA_ARGS__), ANIMCMD_JUMP(0) }
+LEG_WALK_ANIM(sAnim_LegWalkSouth, 1, 0, 8);
+LEG_WALK_ANIM(sAnim_LegWalkNorth, 3, 2, 8);
+LEG_WALK_ANIM(sAnim_LegWalkWest, 5, 4, 8);
+LEG_WALK_ANIM(sAnim_LegWalkEast, 5, 4, 8, .hFlip = TRUE);
+LEG_WALK_ANIM(sAnim_LegRunSouth, 1, 0, 4);
+LEG_WALK_ANIM(sAnim_LegRunNorth, 3, 2, 4);
+LEG_WALK_ANIM(sAnim_LegRunWest, 5, 4, 4);
+LEG_WALK_ANIM(sAnim_LegRunEast, 5, 4, 4, .hFlip = TRUE);
+LEG_WALK_ANIM(sAnim_LegFasterSouth, 1, 0, 2);
+LEG_WALK_ANIM(sAnim_LegFasterNorth, 3, 2, 2);
+LEG_WALK_ANIM(sAnim_LegFasterWest, 5, 4, 2);
+LEG_WALK_ANIM(sAnim_LegFasterEast, 5, 4, 2, .hFlip = TRUE);
+LEG_WALK_ANIM(sAnim_LegFastestSouth, 1, 0, 1);
+LEG_WALK_ANIM(sAnim_LegFastestNorth, 3, 2, 1);
+LEG_WALK_ANIM(sAnim_LegFastestWest, 5, 4, 1);
+LEG_WALK_ANIM(sAnim_LegFastestEast, 5, 4, 1, .hFlip = TRUE);
+
+const union AnimCmd *const sAnimTable_LegendPokemon[] = {
+    [ANIM_STD_FACE_SOUTH]      = sAnim_FollowFaceSouth,
+    [ANIM_STD_FACE_NORTH]      = sAnim_FollowFaceNorth,
+    [ANIM_STD_FACE_WEST]       = sAnim_FollowFaceWest,
+    [ANIM_STD_FACE_EAST]       = sAnim_FollowFaceEast,
+    [ANIM_STD_GO_SOUTH]        = sAnim_LegWalkSouth,
+    [ANIM_STD_GO_NORTH]        = sAnim_LegWalkNorth,
+    [ANIM_STD_GO_WEST]         = sAnim_LegWalkWest,
+    [ANIM_STD_GO_EAST]         = sAnim_LegWalkEast,
+    [ANIM_STD_GO_FAST_SOUTH]   = sAnim_LegRunSouth,
+    [ANIM_STD_GO_FAST_NORTH]   = sAnim_LegRunNorth,
+    [ANIM_STD_GO_FAST_WEST]    = sAnim_LegRunWest,
+    [ANIM_STD_GO_FAST_EAST]    = sAnim_LegRunEast,
+    [ANIM_STD_GO_FASTER_SOUTH] = sAnim_LegFasterSouth,
+    [ANIM_STD_GO_FASTER_NORTH] = sAnim_LegFasterNorth,
+    [ANIM_STD_GO_FASTER_WEST]  = sAnim_LegFasterWest,
+    [ANIM_STD_GO_FASTER_EAST]  = sAnim_LegFasterEast,
+    [ANIM_STD_GO_FASTEST_SOUTH]= sAnim_LegFastestSouth,
+    [ANIM_STD_GO_FASTEST_NORTH]= sAnim_LegFastestNorth,
+    [ANIM_STD_GO_FASTEST_WEST] = sAnim_LegFastestWest,
+    [ANIM_STD_GO_FASTEST_EAST] = sAnim_LegFastestEast,
+};
+
 static const union AnimCmd *const sAnimTable_HoOh[] = {
     [ANIM_STD_FACE_SOUTH] = sAnim_FaceSouth,
     [ANIM_STD_FACE_NORTH] = sAnim_FaceNorth,
@@ -1339,6 +1385,10 @@ static const struct StepAnimTable sStepAnimTables[] = {
     {
         .anims = sAnimTable_Unknown,
         .animPos = {3, 7, 0, 4},
+    },
+    {
+        .anims = sAnimTable_LegendPokemon,
+        .animPos = {1, 3, 0, 2},
     },
     {}
 };

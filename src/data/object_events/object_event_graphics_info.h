@@ -2782,7 +2782,7 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Entei = {
     .tracks = TRACKS_FOOT,
     .oam = &gObjectEventBaseOam_32x32,
     .subspriteTables = gObjectEventSpriteOamTables_32x32,
-    .anims = sAnimTable_FollowerPokemon,
+    .anims = sAnimTable_LegendPokemon,
     .images = sPicTable_Entei,
     .affineAnims = gDummySpriteAffineAnimTable,
 };
@@ -2801,7 +2801,7 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Raikou = {
     .tracks = TRACKS_FOOT,
     .oam = &gObjectEventBaseOam_32x32,
     .subspriteTables = gObjectEventSpriteOamTables_32x32,
-    .anims = sAnimTable_FollowerPokemon,
+    .anims = sAnimTable_LegendPokemon,
     .images = sPicTable_Raikou,
     .affineAnims = gDummySpriteAffineAnimTable,
 };
@@ -2820,7 +2820,7 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Suicune = {
     .tracks = TRACKS_FOOT,
     .oam = &gObjectEventBaseOam_32x32,
     .subspriteTables = gObjectEventSpriteOamTables_32x32,
-    .anims = sAnimTable_FollowerPokemon,
+    .anims = sAnimTable_LegendPokemon,
     .images = sPicTable_Suicune,
     .affineAnims = gDummySpriteAffineAnimTable,
 };
@@ -2839,7 +2839,7 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Lugia = {
     .tracks = TRACKS_FOOT,
     .oam = &gObjectEventBaseOam_64x64,
     .subspriteTables = gObjectEventSpriteOamTables_64x64,
-    .anims = sAnimTable_FollowerPokemon,
+    .anims = sAnimTable_LegendPokemon,
     .images = sPicTable_Lugia,
     .affineAnims = gDummySpriteAffineAnimTable,
 };
@@ -2858,7 +2858,7 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_HoOh = {
     .tracks = TRACKS_FOOT,
     .oam = &gObjectEventBaseOam_64x64,
     .subspriteTables = gObjectEventSpriteOamTables_64x64,
-    .anims = sAnimTable_FollowerPokemon,
+    .anims = sAnimTable_LegendPokemon,
     .images = sPicTable_HoOh,
     .affineAnims = gDummySpriteAffineAnimTable,
 };
@@ -2877,7 +2877,7 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Celebi = {
     .tracks = TRACKS_FOOT,
     .oam = &gObjectEventBaseOam_32x32,
     .subspriteTables = gObjectEventSpriteOamTables_32x32,
-    .anims = sAnimTable_FollowerPokemon,
+    .anims = sAnimTable_LegendPokemon,
     .images = sPicTable_Celebi,
     .affineAnims = gDummySpriteAffineAnimTable,
 };
