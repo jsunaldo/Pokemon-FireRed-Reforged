@@ -10,6 +10,6 @@
 #define LEGENDS_HOOH_LEVEL   60  // Crystal Legacy
 #define LEGENDS_LUGIA_LEVEL  60  // Crystal Legacy
 #define LEGENDS_CELEBI_LEVEL 40  // Heart & Soul
-#define BEAST_STORY_LEVEL    40  // Suicune, Raikou, Entei: Crystal Legacy (InitRoamMons / Tin Tower Suicune) and Heart & Soul both use 40
+#define BEAST_STORY_LEVEL    60  // Suicune, Raikou, Entei: Crystal Legacy (InitRoamMons / Tin Tower Suicune) and Heart & Soul both use 40
 
 #endif // GUARD_CONSTANTS_LEGENDS_H
