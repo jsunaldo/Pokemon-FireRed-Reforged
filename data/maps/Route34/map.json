@@ -214,7 +214,7 @@
     },
     {
       "type": "hidden_item",
-      "x": 51,
+      "x": 46,
       "y": 32,
       "elevation": 3,
       "item": "ITEM_SUPER_POTION",
