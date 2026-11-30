@@ -1,0 +1,130 @@
+{
+ "azalea_kurt_text": {
+  "ok": true,
+  "detail": "KURT: Hm? You want BALLs made?/You will have to wait your turn.//I lost days of work. TEAM ROCKET/stormed into the SLOWPOKE WELL and/started cutting off SLOWPOKE tails.//It was not that long ago. They had/only just broken up, and there they/were again!//A young trainer named GOLD went down/there and drove every one of them/out. The WELL is quiet again.//Good lad. I still owe him a BALL."
+ },
+ "azalea_gramps_text": {
+  "ok": true,
+  "detail": "Folks say TEAM ROCKET fell apart,/yet a pack of them showed up and/raided our SLOWPOKE WELL.//A trainer named GOLD stopped them./The SLOWPOKE are back to napping."
+ },
+ "azalea_youngster_text": {
+  "ok": true,
+  "detail": "The ROCKETs were all over town the/other day, and they were mean!//Then GOLD went into the WELL and/they were gone in no time!//I want to be a trainer like GOLD/someday."
+ },
+ "azalea_lass_text": {
+  "ok": true,
+  "detail": "TEAM ROCKET disbanded not long ago,/so we never thought we would see/them again.//Thanks to GOLD, they never got the/SLOWPOKE TAILs they were after."
+ },
+ "well_no_rockets_SlowpokeWell_B1F": {
+  "ok": true,
+  "detail": "0 objects, 0 coord events"
+ },
+ "well_no_rockets_SlowpokeWell_B2F": {
+  "ok": true,
+  "detail": "0 objects, 0 coord events"
+ },
+ "lake_red_gyarados_battle": {
+  "ok": true,
+  "detail": "enemy [130] levels [50]"
+ },
+ "lake_gyarados_species": {
+  "ok": true,
+  "detail": "130"
+ },
+ "lake_gyarados_gone_state1": {
+  "ok": true,
+  "detail": "VAR_ROCKET_ARC=1"
+ },
+ "lake_nugget_given": {
+  "ok": true,
+  "detail": "nuggets 1"
+ },
+ "lake_lance_shown": {
+  "ok": true,
+  "detail": "hide flags clear"
+ },
+ "lake_refuse_keeps_state1": {
+  "ok": true,
+  "detail": "VAR=1 refused=1"
+ },
+ "lake_accept_state2": {
+  "ok": true,
+  "detail": "VAR=2"
+ },
+ "mahogany_scene_state3": {
+  "ok": true,
+  "detail": "VAR=3 pos=('MahoganyTown_Shop', 5, 9)"
+ },
+ "mahogany_paddle_given": {
+  "ok": true,
+  "detail": "paddle=1"
+ },
+ "mahogany_stairs_sealed": {
+  "ok": true,
+  "detail": "pos after stepping on (8,4): ('MahoganyTown_Shop', 7, 4)"
+ },
+ "mahogany_guard_text": {
+  "ok": true,
+  "detail": "The stairs behind the counter are/sealed on LANCE\u2019s orders.//The hideout down there has been/cleaned out and the transmitter is/wrecked. There is nothing left to/see."
+ },
+ "whirl_no_paddle_blocked": {
+  "ok": true,
+  "detail": "The water is swirling and spinning/around with a mighty roar.//Nothing in the bag could get you/across it."
+ },
+ "whirl_no_paddle_stays": {
+  "ok": true,
+  "detail": "('Route41', 41, 46)"
+ },
+ "whirl_with_paddle_crosses": {
+  "ok": true,
+  "detail": "('Route41', 44, 46)"
+ },
+ "tower_1f_grunt_sight": {
+  "ok": true,
+  "detail": "pos ('GoldenrodCity_RadioTower_1F', 10, 7) enemy [20, 20, 20] levels [62, 62, 62]"
+ },
+ "tower_3f_card_reader_blocks": {
+  "ok": true,
+  "detail": "('GoldenrodCity_RadioTower_3F', 29, 7)"
+ },
+ "tower_5f_card_key": {
+  "ok": true,
+  "detail": "VAR=4 card=1"
+ },
+ "tower_3f_card_reader_open": {
+  "ok": true,
+  "detail": "('GoldenrodCity_RadioTower_3F', 29, 5)"
+ },
+ "phase_tower_crashed": {
+  "ok": false,
+  "detail": "RuntimeError(\"not idle: map=GoldenrodCity_RadioTower_5F pos=(25,13) idle=0 script=1 battle=1 at=('EventScript_DoNoIntroTrainerBattle+0xa', 0)\")"
+ },
+ "tower_5f_ariana_battle": {
+  "ok": true,
+  "detail": "enemy [24, 53, 45, 130, 198] levels [65, 66, 65, 66, 66]"
+ },
+ "tower_archer_giovanni_battles": {
+  "ok": false,
+  "detail": "[(110, [65, 64, 65, 64, 66], 65)]"
+ },
+ "tower_1f_grunt_talk": {
+  "ok": true,
+  "detail": "pos ('GoldenrodCity_RadioTower_1F', 13, 7) script 1"
+ },
+ "archer_giovanni_battles": {
+  "ok": true,
+  "detail": "[(110, [65, 64, 65, 64, 66]), (115, [64, 65, 65, 64, 66])]"
+ },
+ "archer_disbanded_state6": {
+  "ok": true,
+  "detail": "VAR=6"
+ },
+ "tower_rockets_hidden": {
+  "ok": true,
+  "detail": "hide rockets set, director shown"
+ },
+ "tower_real_director": {
+  "ok": true,
+  "detail": "DIRECTOR: Programs are back on the/air. Thank you again, ?\u00c0!"
+ }
+}

@@ -11,6 +11,7 @@
 #include "script_pokemon_util.h"
 #include "constants/items.h"
 #include "constants/pokemon.h"
+#include "constants/species.h"
 
 static void CB2_ReturnFromChooseHalfParty(void);
 static void CB2_ReturnFromChooseBattleTowerParty(void);
@@ -195,6 +196,17 @@ void CreateScriptedWildMon(u16 species, u8 level, u16 item)
         heldItem[1] = item >> 8;
         SetMonData(&gEnemyParty[0], MON_DATA_HELD_ITEM, heldItem);
     }
+}
+
+// v3 Rocket arc: the shiny ("red") Gyarados at Lake of Rage. Personality = the player's OT id makes it shiny
+// (GET_SHINY_VALUE xors the two halves of both). Species is not randomized: it is a story encounter.
+void CreateRedGyarados(void)
+{
+    u32 otId = gSaveBlock2Ptr->playerTrainerId[0] | (gSaveBlock2Ptr->playerTrainerId[1] << 8)
+             | (gSaveBlock2Ptr->playerTrainerId[2] << 16) | ((u32)gSaveBlock2Ptr->playerTrainerId[3] << 24);
+
+    ZeroEnemyPartyMons();
+    CreateMon(&gEnemyParty[0], SPECIES_GYARADOS, 50, 32, TRUE, otId, OT_ID_PLAYER_ID, 0);
 }
 
 void ScriptSetMonMoveSlot(u8 monIndex, u16 move, u8 slot)

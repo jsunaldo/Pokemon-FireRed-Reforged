@@ -94,13 +94,15 @@ u8 JohtoCoreScaleLevel(u16 trainerNum, u8 lvl)
 //
 // Hard Mode: no scaled route trainer ever exceeds the player's level cap.
 #define JOHTO_ROUTE_TRAINER_GAP   8
+#define JOHTO_ROCKET_BOSS_BONUS   4   // Archer/Ariana/Giovanni top mon = next gym ace - 4
 #define KANTO_ROUTE_TRAINER_GAP   3
 #define KANTO_SCALING_MIN_BADGES  2
 
 bool8 IsJohtoRouteScaledTrainer(u16 trainerNum)
 {
     return (trainerNum >= TRAINER_JOHTO_ROUTE_FIRST && trainerNum <= TRAINER_JOHTO_ROUTE_LAST)
-        || trainerNum == TRAINER_KARATE_KING_KIYO;
+        || trainerNum == TRAINER_KARATE_KING_KIYO
+        || (trainerNum >= TRAINER_ROCKET_FIRST && trainerNum <= TRAINER_ROCKET_LAST);
 }
 
 u8 GetKantoBadgeCount(void)
@@ -152,6 +154,10 @@ static u8 FinishRouteLevel(s32 target, s32 gap)
 u8 JohtoRouteScaleLevel(u16 trainerNum, u8 lvl)
 {
     s32 target = JOHTO_ACE_BASE + GetJohtoBadgeCount() + 1 - JOHTO_ROUTE_TRAINER_GAP;
+
+    // v3 Rocket arc: Archer, Ariana and Giovanni sit closer to the next gym ace than grunts do.
+    if (trainerNum >= TRAINER_ROCKET_BOSS_FIRST && trainerNum <= TRAINER_ROCKET_LAST)
+        target += JOHTO_ROCKET_BOSS_BONUS;
 
     return FinishRouteLevel(target, (s32)GetPartyPeakLevel(trainerNum) - (s32)lvl);
 }

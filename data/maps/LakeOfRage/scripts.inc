@@ -1,5 +1,171 @@
 LakeOfRage_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, LakeOfRage_OnTransition
 	.byte 0
+
+@ v3 Rocket arc: Lance and the "old man" (Giovanni in disguise) wait here only between the red GYARADOS and the answer.
+LakeOfRage_OnTransition::
+	setflag FLAG_HIDE_LAKE_RAGE_LANCE
+	setflag FLAG_HIDE_LAKE_RAGE_GIOVANNI
+	goto_if_ne VAR_ROCKET_ARC, ROCKET_ARC_GYARADOS_DONE, LakeOfRage_OnTransition_Done
+	clearflag FLAG_HIDE_LAKE_RAGE_LANCE
+	clearflag FLAG_HIDE_LAKE_RAGE_GIOVANNI
+LakeOfRage_OnTransition_Done::
+	goto_if_eq VAR_ROCKET_ARC, 0, LakeOfRage_OnTransition_End
+	setflag FLAG_HIDE_LAKE_RAGE_GYARADOS
+LakeOfRage_OnTransition_End::
+	end
+
+LakeOfRage_EventScript_RedGyarados::
+	lock
+	faceplayer
+	msgbox LakeOfRage_Text_GyaradosCry, MSGBOX_DEFAULT
+	waitmessage
+	playmoncry SPECIES_GYARADOS, CRY_MODE_ENCOUNTER
+	delay 40
+	waitmoncry
+	special CreateRedGyarados
+	dowildbattle
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_eq VAR_RESULT, B_OUTCOME_WON, LakeOfRage_EventScript_RedGyaradosDown
+	goto_if_eq VAR_RESULT, B_OUTCOME_CAUGHT, LakeOfRage_EventScript_RedGyaradosDown
+	release
+	end
+
+LakeOfRage_EventScript_RedGyaradosDown::
+	setflag FLAG_HIDE_LAKE_RAGE_GYARADOS
+	removeobject LOCALID_RA_LAKE_GYARADOS
+	giveitem ITEM_NUGGET
+	goto_if_ne VAR_ROCKET_ARC, 0, LakeOfRage_EventScript_RedGyaradosDone
+	setvar VAR_ROCKET_ARC, ROCKET_ARC_GYARADOS_DONE
+	msgbox LakeOfRage_Text_LanceCallsOut, MSGBOX_DEFAULT
+	closemessage
+	clearflag FLAG_HIDE_LAKE_RAGE_LANCE
+	clearflag FLAG_HIDE_LAKE_RAGE_GIOVANNI
+	addobject LOCALID_RA_LAKE_LANCE
+	addobject LOCALID_RA_LAKE_GIO
+LakeOfRage_EventScript_RedGyaradosDone::
+	release
+	end
+
+LakeOfRage_EventScript_Lance::
+	lock
+	faceplayer
+	goto_if_set FLAG_ROCKET_LANCE_REFUSED, LakeOfRage_EventScript_LanceAskAgain
+	msgbox LakeOfRage_Text_LanceForcedToEvolve, MSGBOX_DEFAULT
+	closemessage
+	turnobject LOCALID_RA_LAKE_GIO, DIR_NORTH
+	msgbox LakeOfRage_Text_LanceIntro, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_RA_LAKE_LANCE, Common_Movement_FacePlayer
+	waitmovement 0
+	msgbox LakeOfRage_Text_LanceAsk, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, LakeOfRage_EventScript_LanceRefused
+LakeOfRage_EventScript_LanceAgreed::
+	msgbox LakeOfRage_Text_LanceRadioSignal, MSGBOX_DEFAULT
+	closemessage
+	playse SE_M_TELEPORT
+	fadescreen FADE_TO_BLACK
+	setflag FLAG_HIDE_LAKE_RAGE_LANCE
+	setflag FLAG_HIDE_LAKE_RAGE_GIOVANNI
+	removeobject LOCALID_RA_LAKE_LANCE
+	removeobject LOCALID_RA_LAKE_GIO
+	delay 30
+	fadescreen FADE_FROM_BLACK
+	setvar VAR_ROCKET_ARC, ROCKET_ARC_HELPING_LANCE
+	release
+	end
+
+LakeOfRage_EventScript_LanceRefused::
+	msgbox LakeOfRage_Text_LanceRefused, MSGBOX_DEFAULT
+	setflag FLAG_ROCKET_LANCE_REFUSED
+	release
+	end
+
+LakeOfRage_EventScript_LanceAskAgain::
+	msgbox LakeOfRage_Text_LanceAskAgain, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, LakeOfRage_EventScript_LanceRefused
+	goto LakeOfRage_EventScript_LanceAgreed
+
+LakeOfRage_EventScript_Gio::
+	lock
+	turnobject LOCALID_RA_LAKE_GIO, DIR_NORTH
+	msgbox LakeOfRage_Text_GioBefore, MSGBOX_DEFAULT
+	release
+	end
+
+LakeOfRage_EventScript_Gramps::
+	lock
+	faceplayer
+	goto_if_ge VAR_ROCKET_ARC, ROCKET_ARC_MAHOGANY_DONE, LakeOfRage_EventScript_GrampsAfter
+	msgbox LakeOfRage_Text_Gramps, MSGBOX_DEFAULT
+	release
+	end
+
+LakeOfRage_EventScript_GrampsAfter::
+	msgbox LakeOfRage_Text_GrampsAfter, MSGBOX_DEFAULT
+	release
+	end
+
+LakeOfRage_Text_GyaradosCry:
+	.string "GYARADOS: Gyashaa!$"
+
+LakeOfRage_Text_LanceCallsOut:
+	.string "A voice calls across the lake.\p"
+	.string "LANCE: {PLAYER}! Over here!$"
+
+LakeOfRage_Text_LanceForcedToEvolve:
+	.string "LANCE: {PLAYER}, I thought it might\n"
+	.string "be you. I saw how you handled that\l"
+	.string "red GYARADOS.\p"
+	.string "This lake is full of GYARADOS and\n"
+	.string "nothing else...\p"
+	.string "So the MAGIKARP here are being\n"
+	.string "forced to evolve.$"
+
+LakeOfRage_Text_LanceIntro:
+	.string "LANCE: This man tipped me off to\n"
+	.string "the rumors. He is a local, and he\l"
+	.string "insisted on coming along.\p"
+	.string "He has barely said a word, but he\n"
+	.string "knows these waters well.\p"
+	.string "...Something about the old man's\n"
+	.string "stance seems oddly familiar.$"
+
+LakeOfRage_Text_LanceAsk:
+	.string "LANCE: You are the strongest trainer\n"
+	.string "I know. I would not ask lightly.\p"
+	.string "TEAM ROCKET broke up only recently.\n"
+	.string "If a few of them are still at it,\l"
+	.string "this is exactly their kind of work.\p"
+	.string "Will you help us investigate?$"
+
+LakeOfRage_Text_LanceRadioSignal:
+	.string "LANCE: Good. It seems the MAGIKARP\n"
+	.string "are being forced to evolve by a\l"
+	.string "strange radio signal.\p"
+	.string "The signal is coming from MAHOGANY\n"
+	.string "TOWN, close by.\p"
+	.string "We will be waiting for you there,\n"
+	.string "{PLAYER}.$"
+
+LakeOfRage_Text_LanceRefused:
+	.string "LANCE: I see. If you change your\n"
+	.string "mind, please come back and help us.$"
+
+LakeOfRage_Text_LanceAskAgain:
+	.string "LANCE: Hm? Have you decided to help\n"
+	.string "us after all?$"
+
+LakeOfRage_Text_GioBefore:
+	.string "Nothin' but GYARADOS...\p"
+	.string "I know it's them.$"
+
+LakeOfRage_Text_Gramps:
+	.string "The GYARADOS are angry!\p"
+	.string "It's a bad omen!$"
+
+LakeOfRage_Text_GrampsAfter:
+	.string "Hahah! The MAGIKARP are biting!$"
 
 LakeOfRage_EventScript_Lass::
 	msgbox LakeOfRage_Text_CooltrainerF, MSGBOX_NPC

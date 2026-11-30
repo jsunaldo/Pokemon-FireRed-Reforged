@@ -530,3 +530,9 @@ $(OBJEVENTGFXDIR)/people/navel_maxie.4bpp: %.4bpp: %.png
 $(OBJEVENTGFXDIR)/people/navel_archie.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 2 -mheight 4
 
+$(OBJEVENTGFXDIR)/pokemon/shiny_gyarados.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 4 -mheight 4
+
+$(OBJEVENTGFXDIR)/misc/whirlpool.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 8 -mheight 8
+
