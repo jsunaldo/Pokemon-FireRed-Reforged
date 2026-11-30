@@ -216,7 +216,13 @@
 
 #define OBJ_EVENT_GFX_INVISIBLE              202 // 16x16 blank blocker (fills the other tiles of a whirlpool)
 
-#define NUM_OBJ_EVENT_GFX     203
+// v3.0 HnS art port (branch v3-johto-art)
+#define OBJ_EVENT_GFX_E4_WILL                           203
+#define OBJ_EVENT_GFX_E4_KAREN                          204
+#define OBJ_EVENT_GFX_EUSINE                            205
+#define OBJ_EVENT_GFX_KIMONO_GIRL                       206
+
+#define NUM_OBJ_EVENT_GFX     207
 
 // These are dynamic object gfx ids.
 // They correspond with the values of the VAR_OBJ_GFX_ID_X vars.

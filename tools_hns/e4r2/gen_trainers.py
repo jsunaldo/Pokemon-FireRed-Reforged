@@ -16,10 +16,10 @@ teams = json.load(open(JSON))
 FIRST = 1300
 # key, json key, display name, class, pic, music, ai-extra
 NEW = [
-    ("E4R2_WILL",   "Will / WILL / 2",       "WILL",   "ELITE_FOUR", "PSYCHIC_M",         "ELITE_FOUR"),
+    ("E4R2_WILL",   "Will / WILL / 2",       "WILL",   "ELITE_FOUR", "ELITE_FOUR_WILL",   "ELITE_FOUR"),
     ("E4R2_KOGA",   "Koga / KOGA / 2",       "KOGA",   "ELITE_FOUR", "LEADER_KOGA",       "ELITE_FOUR"),
     ("E4R2_BRUNO",  "Bruno / BRUNO / 2",     "BRUNO",  "ELITE_FOUR", "ELITE_FOUR_BRUNO",  "ELITE_FOUR"),
-    ("E4R2_KAREN",  "Karen / KAREN / 2",     "KAREN",  "ELITE_FOUR", "COOLTRAINER_F",     "ELITE_FOUR|F"),
+    ("E4R2_KAREN",  "Karen / KAREN / 2",     "KAREN",  "ELITE_FOUR", "ELITE_FOUR_KAREN",  "ELITE_FOUR|F"),
     ("E4R2_LANCE",  "Champion / LANCE / 2",  "LANCE",  "CHAMPION",   "ELITE_FOUR_LANCE",  "ELITE_FOUR"),
     ("RED_SILVER",  "Red / RED / 2",         "RED",    "CHAMPION",   "RED",               "ELITE_FOUR"),
     ("BLUE_G12",    "Blue / BLUE / 2",       "BLUE",   "LEADER",     "CHAMPION_RIVAL",    "INTENSE"),

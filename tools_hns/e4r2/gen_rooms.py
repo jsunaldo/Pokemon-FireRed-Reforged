@@ -4,7 +4,7 @@ unlocked. Idempotent (skips a room that already has _EventScript_Round2). Run fr
 import json, os, re
 ROOMS = [
   # map, npc script, defeated flag, trainer, key, name, r1 gfx, r2 gfx, intro, defeat, post, cleared
-  ("PokemonLeague_LoreleisRoom", "Lorelei", "FLAG_DEFEATED_LORELEI", "TRAINER_E4R2_WILL", "WILL", "OBJ_EVENT_GFX_LORELEI", "OBJ_EVENT_GFX_COOLTRAINER_M",
+  ("PokemonLeague_LoreleisRoom", "Lorelei", "FLAG_DEFEATED_LORELEI", "TRAINER_E4R2_WILL", "WILL", "OBJ_EVENT_GFX_LORELEI", "OBJ_EVENT_GFX_E4_WILL",
    "WILL: I am WILL of the ELITE FOUR.\\p"
    "I trained in JOHTO, and now I have come\\n"
    "home to the INDIGO PLATEAU.\\p"
@@ -39,7 +39,7 @@ ROOMS = [
    "KAREN is next. Do not take her lightly.$",
    "BRUNO: Training never ends.\n"
    "Hoo hah!$"),
-  ("PokemonLeague_LancesRoom", "Lance", "FLAG_DEFEATED_LANCE", "TRAINER_E4R2_KAREN", "KAREN", "OBJ_EVENT_GFX_LANCE", "OBJ_EVENT_GFX_COOLTRAINER_F",
+  ("PokemonLeague_LancesRoom", "Lance", "FLAG_DEFEATED_LANCE", "TRAINER_E4R2_KAREN", "KAREN", "OBJ_EVENT_GFX_LANCE", "OBJ_EVENT_GFX_E4_KAREN",
    "KAREN: I am KAREN of the ELITE FOUR.\p"
    "Strong or weak, the POKéMON that win\n"
    "are the ones their trainers trust.\p"
