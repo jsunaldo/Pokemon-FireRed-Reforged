@@ -2,7 +2,7 @@
   "id": "MAP_MAUVILLE_CITY_HOUSE1",
   "name": "MauvilleCity_House1",
   "layout": "LAYOUT_HOENN_HOUSE2",
-  "music": "MUS_PALLET",
+  "music": "MUS_HOENN_RUSTBORO",
   "region_map_section": "MAPSEC_MAUVILLE_CITY",
   "requires_flash": false,
   "map_type": "MAP_TYPE_INDOOR",

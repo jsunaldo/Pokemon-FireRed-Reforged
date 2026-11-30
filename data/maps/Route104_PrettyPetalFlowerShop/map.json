@@ -2,7 +2,7 @@
   "id": "MAP_ROUTE104_PRETTY_PETAL_FLOWER_SHOP",
   "name": "Route104_PrettyPetalFlowerShop",
   "layout": "LAYOUT_ROUTE104_PRETTY_PETAL_FLOWER_SHOP",
-  "music": "MUS_PALLET",
+  "music": "MUS_HOENN_PETALBURG",
   "region_map_section": "MAPSEC_ROUTE_104",
   "requires_flash": false,
   "map_type": "MAP_TYPE_INDOOR",

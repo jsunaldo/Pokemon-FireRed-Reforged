@@ -2,7 +2,7 @@
   "id": "MAP_LAVARIDGE_TOWN_MART",
   "name": "LavaridgeTown_Mart",
   "layout": "LAYOUT_HOENN_MART",
-  "music": "MUS_PALLET",
+  "music": "MUS_HOENN_POKE_MART",
   "region_map_section": "MAPSEC_LAVARIDGE_TOWN",
   "requires_flash": false,
   "map_type": "MAP_TYPE_INDOOR",
