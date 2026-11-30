@@ -106,7 +106,7 @@ def wait_idle(n=3, timeout=60):
             if k >= n: return s
         else: k = 0
         time.sleep(0.3)
-    raise RuntimeError('not idle')
+    s = S(); raise RuntimeError('not idle: map=%s pos=(%d,%d) idle=%s script=%s battle=%s at=%s' % (mapname(s['group'], s['num']), s['x'], s['y'], s['idle'], s['script'], s['battle'], script_where()))
 def mash(done, key=A, timeout=120, battle_ok=True):
     """Tap A until done(state) is true."""
     t0 = time.time(); last = None
@@ -142,7 +142,9 @@ def boot():
     t0 = time.time(); i = 0
     while time.time() - t0 < 300:
         s = S()
-        if s['magic'] == 0x4A545354 and s['idle']: return s
+        if s['magic'] == 0x4A545354:
+            if s['idle']: return s
+            tap(B, 0.4); continue
         i += 1
         tap(A, 0.05)
         if i % 8 == 0: tap(START, 0.05)
@@ -150,3 +152,31 @@ def boot():
 def stop():
     try: proc.kill()
     except Exception: pass
+
+_SYMS = None
+def where_ptr(addr):
+    global _SYMS
+    if _SYMS is None:
+        _SYMS = sorted((int(a, 16), n) for a, n in re.findall(r'^\s+(0x08[0-9a-f]{6})\s+(\w+)$', MAPTXT, re.M))
+    best = None
+    for a, n in _SYMS:
+        if a <= addr: best = (a, n)
+        else: break
+    return '%s+0x%x' % (best[1], addr - best[0]) if best else hex(addr)
+GSP, GSS = None, None
+def script_where():
+    global GSP, GSS
+    if GSP is None:
+        GSP = sym('gJTScriptPtr'); GSS = sym('gJTScriptStatus')
+    p = u(peek(GSP, 4), 0, 4); st = peek(GSS, 1)[0]
+    return where_ptr(p), st
+_CM = {}
+for _l in open(CL + '/charmap.txt', encoding='utf-8'):
+    _m = re.match(r"'(.)'\s*=\s*([0-9A-Fa-f]{2})$", _l.strip())
+    if _m: _CM.setdefault(int(_m.group(2), 16), _m.group(1))
+def sv4():
+    out = ''
+    for c in peek(sym('gStringVar4'), 120):
+        if c == 0xFF: break
+        out += _CM.get(c, '?')
+    return out

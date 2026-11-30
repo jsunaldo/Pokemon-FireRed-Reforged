@@ -18,6 +18,7 @@
 #include "constants/moves.h"
 #include "constants/species.h"
 #include "johto_core.h"
+#include "money.h"
 #include "save.h"
 #include "field_fadetransition.h"
 
@@ -61,7 +62,7 @@ static void Setup(void)
     gSaveBlock2Ptr->optionsBattleStyle = OPTIONS_BATTLE_STYLE_SET;
     gSaveBlock2Ptr->optionsTextSpeed = OPTIONS_TEXT_SPEED_FAST;
     gSaveBlock2Ptr->optionsBattleSceneOff = TRUE;
-    gSaveBlock1Ptr->money = 500000;
+    SetMoney(&gSaveBlock1Ptr->money, 500000);
 }
 
 void FrlTest_OverworldFrame(void)
@@ -80,7 +81,7 @@ void FrlTest_OverworldFrame(void)
         if (FlagGet(FLAG_BADGE_JOHTO_FIRST + i))
             b |= 1 << i;
     gJT.badges = b; gJT.johtoCount = GetJohtoBadgeCount();
-    gJT.money = gSaveBlock1Ptr->money;
+    gJT.money = GetMoney(&gSaveBlock1Ptr->money);
     { u16 n = 0; while (n < 99 && CheckBagHasItem(gJT.itemId, n + 1)) n++; gJT.itemCount = n; }
     for (i = 0; i < PARTY_SIZE; i++)
     {
@@ -108,7 +109,7 @@ void FrlTest_OverworldFrame(void)
         break;
     case 7: FlagClear(gJT.args[0]); break;
     case 9: gJT.res[0] = TrySavingData(SAVE_NORMAL); break;
-    case 8: gSaveBlock1Ptr->money = gJT.args[0] | (gJT.args[1] << 16); break;
+    case 8: SetMoney(&gSaveBlock1Ptr->money, gJT.args[0] | (gJT.args[1] << 16)); break;
     }
     gJT.cmd = 0;
     gJT.ack++;

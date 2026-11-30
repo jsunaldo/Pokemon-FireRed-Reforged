@@ -1,0 +1,70 @@
+{
+ "heal_CONTROL_Viridian": {
+  "ok": true,
+  "detail": "party[0] 343/343 after nurse (was 1)"
+ },
+ "heal_Violet": {
+  "ok": true,
+  "detail": "party[0] 343/343 after nurse (was 1)"
+ },
+ "heal_Goldenrod": {
+  "ok": true,
+  "detail": "party[0] 343/343 after nurse (was 1)"
+ },
+ "heal_Cianwood": {
+  "ok": true,
+  "detail": "party[0] 343/343 after nurse (was 1)"
+ },
+ "pc_Violet": {
+  "ok": true,
+  "detail": "PC script active=1"
+ },
+ "buy_Violet": {
+  "ok": true,
+  "detail": "POKE_BALL x0->1, money 500000 -> 499800 (spent 200)"
+ },
+ "buy_Cherrygrove": {
+  "ok": true,
+  "detail": "POKE_BALL x1->2, money 499800 -> 499600 (spent 200)"
+ },
+ "buy_Olivine_Cafe_Leftovers": {
+  "ok": true,
+  "detail": "LEFTOVERS x0->1, money 499600 -> 494600 (spent 5000)"
+ },
+ "elevator_menu_open": {
+  "ok": true,
+  "detail": "walked into cabin pos=(9,3) idle=0"
+ },
+ "elevator_to_3F": {
+  "ok": true,
+  "detail": "map=GoldenrodCity_DepartmentStore_3F pos=(9,6)"
+ },
+ "elevator_to_B1F": {
+  "ok": true,
+  "detail": "map=GoldenrodCity_DepartmentStoreBasement pos=(10,8)"
+ },
+ "johto_badges_start_0": {
+  "ok": true,
+  "detail": "mask=0"
+ },
+ "abe_gym_trainer_59": {
+  "ok": true,
+  "detail": "Abe (CL Spearow L9) at 0 badges: levels [59, 0, 0, 0, 0, 0]"
+ },
+ "falkner_ace_66": {
+  "ok": true,
+  "detail": "levels at battle start [64, 66, 0, 0, 0, 0]"
+ },
+ "badge_zephyr_set": {
+  "ok": true,
+  "detail": "mask=1 count=1 tm32=1"
+ },
+ "whitney_ace_67": {
+  "ok": true,
+  "detail": "levels at battle start [66, 66, 67, 0, 0, 0]"
+ },
+ "badge_plain_set": {
+  "ok": true,
+  "detail": "mask=5 count=2 tm45=1"
+ }
+}

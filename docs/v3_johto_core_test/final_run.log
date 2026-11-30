@@ -1,0 +1,30 @@
+19:55:45 mGBA pid 85508 port 2345
+19:55:50 booting new game...
+19:56:07 continuing from base.sav
+19:56:07 setup done 0
+19:56:07 uname before warp 0000000000000000 at PalletTown_PlayersHouse_2F
+19:56:11 uname after warp ff00000000000000
+19:56:22 PASS heal_CONTROL_Viridian party[0] 343/343 after nurse (was 1)
+19:56:22 uname before warp ff00000000000000 at ViridianCity_PokemonCenter_1F
+19:56:26 uname after warp ff00000000000000
+19:56:37 PASS heal_Violet party[0] 343/343 after nurse (was 1)
+19:56:37 uname before warp ff00000000000000 at VioletCity_PokemonCenter
+19:56:40 uname after warp ff00000000000000
+19:56:51 PASS heal_Goldenrod party[0] 343/343 after nurse (was 1)
+19:56:51 uname before warp ff00000000000000 at GoldenrodCity_PokemonCenter
+19:56:54 uname after warp ff00000000000000
+19:57:05 PASS heal_Cianwood party[0] 343/343 after nurse (was 1)
+19:57:10 PASS pc_Violet PC script active=1
+19:57:31 PASS buy_Violet POKE_BALL x0->1, money 500000 -> 499800 (spent 200)
+19:57:48 PASS buy_Cherrygrove POKE_BALL x1->2, money 499800 -> 499600 (spent 200)
+19:58:05 PASS buy_Olivine_Cafe_Leftovers LEFTOVERS x0->1, money 499600 -> 494600 (spent 5000)
+19:58:12 PASS elevator_menu_open walked into cabin pos=(9,3) idle=0
+19:58:22 PASS elevator_to_3F map=GoldenrodCity_DepartmentStore_3F pos=(9,6)
+19:58:26 second ride menu pos 9 3 0
+19:58:36 PASS elevator_to_B1F map=GoldenrodCity_DepartmentStoreBasement pos=(10,8)
+19:58:36 PASS johto_badges_start_0 mask=0
+19:59:07 PASS abe_gym_trainer_59 Abe (CL Spearow L9) at 0 badges: levels [59, 0, 0, 0, 0, 0]
+20:00:16 PASS falkner_ace_66 levels at battle start [64, 66, 0, 0, 0, 0]
+20:00:16 PASS badge_zephyr_set mask=1 count=1 tm32=1
+20:01:26 PASS whitney_ace_67 levels at battle start [66, 66, 67, 0, 0, 0]
+20:01:26 PASS badge_plain_set mask=5 count=2 tm45=1

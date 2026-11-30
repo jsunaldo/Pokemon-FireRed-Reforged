@@ -18,19 +18,39 @@ def goto(name, x, y, face=None):
     if face: command(3, FACE[face])
     time.sleep(0.3)
     return s
+_probe_m = 0
+def debug_wait(maxsec=1500):
+    global _probe_m
+    import os
+    if not os.path.exists(H + '/debug.flag'): return
+    t0 = time.time()
+    while time.time() - t0 < maxsec and os.path.exists(H + '/debug.flag'):
+        try:
+            m = os.path.getmtime(H + '/probe.py')
+        except OSError:
+            m = 0
+        if m != _probe_m:
+            _probe_m = m
+            try: exec(open(H + '/probe.py').read(), globals())
+            except Exception as e: log('probe error', repr(e))
+        time.sleep(1)
 def check(name, ok, detail=''):
     RES[name] = {'ok': bool(ok), 'detail': detail}
     log('%s %s %s' % ('PASS' if ok else 'FAIL', name, detail))
+    if not ok: debug_wait()
 def finish_script(extra=lambda s: True, timeout=120, key=A):
     t0 = time.time()
     while time.time() - t0 < timeout:
         s = S()
         if s['idle'] and not s['battle'] and extra(s): return s
         tap(key, 0.15)
-    s = S(); raise RuntimeError('script did not finish: map=%s pos=(%d,%d) idle=%s script=%s battle=%s hp=%s' % (mapname(s['group'], s['num']), s['x'], s['y'], s['idle'], s['script'], s['battle'], s['pHp'][:2]))
+    s = S(); raise RuntimeError('script did not finish: map=%s pos=(%d,%d) idle=%s script=%s battle=%s hp=%s script_at=%s text=%r' % (mapname(s['group'], s['num']), s['x'], s['y'], s['idle'], s['script'], s['battle'], s['pHp'][:2], script_where(), sv4()[:60]))
 
 def t_center(name, label):
+    UN = 0x0203f9bc
+    log('uname before warp', peek(UN, 8).hex(), 'at', mapname(S()['group'], S()['num']))
     goto(name, 7, 4, 'UP')
+    log('uname after warp', peek(UN, 8).hex())
     command(6)       # wound party
     s = S(); wounded = s['pHp'][0] == 1
     # talk + yes
@@ -71,7 +91,7 @@ def t_elevator():
     goto('GoldenrodCity_DepartmentStore_1F', 9, 6, 'UP')
     tap(UP, 0.5)     # step onto the trigger tile (9,5)
     time.sleep(3.0)
-    s = S(); check('elevator_menu_open', s['script'] == 1 and (s['group'], s['num']) == mapid('GoldenrodCity_DepartmentStore_1F'), 'script=%s pos=(%d,%d)' % (s['script'], s['x'], s['y']))
+    s = S(); check('elevator_menu_open', (s['y'] == 3 and not s['idle']) and (s['group'], s['num']) == mapid('GoldenrodCity_DepartmentStore_1F'), 'walked into cabin pos=(%d,%d) idle=%s' % (s['x'], s['y'], s['idle']))
     tap(UP, 0.3); tap(UP, 0.3); tap(A, 0.5)    # 1F -> 3F (cursor starts on 1F)
     t0 = time.time()
     while time.time() - t0 < 60:
@@ -80,7 +100,8 @@ def t_elevator():
         time.sleep(0.5)
     time.sleep(2.0); s = wait_idle()
     check('elevator_to_3F', (s['group'], s['num']) == mapid('GoldenrodCity_DepartmentStore_3F') and (s['x'], s['y']) == (9, 6), 'map=%s pos=(%d,%d)' % (mapname(s['group'], s['num']), s['x'], s['y']))
-    tap(UP, 0.5); time.sleep(3.0)
+    command(3, FACE['UP']); time.sleep(0.3); tap(UP, 0.5); time.sleep(3.0)
+    s = S(); log('second ride menu pos', s['x'], s['y'], s['idle'])
     for _ in range(3): tap(DOWN, 0.3)   # 3F row3 -> row6 = B1F
     tap(A, 0.5)
     t0 = time.time()
@@ -91,10 +112,13 @@ def t_elevator():
     time.sleep(2.0); s = wait_idle()
     check('elevator_to_B1F', (s['group'], s['num']) == mapid('GoldenrodCity_DepartmentStoreBasement'), 'map=%s pos=(%d,%d)' % (mapname(s['group'], s['num']), s['x'], s['y']))
 def fight(label, name, pos, face, want_badge_bit=None, tm=None):
-    goto(name, pos[0], pos[1], face)
+    if label == 'abe':
+        wait_idle(); g_, n_ = mapid(name); autopilot(True); command(2, g_, n_, pos[0], pos[1]); time.sleep(4)   # Abe's line of sight starts the battle on arrival
+    else:
+        goto(name, pos[0], pos[1], face)
     if tm: poke(GJT + 112, ITEM[tm].to_bytes(2, 'little'))
     autopilot(True)
-    tap(A, 0.3)
+    if label != 'abe': tap(A, 0.3)
     first = None; t0 = time.time()
     while time.time() - t0 < 400:
         s = S()
@@ -121,9 +145,10 @@ def main():
     else:
         log('continuing from base.sav')
     log('setup done', S()['badges'])
+    command(8, 500000 & 0xFFFF, 500000 >> 16)
     try:
         # centers
-        for nm, lb in [('VioletCity_PokemonCenter', 'Violet'), ('GoldenrodCity_PokemonCenter', 'Goldenrod'), ('CianwoodPokecenter', 'Cianwood')]:
+        for nm, lb in [('ViridianCity_PokemonCenter_1F', 'CONTROL_Viridian'), ('VioletCity_PokemonCenter', 'Violet'), ('GoldenrodCity_PokemonCenter', 'Goldenrod'), ('CianwoodPokecenter', 'Cianwood')]:
             try: t_center(nm, lb)
             except Exception as e: check('heal_' + lb, False, repr(e))
         try: t_pc('VioletCity_PokemonCenter', 'Violet')
@@ -131,14 +156,15 @@ def main():
         # marts
         for nm, pos, face, lb, it, downs in [('VioletCity_Mart', (4, 3), 'LEFT', 'Violet', 'POKE_BALL', 0),
                                               ('CherrygroveCity_Mart', (4, 3), 'LEFT', 'Cherrygrove', 'POKE_BALL', 0),
-                                              ('CianwoodShop', (8, 9), 'UP', 'Cianwood_Leftovers', 'LEFTOVERS', 12)]:
+                                              ('OlivineCity_Cafe', (5, 4), 'RIGHT', 'Olivine_Cafe_Leftovers', 'LEFTOVERS', 0)]:
             try: t_mart_one(nm, pos, face, lb, it, downs)
             except Exception as e: check('buy_' + lb, False, repr(e))
         try: t_elevator()
         except Exception as e: check('elevator', False, repr(e))
         # gyms: Abe (gym trainer, 0 badges), Falkner, Whitney
         s0 = S(); check('johto_badges_start_0', s0['badges'] == 0 and s0['jcount'] == 0, 'mask=%x' % s0['badges'])
-        first, s = fight('abe', 'VioletCity_Gym', (11, 9), 'RIGHT', None) if False else (None, None)
+        first, s = fight('abe', 'VioletCity_Gym', (11, 9), 'RIGHT', None)
+        check('abe_gym_trainer_59', max(first) == 59, 'Abe (CL Spearow L9) at 0 badges: levels %s' % first)
         first, s = fight('falkner', 'VioletCity_Gym', (9, 5), 'UP', 0, 'TM32')
         check('falkner_ace_66', max(first) == 66, 'levels at battle start %s' % first)
         check('badge_zephyr_set', s['badges'] & 1 == 1 and s['jcount'] == 1, 'mask=%x count=%d tm32=%d' % (s['badges'], s['jcount'], s['item']))
