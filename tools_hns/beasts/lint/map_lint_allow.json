@@ -282,6 +282,13 @@
       "y": 2,
       "why": "same opening: the carpet edge beside the removed cave rock at (9,2)",
       "approved": false
+    },
+    {
+      "map": "MtMortar_EnteiChamber",
+      "check": "reach",
+      "local_id": "object#4",
+      "why": "Charcoal ball sits in a side pocket sealed by two Rock Smash rock objects (Pickaxe key item); lint treats every object as a wall. Verified with Rock Smash rocks passable by reach_entei.py",
+      "approved": false
     }
   ]
 }
