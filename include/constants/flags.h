@@ -1687,6 +1687,19 @@
 #define FLAG_JOHTO_SUDOWOODO_GONE   FLAG_EXT_GENERAL(42)  // Route 36 tree fought (hides the object)
 #define FLAG_JOHTO_GOT_WATERING_CAN FLAG_EXT_GENERAL(43)  // Goldenrod flower shop gives the SQUIRTBOTTLE (Squirtbottle)
 
+// v3.0 Johto legendaries (branch v3-legends). Uses FLAG_EXT_GENERAL(48) .. FLAG_EXT_GENERAL(63) of the Johto core block.
+// The "league cleared" gate itself is FLAG_LEGENDS_JOHTO_LEAGUE_CLEARED in constants/legends.h.
+#define FLAG_LEGENDS_FOUGHT_HOOH         FLAG_EXT_GENERAL(48)  // Ho-Oh defeated or caught (it never returns); fleeing leaves it
+#define FLAG_LEGENDS_FOUGHT_LUGIA        FLAG_EXT_GENERAL(49)  // Lugia defeated or caught
+#define FLAG_LEGENDS_HIDE_HOOH           FLAG_EXT_GENERAL(50)  // hides the Ho-Oh object (Tin Tower Roof); the map script clears it when allowed
+#define FLAG_LEGENDS_HIDE_LUGIA          FLAG_EXT_GENERAL(51)  // hides the Lugia object (Whirl Islands chamber)
+#define FLAG_LEGENDS_HIDE_CELEBI         FLAG_EXT_GENERAL(52)  // hides the Celebi object (Ilex Forest shrine)
+#define FLAG_LEGENDS_GOT_GS_BALL         FLAG_EXT_GENERAL(53)  // Goldenrod Pokecenter gave the GS BALL
+#define FLAG_LEGENDS_GOT_RAINBOW_WING    FLAG_EXT_GENERAL(54)  // Tin Tower 1F sage gave the RAINBOW WING
+#define FLAG_LEGENDS_GOT_SILVER_WING     FLAG_EXT_GENERAL(55)  // Pewter old man gave the SILVER WING
+#define FLAG_LEGENDS_CELEBI_DONE         FLAG_EXT_GENERAL(56)  // Celebi caught or defeated: GS BALL event finished
+// (57..63 spare)
+
 // Special Flags (Stored in EWRAM (sSpecialFlags, not in the SaveBlock)
 #define SPECIAL_FLAGS_START           0x4000
 #define FLAG_DONT_SHOW_MAP_NAME_POPUP (SPECIAL_FLAGS_START + 0x0)
