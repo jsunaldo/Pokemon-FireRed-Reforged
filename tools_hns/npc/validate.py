@@ -16,6 +16,7 @@ BAD_WORDS = ["POKéGEAR", "POKEGEAR", "PHONE", "MOM", "MOTHER", "RADIO CARD", "T
              "DAY-CARE", "DAYCARE", "DAY CARE", "{PLAYER}'S HOUSE", "your first POKéMON", "starter"]
 OK_CONTEXT = ["closed", "closes", "no longer", "shut", "before", "used to", "disband", "gone", "was", "ended", "called off", "scrapped"]
 
+OBJ_CAP = 16   # templates per map; v3-johto-items raises it (windowed visible-object check lives in tools_hns/items/validate_items.py)
 _SYMS = None
 def known_symbols():
     global _SYMS
@@ -54,8 +55,8 @@ def check_spec(path, defined, errs, warns):
     for w in mj.get("warp_events", []): occ[(w["x"], w["y"])] = "warp"
     for b in mj.get("bg_events", []): occ[(b["x"], b["y"])] = "bg_event"
     for c in mj.get("coord_events", []): occ[(c["x"], c["y"])] = "coord_event"
-    if len(existing) + len(sp["objects"]) > 16:
-        errs.append("%s: %d objects > 16" % (mn, len(existing) + len(sp["objects"])))
+    if len(existing) + len(sp["objects"]) > OBJ_CAP:
+        errs.append("%s: %d objects > %d" % (mn, len(existing) + len(sp["objects"]), OBJ_CAP))
     locally = set(re.findall(r"^(\w+)::?\s*$", asm, re.M))
     for o in sp["objects"]:
         k = "%s %s(%d,%d)" % (mn, o["script"], o["x"], o["y"])
@@ -107,4 +108,5 @@ def main():
     for e in errs: print("ERR ", e)
     print("%d specs, %d objects, %d errors" % (len(files), n, len(errs)))
     sys.exit(1 if errs else 0)
-main()
+if __name__ == "__main__":
+    main()

@@ -39,6 +39,16 @@
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Route28_EventScript_Sign"
+    },
+    {
+      "type": "hidden_item",
+      "x": 38,
+      "y": 9,
+      "elevation": 3,
+      "item": "ITEM_RARE_CANDY",
+      "flag": "FLAG_JHID_ROUTE28_01",
+      "quantity": 1,
+      "underfoot": false
     }
   ],
   "coord_events": [],

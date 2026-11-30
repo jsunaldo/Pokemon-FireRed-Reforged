@@ -1,0 +1,3432 @@
+{
+ "VioletCity": {
+  "balls": [
+   {
+    "x": 34,
+    "y": 12,
+    "item": "ITEM_PECHA_BERRY",
+    "qty": 1,
+    "src": "HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 17,
+    "y": 12,
+    "item": "ITEM_HYPER_POTION",
+    "qty": 1,
+    "src": "HnS",
+    "note": "",
+    "water": true
+   },
+   {
+    "x": 46,
+    "y": 33,
+    "item": "ITEM_RARE_CANDY",
+    "qty": 1,
+    "src": "CL+HnS",
+    "note": "",
+    "water": false
+   }
+  ],
+  "hidden": [],
+  "rocks": [],
+  "boulders": [],
+  "trees": [
+   {
+    "x": 18,
+    "y": 49,
+    "berry": "BERRY_TREE_CHERI_2",
+    "tilecoll": 1
+   }
+  ],
+  "cuts": [],
+  "skips": [
+   {
+    "kind": "cl-ball",
+    "x": 4,
+    "y": 1,
+    "why": "no valid reachable tile near scaled spot for ITEM_PP_UP"
+   },
+   {
+    "kind": "hidden",
+    "x": 37,
+    "y": 14,
+    "why": "no valid tile within 8 of scaled spot for ITEM_HYPER_POTION"
+   },
+   {
+    "kind": "cut-tree",
+    "x": 43,
+    "y": 38,
+    "why": "not requested (Machete tree, HnS EventScript_CutTree)"
+   }
+  ]
+ },
+ "AzaleaTown": {
+  "balls": [],
+  "hidden": [
+   {
+    "x": 48,
+    "y": 13,
+    "item": "ITEM_FULL_HEAL",
+    "qty": 1,
+    "src": "CL-scaled",
+    "note": "CL (31,6) in AzaleaTown scaled to (48,12)"
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [
+   {
+    "x": 12,
+    "y": 7,
+    "berry": "BERRY_TREE_PECHA_2",
+    "tilecoll": 1
+   }
+  ],
+  "cuts": [],
+  "skips": []
+ },
+ "EcruteakCity": {
+  "balls": [
+   {
+    "x": 19,
+    "y": 15,
+    "item": "ITEM_RARE_CANDY",
+    "qty": 1,
+    "src": "HnS",
+    "note": "",
+    "water": false
+   }
+  ],
+  "hidden": [
+   {
+    "x": 38,
+    "y": 24,
+    "item": "ITEM_HYPER_POTION",
+    "qty": 1,
+    "src": "CL-scaled",
+    "note": "CL (23,14) in EcruteakCity scaled to (38,24)"
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "skips": []
+ },
+ "OlivineCity": {
+  "balls": [],
+  "hidden": [],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "skips": [
+   {
+    "kind": "ball",
+    "x": 53,
+    "y": 47,
+    "why": "out of map bounds at (53,47) for ITEM_TM34"
+   }
+  ]
+ },
+ "CianwoodCity": {
+  "balls": [],
+  "hidden": [
+   {
+    "x": 5,
+    "y": 21,
+    "item": "ITEM_REVIVE",
+    "qty": 1,
+    "src": "CL-scaled",
+    "note": "CL (4,19) in CianwoodCity scaled to (5,21)"
+   },
+   {
+    "x": 6,
+    "y": 33,
+    "item": "ITEM_MAX_ETHER",
+    "qty": 1,
+    "src": "CL-scaled",
+    "note": "CL (5,29) in CianwoodCity scaled to (6,33)"
+   }
+  ],
+  "rocks": [
+   {
+    "x": 10,
+    "y": 26
+   },
+   {
+    "x": 10,
+    "y": 27
+   },
+   {
+    "x": 11,
+    "y": 27
+   },
+   {
+    "x": 12,
+    "y": 31
+   },
+   {
+    "x": 13,
+    "y": 31
+   },
+   {
+    "x": 12,
+    "y": 30
+   }
+  ],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "skips": []
+ },
+ "Route26": {
+  "balls": [
+   {
+    "x": 17,
+    "y": 10,
+    "item": "ITEM_MAX_ELIXIR",
+    "qty": 1,
+    "src": "CL-scaled",
+    "note": "CL MAX_ELIXER placed by scaled position (no HnS spot) moved from (18,11)",
+    "water": false
+   }
+  ],
+  "hidden": [],
+  "rocks": [],
+  "boulders": [],
+  "trees": [
+   {
+    "x": 19,
+    "y": 9,
+    "berry": "BERRY_TREE_ROUTE_118_SITRUS_1",
+    "tilecoll": 1
+   }
+  ],
+  "cuts": [],
+  "skips": []
+ },
+ "Route27": {
+  "balls": [
+   {
+    "x": 76,
+    "y": 26,
+    "item": "ITEM_RARE_CANDY",
+    "qty": 1,
+    "src": "CL+HnS",
+    "note": "",
+    "water": true
+   },
+   {
+    "x": 69,
+    "y": 14,
+    "item": "ITEM_MOON_STONE",
+    "qty": 1,
+    "src": "HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 133,
+    "y": 17,
+    "item": "ITEM_TM22",
+    "qty": 1,
+    "src": "CL+HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 93,
+    "y": 14,
+    "item": "ITEM_REVIVE",
+    "qty": 1,
+    "src": "HnS",
+    "note": "",
+    "water": true
+   }
+  ],
+  "hidden": [],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "skips": []
+ },
+ "Route28": {
+  "balls": [],
+  "hidden": [
+   {
+    "x": 38,
+    "y": 9,
+    "item": "ITEM_RARE_CANDY",
+    "qty": 1,
+    "src": "CL-scaled",
+    "note": "CL (25,2) in Route28 scaled to (42,4)"
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "skips": []
+ },
+ "Route29": {
+  "balls": [
+   {
+    "x": 55,
+    "y": 6,
+    "item": "ITEM_POTION",
+    "qty": 1,
+    "src": "CL+HnS",
+    "note": "",
+    "water": false
+   }
+  ],
+  "hidden": [],
+  "rocks": [],
+  "boulders": [],
+  "trees": [
+   {
+    "x": 15,
+    "y": 11,
+    "berry": "BERRY_TREE_ORAN_1",
+    "tilecoll": 1
+   }
+  ],
+  "cuts": [],
+  "skips": [
+   {
+    "kind": "cut-tree",
+    "x": 31,
+    "y": 23,
+    "why": "not requested (Machete tree, HnS EventScript_CutTree)"
+   }
+  ]
+ },
+ "Route30": {
+  "balls": [
+   {
+    "x": 22,
+    "y": 38,
+    "item": "ITEM_ANTIDOTE",
+    "qty": 1,
+    "src": "CL-scaled",
+    "note": "CL ANTIDOTE placed by scaled position (no HnS spot) moved from (23,38)",
+    "water": false
+   }
+  ],
+  "hidden": [
+   {
+    "x": 37,
+    "y": 6,
+    "item": "ITEM_POTION",
+    "qty": 1,
+    "src": "CL-scaled",
+    "note": "CL (14,9) in Route30 scaled to (41,10)"
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [
+   {
+    "x": 30,
+    "y": 4,
+    "berry": "BERRY_TREE_ROUTE_102_ORAN",
+    "tilecoll": 1
+   },
+   {
+    "x": 23,
+    "y": 38,
+    "berry": "BERRY_TREE_ORAN_2",
+    "tilecoll": 1
+   }
+  ],
+  "cuts": [],
+  "skips": [
+   {
+    "kind": "cut-tree",
+    "x": 30,
+    "y": 10,
+    "why": "not requested (Machete tree, HnS EventScript_CutTree)"
+   }
+  ]
+ },
+ "Route31": {
+  "balls": [
+   {
+    "x": 44,
+    "y": 8,
+    "item": "ITEM_POKE_BALL",
+    "qty": 1,
+    "src": "CL+HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 13,
+    "y": 17,
+    "item": "ITEM_POTION",
+    "qty": 1,
+    "src": "CL",
+    "note": "CL POTION replaces HnS ITEM_ANTIDOTE",
+    "water": false
+   }
+  ],
+  "hidden": [],
+  "rocks": [],
+  "boulders": [],
+  "trees": [
+   {
+    "x": 16,
+    "y": 11,
+    "berry": "BERRY_TREE_CHERI_1",
+    "tilecoll": 1
+   }
+  ],
+  "cuts": [],
+  "skips": [
+   {
+    "kind": "cut-tree",
+    "x": 32,
+    "y": 15,
+    "why": "not requested (Machete tree, HnS EventScript_CutTree)"
+   }
+  ]
+ },
+ "Route32": {
+  "balls": [
+   {
+    "x": 18,
+    "y": 11,
+    "item": "ITEM_SUPER_POTION",
+    "qty": 1,
+    "src": "HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 10,
+    "y": 30,
+    "item": "ITEM_GREAT_BALL",
+    "qty": 1,
+    "src": "CL+HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 15,
+    "y": 60,
+    "item": "ITEM_POTION",
+    "qty": 1,
+    "src": "HnS",
+    "note": "moved from (16,59)",
+    "water": false
+   },
+   {
+    "x": 8,
+    "y": 70,
+    "item": "ITEM_GREAT_BALL",
+    "qty": 1,
+    "src": "HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 10,
+    "y": 33,
+    "item": "ITEM_REPEL",
+    "qty": 1,
+    "src": "CL-scaled",
+    "note": "CL REPEL placed by scaled position (no HnS spot) moved from (6,34)",
+    "water": false
+   }
+  ],
+  "hidden": [
+   {
+    "x": 24,
+    "y": 78,
+    "item": "ITEM_GREAT_BALL",
+    "qty": 1,
+    "src": "CL-scaled",
+    "note": "CL (12,67) in Route32 scaled to (25,77)"
+   },
+   {
+    "x": 23,
+    "y": 46,
+    "item": "ITEM_SUPER_POTION",
+    "qty": 1,
+    "src": "CL-scaled",
+    "note": "CL (11,40) in Route32 scaled to (23,46)"
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "skips": [
+   {
+    "kind": "cut-tree",
+    "x": 18,
+    "y": 20,
+    "why": "not requested (Machete tree, HnS EventScript_CutTree)"
+   },
+   {
+    "kind": "cut-tree",
+    "x": 22,
+    "y": 79,
+    "why": "not requested (Machete tree, HnS EventScript_CutTree)"
+   }
+  ]
+ },
+ "Route33": {
+  "balls": [],
+  "hidden": [],
+  "rocks": [],
+  "boulders": [],
+  "trees": [
+   {
+    "x": 30,
+    "y": 26,
+    "berry": "BERRY_TREE_PECHA_1",
+    "tilecoll": 1
+   }
+  ],
+  "cuts": [],
+  "skips": []
+ },
+ "Route34": {
+  "balls": [
+   {
+    "x": 29,
+    "y": 84,
+    "item": "ITEM_SOFT_SAND",
+    "qty": 1,
+    "src": "HnS",
+    "note": "",
+    "water": true
+   },
+   {
+    "x": 26,
+    "y": 53,
+    "item": "ITEM_NUGGET",
+    "qty": 1,
+    "src": "CL",
+    "note": "CL NUGGET replaces HnS ITEM_RARE_CANDY",
+    "water": true
+   },
+   {
+    "x": 33,
+    "y": 21,
+    "item": "ITEM_SUPER_POTION",
+    "qty": 1,
+    "src": "HnS",
+    "note": "",
+    "water": false
+   }
+  ],
+  "hidden": [
+   {
+    "x": 22,
+    "y": 55,
+    "item": "ITEM_RARE_CANDY",
+    "qty": 1,
+    "src": "CL-scaled",
+    "note": "CL (8,32) in Route34 scaled to (24,53)"
+   },
+   {
+    "x": 51,
+    "y": 32,
+    "item": "ITEM_SUPER_POTION",
+    "qty": 1,
+    "src": "CL-scaled",
+    "note": "CL (17,19) in Route34 scaled to (51,32)"
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "skips": []
+ },
+ "Route35": {
+  "balls": [
+   {
+    "x": 35,
+    "y": 45,
+    "item": "ITEM_TM39",
+    "qty": 1,
+    "src": "HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 11,
+    "y": 12,
+    "item": "ITEM_NUGGET",
+    "qty": 1,
+    "src": "HnS",
+    "note": "",
+    "water": true
+   },
+   {
+    "x": 27,
+    "y": 17,
+    "item": "ITEM_PARALYZE_HEAL",
+    "qty": 1,
+    "src": "HnS",
+    "note": "",
+    "water": false
+   }
+  ],
+  "hidden": [],
+  "rocks": [],
+  "boulders": [],
+  "trees": [
+   {
+    "x": 11,
+    "y": 25,
+    "berry": "BERRY_TREE_PERSIM_1",
+    "tilecoll": 1
+   }
+  ],
+  "cuts": [],
+  "skips": [
+   {
+    "kind": "cut-tree",
+    "x": 31,
+    "y": 6,
+    "why": "not requested (Machete tree, HnS EventScript_CutTree)"
+   }
+  ]
+ },
+ "Route36": {
+  "balls": [],
+  "hidden": [],
+  "rocks": [],
+  "boulders": [],
+  "trees": [
+   {
+    "x": 20,
+    "y": 13,
+    "berry": "BERRY_TREE_PERSIM_2",
+    "tilecoll": 1
+   }
+  ],
+  "cuts": [],
+  "skips": []
+ },
+ "Route37": {
+  "balls": [],
+  "hidden": [
+   {
+    "x": 16,
+    "y": 0,
+    "item": "ITEM_ETHER",
+    "qty": 1,
+    "src": "CL-scaled",
+    "note": "CL (4,2) in Route37 scaled to (9,5)"
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [
+   {
+    "x": 33,
+    "y": 24,
+    "berry": "BERRY_TREE_CHESTO_1",
+    "tilecoll": 1
+   }
+  ],
+  "cuts": [],
+  "skips": []
+ },
+ "Route38": {
+  "balls": [
+   {
+    "x": 1,
+    "y": 30,
+    "item": "ITEM_LAX_INCENSE",
+    "qty": 1,
+    "src": "HnS",
+    "note": "",
+    "water": false
+   }
+  ],
+  "hidden": [],
+  "rocks": [],
+  "boulders": [],
+  "trees": [
+   {
+    "x": 21,
+    "y": 24,
+    "berry": "BERRY_TREE_RAWST_1",
+    "tilecoll": 1
+   }
+  ],
+  "cuts": [],
+  "skips": []
+ },
+ "Route39": {
+  "balls": [
+   {
+    "x": 11,
+    "y": 13,
+    "item": "ITEM_TM31",
+    "qty": 1,
+    "src": "HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 16,
+    "y": 32,
+    "item": "ITEM_NUGGET",
+    "qty": 1,
+    "src": "HnS",
+    "note": "",
+    "water": false
+   }
+  ],
+  "hidden": [
+   {
+    "x": 9,
+    "y": 19,
+    "item": "ITEM_NUGGET",
+    "qty": 1,
+    "src": "CL-scaled",
+    "note": "CL (5,13) in Route39 scaled to (10,20)"
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [
+   {
+    "x": 12,
+    "y": 27,
+    "berry": "BERRY_TREE_RAWST_2",
+    "tilecoll": 1
+   }
+  ],
+  "cuts": [],
+  "skips": []
+ },
+ "Route40": {
+  "balls": [],
+  "hidden": [
+   {
+    "x": 12,
+    "y": 16,
+    "item": "ITEM_HYPER_POTION",
+    "qty": 1,
+    "src": "CL-scaled",
+    "note": "CL (7,8) in Route40 scaled to (12,16)"
+   }
+  ],
+  "rocks": [
+   {
+    "x": 16,
+    "y": 13
+   },
+   {
+    "x": 9,
+    "y": 14
+   },
+   {
+    "x": 9,
+    "y": 16
+   },
+   {
+    "x": 13,
+    "y": 14
+   }
+  ],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "skips": []
+ },
+ "Route41": {
+  "balls": [],
+  "hidden": [
+   {
+    "x": 17,
+    "y": 65,
+    "item": "ITEM_MAX_ETHER",
+    "qty": 1,
+    "src": "CL-scaled",
+    "note": "CL (9,35) in Route41 scaled to (13,58)"
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "skips": []
+ },
+ "Route42": {
+  "balls": [
+   {
+    "x": 12,
+    "y": 6,
+    "item": "ITEM_SUPER_POTION",
+    "qty": 1,
+    "src": "CL+HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 31,
+    "y": 9,
+    "item": "ITEM_ULTRA_BALL",
+    "qty": 1,
+    "src": "CL+HnS",
+    "note": "",
+    "water": true
+   }
+  ],
+  "hidden": [
+   {
+    "x": 17,
+    "y": 13,
+    "item": "ITEM_MAX_POTION",
+    "qty": 1,
+    "src": "CL-scaled",
+    "note": "CL (16,11) in Route42 scaled to (20,16)"
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [
+   {
+    "x": 40,
+    "y": 19,
+    "berry": "BERRY_TREE_CHESTO_2",
+    "tilecoll": 1
+   }
+  ],
+  "cuts": [],
+  "skips": [
+   {
+    "kind": "ball",
+    "x": 52,
+    "y": 8,
+    "why": "no FR item for HnS ITEM_MODEST_MINT"
+   },
+   {
+    "kind": "cut-tree",
+    "x": 36,
+    "y": 15,
+    "why": "not requested (Machete tree, HnS EventScript_CutTree)"
+   }
+  ]
+ },
+ "Route43": {
+  "balls": [
+   {
+    "x": 4,
+    "y": 23,
+    "item": "ITEM_MAX_ETHER",
+    "qty": 1,
+    "src": "CL+HnS",
+    "note": "",
+    "water": true
+   }
+  ],
+  "hidden": [],
+  "rocks": [],
+  "boulders": [],
+  "trees": [
+   {
+    "x": 3,
+    "y": 27,
+    "berry": "BERRY_TREE_LEPPA_1",
+    "tilecoll": 1
+   },
+   {
+    "x": 4,
+    "y": 25,
+    "berry": "BERRY_TREE_LEPPA_2",
+    "tilecoll": 1
+   }
+  ],
+  "cuts": [],
+  "skips": []
+ },
+ "Route44": {
+  "balls": [
+   {
+    "x": 41,
+    "y": 12,
+    "item": "ITEM_MAX_REVIVE",
+    "qty": 1,
+    "src": "CL",
+    "note": "CL MAX_REVIVE replaces HnS ITEM_ELIXIR",
+    "water": false
+   },
+   {
+    "x": 69,
+    "y": 18,
+    "item": "ITEM_MAX_REPEL",
+    "qty": 1,
+    "src": "CL+HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 13,
+    "y": 3,
+    "item": "ITEM_ULTRA_BALL",
+    "qty": 1,
+    "src": "CL+HnS",
+    "note": "",
+    "water": false
+   }
+  ],
+  "hidden": [
+   {
+    "x": 40,
+    "y": 16,
+    "item": "ITEM_ELIXIR",
+    "qty": 1,
+    "src": "CL-scaled",
+    "note": "CL (32,9) in Route44 scaled to (42,18)"
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [
+   {
+    "x": 7,
+    "y": 10,
+    "berry": "BERRY_TREE_ASPEAR_1",
+    "tilecoll": 0
+   }
+  ],
+  "cuts": [],
+  "skips": []
+ },
+ "Route45": {
+  "balls": [
+   {
+    "x": 21,
+    "y": 17,
+    "item": "ITEM_REVIVE",
+    "qty": 1,
+    "src": "CL",
+    "note": "CL REVIVE replaces HnS ITEM_FULL_HEAL",
+    "water": false
+   },
+   {
+    "x": 37,
+    "y": 32,
+    "item": "ITEM_NUGGET",
+    "qty": 1,
+    "src": "CL+HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 35,
+    "y": 67,
+    "item": "ITEM_ELIXIR",
+    "qty": 1,
+    "src": "CL+HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 12,
+    "y": 46,
+    "item": "ITEM_MAX_POTION",
+    "qty": 1,
+    "src": "CL+HnS",
+    "note": "",
+    "water": false
+   }
+  ],
+  "hidden": [
+   {
+    "x": 29,
+    "y": 88,
+    "item": "ITEM_PP_UP",
+    "qty": 1,
+    "src": "CL-scaled",
+    "note": "CL (13,80) in Route45 scaled to (30,89)"
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [
+   {
+    "x": 24,
+    "y": 87,
+    "berry": "BERRY_TREE_ASPEAR_2",
+    "tilecoll": 1
+   }
+  ],
+  "cuts": [],
+  "skips": []
+ },
+ "Route46": {
+  "balls": [],
+  "hidden": [],
+  "rocks": [],
+  "boulders": [],
+  "trees": [
+   {
+    "x": 9,
+    "y": 11,
+    "berry": "BERRY_TREE_LUM_1",
+    "tilecoll": 1
+   }
+  ],
+  "cuts": [],
+  "skips": [
+   {
+    "kind": "ball",
+    "x": 2,
+    "y": 21,
+    "why": "unreachable from any warp/edge (isolated pocket) at (2,21) for ITEM_X_SPEED"
+   }
+  ]
+ },
+ "Route47": {
+  "balls": [
+   {
+    "x": 72,
+    "y": 43,
+    "item": "ITEM_REVIVE",
+    "qty": 1,
+    "src": "HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 59,
+    "y": 33,
+    "item": "ITEM_WHITE_FLUTE",
+    "qty": 1,
+    "src": "HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 83,
+    "y": 14,
+    "item": "ITEM_PEARL",
+    "qty": 1,
+    "src": "HnS",
+    "note": "",
+    "water": true
+   },
+   {
+    "x": 31,
+    "y": 13,
+    "item": "ITEM_STARDUST",
+    "qty": 1,
+    "src": "HnS",
+    "note": "",
+    "water": true
+   },
+   {
+    "x": 32,
+    "y": 10,
+    "item": "ITEM_LUCKY_PUNCH",
+    "qty": 1,
+    "src": "HnS",
+    "note": "",
+    "water": true
+   }
+  ],
+  "hidden": [],
+  "rocks": [],
+  "boulders": [],
+  "trees": [
+   {
+    "x": 51,
+    "y": 8,
+    "berry": "BERRY_TREE_SITRUS_1",
+    "tilecoll": 1
+   }
+  ],
+  "cuts": [],
+  "skips": []
+ },
+ "LakeOfRage": {
+  "skipped_map": "owned by rocket arc",
+  "count": 6,
+  "balls": [],
+  "hidden": [],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "skips": []
+ },
+ "BellchimeTrail": {
+  "balls": [
+   {
+    "x": 12,
+    "y": 55,
+    "item": "ITEM_BIG_MUSHROOM",
+    "qty": 1,
+    "src": "HnS",
+    "note": "",
+    "water": false
+   }
+  ],
+  "hidden": [],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "skips": []
+ },
+ "BurnedTower_1F": {
+  "skipped_map": "owned by beast scripts job",
+  "count": 4,
+  "balls": [],
+  "hidden": [],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "skips": []
+ },
+ "BurnedTower_B1F": {
+  "skipped_map": "owned by beast scripts job",
+  "count": 3,
+  "balls": [],
+  "hidden": [],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "skips": []
+ },
+ "CianwoodGym": {
+  "balls": [],
+  "hidden": [],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "skips": [
+   {
+    "kind": "rock",
+    "x": 11,
+    "y": 2,
+    "why": "unreachable from any warp/edge (isolated pocket) at (11,2)"
+   },
+   {
+    "kind": "rock",
+    "x": 9,
+    "y": 2,
+    "why": "unreachable from any warp/edge (isolated pocket) at (9,2)"
+   },
+   {
+    "kind": "boulder",
+    "x": 10,
+    "y": 8,
+    "why": "unreachable from any warp/edge (isolated pocket) at (10,8)"
+   },
+   {
+    "kind": "boulder",
+    "x": 10,
+    "y": 4,
+    "why": "unreachable from any warp/edge (isolated pocket) at (10,4)"
+   },
+   {
+    "kind": "boulder",
+    "x": 10,
+    "y": 6,
+    "why": "unreachable from any warp/edge (isolated pocket) at (10,6)"
+   }
+  ]
+ },
+ "CliffEdgeCave": {
+  "balls": [],
+  "hidden": [],
+  "rocks": [
+   {
+    "x": 21,
+    "y": 25
+   },
+   {
+    "x": 21,
+    "y": 24
+   },
+   {
+    "x": 22,
+    "y": 24
+   },
+   {
+    "x": 11,
+    "y": 8
+   },
+   {
+    "x": 31,
+    "y": 11
+   },
+   {
+    "x": 12,
+    "y": 9
+   },
+   {
+    "x": 10,
+    "y": 7
+   },
+   {
+    "x": 21,
+    "y": 26
+   },
+   {
+    "x": 22,
+    "y": 25
+   },
+   {
+    "x": 23,
+    "y": 24
+   }
+  ],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "skips": []
+ },
+ "DarkCave_NorthSide": {
+  "balls": [
+   {
+    "x": 13,
+    "y": 33,
+    "item": "ITEM_BLACK_FLUTE",
+    "qty": 1,
+    "src": "HnS",
+    "note": "",
+    "water": true
+   },
+   {
+    "x": 31,
+    "y": 31,
+    "item": "ITEM_STAR_PIECE",
+    "qty": 1,
+    "src": "HnS",
+    "note": "",
+    "water": true
+   },
+   {
+    "x": 45,
+    "y": 6,
+    "item": "ITEM_HYPER_POTION",
+    "qty": 1,
+    "src": "CL-scaled",
+    "note": "CL HYPER_POTION placed by scaled position (no HnS spot) moved from (50,11)",
+    "water": false
+   }
+  ],
+  "hidden": [
+   {
+    "x": 40,
+    "y": 7,
+    "item": "ITEM_ELIXIR",
+    "qty": 1,
+    "src": "CL-scaled",
+    "note": "CL (26,3) in DarkCaveVioletEntrance scaled to (37,4)"
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "skips": [
+   {
+    "kind": "cl-ball",
+    "x": 6,
+    "y": 8,
+    "why": "no valid reachable tile near scaled spot for ITEM_POTION"
+   },
+   {
+    "kind": "cl-ball",
+    "x": 36,
+    "y": 22,
+    "why": "no valid reachable tile near scaled spot for ITEM_FULL_HEAL"
+   },
+   {
+    "kind": "cl-ball",
+    "x": 30,
+    "y": 28,
+    "why": "no valid reachable tile near scaled spot for ITEM_DIRE_HIT"
+   },
+   {
+    "kind": "rock",
+    "x": 28,
+    "y": 5,
+    "why": "unreachable from any warp/edge (isolated pocket) at (28,5)"
+   },
+   {
+    "kind": "rock",
+    "x": 5,
+    "y": 6,
+    "why": "unreachable from any warp/edge (isolated pocket) at (5,6)"
+   }
+  ]
+ },
+ "DarkCave_SouthSide": {
+  "balls": [
+   {
+    "x": 10,
+    "y": 7,
+    "item": "ITEM_POTION",
+    "qty": 1,
+    "src": "HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 45,
+    "y": 8,
+    "item": "ITEM_REVIVE",
+    "qty": 1,
+    "src": "CL+HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 59,
+    "y": 47,
+    "item": "ITEM_ELIXIR",
+    "qty": 1,
+    "src": "HnS",
+    "note": "",
+    "water": false
+   }
+  ],
+  "hidden": [],
+  "rocks": [
+   {
+    "x": 23,
+    "y": 19
+   },
+   {
+    "x": 18,
+    "y": 19
+   },
+   {
+    "x": 43,
+    "y": 12
+   },
+   {
+    "x": 58,
+    "y": 43
+   }
+  ],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "skips": [
+   {
+    "kind": "ball",
+    "x": 51,
+    "y": 41,
+    "why": "unreachable from any warp/edge (isolated pocket) at (51,41) for ITEM_MAX_REVIVE"
+   },
+   {
+    "kind": "cl-ball",
+    "x": 7,
+    "y": 22,
+    "why": "CL item TM_SNORE has no FR equivalent"
+   }
+  ]
+ },
+ "DragonsDen_Cavern": {
+  "skipped_map": "owned (Dragon's Den Silver spot)",
+  "count": 6,
+  "balls": [],
+  "hidden": [],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "skips": []
+ },
+ "GoldenrodCity_DepartmentStoreBasement": {
+  "balls": [
+   {
+    "x": 16,
+    "y": 3,
+    "item": "ITEM_AMULET_COIN",
+    "qty": 1,
+    "src": "CL+HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 7,
+    "y": 3,
+    "item": "ITEM_ULTRA_BALL",
+    "qty": 1,
+    "src": "CL+HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 17,
+    "y": 19,
+    "item": "ITEM_BRICK_PIECE",
+    "qty": 1,
+    "src": "CL",
+    "note": "CL BRICK_PIECE replaces HnS ITEM_EXP_SHARE_SMALL",
+    "water": false
+   },
+   {
+    "x": 10,
+    "y": 20,
+    "item": "ITEM_ETHER",
+    "qty": 1,
+    "src": "CL+HnS",
+    "note": "",
+    "water": false
+   }
+  ],
+  "hidden": [],
+  "rocks": [],
+  "boulders": [
+   {
+    "x": 4,
+    "y": 11
+   },
+   {
+    "x": 13,
+    "y": 11
+   },
+   {
+    "x": 13,
+    "y": 16
+   }
+  ],
+  "trees": [],
+  "cuts": [],
+  "skips": []
+ },
+ "GoldenrodCity_UndergroundStorage": {
+  "balls": [
+   {
+    "x": 1,
+    "y": 2,
+    "item": "ITEM_ULTRA_BALL",
+    "qty": 1,
+    "src": "CL+HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 21,
+    "y": 16,
+    "item": "ITEM_MAX_ETHER",
+    "qty": 1,
+    "src": "CL+HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 14,
+    "y": 9,
+    "item": "ITEM_TM04",
+    "qty": 1,
+    "src": "HnS",
+    "note": "",
+    "water": false
+   }
+  ],
+  "hidden": [],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "skips": []
+ },
+ "GoldenrodCity_UndergroundSwitches": {
+  "balls": [
+   {
+    "x": 20,
+    "y": 13,
+    "item": "ITEM_MAX_POTION",
+    "qty": 1,
+    "src": "HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 28,
+    "y": 4,
+    "item": "ITEM_FULL_HEAL",
+    "qty": 1,
+    "src": "CL-scaled",
+    "note": "CL FULL_HEAL placed by scaled position (no HnS spot) ",
+    "water": false
+   }
+  ],
+  "hidden": [
+   {
+    "x": 16,
+    "y": 4,
+    "item": "ITEM_MAX_POTION",
+    "qty": 1,
+    "src": "CL-scaled",
+    "note": "CL (8,9) in GoldenrodUndergroundSwitchRoomEntrances scaled to (16,4)"
+   },
+   {
+    "x": 1,
+    "y": 5,
+    "item": "ITEM_REVIVE",
+    "qty": 1,
+    "src": "CL-scaled",
+    "note": "CL (1,8) in GoldenrodUndergroundSwitchRoomEntrances scaled to (2,4)"
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "skips": [
+   {
+    "kind": "ball",
+    "x": 19,
+    "y": 9,
+    "why": "unreachable from any warp/edge (isolated pocket) at (19,9) for ITEM_MAX_REVIVE"
+   },
+   {
+    "kind": "ball",
+    "x": 3,
+    "y": 13,
+    "why": "unreachable from any warp/edge (isolated pocket) at (3,13) for ITEM_SMOKE_BALL"
+   }
+  ]
+ },
+ "GoldenrodCity_UndergroundTunnel": {
+  "balls": [
+   {
+    "x": 1,
+    "y": 8,
+    "item": "ITEM_PARALYZE_HEAL",
+    "qty": 1,
+    "src": "HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 1,
+    "y": 23,
+    "item": "ITEM_ANTIDOTE",
+    "qty": 1,
+    "src": "HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 5,
+    "y": 26,
+    "item": "ITEM_SUPER_POTION",
+    "qty": 1,
+    "src": "HnS",
+    "note": "",
+    "water": false
+   }
+  ],
+  "hidden": [
+   {
+    "x": 3,
+    "y": 13,
+    "item": "ITEM_PARALYZE_HEAL",
+    "qty": 1,
+    "src": "CL-scaled",
+    "note": "CL (6,13) in GoldenrodUnderground scaled to (3,13)"
+   },
+   {
+    "x": 2,
+    "y": 18,
+    "item": "ITEM_SUPER_POTION",
+    "qty": 1,
+    "src": "CL-scaled",
+    "note": "CL (4,18) in GoldenrodUnderground scaled to (2,18)"
+   },
+   {
+    "x": 6,
+    "y": 11,
+    "item": "ITEM_ANTIDOTE",
+    "qty": 1,
+    "src": "CL-scaled",
+    "note": "CL (17,8) in GoldenrodUnderground scaled to (9,8)"
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "skips": [
+   {
+    "kind": "ball",
+    "x": 13,
+    "y": 13,
+    "why": "ITEM_COIN_CASE: key item the player already owns (Celadon); a second one would be unpickable"
+   }
+  ]
+ },
+ "IcePath_1F": {
+  "balls": [
+   {
+    "x": 48,
+    "y": 14,
+    "item": "ITEM_PP_UP",
+    "qty": 1,
+    "src": "CL+HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 47,
+    "y": 29,
+    "item": "ITEM_PROTEIN",
+    "qty": 1,
+    "src": "CL+HnS",
+    "note": "",
+    "water": false
+   }
+  ],
+  "hidden": [],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "skips": [
+   {
+    "kind": "ball",
+    "x": 41,
+    "y": 12,
+    "why": "no FR item for HnS ITEM_HM_WATERFALL"
+   }
+  ]
+ },
+ "IcePath_B1F": {
+  "balls": [
+   {
+    "x": 23,
+    "y": 32,
+    "item": "ITEM_IRON",
+    "qty": 1,
+    "src": "CL+HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 11,
+    "y": 42,
+    "item": "ITEM_REVIVE",
+    "qty": 1,
+    "src": "HnS",
+    "note": "",
+    "water": false
+   }
+  ],
+  "hidden": [
+   {
+    "x": 26,
+    "y": 38,
+    "item": "ITEM_MAX_POTION",
+    "qty": 1,
+    "src": "CL-scaled",
+    "note": "CL (17,30) in IcePathB1F scaled to (30,42)"
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "skips": []
+ },
+ "IcePath_B2F": {
+  "balls": [
+   {
+    "x": 16,
+    "y": 14,
+    "item": "ITEM_MAX_POTION",
+    "qty": 1,
+    "src": "CL+HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 7,
+    "y": 6,
+    "item": "ITEM_FULL_HEAL",
+    "qty": 1,
+    "src": "CL+HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 26,
+    "y": 5,
+    "item": "ITEM_CARBOS",
+    "qty": 1,
+    "src": "HnS",
+    "note": "",
+    "water": false
+   }
+  ],
+  "hidden": [
+   {
+    "x": 7,
+    "y": 19,
+    "item": "ITEM_ICE_HEAL",
+    "qty": 1,
+    "src": "CL-scaled",
+    "note": "CL (2,10) in IcePathB2FBlackthornSide scaled to (7,16)"
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "skips": [
+   {
+    "kind": "cl-ball",
+    "x": 8,
+    "y": 16,
+    "why": "CL TM_REST in IcePathB2FBlackthornSide: map merges several CL floors, no spot"
+   },
+   {
+    "kind": "hidden",
+    "x": 0,
+    "y": 17,
+    "why": "no valid tile within 8 of scaled spot for ITEM_CARBOS"
+   }
+  ]
+ },
+ "IcePath_B4F": {
+  "balls": [
+   {
+    "x": 11,
+    "y": 20,
+    "item": "ITEM_NEVER_MELT_ICE",
+    "qty": 1,
+    "src": "CL+HnS",
+    "note": "",
+    "water": false
+   }
+  ],
+  "hidden": [],
+  "rocks": [
+   {
+    "x": 12,
+    "y": 19
+   },
+   {
+    "x": 9,
+    "y": 20
+   },
+   {
+    "x": 7,
+    "y": 19
+   },
+   {
+    "x": 13,
+    "y": 13
+   },
+   {
+    "x": 17,
+    "y": 13
+   },
+   {
+    "x": 19,
+    "y": 14
+   },
+   {
+    "x": 21,
+    "y": 15
+   },
+   {
+    "x": 23,
+    "y": 17
+   },
+   {
+    "x": 20,
+    "y": 22
+   },
+   {
+    "x": 14,
+    "y": 22
+   }
+  ],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "skips": []
+ },
+ "IlexForest": {
+  "balls": [
+   {
+    "x": 71,
+    "y": 42,
+    "item": "ITEM_SILVER_POWDER",
+    "qty": 1,
+    "src": "CL",
+    "note": "CL SILVERPOWDER replaces HnS ITEM_TM_SUNNY_DAY",
+    "water": false
+   },
+   {
+    "x": 45,
+    "y": 16,
+    "item": "ITEM_ANTIDOTE",
+    "qty": 1,
+    "src": "CL",
+    "note": "CL ANTIDOTE replaces HnS ITEM_FULL_HEAL",
+    "water": false
+   },
+   {
+    "x": 34,
+    "y": 28,
+    "item": "ITEM_ETHER",
+    "qty": 1,
+    "src": "CL+HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 50,
+    "y": 48,
+    "item": "ITEM_REVIVE",
+    "qty": 1,
+    "src": "CL",
+    "note": "CL REVIVE replaces HnS ITEM_SUPER_POTION",
+    "water": false
+   }
+  ],
+  "hidden": [
+   {
+    "x": 25,
+    "y": 14,
+    "item": "ITEM_ETHER",
+    "qty": 1,
+    "src": "CL-scaled",
+    "note": "CL (11,7) in IlexForest scaled to (30,9)"
+   },
+   {
+    "x": 62,
+    "y": 22,
+    "item": "ITEM_SUPER_POTION",
+    "qty": 1,
+    "src": "CL-scaled",
+    "note": "CL (22,14) in IlexForest scaled to (60,19)"
+   },
+   {
+    "x": 8,
+    "y": 24,
+    "item": "ITEM_FULL_HEAL",
+    "qty": 1,
+    "src": "CL-scaled",
+    "note": "CL (1,17) in IlexForest scaled to (3,23)"
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "skips": [
+   {
+    "kind": "cut-tree",
+    "x": 32,
+    "y": 40,
+    "why": "not requested (Machete tree, HnS EventScript_CutTree)"
+   }
+  ]
+ },
+ "MtMortar_1F_North": {
+  "balls": [
+   {
+    "x": 16,
+    "y": 10,
+    "item": "ITEM_MAX_REVIVE",
+    "qty": 1,
+    "src": "CL",
+    "note": "CL MAX_REVIVE replaces HnS ITEM_MAX_REPEL",
+    "water": false
+   },
+   {
+    "x": 35,
+    "y": 19,
+    "item": "ITEM_ESCAPE_ROPE",
+    "qty": 1,
+    "src": "CL+HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 22,
+    "y": 20,
+    "item": "ITEM_ULTRA_BALL",
+    "qty": 1,
+    "src": "CL+HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 16,
+    "y": 17,
+    "item": "ITEM_NUGGET",
+    "qty": 1,
+    "src": "CL+HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 8,
+    "y": 16,
+    "item": "ITEM_MAX_POTION",
+    "qty": 1,
+    "src": "CL+HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 11,
+    "y": 27,
+    "item": "ITEM_HYPER_POTION",
+    "qty": 1,
+    "src": "CL",
+    "note": "CL HYPER_POTION replaces HnS ITEM_REVIVE",
+    "water": false
+   },
+   {
+    "x": 35,
+    "y": 38,
+    "item": "ITEM_IRON",
+    "qty": 1,
+    "src": "CL",
+    "note": "CL IRON replaces HnS ITEM_KINGS_ROCK",
+    "water": false
+   }
+  ],
+  "hidden": [
+   {
+    "x": 30,
+    "y": 10,
+    "item": "ITEM_MAX_REPEL",
+    "qty": 1,
+    "src": "CL-scaled",
+    "note": "CL (30,11) in MountMortar1FInside scaled to (30,10)"
+   }
+  ],
+  "rocks": [],
+  "boulders": [
+   {
+    "x": 22,
+    "y": 43
+   }
+  ],
+  "trees": [],
+  "cuts": [],
+  "skips": []
+ },
+ "MtMortar_1F_South": {
+  "balls": [
+   {
+    "x": 41,
+    "y": 33,
+    "item": "ITEM_ELIXIR",
+    "qty": 1,
+    "src": "HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 24,
+    "y": 33,
+    "item": "ITEM_REVIVE",
+    "qty": 1,
+    "src": "CL+HnS",
+    "note": "",
+    "water": false
+   }
+  ],
+  "hidden": [
+   {
+    "x": 44,
+    "y": 32,
+    "item": "ITEM_HYPER_POTION",
+    "qty": 1,
+    "src": "CL-scaled",
+    "note": "CL (25,22) in MountMortar1FOutside scaled to (45,33)"
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "skips": []
+ },
+ "MtMortar_2F": {
+  "balls": [
+   {
+    "x": 16,
+    "y": 9,
+    "item": "ITEM_MAX_POTION",
+    "qty": 1,
+    "src": "CL",
+    "note": "CL MAX_POTION replaces HnS ITEM_IRON",
+    "water": false
+   },
+   {
+    "x": 29,
+    "y": 9,
+    "item": "ITEM_ESCAPE_ROPE",
+    "qty": 1,
+    "src": "CL",
+    "note": "CL ESCAPE_ROPE replaces HnS ITEM_MAX_REVIVE",
+    "water": false
+   },
+   {
+    "x": 9,
+    "y": 15,
+    "item": "ITEM_ETHER",
+    "qty": 1,
+    "src": "CL+HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 19,
+    "y": 21,
+    "item": "ITEM_RARE_CANDY",
+    "qty": 1,
+    "src": "CL+HnS",
+    "note": "",
+    "water": true
+   },
+   {
+    "x": 28,
+    "y": 26,
+    "item": "ITEM_DRAGON_SCALE",
+    "qty": 1,
+    "src": "CL+HnS",
+    "note": "",
+    "water": true
+   },
+   {
+    "x": 2,
+    "y": 37,
+    "item": "ITEM_ELIXIR",
+    "qty": 1,
+    "src": "CL+HnS",
+    "note": "",
+    "water": true
+   }
+  ],
+  "hidden": [
+   {
+    "x": 22,
+    "y": 7,
+    "item": "ITEM_FULL_RESTORE",
+    "qty": 1,
+    "src": "CL-scaled",
+    "note": "CL (24,8) in MountMortar2FInside scaled to (24,9)"
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "skips": []
+ },
+ "MtMortar_B1F": {
+  "balls": [
+   {
+    "x": 4,
+    "y": 16,
+    "item": "ITEM_PP_UP",
+    "qty": 1,
+    "src": "CL+HnS",
+    "note": "",
+    "water": true
+   },
+   {
+    "x": 21,
+    "y": 26,
+    "item": "ITEM_MAX_REVIVE",
+    "qty": 1,
+    "src": "HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 29,
+    "y": 12,
+    "item": "ITEM_CARBOS",
+    "qty": 1,
+    "src": "CL+HnS",
+    "note": "",
+    "water": true
+   },
+   {
+    "x": 34,
+    "y": 24,
+    "item": "ITEM_MAX_ETHER",
+    "qty": 1,
+    "src": "CL+HnS",
+    "note": "",
+    "water": true
+   },
+   {
+    "x": 33,
+    "y": 4,
+    "item": "ITEM_HYPER_POTION",
+    "qty": 1,
+    "src": "CL+HnS",
+    "note": "",
+    "water": true
+   },
+   {
+    "x": 26,
+    "y": 26,
+    "item": "ITEM_FULL_RESTORE",
+    "qty": 1,
+    "src": "CL-scaled",
+    "note": "CL FULL_RESTORE placed by scaled position (no HnS spot) moved from (34,24)",
+    "water": false
+   }
+  ],
+  "hidden": [
+   {
+    "x": 3,
+    "y": 5,
+    "item": "ITEM_MAX_REVIVE",
+    "qty": 1,
+    "src": "CL-scaled",
+    "note": "CL (4,6) in MountMortarB1F scaled to (4,6)"
+   }
+  ],
+  "rocks": [],
+  "boulders": [
+   {
+    "x": 9,
+    "y": 10
+   }
+  ],
+  "trees": [],
+  "cuts": [],
+  "skips": [
+   {
+    "kind": "cl-ball",
+    "x": 16,
+    "y": 4,
+    "why": "CL item TM_CURSE has no FR equivalent"
+   }
+  ]
+ },
+ "MtSilver_1F_ItemRoom": {
+  "balls": [
+   {
+    "x": 10,
+    "y": 7,
+    "item": "ITEM_SPELL_TAG",
+    "qty": 1,
+    "src": "HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 7,
+    "y": 6,
+    "item": "ITEM_MAX_REVIVE",
+    "qty": 1,
+    "src": "CL-scaled",
+    "note": "CL MAX_REVIVE placed by scaled position (no HnS spot) moved from (6,3)",
+    "water": false
+   },
+   {
+    "x": 7,
+    "y": 9,
+    "item": "ITEM_FULL_RESTORE",
+    "qty": 1,
+    "src": "CL-scaled",
+    "note": "CL FULL_RESTORE placed by scaled position (no HnS spot) moved from (15,12)",
+    "water": false
+   }
+  ],
+  "hidden": [],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "skips": []
+ },
+ "MtSilver_1F_WaterfallRoom": {
+  "balls": [
+   {
+    "x": 9,
+    "y": 23,
+    "item": "ITEM_MAX_ELIXIR",
+    "qty": 1,
+    "src": "CL",
+    "note": "CL MAX_ELIXER replaces HnS ITEM_FULL_RESTORE",
+    "water": true
+   },
+   {
+    "x": 42,
+    "y": 35,
+    "item": "ITEM_PROTEIN",
+    "qty": 1,
+    "src": "CL",
+    "note": "CL PROTEIN replaces HnS ITEM_MAX_POTION",
+    "water": false
+   },
+   {
+    "x": 49,
+    "y": 11,
+    "item": "ITEM_ESCAPE_ROPE",
+    "qty": 1,
+    "src": "CL",
+    "note": "CL ESCAPE_ROPE replaces HnS ITEM_DIRE_HIT",
+    "water": false
+   },
+   {
+    "x": 9,
+    "y": 35,
+    "item": "ITEM_ULTRA_BALL",
+    "qty": 1,
+    "src": "CL+HnS",
+    "note": "",
+    "water": true
+   }
+  ],
+  "hidden": [
+   {
+    "x": 48,
+    "y": 32,
+    "item": "ITEM_DIRE_HIT",
+    "qty": 1,
+    "src": "CL-scaled",
+    "note": "CL (16,23) in SilverCaveRoom1 scaled to (48,32)"
+   },
+   {
+    "x": 50,
+    "y": 16,
+    "item": "ITEM_ULTRA_BALL",
+    "qty": 1,
+    "src": "CL-scaled",
+    "note": "CL (17,12) in SilverCaveRoom1 scaled to (51,17)"
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "skips": []
+ },
+ "MtSilver_2F": {
+  "balls": [
+   {
+    "x": 38,
+    "y": 11,
+    "item": "ITEM_CALCIUM",
+    "qty": 1,
+    "src": "CL-scaled",
+    "note": "CL CALCIUM placed by scaled position (no HnS spot) moved from (41,14)",
+    "water": false
+   },
+   {
+    "x": 37,
+    "y": 34,
+    "item": "ITEM_ULTRA_BALL",
+    "qty": 1,
+    "src": "CL-scaled",
+    "note": "CL ULTRA_BALL placed by scaled position (no HnS spot) ",
+    "water": false
+   },
+   {
+    "x": 10,
+    "y": 25,
+    "item": "ITEM_PP_UP",
+    "qty": 1,
+    "src": "CL-scaled",
+    "note": "CL PP_UP placed by scaled position (no HnS spot) moved from (7,28)",
+    "water": false
+   }
+  ],
+  "hidden": [
+   {
+    "x": 22,
+    "y": 42,
+    "item": "ITEM_MAX_POTION",
+    "qty": 1,
+    "src": "CL-scaled",
+    "note": "CL (14,31) in SilverCaveRoom2 scaled to (24,44)"
+   }
+  ],
+  "rocks": [
+   {
+    "x": 48,
+    "y": 3
+   },
+   {
+    "x": 47,
+    "y": 2
+   },
+   {
+    "x": 3,
+    "y": 26
+   },
+   {
+    "x": 3,
+    "y": 25
+   },
+   {
+    "x": 3,
+    "y": 24
+   }
+  ],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "skips": []
+ },
+ "MtSilver_Snow": {
+  "balls": [
+   {
+    "x": 10,
+    "y": 40,
+    "item": "ITEM_RARE_CANDY",
+    "qty": 1,
+    "src": "HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 31,
+    "y": 41,
+    "item": "ITEM_NEVER_MELT_ICE",
+    "qty": 1,
+    "src": "HnS",
+    "note": "",
+    "water": false
+   }
+  ],
+  "hidden": [
+   {
+    "x": 11,
+    "y": 44,
+    "item": "ITEM_FULL_RESTORE",
+    "qty": 1,
+    "src": "CL-scaled",
+    "note": "CL (9,25) in SilverCaveOutside scaled to (12,44)"
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "skips": []
+ },
+ "NationalPark_BugContest": {
+  "skipped_map": "closed (Bug-Catching Contest)",
+  "count": 1,
+  "balls": [],
+  "hidden": [],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "skips": []
+ },
+ "NationalPark_Normal": {
+  "balls": [
+   {
+    "x": 3,
+    "y": 43,
+    "item": "ITEM_TM28",
+    "qty": 1,
+    "src": "CL+HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 39,
+    "y": 15,
+    "item": "ITEM_SOOTHE_BELL",
+    "qty": 1,
+    "src": "HnS",
+    "note": "",
+    "water": false
+   }
+  ],
+  "hidden": [
+   {
+    "x": 10,
+    "y": 46,
+    "item": "ITEM_FULL_HEAL",
+    "qty": 1,
+    "src": "CL-scaled",
+    "note": "CL (6,47) in NationalPark scaled to (7,49)"
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "skips": [
+   {
+    "kind": "cut-tree",
+    "x": 26,
+    "y": 3,
+    "why": "not requested (Machete tree, HnS EventScript_CutTree)"
+   }
+  ]
+ },
+ "NewBarkTown_Lab": {
+  "skipped_map": "plot (Elm's Lab starter balls)",
+  "count": 3,
+  "balls": [],
+  "hidden": [],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "skips": []
+ },
+ "OlivineCity_Lighthouse": {
+  "balls": [
+   {
+    "x": 149,
+    "y": 3,
+    "item": "ITEM_PROTEIN",
+    "qty": 1,
+    "src": "HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 135,
+    "y": 14,
+    "item": "ITEM_HYPER_POTION",
+    "qty": 1,
+    "src": "HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 125,
+    "y": 15,
+    "item": "ITEM_TM34",
+    "qty": 1,
+    "src": "HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 119,
+    "y": 13,
+    "item": "ITEM_RARE_CANDY",
+    "qty": 1,
+    "src": "CL+HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 66,
+    "y": 3,
+    "item": "ITEM_ETHER",
+    "qty": 1,
+    "src": "CL+HnS",
+    "note": "",
+    "water": false
+   }
+  ],
+  "hidden": [
+   {
+    "x": 21,
+    "y": 9,
+    "item": "ITEM_HYPER_POTION",
+    "qty": 1,
+    "src": "CL-scaled",
+    "note": "CL (3,13) in OlivineLighthouse5F scaled to (26,14)"
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "skips": [
+   {
+    "kind": "cl-ball",
+    "x": 6,
+    "y": 15,
+    "why": "CL SUPER_REPEL in OlivineLighthouse5F: map merges several CL floors, no spot"
+   },
+   {
+    "kind": "cl-ball",
+    "x": 2,
+    "y": 13,
+    "why": "CL TM_SWAGGER in OlivineLighthouse5F: map merges several CL floors, no spot"
+   },
+   {
+    "kind": "cl-ball",
+    "x": 3,
+    "y": 4,
+    "why": "CL SUPER_POTION in OlivineLighthouse6F: map merges several CL floors, no spot"
+   }
+  ]
+ },
+ "RocketHideout_B1F": {
+  "skipped_map": "owned by rocket arc",
+  "count": 4,
+  "balls": [],
+  "hidden": [],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "skips": []
+ },
+ "RocketHideout_B2F": {
+  "skipped_map": "owned by rocket arc",
+  "count": 2,
+  "balls": [],
+  "hidden": [],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "skips": []
+ },
+ "RocketHideout_B3F": {
+  "skipped_map": "owned by rocket arc",
+  "count": 5,
+  "balls": [],
+  "hidden": [],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "skips": []
+ },
+ "RuinsOfAlph_B1F": {
+  "balls": [
+   {
+    "x": 21,
+    "y": 4,
+    "item": "ITEM_DOME_FOSSIL",
+    "qty": 1,
+    "src": "HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 21,
+    "y": 21,
+    "item": "ITEM_OLD_AMBER",
+    "qty": 1,
+    "src": "HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 5,
+    "y": 21,
+    "item": "ITEM_HELIX_FOSSIL",
+    "qty": 1,
+    "src": "HnS",
+    "note": "",
+    "water": false
+   }
+  ],
+  "hidden": [],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "skips": [
+   {
+    "kind": "ball",
+    "x": 5,
+    "y": 4,
+    "why": "ITEM_GS_BALL: key item owned by the Legends job (Kurt / Ilex)"
+   }
+  ]
+ },
+ "RuinsOfAlph_PuzzleAndRewardChambers": {
+  "balls": [
+   {
+    "x": 3,
+    "y": 38,
+    "item": "ITEM_LUM_BERRY",
+    "qty": 1,
+    "src": "CL+HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 6,
+    "y": 38,
+    "item": "ITEM_CHARCOAL",
+    "qty": 1,
+    "src": "HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 3,
+    "y": 41,
+    "item": "ITEM_MAX_REVIVE",
+    "qty": 1,
+    "src": "HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 6,
+    "y": 41,
+    "item": "ITEM_SACRED_ASH",
+    "qty": 1,
+    "src": "HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 19,
+    "y": 55,
+    "item": "ITEM_HEAL_POWDER",
+    "qty": 1,
+    "src": "HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 22,
+    "y": 55,
+    "item": "ITEM_ENERGY_ROOT",
+    "qty": 1,
+    "src": "HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 19,
+    "y": 58,
+    "item": "ITEM_SITRUS_BERRY",
+    "qty": 1,
+    "src": "CL+HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 22,
+    "y": 58,
+    "item": "ITEM_MOON_STONE",
+    "qty": 1,
+    "src": "CL+HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 22,
+    "y": 41,
+    "item": "ITEM_PECHA_BERRY",
+    "qty": 1,
+    "src": "HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 22,
+    "y": 38,
+    "item": "ITEM_ENERGY_POWDER",
+    "qty": 1,
+    "src": "HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 19,
+    "y": 38,
+    "item": "ITEM_HEAL_POWDER",
+    "qty": 1,
+    "src": "HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 19,
+    "y": 41,
+    "item": "ITEM_ORAN_BERRY",
+    "qty": 1,
+    "src": "HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 6,
+    "y": 58,
+    "item": "ITEM_WATER_STONE",
+    "qty": 1,
+    "src": "HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 6,
+    "y": 55,
+    "item": "ITEM_STAR_PIECE",
+    "qty": 1,
+    "src": "HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 3,
+    "y": 55,
+    "item": "ITEM_STARDUST",
+    "qty": 1,
+    "src": "HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 3,
+    "y": 58,
+    "item": "ITEM_LUM_BERRY",
+    "qty": 1,
+    "src": "CL+HnS",
+    "note": "",
+    "water": false
+   }
+  ],
+  "hidden": [],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "skips": [
+   {
+    "kind": "cl-ball",
+    "x": 5,
+    "y": 6,
+    "why": "CL SUN_STONE in RuinsOfAlphAerodactylItemRoom: map merges several CL floors, no spot"
+   },
+   {
+    "kind": "cl-ball",
+    "x": 2,
+    "y": 4,
+    "why": "CL NUGGET in RuinsOfAlphAerodactylItemRoom: map merges several CL floors, no spot"
+   },
+   {
+    "kind": "cl-ball",
+    "x": 5,
+    "y": 4,
+    "why": "CL SHARP_BEAK in RuinsOfAlphAerodactylItemRoom: map merges several CL floors, no spot"
+   },
+   {
+    "kind": "cl-ball",
+    "x": 2,
+    "y": 6,
+    "why": "CL GOLD_BERRY in RuinsOfAlphHoOhItemRoom: map merges several CL floors, no spot"
+   },
+   {
+    "kind": "cl-ball",
+    "x": 5,
+    "y": 6,
+    "why": "CL MYSTERYBERRY in RuinsOfAlphHoOhItemRoom: map merges several CL floors, no spot"
+   },
+   {
+    "kind": "cl-ball",
+    "x": 2,
+    "y": 4,
+    "why": "CL KINGS_ROCK in RuinsOfAlphHoOhItemRoom: map merges several CL floors, no spot"
+   },
+   {
+    "kind": "cl-ball",
+    "x": 5,
+    "y": 4,
+    "why": "CL SPELL_TAG in RuinsOfAlphHoOhItemRoom: map merges several CL floors, no spot"
+   },
+   {
+    "kind": "cl-ball",
+    "x": 5,
+    "y": 6,
+    "why": "CL BERRY_JUICE in RuinsOfAlphKabutoItemRoom: map merges several CL floors, no spot"
+   },
+   {
+    "kind": "cl-ball",
+    "x": 5,
+    "y": 4,
+    "why": "CL POISON_BARB in RuinsOfAlphKabutoItemRoom: map merges several CL floors, no spot"
+   },
+   {
+    "kind": "cl-ball",
+    "x": 2,
+    "y": 6,
+    "why": "CL MYSTERYBERRY in RuinsOfAlphOmanyteItemRoom: map merges several CL floors, no spot"
+   },
+   {
+    "kind": "cl-ball",
+    "x": 5,
+    "y": 6,
+    "why": "CL TWISTEDSPOON in RuinsOfAlphOmanyteItemRoom: map merges several CL floors, no spot"
+   },
+   {
+    "kind": "cl-ball",
+    "x": 2,
+    "y": 4,
+    "why": "CL NUGGET in RuinsOfAlphOmanyteItemRoom: map merges several CL floors, no spot"
+   }
+  ]
+ },
+ "SlowpokeWell_B1F": {
+  "skipped_map": "owned by rocket arc",
+  "count": 5,
+  "balls": [],
+  "hidden": [],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "skips": []
+ },
+ "SlowpokeWell_B2F": {
+  "skipped_map": "owned by rocket arc",
+  "count": 1,
+  "balls": [],
+  "hidden": [],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "skips": []
+ },
+ "SproutTower_1F": {
+  "balls": [
+   {
+    "x": 19,
+    "y": 7,
+    "item": "ITEM_PARALYZE_HEAL",
+    "qty": 1,
+    "src": "CL+HnS",
+    "note": "",
+    "water": false
+   }
+  ],
+  "hidden": [],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "skips": []
+ },
+ "SproutTower_2F": {
+  "balls": [
+   {
+    "x": 1,
+    "y": 2,
+    "item": "ITEM_X_ACCURACY",
+    "qty": 1,
+    "src": "CL",
+    "note": "CL X_ACCURACY replaces HnS ITEM_X_DEFEND",
+    "water": false
+   }
+  ],
+  "hidden": [],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "skips": []
+ },
+ "SproutTower_3F": {
+  "balls": [
+   {
+    "x": 16,
+    "y": 3,
+    "item": "ITEM_ESCAPE_ROPE",
+    "qty": 1,
+    "src": "CL+HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 7,
+    "y": 16,
+    "item": "ITEM_POTION",
+    "qty": 1,
+    "src": "CL+HnS",
+    "note": "",
+    "water": false
+   }
+  ],
+  "hidden": [],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "skips": []
+ },
+ "TinTower_3F": {
+  "balls": [],
+  "hidden": [],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "skips": [
+   {
+    "kind": "ball",
+    "x": 4,
+    "y": 16,
+    "why": "unreachable from any warp/edge (isolated pocket) at (4,16) for ITEM_FULL_HEAL"
+   }
+  ]
+ },
+ "TinTower_4F": {
+  "balls": [
+   {
+    "x": 15,
+    "y": 17,
+    "item": "ITEM_ESCAPE_ROPE",
+    "qty": 1,
+    "src": "CL+HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 1,
+    "y": 15,
+    "item": "ITEM_ULTRA_BALL",
+    "qty": 1,
+    "src": "CL+HnS",
+    "note": "",
+    "water": false
+   }
+  ],
+  "hidden": [
+   {
+    "x": 13,
+    "y": 5,
+    "item": "ITEM_MAX_POTION",
+    "qty": 1,
+    "src": "CL-scaled",
+    "note": "CL (11,6) in TinTower4F scaled to (12,6)"
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "skips": [
+   {
+    "kind": "ball",
+    "x": 10,
+    "y": 9,
+    "why": "unreachable from any warp/edge (isolated pocket) at (10,9) for ITEM_PP_UP"
+   }
+  ]
+ },
+ "TinTower_5F": {
+  "balls": [],
+  "hidden": [
+   {
+    "x": 1,
+    "y": 8,
+    "item": "ITEM_CARBOS",
+    "qty": 1,
+    "src": "CL-scaled",
+    "note": "CL (3,15) in TinTower5F scaled to (3,15)"
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "skips": [
+   {
+    "kind": "ball",
+    "x": 9,
+    "y": 11,
+    "why": "unreachable from any warp/edge (isolated pocket) at (9,11) for ITEM_RARE_CANDY"
+   },
+   {
+    "kind": "ball",
+    "x": 16,
+    "y": 2,
+    "why": "unreachable from any warp/edge (isolated pocket) at (16,2) for ITEM_CARBOS"
+   },
+   {
+    "kind": "hidden",
+    "x": 16,
+    "y": 14,
+    "why": "no valid tile within 8 of scaled spot for ITEM_FULL_RESTORE"
+   }
+  ]
+ },
+ "TinTower_6F": {
+  "balls": [
+   {
+    "x": 7,
+    "y": 10,
+    "item": "ITEM_MAX_POTION",
+    "qty": 1,
+    "src": "CL+HnS",
+    "note": "",
+    "water": false
+   }
+  ],
+  "hidden": [],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "skips": []
+ },
+ "TinTower_7F": {
+  "balls": [],
+  "hidden": [],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "skips": [
+   {
+    "kind": "ball",
+    "x": 14,
+    "y": 4,
+    "why": "unreachable from any warp/edge (isolated pocket) at (14,4) for ITEM_MAX_REVIVE"
+   }
+  ]
+ },
+ "TinTower_8F": {
+  "balls": [
+   {
+    "x": 9,
+    "y": 4,
+    "item": "ITEM_FULL_RESTORE",
+    "qty": 1,
+    "src": "CL+HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 7,
+    "y": 8,
+    "item": "ITEM_NUGGET",
+    "qty": 1,
+    "src": "CL-scaled",
+    "note": "CL NUGGET placed by scaled position (no HnS spot) moved from (8,13)",
+    "water": false
+   },
+   {
+    "x": 14,
+    "y": 4,
+    "item": "ITEM_MAX_ELIXIR",
+    "qty": 1,
+    "src": "CL-scaled",
+    "note": "CL MAX_ELIXER placed by scaled position (no HnS spot) moved from (12,6)",
+    "water": false
+   }
+  ],
+  "hidden": [],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "skips": []
+ },
+ "TinTower_9F": {
+  "balls": [
+   {
+    "x": 11,
+    "y": 10,
+    "item": "ITEM_MAX_ELIXIR",
+    "qty": 1,
+    "src": "HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 6,
+    "y": 3,
+    "item": "ITEM_HP_UP",
+    "qty": 1,
+    "src": "CL-scaled",
+    "note": "CL HP_UP placed by scaled position (no HnS spot) moved from (9,1)",
+    "water": false
+   }
+  ],
+  "hidden": [],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "skips": [
+   {
+    "kind": "ball",
+    "x": 6,
+    "y": 15,
+    "why": "HnS script not a plain finditem ()"
+   }
+  ]
+ },
+ "TohjoFalls_Cavern": {
+  "balls": [
+   {
+    "x": 15,
+    "y": 11,
+    "item": "ITEM_MOON_STONE",
+    "qty": 1,
+    "src": "CL",
+    "note": "CL MOON_STONE replaces HnS ITEM_HEART_SCALE",
+    "water": true
+   }
+  ],
+  "hidden": [],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "skips": []
+ },
+ "TohjoFalls_GiovanniRoom": {
+  "skipped_map": "plot (HnS Giovanni room, not in this story)",
+  "count": 7,
+  "balls": [],
+  "hidden": [],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "skips": []
+ },
+ "UnionCave_1F": {
+  "balls": [
+   {
+    "x": 7,
+    "y": 3,
+    "item": "ITEM_POTION",
+    "qty": 1,
+    "src": "CL+HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 11,
+    "y": 18,
+    "item": "ITEM_AWAKENING",
+    "qty": 1,
+    "src": "CL+HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 32,
+    "y": 32,
+    "item": "ITEM_GREAT_BALL",
+    "qty": 1,
+    "src": "CL+HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 22,
+    "y": 55,
+    "item": "ITEM_X_ATTACK",
+    "qty": 1,
+    "src": "CL+HnS",
+    "note": "",
+    "water": false
+   }
+  ],
+  "hidden": [],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "skips": []
+ },
+ "UnionCave_B1F": {
+  "balls": [
+   {
+    "x": 14,
+    "y": 3,
+    "item": "ITEM_TM43",
+    "qty": 1,
+    "src": "HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 2,
+    "y": 18,
+    "item": "ITEM_X_DEFEND",
+    "qty": 1,
+    "src": "CL+HnS",
+    "note": "",
+    "water": false
+   }
+  ],
+  "hidden": [],
+  "rocks": [],
+  "boulders": [
+   {
+    "x": 11,
+    "y": 11
+   },
+   {
+    "x": 17,
+    "y": 5
+   }
+  ],
+  "trees": [],
+  "cuts": [],
+  "skips": []
+ },
+ "UnionCave_B2F": {
+  "balls": [
+   {
+    "x": 23,
+    "y": 2,
+    "item": "ITEM_ETHER",
+    "qty": 1,
+    "src": "HnS",
+    "note": "",
+    "water": true
+   },
+   {
+    "x": 16,
+    "y": 21,
+    "item": "ITEM_MAX_REVIVE",
+    "qty": 1,
+    "src": "HnS",
+    "note": "",
+    "water": true
+   },
+   {
+    "x": 3,
+    "y": 12,
+    "item": "ITEM_HYPER_POTION",
+    "qty": 1,
+    "src": "CL+HnS",
+    "note": "",
+    "water": true
+   }
+  ],
+  "hidden": [],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "skips": [
+   {
+    "kind": "cl-ball",
+    "x": 16,
+    "y": 2,
+    "why": "no valid reachable tile near scaled spot for ITEM_ELIXIR"
+   }
+  ]
+ },
+ "WhirlIslands_1F": {
+  "balls": [
+   {
+    "x": 50,
+    "y": 16,
+    "item": "ITEM_RARE_CANDY",
+    "qty": 1,
+    "src": "HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 15,
+    "y": 51,
+    "item": "ITEM_GUARD_SPEC",
+    "qty": 1,
+    "src": "HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 51,
+    "y": 10,
+    "item": "ITEM_ULTRA_BALL",
+    "qty": 1,
+    "src": "CL+HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 8,
+    "y": 41,
+    "item": "ITEM_FULL_RESTORE",
+    "qty": 1,
+    "src": "HnS",
+    "note": "",
+    "water": false
+   }
+  ],
+  "hidden": [],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "skips": [
+   {
+    "kind": "cl-ball",
+    "x": 15,
+    "y": 2,
+    "why": "CL ULTRA_BALL in WhirlIslandSW: map merges several CL floors, no spot"
+   }
+  ]
+ },
+ "WhirlIslands_B1F": {
+  "balls": [
+   {
+    "x": 65,
+    "y": 62,
+    "item": "ITEM_NUGGET",
+    "qty": 1,
+    "src": "CL+HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 29,
+    "y": 16,
+    "item": "ITEM_FULL_RESTORE",
+    "qty": 1,
+    "src": "CL+HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 42,
+    "y": 28,
+    "item": "ITEM_CARBOS",
+    "qty": 1,
+    "src": "CL+HnS",
+    "note": "moved from (43,27)",
+    "water": false
+   },
+   {
+    "x": 57,
+    "y": 9,
+    "item": "ITEM_ESCAPE_ROPE",
+    "qty": 1,
+    "src": "CL+HnS",
+    "note": "",
+    "water": false
+   },
+   {
+    "x": 12,
+    "y": 64,
+    "item": "ITEM_CALCIUM",
+    "qty": 1,
+    "src": "CL+HnS",
+    "note": "",
+    "water": false
+   }
+  ],
+  "hidden": [
+   {
+    "x": 61,
+    "y": 7,
+    "item": "ITEM_RARE_CANDY",
+    "qty": 1,
+    "src": "CL-scaled",
+    "note": "CL (30,4) in WhirlIslandB1F scaled to (64,9)"
+   },
+   {
+    "x": 77,
+    "y": 40,
+    "item": "ITEM_ULTRA_BALL",
+    "qty": 1,
+    "src": "CL-scaled",
+    "note": "CL (36,18) in WhirlIslandB1F scaled to (77,40)"
+   },
+   {
+    "x": 11,
+    "y": 58,
+    "item": "ITEM_FULL_RESTORE",
+    "qty": 1,
+    "src": "CL-scaled",
+    "note": "CL (2,23) in WhirlIslandB1F scaled to (4,51)"
+   }
+  ],
+  "rocks": [],
+  "boulders": [
+   {
+    "x": 22,
+    "y": 66
+   }
+  ],
+  "trees": [],
+  "cuts": [],
+  "skips": []
+ },
+ "WhirlIslands_B2F": {
+  "balls": [
+   {
+    "x": 38,
+    "y": 13,
+    "item": "ITEM_FULL_RESTORE",
+    "qty": 1,
+    "src": "CL-scaled",
+    "note": "CL FULL_RESTORE placed by scaled position (no HnS spot) moved from (35,8)",
+    "water": false
+   },
+   {
+    "x": 17,
+    "y": 12,
+    "item": "ITEM_MAX_ELIXIR",
+    "qty": 1,
+    "src": "CL-scaled",
+    "note": "CL MAX_ELIXER placed by scaled position (no HnS spot) moved from (18,9)",
+    "water": false
+   }
+  ],
+  "hidden": [],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "skips": [
+   {
+    "kind": "cl-ball",
+    "x": 6,
+    "y": 4,
+    "why": "no valid reachable tile near scaled spot for ITEM_MAX_REVIVE"
+   }
+  ]
+ },
+ "WhirlIslands_Descent": {
+  "balls": [
+   {
+    "x": 59,
+    "y": 55,
+    "item": "ITEM_PP_MAX",
+    "qty": 1,
+    "src": "HnS",
+    "note": "",
+    "water": true
+   },
+   {
+    "x": 47,
+    "y": 29,
+    "item": "ITEM_FULL_RESTORE",
+    "qty": 1,
+    "src": "HnS",
+    "note": "",
+    "water": true
+   },
+   {
+    "x": 27,
+    "y": 10,
+    "item": "ITEM_MAX_REVIVE",
+    "qty": 1,
+    "src": "HnS",
+    "note": "",
+    "water": false
+   }
+  ],
+  "hidden": [],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "skips": []
+ }
+}

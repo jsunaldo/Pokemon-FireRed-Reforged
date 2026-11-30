@@ -83,20 +83,13 @@
 
 	@ Defines a generic background event for map data. Mirrors the struct layout of BgEvent in include/global.fieldmap.h
 	@ 'kind' is any BG_EVENT_* constant (see include/constants/event_bg.h).
-	@ 'arg6' is used differently depending on the bg event type. 'arg7' and 'arg8' are only used by bg_hidden_item_event.
-	@ See macros below.
+	@ 'arg6' is the 32-bit payload (script pointer, or the packed hidden item word). arg7/arg8 are unused (kept for old callers).
 	.macro bg_event x:req, y, elevation:req, kind:req, arg6:req, arg7, arg8
 	.2byte \x, \y
 	.byte \elevation
 	.byte \kind
 	.space 2  @ Padding
-	.if \kind != BG_EVENT_HIDDEN_ITEM
-		.4byte \arg6
-	.else
-		.2byte \arg6
-		.byte \arg7
-		.byte \arg8
-	.endif
+	.4byte \arg6
 	inc _num_signs
 	.endm
 
@@ -107,7 +100,8 @@
 
 	@ Defines a background hidden item event for map data
 	.macro bg_hidden_item_event x:req, y:req, elevation:req, item:req, flag:req, quantity:req, underfoot:req
-	bg_event \x, \y, \elevation, BG_EVENT_HIDDEN_ITEM, \item, ((\flag) - FLAG_HIDDEN_ITEMS_START), \quantity | (\underfoot << 7)
+	@ Packed as u32: item (10 bits) | flag offset (12 bits) << 10 | quantity (7 bits) << 22 | underfoot << 29. See HIDDEN_ITEM_*_BITS in global.fieldmap.h.
+	bg_event \x, \y, \elevation, BG_EVENT_HIDDEN_ITEM, ((\item)|((((\flag)-FLAG_HIDDEN_ITEMS_START))<<10)|((\quantity)<<22)|((\underfoot)<<29))
 	.endm
 
 	@ Defines a background secret base event for map data.

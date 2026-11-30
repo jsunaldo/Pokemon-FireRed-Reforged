@@ -493,7 +493,18 @@
       "flag": "0"
     }
   ],
-  "bg_events": [],
+  "bg_events": [
+    {
+      "type": "hidden_item",
+      "x": 17,
+      "y": 65,
+      "elevation": 3,
+      "item": "ITEM_MAX_ETHER",
+      "flag": "FLAG_JHID_ROUTE41_01",
+      "quantity": 1,
+      "underfoot": false
+    }
+  ],
   "coord_events": [],
   "warp_events": [
     {

@@ -60,8 +60,11 @@ enum
 };
 
 // Masks/shifts to read the data above from the u32 hiddenItem, calculated from size.
-#define HIDDEN_ITEM_ITEM_BITS      16
-#define HIDDEN_ITEM_FLAG_BITS       8
+// FireRed Reforged v3.0: the flag offset (from FLAG_HIDDEN_ITEMS_START) is widened from 8 to 12 bits by
+// narrowing the item id from 16 to 10 bits (ITEMS_COUNT is 377). That lets Johto/Hoenn hidden items use
+// FLAG_EXT_GENERAL flags (offset up to 4095 = flag 5095), beyond the 191 vanilla hidden-item slots.
+#define HIDDEN_ITEM_ITEM_BITS      10
+#define HIDDEN_ITEM_FLAG_BITS      12
 #define HIDDEN_ITEM_QUANTITY_BITS   7
 #define HIDDEN_ITEM_UNDERFOOT_BITS  1
 
