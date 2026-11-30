@@ -2,7 +2,7 @@
   "id": "MAP_SLATEPORT_CITY_HARBOR",
   "name": "SlateportCity_Harbor",
   "layout": "LAYOUT_HARBOR",
-  "music": "MUS_PALLET",
+  "music": "MUS_HOENN_SLATEPORT",
   "region_map_section": "MAPSEC_SLATEPORT_CITY",
   "requires_flash": false,
   "map_type": "MAP_TYPE_INDOOR",

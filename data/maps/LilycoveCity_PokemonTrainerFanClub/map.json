@@ -2,7 +2,7 @@
   "id": "MAP_LILYCOVE_CITY_POKEMON_TRAINER_FAN_CLUB",
   "name": "LilycoveCity_PokemonTrainerFanClub",
   "layout": "LAYOUT_LILYCOVE_CITY_POKEMON_TRAINER_FAN_CLUB",
-  "music": "MUS_PALLET",
+  "music": "MUS_HOENN_LILYCOVE",
   "region_map_section": "MAPSEC_LILYCOVE_CITY",
   "requires_flash": false,
   "map_type": "MAP_TYPE_INDOOR",

@@ -2,7 +2,7 @@
   "id": "MAP_PACIFIDLOG_TOWN_HOUSE4",
   "name": "PacifidlogTown_House4",
   "layout": "LAYOUT_HOENN_PACIFIDLOG_TOWN_HOUSE2",
-  "music": "MUS_PALLET",
+  "music": "MUS_HOENN_LILYCOVE",
   "region_map_section": "MAPSEC_PACIFIDLOG_TOWN",
   "requires_flash": false,
   "map_type": "MAP_TYPE_INDOOR",

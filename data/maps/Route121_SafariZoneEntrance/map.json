@@ -2,7 +2,7 @@
   "id": "MAP_ROUTE121_SAFARI_ZONE_ENTRANCE",
   "name": "Route121_SafariZoneEntrance",
   "layout": "LAYOUT_ROUTE121_SAFARI_ZONE_ENTRANCE",
-  "music": "MUS_ROUTE1",
+  "music": "MUS_HOENN_FORTREE",
   "region_map_section": "MAPSEC_ROUTE_121",
   "requires_flash": false,
   "map_type": "MAP_TYPE_INDOOR",

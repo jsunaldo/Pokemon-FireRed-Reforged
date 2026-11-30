@@ -2,7 +2,7 @@
   "id": "MAP_VERDANTURF_TOWN_MART",
   "name": "VerdanturfTown_Mart",
   "layout": "LAYOUT_HOENN_MART",
-  "music": "MUS_PALLET",
+  "music": "MUS_HOENN_POKE_MART",
   "region_map_section": "MAPSEC_VERDANTURF_TOWN",
   "requires_flash": false,
   "map_type": "MAP_TYPE_INDOOR",

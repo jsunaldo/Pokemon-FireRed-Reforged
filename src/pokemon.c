@@ -1,6 +1,7 @@
 #define IS_POKEMON_C
 
 #include "global.h"
+#include "constants/maps.h"
 #include "gflib.h"
 #include "random.h"
 #include "text.h"
@@ -5949,6 +5950,47 @@ void ClearBattleMonForms(void)
         gBattleMonForms[i] = 0;
 }
 
+// Map groups from data/maps/map_groups.json group_order: 44-46 = Johto (Heart & Soul), 43 and 47-49 = Hoenn.
+static u8 GetMusicRegion(void)
+{
+    u8 group = gSaveBlock1Ptr->location.mapGroup;
+
+    // Map groups by a member map, so the switch survives new groups being added.
+    if (group == MAP_GROUP(MAP_NEW_BARK_TOWN) || group == MAP_GROUP(MAP_AZALEA_TOWN_GYM)
+     || group == MAP_GROUP(MAP_MT_SILVER_1F_WATERFALL_ROOM) || group == MAP_GROUP(MAP_JOHTO_SAFARI_GATE))
+        return 1;
+    if (group == MAP_GROUP(MAP_LITTLEROOT_TOWN) || group == MAP_GROUP(MAP_CAVE_OF_ORIGIN_ENTRANCE)
+     || group == MAP_GROUP(MAP_MOSSDEEP_CITY_SPACE_CENTER_1F) || group == MAP_GROUP(MAP_SLATEPORT_CITY_STERNS_SHIPYARD_1F))
+        return 2;
+    return 0;
+}
+
+u16 GetRegionalBattleBGM(u16 kanto, u16 johto, u16 hoenn)
+{
+    switch (GetMusicRegion())
+    {
+    case 1:
+        return johto;
+    case 2:
+        return hoenn;
+    default:
+        return kanto;
+    }
+}
+
+u16 GetRegionalVictoryBGM(u8 kind)
+{
+    switch (kind)
+    {
+    case 0:
+        return GetRegionalBattleBGM(MUS_VICTORY_WILD, MUS_HG_VICTORY_WILD, MUS_HOENN_VICTORY_WILD);
+    case 1:
+        return GetRegionalBattleBGM(MUS_VICTORY_TRAINER, MUS_HG_VICTORY_TRAINER, MUS_HOENN_VICTORY_TRAINER);
+    default:
+        return GetRegionalBattleBGM(MUS_VICTORY_GYM_LEADER, MUS_HG_VICTORY_GYM_LEADER, MUS_HOENN_VICTORY_GYM_LEADER);
+    }
+}
+
 static u16 GetBattleBGM(void)
 {
     if (gBattleTypeFlags & BATTLE_TYPE_KYOGRE_GROUDON)
@@ -5962,21 +6004,22 @@ static u16 GetBattleBGM(void)
         switch (gTrainers[gTrainerBattleOpponent_A].trainerClass)
         {
         case TRAINER_CLASS_CHAMPION:
-            return MUS_VS_CHAMPION;
+            return GetRegionalBattleBGM(MUS_VS_CHAMPION, MUS_HG_VS_CHAMPION, MUS_HOENN_VS_CHAMPION);
         case TRAINER_CLASS_LEADER:
         case TRAINER_CLASS_ELITE_FOUR:
         case TRAINER_CLASS_NAVEL_MAXIE_ARCHIE:
-            return MUS_VS_GYM_LEADER;
-        case TRAINER_CLASS_BOSS:
+            return GetRegionalBattleBGM(MUS_VS_GYM_LEADER, MUS_HG_VS_GYM_LEADER, MUS_HOENN_VS_GYM_LEADER);
         case TRAINER_CLASS_TEAM_ROCKET:
+            return GetRegionalBattleBGM(MUS_VS_TRAINER, MUS_HG_VS_ROCKET, MUS_HOENN_VS_TRAINER);
+        case TRAINER_CLASS_BOSS:
         case TRAINER_CLASS_COOLTRAINER:
         case TRAINER_CLASS_GENTLEMAN:
         case TRAINER_CLASS_RIVAL_LATE:
         default:
-            return MUS_VS_TRAINER;
+            return GetRegionalBattleBGM(MUS_VS_TRAINER, MUS_HG_VS_TRAINER, MUS_HOENN_VS_TRAINER);
         }
     }
-    return MUS_VS_WILD;
+    return GetRegionalBattleBGM(MUS_VS_WILD, MUS_HG_VS_WILD, MUS_HOENN_VS_WILD);
 }
 
 void PlayBattleBGM(void)

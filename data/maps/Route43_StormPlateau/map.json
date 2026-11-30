@@ -2,7 +2,7 @@
   "id": "MAP_ROUTE43_STORM_PLATEAU",
   "name": "Route43_StormPlateau",
   "layout": "LAYOUT_ROUTE43_STORM_PLATEAU",
-  "music": "MUS_ROUTE1",
+  "music": "MUS_HG_ROCK_TUNNEL",
   "region_map_section": "MAPSEC_ROUTE_43",
   "requires_flash": false,
   "allow_cycling": true,

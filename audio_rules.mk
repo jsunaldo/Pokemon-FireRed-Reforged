@@ -24,6 +24,10 @@ $(CRY_BIN_DIR)/%.bin: $(CRY_SUBDIR)/%.wav
 $(SOUND_BIN_DIR)/%.bin: sound/%.wav
 	$(WAV2AGB) -b $< $@
 
+# Ported Heart & Soul / Emerald samples ship as .aif (converted with aif2pcm, as in their home projects)
+$(SOUND_BIN_DIR)/%.bin: sound/%.aif
+	$(AIF) $< $@
+
 # For each line in midi.cfg, we do some trickery to convert it into a make rule for the `.mid` file described on the line
 # Data following the colon in said file corresponds to arguments passed into mid2agb
 MID_CFG_PATH := $(MID_SUBDIR)/midi.cfg

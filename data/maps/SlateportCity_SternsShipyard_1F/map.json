@@ -2,7 +2,7 @@
   "id": "MAP_SLATEPORT_CITY_STERNS_SHIPYARD_1F",
   "name": "SlateportCity_SternsShipyard_1F",
   "layout": "LAYOUT_SLATEPORT_CITY_STERNS_SHIPYARD_1F",
-  "music": "MUS_PALLET",
+  "music": "MUS_HOENN_SLATEPORT",
   "region_map_section": "MAPSEC_SLATEPORT_CITY",
   "requires_flash": false,
   "map_type": "MAP_TYPE_INDOOR",

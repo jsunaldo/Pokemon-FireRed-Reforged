@@ -2,7 +2,7 @@
   "id": "MAP_DEWFORD_TOWN_HALL",
   "name": "DewfordTown_Hall",
   "layout": "LAYOUT_DEWFORD_TOWN_HALL",
-  "music": "MUS_PALLET",
+  "music": "MUS_HOENN_DEWFORD",
   "region_map_section": "MAPSEC_DEWFORD_TOWN",
   "requires_flash": false,
   "map_type": "MAP_TYPE_INDOOR",
