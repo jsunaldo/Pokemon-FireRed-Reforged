@@ -1985,4 +1985,11 @@
 #define FLAG_JITEM_TRADED_RED_SCALE                  FLAG_EXT_GENERAL(832)  // Mr. POKeMON swapped the RED SCALE for a LUCKY EGG
 #define FLAG_JITEM_GOT_CLEAR_BELL                    FLAG_EXT_GENERAL(833)  // Radio Tower DIRECTOR gave the CLEAR BELL
 
+// ---- v3-beast-entei flags (FLAG_EXT_GENERAL 984..991): Entei's summit (MtMortar_EnteiChamber) ----
+#define FLAG_JITEM_MTMORTAR_ENTEICHAMBER_01          FLAG_EXT_GENERAL(984)  // CHARCOAL (Rock Smash pocket)
+#define FLAG_JITEM_MTMORTAR_ENTEICHAMBER_02          FLAG_EXT_GENERAL(985)  // FIRE STONE (west wall recess)
+#define FLAG_JITEM_MTMORTAR_ENTEICHAMBER_03          FLAG_EXT_GENERAL(986)  // RARE CANDY (summit)
+#define FLAG_JHID_MTMORTAR_ENTEICHAMBER_01           FLAG_EXT_GENERAL(987)  // hidden STAR PIECE (summit)
+#define FLAG_JHID_MTMORTAR_ENTEICHAMBER_02           FLAG_EXT_GENERAL(988)  // hidden MAX ELIXIR (under the apron ledge)
+
 #endif // GUARD_CONSTANTS_FLAGS_H

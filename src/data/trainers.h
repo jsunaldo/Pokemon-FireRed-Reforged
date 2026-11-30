@@ -7676,6 +7676,7 @@ const struct Trainer gTrainers[] = {
     #include "trainers_johto_core.h"
     #include "trainers_johto_route.h"
     #include "trainers_babies.h"
+    #include "trainers_entei.h"
     #include "trainers_johto_rocket.h"
     #include "trainers_e4r2.h"
     #include "trainers_johto_cast.h"
