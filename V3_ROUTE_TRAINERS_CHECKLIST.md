@@ -15,4 +15,13 @@ Reserved: FLAG_EXT_GENERAL(192..255), VAR_EXT(128..159). Trainer ids: 1000..1399
 10. [ ] Report: counts, formulas, Kanto table, evidence, problems.
 
 ## Results
-(filled in at the end)
+1. [x] Clean build passes (`make clean && DEVKITARM=/opt/devkitpro/devkitARM make modern -j8`), twice (before and after the Hard Mode clamp change).
+2. [x] `python3 -B tools_hns/rt/rt_check.py`: 221 HnS trainer objects = 156 restored + 65 skipped with a reason, 0 holes. Skip list and reasons: `tools_hns/rt/rt_report.md`.
+3. [x] Placement from HnS (x, y, sight, facing, movement); all 156 sit on passable tiles. Teams: 144 objects Crystal Legacy (class+name), 12 objects (9 trainers) HnS teams; 1 species substitution (Dudunsparce -> Dunsparce).
+4. [x] Johto: `JohtoRouteScaleLevel`, top = 65 + JohtoBadges + 1 - 8.
+5. [x] Kanto: `KantoRouteScaleLevel`, top = next-gym-ace(KantoBadges) - 3 from 2 badges; list in `src/data/route_trainer_scaling.h` (200 base + 73 rematch raise-only). Table: `tools_hns/rt/kanto_table.md`.
+6. [x] Hard Mode: top mon clamped to `GetLevelCap()`; test hardmode_clamp.
+7. [x] Johto Mikey (Route 30) 0 badges [56,58], 3 badges [59,61]; Alan (Route 36) 0 badges [58,58], 3 badges [61,61]; all equal the formula.
+8. [x] Kanto Keigo and Elijah (Route 6): 1 badge unchanged [18,18]; 2 badges [21,21]; 5 badges [47,47].
+9. [x] Sight triggers fired on every run (Mikey dist 3 / range 2, Alan 4/5, Keigo 6/5, Elijah 4/3).
+10. Report: see the hand-back message. Evidence: `tools_hns/rt/harness/` (scripts) and the scratchpad jt.log files.
