@@ -110,3 +110,21 @@ def el_metatile_consts():
     for m in re.finditer(r"#define (METATILE_\w+)\s+(0x[0-9A-Fa-f]+|\d+)", open(EL + "/include/constants/metatile_labels.h").read()):
         d[m.group(1)] = int(m.group(2), 0)
     return d
+
+# ------------------------------------------------------------------ text blocks
+_ov = None
+def text_block(label, overrides=None):
+    global _ov
+    if _ov is None:
+        p = os.path.join(os.path.dirname(os.path.abspath(__file__)), "text_overrides.json")
+        _ov = json.load(open(p)) if os.path.exists(p) else {}
+    lines = (overrides or {}).get(label) or _ov.get(label) or text_lines(None, label)
+    if not lines:
+        raise SystemExit("no EL text " + label)
+    out = []
+    for l in lines:
+        m = re.match(r'^\.string\s+"(.*)"\s*$', l)
+        if not m:
+            raise SystemExit("odd string line in %s: %s" % (label, l))
+        out.append('\t.string "%s"' % clean_text(m.group(1)))
+    return "%s:\n%s\n" % (label, "\n".join(out))

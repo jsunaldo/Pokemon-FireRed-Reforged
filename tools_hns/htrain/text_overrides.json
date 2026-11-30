@@ -23,5 +23,96 @@
  "MtPyre_Summit_Text_AquaGruntOnGuard": [
   ".string \"I'm on guard duty. I can't talk now.\\p\"",
   ".string \"Please don't disturb the ORBS here.$\""
+ ],
+ "PetalburgCity_Gym_Text_NormanIntro": [
+  ".string \"NORMAN: Hm...\\n\"",
+  ".string \"So you made it all the way here, {PLAYER}.\\p\"",
+  ".string \"I've heard about the CHAMPION who\\n\"",
+  ".string \"crossed the sea to challenge HOENN.\\p\"",
+  ".string \"But a battle is a battle!\\n\"",
+  ".string \"I will do everything in my power as\\l\"",
+  ".string \"a GYM LEADER to win.\\p\"",
+  ".string \"{PLAYER}, you'd better give it your\\n\"",
+  ".string \"best shot!$\""
+ ],
+ "PetalburgCity_Gym_Text_ReceivedBalanceBadge": [
+  ".string \"{PLAYER} received the BALANCE BADGE\\n\"",
+  ".string \"from NORMAN!$\""
+ ],
+ "PetalburgCity_Gym_Text_ExplainBalanceBadgeTakeThis": [
+  ".string \"NORMAN: With that BADGE, the DEFENSE\\n\"",
+  ".string \"of all your POK\u00e9MON will increase.\\p\"",
+  ".string \"POK\u00e9MON that know the HM move SURF\\n\"",
+  ".string \"will be able to travel over water.\\p\"",
+  ".string \"This is my gift to you.\\n\"",
+  ".string \"I'm sure you can use it correctly.$\""
+ ],
+ "PetalburgCity_Gym_Text_ExplainFacade": [
+  ".string \"NORMAN: TM42 contains FACADE.\\p\"",
+  ".string \"It doubles the power of moves if\\n\"",
+  ".string \"the POK\u00e9MON is poisoned, paralyzed,\\l\"",
+  ".string \"or burned.\\p\"",
+  ".string \"It might be able to turn a bad\\n\"",
+  ".string \"situation into an advantage.$\""
+ ],
+ "PetalburgCity_Gym_Text_NormanPostBattle": [
+  ".string \"NORMAN: {PLAYER}, how are things going?\\p\"",
+  ".string \"The world of POK\u00e9MON is deep.\\p\"",
+  ".string \"I honestly think that no amount of\\n\"",
+  ".string \"training would ever be enough.$\""
+ ],
+ "PetalburgCity_Gym_Text_GymGuideAdvice": [
+  ".string \"Well {PLAYER}, it must be\\n\"",
+  ".string \"great to have made it here.\\p\"",
+  ".string \"As you know, NORMAN uses\\n\"",
+  ".string \"NORMAL-type POK\u00e9MON!\\p\"",
+  ".string \"They may not have super effective\\n\"",
+  ".string \"match-ups, but they're still super!\\p\"",
+  ".string \"His LINOONE always threatens a sweep\\n\"",
+  ".string \"while that psychic POK\u00e9MON seems to\\l\"",
+  ".string \"cover his FIGHTING-type weakness.\\p\"",
+  ".string \"The doors in this GYM open when you\\n\"",
+  ".string \"beat the awaiting TRAINERS.\\p\"",
+  ".string \"Whoops! The doors in this room are\\n\"",
+  ".string \"already open, so don't attack me!\\p\"",
+  ".string \"Once you make it to NORMAN...\\n\"",
+  ".string \"Well, watch out for his ace!$\""
+ ],
+ "PetalburgCity_Gym_Text_GymGuidePostVictory": [
+  ".string \"{PLAYER}! Whoa! You've beaten\\n\"",
+  ".string \"NORMAN!\\p\"",
+  ".string \"Like, whoa!\\n\"",
+  ".string \"What a stunning turn of events!$\""
+ ],
+ "PetalburgCity_Gym_Text_JodyPostBattle": [
+  ".string \"The way you use your POK\u00e9MON...\\n\"",
+  ".string \"It's very impressive.\\p\"",
+  ".string \"Go on through! The GYM LEADER,\\n\"",
+  ".string \"NORMAN, is waiting!$\""
+ ],
+ "PetalburgCity_Gym_Text_BerkePostBattle": [
+  ".string \"NORMAN really is strong.\\n\"",
+  ".string \"He's a TRAINER worth my respect.\\p\"",
+  ".string \"And, I sense the same glow coming\\n\"",
+  ".string \"from you.\\p\"",
+  ".string \"I hope that you'll stage a terrific\\n\"",
+  ".string \"battle with him!$\""
+ ],
+ "PetalburgCity_Gym_Text_BerkePostBadge": [
+  ".string \"Since NORMAN became the LEADER,\\n\"",
+  ".string \"the TRAINERS of PETALBURG CITY have\\l\"",
+  ".string \"become a lot tougher.$\""
+ ],
+ "MauvilleCity_Gym_Text_ShawnPostBattle": [
+  ".string \"WATTSON, our GYM LEADER, has been\\n\"",
+  ".string \"around for a long, long time.\\p\"",
+  ".string \"He was battling even before you were\\n\"",
+  ".string \"born, that tough coot.$\""
+ ],
+ "SootopolisCity_Gym_1F_Text_WallacePostBattle": [
+  ".string \"WALLACE: Wonderful!\\n\"",
+  ".string \"Your battle was a work of art.\\p\"",
+  ".string \"Come back any time, and wear the\\n\"",
+  ".string \"RAIN BADGE with pride.$\""
  ]
 }

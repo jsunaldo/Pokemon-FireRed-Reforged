@@ -2018,5 +2018,6 @@
 #define FLAG_JHID_MTSILVER_SUICUNEGROTTO_02          FLAG_EXT_GENERAL(977)  // Big Pearl, tip of the point
 
 #include "constants/flags_hoenn_interiors.h"
+#include "constants/flags_hoenn_trainers.h"
 
 #endif // GUARD_CONSTANTS_FLAGS_H
