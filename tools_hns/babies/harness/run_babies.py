@@ -30,6 +30,7 @@ def strvar(name):
         if c == 0xFF: break
         out += jt._CM.get(c, '?')
     return out
+SEEN = []
 def talk_until(done, timeout=90):
     """Mash A through a script (B at the nickname prompt) until the overworld is idle again, then evaluate done()."""
     t0 = time.time(); idle_n = 0; taps = 0
@@ -38,9 +39,10 @@ def talk_until(done, timeout=90):
         if s['idle'] and not s['battle'] and taps > 3:
             idle_n += 1
             if idle_n >= 3: return done()
-        else:
-            idle_n = 0
+            time.sleep(0.3); continue
+        idle_n = 0
         txt = sv4().lower()
+        if 'obtained' in txt and txt not in SEEN: SEEN.append(txt)
         tap(B if 'nickname' in txt else A, 0.15); taps += 1
     return False
 def tflag(trainer):
@@ -55,15 +57,15 @@ def main():
         F_EEVEE = val('FLAG_JOHTO_GOT_EEVEE')
         goto('GoldenrodCity_BillsHouse', 5, 5, 'UP')
         tap(A, 0.3)
-        ok = talk_until(lambda: flag(F_EEVEE) == 1)
-        check('bill_eevee_gift', ok and strvar('gStringVar1') == 'EEVEE', 'flag=%s STR_VAR_1=%r' % (flag(F_EEVEE), strvar('gStringVar1')))
+        SEEN.clear(); ok = talk_until(lambda: flag(F_EEVEE) == 1)
+        check('bill_eevee_gift', ok and any('eevee' in t for t in SEEN), 'flag=%s message=%r' % (flag(F_EEVEE), SEEN))
         # ---- Tyrogue from Kiyo (mark him defeated so the gift path runs; Lv56+ battle is covered by the Sudowoodo battle path)
         F_TY = val('FLAG_JOHTO_GOT_TYROGUE')
         command(4, tflag('TRAINER_KARATE_KING_KIYO'))
         goto('MtMortar_B1F', 16, 5, 'UP')
         tap(A, 0.3)
-        ok = talk_until(lambda: flag(F_TY) == 1)
-        check('kiyo_tyrogue_gift', ok and strvar('gStringVar1') == 'TYROGUE', 'flag=%s STR_VAR_1=%r' % (flag(F_TY), strvar('gStringVar1')))
+        SEEN.clear(); ok = talk_until(lambda: flag(F_TY) == 1)
+        check('kiyo_tyrogue_gift', ok and any('tyrogue' in t for t in SEEN), 'flag=%s message=%r' % (flag(F_TY), SEEN))
         # ---- Sudowoodo: needs the pail
         command(12, val('ITEM_WAILMER_PAIL'), 1, 1)
         goto('Route36', 39, 20, 'UP')
