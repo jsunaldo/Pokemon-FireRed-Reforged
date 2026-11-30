@@ -1,0 +1,623 @@
+[
+ {
+  "from": "LittlerootTown",
+  "warp": 1,
+  "to": "LittlerootTown_BrendansHouse_1F",
+  "arrived": [
+   "LittlerootTown_BrendansHouse_1F",
+   8,
+   7,
+   "up"
+  ],
+  "dest_warp_xy": [
+   8,
+   8
+  ],
+  "ok": true
+ },
+ {
+  "from": "LittlerootTown_BrendansHouse_1F",
+  "warp": 1,
+  "to": "LittlerootTown",
+  "arrived": [
+   "LittlerootTown",
+   5,
+   10,
+   "down"
+  ],
+  "dest_warp_xy": [
+   5,
+   8
+  ],
+  "ok": true
+ },
+ {
+  "from": "OldaleTown",
+  "warp": 2,
+  "to": "OldaleTown_PokemonCenter_1F",
+  "arrived": [
+   "OldaleTown_PokemonCenter_1F",
+   7,
+   7,
+   "up"
+  ],
+  "dest_warp_xy": [
+   7,
+   8
+  ],
+  "ok": true
+ },
+ {
+  "from": "OldaleTown_PokemonCenter_1F",
+  "warp": 0,
+  "to": "OldaleTown",
+  "arrived": [
+   "OldaleTown",
+   6,
+   18,
+   "down"
+  ],
+  "dest_warp_xy": [
+   6,
+   16
+  ],
+  "ok": true
+ },
+ {
+  "from": "PetalburgCity",
+  "warp": 2,
+  "to": "PetalburgCity_Gym",
+  "arrived": [
+   "PetalburgCity_Gym",
+   4,
+   110,
+   "up"
+  ],
+  "dest_warp_xy": [
+   4,
+   111
+  ],
+  "ok": true
+ },
+ {
+  "from": "PetalburgCity_Gym",
+  "warp": 0,
+  "to": "PetalburgCity",
+  "arrived": [
+   "PetalburgCity",
+   15,
+   10,
+   "down"
+  ],
+  "dest_warp_xy": [
+   15,
+   8
+  ],
+  "ok": true
+ },
+ {
+  "from": "RustboroCity",
+  "warp": 2,
+  "to": "RustboroCity_Mart",
+  "arrived": [
+   "RustboroCity_Mart",
+   3,
+   6,
+   "up"
+  ],
+  "dest_warp_xy": [
+   3,
+   7
+  ],
+  "ok": true
+ },
+ {
+  "from": "RustboroCity_Mart",
+  "warp": 0,
+  "to": "RustboroCity",
+  "arrived": [
+   "RustboroCity",
+   16,
+   47,
+   "down"
+  ],
+  "dest_warp_xy": [
+   16,
+   45
+  ],
+  "ok": true
+ },
+ {
+  "from": "DewfordTown",
+  "warp": 2,
+  "to": "DewfordTown_Gym",
+  "arrived": null,
+  "dest_warp_xy": null,
+  "ok": false
+ },
+ {
+  "from": "DewfordTown_Gym",
+  "warp": 0,
+  "to": "DewfordTown",
+  "arrived": [
+   "DewfordTown",
+   8,
+   19,
+   "down"
+  ],
+  "dest_warp_xy": [
+   8,
+   17
+  ],
+  "ok": true
+ },
+ {
+  "from": "SlateportCity",
+  "warp": 8,
+  "to": "SlateportCity_Harbor",
+  "arrived": [
+   "SlateportCity_Harbor",
+   11,
+   13,
+   "up"
+  ],
+  "dest_warp_xy": [
+   11,
+   14
+  ],
+  "ok": true
+ },
+ {
+  "from": "SlateportCity_Harbor",
+  "warp": 0,
+  "to": "SlateportCity",
+  "arrived": [
+   "SlateportCity",
+   28,
+   14,
+   "down"
+  ],
+  "dest_warp_xy": [
+   28,
+   12
+  ],
+  "ok": true
+ },
+ {
+  "from": "MauvilleCity",
+  "warp": 1,
+  "to": "MauvilleCity_PokemonCenter_1F",
+  "arrived": [
+   "MauvilleCity_PokemonCenter_1F",
+   7,
+   7,
+   "up"
+  ],
+  "dest_warp_xy": [
+   7,
+   8
+  ],
+  "ok": true
+ },
+ {
+  "from": "MauvilleCity_PokemonCenter_1F",
+  "warp": 0,
+  "to": "MauvilleCity",
+  "arrived": [
+   "MauvilleCity",
+   22,
+   7,
+   "down"
+  ],
+  "dest_warp_xy": [
+   22,
+   5
+  ],
+  "ok": true
+ },
+ {
+  "from": "VerdanturfTown",
+  "warp": 1,
+  "to": "VerdanturfTown_Mart",
+  "arrived": [
+   "VerdanturfTown_Mart",
+   3,
+   6,
+   "up"
+  ],
+  "dest_warp_xy": [
+   3,
+   7
+  ],
+  "ok": true
+ },
+ {
+  "from": "VerdanturfTown_Mart",
+  "warp": 0,
+  "to": "VerdanturfTown",
+  "arrived": [
+   "VerdanturfTown",
+   12,
+   5,
+   "down"
+  ],
+  "dest_warp_xy": [
+   12,
+   3
+  ],
+  "ok": true
+ },
+ {
+  "from": "FallarborTown",
+  "warp": 4,
+  "to": "FallarborTown_MoveRelearnersHouse",
+  "arrived": [
+   "FallarborTown_MoveRelearnersHouse",
+   3,
+   6,
+   "up"
+  ],
+  "dest_warp_xy": [
+   3,
+   7
+  ],
+  "ok": true
+ },
+ {
+  "from": "FallarborTown_MoveRelearnersHouse",
+  "warp": 0,
+  "to": "FallarborTown",
+  "arrived": [
+   "FallarborTown",
+   1,
+   8,
+   "down"
+  ],
+  "dest_warp_xy": [
+   1,
+   6
+  ],
+  "ok": true
+ },
+ {
+  "from": "LavaridgeTown",
+  "warp": 1,
+  "to": "LavaridgeTown_Gym_1F",
+  "arrived": [
+   "LavaridgeTown_Gym_1F",
+   13,
+   17,
+   "up"
+  ],
+  "dest_warp_xy": [
+   13,
+   18
+  ],
+  "ok": true
+ },
+ {
+  "from": "LavaridgeTown_Gym_1F",
+  "warp": 0,
+  "to": "LavaridgeTown",
+  "arrived": [
+   "LavaridgeTown_Gym_1F",
+   16,
+   18,
+   "right"
+  ],
+  "dest_warp_xy": null,
+  "ok": false
+ },
+ {
+  "from": "FortreeCity",
+  "warp": 1,
+  "to": "FortreeCity_House1",
+  "arrived": null,
+  "dest_warp_xy": null,
+  "ok": false
+ },
+ {
+  "from": "FortreeCity_House1",
+  "warp": 0,
+  "to": "FortreeCity",
+  "arrived": [
+   "FortreeCity",
+   10,
+   5,
+   "down"
+  ],
+  "dest_warp_xy": [
+   10,
+   3
+  ],
+  "ok": true
+ },
+ {
+  "from": "LilycoveCity",
+  "warp": 0,
+  "to": "LilycoveCity_DepartmentStore_1F",
+  "arrived": [
+   "LilycoveCity_DepartmentStore_1F",
+   8,
+   6,
+   "up"
+  ],
+  "dest_warp_xy": [
+   8,
+   7
+  ],
+  "ok": true
+ },
+ {
+  "from": "LilycoveCity_DepartmentStore_1F",
+  "warp": 0,
+  "to": "LilycoveCity",
+  "arrived": [
+   "LilycoveCity",
+   27,
+   8,
+   "down"
+  ],
+  "dest_warp_xy": [
+   27,
+   6
+  ],
+  "ok": true
+ },
+ {
+  "from": "MossdeepCity",
+  "warp": 8,
+  "to": "MossdeepCity_SpaceCenter_1F",
+  "arrived": [
+   "MossdeepCity_SpaceCenter_1F",
+   7,
+   8,
+   "up"
+  ],
+  "dest_warp_xy": [
+   7,
+   9
+  ],
+  "ok": true
+ },
+ {
+  "from": "MossdeepCity_SpaceCenter_1F",
+  "warp": 0,
+  "to": "MossdeepCity",
+  "arrived": [
+   "MossdeepCity",
+   64,
+   17,
+   "down"
+  ],
+  "dest_warp_xy": [
+   64,
+   15
+  ],
+  "ok": true
+ },
+ {
+  "from": "SootopolisCity",
+  "warp": 4,
+  "to": "SootopolisCity_House1",
+  "arrived": [
+   "SootopolisCity_House1",
+   3,
+   5,
+   "up"
+  ],
+  "dest_warp_xy": [
+   3,
+   6
+  ],
+  "ok": true
+ },
+ {
+  "from": "SootopolisCity_House1",
+  "warp": 0,
+  "to": "SootopolisCity",
+  "arrived": [
+   "SootopolisCity",
+   9,
+   8,
+   "down"
+  ],
+  "dest_warp_xy": [
+   9,
+   6
+  ],
+  "ok": true
+ },
+ {
+  "from": "EverGrandeCity",
+  "warp": 1,
+  "to": "EverGrandeCity_PokemonCenter_1F",
+  "arrived": [
+   "EverGrandeCity_PokemonCenter_1F",
+   7,
+   7,
+   "up"
+  ],
+  "dest_warp_xy": [
+   7,
+   8
+  ],
+  "ok": true
+ },
+ {
+  "from": "EverGrandeCity_PokemonCenter_1F",
+  "warp": 0,
+  "to": "EverGrandeCity",
+  "arrived": [
+   "EverGrandeCity",
+   27,
+   50,
+   "down"
+  ],
+  "dest_warp_xy": [
+   27,
+   48
+  ],
+  "ok": true
+ },
+ {
+  "from": "GraniteCave_1F",
+  "warp": 1,
+  "to": "GraniteCave_B1F",
+  "arrived": [
+   "GraniteCave_B1F",
+   25,
+   12,
+   "up"
+  ],
+  "dest_warp_xy": [
+   25,
+   13
+  ],
+  "ok": true
+ },
+ {
+  "from": "GraniteCave_B1F",
+  "warp": 0,
+  "to": "GraniteCave_1F",
+  "arrived": [
+   "GraniteCave_1F",
+   35,
+   3,
+   "up"
+  ],
+  "dest_warp_xy": [
+   35,
+   3
+  ],
+  "ok": true
+ },
+ {
+  "from": "MeteorFalls_1F_1R",
+  "warp": 2,
+  "to": "MeteorFalls_1F_2R",
+  "arrived": [
+   "MeteorFalls_1F_2R",
+   10,
+   28,
+   "up"
+  ],
+  "dest_warp_xy": [
+   10,
+   29
+  ],
+  "ok": true
+ },
+ {
+  "from": "MeteorFalls_1F_2R",
+  "warp": 0,
+  "to": "MeteorFalls_1F_1R",
+  "arrived": [
+   "MeteorFalls_1F_1R",
+   10,
+   5,
+   "down"
+  ],
+  "dest_warp_xy": [
+   10,
+   3
+  ],
+  "ok": true
+ },
+ {
+  "from": "MtPyre_1F",
+  "warp": 4,
+  "to": "MtPyre_2F",
+  "arrived": [
+   "MtPyre_2F",
+   2,
+   2,
+   "up"
+  ],
+  "dest_warp_xy": [
+   2,
+   1
+  ],
+  "ok": true
+ },
+ {
+  "from": "MtPyre_2F",
+  "warp": 0,
+  "to": "MtPyre_1F",
+  "arrived": [
+   "MtPyre_1F",
+   11,
+   2,
+   "up"
+  ],
+  "dest_warp_xy": [
+   11,
+   1
+  ],
+  "ok": true
+ },
+ {
+  "from": "HoennVictoryRoad_1F",
+  "warp": 2,
+  "to": "VictoryRoad_B1F",
+  "arrived": [
+   "VictoryRoad_B1F",
+   20,
+   21,
+   "down"
+  ],
+  "dest_warp_xy": [
+   20,
+   21
+  ],
+  "ok": true
+ },
+ {
+  "from": "VictoryRoad_B1F",
+  "warp": 5,
+  "to": "HoennVictoryRoad_1F",
+  "arrived": [
+   "HoennVictoryRoad_1F",
+   20,
+   32,
+   "left"
+  ],
+  "dest_warp_xy": [
+   21,
+   32
+  ],
+  "ok": true
+ },
+ {
+  "from": "ShoalCave_LowTideEntranceRoom",
+  "warp": 1,
+  "to": "ShoalCave_LowTideInnerRoom",
+  "arrived": [
+   "ShoalCave_LowTideInnerRoom",
+   34,
+   28,
+   "up"
+  ],
+  "dest_warp_xy": [
+   34,
+   29
+  ],
+  "ok": true
+ },
+ {
+  "from": "ShoalCave_LowTideInnerRoom",
+  "warp": 0,
+  "to": "ShoalCave_LowTideEntranceRoom",
+  "arrived": [
+   "ShoalCave_LowTideEntranceRoom",
+   19,
+   7,
+   "down"
+  ],
+  "dest_warp_xy": [
+   19,
+   5
+  ],
+  "ok": true
+ }
+]

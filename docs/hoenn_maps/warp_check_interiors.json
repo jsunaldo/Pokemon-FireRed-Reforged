@@ -1,0 +1,58 @@
+{
+ "maps": 277,
+ "warps": 841,
+ "to_stub": 59,
+ "bad": [],
+ "non_reciprocal_count": 7,
+ "non_reciprocal": [
+  [
+   "LilycoveCity_DepartmentStore_2F",
+   2,
+   "LilycoveCity_DepartmentStoreElevator",
+   0,
+   "MAP_LILYCOVE_CITY_DEPARTMENT_STORE_1F"
+  ],
+  [
+   "LilycoveCity_DepartmentStore_3F",
+   2,
+   "LilycoveCity_DepartmentStoreElevator",
+   0,
+   "MAP_LILYCOVE_CITY_DEPARTMENT_STORE_1F"
+  ],
+  [
+   "LilycoveCity_DepartmentStore_4F",
+   2,
+   "LilycoveCity_DepartmentStoreElevator",
+   0,
+   "MAP_LILYCOVE_CITY_DEPARTMENT_STORE_1F"
+  ],
+  [
+   "LilycoveCity_DepartmentStore_5F",
+   1,
+   "LilycoveCity_DepartmentStoreElevator",
+   0,
+   "MAP_LILYCOVE_CITY_DEPARTMENT_STORE_1F"
+  ],
+  [
+   "Route110_TrickHouseCorridor",
+   2,
+   "Route110_TrickHouseEntrance",
+   2,
+   "MAP_ROUTE110_TRICK_HOUSE_PUZZLE1"
+  ],
+  [
+   "Route110_TrickHouseCorridor",
+   3,
+   "Route110_TrickHouseEntrance",
+   2,
+   "MAP_ROUTE110_TRICK_HOUSE_PUZZLE1"
+  ],
+  [
+   "HoennOutOfRegionStub",
+   0,
+   "LittlerootTown",
+   0,
+   "MAP_LITTLEROOT_TOWN_MAYS_HOUSE_1F"
+  ]
+ ]
+}

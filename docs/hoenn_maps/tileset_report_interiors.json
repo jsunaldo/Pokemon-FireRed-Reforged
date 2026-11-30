@@ -1,0 +1,896 @@
+{
+ "tilesets": {
+  "primary/int_building": {
+   "tiles": 512,
+   "metatiles": 8,
+   "pals_used": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "merge": null,
+   "fr_primary_pal6": "blank"
+  },
+  "secondary/int_battle_frontier_building": {
+   "emerald": "gTileset_BattleFrontier",
+   "primary": "gTileset_Building",
+   "layouts": [
+    "LAYOUT_LILYCOVE_CITY_DEPARTMENT_STORE_ELEVATOR"
+   ],
+   "metatiles_in": 509,
+   "metatiles_out": 16,
+   "tiles_in": 320,
+   "tiles_out": 17,
+   "pals_used": [
+    7,
+    9,
+    10
+   ],
+   "merge": null,
+   "dup_tiles": 0,
+   "dangling_tile_refs": 0
+  },
+  "secondary/int_brendans_mays_house_building": {
+   "emerald": "gTileset_BrendansMaysHouse",
+   "primary": "gTileset_Building",
+   "layouts": [
+    "LAYOUT_LITTLEROOT_TOWN_BRENDANS_HOUSE_1F",
+    "LAYOUT_LITTLEROOT_TOWN_MAYS_HOUSE_1F",
+    "LAYOUT_LITTLEROOT_TOWN_BRENDANS_HOUSE_2F",
+    "LAYOUT_LITTLEROOT_TOWN_MAYS_HOUSE_2F"
+   ],
+   "metatiles_in": 196,
+   "metatiles_out": 149,
+   "tiles_in": 480,
+   "tiles_out": 211,
+   "pals_used": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "merge": null,
+   "dup_tiles": 0,
+   "dangling_tile_refs": 0
+  },
+  "secondary/int_cable_club_building": {
+   "emerald": "gTileset_CableClub",
+   "primary": "gTileset_Building",
+   "layouts": [
+    "LAYOUT_EVER_GRANDE_CITY_HALL_OF_FAME"
+   ],
+   "metatiles_in": 256,
+   "metatiles_out": 53,
+   "tiles_in": 512,
+   "tiles_out": 64,
+   "pals_used": [
+    7,
+    10,
+    11
+   ],
+   "merge": null,
+   "dup_tiles": 0,
+   "dangling_tile_refs": 0
+  },
+  "secondary/int_contest_building": {
+   "emerald": "gTileset_Contest",
+   "primary": "gTileset_Building",
+   "layouts": [
+    "LAYOUT_LILYCOVE_CITY_CONTEST_LOBBY"
+   ],
+   "metatiles_in": 233,
+   "metatiles_out": 47,
+   "tiles_in": 432,
+   "tiles_out": 63,
+   "pals_used": [
+    6,
+    8,
+    9,
+    10,
+    11
+   ],
+   "merge": null,
+   "dup_tiles": 0,
+   "dangling_tile_refs": 0
+  },
+  "secondary/int_dewford_gym_building": {
+   "emerald": "gTileset_DewfordGym",
+   "primary": "gTileset_Building",
+   "layouts": [
+    "LAYOUT_DEWFORD_TOWN_GYM"
+   ],
+   "metatiles_in": 69,
+   "metatiles_out": 59,
+   "tiles_in": 64,
+   "tiles_out": 50,
+   "pals_used": [
+    6,
+    7
+   ],
+   "merge": null,
+   "dup_tiles": 0,
+   "dangling_tile_refs": 0
+  },
+  "secondary/int_elite_four_building": {
+   "emerald": "gTileset_EliteFour",
+   "primary": "gTileset_Building",
+   "layouts": [
+    "LAYOUT_EVER_GRANDE_CITY_CHAMPIONS_ROOM",
+    "LAYOUT_EVER_GRANDE_CITY_PHOEBES_ROOM",
+    "LAYOUT_EVER_GRANDE_CITY_SIDNEYS_ROOM",
+    "LAYOUT_EVER_GRANDE_CITY_DRAKES_ROOM",
+    "LAYOUT_EVER_GRANDE_CITY_GLACIAS_ROOM",
+    "LAYOUT_EVER_GRANDE_CITY_HALL4",
+    "LAYOUT_EVER_GRANDE_CITY_SHORT_HALL"
+   ],
+   "metatiles_in": 332,
+   "metatiles_out": 307,
+   "tiles_in": 512,
+   "tiles_out": 220,
+   "pals_used": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "merge": null,
+   "dup_tiles": 0,
+   "dangling_tile_refs": 0
+  },
+  "secondary/int_facility_building": {
+   "emerald": "gTileset_Facility",
+   "primary": "gTileset_Building",
+   "layouts": [
+    "LAYOUT_RUSTBORO_CITY_DEVON_CORP_3F",
+    "LAYOUT_RUSTBORO_CITY_DEVON_CORP_1F"
+   ],
+   "metatiles_in": 511,
+   "metatiles_out": 64,
+   "tiles_in": 512,
+   "tiles_out": 87,
+   "pals_used": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "merge": null,
+   "dup_tiles": 0,
+   "dangling_tile_refs": 0
+  },
+  "secondary/int_fortree_gym_building": {
+   "emerald": "gTileset_FortreeGym",
+   "primary": "gTileset_Building",
+   "layouts": [
+    "LAYOUT_FORTREE_CITY_GYM"
+   ],
+   "metatiles_in": 80,
+   "metatiles_out": 63,
+   "tiles_in": 64,
+   "tiles_out": 59,
+   "pals_used": [
+    6,
+    7
+   ],
+   "merge": null,
+   "dup_tiles": 0,
+   "dangling_tile_refs": 0
+  },
+  "secondary/int_generic_building_building_a": {
+   "emerald": "gTileset_GenericBuilding",
+   "primary": "gTileset_Building",
+   "layouts": [
+    "LAYOUT_VERDANTURF_TOWN_WANDAS_HOUSE",
+    "LAYOUT_LILYCOVE_CITY_POKEMON_TRAINER_FAN_CLUB",
+    "LAYOUT_DEWFORD_TOWN_HALL",
+    "LAYOUT_RUSTBORO_CITY_FLAT1_1F",
+    "LAYOUT_PACIFIDLOG_TOWN_HOUSE2",
+    "LAYOUT_RUSTBORO_CITY_HOUSE",
+    "LAYOUT_RUSTBORO_CITY_CUTTERS_HOUSE",
+    "LAYOUT_PACIFIDLOG_TOWN_HOUSE1",
+    "LAYOUT_ROUTE114_FOSSIL_MANIACS_HOUSE",
+    "LAYOUT_RUSTBORO_CITY_FLAT1_2F",
+    "LAYOUT_RUSTBORO_CITY_HOUSE1",
+    "LAYOUT_LILYCOVE_CITY_COVE_LILY_MOTEL_1F",
+    "LAYOUT_ROUTE124_DIVING_TREASURE_HUNTERS_HOUSE",
+    "LAYOUT_HOUSE3",
+    "LAYOUT_RUSTBORO_CITY_FLAT2_3F",
+    "LAYOUT_ROUTE104_MR_BRINEYS_HOUSE",
+    "LAYOUT_HOUSE1",
+    "LAYOUT_HOUSE2",
+    "LAYOUT_ROUTE116_TUNNELERS_REST_HOUSE",
+    "LAYOUT_RUSTBORO_CITY_FLAT2_2F",
+    "LAYOUT_ROUTE110_TRICK_HOUSE_ENTRANCE",
+    "LAYOUT_RUSTBORO_CITY_FLAT2_1F",
+    "LAYOUT_LILYCOVE_CITY_HOUSE2",
+    "LAYOUT_LILYCOVE_CITY_COVE_LILY_MOTEL_2F",
+    "LAYOUT_HOUSE4",
+    "LAYOUT_ROUTE110_TRICK_HOUSE_END",
+    "LAYOUT_HOUSE_WITH_BED",
+    "LAYOUT_MOSSDEEP_CITY_STEVENS_HOUSE",
+    "LAYOUT_FORTREE_CITY_HOUSE2",
+    "LAYOUT_MOSSDEEP_CITY_GAME_CORNER_B1F",
+    "LAYOUT_ROUTE110_TRICK_HOUSE_CORRIDOR"
+   ],
+   "metatiles_in": 512,
+   "metatiles_out": 383,
+   "tiles_in": 512,
+   "tiles_out": 383,
+   "pals_used": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "merge": null,
+   "dup_tiles": 0,
+   "dangling_tile_refs": 0
+  },
+  "secondary/int_generic_building_building_b": {
+   "emerald": "gTileset_GenericBuilding",
+   "primary": "gTileset_Building",
+   "layouts": [
+    "LAYOUT_FORTREE_CITY_DECORATION_SHOP",
+    "LAYOUT_SOOTOPOLIS_CITY_HOUSE2",
+    "LAYOUT_SOOTOPOLIS_CITY_HOUSE3",
+    "LAYOUT_FORTREE_CITY_HOUSE1",
+    "LAYOUT_SOOTOPOLIS_CITY_LOTAD_AND_SEEDOT_HOUSE",
+    "LAYOUT_SOOTOPOLIS_CITY_HOUSE1",
+    "LAYOUT_SAFARI_ZONE_REST_HOUSE"
+   ],
+   "metatiles_in": 512,
+   "metatiles_out": 91,
+   "tiles_in": 512,
+   "tiles_out": 141,
+   "pals_used": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "merge": null,
+   "dup_tiles": 0,
+   "dangling_tile_refs": 0
+  },
+  "secondary/int_lab_building": {
+   "emerald": "gTileset_Lab",
+   "primary": "gTileset_Building",
+   "layouts": [
+    "LAYOUT_LITTLEROOT_TOWN_PROFESSOR_BIRCHS_LAB",
+    "LAYOUT_ROUTE119_WEATHER_INSTITUTE_1F",
+    "LAYOUT_ROUTE119_WEATHER_INSTITUTE_2F",
+    "LAYOUT_ROUTE114_LANETTES_HOUSE"
+   ],
+   "metatiles_in": 158,
+   "metatiles_out": 130,
+   "tiles_in": 512,
+   "tiles_out": 195,
+   "pals_used": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "merge": null,
+   "dup_tiles": 0,
+   "dangling_tile_refs": 0
+  },
+  "secondary/int_lavaridge_gym_building": {
+   "emerald": "gTileset_LavaridgeGym",
+   "primary": "gTileset_Building",
+   "layouts": [
+    "LAYOUT_LAVARIDGE_TOWN_GYM_1F",
+    "LAYOUT_LAVARIDGE_TOWN_GYM_B1F"
+   ],
+   "metatiles_in": 61,
+   "metatiles_out": 43,
+   "tiles_in": 64,
+   "tiles_out": 43,
+   "pals_used": [
+    6,
+    7
+   ],
+   "merge": null,
+   "dup_tiles": 0,
+   "dangling_tile_refs": 0
+  },
+  "secondary/int_lilycove_museum_building": {
+   "emerald": "gTileset_LilycoveMuseum",
+   "primary": "gTileset_Building",
+   "layouts": [
+    "LAYOUT_LILYCOVE_CITY_LILYCOVE_MUSEUM_1F",
+    "LAYOUT_LILYCOVE_CITY_LILYCOVE_MUSEUM_2F"
+   ],
+   "metatiles_in": 143,
+   "metatiles_out": 115,
+   "tiles_in": 432,
+   "tiles_out": 229,
+   "pals_used": [
+    6,
+    7,
+    8,
+    9,
+    11
+   ],
+   "merge": null,
+   "dup_tiles": 0,
+   "dangling_tile_refs": 0
+  },
+  "secondary/int_mauville_game_corner_building": {
+   "emerald": "gTileset_MauvilleGameCorner",
+   "primary": "gTileset_Building",
+   "layouts": [
+    "LAYOUT_MAUVILLE_CITY_GAME_CORNER"
+   ],
+   "metatiles_in": 96,
+   "metatiles_out": 64,
+   "tiles_in": 480,
+   "tiles_out": 137,
+   "pals_used": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "merge": null,
+   "dup_tiles": 0,
+   "dangling_tile_refs": 0
+  },
+  "secondary/int_mauville_gym_building": {
+   "emerald": "gTileset_MauvilleGym",
+   "primary": "gTileset_Building",
+   "layouts": [
+    "LAYOUT_MAUVILLE_CITY_GYM"
+   ],
+   "metatiles_in": 117,
+   "metatiles_out": 59,
+   "tiles_in": 160,
+   "tiles_out": 75,
+   "pals_used": [
+    6,
+    7,
+    9
+   ],
+   "merge": null,
+   "dup_tiles": 0,
+   "dangling_tile_refs": 0
+  },
+  "secondary/int_mossdeep_game_corner_building": {
+   "emerald": "gTileset_MossdeepGameCorner",
+   "primary": "gTileset_Building",
+   "layouts": [
+    "LAYOUT_MOSSDEEP_CITY_GAME_CORNER_1F"
+   ],
+   "metatiles_in": 53,
+   "metatiles_out": 46,
+   "tiles_in": 96,
+   "tiles_out": 64,
+   "pals_used": [
+    6,
+    7
+   ],
+   "merge": null,
+   "dup_tiles": 0,
+   "dangling_tile_refs": 0
+  },
+  "secondary/int_mossdeep_gym_building": {
+   "emerald": "gTileset_MossdeepGym",
+   "primary": "gTileset_Building",
+   "layouts": [
+    "LAYOUT_MOSSDEEP_CITY_GYM"
+   ],
+   "metatiles_in": 117,
+   "metatiles_out": 65,
+   "tiles_in": 96,
+   "tiles_out": 65,
+   "pals_used": [
+    6,
+    7,
+    8
+   ],
+   "merge": null,
+   "dup_tiles": 0,
+   "dangling_tile_refs": 0
+  },
+  "secondary/int_mystery_events_house_building": {
+   "emerald": "gTileset_MysteryEventsHouse",
+   "primary": "gTileset_Building",
+   "layouts": [
+    "LAYOUT_SOOTOPOLIS_CITY_MYSTERY_EVENTS_HOUSE_1F",
+    "LAYOUT_SOOTOPOLIS_CITY_MYSTERY_EVENTS_HOUSE_B1F"
+   ],
+   "metatiles_in": 67,
+   "metatiles_out": 52,
+   "tiles_in": 512,
+   "tiles_out": 73,
+   "pals_used": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "merge": null,
+   "dup_tiles": 0,
+   "dangling_tile_refs": 0
+  },
+  "secondary/int_oceanic_museum_building": {
+   "emerald": "gTileset_OceanicMuseum",
+   "primary": "gTileset_Building",
+   "layouts": [
+    "LAYOUT_SLATEPORT_CITY_OCEANIC_MUSEUM_2F",
+    "LAYOUT_SLATEPORT_CITY_OCEANIC_MUSEUM_1F"
+   ],
+   "metatiles_in": 122,
+   "metatiles_out": 88,
+   "tiles_in": 320,
+   "tiles_out": 211,
+   "pals_used": [
+    6,
+    7,
+    8
+   ],
+   "merge": null,
+   "dup_tiles": 0,
+   "dangling_tile_refs": 0
+  },
+  "secondary/int_petalburg_gym_building": {
+   "emerald": "gTileset_PetalburgGym",
+   "primary": "gTileset_Building",
+   "layouts": [
+    "LAYOUT_PETALBURG_CITY_GYM"
+   ],
+   "metatiles_in": 224,
+   "metatiles_out": 135,
+   "tiles_in": 160,
+   "tiles_out": 87,
+   "pals_used": [
+    6,
+    7,
+    8
+   ],
+   "merge": null,
+   "dup_tiles": 0,
+   "dangling_tile_refs": 0
+  },
+  "secondary/int_pokemon_center_building": {
+   "emerald": "gTileset_PokemonCenter",
+   "primary": "gTileset_Building",
+   "layouts": [
+    "LAYOUT_EVER_GRANDE_CITY_POKEMON_LEAGUE_1F",
+    "LAYOUT_POKEMON_CENTER_1F",
+    "LAYOUT_LAVARIDGE_TOWN_POKEMON_CENTER_1F",
+    "LAYOUT_POKEMON_CENTER_2F"
+   ],
+   "metatiles_in": 232,
+   "metatiles_out": 162,
+   "tiles_in": 480,
+   "tiles_out": 269,
+   "pals_used": [
+    6,
+    7,
+    8,
+    9,
+    11
+   ],
+   "merge": null,
+   "dup_tiles": 0,
+   "dangling_tile_refs": 0
+  },
+  "secondary/int_pokemon_day_care_building": {
+   "emerald": "gTileset_PokemonDayCare",
+   "primary": "gTileset_Building",
+   "layouts": [
+    "LAYOUT_ROUTE117_POKEMON_DAY_CARE"
+   ],
+   "metatiles_in": 68,
+   "metatiles_out": 54,
+   "tiles_in": 368,
+   "tiles_out": 107,
+   "pals_used": [
+    6,
+    7,
+    11
+   ],
+   "merge": null,
+   "dup_tiles": 0,
+   "dangling_tile_refs": 0
+  },
+  "secondary/int_pokemon_fan_club_building": {
+   "emerald": "gTileset_PokemonFanClub",
+   "primary": "gTileset_Building",
+   "layouts": [
+    "LAYOUT_SLATEPORT_CITY_POKEMON_FAN_CLUB"
+   ],
+   "metatiles_in": 104,
+   "metatiles_out": 70,
+   "tiles_in": 320,
+   "tiles_out": 97,
+   "pals_used": [
+    6,
+    7,
+    8
+   ],
+   "merge": null,
+   "dup_tiles": 0,
+   "dangling_tile_refs": 0
+  },
+  "secondary/int_pokemon_school_building": {
+   "emerald": "gTileset_PokemonSchool",
+   "primary": "gTileset_Building",
+   "layouts": [
+    "LAYOUT_RUSTBORO_CITY_POKEMON_SCHOOL"
+   ],
+   "metatiles_in": 58,
+   "metatiles_out": 34,
+   "tiles_in": 288,
+   "tiles_out": 64,
+   "pals_used": [
+    6,
+    7,
+    11
+   ],
+   "merge": null,
+   "dup_tiles": 0,
+   "dangling_tile_refs": 0
+  },
+  "secondary/int_pretty_petal_flower_shop_building": {
+   "emerald": "gTileset_PrettyPetalFlowerShop",
+   "primary": "gTileset_Building",
+   "layouts": [
+    "LAYOUT_ROUTE104_PRETTY_PETAL_FLOWER_SHOP"
+   ],
+   "metatiles_in": 72,
+   "metatiles_out": 51,
+   "tiles_in": 352,
+   "tiles_out": 103,
+   "pals_used": [
+    6,
+    7
+   ],
+   "merge": null,
+   "dup_tiles": 0,
+   "dangling_tile_refs": 0
+  },
+  "secondary/int_rustboro_gym_building": {
+   "emerald": "gTileset_RustboroGym",
+   "primary": "gTileset_Building",
+   "layouts": [
+    "LAYOUT_RUSTBORO_CITY_GYM"
+   ],
+   "metatiles_in": 56,
+   "metatiles_out": 53,
+   "tiles_in": 64,
+   "tiles_out": 49,
+   "pals_used": [
+    6,
+    7
+   ],
+   "merge": null,
+   "dup_tiles": 0,
+   "dangling_tile_refs": 0
+  },
+  "secondary/int_seashore_house_building": {
+   "emerald": "gTileset_SeashoreHouse",
+   "primary": "gTileset_Building",
+   "layouts": [
+    "LAYOUT_ROUTE109_SEASHORE_HOUSE"
+   ],
+   "metatiles_in": 56,
+   "metatiles_out": 44,
+   "tiles_in": 320,
+   "tiles_out": 68,
+   "pals_used": [
+    6,
+    7,
+    8
+   ],
+   "merge": null,
+   "dup_tiles": 0,
+   "dangling_tile_refs": 0
+  },
+  "secondary/int_shop_building": {
+   "emerald": "gTileset_Shop",
+   "primary": "gTileset_Building",
+   "layouts": [
+    "LAYOUT_LILYCOVE_CITY_DEPARTMENT_STORE_5F",
+    "LAYOUT_LILYCOVE_CITY_DEPARTMENT_STORE_ROOFTOP",
+    "LAYOUT_MART",
+    "LAYOUT_LILYCOVE_CITY_DEPARTMENT_STORE_3F",
+    "LAYOUT_LILYCOVE_CITY_DEPARTMENT_STORE_1F",
+    "LAYOUT_LILYCOVE_CITY_DEPARTMENT_STORE_2F",
+    "LAYOUT_ROUTE121_SAFARI_ZONE_ENTRANCE",
+    "LAYOUT_LILYCOVE_CITY_DEPARTMENT_STORE_4F",
+    "LAYOUT_LAVARIDGE_TOWN_HERB_SHOP",
+    "LAYOUT_ROUTE110_SEASIDE_CYCLING_ROAD_ENTRANCE"
+   ],
+   "metatiles_in": 289,
+   "metatiles_out": 219,
+   "tiles_in": 512,
+   "tiles_out": 277,
+   "pals_used": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "merge": null,
+   "dup_tiles": 0,
+   "dangling_tile_refs": 0
+  },
+  "secondary/int_sootopolis_gym_building": {
+   "emerald": "gTileset_SootopolisGym",
+   "primary": "gTileset_Building",
+   "layouts": [
+    "LAYOUT_SOOTOPOLIS_CITY_GYM_1F",
+    "LAYOUT_SOOTOPOLIS_CITY_GYM_B1F"
+   ],
+   "metatiles_in": 122,
+   "metatiles_out": 83,
+   "tiles_in": 496,
+   "tiles_out": 163,
+   "pals_used": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "merge": null,
+   "dup_tiles": 0,
+   "dangling_tile_refs": 0
+  },
+  "secondary/int_trick_house_puzzle_building": {
+   "emerald": "gTileset_TrickHousePuzzle",
+   "primary": "gTileset_Building",
+   "layouts": [
+    "LAYOUT_ROUTE110_TRICK_HOUSE_PUZZLE1"
+   ],
+   "metatiles_in": 189,
+   "metatiles_out": 30,
+   "tiles_in": 304,
+   "tiles_out": 47,
+   "pals_used": [
+    8,
+    10
+   ],
+   "merge": null,
+   "dup_tiles": 0,
+   "dangling_tile_refs": 0
+  },
+  "secondary/int_bike_shop": {
+   "emerald": "gTileset_BikeShop",
+   "primary": "gTileset_General",
+   "layouts": [
+    "LAYOUT_NEW_MAUVILLE_INSIDE",
+    "LAYOUT_MAUVILLE_CITY_BIKE_SHOP"
+   ],
+   "metatiles_in": 248,
+   "metatiles_out": 194,
+   "tiles_in": 512,
+   "tiles_out": 223,
+   "pals_used": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "merge": null,
+   "dup_tiles": 0,
+   "dangling_tile_refs": 0
+  },
+  "secondary/int_cave": {
+   "emerald": "gTileset_Cave",
+   "primary": "gTileset_General",
+   "layouts": [
+    "LAYOUT_SHOAL_CAVE_HIGH_TIDE_ENTRANCE_ROOM",
+    "LAYOUT_SHOAL_CAVE_LOW_TIDE_ENTRANCE_ROOM",
+    "LAYOUT_SHOAL_CAVE_HIGH_TIDE_INNER_ROOM",
+    "LAYOUT_VICTORY_ROAD_1F",
+    "LAYOUT_SHOAL_CAVE_LOW_TIDE_INNER_ROOM",
+    "LAYOUT_VICTORY_ROAD_B2F",
+    "LAYOUT_DESERT_UNDERPASS",
+    "LAYOUT_GRANITE_CAVE_1F",
+    "LAYOUT_VICTORY_ROAD_B1F",
+    "LAYOUT_GRANITE_CAVE_B2F",
+    "LAYOUT_SHOAL_CAVE_LOW_TIDE_ICE_ROOM",
+    "LAYOUT_GRANITE_CAVE_B1F",
+    "LAYOUT_SHOAL_CAVE_LOW_TIDE_LOWER_ROOM",
+    "LAYOUT_CAVE_OF_ORIGIN_ENTRANCE",
+    "LAYOUT_GRANITE_CAVE_STEVENS_ROOM",
+    "LAYOUT_SHOAL_CAVE_LOW_TIDE_STAIRS_ROOM"
+   ],
+   "metatiles_in": 414,
+   "metatiles_out": 181,
+   "tiles_in": 432,
+   "tiles_out": 218,
+   "pals_used": [
+    6,
+    7,
+    8,
+    10,
+    11
+   ],
+   "merge": null,
+   "dup_tiles": 0,
+   "dangling_tile_refs": 0
+  },
+  "secondary/int_facility": {
+   "emerald": "gTileset_Facility",
+   "primary": "gTileset_General",
+   "layouts": [
+    "LAYOUT_SLATEPORT_CITY_STERNS_SHIPYARD_1F",
+    "LAYOUT_SLATEPORT_CITY_STERNS_SHIPYARD_2F",
+    "LAYOUT_CABLE_CAR_STATION",
+    "LAYOUT_MOSSDEEP_CITY_SPACE_CENTER_2F",
+    "LAYOUT_HARBOR",
+    "LAYOUT_MOSSDEEP_CITY_SPACE_CENTER_1F",
+    "LAYOUT_MT_PYRE_4F",
+    "LAYOUT_MT_PYRE_5F",
+    "LAYOUT_RUSTBORO_CITY_DEVON_CORP_2F",
+    "LAYOUT_MT_PYRE_2F",
+    "LAYOUT_MT_PYRE_3F",
+    "LAYOUT_MT_PYRE_6F",
+    "LAYOUT_MT_PYRE_1F",
+    "LAYOUT_MT_PYRE_SUMMIT",
+    "LAYOUT_NEW_MAUVILLE_ENTRANCE",
+    "LAYOUT_MT_PYRE_EXTERIOR"
+   ],
+   "metatiles_in": 511,
+   "metatiles_out": 272,
+   "tiles_in": 512,
+   "tiles_out": 361,
+   "pals_used": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "merge": null,
+   "dup_tiles": 0,
+   "dangling_tile_refs": 0
+  },
+  "secondary/int_fallarbor": {
+   "emerald": "gTileset_Fallarbor",
+   "primary": "gTileset_General",
+   "layouts": [
+    "LAYOUT_ROUTE114_FOSSIL_MANIACS_TUNNEL"
+   ],
+   "metatiles_in": 367,
+   "metatiles_out": 33,
+   "tiles_in": 448,
+   "tiles_out": 71,
+   "pals_used": [
+    6,
+    8,
+    9,
+    11
+   ],
+   "merge": null,
+   "dup_tiles": 0,
+   "dangling_tile_refs": 0
+  },
+  "secondary/int_lavaridge": {
+   "emerald": "gTileset_Lavaridge",
+   "primary": "gTileset_General",
+   "layouts": [
+    "LAYOUT_MT_CHIMNEY",
+    "LAYOUT_JAGGED_PASS",
+    "LAYOUT_FIERY_PATH"
+   ],
+   "metatiles_in": 441,
+   "metatiles_out": 153,
+   "tiles_in": 464,
+   "tiles_out": 106,
+   "pals_used": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "merge": null,
+   "dup_tiles": 0,
+   "dangling_tile_refs": 0
+  },
+  "secondary/int_lilycove": {
+   "emerald": "gTileset_Lilycove",
+   "primary": "gTileset_General",
+   "layouts": [
+    "LAYOUT_SAFARI_ZONE_SOUTH",
+    "LAYOUT_SAFARI_ZONE_SOUTHEAST",
+    "LAYOUT_SAFARI_ZONE_NORTH",
+    "LAYOUT_SAFARI_ZONE_SOUTHWEST",
+    "LAYOUT_SAFARI_ZONE_NORTHEAST",
+    "LAYOUT_SAFARI_ZONE_NORTHWEST"
+   ],
+   "metatiles_in": 351,
+   "metatiles_out": 49,
+   "tiles_in": 432,
+   "tiles_out": 39,
+   "pals_used": [
+    8,
+    9
+   ],
+   "merge": null,
+   "dup_tiles": 0,
+   "dangling_tile_refs": 0
+  },
+  "secondary/int_meteor_falls": {
+   "emerald": "gTileset_MeteorFalls",
+   "primary": "gTileset_General",
+   "layouts": [
+    "LAYOUT_METEOR_FALLS_1F_1R",
+    "LAYOUT_METEOR_FALLS_B1F_1R",
+    "LAYOUT_METEOR_FALLS_1F_2R",
+    "LAYOUT_METEOR_FALLS_STEVENS_CAVE",
+    "LAYOUT_METEOR_FALLS_B1F_2R"
+   ],
+   "metatiles_in": 159,
+   "metatiles_out": 114,
+   "tiles_in": 464,
+   "tiles_out": 236,
+   "pals_used": [
+    6,
+    7,
+    8
+   ],
+   "merge": null,
+   "dup_tiles": 0,
+   "dangling_tile_refs": 0
+  },
+  "secondary/int_rustboro": {
+   "emerald": "gTileset_Rustboro",
+   "primary": "gTileset_General",
+   "layouts": [
+    "LAYOUT_PETALBURG_WOODS"
+   ],
+   "metatiles_in": 350,
+   "metatiles_out": 3,
+   "tiles_in": 512,
+   "tiles_out": 2,
+   "pals_used": [],
+   "merge": null,
+   "dup_tiles": 0,
+   "dangling_tile_refs": 0
+  },
+  "secondary/int_rusturf_tunnel": {
+   "emerald": "gTileset_RusturfTunnel",
+   "primary": "gTileset_General",
+   "layouts": [
+    "LAYOUT_RUSTURF_TUNNEL"
+   ],
+   "metatiles_in": 83,
+   "metatiles_out": 30,
+   "tiles_in": 144,
+   "tiles_out": 42,
+   "pals_used": [
+    6
+   ],
+   "merge": null,
+   "dup_tiles": 0,
+   "dangling_tile_refs": 0
+  }
+ }
+}

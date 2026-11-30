@@ -1,0 +1,53 @@
+LilycoveCity_DepartmentStore_1F_MapScripts::
+	.byte 0
+
+LilycoveCity_DepartmentStore_1F_EventScript_Greeter::
+	msgbox LilycoveCity_DepartmentStore_1F_Text_WelcomeToDeptStore, MSGBOX_NPC
+	end
+
+LilycoveCity_DepartmentStore_1F_EventScript_LotteryClerk::
+	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	end
+
+LilycoveCity_DepartmentStore_1F_EventScript_PokefanF::
+	msgbox LilycoveCity_DepartmentStore_1F_Text_IBuyAllSortsOfThings, MSGBOX_NPC
+	end
+
+LilycoveCity_DepartmentStore_1F_EventScript_LittleGirl::
+	msgbox LilycoveCity_DepartmentStore_1F_Text_MomBuyingMeFurniture, MSGBOX_NPC
+	end
+
+LilycoveCity_DepartmentStore_1F_EventScript_PokefanM::
+	msgbox LilycoveCity_DepartmentStore_1F_Text_BuyingSomethingForAzumarill, MSGBOX_NPC
+	end
+
+LilycoveCity_DepartmentStore_1F_EventScript_FloorNamesSign::
+	msgbox LilycoveCity_DepartmentStore_1F_Text_FloorNamesSign, MSGBOX_SIGN
+	end
+
+LilycoveCity_DepartmentStore_1F_Text_WelcomeToDeptStore:
+	.string "Welcome to LILYCOVE DEPARTMENT STORE.$"
+
+LilycoveCity_DepartmentStore_1F_Text_IBuyAllSortsOfThings:
+	.string "Whenever I come to the DEPARTMENT\n"
+	.string "STORE, I always end up buying all sorts\l"
+	.string "of things because it's so fun.$"
+
+LilycoveCity_DepartmentStore_1F_Text_MomBuyingMeFurniture:
+	.string "Today, my mom is going to buy me some\n"
+	.string "nice furniture.$"
+
+LilycoveCity_DepartmentStore_1F_Text_BuyingSomethingForAzumarill:
+	.string "I'm buying something for my AZUMARILL\n"
+	.string "as a reward for winning a CONTEST.$"
+
+LilycoveCity_DepartmentStore_1F_Text_FloorNamesSign:
+	.string "1F: SERVICE COUNTER\n"
+	.string "    LOTTERY CORNER\p"
+	.string "2F: TRAINER'S ZONE\p"
+	.string "3F: BATTLE COLLECTION\p"
+	.string "4F: TM CORNER\p"
+	.string "5F: POKé DOLL FLOOR\p"
+	.string "ROOFTOP: ROOFTOP PLAZA$"
+
+@ Unused

@@ -1,0 +1,462 @@
+[
+ {
+  "map": "FieryPath",
+  "x": 8,
+  "y": 3,
+  "item": "ITEM_TM06_TOXIC",
+  "qty": "1",
+  "flag": "FLAG_ITEM_FIERY_PATH_TM_TOXIC",
+  "ext_flag_n": 1300,
+  "emerald_script": "FieryPath_EventScript_ItemTMToxic"
+ },
+ {
+  "map": "FieryPath",
+  "x": 7,
+  "y": 32,
+  "item": "ITEM_FIRE_STONE",
+  "qty": "1",
+  "flag": "FLAG_ITEM_FIERY_PATH_FIRE_STONE",
+  "ext_flag_n": 1301,
+  "emerald_script": "FieryPath_EventScript_ItemFireStone"
+ },
+ {
+  "map": "GraniteCave_1F",
+  "x": 17,
+  "y": 7,
+  "item": "ITEM_ESCAPE_ROPE",
+  "qty": "1",
+  "flag": "FLAG_ITEM_GRANITE_CAVE_1F_ESCAPE_ROPE",
+  "ext_flag_n": 1302,
+  "emerald_script": "GraniteCave_1F_EventScript_ItemEscapeRope"
+ },
+ {
+  "map": "GraniteCave_B1F",
+  "x": 15,
+  "y": 21,
+  "item": "ITEM_POKE_BALL",
+  "qty": "1",
+  "flag": "FLAG_ITEM_GRANITE_CAVE_B1F_POKE_BALL",
+  "ext_flag_n": 1303,
+  "emerald_script": "GraniteCave_B1F_EventScript_ItemPokeBall"
+ },
+ {
+  "map": "GraniteCave_B2F",
+  "x": 4,
+  "y": 4,
+  "item": "ITEM_REPEL",
+  "qty": "1",
+  "flag": "FLAG_ITEM_GRANITE_CAVE_B2F_REPEL",
+  "ext_flag_n": 1304,
+  "emerald_script": "GraniteCave_B2F_EventScript_ItemRepel"
+ },
+ {
+  "map": "GraniteCave_B2F",
+  "x": 29,
+  "y": 4,
+  "item": "ITEM_RARE_CANDY",
+  "qty": "1",
+  "flag": "FLAG_ITEM_GRANITE_CAVE_B2F_RARE_CANDY",
+  "ext_flag_n": 1305,
+  "emerald_script": "GraniteCave_B2F_EventScript_ItemRareCandy"
+ },
+ {
+  "map": "JaggedPass",
+  "x": 23,
+  "y": 24,
+  "item": "ITEM_BURN_HEAL",
+  "qty": "1",
+  "flag": "FLAG_ITEM_JAGGED_PASS_BURN_HEAL",
+  "ext_flag_n": 1308,
+  "emerald_script": "JaggedPass_EventScript_ItemBurnHeal"
+ },
+ {
+  "map": "MeteorFalls_1F_1R",
+  "x": 2,
+  "y": 4,
+  "item": "ITEM_TM23_IRON_TAIL",
+  "qty": "1",
+  "flag": "FLAG_ITEM_METEOR_FALLS_1F_1R_TM_IRON_TAIL",
+  "ext_flag_n": 1311,
+  "emerald_script": "MeteorFalls_1F_1R_EventScript_ItemTMIronTail"
+ },
+ {
+  "map": "MeteorFalls_1F_1R",
+  "x": 2,
+  "y": 14,
+  "item": "ITEM_MOON_STONE",
+  "qty": "1",
+  "flag": "FLAG_ITEM_METEOR_FALLS_1F_1R_MOON_STONE",
+  "ext_flag_n": 1312,
+  "emerald_script": "MeteorFalls_1F_1R_EventScript_ItemMoonStone"
+ },
+ {
+  "map": "MeteorFalls_1F_1R",
+  "x": 27,
+  "y": 5,
+  "item": "ITEM_SUN_STONE",
+  "qty": "1",
+  "flag": "FLAG_ITEM_METEOR_FALLS_1F_1R_FULL_HEAL",
+  "ext_flag_n": 1313,
+  "emerald_script": "MeteorFalls_1F_1R_EventScript_ItemFullHeal"
+ },
+ {
+  "map": "MeteorFalls_1F_1R",
+  "x": 26,
+  "y": 32,
+  "item": "ITEM_PP_UP",
+  "qty": "1",
+  "flag": "FLAG_ITEM_METEOR_FALLS_1F_1R_PP_UP",
+  "ext_flag_n": 1314,
+  "emerald_script": "MeteorFalls_1F_1R_EventScript_ItemPPUP"
+ },
+ {
+  "map": "MeteorFalls_B1F_2R",
+  "x": 5,
+  "y": 3,
+  "item": "ITEM_TM02_DRAGON_CLAW",
+  "qty": "1",
+  "flag": "FLAG_ITEM_METEOR_FALLS_B1F_2R_TM_DRAGON_CLAW",
+  "ext_flag_n": 1315,
+  "emerald_script": "MeteorFalls_B1F_2R_EventScript_ItemTMDragonClaw"
+ },
+ {
+  "map": "MtPyre_2F",
+  "x": 0,
+  "y": 10,
+  "item": "ITEM_ULTRA_BALL",
+  "qty": "1",
+  "flag": "FLAG_ITEM_MT_PYRE_2F_ULTRA_BALL",
+  "ext_flag_n": 1316,
+  "emerald_script": "MtPyre_2F_EventScript_ItemUltraBall"
+ },
+ {
+  "map": "MtPyre_3F",
+  "x": 0,
+  "y": 7,
+  "item": "ITEM_SUPER_REPEL",
+  "qty": "1",
+  "flag": "FLAG_ITEM_MT_PYRE_3F_SUPER_REPEL",
+  "ext_flag_n": 1317,
+  "emerald_script": "MtPyre_3F_EventScript_ItemSuperRepel"
+ },
+ {
+  "map": "MtPyre_4F",
+  "x": 3,
+  "y": 11,
+  "item": "ITEM_SEA_INCENSE",
+  "qty": "1",
+  "flag": "FLAG_ITEM_MT_PYRE_4F_SEA_INCENSE",
+  "ext_flag_n": 1318,
+  "emerald_script": "MtPyre_4F_EventScript_ItemSeaIncense"
+ },
+ {
+  "map": "MtPyre_5F",
+  "x": 6,
+  "y": 11,
+  "item": "ITEM_LAX_INCENSE",
+  "qty": "1",
+  "flag": "FLAG_ITEM_MT_PYRE_5F_LAX_INCENSE",
+  "ext_flag_n": 1319,
+  "emerald_script": "MtPyre_5F_EventScript_ItemLaxIncense"
+ },
+ {
+  "map": "MtPyre_6F",
+  "x": 6,
+  "y": 9,
+  "item": "ITEM_TM30_SHADOW_BALL",
+  "qty": "1",
+  "flag": "FLAG_ITEM_MT_PYRE_6F_TM_SHADOW_BALL",
+  "ext_flag_n": 1320,
+  "emerald_script": "MtPyre_6F_EventScript_ItemTMShadowBall"
+ },
+ {
+  "map": "MtPyre_Exterior",
+  "x": 27,
+  "y": 15,
+  "item": "ITEM_MAX_POTION",
+  "qty": "1",
+  "flag": "FLAG_ITEM_MT_PYRE_EXTERIOR_MAX_POTION",
+  "ext_flag_n": 1321,
+  "emerald_script": "MtPyre_Exterior_EventScript_ItemMaxPotion"
+ },
+ {
+  "map": "MtPyre_Exterior",
+  "x": 19,
+  "y": 40,
+  "item": "ITEM_TM48_SKILL_SWAP",
+  "qty": "1",
+  "flag": "FLAG_ITEM_MT_PYRE_EXTERIOR_TM_SKILL_SWAP",
+  "ext_flag_n": 1322,
+  "emerald_script": "MtPyre_Exterior_EventScript_ItemTMSkillSwap"
+ },
+ {
+  "map": "NewMauville_Inside",
+  "x": 32,
+  "y": 25,
+  "item": "ITEM_ULTRA_BALL",
+  "qty": "1",
+  "flag": "FLAG_ITEM_NEW_MAUVILLE_ULTRA_BALL",
+  "ext_flag_n": 1327,
+  "emerald_script": "NewMauville_Inside_EventScript_ItemUltraBall"
+ },
+ {
+  "map": "NewMauville_Inside",
+  "x": 16,
+  "y": 22,
+  "item": "ITEM_ESCAPE_ROPE",
+  "qty": "1",
+  "flag": "FLAG_ITEM_NEW_MAUVILLE_ESCAPE_ROPE",
+  "ext_flag_n": 1328,
+  "emerald_script": "NewMauville_Inside_EventScript_ItemEscapeRope"
+ },
+ {
+  "map": "NewMauville_Inside",
+  "x": 39,
+  "y": 4,
+  "item": "ITEM_THUNDER_STONE",
+  "qty": "1",
+  "flag": "FLAG_ITEM_NEW_MAUVILLE_THUNDER_STONE",
+  "ext_flag_n": 1329,
+  "emerald_script": "NewMauville_Inside_EventScript_ItemThunderStone"
+ },
+ {
+  "map": "NewMauville_Inside",
+  "x": 17,
+  "y": 10,
+  "item": "ITEM_FULL_HEAL",
+  "qty": "1",
+  "flag": "FLAG_ITEM_NEW_MAUVILLE_FULL_HEAL",
+  "ext_flag_n": 1330,
+  "emerald_script": "NewMauville_Inside_EventScript_ItemFullHeal"
+ },
+ {
+  "map": "NewMauville_Inside",
+  "x": 2,
+  "y": 11,
+  "item": "ITEM_PARALYZE_HEAL",
+  "qty": "1",
+  "flag": "FLAG_ITEM_NEW_MAUVILLE_PARALYZE_HEAL",
+  "ext_flag_n": 1331,
+  "emerald_script": "NewMauville_Inside_EventScript_ItemParalyzeHeal"
+ },
+ {
+  "map": "PetalburgWoods",
+  "x": 45,
+  "y": 7,
+  "item": "ITEM_GREAT_BALL",
+  "qty": "1",
+  "flag": "FLAG_ITEM_PETALBURG_WOODS_GREAT_BALL",
+  "ext_flag_n": 1334,
+  "emerald_script": "PetalburgWoods_EventScript_ItemGreatBall"
+ },
+ {
+  "map": "PetalburgWoods",
+  "x": 35,
+  "y": 20,
+  "item": "ITEM_X_ATTACK",
+  "qty": "1",
+  "flag": "FLAG_ITEM_PETALBURG_WOODS_X_ATTACK",
+  "ext_flag_n": 1335,
+  "emerald_script": "PetalburgWoods_EventScript_ItemXAttack"
+ },
+ {
+  "map": "PetalburgWoods",
+  "x": 4,
+  "y": 8,
+  "item": "ITEM_ETHER",
+  "qty": "1",
+  "flag": "FLAG_ITEM_PETALBURG_WOODS_ETHER",
+  "ext_flag_n": 1336,
+  "emerald_script": "PetalburgWoods_EventScript_ItemEther"
+ },
+ {
+  "map": "PetalburgWoods",
+  "x": 4,
+  "y": 26,
+  "item": "ITEM_PARALYZE_HEAL",
+  "qty": "1",
+  "flag": "FLAG_ITEM_PETALBURG_WOODS_PARALYZE_HEAL",
+  "ext_flag_n": 1337,
+  "emerald_script": "PetalburgWoods_EventScript_ItemParalyzeHeal"
+ },
+ {
+  "map": "Route110_TrickHousePuzzle1",
+  "x": 9,
+  "y": 4,
+  "item": "ITEM_ORANGE_MAIL",
+  "qty": "1",
+  "flag": "FLAG_ITEM_TRICK_HOUSE_PUZZLE_1_ORANGE_MAIL",
+  "ext_flag_n": 1352,
+  "emerald_script": "Route110_TrickHousePuzzle1_EventScript_ItemOrangeMail"
+ },
+ {
+  "map": "RusturfTunnel",
+  "x": 3,
+  "y": 1,
+  "item": "ITEM_POKE_BALL",
+  "qty": "1",
+  "flag": "FLAG_ITEM_RUSTURF_TUNNEL_POKE_BALL",
+  "ext_flag_n": 1355,
+  "emerald_script": "RusturfTunnel_EventScript_ItemPokeBall"
+ },
+ {
+  "map": "RusturfTunnel",
+  "x": 30,
+  "y": 2,
+  "item": "ITEM_MAX_ETHER",
+  "qty": "1",
+  "flag": "FLAG_ITEM_RUSTURF_TUNNEL_MAX_ETHER",
+  "ext_flag_n": 1356,
+  "emerald_script": "RusturfTunnel_EventScript_ItemMaxEther"
+ },
+ {
+  "map": "HoennSafariZone_North",
+  "x": 7,
+  "y": 6,
+  "item": "ITEM_CALCIUM",
+  "qty": "1",
+  "flag": "FLAG_ITEM_SAFARI_ZONE_NORTH_CALCIUM",
+  "ext_flag_n": 1357,
+  "emerald_script": "SafariZone_North_EventScript_ItemCalcium"
+ },
+ {
+  "map": "SafariZone_Northeast",
+  "x": 8,
+  "y": 17,
+  "item": "ITEM_NUGGET",
+  "qty": "1",
+  "flag": "FLAG_ITEM_SAFARI_ZONE_NORTH_EAST_NUGGET",
+  "ext_flag_n": 1358,
+  "emerald_script": "SafariZone_Northeast_EventScript_ItemNugget"
+ },
+ {
+  "map": "SafariZone_Northwest",
+  "x": 33,
+  "y": 7,
+  "item": "ITEM_TM22_SOLAR_BEAM",
+  "qty": "1",
+  "flag": "FLAG_ITEM_SAFARI_ZONE_NORTH_WEST_TM_SOLAR_BEAM",
+  "ext_flag_n": 1361,
+  "emerald_script": "SafariZone_Northwest_EventScript_ItemTMSolarBeam"
+ },
+ {
+  "map": "SafariZone_Southeast",
+  "x": 31,
+  "y": 15,
+  "item": "ITEM_BIG_PEARL",
+  "qty": "1",
+  "flag": "FLAG_ITEM_SAFARI_ZONE_SOUTH_EAST_BIG_PEARL",
+  "ext_flag_n": 1362,
+  "emerald_script": "SafariZone_Southeast_EventScript_ItemBigPearl"
+ },
+ {
+  "map": "SafariZone_Southwest",
+  "x": 0,
+  "y": 37,
+  "item": "ITEM_MAX_REVIVE",
+  "qty": "1",
+  "flag": "FLAG_ITEM_SAFARI_ZONE_SOUTH_WEST_MAX_REVIVE",
+  "ext_flag_n": 1365,
+  "emerald_script": "SafariZone_Southwest_EventScript_ItemMaxRevive"
+ },
+ {
+  "map": "ShoalCave_LowTideEntranceRoom",
+  "x": 30,
+  "y": 3,
+  "item": "ITEM_BIG_PEARL",
+  "qty": "1",
+  "flag": "FLAG_ITEM_SHOAL_CAVE_ENTRANCE_BIG_PEARL",
+  "ext_flag_n": 1366,
+  "emerald_script": "ShoalCave_LowTideEntranceRoom_EventScript_ItemBigPearl"
+ },
+ {
+  "map": "ShoalCave_LowTideIceRoom",
+  "x": 12,
+  "y": 8,
+  "item": "ITEM_TM07_HAIL",
+  "qty": "1",
+  "flag": "FLAG_ITEM_SHOAL_CAVE_ICE_ROOM_TM_HAIL",
+  "ext_flag_n": 1367,
+  "emerald_script": "ShoalCave_LowTideIceRoom_EventScript_ItemTMHail"
+ },
+ {
+  "map": "ShoalCave_LowTideIceRoom",
+  "x": 12,
+  "y": 21,
+  "item": "ITEM_NEVER_MELT_ICE",
+  "qty": "1",
+  "flag": "FLAG_ITEM_SHOAL_CAVE_ICE_ROOM_NEVER_MELT_ICE",
+  "ext_flag_n": 1368,
+  "emerald_script": "ShoalCave_LowTideIceRoom_EventScript_ItemNeverMeltIce"
+ },
+ {
+  "map": "ShoalCave_LowTideInnerRoom",
+  "x": 26,
+  "y": 14,
+  "item": "ITEM_RARE_CANDY",
+  "qty": "1",
+  "flag": "FLAG_ITEM_SHOAL_CAVE_INNER_ROOM_RARE_CANDY",
+  "ext_flag_n": 1369,
+  "emerald_script": "ShoalCave_LowTideInnerRoom_EventScript_ItemRareCandy"
+ },
+ {
+  "map": "ShoalCave_LowTideStairsRoom",
+  "x": 13,
+  "y": 12,
+  "item": "ITEM_ICE_HEAL",
+  "qty": "1",
+  "flag": "FLAG_ITEM_SHOAL_CAVE_STAIRS_ROOM_ICE_HEAL",
+  "ext_flag_n": 1370,
+  "emerald_script": "ShoalCave_LowTideStairsRoom_EventScript_ItemIceHeal"
+ },
+ {
+  "map": "HoennVictoryRoad_1F",
+  "x": 40,
+  "y": 26,
+  "item": "ITEM_MAX_ELIXIR",
+  "qty": "1",
+  "flag": "FLAG_ITEM_VICTORY_ROAD_1F_MAX_ELIXIR",
+  "ext_flag_n": 1371,
+  "emerald_script": "VictoryRoad_1F_EventScript_ItemMaxElixir"
+ },
+ {
+  "map": "HoennVictoryRoad_1F",
+  "x": 37,
+  "y": 39,
+  "item": "ITEM_PP_UP",
+  "qty": "1",
+  "flag": "FLAG_ITEM_VICTORY_ROAD_1F_PP_UP",
+  "ext_flag_n": 1372,
+  "emerald_script": "VictoryRoad_1F_EventScript_ItemPPUp"
+ },
+ {
+  "map": "VictoryRoad_B1F",
+  "x": 42,
+  "y": 8,
+  "item": "ITEM_TM29_PSYCHIC",
+  "qty": "1",
+  "flag": "FLAG_ITEM_VICTORY_ROAD_B1F_TM_PSYCHIC",
+  "ext_flag_n": 1374,
+  "emerald_script": "VictoryRoad_B1F_EventScript_ItemTMPsychic"
+ },
+ {
+  "map": "VictoryRoad_B1F",
+  "x": 32,
+  "y": 3,
+  "item": "ITEM_RARE_CANDY",
+  "qty": "1",
+  "flag": "FLAG_ITEM_VICTORY_ROAD_B1F_FULL_RESTORE",
+  "ext_flag_n": 1375,
+  "emerald_script": "VictoryRoad_B1F_EventScript_ItemFullRestore"
+ },
+ {
+  "map": "VictoryRoad_B2F",
+  "x": 13,
+  "y": 8,
+  "item": "ITEM_FULL_HEAL",
+  "qty": "1",
+  "flag": "FLAG_ITEM_VICTORY_ROAD_B2F_FULL_HEAL",
+  "ext_flag_n": 1376,
+  "emerald_script": "VictoryRoad_B2F_EventScript_ItemFullHeal"
+ }
+]

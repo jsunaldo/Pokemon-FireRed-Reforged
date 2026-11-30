@@ -2012,4 +2012,6 @@
 #define FLAG_JHID_MTSILVER_SUICUNEGROTTO_01          FLAG_EXT_GENERAL(976)  // Mystic Water, Suicune's rise
 #define FLAG_JHID_MTSILVER_SUICUNEGROTTO_02          FLAG_EXT_GENERAL(977)  // Big Pearl, tip of the point
 
+#include "constants/flags_hoenn_interiors.h"
+
 #endif // GUARD_CONSTANTS_FLAGS_H

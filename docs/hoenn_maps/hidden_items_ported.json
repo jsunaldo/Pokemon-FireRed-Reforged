@@ -1,0 +1,650 @@
+[
+ {
+  "map": "GraniteCave_B2F",
+  "x": 28,
+  "y": 6,
+  "item": "ITEM_EVERSTONE",
+  "flag": "FLAG_HHID_GRANITE_CAVE_B2F_EVERSTONE_1",
+  "ext_flag_n": 1306
+ },
+ {
+  "map": "GraniteCave_B2F",
+  "x": 15,
+  "y": 11,
+  "item": "ITEM_EVERSTONE",
+  "flag": "FLAG_HHID_GRANITE_CAVE_B2F_EVERSTONE_2",
+  "ext_flag_n": 1307
+ },
+ {
+  "map": "JaggedPass",
+  "x": 8,
+  "y": 10,
+  "item": "ITEM_FULL_HEAL",
+  "flag": "FLAG_HHID_JAGGED_PASS_FULL_HEAL",
+  "ext_flag_n": 1309
+ },
+ {
+  "map": "JaggedPass",
+  "x": 7,
+  "y": 29,
+  "item": "ITEM_GREAT_BALL",
+  "flag": "FLAG_HHID_JAGGED_PASS_GREAT_BALL",
+  "ext_flag_n": 1310
+ },
+ {
+  "map": "MtPyre_Exterior",
+  "x": 9,
+  "y": 8,
+  "item": "ITEM_ULTRA_BALL",
+  "flag": "FLAG_HHID_MT_PYRE_EXTERIOR_ULTRA_BALL",
+  "ext_flag_n": 1323
+ },
+ {
+  "map": "MtPyre_Exterior",
+  "x": 16,
+  "y": 22,
+  "item": "ITEM_MAX_ETHER",
+  "flag": "FLAG_HHID_MT_PYRE_EXTERIOR_MAX_ETHER",
+  "ext_flag_n": 1324
+ },
+ {
+  "map": "MtPyre_Summit",
+  "x": 9,
+  "y": 25,
+  "item": "ITEM_ZINC",
+  "flag": "FLAG_HHID_MT_PYRE_SUMMIT_ZINC",
+  "ext_flag_n": 1325
+ },
+ {
+  "map": "MtPyre_Summit",
+  "x": 37,
+  "y": 7,
+  "item": "ITEM_RARE_CANDY",
+  "flag": "FLAG_HHID_MT_PYRE_SUMMIT_RARE_CANDY",
+  "ext_flag_n": 1326
+ },
+ {
+  "map": "PetalburgWoods",
+  "x": 39,
+  "y": 35,
+  "item": "ITEM_POTION",
+  "flag": "FLAG_HHID_PETALBURG_WOODS_POTION",
+  "ext_flag_n": 1338
+ },
+ {
+  "map": "PetalburgWoods",
+  "x": 26,
+  "y": 6,
+  "item": "ITEM_TINY_MUSHROOM",
+  "flag": "FLAG_HHID_PETALBURG_WOODS_TINY_MUSHROOM_1",
+  "ext_flag_n": 1339
+ },
+ {
+  "map": "PetalburgWoods",
+  "x": 40,
+  "y": 29,
+  "item": "ITEM_TINY_MUSHROOM",
+  "flag": "FLAG_HHID_PETALBURG_WOODS_TINY_MUSHROOM_2",
+  "ext_flag_n": 1340
+ },
+ {
+  "map": "PetalburgWoods",
+  "x": 4,
+  "y": 19,
+  "item": "ITEM_POKE_BALL",
+  "flag": "FLAG_HHID_PETALBURG_WOODS_POKE_BALL",
+  "ext_flag_n": 1341
+ },
+ {
+  "map": "Route110_TrickHouseEnd",
+  "x": 4,
+  "y": 5,
+  "item": "ITEM_NUGGET",
+  "flag": "FLAG_HHID_TRICK_HOUSE_NUGGET",
+  "ext_flag_n": 1342
+ },
+ {
+  "map": "SafariZone_Northeast",
+  "x": 31,
+  "y": 35,
+  "item": "ITEM_RARE_CANDY",
+  "flag": "FLAG_HHID_SAFARI_ZONE_NORTH_EAST_RARE_CANDY",
+  "ext_flag_n": 1359
+ },
+ {
+  "map": "SafariZone_Northeast",
+  "x": 21,
+  "y": 5,
+  "item": "ITEM_ZINC",
+  "flag": "FLAG_HHID_SAFARI_ZONE_NORTH_EAST_ZINC",
+  "ext_flag_n": 1360
+ },
+ {
+  "map": "SafariZone_Southeast",
+  "x": 19,
+  "y": 36,
+  "item": "ITEM_PP_UP",
+  "flag": "FLAG_HHID_SAFARI_ZONE_SOUTH_EAST_PP_UP",
+  "ext_flag_n": 1363
+ },
+ {
+  "map": "SafariZone_Southeast",
+  "x": 32,
+  "y": 33,
+  "item": "ITEM_FULL_RESTORE",
+  "flag": "FLAG_HHID_SAFARI_ZONE_SOUTH_EAST_FULL_RESTORE",
+  "ext_flag_n": 1364
+ },
+ {
+  "map": "HoennVictoryRoad_1F",
+  "x": 30,
+  "y": 39,
+  "item": "ITEM_ULTRA_BALL",
+  "flag": "FLAG_HHID_VICTORY_ROAD_1F_ULTRA_BALL",
+  "ext_flag_n": 1373
+ },
+ {
+  "map": "VictoryRoad_B2F",
+  "x": 28,
+  "y": 5,
+  "item": "ITEM_ELIXIR",
+  "flag": "FLAG_HHID_VICTORY_ROAD_B2F_ELIXIR",
+  "ext_flag_n": 1377
+ },
+ {
+  "map": "VictoryRoad_B2F",
+  "x": 37,
+  "y": 1,
+  "item": "ITEM_MAX_REPEL",
+  "flag": "FLAG_HHID_VICTORY_ROAD_B2F_MAX_REPEL",
+  "ext_flag_n": 1378
+ },
+ {
+  "map": "PetalburgCity",
+  "x": 11,
+  "y": 29,
+  "item": "ITEM_RARE_CANDY",
+  "flag": "FLAG_HHID_PETALBURG_CITY_RARE_CANDY",
+  "ext_flag_n": 1379
+ },
+ {
+  "map": "FallarborTown",
+  "x": 2,
+  "y": 15,
+  "item": "ITEM_NUGGET",
+  "flag": "FLAG_HHID_FALLARBOR_TOWN_NUGGET",
+  "ext_flag_n": 1380
+ },
+ {
+  "map": "LavaridgeTown",
+  "x": 4,
+  "y": 5,
+  "item": "ITEM_ICE_HEAL",
+  "flag": "FLAG_HHID_LAVARIDGE_TOWN_ICE_HEAL",
+  "ext_flag_n": 1381
+ },
+ {
+  "map": "LilycoveCity",
+  "x": 36,
+  "y": 31,
+  "item": "ITEM_HEART_SCALE",
+  "flag": "FLAG_HHID_LILYCOVE_CITY_HEART_SCALE",
+  "ext_flag_n": 1382
+ },
+ {
+  "map": "LilycoveCity",
+  "x": 61,
+  "y": 7,
+  "item": "ITEM_PP_UP",
+  "flag": "FLAG_HHID_LILYCOVE_CITY_PP_UP",
+  "ext_flag_n": 1383
+ },
+ {
+  "map": "LilycoveCity",
+  "x": 64,
+  "y": 31,
+  "item": "ITEM_POKE_BALL",
+  "flag": "FLAG_HHID_LILYCOVE_CITY_POKE_BALL",
+  "ext_flag_n": 1384
+ },
+ {
+  "map": "Route104",
+  "x": 7,
+  "y": 6,
+  "item": "ITEM_SUPER_POTION",
+  "flag": "FLAG_HHID_ROUTE_104_SUPER_POTION",
+  "ext_flag_n": 1385
+ },
+ {
+  "map": "Route104",
+  "x": 3,
+  "y": 9,
+  "item": "ITEM_POKE_BALL",
+  "flag": "FLAG_HHID_ROUTE_104_POKE_BALL",
+  "ext_flag_n": 1386
+ },
+ {
+  "map": "Route104",
+  "x": 14,
+  "y": 55,
+  "item": "ITEM_POTION",
+  "flag": "FLAG_HHID_ROUTE_104_POTION",
+  "ext_flag_n": 1387
+ },
+ {
+  "map": "Route104",
+  "x": 16,
+  "y": 72,
+  "item": "ITEM_ANTIDOTE",
+  "flag": "FLAG_HHID_ROUTE_104_ANTIDOTE",
+  "ext_flag_n": 1388
+ },
+ {
+  "map": "Route104",
+  "x": 16,
+  "y": 64,
+  "item": "ITEM_HEART_SCALE",
+  "flag": "FLAG_HHID_ROUTE_104_HEART_SCALE",
+  "ext_flag_n": 1389
+ },
+ {
+  "map": "Route105",
+  "x": 15,
+  "y": 68,
+  "item": "ITEM_HEART_SCALE",
+  "flag": "FLAG_HHID_ROUTE_105_HEART_SCALE",
+  "ext_flag_n": 1390
+ },
+ {
+  "map": "Route105",
+  "x": 5,
+  "y": 56,
+  "item": "ITEM_BIG_PEARL",
+  "flag": "FLAG_HHID_ROUTE_105_BIG_PEARL",
+  "ext_flag_n": 1391
+ },
+ {
+  "map": "Route106",
+  "x": 41,
+  "y": 11,
+  "item": "ITEM_RARE_CANDY",
+  "flag": "FLAG_HHID_ROUTE_106_POKE_BALL",
+  "ext_flag_n": 1392
+ },
+ {
+  "map": "Route106",
+  "x": 53,
+  "y": 12,
+  "item": "ITEM_STARDUST",
+  "flag": "FLAG_HHID_ROUTE_106_STARDUST",
+  "ext_flag_n": 1393
+ },
+ {
+  "map": "Route106",
+  "x": 68,
+  "y": 15,
+  "item": "ITEM_HEART_SCALE",
+  "flag": "FLAG_HHID_ROUTE_106_HEART_SCALE",
+  "ext_flag_n": 1394
+ },
+ {
+  "map": "Route108",
+  "x": 38,
+  "y": 14,
+  "item": "ITEM_RARE_CANDY",
+  "flag": "FLAG_HHID_ROUTE_108_RARE_CANDY",
+  "ext_flag_n": 1395
+ },
+ {
+  "map": "Route109",
+  "x": 16,
+  "y": 23,
+  "item": "ITEM_REVIVE",
+  "flag": "FLAG_HHID_ROUTE_109_REVIVE",
+  "ext_flag_n": 1396
+ },
+ {
+  "map": "Route109",
+  "x": 33,
+  "y": 5,
+  "item": "ITEM_HEART_SCALE",
+  "flag": "FLAG_HHID_ROUTE_109_HEART_SCALE_1",
+  "ext_flag_n": 1397
+ },
+ {
+  "map": "Route109",
+  "x": 9,
+  "y": 10,
+  "item": "ITEM_GREAT_BALL",
+  "flag": "FLAG_HHID_ROUTE_109_GREAT_BALL",
+  "ext_flag_n": 1398
+ },
+ {
+  "map": "Route109",
+  "x": 28,
+  "y": 20,
+  "item": "ITEM_ETHER",
+  "flag": "FLAG_HHID_ROUTE_109_ETHER",
+  "ext_flag_n": 1399
+ },
+ {
+  "map": "Route109",
+  "x": 13,
+  "y": 16,
+  "item": "ITEM_HEART_SCALE",
+  "flag": "FLAG_HHID_ROUTE_109_HEART_SCALE_2",
+  "ext_flag_n": 1400
+ },
+ {
+  "map": "Route109",
+  "x": 8,
+  "y": 42,
+  "item": "ITEM_HEART_SCALE",
+  "flag": "FLAG_HHID_ROUTE_109_HEART_SCALE_3",
+  "ext_flag_n": 1401
+ },
+ {
+  "map": "Route110",
+  "x": 35,
+  "y": 39,
+  "item": "ITEM_REVIVE",
+  "flag": "FLAG_HHID_ROUTE_110_REVIVE",
+  "ext_flag_n": 1402
+ },
+ {
+  "map": "Route110",
+  "x": 33,
+  "y": 45,
+  "item": "ITEM_GREAT_BALL",
+  "flag": "FLAG_HHID_ROUTE_110_GREAT_BALL",
+  "ext_flag_n": 1403
+ },
+ {
+  "map": "Route110",
+  "x": 4,
+  "y": 35,
+  "item": "ITEM_POKE_BALL",
+  "flag": "FLAG_HHID_ROUTE_110_POKE_BALL",
+  "ext_flag_n": 1404
+ },
+ {
+  "map": "Route110",
+  "x": 37,
+  "y": 67,
+  "item": "ITEM_FULL_HEAL",
+  "flag": "FLAG_HHID_ROUTE_110_FULL_HEAL",
+  "ext_flag_n": 1405
+ },
+ {
+  "map": "Route111",
+  "x": 26,
+  "y": 70,
+  "item": "ITEM_STARDUST",
+  "flag": "FLAG_HHID_ROUTE_111_STARDUST",
+  "ext_flag_n": 1406
+ },
+ {
+  "map": "Route111",
+  "x": 19,
+  "y": 55,
+  "item": "ITEM_PROTEIN",
+  "flag": "FLAG_HHID_ROUTE_111_PROTEIN",
+  "ext_flag_n": 1407
+ },
+ {
+  "map": "Route111",
+  "x": 35,
+  "y": 66,
+  "item": "ITEM_RARE_CANDY",
+  "flag": "FLAG_HHID_ROUTE_111_RARE_CANDY",
+  "ext_flag_n": 1408
+ },
+ {
+  "map": "Route113",
+  "x": 66,
+  "y": 3,
+  "item": "ITEM_ETHER",
+  "flag": "FLAG_HHID_ROUTE_113_ETHER",
+  "ext_flag_n": 1409
+ },
+ {
+  "map": "Route113",
+  "x": 22,
+  "y": 5,
+  "item": "ITEM_TM32_DOUBLE_TEAM",
+  "flag": "FLAG_HHID_ROUTE_113_TM_DOUBLE_TEAM",
+  "ext_flag_n": 1410
+ },
+ {
+  "map": "Route113",
+  "x": 73,
+  "y": 3,
+  "item": "ITEM_NUGGET",
+  "flag": "FLAG_HHID_ROUTE_113_NUGGET",
+  "ext_flag_n": 1411
+ },
+ {
+  "map": "Route114",
+  "x": 20,
+  "y": 57,
+  "item": "ITEM_CARBOS",
+  "flag": "FLAG_HHID_ROUTE_114_CARBOS",
+  "ext_flag_n": 1412
+ },
+ {
+  "map": "Route114",
+  "x": 7,
+  "y": 30,
+  "item": "ITEM_REVIVE",
+  "flag": "FLAG_HHID_ROUTE_114_REVIVE",
+  "ext_flag_n": 1413
+ },
+ {
+  "map": "Route115",
+  "x": 15,
+  "y": 49,
+  "item": "ITEM_HEART_SCALE",
+  "flag": "FLAG_HHID_ROUTE_115_HEART_SCALE",
+  "ext_flag_n": 1414
+ },
+ {
+  "map": "Route116",
+  "x": 22,
+  "y": 9,
+  "item": "ITEM_SUPER_POTION",
+  "flag": "FLAG_HHID_ROUTE_116_SUPER_POTION",
+  "ext_flag_n": 1415
+ },
+ {
+  "map": "Route116",
+  "x": 70,
+  "y": 13,
+  "item": "ITEM_BLACK_GLASSES",
+  "flag": "FLAG_HHID_ROUTE_116_BLACK_GLASSES",
+  "ext_flag_n": 1416
+ },
+ {
+  "map": "Route117",
+  "x": 3,
+  "y": 18,
+  "item": "ITEM_REPEL",
+  "flag": "FLAG_HHID_ROUTE_117_REPEL",
+  "ext_flag_n": 1417
+ },
+ {
+  "map": "Route118",
+  "x": 31,
+  "y": 13,
+  "item": "ITEM_IRON",
+  "flag": "FLAG_HHID_ROUTE_118_IRON",
+  "ext_flag_n": 1418
+ },
+ {
+  "map": "Route118",
+  "x": 12,
+  "y": 14,
+  "item": "ITEM_HEART_SCALE",
+  "flag": "FLAG_HHID_ROUTE_118_HEART_SCALE",
+  "ext_flag_n": 1419
+ },
+ {
+  "map": "Route119",
+  "x": 17,
+  "y": 82,
+  "item": "ITEM_CALCIUM",
+  "flag": "FLAG_HHID_ROUTE_119_CALCIUM",
+  "ext_flag_n": 1420
+ },
+ {
+  "map": "Route119",
+  "x": 38,
+  "y": 63,
+  "item": "ITEM_ULTRA_BALL",
+  "flag": "FLAG_HHID_ROUTE_119_ULTRA_BALL",
+  "ext_flag_n": 1421
+ },
+ {
+  "map": "Route119",
+  "x": 26,
+  "y": 120,
+  "item": "ITEM_FULL_HEAL",
+  "flag": "FLAG_HHID_ROUTE_119_FULL_HEAL",
+  "ext_flag_n": 1422
+ },
+ {
+  "map": "Route119",
+  "x": 20,
+  "y": 29,
+  "item": "ITEM_MAX_ETHER",
+  "flag": "FLAG_HHID_ROUTE_119_MAX_ETHER",
+  "ext_flag_n": 1423
+ },
+ {
+  "map": "Route120",
+  "x": 9,
+  "y": 1,
+  "item": "ITEM_RARE_CANDY",
+  "flag": "FLAG_HHID_ROUTE_120_RARE_CANDY_1",
+  "ext_flag_n": 1424
+ },
+ {
+  "map": "Route120",
+  "x": 31,
+  "y": 11,
+  "item": "ITEM_REVIVE",
+  "flag": "FLAG_HHID_ROUTE_120_REVIVE",
+  "ext_flag_n": 1425
+ },
+ {
+  "map": "Route120",
+  "x": 0,
+  "y": 86,
+  "item": "ITEM_RARE_CANDY",
+  "flag": "FLAG_HHID_ROUTE_120_RARE_CANDY_2",
+  "ext_flag_n": 1426
+ },
+ {
+  "map": "Route120",
+  "x": 24,
+  "y": 42,
+  "item": "ITEM_ZINC",
+  "flag": "FLAG_HHID_ROUTE_120_ZINC",
+  "ext_flag_n": 1427
+ },
+ {
+  "map": "Route121",
+  "x": 23,
+  "y": 10,
+  "item": "ITEM_HP_UP",
+  "flag": "FLAG_HHID_ROUTE_121_HP_UP",
+  "ext_flag_n": 1428
+ },
+ {
+  "map": "Route121",
+  "x": 58,
+  "y": 3,
+  "item": "ITEM_NUGGET",
+  "flag": "FLAG_HHID_ROUTE_121_NUGGET",
+  "ext_flag_n": 1429
+ },
+ {
+  "map": "Route121",
+  "x": 72,
+  "y": 5,
+  "item": "ITEM_FULL_HEAL",
+  "flag": "FLAG_HHID_ROUTE_121_FULL_HEAL",
+  "ext_flag_n": 1430
+ },
+ {
+  "map": "Route121",
+  "x": 68,
+  "y": 8,
+  "item": "ITEM_MAX_REVIVE",
+  "flag": "FLAG_HHID_ROUTE_121_MAX_REVIVE",
+  "ext_flag_n": 1431
+ },
+ {
+  "map": "Route123",
+  "x": 75,
+  "y": 1,
+  "item": "ITEM_SUPER_REPEL",
+  "flag": "FLAG_HHID_ROUTE_123_SUPER_REPEL",
+  "ext_flag_n": 1432
+ },
+ {
+  "map": "Route123",
+  "x": 12,
+  "y": 1,
+  "item": "ITEM_REVIVE",
+  "flag": "FLAG_HHID_ROUTE_123_REVIVE",
+  "ext_flag_n": 1433
+ },
+ {
+  "map": "Route123",
+  "x": 91,
+  "y": 15,
+  "item": "ITEM_HYPER_POTION",
+  "flag": "FLAG_HHID_ROUTE_123_HYPER_POTION",
+  "ext_flag_n": 1434
+ },
+ {
+  "map": "Route123",
+  "x": 139,
+  "y": 15,
+  "item": "ITEM_PP_UP",
+  "flag": "FLAG_HHID_ROUTE_123_PP_UP",
+  "ext_flag_n": 1435
+ },
+ {
+  "map": "Route123",
+  "x": 138,
+  "y": 18,
+  "item": "ITEM_RARE_CANDY",
+  "flag": "FLAG_HHID_ROUTE_123_RARE_CANDY",
+  "ext_flag_n": 1436
+ },
+ {
+  "map": "Route128",
+  "x": 49,
+  "y": 9,
+  "item": "ITEM_HEART_SCALE",
+  "flag": "FLAG_HHID_ROUTE_128_HEART_SCALE_1",
+  "ext_flag_n": 1437
+ },
+ {
+  "map": "Route128",
+  "x": 57,
+  "y": 21,
+  "item": "ITEM_HEART_SCALE",
+  "flag": "FLAG_HHID_ROUTE_128_HEART_SCALE_2",
+  "ext_flag_n": 1438
+ },
+ {
+  "map": "Route128",
+  "x": 31,
+  "y": 33,
+  "item": "ITEM_HEART_SCALE",
+  "flag": "FLAG_HHID_ROUTE_128_HEART_SCALE_3",
+  "ext_flag_n": 1439
+ }
+]

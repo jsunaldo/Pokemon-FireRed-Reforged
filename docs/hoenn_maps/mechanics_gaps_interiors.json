@@ -1,0 +1,2501 @@
+{
+ "MB_SECRET_BASE_WALL": {
+  "fr_behavior": "MB_NORMAL",
+  "status": "NONE",
+  "note": "secret base wall (secret bases cut)",
+  "total_blocks": 1,
+  "maps": {
+   "SafariZone_Southwest": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      30,
+      7
+     ]
+    ]
+   }
+  }
+ },
+ "MB_MOSSDEEP_GYM_WARP": {
+  "fr_behavior": "MB_REGULAR_WARP",
+  "status": "REMAP",
+  "note": "no FR equivalent",
+  "total_blocks": 13,
+  "maps": {
+   "MossdeepCity_Gym": {
+    "blocks": 13,
+    "first_xy": [
+     [
+      11,
+      3
+     ],
+     [
+      21,
+      6
+     ],
+     [
+      21,
+      10
+     ],
+     [
+      8,
+      12
+     ],
+     [
+      7,
+      18
+     ],
+     [
+      9,
+      18
+     ]
+    ]
+   }
+  }
+ },
+ "MB_MT_PYRE_HOLE": {
+  "fr_behavior": "MB_FALL_WARP",
+  "status": "REMAP",
+  "note": "Mt. Pyre hole -> fall warp",
+  "total_blocks": 8,
+  "maps": {
+   "MtPyre_2F": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      11,
+      9
+     ]
+    ]
+   },
+   "MtPyre_3F": {
+    "blocks": 2,
+    "first_xy": [
+     [
+      6,
+      12
+     ],
+     [
+      10,
+      12
+     ]
+    ]
+   },
+   "MtPyre_4F": {
+    "blocks": 2,
+    "first_xy": [
+     [
+      9,
+      10
+     ],
+     [
+      2,
+      12
+     ]
+    ]
+   },
+   "MtPyre_5F": {
+    "blocks": 2,
+    "first_xy": [
+     [
+      12,
+      10
+     ],
+     [
+      12,
+      12
+     ]
+    ]
+   },
+   "MtPyre_6F": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      1,
+      10
+     ]
+    ]
+   }
+  }
+ },
+ "MB_SHOAL_CAVE_ENTRANCE": {
+  "fr_behavior": "MB_NORMAL",
+  "status": "NONE",
+  "note": "Shoal Cave tide entrance",
+  "total_blocks": 2,
+  "maps": {
+   "ShoalCave_HighTideEntranceRoom": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      20,
+      30
+     ]
+    ]
+   },
+   "ShoalCave_LowTideEntranceRoom": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      20,
+      30
+     ]
+    ]
+   }
+  }
+ },
+ "MB_ASHGRASS": {
+  "fr_behavior": "MB_TALL_GRASS",
+  "status": "REMAP",
+  "note": "ash grass (collect Soot) -> tall grass; no soot, ash puff effect lost",
+  "total_blocks": 17,
+  "maps": {
+   "JaggedPass": {
+    "blocks": 17,
+    "first_xy": [
+     [
+      8,
+      10
+     ],
+     [
+      9,
+      10
+     ],
+     [
+      8,
+      11
+     ],
+     [
+      9,
+      11
+     ],
+     [
+      8,
+      12
+     ],
+     [
+      9,
+      12
+     ]
+    ]
+   }
+  }
+ },
+ "MB_LAVARIDGE_GYM_B1F_WARP": {
+  "fr_behavior": "MB_REGULAR_WARP",
+  "status": "REMAP",
+  "note": "no FR equivalent",
+  "total_blocks": 15,
+  "maps": {
+   "LavaridgeTown_Gym_B1F": {
+    "blocks": 15,
+    "first_xy": [
+     [
+      7,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      12,
+      3
+     ],
+     [
+      0,
+      6
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      8,
+      9
+     ]
+    ]
+   }
+  }
+ },
+ "MB_JUMP_SOUTHEAST": {
+  "fr_behavior": "MB_JUMP_SOUTH",
+  "status": "REMAP",
+  "note": "diagonal ledge end -> south hop",
+  "total_blocks": 16,
+  "maps": {
+   "JaggedPass": {
+    "blocks": 4,
+    "first_xy": [
+     [
+      17,
+      11
+     ],
+     [
+      19,
+      16
+     ],
+     [
+      19,
+      26
+     ],
+     [
+      19,
+      28
+     ]
+    ]
+   },
+   "RusturfTunnel": {
+    "blocks": 12,
+    "first_xy": [
+     [
+      15,
+      1
+     ],
+     [
+      22,
+      1
+     ],
+     [
+      18,
+      8
+     ],
+     [
+      12,
+      9
+     ],
+     [
+      22,
+      9
+     ],
+     [
+      18,
+      12
+     ]
+    ]
+   }
+  }
+ },
+ "MB_JUMP_SOUTHWEST": {
+  "fr_behavior": "MB_JUMP_SOUTH",
+  "status": "REMAP",
+  "note": "diagonal ledge end -> south hop",
+  "total_blocks": 21,
+  "maps": {
+   "GraniteCave_B2F": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      10,
+      5
+     ]
+    ]
+   },
+   "JaggedPass": {
+    "blocks": 4,
+    "first_xy": [
+     [
+      10,
+      11
+     ],
+     [
+      8,
+      16
+     ],
+     [
+      10,
+      23
+     ],
+     [
+      8,
+      30
+     ]
+    ]
+   },
+   "RusturfTunnel": {
+    "blocks": 12,
+    "first_xy": [
+     [
+      13,
+      1
+     ],
+     [
+      18,
+      1
+     ],
+     [
+      15,
+      8
+     ],
+     [
+      11,
+      9
+     ],
+     [
+      21,
+      9
+     ],
+     [
+      16,
+      12
+     ]
+    ]
+   },
+   "SafariZone_Southwest": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      14,
+      28
+     ]
+    ]
+   },
+   "ShoalCave_HighTideEntranceRoom": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      26,
+      5
+     ]
+    ]
+   },
+   "ShoalCave_LowTideEntranceRoom": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      26,
+      5
+     ]
+    ]
+   },
+   "VictoryRoad_1F": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      17,
+      38
+     ]
+    ]
+   }
+  }
+ },
+ "MB_LAVARIDGE_GYM_1F_WARP": {
+  "fr_behavior": "MB_LAVARIDGE_1F_WARP",
+  "status": "REMAP",
+  "note": "no FR equivalent",
+  "total_blocks": 20,
+  "maps": {
+   "LavaridgeTown_Gym_1F": {
+    "blocks": 20,
+    "first_xy": [
+     [
+      5,
+      2
+     ],
+     [
+      7,
+      2
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      12,
+      3
+     ],
+     [
+      0,
+      6
+     ],
+     [
+      5,
+      6
+     ]
+    ]
+   }
+  }
+ },
+ "MB_POKEBLOCK_FEEDER": {
+  "fr_behavior": "MB_NORMAL",
+  "status": "NONE",
+  "note": "no FR equivalent",
+  "total_blocks": 11,
+  "maps": {
+   "SafariZone_North": {
+    "blocks": 2,
+    "first_xy": [
+     [
+      32,
+      26
+     ],
+     [
+      5,
+      34
+     ]
+    ]
+   },
+   "SafariZone_Northeast": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      5,
+      22
+     ]
+    ]
+   },
+   "SafariZone_Northwest": {
+    "blocks": 3,
+    "first_xy": [
+     [
+      4,
+      7
+     ],
+     [
+      33,
+      15
+     ],
+     [
+      31,
+      29
+     ]
+    ]
+   },
+   "SafariZone_South": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      24,
+      30
+     ]
+    ]
+   },
+   "SafariZone_Southeast": {
+    "blocks": 3,
+    "first_xy": [
+     [
+      29,
+      11
+     ],
+     [
+      25,
+      21
+     ],
+     [
+      19,
+      33
+     ]
+    ]
+   },
+   "SafariZone_Southwest": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      18,
+      16
+     ]
+    ]
+   }
+  }
+ },
+ "MB_SLOT_MACHINE": {
+  "fr_behavior": "MB_NORMAL",
+  "status": "NONE",
+  "note": "no FR equivalent",
+  "total_blocks": 20,
+  "maps": {
+   "MauvilleCity_GameCorner": {
+    "blocks": 20,
+    "first_xy": [
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      8,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      3,
+      6
+     ]
+    ]
+   }
+  }
+ },
+ "MB_ROULETTE": {
+  "fr_behavior": "MB_NORMAL",
+  "status": "NONE",
+  "note": "no FR equivalent",
+  "total_blocks": 12,
+  "maps": {
+   "MauvilleCity_GameCorner": {
+    "blocks": 12,
+    "first_xy": [
+     [
+      14,
+      6
+     ],
+     [
+      15,
+      6
+     ],
+     [
+      18,
+      6
+     ],
+     [
+      19,
+      6
+     ],
+     [
+      14,
+      7
+     ],
+     [
+      15,
+      7
+     ]
+    ]
+   }
+  }
+ },
+ "MB_TRICK_HOUSE_PUZZLE_DOOR": {
+  "fr_behavior": "MB_NORMAL",
+  "status": "NONE",
+  "note": "no FR equivalent",
+  "total_blocks": 1,
+  "maps": {
+   "Route110_TrickHousePuzzle1": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      13,
+      1
+     ]
+    ]
+   }
+  }
+ },
+ "MB_HOLDS_SMALL_DECORATION": {
+  "fr_behavior": "MB_NORMAL",
+  "status": "NONE",
+  "note": "no FR equivalent",
+  "total_blocks": 34,
+  "maps": {
+   "LittlerootTown_BrendansHouse_2F": {
+    "blocks": 12,
+    "first_xy": [
+     [
+      4,
+      3
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      7,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      7,
+      4
+     ]
+    ]
+   },
+   "LittlerootTown_MaysHouse_1F": {
+    "blocks": 10,
+    "first_xy": [
+     [
+      4,
+      6
+     ],
+     [
+      9,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      9,
+      7
+     ],
+     [
+      4,
+      8
+     ],
+     [
+      5,
+      8
+     ]
+    ]
+   },
+   "LittlerootTown_MaysHouse_2F": {
+    "blocks": 12,
+    "first_xy": [
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      4,
+      4
+     ]
+    ]
+   }
+  }
+ },
+ "MB_IMPASSABLE_SOUTH_AND_NORTH": {
+  "fr_behavior": "MB_NORMAL",
+  "status": "NONE",
+  "note": "two-way impassable",
+  "total_blocks": 3,
+  "maps": {
+   "LittlerootTown_BrendansHouse_2F": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      1,
+      4
+     ]
+    ]
+   },
+   "LittlerootTown_MaysHouse_2F": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      7,
+      4
+     ]
+    ]
+   },
+   "VerdanturfTown_WandasHouse": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      15,
+      2
+     ]
+    ]
+   }
+  }
+ },
+ "MB_HOLDS_LARGE_DECORATION": {
+  "fr_behavior": "MB_NORMAL",
+  "status": "NONE",
+  "note": "no FR equivalent",
+  "total_blocks": 8,
+  "maps": {
+   "LittlerootTown_BrendansHouse_2F": {
+    "blocks": 4,
+    "first_xy": [
+     [
+      5,
+      4
+     ],
+     [
+      6,
+      4
+     ],
+     [
+      5,
+      5
+     ],
+     [
+      6,
+      5
+     ]
+    ]
+   },
+   "LittlerootTown_MaysHouse_2F": {
+    "blocks": 4,
+    "first_xy": [
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      5
+     ]
+    ]
+   }
+  }
+ },
+ "MB_MUDDY_SLOPE": {
+  "fr_behavior": "MB_NORMAL",
+  "status": "NONE",
+  "note": "mud slope (Mach Bike only) -> normal",
+  "total_blocks": 4,
+  "maps": {
+   "GraniteCave_B1F": {
+    "blocks": 2,
+    "first_xy": [
+     [
+      9,
+      9
+     ],
+     [
+      9,
+      10
+     ]
+    ]
+   },
+   "SafariZone_Southwest": {
+    "blocks": 2,
+    "first_xy": [
+     [
+      8,
+      2
+     ],
+     [
+      8,
+      3
+     ]
+    ]
+   }
+  }
+ },
+ "MB_BUMPY_SLOPE": {
+  "fr_behavior": "MB_NORMAL",
+  "status": "NONE",
+  "note": "bumpy slope (Acro Bike hop) -> normal",
+  "total_blocks": 17,
+  "maps": {
+   "JaggedPass": {
+    "blocks": 14,
+    "first_xy": [
+     [
+      18,
+      8
+     ],
+     [
+      18,
+      9
+     ],
+     [
+      21,
+      10
+     ],
+     [
+      21,
+      11
+     ],
+     [
+      22,
+      16
+     ],
+     [
+      22,
+      17
+     ]
+    ]
+   },
+   "SafariZone_North": {
+    "blocks": 3,
+    "first_xy": [
+     [
+      22,
+      21
+     ],
+     [
+      22,
+      22
+     ],
+     [
+      22,
+      23
+     ]
+    ]
+   }
+  }
+ },
+ "MB_CRACKED_FLOOR": {
+  "fr_behavior": "MB_NORMAL",
+  "status": "NONE",
+  "note": "cracked floor",
+  "total_blocks": 62,
+  "maps": {
+   "GraniteCave_B1F": {
+    "blocks": 62,
+    "first_xy": [
+     [
+      2,
+      1
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      6,
+      1
+     ],
+     [
+      7,
+      1
+     ]
+    ]
+   }
+  }
+ },
+ "MB_ISOLATED_HORIZONTAL_RAIL": {
+  "fr_behavior": "MB_NORMAL",
+  "status": "NONE",
+  "note": "Acro Bike rail -> normal",
+  "total_blocks": 2,
+  "maps": {
+   "SafariZone_South": {
+    "blocks": 2,
+    "first_xy": [
+     [
+      22,
+      4
+     ],
+     [
+      20,
+      6
+     ]
+    ]
+   }
+  }
+ },
+ "MB_HORIZONTAL_RAIL": {
+  "fr_behavior": "MB_NORMAL",
+  "status": "NONE",
+  "note": "Acro Bike rail -> normal",
+  "total_blocks": 11,
+  "maps": {
+   "SafariZone_South": {
+    "blocks": 11,
+    "first_xy": [
+     [
+      22,
+      3
+     ],
+     [
+      23,
+      3
+     ],
+     [
+      24,
+      3
+     ],
+     [
+      25,
+      3
+     ],
+     [
+      20,
+      5
+     ],
+     [
+      21,
+      5
+     ]
+    ]
+   }
+  }
+ },
+ "MB_PICTURE_BOOK_SHELF": {
+  "fr_behavior": "MB_BOOKSHELF",
+  "status": "REMAP",
+  "note": "no FR equivalent",
+  "total_blocks": 21,
+  "maps": {
+   "DewfordTown_Hall": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      0,
+      1
+     ]
+    ]
+   },
+   "DewfordTown_House1": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      8,
+      1
+     ]
+    ]
+   },
+   "LavaridgeTown_House": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      8,
+      1
+     ]
+    ]
+   },
+   "LilycoveCity_PokemonTrainerFanClub": {
+    "blocks": 2,
+    "first_xy": [
+     [
+      2,
+      1
+     ],
+     [
+      11,
+      8
+     ]
+    ]
+   },
+   "MossdeepCity_House4": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      1,
+      1
+     ]
+    ]
+   },
+   "MossdeepCity_StevensHouse": {
+    "blocks": 2,
+    "first_xy": [
+     [
+      9,
+      1
+     ],
+     [
+      10,
+      1
+     ]
+    ]
+   },
+   "PacifidlogTown_House2": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      8,
+      1
+     ]
+    ]
+   },
+   "PacifidlogTown_House4": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      8,
+      1
+     ]
+    ]
+   },
+   "PetalburgCity_House2": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      1,
+      1
+     ]
+    ]
+   },
+   "Route111_OldLadysRestStop": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      8,
+      1
+     ]
+    ]
+   },
+   "RustboroCity_Flat1_2F": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      12,
+      1
+     ]
+    ]
+   },
+   "RustboroCity_Flat2_3F": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      7,
+      1
+     ]
+    ]
+   },
+   "RustboroCity_House1": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      11,
+      1
+     ]
+    ]
+   },
+   "RustboroCity_House2": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      2,
+      1
+     ]
+    ]
+   },
+   "RustboroCity_House3": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      2,
+      1
+     ]
+    ]
+   },
+   "SlateportCity_NameRatersHouse": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      1,
+      1
+     ]
+    ]
+   },
+   "SlateportCity_PokemonFanClub": {
+    "blocks": 2,
+    "first_xy": [
+     [
+      12,
+      2
+     ],
+     [
+      13,
+      2
+     ]
+    ]
+   },
+   "VerdanturfTown_WandasHouse": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      13,
+      1
+     ]
+    ]
+   }
+  }
+ },
+ "MB_BOOKSHELF": {
+  "fr_behavior": "MB_BOOKSHELF",
+  "status": "REMAP",
+  "note": "no FR equivalent",
+  "total_blocks": 34,
+  "maps": {
+   "DewfordTown_House1": {
+    "blocks": 2,
+    "first_xy": [
+     [
+      6,
+      1
+     ],
+     [
+      7,
+      1
+     ]
+    ]
+   },
+   "LavaridgeTown_House": {
+    "blocks": 2,
+    "first_xy": [
+     [
+      6,
+      1
+     ],
+     [
+      7,
+      1
+     ]
+    ]
+   },
+   "LilycoveCity_PokemonTrainerFanClub": {
+    "blocks": 2,
+    "first_xy": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ]
+   },
+   "MossdeepCity_House4": {
+    "blocks": 2,
+    "first_xy": [
+     [
+      8,
+      1
+     ],
+     [
+      9,
+      1
+     ]
+    ]
+   },
+   "PetalburgCity_House2": {
+    "blocks": 2,
+    "first_xy": [
+     [
+      8,
+      1
+     ],
+     [
+      9,
+      1
+     ]
+    ]
+   },
+   "Route111_OldLadysRestStop": {
+    "blocks": 2,
+    "first_xy": [
+     [
+      6,
+      1
+     ],
+     [
+      7,
+      1
+     ]
+    ]
+   },
+   "Route114_FossilManiacsHouse": {
+    "blocks": 2,
+    "first_xy": [
+     [
+      7,
+      2
+     ],
+     [
+      8,
+      2
+     ]
+    ]
+   },
+   "RustboroCity_CuttersHouse": {
+    "blocks": 2,
+    "first_xy": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ]
+   },
+   "RustboroCity_Flat2_3F": {
+    "blocks": 2,
+    "first_xy": [
+     [
+      5,
+      1
+     ],
+     [
+      6,
+      1
+     ]
+    ]
+   },
+   "RustboroCity_House2": {
+    "blocks": 2,
+    "first_xy": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ]
+   },
+   "RustboroCity_House3": {
+    "blocks": 2,
+    "first_xy": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ]
+   },
+   "SlateportCity_NameRatersHouse": {
+    "blocks": 2,
+    "first_xy": [
+     [
+      8,
+      1
+     ],
+     [
+      9,
+      1
+     ]
+    ]
+   },
+   "SlateportCity_PokemonFanClub": {
+    "blocks": 2,
+    "first_xy": [
+     [
+      0,
+      2
+     ],
+     [
+      1,
+      2
+     ]
+    ]
+   },
+   "SootopolisCity_House2": {
+    "blocks": 2,
+    "first_xy": [
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      1
+     ]
+    ]
+   },
+   "SootopolisCity_House5": {
+    "blocks": 2,
+    "first_xy": [
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      1
+     ]
+    ]
+   },
+   "SootopolisCity_LotadAndSeedotHouse": {
+    "blocks": 2,
+    "first_xy": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ]
+   },
+   "VerdanturfTown_WandasHouse": {
+    "blocks": 2,
+    "first_xy": [
+     [
+      10,
+      1
+     ],
+     [
+      11,
+      1
+     ]
+    ]
+   }
+  }
+ },
+ "MB_POKEMON_CENTER_BOOKSHELF": {
+  "fr_behavior": "MB_BOOKSHELF",
+  "status": "REMAP",
+  "note": "no FR equivalent",
+  "total_blocks": 28,
+  "maps": {
+   "DewfordTown_PokemonCenter_1F": {
+    "blocks": 2,
+    "first_xy": [
+     [
+      2,
+      1
+     ],
+     [
+      3,
+      1
+     ]
+    ]
+   },
+   "EverGrandeCity_PokemonCenter_1F": {
+    "blocks": 2,
+    "first_xy": [
+     [
+      2,
+      1
+     ],
+     [
+      3,
+      1
+     ]
+    ]
+   },
+   "FallarborTown_PokemonCenter_1F": {
+    "blocks": 2,
+    "first_xy": [
+     [
+      2,
+      1
+     ],
+     [
+      3,
+      1
+     ]
+    ]
+   },
+   "FortreeCity_PokemonCenter_1F": {
+    "blocks": 2,
+    "first_xy": [
+     [
+      2,
+      1
+     ],
+     [
+      3,
+      1
+     ]
+    ]
+   },
+   "LilycoveCity_PokemonCenter_1F": {
+    "blocks": 2,
+    "first_xy": [
+     [
+      2,
+      1
+     ],
+     [
+      3,
+      1
+     ]
+    ]
+   },
+   "MauvilleCity_PokemonCenter_1F": {
+    "blocks": 2,
+    "first_xy": [
+     [
+      2,
+      1
+     ],
+     [
+      3,
+      1
+     ]
+    ]
+   },
+   "MossdeepCity_PokemonCenter_1F": {
+    "blocks": 2,
+    "first_xy": [
+     [
+      2,
+      1
+     ],
+     [
+      3,
+      1
+     ]
+    ]
+   },
+   "OldaleTown_PokemonCenter_1F": {
+    "blocks": 2,
+    "first_xy": [
+     [
+      2,
+      1
+     ],
+     [
+      3,
+      1
+     ]
+    ]
+   },
+   "PacifidlogTown_PokemonCenter_1F": {
+    "blocks": 2,
+    "first_xy": [
+     [
+      2,
+      1
+     ],
+     [
+      3,
+      1
+     ]
+    ]
+   },
+   "PetalburgCity_PokemonCenter_1F": {
+    "blocks": 2,
+    "first_xy": [
+     [
+      2,
+      1
+     ],
+     [
+      3,
+      1
+     ]
+    ]
+   },
+   "RustboroCity_PokemonCenter_1F": {
+    "blocks": 2,
+    "first_xy": [
+     [
+      2,
+      1
+     ],
+     [
+      3,
+      1
+     ]
+    ]
+   },
+   "SlateportCity_PokemonCenter_1F": {
+    "blocks": 2,
+    "first_xy": [
+     [
+      2,
+      1
+     ],
+     [
+      3,
+      1
+     ]
+    ]
+   },
+   "SootopolisCity_PokemonCenter_1F": {
+    "blocks": 2,
+    "first_xy": [
+     [
+      2,
+      1
+     ],
+     [
+      3,
+      1
+     ]
+    ]
+   },
+   "VerdanturfTown_PokemonCenter_1F": {
+    "blocks": 2,
+    "first_xy": [
+     [
+      2,
+      1
+     ],
+     [
+      3,
+      1
+     ]
+    ]
+   }
+  }
+ },
+ "MB_TRASH_CAN": {
+  "fr_behavior": "MB_TRASH_BIN",
+  "status": "REMAP",
+  "note": "no FR equivalent",
+  "total_blocks": 7,
+  "maps": {
+   "MauvilleCity_GameCorner": {
+    "blocks": 2,
+    "first_xy": [
+     [
+      2,
+      2
+     ],
+     [
+      21,
+      4
+     ]
+    ]
+   },
+   "MtChimney_CableCarStation": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      12,
+      9
+     ]
+    ]
+   },
+   "Route112_CableCarStation": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      12,
+      9
+     ]
+    ]
+   },
+   "RustboroCity_DevonCorp_2F": {
+    "blocks": 2,
+    "first_xy": [
+     [
+      1,
+      4
+     ],
+     [
+      7,
+      5
+     ]
+    ]
+   },
+   "SlateportCity_SternsShipyard_2F": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      7,
+      11
+     ]
+    ]
+   }
+  }
+ },
+ "MB_SHOP_SHELF": {
+  "fr_behavior": "MB_POKEMART_SHELF",
+  "status": "REMAP",
+  "note": "no FR equivalent",
+  "total_blocks": 237,
+  "maps": {
+   "FallarborTown_Mart": {
+    "blocks": 16,
+    "first_xy": [
+     [
+      3,
+      1
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      6,
+      1
+     ],
+     [
+      7,
+      1
+     ],
+     [
+      8,
+      1
+     ]
+    ]
+   },
+   "FortreeCity_Mart": {
+    "blocks": 16,
+    "first_xy": [
+     [
+      3,
+      1
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      6,
+      1
+     ],
+     [
+      7,
+      1
+     ],
+     [
+      8,
+      1
+     ]
+    ]
+   },
+   "LavaridgeTown_HerbShop": {
+    "blocks": 8,
+    "first_xy": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      7,
+      1
+     ],
+     [
+      8,
+      1
+     ],
+     [
+      9,
+      1
+     ],
+     [
+      10,
+      3
+     ]
+    ]
+   },
+   "LavaridgeTown_Mart": {
+    "blocks": 16,
+    "first_xy": [
+     [
+      3,
+      1
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      6,
+      1
+     ],
+     [
+      7,
+      1
+     ],
+     [
+      8,
+      1
+     ]
+    ]
+   },
+   "LilycoveCity_DepartmentStore_2F": {
+    "blocks": 12,
+    "first_xy": [
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      14,
+      4
+     ],
+     [
+      15,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      5
+     ]
+    ]
+   },
+   "LilycoveCity_DepartmentStore_3F": {
+    "blocks": 15,
+    "first_xy": [
+     [
+      8,
+      1
+     ],
+     [
+      9,
+      1
+     ],
+     [
+      10,
+      1
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      14,
+      4
+     ]
+    ]
+   },
+   "LilycoveCity_DepartmentStore_4F": {
+    "blocks": 12,
+    "first_xy": [
+     [
+      1,
+      5
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      13,
+      5
+     ],
+     [
+      14,
+      5
+     ],
+     [
+      15,
+      5
+     ],
+     [
+      16,
+      5
+     ]
+    ]
+   },
+   "LilycoveCity_DepartmentStore_5F": {
+    "blocks": 14,
+    "first_xy": [
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      7,
+      5
+     ]
+    ]
+   },
+   "MauvilleCity_Mart": {
+    "blocks": 16,
+    "first_xy": [
+     [
+      3,
+      1
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      6,
+      1
+     ],
+     [
+      7,
+      1
+     ],
+     [
+      8,
+      1
+     ]
+    ]
+   },
+   "MossdeepCity_Mart": {
+    "blocks": 16,
+    "first_xy": [
+     [
+      3,
+      1
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      6,
+      1
+     ],
+     [
+      7,
+      1
+     ],
+     [
+      8,
+      1
+     ]
+    ]
+   },
+   "OldaleTown_Mart": {
+    "blocks": 16,
+    "first_xy": [
+     [
+      3,
+      1
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      6,
+      1
+     ],
+     [
+      7,
+      1
+     ],
+     [
+      8,
+      1
+     ]
+    ]
+   },
+   "PetalburgCity_Mart": {
+    "blocks": 16,
+    "first_xy": [
+     [
+      3,
+      1
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      6,
+      1
+     ],
+     [
+      7,
+      1
+     ],
+     [
+      8,
+      1
+     ]
+    ]
+   },
+   "RustboroCity_Mart": {
+    "blocks": 16,
+    "first_xy": [
+     [
+      3,
+      1
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      6,
+      1
+     ],
+     [
+      7,
+      1
+     ],
+     [
+      8,
+      1
+     ]
+    ]
+   },
+   "SlateportCity_Mart": {
+    "blocks": 16,
+    "first_xy": [
+     [
+      3,
+      1
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      6,
+      1
+     ],
+     [
+      7,
+      1
+     ],
+     [
+      8,
+      1
+     ]
+    ]
+   },
+   "SootopolisCity_Mart": {
+    "blocks": 16,
+    "first_xy": [
+     [
+      3,
+      1
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      6,
+      1
+     ],
+     [
+      7,
+      1
+     ],
+     [
+      8,
+      1
+     ]
+    ]
+   },
+   "VerdanturfTown_Mart": {
+    "blocks": 16,
+    "first_xy": [
+     [
+      3,
+      1
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      6,
+      1
+     ],
+     [
+      7,
+      1
+     ],
+     [
+      8,
+      1
+     ]
+    ]
+   }
+  }
+ },
+ "MB_BLUEPRINT": {
+  "fr_behavior": "MB_BLUEPRINTS",
+  "status": "REMAP",
+  "note": "no FR equivalent",
+  "total_blocks": 32,
+  "maps": {
+   "MossdeepCity_SpaceCenter_1F": {
+    "blocks": 16,
+    "first_xy": [
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      5
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      3,
+      6
+     ]
+    ]
+   },
+   "RustboroCity_DevonCorp_2F": {
+    "blocks": 4,
+    "first_xy": [
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      5
+     ]
+    ]
+   },
+   "SlateportCity_SternsShipyard_1F": {
+    "blocks": 4,
+    "first_xy": [
+     [
+      4,
+      6
+     ],
+     [
+      5,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      5,
+      7
+     ]
+    ]
+   },
+   "SlateportCity_SternsShipyard_2F": {
+    "blocks": 8,
+    "first_xy": [
+     [
+      9,
+      3
+     ],
+     [
+      10,
+      3
+     ],
+     [
+      13,
+      3
+     ],
+     [
+      14,
+      3
+     ],
+     [
+      9,
+      4
+     ],
+     [
+      10,
+      4
+     ]
+    ]
+   }
+  }
+ },
+ "MB_CABLE_BOX_RESULTS_2": {
+  "fr_behavior": "MB_BATTLE_RECORDS",
+  "status": "REMAP",
+  "note": "no FR equivalent",
+  "total_blocks": 16,
+  "maps": {
+   "DewfordTown_PokemonCenter_2F": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      12,
+      4
+     ]
+    ]
+   },
+   "EverGrandeCity_PokemonCenter_2F": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      12,
+      4
+     ]
+    ]
+   },
+   "EverGrandeCity_PokemonLeague_2F": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      12,
+      4
+     ]
+    ]
+   },
+   "FallarborTown_PokemonCenter_2F": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      12,
+      4
+     ]
+    ]
+   },
+   "FortreeCity_PokemonCenter_2F": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      12,
+      4
+     ]
+    ]
+   },
+   "LavaridgeTown_PokemonCenter_2F": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      12,
+      4
+     ]
+    ]
+   },
+   "LilycoveCity_PokemonCenter_2F": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      12,
+      4
+     ]
+    ]
+   },
+   "MauvilleCity_PokemonCenter_2F": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      12,
+      4
+     ]
+    ]
+   },
+   "MossdeepCity_PokemonCenter_2F": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      12,
+      4
+     ]
+    ]
+   },
+   "OldaleTown_PokemonCenter_2F": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      12,
+      4
+     ]
+    ]
+   },
+   "PacifidlogTown_PokemonCenter_2F": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      12,
+      4
+     ]
+    ]
+   },
+   "PetalburgCity_PokemonCenter_2F": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      12,
+      4
+     ]
+    ]
+   },
+   "RustboroCity_PokemonCenter_2F": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      12,
+      4
+     ]
+    ]
+   },
+   "SlateportCity_PokemonCenter_2F": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      12,
+      4
+     ]
+    ]
+   },
+   "SootopolisCity_PokemonCenter_2F": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      12,
+      4
+     ]
+    ]
+   },
+   "VerdanturfTown_PokemonCenter_2F": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      12,
+      4
+     ]
+    ]
+   }
+  }
+ },
+ "MB_WIRELESS_BOX_RESULTS": {
+  "fr_behavior": "MB_CABLE_CLUB_WIRELESS_MONITOR",
+  "status": "REMAP",
+  "note": "no FR equivalent",
+  "total_blocks": 16,
+  "maps": {
+   "DewfordTown_PokemonCenter_2F": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      8,
+      4
+     ]
+    ]
+   },
+   "EverGrandeCity_PokemonCenter_2F": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      8,
+      4
+     ]
+    ]
+   },
+   "EverGrandeCity_PokemonLeague_2F": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      8,
+      4
+     ]
+    ]
+   },
+   "FallarborTown_PokemonCenter_2F": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      8,
+      4
+     ]
+    ]
+   },
+   "FortreeCity_PokemonCenter_2F": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      8,
+      4
+     ]
+    ]
+   },
+   "LavaridgeTown_PokemonCenter_2F": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      8,
+      4
+     ]
+    ]
+   },
+   "LilycoveCity_PokemonCenter_2F": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      8,
+      4
+     ]
+    ]
+   },
+   "MauvilleCity_PokemonCenter_2F": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      8,
+      4
+     ]
+    ]
+   },
+   "MossdeepCity_PokemonCenter_2F": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      8,
+      4
+     ]
+    ]
+   },
+   "OldaleTown_PokemonCenter_2F": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      8,
+      4
+     ]
+    ]
+   },
+   "PacifidlogTown_PokemonCenter_2F": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      8,
+      4
+     ]
+    ]
+   },
+   "PetalburgCity_PokemonCenter_2F": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      8,
+      4
+     ]
+    ]
+   },
+   "RustboroCity_PokemonCenter_2F": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      8,
+      4
+     ]
+    ]
+   },
+   "SlateportCity_PokemonCenter_2F": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      8,
+      4
+     ]
+    ]
+   },
+   "SootopolisCity_PokemonCenter_2F": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      8,
+      4
+     ]
+    ]
+   },
+   "VerdanturfTown_PokemonCenter_2F": {
+    "blocks": 1,
+    "first_xy": [
+     [
+      8,
+      4
+     ]
+    ]
+   }
+  }
+ }
+}

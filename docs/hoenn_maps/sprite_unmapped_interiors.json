@@ -1,0 +1,174 @@
+{
+ "OBJ_EVENT_GFX_ZIGZAGOON_2": [
+  "DewfordTown_House1",
+  "FortreeCity_House1",
+  "FortreeCity_House5",
+  "LavaridgeTown_House",
+  "SlateportCity_PokemonFanClub"
+ ],
+ "OBJ_EVENT_GFX_TEALA": [
+  "DewfordTown_PokemonCenter_2F",
+  "EverGrandeCity_PokemonCenter_2F",
+  "EverGrandeCity_PokemonLeague_2F",
+  "FallarborTown_PokemonCenter_2F",
+  "FortreeCity_PokemonCenter_2F",
+  "LavaridgeTown_PokemonCenter_2F",
+  "LilycoveCity_ContestLobby",
+  "LilycoveCity_DepartmentStoreElevator",
+  "LilycoveCity_PokemonCenter_2F",
+  "MauvilleCity_PokemonCenter_2F",
+  "MossdeepCity_PokemonCenter_2F",
+  "OldaleTown_PokemonCenter_2F",
+  "PacifidlogTown_PokemonCenter_2F",
+  "PetalburgCity_PokemonCenter_2F",
+  "RustboroCity_PokemonCenter_2F",
+  "SlateportCity_PokemonCenter_2F",
+  "SootopolisCity_PokemonCenter_2F",
+  "VerdanturfTown_PokemonCenter_2F"
+ ],
+ "OBJ_EVENT_GFX_MYSTERY_GIFT_MAN": [
+  "DewfordTown_PokemonCenter_2F",
+  "EverGrandeCity_PokemonCenter_2F",
+  "EverGrandeCity_PokemonLeague_2F",
+  "FallarborTown_PokemonCenter_2F",
+  "FortreeCity_PokemonCenter_2F",
+  "LavaridgeTown_PokemonCenter_2F",
+  "LilycoveCity_PokemonCenter_2F",
+  "MauvilleCity_PokemonCenter_2F",
+  "MossdeepCity_PokemonCenter_2F",
+  "OldaleTown_PokemonCenter_2F",
+  "PacifidlogTown_PokemonCenter_2F",
+  "PetalburgCity_PokemonCenter_2F",
+  "RustboroCity_PokemonCenter_2F",
+  "SlateportCity_PokemonCenter_2F",
+  "SootopolisCity_PokemonCenter_2F",
+  "VerdanturfTown_PokemonCenter_2F"
+ ],
+ "OBJ_EVENT_GFX_VAR_0": [
+  "EverGrandeCity_ChampionsRoom",
+  "LilycoveCity_PokemonCenter_1F",
+  "LittlerootTown_BrendansHouse_2F",
+  "LittlerootTown_MaysHouse_2F",
+  "LittlerootTown_ProfessorBirchsLab",
+  "MauvilleCity_PokemonCenter_1F",
+  "MossdeepCity_GameCorner_B1F",
+  "SootopolisCity_MysteryEventsHouse_B1F"
+ ],
+ "OBJ_EVENT_GFX_SKITTY": [
+  "FallarborTown_Mart",
+  "MossdeepCity_House4",
+  "RustboroCity_Flat2_1F",
+  "SlateportCity_PokemonFanClub"
+ ],
+ "OBJ_EVENT_GFX_WINGULL": [
+  "FortreeCity_House4",
+  "MossdeepCity_House2",
+  "Route104_MrBrineysHouse",
+  "Route119_House",
+  "RusturfTunnel"
+ ],
+ "OBJ_EVENT_GFX_AZUMARILL": [
+  "LilycoveCity_DepartmentStore_1F",
+  "SlateportCity_PokemonFanClub",
+  "SootopolisCity_House4"
+ ],
+ "OBJ_EVENT_GFX_SS_TIDAL": [
+  "LilycoveCity_Harbor",
+  "SlateportCity_Harbor"
+ ],
+ "OBJ_EVENT_GFX_KECLEON": [
+  "LilycoveCity_House1",
+  "SootopolisCity_House1"
+ ],
+ "OBJ_EVENT_GFX_VAR_1": [
+  "LilycoveCity_PokemonCenter_1F",
+  "LittlerootTown_BrendansHouse_2F",
+  "LittlerootTown_MaysHouse_2F"
+ ],
+ "OBJ_EVENT_GFX_VIGOROTH_CARRYING_BOX": [
+  "LittlerootTown_BrendansHouse_1F",
+  "LittlerootTown_MaysHouse_1F"
+ ],
+ "OBJ_EVENT_GFX_VIGOROTH_FACING_AWAY": [
+  "LittlerootTown_BrendansHouse_1F",
+  "LittlerootTown_MaysHouse_1F"
+ ],
+ "OBJ_EVENT_GFX_VAR_2": [
+  "LittlerootTown_BrendansHouse_2F",
+  "LittlerootTown_MaysHouse_2F"
+ ],
+ "OBJ_EVENT_GFX_VAR_3": [
+  "LittlerootTown_BrendansHouse_2F",
+  "LittlerootTown_MaysHouse_2F"
+ ],
+ "OBJ_EVENT_GFX_VAR_4": [
+  "LittlerootTown_BrendansHouse_2F",
+  "LittlerootTown_MaysHouse_2F"
+ ],
+ "OBJ_EVENT_GFX_VAR_5": [
+  "LittlerootTown_BrendansHouse_2F",
+  "LittlerootTown_MaysHouse_2F"
+ ],
+ "OBJ_EVENT_GFX_VAR_6": [
+  "LittlerootTown_BrendansHouse_2F",
+  "LittlerootTown_MaysHouse_2F"
+ ],
+ "OBJ_EVENT_GFX_VAR_7": [
+  "LittlerootTown_BrendansHouse_2F",
+  "LittlerootTown_MaysHouse_2F"
+ ],
+ "OBJ_EVENT_GFX_VAR_8": [
+  "LittlerootTown_BrendansHouse_2F",
+  "LittlerootTown_MaysHouse_2F"
+ ],
+ "OBJ_EVENT_GFX_VAR_9": [
+  "LittlerootTown_BrendansHouse_2F",
+  "LittlerootTown_MaysHouse_2F"
+ ],
+ "OBJ_EVENT_GFX_VAR_A": [
+  "LittlerootTown_BrendansHouse_2F",
+  "LittlerootTown_MaysHouse_2F"
+ ],
+ "OBJ_EVENT_GFX_VAR_B": [
+  "LittlerootTown_BrendansHouse_2F",
+  "LittlerootTown_MaysHouse_2F"
+ ],
+ "OBJ_EVENT_GFX_SWABLU_DOLL": [
+  "LittlerootTown_BrendansHouse_2F"
+ ],
+ "OBJ_EVENT_GFX_PICHU_DOLL": [
+  "LittlerootTown_MaysHouse_2F"
+ ],
+ "OBJ_EVENT_GFX_TRICK_HOUSE_STATUE": [
+  "MossdeepCity_Gym"
+ ],
+ "OBJ_EVENT_GFX_POOCHYENA": [
+  "MtChimney",
+  "MtPyre_Summit"
+ ],
+ "OBJ_EVENT_GFX_CABLE_CAR": [
+  "MtChimney_CableCarStation",
+  "Route112_CableCarStation"
+ ],
+ "OBJ_EVENT_GFX_AZURILL": [
+  "PacifidlogTown_House2"
+ ],
+ "OBJ_EVENT_GFX_SKITTY_DOLL": [
+  "RustboroCity_Flat1_2F"
+ ],
+ "OBJ_EVENT_GFX_TREECKO_DOLL": [
+  "RustboroCity_Flat1_2F"
+ ],
+ "OBJ_EVENT_GFX_TORCHIC_DOLL": [
+  "RustboroCity_Flat1_2F"
+ ],
+ "OBJ_EVENT_GFX_MUDKIP_DOLL": [
+  "RustboroCity_Flat1_2F"
+ ],
+ "OBJ_EVENT_GFX_PIKACHU_DOLL": [
+  "RustboroCity_Flat1_2F"
+ ],
+ "OBJ_EVENT_GFX_SUBMARINE_SHADOW": [
+  "SlateportCity_Harbor"
+ ]
+}
