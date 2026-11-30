@@ -7674,6 +7674,7 @@ const struct Trainer gTrainers[] = {
         .party = ITEM_CUSTOM_MOVES(sParty_LeaderBrockTier2),
     },
     #include "trainers_johto_core.h"
+    #include "trainers_johto_route.h"
     [MAX_TRAINERS_COUNT - 1] = { // pad the table so any valid trainer id indexes real (empty) data
         .trainerName = _(""),
     },

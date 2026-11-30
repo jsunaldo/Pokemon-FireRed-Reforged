@@ -3,7 +3,9 @@
 #include "event_data.h"
 #include "constants/flags.h"
 #include "constants/opponents.h"
+#include "pokemon.h"
 #include "johto_core.h"
+#include "data/route_trainer_scaling.h"
 
 // Johto gym order is free, so level scales with the number of Johto badges held when the fight
 // starts (the badge flag is set AFTER the leader battle, so the first gym fought sees 0).
@@ -75,4 +77,102 @@ u8 JohtoCoreScaleLevel(u16 trainerNum, u8 lvl)
     if (result > MAX_LEVEL)
         result = MAX_LEVEL;
     return result;
+}
+
+// ---------------------------------------------------------------------------------------------------------
+// v3.0 route trainers.
+//
+// JOHTO route/dungeon trainers (ids TRAINER_JOHTO_ROUTE_FIRST..LAST): the top mon sits JOHTO_ROUTE_TRAINER_GAP
+// levels under the NEXT Johto gym ace, so  top = (65 + JohtoBadges + 1) - 8  ->  58 with no badges ... 66 with 8.
+// Every other mon keeps its Crystal Legacy / HnS level gap below its own team's top mon.
+//
+// KANTO route trainers (the ids in route_trainer_scaling.h): from the 2nd badge on the top mon sits
+// KANTO_ROUTE_TRAINER_GAP levels under the next Kanto gym ace (GetKantoNextGymAceLevel(badges), the same
+// numbers the Hard Mode cap uses), so the middle gyms can be done in any order. With 0 or 1 badge, and for
+// the early routes (not in the list), levels are the data's own, so the opening is unchanged.
+// Rematch variants (VS Seeker) only ever go UP to that level, never below their own data.
+//
+// Hard Mode: no scaled route trainer ever exceeds the player's level cap.
+#define JOHTO_ROUTE_TRAINER_GAP   8
+#define KANTO_ROUTE_TRAINER_GAP   3
+#define KANTO_SCALING_MIN_BADGES  2
+
+bool8 IsJohtoRouteScaledTrainer(u16 trainerNum)
+{
+    return trainerNum >= TRAINER_JOHTO_ROUTE_FIRST && trainerNum <= TRAINER_JOHTO_ROUTE_LAST;
+}
+
+u8 GetKantoBadgeCount(void)
+{
+    u16 flag;
+    u8 count = 0;
+
+    for (flag = FLAG_BADGE01_GET; flag <= FLAG_BADGE08_GET; flag++)
+    {
+        if (FlagGet(flag))
+            count++;
+    }
+    return count;
+}
+
+static bool8 TrainerInList(const u16 *list, u32 size, u16 trainerNum)
+{
+    u32 i;
+
+    for (i = 0; i < size; i++)
+    {
+        if (list[i] == trainerNum)
+            return TRUE;
+    }
+    return FALSE;
+}
+
+// target = the team's top-mon level, gap = how far this mon sits under its team's top mon.
+// Hard Mode: the top mon is held at or under the player's level cap (the whole team shifts down with it).
+static u8 FinishRouteLevel(s32 target, s32 gap)
+{
+    s32 result;
+
+    if (FlagGet(FLAG_HARD_MODE))
+    {
+        u8 cap = GetLevelCap();
+
+        if (cap < MAX_LEVEL && target > cap)
+            target = cap;
+    }
+    result = target - gap;
+    if (result < 2)
+        result = 2;
+    if (result > MAX_LEVEL)
+        result = MAX_LEVEL;
+    return result;
+}
+
+u8 JohtoRouteScaleLevel(u16 trainerNum, u8 lvl)
+{
+    s32 target = JOHTO_ACE_BASE + GetJohtoBadgeCount() + 1 - JOHTO_ROUTE_TRAINER_GAP;
+
+    return FinishRouteLevel(target, (s32)GetPartyPeakLevel(trainerNum) - (s32)lvl);
+}
+
+// returns lvl unchanged when the trainer is not a scaled Kanto route trainer (or fewer than 2 badges)
+u8 KantoRouteScaleLevel(u16 trainerNum, u8 lvl)
+{
+    u8 badges = GetKantoBadgeCount();
+    bool8 raiseOnly = FALSE;
+    s32 target, peak;
+
+    if (badges < KANTO_SCALING_MIN_BADGES)
+        return lvl;
+    if (!TrainerInList(sKantoRouteScaled, ARRAY_COUNT(sKantoRouteScaled), trainerNum))
+    {
+        if (!TrainerInList(sKantoRouteRematchRaiseOnly, ARRAY_COUNT(sKantoRouteRematchRaiseOnly), trainerNum))
+            return lvl;
+        raiseOnly = TRUE;
+    }
+    target = GetKantoNextGymAceLevel(badges) - KANTO_ROUTE_TRAINER_GAP;
+    peak = GetPartyPeakLevel(trainerNum);
+    if (raiseOnly && target < peak)
+        target = peak;
+    return FinishRouteLevel(target, peak - (s32)lvl);
 }

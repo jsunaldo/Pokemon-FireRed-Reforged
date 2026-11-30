@@ -6,4 +6,10 @@ u8 GetJohtoBadgeCount(void);
 bool8 IsJohtoCoreScaledTrainer(u16 trainerNum);
 u8 JohtoCoreScaleLevel(u16 trainerNum, u8 lvl);
 
+// v3.0 route trainers: Johto route/dungeon trainers scale by Johto badges, Kanto route trainers by Kanto badges.
+bool8 IsJohtoRouteScaledTrainer(u16 trainerNum);
+u8 JohtoRouteScaleLevel(u16 trainerNum, u8 lvl);
+u8 GetKantoBadgeCount(void);
+u8 KantoRouteScaleLevel(u16 trainerNum, u8 lvl);
+
 #endif // GUARD_JOHTO_CORE_H

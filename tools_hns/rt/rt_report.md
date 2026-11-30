@@ -1,0 +1,243 @@
+# Johto route trainers (v3)
+
+Restored: 156 objects, 152 distinct trainers (ids 1000..1151). Skipped: 65 objects.
+
+## Skipped
+
+- Route26 idx 1 TRAINER_JAKE: duplicate/out-of-bounds copy (HnS keeps the object at y=-10 in the connected map instead)
+- Route26 idx 2 TRAINER_JOYCE: duplicate/out-of-bounds copy (HnS keeps the object at y=-19 in the connected map instead)
+- AzaleaTown_Gym idx 2 TRAINER_AMY_AND_MAY: gym trainer (already done by Johto core)
+- AzaleaTown_Gym idx 3 TRAINER_AMY_AND_MAY: gym trainer (already done by Johto core)
+- AzaleaTown_Gym idx 4 TRAINER_BENNY: gym trainer (already done by Johto core)
+- AzaleaTown_Gym idx 5 TRAINER_JOSH: gym trainer (already done by Johto core)
+- AzaleaTown_Gym idx 6 TRAINER_AL: gym trainer (already done by Johto core)
+- BlackthornCity_Gym idx 0 TRAINER_MIKE: gym trainer (already done by Johto core)
+- BlackthornCity_Gym idx 1 TRAINER_PAUL: gym trainer (already done by Johto core)
+- BlackthornCity_Gym idx 2 TRAINER_LOLA: gym trainer (already done by Johto core)
+- BlackthornCity_Gym idx 7 TRAINER_FRAN: gym trainer (already done by Johto core)
+- BlackthornCity_Gym idx 8 TRAINER_CODY: gym trainer (already done by Johto core)
+- CianwoodGym idx 1 TRAINER_NOB: gym trainer (already done by Johto core)
+- CianwoodGym idx 2 TRAINER_YOSHI: gym trainer (already done by Johto core)
+- CianwoodGym idx 3 TRAINER_LAO: gym trainer (already done by Johto core)
+- CianwoodGym idx 4 TRAINER_LUNG: gym trainer (already done by Johto core)
+- EcruteakCity_Gym idx 3 TRAINER_JEFFREY: gym trainer (already done by Johto core)
+- EcruteakCity_Gym idx 4 TRAINER_MARTHA: gym trainer (already done by Johto core)
+- EcruteakCity_Gym idx 5 TRAINER_PING: gym trainer (already done by Johto core)
+- EcruteakCity_Gym idx 6 TRAINER_GRACE: gym trainer (already done by Johto core)
+- GoldenrodCity_Gym idx 1 TRAINER_CARRIE: gym trainer (already done by Johto core)
+- GoldenrodCity_Gym idx 2 TRAINER_VICTORIA: gym trainer (already done by Johto core)
+- GoldenrodCity_Gym idx 4 TRAINER_SAMANTHA: gym trainer (already done by Johto core)
+- GoldenrodCity_Gym idx 5 TRAINER_BRIDGET: gym trainer (already done by Johto core)
+- GoldenrodCity_RadioTower_2F idx 3 TRAINER_GRUNT_3: Rocket arc: Radio Tower takeover (later job)
+- GoldenrodCity_RadioTower_2F idx 4 TRAINER_GRUNT_5: Rocket arc: Radio Tower takeover (later job)
+- GoldenrodCity_RadioTower_2F idx 5 TRAINER_GRUNT_26: Rocket arc: Radio Tower takeover (later job)
+- GoldenrodCity_RadioTower_2F idx 6 TRAINER_GRUNT_4: Rocket arc: Radio Tower takeover (later job)
+- GoldenrodCity_RadioTower_3F idx 0 TRAINER_MARC: Rocket arc: Radio Tower takeover (later job)
+- GoldenrodCity_RadioTower_3F idx 3 TRAINER_GRUNT_6: Rocket arc: Radio Tower takeover (later job)
+- GoldenrodCity_RadioTower_3F idx 4 TRAINER_GRUNT_7: Rocket arc: Radio Tower takeover (later job)
+- GoldenrodCity_RadioTower_3F idx 5 TRAINER_GRUNT_8: Rocket arc: Radio Tower takeover (later job)
+- GoldenrodCity_RadioTower_4F idx 0 TRAINER_RICH: Rocket arc: Radio Tower takeover (later job)
+- GoldenrodCity_RadioTower_4F idx 1 TRAINER_GRUNT_9: Rocket arc: Radio Tower takeover (later job)
+- GoldenrodCity_RadioTower_4F idx 4 TRAINER_GRUNT_28: Rocket arc: Radio Tower takeover (later job)
+- GoldenrodCity_RadioTower_4F idx 5 TRAINER_PROTON_2: Rocket arc: Radio Tower takeover (later job)
+- GoldenrodCity_RadioTower_5F idx 2 TRAINER_ARIANA_2: Rocket arc: Radio Tower takeover (later job)
+- GoldenrodCity_UndergroundStorage idx 3 TRAINER_GRUNT_12: Rocket arc: Underground warehouse (later job; Card Key is now given at the Tower)
+- GoldenrodCity_UndergroundStorage idx 4 TRAINER_GRUNT_19: Rocket arc: Underground warehouse (later job; Card Key is now given at the Tower)
+- GoldenrodCity_UndergroundStorage idx 5 TRAINER_ETO_3: Rocket arc: Underground warehouse (later job; Card Key is now given at the Tower)
+- GoldenrodCity_UndergroundSwitches idx 0 TRAINER_GRUNT_11: Rocket arc: Underground switch rooms (later job)
+- GoldenrodCity_UndergroundSwitches idx 1 TRAINER_GRUNT_20: Rocket arc: Underground switch rooms (later job)
+- GoldenrodCity_UndergroundSwitches idx 2 TRAINER_GRUNT_10: Rocket arc: Underground switch rooms (later job)
+- GoldenrodCity_UndergroundSwitches idx 3 TRAINER_DUNCAN: Rocket arc: Underground switch rooms (later job)
+- GoldenrodCity_UndergroundSwitches idx 4 TRAINER_EDDIE: Rocket arc: Underground switch rooms (later job)
+- GoldenrodCity_UndergroundSwitches idx 5 TRAINER_GRUNT_27: Rocket arc: Underground switch rooms (later job)
+- MahoganyTown_Gym idx 0 TRAINER_CLARISSA: gym trainer (already done by Johto core)
+- MahoganyTown_Gym idx 1 TRAINER_BRAD: gym trainer (already done by Johto core)
+- MahoganyTown_Gym idx 2 TRAINER_RONALD: gym trainer (already done by Johto core)
+- MahoganyTown_Gym idx 3 TRAINER_DOUGLAS: gym trainer (already done by Johto core)
+- MahoganyTown_Gym idx 4 TRAINER_ROXANNE: gym trainer (already done by Johto core)
+- RocketHideout_B1F idx 4 TRAINER_JED: Skipped area: Mahogany Rocket hideout (blocked by an NPC)
+- RocketHideout_B1F idx 8 TRAINER_GRUNT_13: Skipped area: Mahogany Rocket hideout (blocked by an NPC)
+- RocketHideout_B2F idx 8 TRAINER_GRUNT_14: Skipped area: Mahogany Rocket hideout (blocked by an NPC)
+- RocketHideout_B2F idx 9 TRAINER_GRUNT_15: Skipped area: Mahogany Rocket hideout (blocked by an NPC)
+- RocketHideout_B2F idx 10 TRAINER_GRUNT_16: Skipped area: Mahogany Rocket hideout (blocked by an NPC)
+- RocketHideout_B3F idx 0 TRAINER_GRUNT_29: Skipped area: Mahogany Rocket hideout (blocked by an NPC)
+- RocketHideout_B3F idx 9 TRAINER_ETO_2: Skipped area: Mahogany Rocket hideout (blocked by an NPC)
+- RocketHideout_B3F idx 10 TRAINER_MITCH: Skipped area: Mahogany Rocket hideout (blocked by an NPC)
+- RocketHideout_B3F idx 12 TRAINER_ROSS: Skipped area: Mahogany Rocket hideout (blocked by an NPC)
+- SlowpokeWell_B1F idx 9 TRAINER_GRUNT_21: Rocket arc cut by Jason: Slowpoke Well has no Rockets
+- SlowpokeWell_B1F idx 10 TRAINER_GRUNT_22: Rocket arc cut by Jason: Slowpoke Well has no Rockets
+- SlowpokeWell_B1F idx 12 TRAINER_ETO: Rocket arc cut by Jason: Slowpoke Well has no Rockets
+- VioletCity_Gym idx 1 TRAINER_ABE: gym trainer (already done by Johto core)
+- VioletCity_Gym idx 2 TRAINER_ROD: gym trainer (already done by Johto core)
+
+## Restored (id, name, map, HnS class -> FR class, team source, team)
+
+- 1000 RICHARD | Route26 | PSYCHIC_M->PSYCHIC | CL Psychic | ESPEON L45, MR__MIME L45, SLOWKING L45
+- 1001 GAVEN | Route26 | COOLTRAINER->COOLTRAINER | CL CooltrainerM | VICTREEBEL L50, KINGLER L50, FLAREON L50, DONPHAN L50, DRAGONAIR L50
+- 1002 MEGAN | Route27 | COOLTRAINER->COOLTRAINER | CL CooltrainerF | TANGELA L44, VENUSAUR L44, VICTREEBEL L44, BELLOSSOM L44
+- 1003 BRIAN | Route27 | COOLTRAINER->COOLTRAINER | CL CooltrainerM | SANDSLASH L45, SCIZOR L44, SNEASEL L45, URSARING L43
+- 1004 JOSE | Route27 | BIRD_KEEPER->BIRD_KEEPER | CL BirdKeeper | FEAROW L45, FARFETCH_D L45, PIDGEOT L45, DODRIO L45
+- 1005 BLAKE | Route27 | COOLTRAINER->COOLTRAINER | CL CooltrainerM | MAGNETON L43, QUAGSIRE L44, EXEGGUTOR L43, PILOSWINE L44
+- 1006 GILBERT | Route27 | PSYCHIC_M->PSYCHIC | CL Psychic | XATU L42, EXEGGUTOR L44, GIRAFARIG L44
+- 1007 REENA | Route27 | COOLTRAINER->COOLTRAINER | CL CooltrainerF | STARMIE L44, NIDOQUEEN L43, VILEPLUME L44, ELECTRODE L43, STARMIE L45
+- 1008 SCOTT | Route27 | FISHERMAN->FISHERMAN | CL Fisher | QWILFISH L45, SEAKING L44, GYARADOS L43, QUAGSIRE L43
+- 1009 JOEY | Route30 | YOUNGSTER->YOUNGSTER | CL Youngster | RATTATA L4
+- 1010 DON | Route30 | BUG_CATCHER->BUG_CATCHER | CL BugCatcher | LEDYBA L3, SPINARAK L3
+- 1011 MIKEY | Route30 | YOUNGSTER->YOUNGSTER | CL Youngster | HOOTHOOT L2, SENTRET L4
+- 1012 WADE | Route31 | BUG_CATCHER->BUG_CATCHER | CL BugCatcher | WEEDLE L4, PINECO L5
+- 1013 ALBERT | Route32 | YOUNGSTER->YOUNGSTER | CL Youngster | SENTRET L7, ZUBAT L7
+- 1014 LIZ | Route32 | PICNICKER->PICNICKER | CL Picnicker | NIDORAN_F L9
+- 1015 ROLAND | Route32 | CAMPER->CAMPER | CL Camper | NIDORAN_M L9
+- 1016 RALPH | Route32 | FISHERMAN->FISHERMAN | CL Fisher | GOLDEEN L8
+- 1017 HENRY | Route32 | FISHERMAN->FISHERMAN | CL Fisher | MARILL L7, POLIWAG L7
+- 1018 JUSTIN | Route32 | FISHERMAN->FISHERMAN | CL Fisher | TENTACOOL L7
+- 1019 GORDON | Route32 | YOUNGSTER->YOUNGSTER | CL Youngster | WOOPER L10
+- 1020 PETER | Route32 | BIRD_KEEPER->BIRD_KEEPER | CL BirdKeeper | SPEAROW L8, NATU L8
+- 1021 ANTHONY | Route33 | HIKER->HIKER | CL Hiker | GRAVELER L25, MACHOKE L25
+- 1022 SAMUEL | Route34 | YOUNGSTER->YOUNGSTER | CL Youngster | TEDDIURSA L12, SANDSHREW L10, SPEAROW L12
+- 1023 BRANDON | Route34 | POKEFAN->POKEFAN | CL PokefanM | SNUBBULL L15
+- 1024 TODD | Route34 | CAMPER->CAMPER | CL Camper | AZUMARILL L15
+- 1025 IAN | Route34 | YOUNGSTER->YOUNGSTER | CL Youngster | MANKEY L12, DIGLETT L14
+- 1026 JENN | Route34 | COOLTRAINER->COOLTRAINER | CL CooltrainerF | STARYU L24, STARMIE L26
+- 1027 IRENE | Route34 | COOLTRAINER->COOLTRAINER | CL CooltrainerF | GOLDEEN L22, SEAKING L24
+- 1028 KATE | Route34 | COOLTRAINER->COOLTRAINER | CL CooltrainerF | SHELLDER L26, CLOYSTER L28
+- 1029 KEITH | Route34 | POLICEMAN->OFFICER | CL Officer | GROWLITHE L16
+- 1030 GINA | Route34 | PICNICKER->PICNICKER | CL Picnicker | SKIPLOOM L14, BULBASAUR L14
+- 1031 KIM | Route35 | PICNICKER->PICNICKER | CL Picnicker | VULPIX L18
+- 1032 BRYAN | Route35 | BIRD_KEEPER->BIRD_KEEPER | CL BirdKeeper | PIDGEY L16, PIDGEOTTO L18, SPEAROW L18
+- 1033 BROOKE | Route35 | PICNICKER->PICNICKER | CL Picnicker | PIKACHU L18
+- 1034 ELLIOT | Route35 | CAMPER->CAMPER | CL Camper | SANDSHREW L16, MARILL L16
+- 1035 IVAN | Route35 | CAMPER->CAMPER | CL Camper | EEVEE L16, DIGLETT L16
+- 1036 WALT | Route35 | FIREBREATHER->KINDLER | CL Firebreather | MAGMAR L15, MAGMAR L15
+- 1037 IRWIN | Route35 | JUGGLER->JUGGLER | CL Juggler | VOLTORB L16, PINECO L16, VOLTORB L16
+- 1038 DIRK | Route35 | POLICEMAN->OFFICER | CL Officer | GROWLITHE L16, HOUNDOUR L16
+- 1039 ARNIE | Route35 | BUG_CATCHER->BUG_CATCHER | CL BugCatcher | YANMA L18, VENONAT L18
+- 1040 MARK | Route36 | PSYCHIC_M->PSYCHIC | CL Psychic | ABRA L15, ABRA L15, KADABRA L16
+- 1041 ALAN | Route36 | SCHOOL_KID->SCHOOL_KID | CL Schoolboy | TANGELA L20, GROWLITHE L20
+- 1042 ANN_AND_ANNE | Route37 | TWINS->TWINS | CL Twins | CLEFAIRY L18, FURRET L18
+- 1043 GREG | Route37 | PSYCHIC_M->PSYCHIC | CL Psychic | STANTLER L22
+- 1044 HARRY | Route38 | SAILOR->SAILOR | CL Sailor | QUAGSIRE L23
+- 1045 DANA | Route38 | LASS->LASS | CL Lass | FLAAFFY L19, PSYDUCK L20
+- 1046 OLIVIA | Route38 | BEAUTY->BEAUTY | CL Beauty | CORSOLA L21
+- 1047 TOBY | Route38 | BIRD_KEEPER->BIRD_KEEPER | CL BirdKeeper | DODUO L22, DODUO L22
+- 1048 CHAD | Route38 | SCHOOL_KID->SCHOOL_KID | CL Schoolboy | MR__MIME L22, MAGNEMITE L22
+- 1049 VALERIE | Route38 | BEAUTY->BEAUTY | CL Beauty | SKIPLOOM L22, MILTANK L21
+- 1050 NORMAN | Route39 | PSYCHIC_M->PSYCHIC | CL Psychic | SLOWPOKE L22, SLOWPOKE L23
+- 1051 RUTH | Route39 | PARASOL_LADY->PARASOL_LADY | CL PokefanF | PIKACHU L23
+- 1052 DEREK | Route39 | POKEFAN->POKEFAN | CL PokefanM | PIKACHU L22, PONYTA L22
+- 1053 EUGENE | Route39 | SAILOR->SAILOR | CL Sailor | POLIWHIRL L20, TAUROS L22
+- 1054 JAMIE | Route39 | PARASOL_LADY->PARASOL_LADY | CL PokefanF | UMBREON L20
+- 1055 ELAINE | Route40 | SWIMMER_F->SWIMMER_F | CL SwimmerF | STARMIE L25
+- 1056 SIMON | Route40 | SWIMMER_M->SWIMMER_M | CL SwimmerM | TENTACOOL L25, TENTACOOL L25
+- 1057 PAULA | Route40 | SWIMMER_F->SWIMMER_F | CL SwimmerF | STARYU L25, SHELLDER L26
+- 1058 RANDALL | Route40 | SWIMMER_M->SWIMMER_M | CL SwimmerM | SHELLDER L25, WARTORTLE L25
+- 1059 BERKE | Route41 | SWIMMER_M->SWIMMER_M | CL SwimmerM | QWILFISH L27
+- 1060 CHARLIE | Route41 | SWIMMER_M->SWIMMER_M | CL SwimmerM | CLOYSTER L26, TENTACRUEL L26
+- 1061 DENISE | Route41 | SWIMMER_F->SWIMMER_F | CL SwimmerF | LAPRAS L27
+- 1062 KARA | Route41 | SWIMMER_F->SWIMMER_F | CL SwimmerF | HORSEA L25, STARMIE L26
+- 1063 KAYLEE | Route41 | SWIMMER_F->SWIMMER_F | CL SwimmerF | SEAKING L24, LANTURN L24, QUAGSIRE L24
+- 1064 GEORGE | Route41 | SWIMMER_M->SWIMMER_M | CL SwimmerM | TENTACOOL L26, REMORAID L26, STARYU L26
+- 1065 KIRK | Route41 | SWIMMER_M->SWIMMER_M | CL SwimmerM | GYARADOS L24, GYARADOS L24
+- 1066 SUSIE | Route41 | SWIMMER_F->SWIMMER_F | CL SwimmerF | PSYDUCK L27, SEAKING L26
+- 1067 MATHEW | Route41 | SWIMMER_M->SWIMMER_M | CL SwimmerM | KRABBY L26, QWILFISH L26
+- 1068 WENDY | Route41 | SWIMMER_F->SWIMMER_F | CL SwimmerF | HORSEA L26, SEADRA L27
+- 1069 SHANE | Route42 | POKEMANIAC->POKEMANIAC | CL Pokemaniac | NIDORINO L24, NIDOKING L24
+- 1070 BENJAMIN | Route42 | HIKER->HIKER | CL Hiker | GRAVELER L24, DUGTRIO L24
+- 1071 SPENCER | Route43 | CAMPER->CAMPER | CL Camper | SANDSLASH L25, GOLBAT L25
+- 1072 TIFFANY | Route43 | PICNICKER->PICNICKER | CL Picnicker | CLEFABLE L34, WIGGLYTUFF L34
+- 1073 BEN | Route43 | POKEMANIAC->POKEMANIAC | CL Pokemaniac | SLOWBRO L26, WARTORTLE L26
+- 1074 MARVIN | Route43 | FISHERMAN->FISHERMAN | CL Fisher | GYARADOS L25, GYARADOS L25
+- 1075 RON | Route43 | POKEMANIAC->POKEMANIAC | CL Pokemaniac | NIDOKING L26, CHARMELEON L26
+- 1076 BRENT | Route43 | POKEMANIAC->POKEMANIAC | CL Pokemaniac | LICKITUNG L26, IVYSAUR L26
+- 1077 PHIL | Route44 | PSYCHIC_M->PSYCHIC | CL Psychic | XATU L36, KADABRA L36, GIRAFARIG L36
+- 1078 EDGAR | Route44 | FISHERMAN->FISHERMAN | CL Fisher | OCTILLERY L38, GYARADOS L36, SEAKING L36
+- 1079 WILTON | Route44 | FISHERMAN->FISHERMAN | CL Fisher | QWILFISH L38, OCTILLERY L36, SEAKING L36
+- 1080 ZACH | Route44 | POKEMANIAC->POKEMANIAC | CL Pokemaniac | RHYDON L40, PUPITAR L37, HERACROSS L38
+- 1081 ALLEN | Route44 | COOLTRAINER->COOLTRAINER | CL CooltrainerM | CHARMELEON L35, ELECTABUZZ L37
+- 1082 CYBIL | Route44 | COOLTRAINER->COOLTRAINER | CL CooltrainerF | BUTTERFREE L40, BELLOSSOM L37, QUAGSIRE L38
+- 1083 VANCE | Route44 | BIRD_KEEPER->BIRD_KEEPER | CL BirdKeeper | PIDGEOT L36, MURKROW L36, XATU L36, SKARMORY L37
+- 1084 ERIK | Route45 | HIKER->HIKER | CL Hiker | MACHOKE L37, GOLEM L38, KANGASKHAN L37
+- 1085 RYAN | Route45 | COOLTRAINER->COOLTRAINER | CL CooltrainerM | PIDGEOT L37, ELECTABUZZ L37, MAGMAR L37
+- 1086 MICHAEL | Route45 | HIKER->HIKER | CL Hiker | RHYHORN L38, DONPHAN L38, GOLEM L38
+- 1087 KELLY | Route45 | COOLTRAINER->COOLTRAINER | CL CooltrainerF | TOGETIC L37, AMPHAROS L37, TANGELA L37, BLASTOISE L38
+- 1088 KENJI | Route45 | BLACK_BELT->BLACK_BELT | CL Blackbelt | ONIX L33, MACHAMP L38, STEELIX L33, HITMONLEE L36
+- 1089 TIMOTHY | Route45 | HIKER->HIKER | CL Hiker | DUGTRIO L38, GLIGAR L39, GRAVELER L38, DUGTRIO L38
+- 1090 PARRY | Route45 | HIKER->HIKER | CL Hiker | PILOSWINE L45, DUGTRIO L45, STEELIX L48
+- 1091 QUENTIN | Route45 | CAMPER->CAMPER | CL Camper | FEAROW L38, PRIMEAPE L38, TAUROS L38, RAICHU L38
+- 1092 TED | Route46 | CAMPER->CAMPER | CL Camper | URSARING L40, PRIMEAPE L40, NIDOKING L40
+- 1093 ERIN | Route46 | PICNICKER->PICNICKER | CL Picnicker | RAPIDASH L40, NIDOQUEEN L38, RAICHU L38, RAPIDASH L40
+- 1094 BAILEY | Route46 | HIKER->HIKER | CL Hiker | GOLEM L40, GOLEM L40, GOLEM L40, GOLEM L40, GOLEM L40
+- 1095 DEVIN | Route47 | HIKER->HIKER | HnS team (no CL match in HikerGroup) | DUNSPARCE L26, DUNSPARCE L26, DUNSPARCE L27
+- 1096 GRANT | Route47 | CAMPER->CAMPER | HnS team (no CL match in CamperGroup) | SKIPLOOM L26, MARILL L26
+- 1097 THOM_AND_KAE | Route47 | YOUNG_COUPLE->YOUNG_COUPLE | HnS team (no CL match in PokefanMGroup) | ELECTABUZZ L26, MAGMAR L26
+- 1098 DUFF_AND_EDA | Route47 | YOUNG_COUPLE->YOUNG_COUPLE | HnS team (no CL match in PokefanMGroup) | ONIX L26, CLOYSTER L26
+- 1099 BETH | Route26North | COOLTRAINER->COOLTRAINER | CL CooltrainerF | RAPIDASH L45, AMPHAROS L45, MILTANK L45, LANTURN L45, GENGAR L45
+- 1100 JAKE | Route26North | COOLTRAINER->COOLTRAINER | CL CooltrainerM | CLOYSTER L45, PIDGEOT L47, ALAKAZAM L45, ARCANINE L45, JOLTEON L45
+- 1101 JOYCE | Route26North | COOLTRAINER->COOLTRAINER | CL CooltrainerF | BLASTOISE L44, RAICHU L46, TAUROS L45, RHYDON L45, JUMPLUFF L45
+- 1102 ANDRE | LakeOfRage | FISHERMAN->FISHERMAN | CL Fisher | GYARADOS L27
+- 1103 RAYMOND | LakeOfRage | FISHERMAN->FISHERMAN | CL Fisher | VAPOREON L28
+- 1104 LOIS | LakeOfRage | COOLTRAINER->COOLTRAINER | CL CooltrainerF | SKIPLOOM L28, NINETALES L27
+- 1105 AARON | LakeOfRage | COOLTRAINER->COOLTRAINER | CL CooltrainerM | IVYSAUR L27, CHARMELEON L27, WARTORTLE L27
+- 1106 NARD | BurnedTower_1F | FIREBREATHER->KINDLER | HnS team (no CL match in FirebreatherGroup) | CHARMELEON L21
+- 1107 RICHARDO | BurnedTower_1F | BURGLAR->BURGLAR | HnS team (no CL match in BurglarGroup) | KOFFING L20, GROWLITHE L19
+- 1108 DARIN | DragonsDen_Cavern | DRAGON_TAMER->DRAGON_TAMER | CL CooltrainerM | DRAGONAIR L42, DRAGONAIR L42, DRAGONAIR L42, DRAGONAIR L42
+- 1109 LEA_AND_PIA | DragonsDen_Cavern | TWINS->TWINS | CL Twins | DRAGONAIR L41, GYARADOS L42, DRAGONAIR L41, GYARADOS L42
+- 1110 CARA | DragonsDen_Cavern | COOLTRAINER->COOLTRAINER | CL CooltrainerF | SEADRA L40, SEADRA L41, GYARADOS L42
+- 1111 ISSAC | GoldenrodCity_UndergroundTunnel | POKEMANIAC->POKEMANIAC | CL Pokemaniac | LICKITUNG L14
+- 1112 TERU | GoldenrodCity_UndergroundTunnel | SUPER_NERD->SUPER_NERD | CL SuperNerd | VOLTORB L14, MAGNEMITE L14, PORYGON L14
+- 1113 ERIC | GoldenrodCity_UndergroundTunnel | SUPER_NERD->SUPER_NERD | CL SuperNerd | GRIMER L15, CUBONE L15
+- 1114 DONALD | GoldenrodCity_UndergroundTunnel | POKEMANIAC->POKEMANIAC | CL Pokemaniac | SLOWPOKE L15, SLOWPOKE L15
+- 1115 WAYNE | IlexForest | BUG_CATCHER->BUG_CATCHER | CL BugCatcher | PARAS L15, ODDISH L15
+- 1116 MARKUS | MtMortar_1F_North | SUPER_NERD->SUPER_NERD | CL SuperNerd | SLOWPOKE L19
+- 1117 MILLER | MtMortar_1F_North | POKEMANIAC->POKEMANIAC | CL Pokemaniac | NIDOKING L20, NIDOQUEEN L20
+- 1118 HUGH | MtMortar_2F | SUPER_NERD->SUPER_NERD | CL SuperNerd | SEADRA L39
+- 1119 BEVERLY | NationalPark_Normal | PARASOL_LADY->PARASOL_LADY | CL PokefanF | SNUBBULL L20
+- 1120 JACK | NationalPark_Normal | SCHOOL_KID->SCHOOL_KID | CL Schoolboy | SUNFLORA L16, VOLTORB L17
+- 1121 KRISE | NationalPark_Normal | LASS->LASS | CL Lass | SKIPLOOM L17, CUBONE L16
+- 1122 WILLIAM | NationalPark_Normal | POKEFAN->POKEFAN | CL PokefanM | RAICHU L15
+- 1123 HUEY | OlivineCity_Lighthouse | SAILOR->SAILOR | CL Sailor | POLIWHIRL L20, MACHOP L22
+- 1124 ALFRED | OlivineCity_Lighthouse | GENTLEMAN->GENTLEMAN | CL Gentleman | NOCTOWL L22
+- 1125 TERRELL | OlivineCity_Lighthouse | SAILOR->SAILOR | CL Sailor | POLIWHIRL L24
+- 1126 THEO | OlivineCity_Lighthouse | BIRD_KEEPER->BIRD_KEEPER | CL BirdKeeper | MURKROW L23
+- 1127 PRESTON | OlivineCity_Lighthouse | GENTLEMAN->GENTLEMAN | CL Gentleman | GROWLITHE L22, VULPIX L22
+- 1128 KENT | OlivineCity_Lighthouse | SAILOR->SAILOR | CL Sailor | SHELLDER L23, CHINCHOU L23
+- 1129 CONNIE | OlivineCity_Lighthouse | LASS->LASS | CL Lass | PONYTA L21, WEEPINBELL L22
+- 1130 DENIS | OlivineCity_Lighthouse | BIRD_KEEPER->BIRD_KEEPER | CL BirdKeeper | PIDGEOTTO L24, FEAROW L24
+- 1131 ERNEST | OlivineCity_Lighthouse | SAILOR->SAILOR | CL Sailor | MACHOP L22, POLIWHIRL L24, QUAGSIRE L24
+- 1132 NATHAN | RuinsOfAlph_Outside | PSYCHIC_M->PSYCHIC | CL Psychic | GIRAFARIG L26
+- 1133 STAN | RuinsOfAlph_Outside | SUPER_NERD->SUPER_NERD | CL SuperNerd | GRIMER L20
+- 1134 CHOW | SproutTower_1F | SAGE->PSYCHIC | CL Sage | BELLSPROUT L3, SUNKERN L3, BELLSPROUT L3
+- 1135 EDMOND | SproutTower_2F | SAGE->PSYCHIC | CL Sage | BELLSPROUT L3, BELLSPROUT L3, BELLSPROUT L3
+- 1136 NICO | SproutTower_2F | SAGE->PSYCHIC | CL Sage | BELLSPROUT L3, HOPPIP L4, BELLSPROUT L3
+- 1137 NEAL | SproutTower_3F | SAGE->PSYCHIC | CL Sage | BELLSPROUT L6
+- 1138 JIN | SproutTower_3F | SAGE->PSYCHIC | CL Sage | BELLSPROUT L6
+- 1139 TROY | SproutTower_3F | SAGE->PSYCHIC | CL Sage | HOPPIP L7, BELLSPROUT L7
+- 1140 DANIEL | UnionCave_1F | HIKER->HIKER | CL Hiker | ONIX L11
+- 1141 RUSSELL | UnionCave_1F | HIKER->HIKER | CL Hiker | GEODUDE L9, CUBONE L8
+- 1142 BILL | UnionCave_1F | FIREBREATHER->KINDLER | CL Firebreather | GROWLITHE L11
+- 1143 LARRY | UnionCave_1F | POKEMANIAC->POKEMANIAC | CL Pokemaniac | LARVITAR L10
+- 1144 RAY | UnionCave_1F | FIREBREATHER->KINDLER | CL Firebreather | VULPIX L9
+- 1145 PHILLIP | UnionCave_B1F | HIKER->HIKER | CL Hiker | GEODUDE L23, GEODUDE L23, GRAVELER L23
+- 1146 LEONARD | UnionCave_B1F | HIKER->HIKER | CL Hiker | GEODUDE L23, MACHOP L25
+- 1147 CALVIN | UnionCave_B1F | POKEMANIAC->POKEMANIAC | CL Pokemaniac | KANGASKHAN L26
+- 1148 ANDREW | UnionCave_B1F | POKEMANIAC->POKEMANIAC | CL Pokemaniac | MAROWAK L24, MAROWAK L24
+- 1149 NICK | UnionCave_B2F | COOLTRAINER->COOLTRAINER | CL CooltrainerM | CHARMANDER L26, SQUIRTLE L26, BULBASAUR L26
+- 1150 GWEN | UnionCave_B2F | COOLTRAINER->COOLTRAINER | CL CooltrainerF | EEVEE L26, FLAREON L23, VAPOREON L24, JOLTEON L25
+- 1151 EMMA | UnionCave_B2F | COOLTRAINER->COOLTRAINER | CL CooltrainerF | POLIWHIRL L28
+
+## Species substitutions (Gen 4+ -> Gen 1-3)
+
+- DEVIN (Route47): HnS species DUDUNSPARCE -> DUNSPARCE
+
+## Move fallbacks
+
+- CARA (DragonsDen_Cavern): Crystal Legacy lists non-move ['SUPER_NERD'] on SEADRA -> dropped (source data typo)
+
+## CL conversion notes (items etc.)
+
+- BEVERLY (NationalPark_Normal): held item BERRY -> ITEM_ORAN_BERRY
+- BRANDON (Route34): held item BERRY -> ITEM_ORAN_BERRY
+- DEREK (Route39): held item BERRY -> ITEM_ORAN_BERRY
+- JAMIE (Route39): held item BERRY -> ITEM_ORAN_BERRY
+- RUTH (Route39): held item BERRY -> ITEM_ORAN_BERRY
+- WILLIAM (NationalPark_Normal): held item BERRY -> ITEM_ORAN_BERRY
