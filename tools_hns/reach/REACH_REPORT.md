@@ -45,3 +45,12 @@ New script file: `data/scripts/johto_reach.inc` (included after rocket_arc.inc).
 - Tile lint on the three edited layouts (gate seams only; every block id comes from the same map): new 2x2 windows without precedent: RadioTower_3F 2, AzaleaTown_Gym 10, BlackthornCity_Gym 6. These are the unavoidable floor-meets-wall seams of a gate (jcore's earlier gate patches have the same shape). Not zero; fixing would need new art.
 - Surf entry model: kit rule (player elevation 3) is taken from `IsPlayerFacingSurfableFishableWater`; bridge tiles (elevation 4) cannot start Surf, so Route 47/48 bridge-side water and the Route 47 north lakes are not reachable by the BFS (no item is left there).
 - Whirlpools/rocks/cut trees are assumed removable with the key items; trainer sight lines, NPC movement and quest flags are not modelled.
+
+## Emulator evidence (mGBA, `harness/run_reach.py`, log in `harness/evidence.log`, 12/12 + 4 earlier checks)
+
+- Tin Tower 1F -> roof on foot, closed loop (re-plan from the real tile before every key; ledge hops included; repel on for the 0x0B floors): 11 stair / panel warps, every arrival tile verified:
+  1F w1 -> 2F, 2F w1 -> 3F, 3F w0 -> 4F, 4F w1 -> 5F, 5F w2 -> 6F, 6F w1 -> 7F, 7F w4 -> 9F, 9F w4 -> 8F, 8F w1 -> 9F, 9F w0 -> 8F, 8F w6 -> roof (10,14); Ho-Oh stands at (10,6).
+  HnS Tin Tower is a warp-panel maze: floors have several sealed arrival pockets (e.g. 5F via 4F w3, 7F via 6F w1 -> 8F) joined only through the panels, so no single flood-fill sees it whole; the tool treats each arrival separately.
+- Dept Store 1F -> elevator trigger (9,5) -> menu -> 6F, arrives (9,6).
+- Underground Tunnel (12,11) face north + A -> Switches (34,2). Ruins of Alph chamber door (5,2) + A -> reward chamber (4,43).
+- Radio Tower 3F: walked (28,10) -> (29,5) through the opened rail, east-arrow stair -> 4F (27,5).

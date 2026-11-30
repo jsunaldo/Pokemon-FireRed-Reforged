@@ -1,0 +1,23 @@
+11:17:02 tin tower route (BFS over stair/panel warps): TinTower_1F w1->TinTower_2F w0 | TinTower_2F w1->TinTower_3F w1 | TinTower_3F w0->TinTower_4F w0 | TinTower_4F w1->TinTower_5F w0 | TinTower_5F w2->TinTower_6F w0 | TinTower_6F w1->TinTower_7F w2 | TinTower_7F w4->TinTower_9F w1 | TinTower_9F w4->TinTower_8F w0 | TinTower_8F w1->TinTower_9F w2 | TinTower_9F w0->TinTower_8F w2 | TinTower_8F w6->TinTower_RoofDay w0
+11:17:39 PASS tin_tower TinTower_1F warp 1 -> TinTower_2F (9,4) now TinTower_2F (9, 4)
+11:18:05 PASS tin_tower TinTower_2F warp 1 -> TinTower_3F (10,16) now TinTower_3F (10, 16)
+11:19:11 PASS tin_tower TinTower_3F warp 0 -> TinTower_4F (15,4) now TinTower_4F (15, 4)
+11:19:40 PASS tin_tower TinTower_4F warp 1 -> TinTower_5F (2,6) now TinTower_5F (2, 6)
+11:20:29 PASS tin_tower TinTower_5F warp 2 -> TinTower_6F (10,16) now TinTower_6F (10, 16)
+11:21:22 PASS tin_tower TinTower_6F warp 1 -> TinTower_7F (2,11) now TinTower_7F (2, 11)
+11:22:18 PASS tin_tower TinTower_7F warp 4 -> TinTower_9F (1,7) now TinTower_9F (1, 7)
+11:22:31 PASS tin_tower TinTower_9F warp 4 -> TinTower_8F (11,5) now TinTower_8F (11, 5)
+11:22:58 PASS tin_tower TinTower_8F warp 1 -> TinTower_9F (15,9) now TinTower_9F (15, 9)
+11:23:20 PASS tin_tower TinTower_9F warp 0 -> TinTower_8F (11,9) now TinTower_8F (11, 9)
+11:23:41 PASS tin_tower TinTower_8F warp 6 -> TinTower_RoofDay (10,14) now TinTower_RoofDay (10, 14)
+11:23:41 PASS tin_tower roof reached on foot arrived TinTower_RoofDay (10, 14); Ho-Oh object at [(10, 6)]
+11:23:41 DONE 12 checks, 0 failed []
+--- elevator / door / radio-tower checks (earlier full run, same ROM build) ---
+10:34:30 PASS elevator 1F -> 6F now GoldenrodCity_DepartmentStore_6F (9, 6)
+10:34:39 PASS underground tunnel door (12,10) -> Switches GoldenrodCity_UndergroundSwitches (34, 2)
+10:34:50 PASS ruins chamber door (5,1) -> reward chamber (4,43) RuinsOfAlph_PuzzleAndRewardChambers (4, 43)
+10:35:07 PASS radio tower 3F east stairs reached through opened rail GoldenrodCity_RadioTower_4F (27, 5) at (29,5)
+10:57:25 PASS elevator 1F -> 6F now GoldenrodCity_DepartmentStore_6F (9, 6)
+10:57:33 PASS underground tunnel door (12,10) -> Switches GoldenrodCity_UndergroundSwitches (34, 2)
+10:57:42 PASS ruins chamber door (5,1) -> reward chamber (4,43) RuinsOfAlph_PuzzleAndRewardChambers (4, 43)
+10:58:00 PASS radio tower 3F east stairs reached through opened rail GoldenrodCity_RadioTower_4F (27, 5) on goal tile after 8 keys

@@ -10,6 +10,7 @@ WT = '/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/wt-reach'
 sys.path.insert(0, H); sys.path.insert(0, WT + '/tools_hns/reach')
 import jt
 from jt import *
+from consts import val
 import region_reach as R
 from collections import deque
 os.chdir(WT)
@@ -53,46 +54,96 @@ def plan(mapname, start, goal):
                 q.append(st)
     return None
 def walk(mapname, start, goal):
-    p = plan(mapname, start, goal)
-    if p is None: return False, 'no path'
-    x, y = start
-    for d in p:
-        tap(KEY[d], 0.45)
+    """closed loop: re-plan from the real position before every key (a swallowed key or a battle cannot desync the path)"""
+    command(10, val('VAR_REPEL_STEP_COUNT'), 250)    # repel: no wild battles on the 0x0B indoor-encounter floors (party is Lv100)
+    gm = mapid(mapname)
+    stuck = 0; steps = 0; last = None
+    while steps < 600:
         s = S()
-        if s['group'] != mapid(mapname)[0] or s['num'] != mapid(mapname)[1]:
-            return True, 'map changed to %s at step' % mapname_of(s)   # warp fired
-        # ledge hops move two tiles; otherwise expect one
-        nx, ny = s['x'], s['y']
-        if (abs(nx - x) + abs(ny - y)) == 0:
-            tap(KEY[d], 0.45); s = S(); nx, ny = s['x'], s['y']
-        x, y = nx, ny
-    return True, 'at (%d,%d)' % (x, y)
+        if (s['group'], s['num']) != gm:
+            return True, 'map changed to %s after %d keys' % (mapname_of(s), steps)
+        here = (s['x'], s['y'])
+        if here == tuple(goal):
+            return True, 'on goal tile after %d keys' % steps
+        if steps % 40 == 0: command(10, val('VAR_REPEL_STEP_COUNT'), 250)
+        p = plan(mapname, here, goal)
+        if not p: return False, 'no path from %s' % (here,)
+        tap(KEY[p[0]], 0.45); steps += 1
+        try: wait_idle(1, 150)
+        except Exception: pass
+        s2 = S()
+        if (s2['x'], s2['y']) == here and (s2['group'], s2['num']) == gm:
+            stuck += 1                     # first press of a new direction only turns the player
+            if stuck > 8: return False, 'stuck at %s' % (here,)
+        else: stuck = 0
+    return False, 'step limit'
 def mapname_of(s): return mapname(s['group'], s['num'])
 def cur(): s = S(); return mapname_of(s), (s['x'], s['y'])
 
+ROUTE = {'TinTower_1F': 1, 'TinTower_2F': 1, 'TinTower_3F': 0, 'TinTower_4F': 1, 'TinTower_5F': 2, 'TinTower_6F': 1, 'TinTower_7F': 3, 'TinTower_8F': 7}
+ARROW = {0x62: RIGHT, 0x63: LEFT, 0x64: UP, 0x65: DOWN}
+def arrow_step(mapname, tile):
+    m = W.by_name[mapname]
+    if cur()[0] == mapname and m.beh[tile[1]][tile[0]] in ARROW:
+        tap(ARROW[m.beh[tile[1]][tile[0]]], 0.6)
+
+def reach_warps(name, start):
+    """warp indices of map `name` that can be stepped on when starting at tile `start` (standing-state BFS, same rules as the region tool)"""
+    m = W.by_name[name]
+    st0 = (start[0], start[1], m.elev[start[1]][start[0]], False); seen = {st0}; q = deque([st0]); hit = set()
+    while q:
+        x, y, z, sf = q.popleft()
+        for dxy, dn in R.DIRS:
+            for r in W.try_move(m, x, y, z, sf, dxy, dn):
+                m2, nx, ny, nz, ns = r
+                if m2 is not m: continue
+                if (nx, ny) in m.warp_at: hit.add(m.warp_at[(nx, ny)]); continue
+                st = (nx, ny, nz, ns)
+                if st not in seen: seen.add(st); q.append(st)
+    return hit
+def tin_route():
+    """shortest chain of stair/panel warps from the 1F entrance to the roof: nodes = (map, arrival warp)"""
+    def tower(n): return n.startswith('TinTower')
+    start = ('TinTower_1F', 0)
+    par = {start: None}; q = deque([start])
+    while q:
+        node = q.popleft(); mn, aw = node
+        m = W.by_name[mn]; wp = m.warps[aw]
+        for i in sorted(reach_warps(mn, (wp['x'], wp['y']))):
+            w = m.warps[i]; dm = W.by_id.get(w['dest_map'])
+            if dm is None or not tower(dm.name): continue
+            nxt = (dm.name, int(w['dest_warp_id']))
+            if nxt in par: continue
+            par[nxt] = (node, i)
+            if dm.name == 'TinTower_RoofDay': 
+                path = []; c = nxt
+                while par[c]: p, i2 = par[c]; path.append((p[0], i2, c)); c = p
+                return path[::-1]
+            q.append(nxt)
+    return None
+
 def tin_tower():
-    chain = ['TinTower_1F', 'TinTower_2F', 'TinTower_3F', 'TinTower_4F', 'TinTower_5F', 'TinTower_6F', 'TinTower_7F', 'TinTower_8F', 'TinTower_RoofDay']
-    # arrival tile of each floor = dest warp of the previous floor's stair; start at 1F's entrance warp 0
+    route = tin_route()
+    log('tin tower route (BFS over stair/panel warps): %s' % ' | '.join('%s w%d->%s w%d' % (a, j, c[0], c[1]) for a, j, c in route))
     m = W.by_name['TinTower_1F']; w0 = m.warps[0]
     goto('TinTower_1F', w0['x'], w0['y'])
-    for i in range(len(chain) - 1):
-        a, b = chain[i], chain[i + 1]
-        ma = W.by_name[a]
-        s = S(); start = (s['x'], s['y'])
-        # the stair warp on this floor whose destination is the next floor
-        cand = [(j, w) for j, w in enumerate(ma.warps) if w['dest_map'] == W.by_name[b].mj['id']]
-        done = False
-        for j, w in cand:
-            p = plan(a, start, (w['x'], w['y']))
-            if p is None: continue
-            ok, d = walk(a, start, (w['x'], w['y']))
+    for (a, j, c) in route:
+        ma = W.by_name[a]; w = ma.warps[j]
+        wait_idle(); time.sleep(1.5)
+        s = S(); assert mapname_of(s) == a, (mapname_of(s), a)
+        ok = False
+        for attempt in range(3):
+            s = S()
+            if mapname_of(s) != a: break
+            walk(a, (s['x'], s['y']), (w['x'], w['y']))
+            arrow_step(a, (w['x'], w['y']))
             time.sleep(1.0); wait_idle()
-            n, pos = cur()
-            if n == b:
-                check('tin_tower %s -> %s via warp %d' % (a, b, j), True, 'path %d keys, arrived (%d,%d)' % (len(p), pos[0], pos[1])); done = True; break
-        if not done:
-            check('tin_tower %s -> %s' % (a, b), False, 'no walkable path / warp did not fire; now %s %s' % cur())
-            return
+            if cur()[0] != a or cur()[1] != (s['x'], s['y']) and False: break
+            if cur()[0] != a or (cur()[0] == a and cur()[1] != (w['x'], w['y'])): break
+        n, pos = cur(); dw = W.by_name[c[0]].warps[c[1]]
+        ok = (n == c[0] and pos == (dw['x'], dw['y'])) or (n == c[0] and c[0] == a)
+        check('tin_tower %s warp %d -> %s (%d,%d)' % (a, j, c[0], dw['x'], dw['y']), n == c[0] and pos == (dw['x'], dw['y']), 'now %s %s' % (n, pos))
+        if not (n == c[0]): return
     n, pos = cur()
     mr = W.by_name['TinTower_RoofDay']
     ho = [o for o in mr.objs if o['graphics_id'] == 'OBJ_EVENT_GFX_HO_OH']
@@ -120,14 +171,17 @@ def doors():
     n, pos = cur(); check('ruins chamber door (5,1) -> reward chamber (4,43)', n == 'RuinsOfAlph_PuzzleAndRewardChambers' and pos[1] > 30, '%s %s' % (n, pos))
     goto('GoldenrodCity_RadioTower_3F', 28, 10)
     ok, d = walk('GoldenrodCity_RadioTower_3F', (28, 10), (29, 5))
+    arrow_step('GoldenrodCity_RadioTower_3F', (29, 5))     # (29,5) is an east-arrow warp: press right
     time.sleep(1.5); wait_idle(); n, pos = cur()
     check('radio tower 3F east stairs reached through opened rail', n == 'GoldenrodCity_RadioTower_4F', '%s %s %s' % (n, pos, d))
 
 def main():
     jt.start(wait=int(sys.argv[1]) if len(sys.argv) > 1 else 1800); log('booting...'); boot()
     command(1)
+    autopilot(True)      # auto-fight any wild/trainer battle the walk triggers (party is Lv100)
     try:
-        tin_tower(); elevator(); doors()
+        tin_tower()
+        if not os.environ.get('ONLY_TIN'): elevator(); doors()
     finally:
         jt.stop()
     bad = [k for k, v in RES.items() if not v['ok']]
