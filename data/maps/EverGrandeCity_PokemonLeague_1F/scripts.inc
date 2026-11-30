@@ -1,5 +1,17 @@
 EverGrandeCity_PokemonLeague_1F_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, EverGrandeCity_PokemonLeague_1F_OnTransition
 	.byte 0
+
+EverGrandeCity_PokemonLeague_1F_OnTransition:
+	setrespawn HEAL_LOCATION_HOENN_EVER_GRANDE_LEAGUE
+	call_if_unset FLAG_HLEAGUE_ENTERED, EverGrandeCity_PokemonLeague_1F_EventScript_GuardsBlockDoor
+	end
+
+EverGrandeCity_PokemonLeague_1F_EventScript_GuardsBlockDoor::
+	setobjectxyperm LOCALID_HLEAGUE_GUARD_1, 9, 2
+	setobjectxyperm LOCALID_HLEAGUE_GUARD_2, 10, 2
+	return
+
 
 EverGrandeCity_PokemonLeague_1F_EventScript_Nurse::
 	lock
@@ -44,6 +56,95 @@ EverGrandeCity_PokemonLeague_1F_Mart_Items1::
 	end
 
 EverGrandeCity_PokemonLeague_1F_EventScript_DoorGuard::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	lockall
+	goto_if_set FLAG_HLEAGUE_ENTERED, EverGrandeCity_PokemonLeague_1F_EventScript_GoForth
+	getplayerxy VAR_TEMP_0, VAR_TEMP_1
+	call_if_ge VAR_TEMP_0, 11, EverGrandeCity_PokemonLeague_1F_EventScript_PlayerMoveToFrontFromRight
+	call_if_le VAR_TEMP_0, 8, EverGrandeCity_PokemonLeague_1F_EventScript_PlayerMoveToFrontFromLeft
+	message EverGrandeCity_PokemonLeague_1F_Text_MustHaveAllGymBadges
+	waitmessage
+	delay 120
+	goto_if_unset FLAG_BADGE_HOENN_STONE, EverGrandeCity_PokemonLeague_1F_EventScript_NotAllBadges
+	goto_if_unset FLAG_BADGE_HOENN_KNUCKLE, EverGrandeCity_PokemonLeague_1F_EventScript_NotAllBadges
+	goto_if_unset FLAG_BADGE_HOENN_DYNAMO, EverGrandeCity_PokemonLeague_1F_EventScript_NotAllBadges
+	goto_if_unset FLAG_BADGE_HOENN_HEAT, EverGrandeCity_PokemonLeague_1F_EventScript_NotAllBadges
+	goto_if_unset FLAG_BADGE_HOENN_BALANCE, EverGrandeCity_PokemonLeague_1F_EventScript_NotAllBadges
+	goto_if_unset FLAG_BADGE_HOENN_FEATHER, EverGrandeCity_PokemonLeague_1F_EventScript_NotAllBadges
+	goto_if_unset FLAG_BADGE_HOENN_MIND, EverGrandeCity_PokemonLeague_1F_EventScript_NotAllBadges
+	goto_if_unset FLAG_BADGE_HOENN_RAIN, EverGrandeCity_PokemonLeague_1F_EventScript_NotAllBadges
+	closemessage
+	applymovement LOCALID_HLEAGUE_GUARD_1, EverGrandeCity_PokemonLeague_1F_Movement_LeftGuardOutOfWay
+	applymovement LOCALID_HLEAGUE_GUARD_2, EverGrandeCity_PokemonLeague_1F_Movement_RightGuardOutOfWay
+	waitmovement 0
+	delay 10
+	playfanfare MUS_OBTAIN_BADGE
+	message EverGrandeCity_PokemonLeague_1F_Text_GoForth
+	waitmessage
+	waitfanfare
+	closemessage
+	copyobjectxytoperm LOCALID_HLEAGUE_GUARD_1
+	copyobjectxytoperm LOCALID_HLEAGUE_GUARD_2
+	setflag FLAG_HLEAGUE_ENTERED
+	releaseall
 	end
 
+EverGrandeCity_PokemonLeague_1F_EventScript_PlayerMoveToFrontFromRight::
+	applymovement LOCALID_PLAYER, EverGrandeCity_PokemonLeague_1F_Movement_MoveToFrontFromRight
+	waitmovement 0
+	return
+
+EverGrandeCity_PokemonLeague_1F_EventScript_PlayerMoveToFrontFromLeft::
+	applymovement LOCALID_PLAYER, EverGrandeCity_PokemonLeague_1F_Movement_MoveToFrontFromLeft
+	waitmovement 0
+	return
+
+EverGrandeCity_PokemonLeague_1F_EventScript_NotAllBadges::
+	playse SE_FAILURE
+	msgbox EverGrandeCity_PokemonLeague_1F_Text_HaventObtainedAllBadges, MSGBOX_DEFAULT
+	releaseall
+	end
+
+EverGrandeCity_PokemonLeague_1F_EventScript_GoForth::
+	applymovement VAR_LAST_TALKED, Common_Movement_FacePlayer
+	waitmovement 0
+	msgbox EverGrandeCity_PokemonLeague_1F_Text_GoForth, MSGBOX_DEFAULT
+	closemessage
+	applymovement VAR_LAST_TALKED, Common_Movement_FaceOriginalDirection
+	waitmovement 0
+	releaseall
+	end
+
+EverGrandeCity_PokemonLeague_1F_Movement_LeftGuardOutOfWay:
+	walk_left
+	walk_in_place_faster_down
+	step_end
+EverGrandeCity_PokemonLeague_1F_Movement_RightGuardOutOfWay:
+	walk_right
+	walk_in_place_faster_down
+	step_end
+EverGrandeCity_PokemonLeague_1F_Movement_MoveToFrontFromRight:
+	walk_down
+	walk_left
+	walk_in_place_faster_up
+	step_end
+EverGrandeCity_PokemonLeague_1F_Movement_MoveToFrontFromLeft:
+	walk_down
+	walk_right
+	walk_in_place_faster_up
+	step_end
+
+EverGrandeCity_PokemonLeague_1F_Text_MustHaveAllGymBadges:
+	.string "Beyond this point, only those TRAINERS\n"
+	.string "who have collected all the GYM BADGES\l"
+	.string "are permitted to enter.\p"
+	.string "TRAINER, let us confirm that you have\n"
+	.string "all the GYM BADGES.$"
+
+EverGrandeCity_PokemonLeague_1F_Text_HaventObtainedAllBadges:
+	.string "You haven't obtained all the BADGES.\p"
+	.string "If you're bound for the POKéMON\n"
+	.string "LEAGUE, you must return with them.$"
+
+EverGrandeCity_PokemonLeague_1F_Text_GoForth:
+	.string "TRAINER! Believe in yourself and your\n"
+	.string "POKéMON, and go forth!$"

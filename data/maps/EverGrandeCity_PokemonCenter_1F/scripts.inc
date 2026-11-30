@@ -1,5 +1,10 @@
 EverGrandeCity_PokemonCenter_1F_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, EverGrandeCity_PokemonCenter_1F_OnTransition
 	.byte 0
+
+EverGrandeCity_PokemonCenter_1F_OnTransition:
+	setrespawn HEAL_LOCATION_HOENN_EVER_GRANDE
+	end
 
 EverGrandeCity_PokemonCenter_1F_EventScript_Nurse::
 	lock

@@ -22,6 +22,7 @@ EventScript_ResetEliteFourEnd::
 	end
 
 EventScript_ResetEliteFour::
+	call HoennLeague_EventScript_Reset
 	clearflag FLAG_DEFEATED_LORELEI
 	clearflag FLAG_DEFEATED_BRUNO
 	clearflag FLAG_DEFEATED_AGATHA

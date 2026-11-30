@@ -82,7 +82,7 @@ def text_lines(elmapname, label):
 
 def clean_text(s):
     # no ellipsis / dash characters in v3 text; the charmap keeps curly quotes and apostrophes
-    return s.replace("\u2026", "...").replace("\u2014", ", ").replace("\u2013", "-")
+    return s.replace("{KUN}", "").replace("\u2026", "...").replace("\u2014", ", ").replace("\u2013", "-")
 
 # ------------------------------------------------------------------ layouts / metatile id mapping (EL id -> FR id)
 import struct

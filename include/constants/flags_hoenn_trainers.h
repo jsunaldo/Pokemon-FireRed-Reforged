@@ -17,6 +17,7 @@
 #define FLAG_HLEAGUE_PHOEBE          FLAG_EXT_GENERAL(1611)
 #define FLAG_HLEAGUE_GLACIA          FLAG_EXT_GENERAL(1612)
 #define FLAG_HLEAGUE_DRAKE           FLAG_EXT_GENERAL(1613)
+#define FLAG_HLEAGUE_ENTERED         FLAG_EXT_GENERAL(1615) // the guards let the player through (all 8 badges shown)
 #define FLAG_HLEAGUE_STEVEN          FLAG_EXT_GENERAL(1614)
 
 // gym puzzle state (1620+)

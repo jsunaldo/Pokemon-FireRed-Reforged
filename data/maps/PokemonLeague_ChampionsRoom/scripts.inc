@@ -241,7 +241,6 @@ PokemonLeague_ChampionsRoom_Movement_RivalWatchOakEnter::
 
 PokemonLeague_ChampionsRoom_EventScript_Rematch3::
 	trainerbattle_no_intro TRAINER_CHAMPION_R3, PokemonLeague_ChampionsRoom_Text_Defeat
-	setflag FLAG_E4_TIER3_CLEARED
 	return
 
 @ Reforged: after a rematch win, Oak points the player at what opened next.

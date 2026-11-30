@@ -1,5 +1,10 @@
 SlateportCity_PokemonCenter_1F_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, SlateportCity_PokemonCenter_1F_OnTransition
 	.byte 0
+
+SlateportCity_PokemonCenter_1F_OnTransition:
+	setrespawn HEAL_LOCATION_HOENN_SLATEPORT
+	end
 
 SlateportCity_PokemonCenter_1F_EventScript_Nurse::
 	lock

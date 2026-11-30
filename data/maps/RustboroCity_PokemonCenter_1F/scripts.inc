@@ -1,5 +1,10 @@
 RustboroCity_PokemonCenter_1F_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, RustboroCity_PokemonCenter_1F_OnTransition
 	.byte 0
+
+RustboroCity_PokemonCenter_1F_OnTransition:
+	setrespawn HEAL_LOCATION_HOENN_RUSTBORO
+	end
 
 RustboroCity_PokemonCenter_1F_EventScript_Nurse::
 	lock

@@ -1,5 +1,10 @@
 MauvilleCity_PokemonCenter_1F_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, MauvilleCity_PokemonCenter_1F_OnTransition
 	.byte 0
+
+MauvilleCity_PokemonCenter_1F_OnTransition:
+	setrespawn HEAL_LOCATION_HOENN_MAUVILLE
+	end
 
 MauvilleCity_PokemonCenter_1F_EventScript_Nurse::
 	lock

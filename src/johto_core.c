@@ -344,3 +344,19 @@ u8 HoennScaleLevel(u16 trainerNum, u8 lvl)
         result = MAX_LEVEL;
     return result;
 }
+
+// Clears the Hoenn League run (rooms beaten, door state, the five League trainers' defeated flags). Called on a white-out,
+// after a Hoenn Hall of Fame entry and at the start of a new run (data/scripts/hoenn_league.inc).
+void ResetHoennLeagueProgress(void)
+{
+    u16 id;
+
+    for (id = TRAINER_HOENN_LEAGUE_FIRST; id <= TRAINER_HOENN_LEAGUE_LAST; id++)
+        FlagClear(TRAINER_FLAG_ID(id));
+    FlagClear(FLAG_HLEAGUE_SIDNEY);
+    FlagClear(FLAG_HLEAGUE_PHOEBE);
+    FlagClear(FLAG_HLEAGUE_GLACIA);
+    FlagClear(FLAG_HLEAGUE_DRAKE);
+    FlagClear(FLAG_HLEAGUE_STEVEN);
+    VarSet(VAR_HLEAGUE_STATE, 0);
+}

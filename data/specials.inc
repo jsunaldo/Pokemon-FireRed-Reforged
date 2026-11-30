@@ -470,4 +470,5 @@ gSpecials::
 	def_special MauvilleGymPressSwitch
 	def_special MauvilleGymSetDefaultBarriers
 	def_special MauvilleGymDeactivatePuzzle
+	def_special ResetHoennLeagueProgress
 gSpecialsEnd::

@@ -2,6 +2,14 @@
 #ifndef GUARD_HOENN_GYM_METATILES_H
 #define GUARD_HOENN_GYM_METATILES_H
 
+#define METATILE_EliteFour_EntryDoor_ClosedBottom        948
+#define METATILE_EliteFour_EntryDoor_ClosedTop           947
+#define METATILE_EliteFour_LeftSpotlightOff              949
+#define METATILE_EliteFour_OpenDoorChampion_Frame        951
+#define METATILE_EliteFour_OpenDoorChampion_Opening      952
+#define METATILE_EliteFour_OpenDoor_Frame                942
+#define METATILE_EliteFour_OpenDoor_Opening              943
+#define METATILE_EliteFour_RightSpotlightOff             950
 #define METATILE_MauvilleGym_FloorTile                   659
 #define METATILE_MauvilleGym_GreenBeamH1_Off             699
 #define METATILE_MauvilleGym_GreenBeamH1_On              663
