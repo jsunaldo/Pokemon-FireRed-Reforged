@@ -30,11 +30,11 @@ The earlier "sealed pocket" findings for Tin Tower 3F-7F and Route 46 were an ar
 | Underground Tunnel door (12,10): sign script `ReachDoor_GoldenrodCity_UndergroundTunnel_12_10` warps to the Switches room | HnS script (key-gated door) was dropped; Rocket warehouse arc is cut so the door simply opens. Reaches Switches + Storage + both ends of the Basement chain. |
 | Ruins of Alph chamber doors (5,1), (21,1), (5,18), (21,18): `ReachDoor_RuinsOfAlph_..._x_y` scripts to the reward chambers | HnS puzzle-completion scripts dropped; the four reward chambers (16 balls) and the four Words rooms were sealed. |
 | Radio Tower 3F rails (25..31, 8..9) opened (blocks of the floor row below, seams picked by `refine.py`) | the east stairs to 4F/5F (Ariana, Archer, Giovanni, 4F grunt) were sealed behind a rail with no gap; the card-reader trigger at (29,6) already gates the stairs. |
-| Azalea Gym: wall tiles (3,27) (19,26) (16,6) (3,11) opened | web rooms are crossed by dropped HnS scripts; 5 gym trainers were sealed (same method as jcore's earlier gate patches). |
-| Blackthorn Gym: (13,23)/(14,23) (19,39) (20,39) opened | 4 gym trainers sealed in lava platforms. |
 | 3 Route 47 item balls and 5 hidden items (Cianwood x2, Route 34, 37, 39) moved to the nearest reachable floor tile | the Crystal-scaled coordinates fell in cliff/lake pockets nothing reaches (Route 47 lakes need a route the HnS layout does not have). Flags unchanged. |
 | SproutTower_3F painting sign (11,1) -> (11,2) | sign stood two tiles behind the wall. |
 | Dept Store elevator (floors 1F-6F, B1F) and (9,3) cab warps | already ported by jcore as a trigger script (menu + `warp .., 255`); the tool models it; the (9,3) warps and the Elevator map are unused by design. |
+
+**Gym wall openings reverted by v3-johto-gyms (2026-11-30):** the Azalea and Blackthorn layouts are back to the HnS-converted blocks; the real gym puzzles replace the openings (see below). `apply_fixes.py` no longer runs `stage_gyms`.
 
 New script file: `data/scripts/johto_reach.inc` (included after rocket_arc.inc). No flags added.
 
@@ -42,7 +42,7 @@ New script file: `data/scripts/johto_reach.inc` (included after rocket_arc.inc).
 
 - LakeOfRageLowTide, MahoganyHideout_B1F-B3F, NationalPark_BugContest (+ Gate_NationalPark warp 4), GoldenrodCity_DepartmentStoreElevator: cut content / superseded (Bug Contest, Day Care, Mahogany hideout, jcore in-floor elevator). Mahogany shop: reachable map, sealed by the Rocket-arc script.
 - Beast homes untouched. Mt. Mortar B1F boulder (9,10) checked: solvable, nothing cut off. No problems found in MtSilver_1F_WaterfallRoom / Route43 entrances.
-- Tile lint on the three edited layouts (gate seams only; every block id comes from the same map): new 2x2 windows without precedent: RadioTower_3F 2, AzaleaTown_Gym 10, BlackthornCity_Gym 6. These are the unavoidable floor-meets-wall seams of a gate (jcore's earlier gate patches have the same shape). Not zero; fixing would need new art.
+- Tile lint on the three edited layouts (gate seams only; every block id comes from the same map): new 2x2 windows without precedent: RadioTower_3F 2 (the Azalea 10 and Blackthorn 6 seam windows are gone since v3-johto-gyms). These are the unavoidable floor-meets-wall seams of a gate (jcore's earlier gate patches have the same shape). Not zero; fixing would need new art.
 - Surf entry model: kit rule (player elevation 3) is taken from `IsPlayerFacingSurfableFishableWater`; bridge tiles (elevation 4) cannot start Surf, so Route 47/48 bridge-side water and the Route 47 north lakes are not reachable by the BFS (no item is left there).
 - Whirlpools/rocks/cut trees are assumed removable with the key items; trainer sight lines, NPC movement and quest flags are not modelled.
 
@@ -54,3 +54,18 @@ New script file: `data/scripts/johto_reach.inc` (included after rocket_arc.inc).
 - Dept Store 1F -> elevator trigger (9,5) -> menu -> 6F, arrives (9,6).
 - Underground Tunnel (12,11) face north + A -> Switches (34,2). Ruins of Alph chamber door (5,2) + A -> reward chamber (4,43).
 - Radio Tower 3F: walked (28,10) -> (29,5) through the opened rail, east-arrow stair -> 4F (27,5).
+
+
+## Gym puzzles (v3-johto-gyms)
+
+`puzzle_patches.json` is the OPEN state of each gym puzzle and `virtual_warps.json` (entries with `consume: true`) the Azalea web rides, both read by `region_reach.py`:
+
+| gym | model |
+|---|---|
+| Azalea | 12 pad triggers = virtual warps pad -> landing pad (pads are never standing states) |
+| Ecruteak | `block`: the 101 pit tiles (coord events that fall back to the entrance) |
+| Blackthorn | `set`: every `setmetatile` of the four bridges (all built) |
+| Cianwood | real boulders; `boulders.py CianwoodGym` exact: nothing cut off |
+| Mahogany | ice sliding (already modelled) |
+
+Result: all gym trainers and leaders reachable; no wall openings.
