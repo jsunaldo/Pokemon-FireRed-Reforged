@@ -2,7 +2,7 @@
   "id": "MAP_RUSTBORO_CITY_FLAT2_2F",
   "name": "RustboroCity_Flat2_2F",
   "layout": "LAYOUT_HOENN_RUSTBORO_CITY_FLAT2_2F",
-  "music": "MUS_PALLET",
+  "music": "MUS_HOENN_RUSTBORO",
   "region_map_section": "MAPSEC_RUSTBORO_CITY",
   "requires_flash": false,
   "map_type": "MAP_TYPE_INDOOR",

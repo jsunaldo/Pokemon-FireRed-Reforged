@@ -2,7 +2,7 @@
   "id": "MAP_FALLARBOR_TOWN",
   "name": "FallarborTown",
   "layout": "LAYOUT_FALLARBOR_TOWN",
-  "music": "MUS_PALLET",
+  "music": "MUS_HOENN_FALLARBOR",
   "region_map_section": "MAPSEC_FALLARBOR_TOWN",
   "requires_flash": false,
   "map_type": "MAP_TYPE_TOWN",

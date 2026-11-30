@@ -2,7 +2,7 @@
   "id": "MAP_BELLCHIME_TRAIL",
   "name": "BellchimeTrail",
   "layout": "LAYOUT_BELLCHIME_TRAIL",
-  "music": "MUS_POKE_TOWER",
+  "music": "MUS_HG_BELL_TOWER",
   "region_map_section": "MAPSEC_TIN_TOWER",
   "requires_flash": false,
   "allow_cycling": true,

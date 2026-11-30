@@ -2,7 +2,7 @@
   "id": "MAP_FALLARBOR_TOWN_COZMOS_HOUSE",
   "name": "FallarborTown_CozmosHouse",
   "layout": "LAYOUT_HOENN_HOUSE1",
-  "music": "MUS_PALLET",
+  "music": "MUS_HOENN_FALLARBOR",
   "region_map_section": "MAPSEC_FALLARBOR_TOWN",
   "requires_flash": false,
   "map_type": "MAP_TYPE_INDOOR",

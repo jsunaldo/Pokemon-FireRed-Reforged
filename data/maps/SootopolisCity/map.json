@@ -2,7 +2,7 @@
   "id": "MAP_SOOTOPOLIS_CITY",
   "name": "SootopolisCity",
   "layout": "LAYOUT_SOOTOPOLIS_CITY",
-  "music": "MUS_CELADON",
+  "music": "MUS_HOENN_SOOTOPOLIS",
   "region_map_section": "MAPSEC_SOOTOPOLIS_CITY",
   "requires_flash": false,
   "map_type": "MAP_TYPE_CITY",

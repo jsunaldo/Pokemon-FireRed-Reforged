@@ -2,7 +2,7 @@
   "id": "MAP_ROUTE109_SEASHORE_HOUSE",
   "name": "Route109_SeashoreHouse",
   "layout": "LAYOUT_ROUTE109_SEASHORE_HOUSE",
-  "music": "MUS_PALLET",
+  "music": "MUS_HOENN_DEWFORD",
   "region_map_section": "MAPSEC_ROUTE_109",
   "requires_flash": false,
   "map_type": "MAP_TYPE_INDOOR",

@@ -2,7 +2,7 @@
   "id": "MAP_DARK_CAVE_SOUTH_SIDE",
   "name": "DarkCave_SouthSide",
   "layout": "LAYOUT_DARK_CAVE_SOUTH_SIDE",
-  "music": "MUS_SEVII_CAVE",
+  "music": "MUS_HG_UNION_CAVE",
   "region_map_section": "MAPSEC_DARK_CAVE",
   "requires_flash": true,
   "allow_cycling": true,

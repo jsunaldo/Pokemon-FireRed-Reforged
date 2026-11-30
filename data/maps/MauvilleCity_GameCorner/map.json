@@ -2,7 +2,7 @@
   "id": "MAP_MAUVILLE_CITY_GAME_CORNER",
   "name": "MauvilleCity_GameCorner",
   "layout": "LAYOUT_MAUVILLE_CITY_GAME_CORNER",
-  "music": "MUS_PALLET",
+  "music": "MUS_HOENN_GAME_CORNER",
   "region_map_section": "MAPSEC_MAUVILLE_CITY",
   "requires_flash": false,
   "map_type": "MAP_TYPE_INDOOR",

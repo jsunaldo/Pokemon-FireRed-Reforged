@@ -20,8 +20,8 @@ Ecruteak City, Olivine City, Cianwood City, Mahogany Town, Blackthorn City, Rout
 
 HnS's README does not say which artist drew which tileset, so the four tileset artists below are listed as the group
 that HnS credits for its tileset art; no per-tileset attribution is claimed here.
-Not used: HnS sprites (every NPC uses an existing FireRed sprite), HnS music, HnS engine code
-(no HnS C code is copied; pokeemerald-expansion / Modern Emerald are only the origin of HnS itself).
+Not used: HnS sprites (every NPC uses an existing FireRed sprite), HnS engine code
+(no HnS C code is copied; the Johto map music is ported in the v3-johto-music section below; pokeemerald-expansion / Modern Emerald are only the origin of HnS itself).
 
 ## v3 UI additions (branch v3-ui)
 
@@ -101,3 +101,15 @@ Port script: `tools_hns/art/port_hns_art.py`. Gold, Silver and Elm have no HnS b
 | Overworld sheets: Suicune, Raikou, Entei, Celebi (192x32, six 32x32 frames) and Ho-Oh, Lugia (384x64, six 64x64 frames), `graphics/object_events/pics/pokemon/{suicune,raikou,entei,celebi,ho_oh,lugia}.png` + `graphics/object_events/palettes/*.pal` | HnS `graphics/object_events/pics/pokemon/{suicune,raikou,entei,celebi,ho_oh,lugia}.png`, copied unchanged (each keeps its own palette) | Art - Overworld Pokemon sprites |
 
 Port script: `tools_hns/art/port_hns_legends.py`; contact sheet: `tools_hns/art/legend_sheet.png`.
+
+
+## v3 music port (branch v3-johto-music)
+
+| Asset | Where it came from | Credit group |
+|---|---|---|
+| 40 Johto map and battle themes (`sound/songs/midi/mus_hg_*.mid`, e.g. New Bark Town, Cherrygrove, Violet, Azalea, Goldenrod, Ecruteak, Cianwood, Routes 26/29/30/34/38/42/47, Union Cave, Sprout Tower, Bell Tower, Ruins of Alph, Burned Tower, Lighthouse, Ice Path, National Park, Dragon's Den, Game Corner, Team Rocket HQ, Johto wild/trainer/gym leader/Rocket/champion battle and victory themes) with their `midi.cfg` flags | HnS `sound/songs/midi/mus_hg_*.mid` and `songs.mk` (HnS README credit: "HGSS Music") | Music (HGSS sequences) |
+| 90 instrument voicegroups (new, numbered 300 upward, shared by the Johto and Hoenn songs; 11 identical ones reuse existing FireRed groups), 196 direct-sound samples (`sound/direct_sound_samples/*.aif`, converted by `tools/aif2pcm`, copied from HnS or Emerald Legacy where the same name exists in both) and 30 new key-split tables | HnS `sound/voicegroups`, `sound/direct_sound_samples`, `sound/keysplit_tables.inc` | Music (HGSS sequences) |
+| `tools/aif2pcm` (aif to GBA sample converter) | HnS `tools/aif2pcm` (pret pokeemerald tool), copied unchanged | Engine & Codebase (pret) |
+
+Port script: `tools_hns/music/port_music.py` (lists every song, its source constant and its new `MUS_*` id in `tools_hns/music/port_result.json`).
+Heart & Soul credits its music as "HGSS Music" and names no individual composers or sequencers; none is claimed here.
