@@ -471,4 +471,5 @@ gSpecials::
 	def_special MauvilleGymSetDefaultBarriers
 	def_special MauvilleGymDeactivatePuzzle
 	def_special ResetHoennLeagueProgress
+	def_special SuicuneShimmerBlend
 gSpecialsEnd::

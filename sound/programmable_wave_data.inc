@@ -30,3 +30,5 @@ ProgrammableWaveData_10::
 
 ProgrammableWaveData_11::
 	.incbin "sound/programmable_wave_samples/11.pcm"
+
+@ ---- ported music (tools_hns/music/port_music.py) ----

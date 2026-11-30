@@ -2,7 +2,7 @@
   "id": "MAP_VERDANTURF_TOWN_HOUSE",
   "name": "VerdanturfTown_House",
   "layout": "LAYOUT_HOENN_HOUSE1",
-  "music": "MUS_PALLET",
+  "music": "MUS_HOENN_VERDANTURF",
   "region_map_section": "MAPSEC_VERDANTURF_TOWN",
   "requires_flash": false,
   "map_type": "MAP_TYPE_INDOOR",

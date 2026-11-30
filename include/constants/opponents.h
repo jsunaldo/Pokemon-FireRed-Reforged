@@ -871,6 +871,7 @@
 #include "constants/opponents_johto_cast.h"
 #include "constants/opponents_storm_plateau.h"
 #include "constants/opponents_hoenn.h"
+#include "constants/opponents_safari.h"
 
 #define NUM_TRAINERS                             TRAINER_JOHTO_CORE_COUNT_END
 #define MAX_TRAINERS_COUNT                       TRAINER_HOENN_COUNT_END // gTrainers is padded to this; flag room exists to 2816 (ids 1792+ use ext.trainerFlags2)

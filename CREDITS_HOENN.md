@@ -17,7 +17,7 @@ Pacifidlog, Ever Grande) and Routes 101 to 134 (surface only).
 | Item ball placements and items | Emerald Legacy `data/maps/*/map.json`, `data/scripts/item_ball_scripts.inc` | Creators |
 | Behaviour conversion, tileset/map converters | original work in this repo (`tools_hns/hoenn_*.py`) | n/a |
 
-Not used: Emerald Legacy music, sprites, code or scripts beyond plain text lines.
+Not used: Emerald Legacy sprites, code or scripts beyond plain text lines. Music is used as listed in the v3 music section at the end of this file.
 
 ## What the ported Hoenn interior and cave maps use
 
@@ -47,3 +47,11 @@ Desert Underpass, the Cave of Origin entrance room, ...).
 - Regi - Developer
 
 Emerald Legacy is made using the Pokemon Emerald Disassembly by the Pret team (https://pret.github.io/).
+
+
+## v3 music port (branch v3-johto-music)
+
+| Asset | Where it came from | Credit group |
+|---|---|---|
+| 44 Hoenn map and battle themes (`sound/songs/midi/mus_hoenn_*.mid`: Littleroot, Oldale, Petalburg, Petalburg Woods, Rustboro, Dewford, Slateport, Verdanturf, Fallarbor, Fortree, Lilycove, Sootopolis, Routes 101/104/110/113/119/120/122, Mt. Chimney, Mt. Pyre, Cave of Origin, Victory Road, Safari Zone, Trick House, gym, Pokemon Center, Poke Mart, museums, school, plus the Hoenn wild, trainer, gym leader and champion battle and victory themes) with their `midi.cfg` flags | Emerald Legacy `sound/songs/midi/mus_*.mid` and `songs.mk` (identical to pret pokeemerald) | Creators / pret |
+| Instrument voicegroups, samples and key-split tables the songs need | Emerald Legacy `sound/voicegroups`, `sound/direct_sound_samples`, `sound/keysplit_tables.inc` (see CREDITS_HNS.md for counts) | Creators / pret |

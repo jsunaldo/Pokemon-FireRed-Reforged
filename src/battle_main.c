@@ -3783,7 +3783,7 @@ static void HandleEndTurn_BattleWon(void)
         case TRAINER_CLASS_LEADER:
         case TRAINER_CLASS_CHAMPION:
         case TRAINER_CLASS_NAVEL_MAXIE_ARCHIE:
-            PlayBGM(MUS_VICTORY_GYM_LEADER);
+            PlayBGM(GetRegionalVictoryBGM(2));
             break;
         case TRAINER_CLASS_BOSS:
         case TRAINER_CLASS_TEAM_ROCKET:
@@ -3791,7 +3791,7 @@ static void HandleEndTurn_BattleWon(void)
         case TRAINER_CLASS_ELITE_FOUR:
         case TRAINER_CLASS_GENTLEMAN:
         default:
-            PlayBGM(MUS_VICTORY_TRAINER);
+            PlayBGM(GetRegionalVictoryBGM(1));
             break;
         }
     }

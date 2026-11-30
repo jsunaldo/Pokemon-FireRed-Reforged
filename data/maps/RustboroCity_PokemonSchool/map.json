@@ -2,7 +2,7 @@
   "id": "MAP_RUSTBORO_CITY_POKEMON_SCHOOL",
   "name": "RustboroCity_PokemonSchool",
   "layout": "LAYOUT_RUSTBORO_CITY_POKEMON_SCHOOL",
-  "music": "MUS_PALLET",
+  "music": "MUS_HOENN_SCHOOL",
   "region_map_section": "MAPSEC_RUSTBORO_CITY",
   "requires_flash": false,
   "map_type": "MAP_TYPE_INDOOR",

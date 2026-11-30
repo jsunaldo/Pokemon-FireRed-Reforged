@@ -1691,6 +1691,11 @@
 #define FLAG_HIDE_TOWER_AGATHA      FLAG_EXT_GENERAL(182) // Agatha at the Pokemon Tower summit (rematch): shown from E4 round 2 on
 #define FLAG_HIDE_SILVER_RED        FLAG_EXT_GENERAL(183) // Red at the Mt. Silver summit: shown once E4 round 2 is cleared
 
+// v3.0 Safari Zones + Ranger Pass (branch v3-johto-safari). Uses FLAG_EXT_GENERAL(912)..(975) only.
+#define FLAG_RANGER_STAMP_KANTO     FLAG_EXT_GENERAL(912) // Kanto Warden beaten: the RANGER PASS carries the Kanto stamp (Fuchsia gate offers FREE ROAM)
+#define FLAG_RANGER_STAMP_JOHTO     FLAG_EXT_GENERAL(913) // Baoba beaten: Johto stamp (Johto gate offers FREE ROAM)
+#define FLAG_RANGER_STAMP_HOENN     FLAG_EXT_GENERAL(914) // Hoenn stamp (flag only for now; the Hoenn safari comes later)
+
 // Region tickets. The region-link agent (branch v3-region-link) owns these; the placeholders below are used only if
 // that branch has not defined them yet. REMOVE the placeholders when region-link merges.
 #ifndef FLAG_GOT_JOHTO_TICKET
@@ -1996,6 +2001,7 @@
 #define FLAG_BEASTS_FOUGHT_RAIKOU       FLAG_EXT_GENERAL(854)
 #define FLAG_BEASTS_FOUGHT_ENTEI        FLAG_EXT_GENERAL(855)
 #define FLAG_BEASTS_HIDE_EUSINE         FLAG_EXT_GENERAL(856) // Eusine outside the Burned Tower (Ecruteak): appears once the beasts are released
+#define FLAG_BEASTS_SAW_SUICUNE_RUN     FLAG_EXT_GENERAL(857) // Suicune's lake-run scene has played once; later visits get the short shimmer
 // ---- v3-beast-story flags END ----
 // ---- v3-item-followups flags ----
 #define FLAG_JITEM_TRADED_RED_SCALE                  FLAG_EXT_GENERAL(832)  // Mr. POKeMON swapped the RED SCALE for a LUCKY EGG
@@ -2019,5 +2025,10 @@
 
 #include "constants/flags_hoenn_interiors.h"
 #include "constants/flags_hoenn_trainers.h"
+// ---- v3-johto-gyms flags (FLAG_EXT_GENERAL 880-911 reserved) ----
+#define FLAG_BLACKTHORN_BRIDGE_1                     FLAG_EXT_GENERAL(880)  // Blackthorn Gym lava bridges built (persist: rebuilt on map load)
+#define FLAG_BLACKTHORN_BRIDGE_2                     FLAG_EXT_GENERAL(881)
+#define FLAG_BLACKTHORN_BRIDGE_3                     FLAG_EXT_GENERAL(882)
+#define FLAG_BLACKTHORN_BRIDGE_4                     FLAG_EXT_GENERAL(883)
 
 #endif // GUARD_CONSTANTS_FLAGS_H

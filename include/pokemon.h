@@ -400,6 +400,9 @@ u8 GetNumberOfRelearnableMoves(struct Pokemon *mon);
 u16 SpeciesToPokedexNum(u16 species);
 void ClearBattleMonForms(void);
 void PlayBattleBGM(void);
+// Regional battle music: Kanto / Johto (Heart & Soul) / Hoenn (Emerald) by the map group the player stands in.
+u16 GetRegionalBattleBGM(u16 kanto, u16 johto, u16 hoenn);
+u16 GetRegionalVictoryBGM(u8 kind); // 0 = wild, 1 = trainer, 2 = gym leader / champion
 void PlayMapChosenOrBattleBGM(u16 songId);
 const u32 *GetMonFrontSpritePal(struct Pokemon *mon);
 const u32 *GetMonSpritePalFromSpeciesAndPersonality(u16 species, u32 otId, u32 personality);

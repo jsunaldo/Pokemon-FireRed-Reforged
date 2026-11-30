@@ -2,7 +2,7 @@
   "id": "MAP_ROUTE123_BERRY_MASTERS_HOUSE",
   "name": "Route123_BerryMastersHouse",
   "layout": "LAYOUT_HOENN_HOUSE2",
-  "music": "MUS_PALLET",
+  "music": "MUS_HOENN_RUSTBORO",
   "region_map_section": "MAPSEC_ROUTE_123",
   "requires_flash": false,
   "map_type": "MAP_TYPE_INDOOR",

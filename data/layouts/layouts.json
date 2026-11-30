@@ -9390,6 +9390,126 @@
       "secondary_tileset": "gTileset_HoennIntCave",
       "border_filepath": "data/layouts/VictoryRoad_B2F/border.bin",
       "blockdata_filepath": "data/layouts/VictoryRoad_B2F/map.bin"
+    },
+    {
+      "id": "LAYOUT_JOHTO_SAFARI_GATE",
+      "name": "JohtoSafariGate_Layout",
+      "width": 26,
+      "height": 31,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_HnsJohtoNorthEast",
+      "secondary_tileset": "gTileset_HnsSafariZoneJohto",
+      "border_filepath": "data/layouts/JohtoSafariGate/border.bin",
+      "blockdata_filepath": "data/layouts/JohtoSafariGate/map.bin"
+    },
+    {
+      "id": "LAYOUT_JOHTO_SAFARI_GATE_POKEMON_CENTER",
+      "name": "JohtoSafariGate_PokemonCenter_Layout",
+      "width": 16,
+      "height": 10,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_HnsJohtoBuilding",
+      "secondary_tileset": "gTileset_HnsKantoPokemonCenter",
+      "border_filepath": "data/layouts/JohtoSafariGate_PokemonCenter/border.bin",
+      "blockdata_filepath": "data/layouts/JohtoSafariGate_PokemonCenter/map.bin"
+    },
+    {
+      "id": "LAYOUT_JOHTO_SAFARI_GATE_LOBBY",
+      "name": "JohtoSafariGate_Lobby_Layout",
+      "width": 19,
+      "height": 15,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_HnsJohtoBuilding",
+      "secondary_tileset": "gTileset_HnsSafariZoneEntrance",
+      "border_filepath": "data/layouts/JohtoSafariGate_Lobby/border.bin",
+      "blockdata_filepath": "data/layouts/JohtoSafariGate_Lobby/map.bin"
+    },
+    {
+      "id": "LAYOUT_JOHTO_SAFARI_ENTRANCE",
+      "name": "JohtoSafari_Entrance_Layout",
+      "width": 36,
+      "height": 16,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_HnsJohtoNorthEast",
+      "secondary_tileset": "gTileset_HnsSafariZoneJohto",
+      "border_filepath": "data/layouts/JohtoSafari_Entrance/border.bin",
+      "blockdata_filepath": "data/layouts/JohtoSafari_Entrance/map.bin"
+    },
+    {
+      "id": "LAYOUT_JOHTO_SAFARI_LOW_LEFT",
+      "name": "JohtoSafari_Low_Left_Layout",
+      "width": 36,
+      "height": 32,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_HnsJohtoNorthEast",
+      "secondary_tileset": "gTileset_HnsSafariZoneJohto",
+      "border_filepath": "data/layouts/JohtoSafari_Low_Left/border.bin",
+      "blockdata_filepath": "data/layouts/JohtoSafari_Low_Left/map.bin"
+    },
+    {
+      "id": "LAYOUT_JOHTO_SAFARI_LOW_MID",
+      "name": "JohtoSafari_Low_Mid_Layout",
+      "width": 38,
+      "height": 30,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_HnsJohtoNorthEast",
+      "secondary_tileset": "gTileset_HnsWhirlIslands",
+      "border_filepath": "data/layouts/JohtoSafari_Low_Mid/border.bin",
+      "blockdata_filepath": "data/layouts/JohtoSafari_Low_Mid/map.bin"
+    },
+    {
+      "id": "LAYOUT_JOHTO_SAFARI_LOW_RIGHT",
+      "name": "JohtoSafari_Low_Right_Layout",
+      "width": 34,
+      "height": 38,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_HnsJohtoNorthEast",
+      "secondary_tileset": "gTileset_HnsWhirlIslands",
+      "border_filepath": "data/layouts/JohtoSafari_Low_Right/border.bin",
+      "blockdata_filepath": "data/layouts/JohtoSafari_Low_Right/map.bin"
+    },
+    {
+      "id": "LAYOUT_JOHTO_SAFARI_TOP_LEFT",
+      "name": "JohtoSafari_Top_Left_Layout",
+      "width": 30,
+      "height": 30,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_HnsJohtoNorthEast",
+      "secondary_tileset": "gTileset_HnsSafariZoneJohto",
+      "border_filepath": "data/layouts/JohtoSafari_Top_Left/border.bin",
+      "blockdata_filepath": "data/layouts/JohtoSafari_Top_Left/map.bin"
+    },
+    {
+      "id": "LAYOUT_JOHTO_SAFARI_TOP_MID",
+      "name": "JohtoSafari_Top_Mid_Layout",
+      "width": 38,
+      "height": 30,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_HnsJohtoNorthEast",
+      "secondary_tileset": "gTileset_HnsSafariZoneJohto",
+      "border_filepath": "data/layouts/JohtoSafari_Top_Mid/border.bin",
+      "blockdata_filepath": "data/layouts/JohtoSafari_Top_Mid/map.bin"
+    },
+    {
+      "id": "LAYOUT_JOHTO_SAFARI_TOP_RIGHT",
+      "name": "JohtoSafari_Top_Right_Layout",
+      "width": 30,
+      "height": 32,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_HnsJohtoNorthEast",
+      "secondary_tileset": "gTileset_HnsCianwoodCity",
+      "border_filepath": "data/layouts/JohtoSafari_Top_Right/border.bin",
+      "blockdata_filepath": "data/layouts/JohtoSafari_Top_Right/map.bin"
     }
   ]
 }

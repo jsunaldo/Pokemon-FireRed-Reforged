@@ -423,7 +423,8 @@ u16 Randomizer_MapSpeciesAt(u16 species, u8 category, u32 slotKey)
 
 u16 Randomizer_MapTrainerMonSpecies(u16 trainerNum, u8 partyIndex, u16 species)
 {
-    u8 category = (IsBossTrainerClass(gTrainers[trainerNum].trainerClass) || IsJohtoCastTrainer(trainerNum)) ? RCAT_BOSS : RCAT_TRAINER;
+    u8 category = (IsBossTrainerClass(gTrainers[trainerNum].trainerClass) || IsJohtoCastTrainer(trainerNum)
+                     || (trainerNum >= TRAINER_WARDEN_FIRST && trainerNum <= TRAINER_WARDEN_LAST)) ? RCAT_BOSS : RCAT_TRAINER;
 
     return Randomizer_MapSpeciesAt(species, category, ((u32)trainerNum << 8) | partyIndex);
 }

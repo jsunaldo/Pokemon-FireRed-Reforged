@@ -2,7 +2,7 @@
   "id": "MAP_FORTREE_CITY_DECORATION_SHOP",
   "name": "FortreeCity_DecorationShop",
   "layout": "LAYOUT_HOENN_FORTREE_CITY_DECORATION_SHOP",
-  "music": "MUS_PALLET",
+  "music": "MUS_HOENN_FORTREE",
   "region_map_section": "MAPSEC_FORTREE_CITY",
   "requires_flash": false,
   "map_type": "MAP_TYPE_INDOOR",

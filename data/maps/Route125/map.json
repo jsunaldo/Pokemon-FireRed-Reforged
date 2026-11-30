@@ -2,7 +2,7 @@
   "id": "MAP_ROUTE125",
   "name": "Route125",
   "layout": "LAYOUT_ROUTE125",
-  "music": "MUS_SURF",
+  "music": "MUS_HOENN_ROUTE120",
   "region_map_section": "MAPSEC_ROUTE_125",
   "requires_flash": false,
   "map_type": "MAP_TYPE_OCEAN_ROUTE",

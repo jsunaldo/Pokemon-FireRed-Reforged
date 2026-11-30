@@ -2,7 +2,7 @@
   "id": "MAP_LILYCOVE_CITY_MOVE_DELETERS_HOUSE",
   "name": "LilycoveCity_MoveDeletersHouse",
   "layout": "LAYOUT_HOENN_HOUSE2",
-  "music": "MUS_PALLET",
+  "music": "MUS_HOENN_LILYCOVE",
   "region_map_section": "MAPSEC_LILYCOVE_CITY",
   "requires_flash": false,
   "map_type": "MAP_TYPE_INDOOR",

@@ -1,0 +1,91 @@
+{
+  "id": "MAP_JOHTO_SAFARI_GATE_LOBBY",
+  "name": "JohtoSafariGate_Lobby",
+  "layout": "LAYOUT_JOHTO_SAFARI_GATE_LOBBY",
+  "music": "MUS_FUCHSIA",
+  "region_map_section": "MAPSEC_ROUTE_48",
+  "requires_flash": false,
+  "allow_cycling": false,
+  "allow_escaping": false,
+  "allow_running": false,
+  "map_type": "MAP_TYPE_INDOOR",
+  "show_map_name": false,
+  "weather": "WEATHER_NONE",
+  "floor_number": 0,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "object_events": [
+    {
+      "local_id": "LOCALID_JOHTO_SAFARI_BAOBA",
+      "type": "object",
+      "graphics_id": "OBJ_EVENT_GFX_GENTLEMAN",
+      "x": 5,
+      "y": 10,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "JohtoSafariGate_Lobby_EventScript_Baoba",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_JOHTO_SAFARI_ATTENDANT",
+      "type": "object",
+      "graphics_id": "OBJ_EVENT_GFX_WORKER_M",
+      "x": 15,
+      "y": 3,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_NONE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "JohtoSafariGate_Lobby_EventScript_WelcomeAttendant",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_JOHTO_SAFARI_INFO",
+      "type": "object",
+      "graphics_id": "OBJ_EVENT_GFX_WORKER_M",
+      "x": 12,
+      "y": 2,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "JohtoSafariGate_Lobby_EventScript_InfoAttendant",
+      "flag": "0"
+    }
+  ],
+  "bg_events": [],
+  "coord_events": [
+    {
+      "type": "trigger",
+      "x": 9,
+      "y": 2,
+      "elevation": 0,
+      "var": "VAR_TEMP_0",
+      "var_value": "0",
+      "script": "JohtoSafariGate_Lobby_EventScript_EntranceCounterTrigger"
+    }
+  ],
+  "warp_events": [
+    {
+      "x": 9,
+      "y": 1,
+      "elevation": 0,
+      "dest_map": "MAP_JOHTO_SAFARI_ENTRANCE",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 9,
+      "y": 13,
+      "elevation": 0,
+      "dest_map": "MAP_JOHTO_SAFARI_GATE",
+      "dest_warp_id": "0"
+    }
+  ]
+}

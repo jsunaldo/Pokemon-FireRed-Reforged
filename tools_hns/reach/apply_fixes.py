@@ -151,7 +151,9 @@ def stage_sign():
         if b["script"] == "SproutTower_3F_EventScript_Painting" and (b["x"], b["y"]) == (11, 1):
             b["y"] = 2; save_map("SproutTower_3F", mj); print("SproutTower_3F painting sign (11,1) -> (11,2)")
 
-STAGES = [stage_sign, stage_dead_warps, stage_doors, stage_radio3f, stage_gyms, stage_relocate]
+# stage_gyms (wall openings in the Azalea/Blackthorn gyms) is retired by v3-johto-gyms: the real puzzles (virtual_warps.json /
+# puzzle_patches.json) make those gyms reachable, so the walls stay as HnS drew them.
+STAGES = [stage_sign, stage_dead_warps, stage_doors, stage_radio3f, stage_relocate]
 
 def main():
     for s in STAGES: s()
