@@ -59,6 +59,9 @@ struct TrainerCardData
     bool8 var_F;
     bool8 hasTrades;
     bool8 hasBadge[NUM_BADGES];
+    u8 badgePips[NUM_BADGES];  // v3: rematch tiers beaten per badge on the shown page (0-2)
+    u8 badgePage;              // v3: BADGE_PAGE_KANTO / JOHTO / HOENN
+    bool8 helpBlocked;         // v3: L/R are ours, the Help System toggle was switched off
     u8 easyChatProfile[TRAINER_CARD_PROFILE_LENGTH][13];
     u8 strings[TRAINER_CARD_STRING_COUNT][70];
     u8 var_395;
@@ -139,6 +142,10 @@ static bool8 SetTrainerCardBgsAndPals(void);
 static void DrawCardScreenBackground(const u16 *ptr);
 static void DrawCardFrontOrBack(const u16 *ptr);
 static void DrawStarsAndBadgesOnCard(void);
+static void RefreshBadgePageData(void);
+static void PrintBadgePageLabel(void);
+static void ChangeBadgePage(s8 dir);
+static u8 GetNumBadgePages(void);
 static void DrawCardBackStats(void);
 static void BlinkTimeColon(void);
 static void FlipTrainerCard(void);
@@ -183,6 +190,28 @@ static const u16 sTrainerCardStickerPal3[]            = INCBIN_U16("graphics/tra
 static const u16 sTrainerCardStickerPal4[]            = INCBIN_U16("graphics/trainer_card/stickers4.gbapal");
 static const u32 sHoennTrainerCardBadges_Gfx[]        = INCBIN_U32("graphics/trainer_card/rse/badges.4bpp.lz");
 static const u32 sKantoTrainerCardBadges_Gfx[]        = INCBIN_U32("graphics/trainer_card/badges.4bpp.lz");
+// v3.0: the Johto badge sheet is Pokemon Heart & Soul's (see CREDITS_HNS.md); the Hoenn sheet is pokeemerald's.
+// Both are 128x16 sheets of 8 badges, same layout as the Kanto one.
+static const u16 sJohtoBadgePage_Pal[]                = INCBIN_U16("graphics/trainer_card/badges_johto.gbapal");
+static const u32 sJohtoBadgePage_Gfx[]                = INCBIN_U32("graphics/trainer_card/badges_johto.4bpp.lz");
+static const u16 sHoennBadgePage_Pal[]                = INCBIN_U16("graphics/trainer_card/badges_hoenn.gbapal");
+static const u32 sHoennBadgePage_Gfx[]                = INCBIN_U32("graphics/trainer_card/badges_hoenn.4bpp.lz");
+
+// Rematch-tier pips drawn under an earned badge: three 4bpp tiles (palette = the badge palette; 9 = gold, 10 = dark gold).
+// Tile 0/1 = a single pip centred under the 2-tile badge (left half / right half); tile 2 = one pip of a pair.
+#define PIP_TILE_BASE      32   // tile offset from the BG3 base tile (192): tiles 224-226, free in the card charblock
+#define PIP_TILE_ONE_L     (192 + PIP_TILE_BASE)
+#define PIP_TILE_ONE_R     (192 + PIP_TILE_BASE + 1)
+#define PIP_TILE_TWO       (192 + PIP_TILE_BASE + 2)
+static const u32 sBadgePipTiles[] =
+{
+    // 1 pip, left tile: the left half of a 4x4 ball sits at tile columns 6-7
+    0x00000000, 0x00000000, 0xA0000000, 0x9A000000, 0x9A000000, 0xA0000000, 0x00000000, 0x00000000,
+    // 1 pip, right tile: the right half sits at tile columns 0-1
+    0x00000000, 0x00000000, 0x0000000A, 0x000000A9, 0x000000A9, 0x0000000A, 0x00000000, 0x00000000,
+    // 2 pips: ball at tile columns 2-5
+    0x00000000, 0x00000000, 0x000AA000, 0x00A99A00, 0x00A99A00, 0x000AA000, 0x00000000, 0x00000000,
+};
 
 static const struct BgTemplate sTrainerCardBgTemplates[4] = 
 {
@@ -476,6 +505,8 @@ static void CB2_TrainerCard(void)
 
 static void CloseTrainerCard(u8 taskId)
 {
+    if (sTrainerCardDataPtr->helpBlocked)
+        HelpSystem_EnableToggleWithRButton();
     SetMainCallback2(sTrainerCardDataPtr->callback2);
     FreeAllWindowBuffers();
     FREE_AND_SET_NULL(sTrainerCardDataPtr);
@@ -483,6 +514,13 @@ static void CloseTrainerCard(u8 taskId)
 }
 
 // States for Task_TrainerCard. Skips the initial states, which are done once in order
+// v3.0: the badge strip on the card front has one page per region (L/R flips). Pages after Kanto appear once the
+// matching region ticket is owned. Link cards show the plain Kanto strip only.
+#define BADGE_PAGE_KANTO   0
+#define BADGE_PAGE_JOHTO   1
+#define BADGE_PAGE_HOENN   2
+#define BADGE_LABEL_X      144  // window pixel position of the "KANTO  L R" label (window 1 starts at tile 1,1)
+#define BADGE_LABEL_Y      106
 #define STATE_HANDLE_INPUT_FRONT  10
 #define STATE_HANDLE_INPUT_BACK   11
 #define STATE_WAIT_FLIP_TO_BACK   12
@@ -544,6 +582,11 @@ static void Task_TrainerCard(u8 taskId)
         if (!UpdatePaletteFade() && !IsDma3ManagerBusyWithBgCopy())
         {
             PlaySE(SE_CARD_OPEN);
+            if (GetNumBadgePages() > 1)
+            {
+                HelpSystem_DisableToggleWithLRButtons();
+                sTrainerCardDataPtr->helpBlocked = TRUE;
+            }
             sTrainerCardDataPtr->mainState = STATE_HANDLE_INPUT_FRONT;
         }
         break;
@@ -560,7 +603,11 @@ static void Task_TrainerCard(u8 taskId)
             sTrainerCardDataPtr->timeColonNeedDraw = FALSE;
         }
 
-        if (JOY_NEW(A_BUTTON))
+        if (JOY_NEW(L_BUTTON) || JOY_NEW(R_BUTTON))
+        {
+            ChangeBadgePage(JOY_NEW(R_BUTTON) ? 1 : -1);
+        }
+        else if (JOY_NEW(A_BUTTON))
         {
             SetHelpContext(HELPCONTEXT_TRAINER_CARD_BACK);
             FlipTrainerCard();
@@ -911,9 +958,6 @@ void TrainerCard_GenerateCardForLinkPlayer(struct TrainerCard *trainerCard)
 
 static void SetDataFromTrainerCard(void)
 {
-    u32 badgeFlag;
-    u8 i;
-
     sTrainerCardDataPtr->hasPokedex = FALSE;
     sTrainerCardDataPtr->hasHofResult = FALSE;
     sTrainerCardDataPtr->hasLinkResults = FALSE;
@@ -937,11 +981,8 @@ static void SetDataFromTrainerCard(void)
     if (sTrainerCardDataPtr->trainerCard.rse.pokemonTrades != 0)
         sTrainerCardDataPtr->hasTrades++;
 
-    for (i = 0, badgeFlag = FLAG_BADGE01_GET; badgeFlag <= FLAG_BADGE08_GET; badgeFlag++, i++)
-    {
-        if (FlagGet(badgeFlag))
-            sTrainerCardDataPtr->hasBadge[i]++;
-    }
+    sTrainerCardDataPtr->badgePage = BADGE_PAGE_KANTO;
+    RefreshBadgePageData();
 }
 
 static void HandleGpuRegs(void)
@@ -1070,6 +1111,7 @@ static bool8 PrintAllOnCardFront(void)
         break;
     case 6:
         PrintHardModeOnCard();
+        PrintBadgePageLabel();
         break;
     default:
         sTrainerCardDataPtr->printState = 0;
@@ -1552,6 +1594,7 @@ static bool8 SetTrainerCardBgsAndPals(void)
     {
     case 0:
         LoadBgTiles(3, sTrainerCardDataPtr->badgeTiles, NELEMS(sTrainerCardDataPtr->badgeTiles), 0);
+        LoadBgTiles(3, sBadgePipTiles, sizeof(sBadgePipTiles), PIP_TILE_BASE);
         break;
     case 1:
         LoadBgTiles(0, sTrainerCardDataPtr->cardTiles, 0x1800, 0);
@@ -1648,11 +1691,133 @@ static void DrawStarsAndBadgesOnCard(void)
                 FillBgTilemapBufferRect(3, tileNum + 1, x + 1, 16, 1, 1, palNum);
                 FillBgTilemapBufferRect(3, tileNum + 16, x, 17, 1, 1, palNum);
                 FillBgTilemapBufferRect(3, tileNum + 17, x + 1, 17, 1, 1, palNum);
+                // rematch-tier pips under the badge: 1 = Gen 1-2 tier beaten, 2 = Gen 1-3 tier beaten
+                if (sTrainerCardDataPtr->badgePips[i] == 1)
+                {
+                    FillBgTilemapBufferRect(3, PIP_TILE_ONE_L, x, 18, 1, 1, palNum);
+                    FillBgTilemapBufferRect(3, PIP_TILE_ONE_R, x + 1, 18, 1, 1, palNum);
+                }
+                else if (sTrainerCardDataPtr->badgePips[i] >= 2)
+                {
+                    FillBgTilemapBufferRect(3, PIP_TILE_TWO, x, 18, 2, 1, palNum);
+                }
             }
         }
     }
 
     CopyBgTilemapBufferToVram(3);
+}
+
+// v3.0 badge pages -----------------------------------------------------------------------------------------------
+
+static u8 GetNumBadgePages(void)
+{
+    if (sTrainerCardDataPtr->isLink || sTrainerCardDataPtr->cardType != CARD_TYPE_FRLG)
+        return 1;
+    if (!FlagGet(FLAG_GOT_JOHTO_TICKET))
+        return 1;
+    if (!FlagGet(FLAG_GOT_HOENN_TICKET))
+        return 2;
+    return 3;
+}
+
+static u16 GetBadgeFlagForPage(u8 page, u8 slot)
+{
+    switch (page)
+    {
+    default:
+    case BADGE_PAGE_KANTO:
+        return FLAG_BADGE01_GET + slot;
+    case BADGE_PAGE_JOHTO:
+        return FLAG_BADGE_JOHTO_FIRST + slot;
+    case BADGE_PAGE_HOENN:
+        return FLAG_BADGE_HOENN_FIRST + slot;
+    }
+}
+
+// Fills hasBadge[] and badgePips[] for the page being shown.
+static void RefreshBadgePageData(void)
+{
+    u8 i;
+    u8 page = sTrainerCardDataPtr->badgePage;
+
+    memset(sTrainerCardDataPtr->hasBadge, FALSE, sizeof(sTrainerCardDataPtr->hasBadge));
+    memset(sTrainerCardDataPtr->badgePips, 0, sizeof(sTrainerCardDataPtr->badgePips));
+    for (i = 0; i < NUM_BADGES; i++)
+    {
+        if (FlagGet(GetBadgeFlagForPage(page, i)))
+        {
+            sTrainerCardDataPtr->hasBadge[i] = TRUE;
+            if (FlagGet(FLAG_TIER_G123(page, i)))
+                sTrainerCardDataPtr->badgePips[i] = 2;
+            else if (FlagGet(FLAG_TIER_G12(page, i)))
+                sTrainerCardDataPtr->badgePips[i] = 1;
+        }
+    }
+}
+
+// "KANTO  L R" in the card's small font, bottom right, above the badge strip.
+static void PrintBadgePageLabel(void)
+{
+    static const u8 sText_Kanto[] = _("KANTO");
+    static const u8 sText_Johto[] = _("JOHTO");
+    static const u8 sText_Hoenn[] = _("HOENN");
+    static const u8 sText_PageHint[] = _("{L_BUTTON}{R_BUTTON}");
+    static const u8 *const sNames[] = {sText_Kanto, sText_Johto, sText_Hoenn};
+    u8 buffer[24];
+    u8 *end;
+
+    if (sTrainerCardDataPtr->isLink || sTrainerCardDataPtr->cardType != CARD_TYPE_FRLG)
+        return;
+    // clear the label area first (it is reprinted on every page change)
+    FillWindowPixelRect(1, PIXEL_FILL(0), BADGE_LABEL_X - 8, BADGE_LABEL_Y, 80, 12);
+    end = StringCopy(buffer, sNames[sTrainerCardDataPtr->badgePage]);
+    if (GetNumBadgePages() > 1)
+    {
+        *end++ = CHAR_SPACE;
+        *end++ = CHAR_SPACE;
+        StringCopy(end, sText_PageHint);
+    }
+    AddTextPrinterParameterized3(1, FONT_SMALL, BADGE_LABEL_X, BADGE_LABEL_Y, sTrainerCardTextColors, TEXT_SKIP_DRAW, buffer);
+}
+
+static void ChangeBadgePage(s8 dir)
+{
+    u8 pages = GetNumBadgePages();
+    u8 page;
+    const u32 *gfx;
+    const u16 *pal;
+
+    if (pages <= 1)
+        return;
+    page = (sTrainerCardDataPtr->badgePage + pages + dir) % pages;
+    sTrainerCardDataPtr->badgePage = page;
+    switch (page)
+    {
+    default:
+    case BADGE_PAGE_KANTO:
+        gfx = sKantoTrainerCardBadges_Gfx;
+        pal = sKantoTrainerCardBadges_Pal;
+        break;
+    case BADGE_PAGE_JOHTO:
+        gfx = sJohtoBadgePage_Gfx;
+        pal = sJohtoBadgePage_Pal;
+        break;
+    case BADGE_PAGE_HOENN:
+        gfx = sHoennBadgePage_Gfx;
+        pal = sHoennBadgePage_Pal;
+        break;
+    }
+    // reuse the card's own badgeTiles buffer for the new sheet
+    LZ77UnCompWram(gfx, sTrainerCardDataPtr->badgeTiles);
+    LoadBgTiles(3, sTrainerCardDataPtr->badgeTiles, NELEMS(sTrainerCardDataPtr->badgeTiles), 0);
+    LoadPalette(pal, BG_PLTT_ID(3), PLTT_SIZE_4BPP);
+    RefreshBadgePageData();
+    FillBgTilemapBufferRect_Palette0(3, 0, 4, 16, 24, 3);
+    DrawStarsAndBadgesOnCard();
+    PrintBadgePageLabel();
+    CopyWindowToVram(1, COPYWIN_GFX);
+    PlaySE(SE_SELECT);
 }
 
 static void DrawCardBackStats(void)

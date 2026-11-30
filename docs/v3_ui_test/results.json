@@ -1,0 +1,15 @@
+{
+ "card_no_ticket": "ok",
+ "fly_no_ticket": "ok",
+ "card_johto_pages": "ok",
+ "card_hoenn_page": "ok",
+ "johto_popups": "ok",
+ "townmap_in_johto": "ok",
+ "fly_arrival": [
+  "VioletCity",
+  39,
+  46
+ ],
+ "fly_to_violet": "ok",
+ "fly_hoenn_page": "ok"
+}

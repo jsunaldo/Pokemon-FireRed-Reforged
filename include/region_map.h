@@ -16,5 +16,6 @@ u8 *GetMapNameGeneric(u8 *dest, u16 mapsec);
 u8 *GetMapNameGeneric_(u8 *dest, u16 mapsec);
 void InitRegionMapWithExitCB(u8 type, void (*callback)(void));
 void CB2_OpenFlyMap(void);
+void RegionMap_NoteVisit(void); // v3.0: records first visits to Johto/Hoenn towns and dungeons (Fly icons)
 
 #endif // GUARD_REGION_MAP_H

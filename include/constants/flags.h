@@ -1589,6 +1589,93 @@
 #define FLAG_GOT_JOHTO_TICKET       FLAG_EXT_GENERAL(128) // Celio gave the JOHTO TICKET (S.S. AQUA, Vermilion <-> Olivine)
 #define FLAG_GOT_HOENN_TICKET       FLAG_EXT_GENERAL(129) // EventScript_GiveHoennTicket ran (E4 round 2 hook)
 
+// v3.0 UI (branch v3-ui). Reserved block: FLAG_EXT_GENERAL(64) .. FLAG_EXT_GENERAL(127), VAR_EXT(64) .. VAR_EXT(95).
+//   64..71   the 8 Hoenn badges (placeholders until the Hoenn gyms land), Emerald order
+//   72..119  rematch-tier "beaten" flags: 3 regions x 16 (8 leaders x 2 tiers). Layout below.
+//   120..125 spare
+//   126..127 PLACEHOLDER region tickets (only used if nobody else defines them, see region_tickets below)
+#define FLAG_BADGE_HOENN_STONE      FLAG_EXT_GENERAL(64)  // Roxanne, Rustboro
+#define FLAG_BADGE_HOENN_KNUCKLE    FLAG_EXT_GENERAL(65)  // Brawly, Dewford
+#define FLAG_BADGE_HOENN_DYNAMO     FLAG_EXT_GENERAL(66)  // Wattson, Mauville
+#define FLAG_BADGE_HOENN_HEAT       FLAG_EXT_GENERAL(67)  // Flannery, Lavaridge
+#define FLAG_BADGE_HOENN_BALANCE    FLAG_EXT_GENERAL(68)  // Norman, Petalburg
+#define FLAG_BADGE_HOENN_FEATHER    FLAG_EXT_GENERAL(69)  // Winona, Fortree
+#define FLAG_BADGE_HOENN_MIND       FLAG_EXT_GENERAL(70)  // Tate & Liza, Mossdeep
+#define FLAG_BADGE_HOENN_RAIN       FLAG_EXT_GENERAL(71)  // Wallace, Sootopolis
+#define FLAG_BADGE_HOENN_FIRST      FLAG_BADGE_HOENN_STONE
+#define FLAG_BADGE_HOENN_LAST       FLAG_BADGE_HOENN_RAIN
+#define NUM_HOENN_BADGES            8
+
+// Rematch tiers. A leader has two rematch tiers beyond the first fight: Gen 1-2 (1 pip on the trainer card) and
+// Gen 1-3 (2 pips). The tier-team code sets these when the player WINS that tier's team. Index n = badge slot 0..7
+// in the same order as the badge flags of that region (Kanto: FLAG_BADGE01..08_GET; Johto: FLAG_BADGE_JOHTO_*;
+// Hoenn: FLAG_BADGE_HOENN_*).
+#define TIER_REGION_KANTO           0
+#define TIER_REGION_JOHTO           1
+#define TIER_REGION_HOENN           2
+#define NUM_TIER_REGIONS            3
+#define FLAG_TIER_BASE              FLAG_EXT_GENERAL(72)
+#define FLAG_TIER_G12(region, n)    (FLAG_TIER_BASE + (region) * 16 + (n))       // Gen 1-2 tier beaten
+#define FLAG_TIER_G123(region, n)   (FLAG_TIER_BASE + (region) * 16 + 8 + (n))   // Gen 1-3 tier beaten
+// Named versions for scripts (badge slot order). Kanto slot 5 = Koga/Janine, slot 8 = Giovanni/Blue.
+#define FLAG_TIER_KANTO_1_G12       FLAG_EXT_GENERAL(72)   // Brock
+#define FLAG_TIER_KANTO_2_G12       FLAG_EXT_GENERAL(73)   // Misty
+#define FLAG_TIER_KANTO_3_G12       FLAG_EXT_GENERAL(74)   // Lt. Surge
+#define FLAG_TIER_KANTO_4_G12       FLAG_EXT_GENERAL(75)   // Erika
+#define FLAG_TIER_KANTO_5_G12       FLAG_EXT_GENERAL(76)   // Janine
+#define FLAG_TIER_KANTO_6_G12       FLAG_EXT_GENERAL(77)   // Sabrina
+#define FLAG_TIER_KANTO_7_G12       FLAG_EXT_GENERAL(78)   // Blaine
+#define FLAG_TIER_KANTO_8_G12       FLAG_EXT_GENERAL(79)   // Blue
+#define FLAG_TIER_KANTO_1_G123      FLAG_EXT_GENERAL(80)
+#define FLAG_TIER_KANTO_2_G123      FLAG_EXT_GENERAL(81)
+#define FLAG_TIER_KANTO_3_G123      FLAG_EXT_GENERAL(82)
+#define FLAG_TIER_KANTO_4_G123      FLAG_EXT_GENERAL(83)
+#define FLAG_TIER_KANTO_5_G123      FLAG_EXT_GENERAL(84)
+#define FLAG_TIER_KANTO_6_G123      FLAG_EXT_GENERAL(85)
+#define FLAG_TIER_KANTO_7_G123      FLAG_EXT_GENERAL(86)
+#define FLAG_TIER_KANTO_8_G123      FLAG_EXT_GENERAL(87)
+#define FLAG_TIER_JOHTO_1_G12       FLAG_EXT_GENERAL(88)   // Falkner
+#define FLAG_TIER_JOHTO_2_G12       FLAG_EXT_GENERAL(89)   // Bugsy
+#define FLAG_TIER_JOHTO_3_G12       FLAG_EXT_GENERAL(90)   // Whitney
+#define FLAG_TIER_JOHTO_4_G12       FLAG_EXT_GENERAL(91)   // Morty
+#define FLAG_TIER_JOHTO_5_G12       FLAG_EXT_GENERAL(92)   // Chuck
+#define FLAG_TIER_JOHTO_6_G12       FLAG_EXT_GENERAL(93)   // Jasmine
+#define FLAG_TIER_JOHTO_7_G12       FLAG_EXT_GENERAL(94)   // Pryce
+#define FLAG_TIER_JOHTO_8_G12       FLAG_EXT_GENERAL(95)   // Clair
+#define FLAG_TIER_JOHTO_1_G123      FLAG_EXT_GENERAL(96)
+#define FLAG_TIER_JOHTO_2_G123      FLAG_EXT_GENERAL(97)
+#define FLAG_TIER_JOHTO_3_G123      FLAG_EXT_GENERAL(98)
+#define FLAG_TIER_JOHTO_4_G123      FLAG_EXT_GENERAL(99)
+#define FLAG_TIER_JOHTO_5_G123      FLAG_EXT_GENERAL(100)
+#define FLAG_TIER_JOHTO_6_G123      FLAG_EXT_GENERAL(101)
+#define FLAG_TIER_JOHTO_7_G123      FLAG_EXT_GENERAL(102)
+#define FLAG_TIER_JOHTO_8_G123      FLAG_EXT_GENERAL(103)
+#define FLAG_TIER_HOENN_1_G12       FLAG_EXT_GENERAL(104)  // Roxanne
+#define FLAG_TIER_HOENN_2_G12       FLAG_EXT_GENERAL(105)  // Brawly
+#define FLAG_TIER_HOENN_3_G12       FLAG_EXT_GENERAL(106)  // Wattson
+#define FLAG_TIER_HOENN_4_G12       FLAG_EXT_GENERAL(107)  // Flannery
+#define FLAG_TIER_HOENN_5_G12       FLAG_EXT_GENERAL(108)  // Norman
+#define FLAG_TIER_HOENN_6_G12       FLAG_EXT_GENERAL(109)  // Winona
+#define FLAG_TIER_HOENN_7_G12       FLAG_EXT_GENERAL(110)  // Tate & Liza
+#define FLAG_TIER_HOENN_8_G12       FLAG_EXT_GENERAL(111)  // Wallace
+#define FLAG_TIER_HOENN_1_G123      FLAG_EXT_GENERAL(112)
+#define FLAG_TIER_HOENN_2_G123      FLAG_EXT_GENERAL(113)
+#define FLAG_TIER_HOENN_3_G123      FLAG_EXT_GENERAL(114)
+#define FLAG_TIER_HOENN_4_G123      FLAG_EXT_GENERAL(115)
+#define FLAG_TIER_HOENN_5_G123      FLAG_EXT_GENERAL(116)
+#define FLAG_TIER_HOENN_6_G123      FLAG_EXT_GENERAL(117)
+#define FLAG_TIER_HOENN_7_G123      FLAG_EXT_GENERAL(118)
+#define FLAG_TIER_HOENN_8_G123      FLAG_EXT_GENERAL(119)
+
+// Region tickets. The region-link agent (branch v3-region-link) owns these; the placeholders below are used only if
+// that branch has not defined them yet. REMOVE the placeholders when region-link merges.
+#ifndef FLAG_GOT_JOHTO_TICKET
+#define FLAG_GOT_JOHTO_TICKET       FLAG_EXT_GENERAL(126)  // PLACEHOLDER (v3-ui)
+#endif
+#ifndef FLAG_GOT_HOENN_TICKET
+#define FLAG_GOT_HOENN_TICKET       FLAG_EXT_GENERAL(127)  // PLACEHOLDER (v3-ui)
+#endif
+
 // Defeated-flag id for any trainer id (C only). Ids 0-767 keep the original range.
 #define TRAINER_FLAG_ID(trainerId)  ((trainerId) < TRAINER_FLAGS_LEGACY_COUNT ? \
                                      TRAINER_FLAGS_START + (trainerId) : \

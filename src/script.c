@@ -2,6 +2,7 @@
 #include "script.h"
 #include "event_data.h"
 #include "quest_log.h"
+#include "region_map.h"
 #include "mystery_gift.h"
 #include "constants/maps.h"
 #include "constants/map_scripts.h"
@@ -442,6 +443,7 @@ void RunOnLoadMapScript(void)
 
 void RunOnTransitionMapScript(void)
 {
+    RegionMap_NoteVisit(); // v3.0: Johto/Hoenn Fly-icon visit bits
     MapHeaderRunScriptType(MAP_SCRIPT_ON_TRANSITION);
 }
 
