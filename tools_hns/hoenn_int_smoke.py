@@ -14,6 +14,8 @@ import hoenn_render as R
 
 shot_dir = H + '/shots_int'; os.makedirs(shot_dir, exist_ok=True)
 m = re.search(r'^\s+(0x[0-9a-f]+)\s+sGpuRegBuffer$', jt.MAPTXT, re.M)
+if not m:
+    m = re.search(r'\.bss\s+(0x[0-9a-f]+)\s+0x[0-9a-f]+\s+\S*gpu_regs\.o', jt.MAPTXT)
 shot.GPUBUF = int(m.group(1), 16) if m else shot.GPUBUF
 
 G = json.loads(open(WT + '/data/maps/map_groups.json').read())
@@ -49,7 +51,9 @@ def tables(n):
     return _T[n]
 
 def occupied(n):
-    return {(o['x'], o['y']) for o in MAPS[n].get('object_events', [])} | {(w['x'], w['y']) for w in MAPS[n].get('warp_events', [])}
+    # hidden trainer placeholders (shared hide flag) do not block the player
+    return {(o['x'], o['y']) for o in MAPS[n].get('object_events', []) if o.get('flag') != 'FLAG_HIDE_HOENN_TRAINER_STUBS'} | \
+           {(w['x'], w['y']) for w in MAPS[n].get('warp_events', [])}
 
 def spot(n):
     W, Hh, land, _ = tables(n)
@@ -101,27 +105,30 @@ def try_walk(n, wi):
     want = ID2N.get(w['dest_map'])
     k = int(w['dest_warp_id'])
     last = None
-    for d in ('up', 'down', 'left', 'right'):
-        dx, dy = DXY[d]
-        sx, sy = w['x'] - dx, w['y'] - dy            # start tile, walking direction d
-        if not land(sx, sy) or (sx, sy) in occupied(n): continue
-        warp(n, sx, sy)
-        jt.command(3, FACEV[d]); time.sleep(0.4)
-        jt.poke(jt.GKEYS, KEY[d].to_bytes(2, 'little'))
-        t0 = time.time(); s = None
-        while time.time() - t0 < 8:
-            s = jt.S()
-            if jt.mapname(s['group'], s['num']) != n and s['idle']: break
-            time.sleep(0.2)
-        jt.poke(jt.GKEYS, (0).to_bytes(2, 'little'))
-        time.sleep(0.8)
-        s = jt.wait_idle(3, 30)
-        now = jt.mapname(s['group'], s['num'])
-        last = (now, s['x'], s['y'], d)
-        if now == want:
-            tw = MAPS[want]['warp_events'][k]
-            near = abs(s['x'] - tw['x']) <= 2 and abs(s['y'] - tw['y']) <= 2
-            return near, last, (tw['x'], tw['y'])
+    _, _, _, cell = tables(n)
+    passable = lambda x, y: 0 <= x < W and 0 <= y < Hh and ((cell(x, y)[0] >> 10) & 3) == 0
+    for strict in (True, False):                     # first plain floor, then any passable neighbour (stairs, sand, steps ...)
+      for d in ('up', 'down', 'left', 'right'):
+          dx, dy = DXY[d]
+          sx, sy = w['x'] - dx, w['y'] - dy            # start tile, walking direction d
+          if not (land(sx, sy) if strict else passable(sx, sy)) or (sx, sy) in occupied(n): continue
+          warp(n, sx, sy)
+          jt.command(3, FACEV[d]); time.sleep(0.4)
+          jt.poke(jt.GKEYS, KEY[d].to_bytes(2, 'little'))
+          t0 = time.time(); s = None
+          while time.time() - t0 < 8:
+              s = jt.S()
+              if jt.mapname(s['group'], s['num']) != n and s['idle']: break
+              time.sleep(0.2)
+          jt.poke(jt.GKEYS, (0).to_bytes(2, 'little'))
+          time.sleep(0.8)
+          s = jt.wait_idle(3, 30)
+          now = jt.mapname(s['group'], s['num'])
+          last = (now, s['x'], s['y'], d)
+          if now == want:
+              tw = MAPS[want]['warp_events'][k]
+              near = abs(s['x'] - tw['x']) <= 2 and abs(s['y'] - tw['y']) <= 2
+              return near, last, (tw['x'], tw['y'])
     return False, last, None
 
 def walk(res, pairs):
@@ -174,6 +181,27 @@ if __name__ == '__main__':
         if what in ('smoke', 'all'):
             r = []; smoke(r)
             jt.log('SMOKE DONE', sum(1 for x in r if x['ok']), '/', len(r))
+        if what in ('retry', 'retryshots'):
+            old = json.load(open(H + '/walk_results_interiors.json'))
+            bad = [(r['from'], r['warp'], r['to']) for r in old if not r['ok']]
+            r = [x for x in old if x['ok']]
+            for n, wi, exp in bad:
+                ok, last, tw = try_walk(n, wi)
+                r.append({'from': n, 'warp': wi, 'to': exp, 'arrived': last, 'dest_warp_xy': tw, 'ok': bool(ok), 'retry': True})
+                jt.log('WALK RETRY', 'PASS' if ok else 'FAIL', r[-1])
+            json.dump(r, open(H + '/walk_results_interiors.json', 'w'), indent=1)
+            jt.log('WALK DONE', sum(1 for x in r if x['ok']), '/', len(r))
+        if what in ('retryshots', 'shots'):
+            # screenshots of every map (the first smoke run's screenshots used a stale GPU register address: BGs missing)
+            for n in INTERIORS:
+                x, y, how = spot(n)
+                try:
+                    s = warp(n, x, y); time.sleep(0.6)
+                    ok = jt.mapname(s['group'], s['num']) == n
+                    shot.render(jt, shot_dir + '/%s.png' % n)
+                    jt.log('SHOT', 'PASS' if ok else 'FAIL', n)
+                except Exception as e:
+                    jt.log('SHOT FAIL', n, repr(e)[:150])
         if what in ('walk', 'all'):
             r = []
             walk(r, pick_pairs([(a, b) for a, b in DOORS] + CAVES))
