@@ -1,0 +1,34 @@
+21:51:37 mGBA pid 17081 port 2345
+21:51:59 booted 4 1
+21:52:04 === STAGE card_no_ticket
+21:52:09 shot 1_card_kanto_noticket
+21:52:13 shot 2_card_noticket_after_R_vanilla_help
+21:52:25 === STAGE fly_no_ticket
+21:52:29 shot 3_fly_kanto_noticket
+21:52:32 shot 4_fly_noticket_after_R
+21:52:45 === STAGE card_johto_pages
+21:52:50 shot 5_card_kanto_with_ticket
+21:52:52 shot 6_card_johto
+21:52:54 shot 7_card_wrapped_kanto
+21:52:58 === STAGE card_hoenn_page
+21:53:09 shot 8_card_hoenn
+21:53:11 shot 9_card_back_to_johto_via_L
+21:53:16 === STAGE johto_popups
+21:53:18 shot 10_popup_newbark_a
+21:53:19 shot 10_popup_newbark_b
+21:53:21 shot 11_popup_violet_a
+21:53:22 shot 11_popup_violet_b
+21:53:23 === STAGE townmap_in_johto
+21:53:27 shot 12_townmap_in_violet
+21:53:31 shot 13_townmap_R
+21:53:36 === STAGE fly_to_violet
+21:53:45 shot 14_fly_open_kanto_page
+21:53:48 shot 15_fly_johto_page
+21:54:01 shot 16_fly_cursor_on_violet
+21:54:11 FLY ARRIVAL ['VioletCity', 39, 46]
+21:54:12 shot 17_fly_arrived_violet
+21:54:12 === STAGE fly_hoenn_page
+21:54:16 shot 18_fly_from_violet_opens_on_johto
+21:54:21 shot 19_fly_hoenn_page
+21:54:24 shot 20_fly_wrapped_kanto
+21:54:49 DONE {'card_no_ticket': 'ok', 'fly_no_ticket': 'ok', 'card_johto_pages': 'ok', 'card_hoenn_page': 'ok', 'johto_popups': 'ok', 'townmap_in_johto': 'ok', 'fly_arrival': ['VioletCity', 39, 46], 'fly_to_violet': 'ok', 'fly_hoenn_page': 'ok'}
