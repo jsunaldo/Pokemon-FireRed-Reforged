@@ -11,9 +11,10 @@ Route27_EventScript_TohjoFallsSign::
 
 Route27_Text_FisherMessage:
     .string "Do you know what you just did?\p"
-    .string "You've taken your first step into\n"
+    .string "You've just stepped back into\n"
     .string "KANTO.\p"
-    .string "Check your POKéGEAR MAP and see.$"
+    .string "Funny, you look like you already\n"
+    .string "know your way around.$"
 
 TohjoFalls_Text_Sign:
     .string "TOHJO FALLS\p"

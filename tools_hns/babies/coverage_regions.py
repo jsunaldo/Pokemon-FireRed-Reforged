@@ -23,7 +23,8 @@ GENS = {"Kanto/Sevii": (1, 151), "Johto": (152, 251), "Hoenn": (277, 411)}
 # Non-wild canon sources that count as "event" coverage (legendary statics, canon gifts).
 # Canon gift/prize roots: later evolutions of these count as covered (Eevee from Bill,
 # Porygon from the Goldenrod Game Corner). They are NOT wild coverage for the root itself.
-GIFT_ROOTS = {"Johto": {"EEVEE": "gift, Bill", "PORYGON": "prize, Goldenrod Game Corner"}}
+# v3-dialog: Eevee is wild on Route 37 now (Bill only tips you off); Togepi is the Route 34 Day-Care Man's egg.
+GIFT_ROOTS = {"Johto": {"PORYGON": "prize, Goldenrod Game Corner", "TOGEPI": "gift egg, Route 34 Day-Care Man"}}
 
 EVENT = {
     "Johto": {
@@ -34,6 +35,7 @@ EVENT = {
         "HO_OH": "static, Bell/Tin Tower",
         "CELEBI": "event, Ilex Forest",
         "SUDOWOODO": "static battle at the Route 36 tree (Squirtbottle flow)",
+        "TOGEPI": "gift egg, Route 34 Day-Care Man",
     },
     "Hoenn": {},
     "Kanto/Sevii": {

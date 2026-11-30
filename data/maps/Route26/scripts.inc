@@ -36,4 +36,6 @@ Route26_Text_CooltrainermGavenAfter:
 	.string "To get to POKéMON LEAGUE, you have\n"
 	.string "to get through VICTORY ROAD.\p"
 	.string "But VICTORY ROAD is tough.\p"
-	.string "Practically nobody goes there!$"
+	.string "Practically nobody goes there!\p"
+	.string "Then again, you look like you've\n"
+	.string "already been through it.$"

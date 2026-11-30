@@ -58,16 +58,17 @@ Route34_Text_YoungsterSamuel_After:
 	.string "a GYM LEADER.$"
 
 Route34_Text_PokefanBrandon_Seen:
-	.string "I just got my POKéMON back from\n"
-	.string "DAY-CARE.\p"
-	.string "Let's see how much stronger it got!$"
+	.string "I used to leave my POKéMON at the\n"
+	.string "DAY-CARE before it closed.\p"
+	.string "Let's see how strong it got!$"
 
 Route34_Text_PokefanBrandon_Beaten:
 	.string "Why does it end this way?$"
 
 Route34_Text_PokefanBrandon_After:
 	.string "My POKéMON came back with new moves.\p"
-	.string "That confounded me to no end!$"
+	.string "That confounded me to no end!\p"
+	.string "Now the DAY-CARE is shut for good.$"
 
 Route34_Text_CamperTodd_Seen:
 	.string "I'm confident in my ability to\n"
@@ -78,8 +79,8 @@ Route34_Text_CamperTodd_Beaten:
 	.string "Did I screw up my training?$"
 
 Route34_Text_CamperTodd_After:
-	.string "Maybe I should take one to DAY-CARE,\n"
-	.string "or maybe use some items...$"
+	.string "The DAY-CARE closed, so maybe I\n"
+	.string "should just use some items...$"
 
 Route34_Text_YoungsterIan_Seen:
 	.string "I'm the best in my class at\n"

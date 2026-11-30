@@ -143,10 +143,10 @@ OlivineLighthouse_Text_BirdKeeperDenisBeaten:
 	.string "Oops... They crashed...$"
 
 OlivineLighthouse_Text_BirdKeeperDenisAfter:
-	.string "My POKéMON learned how to use FLY in\n"
-	.string "CIANWOOD.\p"
+	.string "My bird POKéMON can carry me\n"
+	.string "anywhere in the sky.\p"
 	.string "Well, since I'm a loser, I'll FLY\n"
-	.string "across the sea...$"
+	.string "across the sea.$"
 
 OlivineLighthouse_Text_SailorErnestSeen:
 	.string "I wanted to battle JASMINE, but she's\n"

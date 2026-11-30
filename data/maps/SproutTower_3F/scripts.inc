@@ -25,8 +25,8 @@ SproutTower_3F_EventScript_SageTroy::
 	end
 
 SproutTower_Text_SageNeal_Seen:
-	.string "The ELDER's HM lights even\n"
-	.string "pitch-black darkness.$"
+	.string "The ELDER's light shines even\n"
+	.string "in pitch-black darkness.$"
 
 SproutTower_Text_SageNeal_Beaten:
 	.string "It is my head that is bright!$"
