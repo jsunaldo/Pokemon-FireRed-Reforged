@@ -92,8 +92,14 @@ def main():
     for row in cells:
         out.append(fmt([c if (c != 'MAPSEC_NONE' and c not in DUNGEON_IDS) else 'MAPSEC_NONE' for c in row]))
     out.append('    },\n    [LAYER_DUNGEON] =\n    {\n')
-    for row in cells:
-        out.append(fmt([c if c in DUNGEON_IDS else 'MAPSEC_NONE' for c in row]))
+    # one dungeon cell (the top-left one) per dungeon: every dungeon cell gets its own icon sprite, and HnS's dungeons span 2-4 cells
+    seen = set(); dcells = [['MAPSEC_NONE'] * len(row) for row in cells]
+    for y, row in enumerate(cells):
+        for x, c in enumerate(row):
+            if c in DUNGEON_IDS and c not in seen:
+                seen.add(c); dcells[y][x] = c
+    for row in dcells:
+        out.append(fmt(row))
     out.append('    },\n};\n')
     open(ROOT + '/src/data/region_map/region_map_layout_johto.h', 'w').write(''.join(out))
 

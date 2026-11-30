@@ -1921,6 +1921,12 @@ void HelpSystem_DisableToggleWithRButton(void)
     gHelpSystemToggleWithRButtonDisabled = TRUE;
 }
 
+// v3.0: the trainer card badge pages and the region map pages use L/R themselves
+void HelpSystem_DisableToggleWithLRButtons(void)
+{
+    gHelpSystemToggleWithRButtonDisabled = 2;
+}
+
 void HelpSystem_EnableToggleWithRButton(void)
 {
     gHelpSystemToggleWithRButtonDisabled = FALSE;

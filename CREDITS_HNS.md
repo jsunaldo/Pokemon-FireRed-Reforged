@@ -23,6 +23,18 @@ that HnS credits for its tileset art; no per-tileset attribution is claimed here
 Not used: HnS sprites (every NPC uses an existing FireRed sprite), HnS music, HnS engine code
 (no HnS C code is copied; pokeemerald-expansion / Modern Emerald are only the origin of HnS itself).
 
+## v3 UI additions (branch v3-ui)
+
+| Asset | Where it came from | Credit group |
+|---|---|---|
+| `graphics/trainer_card/badges_johto.png` (the 8 Johto badges on the trainer card) | HnS `graphics/trainer_card/badges.png`, copied unchanged | Art |
+| Johto Fly / Town Map page art (`graphics/region_map/region_map_ext.png`, `johto.bin`), converted from HnS's 8bpp pokenav map (`graphics/pokenav/region_map/johtomap.{png,bin}`): cut from 28 to 22 cells wide and re-tiled into 4bpp tiles in palette banks 5-6 | HnS `graphics/pokenav/region_map/johtomap.png`, `johtomap.bin` | Art |
+| Johto section grid (`src/data/region_map/region_map_layout_johto.h`) and the Johto section names / boxes in `region_map_sections.json` | HnS `src/data/region_map/region_map_layout_johto.h`, `region_map_sections_johto.json` | Mapping References |
+| Hoenn trainer card badges (`graphics/trainer_card/badges_hoenn.png`) | pokeemerald `graphics/trainer_card/badges.png`, copied unchanged | pokeemerald / Emerald |
+| Hoenn placeholder Town Map page (`hoenn.bin`, tiles in `region_map_ext.png` banks 7-9) and its section names / positions | pokeemerald `graphics/pokenav/region_map/map.{png,bin}`, `src/data/region_map/region_map_layout.h`, `region_map_sections.json`; resampled from 28 to 22 cells wide | pokeemerald / Emerald |
+
+Converters: `tools_hns/ui/make_region_pages.py` (art, palettes, tilemaps), `tools_hns/ui/johto_mapsecs.py` (MAPSECs, popups, section tables).
+
 ## HnS credits, copied verbatim from its README
 
 <small>Special thanks to the playtesters and devs who joined me late in development. Their work greatly improved the stability and quality of HnS. They inspired me to add new features for all of you to enjoy, and they made the whole process way more fun. HnS would be a mess without them.</small>

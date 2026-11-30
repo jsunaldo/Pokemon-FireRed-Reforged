@@ -7,6 +7,7 @@
 #include "event_data.h"
 #include "region_map.h"
 #include "party_menu.h"
+#include "help_system.h"
 #include "field_effect.h"
 #include "new_menu_helpers.h"
 #include "menu.h"
@@ -111,6 +112,7 @@ struct RegionMap
     u8 selectedRegion; // REGIONMAP_KANTO, REGIONMAP_SEVII*, REGIONMAP_JOHTO, REGIONMAP_HOENN
     u8 playersRegion;
     u8 pendingRegion;  // v3.0 L/R page switch
+    bool8 helpBlocked; // v3.0: L/R page the map, so the Help System's L/R toggle is off while it is open
     u8 pageState;
     TaskFunc pageExitTask;
     u8 ALIGNED(4) mainState;
@@ -1186,6 +1188,11 @@ static void InitRegionMapType(void)
     }
     sRegionMap->selectedRegion = region;
     sRegionMap->playersRegion = region;
+    if (RegionPagingEnabled())
+    {
+        HelpSystem_DisableToggleWithLRButtons();
+        sRegionMap->helpBlocked = TRUE;
+    }
 }
 
 static void CB2_OpenRegionMap(void)
@@ -1383,7 +1390,7 @@ static void Task_RegionMap(u8 taskId)
             {
                 if (GetRegionMapPermission(MAPPERM_HAS_MAP_PREVIEW) == TRUE)
                 {
-                    if (GetSelectedMapsecType(LAYER_DUNGEON) == MAPSECTYPE_VISITED)
+                    if (GetSelectedMapsecType(LAYER_DUNGEON) == MAPSECTYPE_VISITED && !IS_JOHTO_DUNGEON(GetDungeonMapsecUnderCursor()))
                     {
                         PrintTopBarTextRight(gText_RegionMap_AButtonGuide);
                     }
@@ -1410,7 +1417,8 @@ static void Task_RegionMap(u8 taskId)
             }
             break;
         case MAP_INPUT_A_BUTTON:
-            if (GetSelectedMapsecType(LAYER_DUNGEON) == MAPSECTYPE_VISITED && sRegionMap->permissions[MAPPERM_HAS_MAP_PREVIEW] == TRUE)
+            // (the Johto dungeons have no preview screens yet)
+            if (GetSelectedMapsecType(LAYER_DUNGEON) == MAPSECTYPE_VISITED && sRegionMap->permissions[MAPPERM_HAS_MAP_PREVIEW] == TRUE && !IS_JOHTO_DUNGEON(GetDungeonMapsecUnderCursor()))
                 InitDungeonMapPreview(0, taskId, SaveMainMapTask);
             break;
         case MAP_INPUT_SWITCH:
@@ -1675,6 +1683,8 @@ static void FreeRegionMap(u8 taskId)
     FreeAndResetGpuRegs();
     DestroyTask(taskId);
     FreeAllWindowBuffers();
+    if (sRegionMap->helpBlocked)
+        HelpSystem_EnableToggleWithRButton();
     if (sRegionMap->savedCallback == NULL)
         SetMainCallback2(gMain.savedCallback);
     else
@@ -1684,6 +1694,8 @@ static void FreeRegionMap(u8 taskId)
 
 static void FreeRegionMapForFlyMap(void)
 {
+    if (sRegionMap->helpBlocked)
+        HelpSystem_EnableToggleWithRButton();
     FREE_IF_NOT_NULL(sRegionMap);
 }
 

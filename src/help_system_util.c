@@ -49,6 +49,9 @@ u8 RunHelpSystemCallback(void)
             return 0;
         if (JOY_NEW(R_BUTTON) && gHelpSystemToggleWithRButtonDisabled == TRUE)
             return 0;
+        // v3.0: value 2 (HelpSystem_DisableToggleWithLRButtons) frees both L and R for screens that page with them
+        if (JOY_NEW(L_BUTTON | R_BUTTON) && gHelpSystemToggleWithRButtonDisabled == 2)
+            return 0;
         if (JOY_NEW(L_BUTTON | R_BUTTON))
         {
             if (!HelpSystem_IsSinglePlayer() || !gHelpSystemEnabled)

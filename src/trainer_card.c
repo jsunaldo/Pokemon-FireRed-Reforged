@@ -61,6 +61,7 @@ struct TrainerCardData
     bool8 hasBadge[NUM_BADGES];
     u8 badgePips[NUM_BADGES];  // v3: rematch tiers beaten per badge on the shown page (0-2)
     u8 badgePage;              // v3: BADGE_PAGE_KANTO / JOHTO / HOENN
+    bool8 helpBlocked;         // v3: L/R are ours, the Help System toggle was switched off
     u8 easyChatProfile[TRAINER_CARD_PROFILE_LENGTH][13];
     u8 strings[TRAINER_CARD_STRING_COUNT][70];
     u8 var_395;
@@ -144,6 +145,7 @@ static void DrawStarsAndBadgesOnCard(void);
 static void RefreshBadgePageData(void);
 static void PrintBadgePageLabel(void);
 static void ChangeBadgePage(s8 dir);
+static u8 GetNumBadgePages(void);
 static void DrawCardBackStats(void);
 static void BlinkTimeColon(void);
 static void FlipTrainerCard(void);
@@ -503,6 +505,8 @@ static void CB2_TrainerCard(void)
 
 static void CloseTrainerCard(u8 taskId)
 {
+    if (sTrainerCardDataPtr->helpBlocked)
+        HelpSystem_EnableToggleWithRButton();
     SetMainCallback2(sTrainerCardDataPtr->callback2);
     FreeAllWindowBuffers();
     FREE_AND_SET_NULL(sTrainerCardDataPtr);
@@ -578,6 +582,11 @@ static void Task_TrainerCard(u8 taskId)
         if (!UpdatePaletteFade() && !IsDma3ManagerBusyWithBgCopy())
         {
             PlaySE(SE_CARD_OPEN);
+            if (GetNumBadgePages() > 1)
+            {
+                HelpSystem_DisableToggleWithLRButtons();
+                sTrainerCardDataPtr->helpBlocked = TRUE;
+            }
             sTrainerCardDataPtr->mainState = STATE_HANDLE_INPUT_FRONT;
         }
         break;
