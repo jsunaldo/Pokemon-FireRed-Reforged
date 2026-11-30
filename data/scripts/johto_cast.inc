@@ -42,8 +42,8 @@ AzaleaTown_Text_GoldIntro:
 	.string "I'm GOLD, from NEW BARK TOWN.\p"
 	.string "I chased TEAM ROCKET out of the\n"
 	.string "SLOWPOKE WELL. They were chopping\l"
-	.string "off SLOWPOKE TAILs, can you believe\l"
-	.string "it?\p"
+	.string "off SLOWPOKE TAILs. Can you\l"
+	.string "believe it?\p"
 	.string "And you're the CHAMPION of KANTO!\n"
 	.string "I've been dying to battle you.\p"
 	.string "All three starters PROF. ELM gives\n"
@@ -55,16 +55,17 @@ AzaleaTown_Text_GoldAgain:
 	.string "another round?$"
 
 AzaleaTown_Text_GoldDefeat:
-	.string "Whoa! You really are the CHAMPION!$"
+	.string "Whoa! You really are the CHAMP!$"
 
 AzaleaTown_Text_GoldAfter:
 	.string "GOLD: That was awesome!\p"
 	.string "My team still has plenty to learn.\n"
 	.string "Come find me after you've been\l"
-	.string "around JOHTO a while. I'll be ready.$"
+	.string "around JOHTO a while. I'll be\l"
+	.string "ready.$"
 
 AzaleaTown_Text_GoldDecline:
-	.string "GOLD: No problem. I'll be right here\n"
+	.string "GOLD: No problem. I'll be here\n"
 	.string "by the WELL whenever you want to\l"
 	.string "battle.$"
 
@@ -114,9 +115,9 @@ DragonsDen_Cavern_Text_SilverIntro:
 	.string "KANTO.\p"
 	.string "Your name's all over this region.\n"
 	.string "Everyone's thrilled to have you.\p"
-	.string "I don't ask for what I want. I take\n"
-	.string "it, and I make it stronger than its\l"
-	.string "old owner ever could.\p"
+	.string "I don't ask for what I want. I\n"
+	.string "take it, and I make it stronger\l"
+	.string "than its old owner ever could.\p"
 	.string "So show me what a CHAMPION's\n"
 	.string "worth. Battle me. Now.$"
 
@@ -132,8 +133,8 @@ DragonsDen_Cavern_Text_SilverAfter:
 	.string "SILVER: Fine. You've earned that\n"
 	.string "title. Don't expect me to say it\l"
 	.string "twice.\p"
-	.string "I'll be the one standing at the top\n"
-	.string "next time. Remember the name.\l"
+	.string "I'll be the one at the top next\n"
+	.string "time. Remember the name.\l"
 	.string "SILVER.$"
 
 DragonsDen_Cavern_Text_SilverDecline:
@@ -183,19 +184,19 @@ NewBarkTown_Lab_EventScript_ElmEnd::
 	end
 
 NewBarkTown_Lab_Text_ElmIntro:
-	.string "ELM: Ah, {PLAYER}! I heard you're the\n"
-	.string "CHAMPION of KANTO. What an honor to\l"
-	.string "have you in my lab!\p"
-	.string "I'm sorry, I have no POKéMON to give\n"
-	.string "you. A CHAMPION has a team far\l"
-	.string "stronger than any starter.\p"
-	.string "But my research on POKéMON evolution\n"
-	.string "could use a real test. Would you\l"
+	.string "ELM: Ah, {PLAYER}! I heard you're\n"
+	.string "the CHAMPION of KANTO. What an\l"
+	.string "honor to have you in my lab!\p"
+	.string "I'm sorry, I have no POKéMON to\n"
+	.string "give you. A CHAMPION has a team\l"
+	.string "far stronger than any starter.\p"
+	.string "But my research on evolution could\n"
+	.string "use a real test. Would you\l"
 	.string "battle me?$"
 
 NewBarkTown_Lab_Text_ElmAgain:
 	.string "ELM: Welcome back, {PLAYER}!\p"
-	.string "I've made some new notes on my team.\n"
+	.string "I've made new notes on my team.\n"
 	.string "Care for another battle?$"
 
 NewBarkTown_Lab_Text_ElmDefeat:
@@ -203,10 +204,10 @@ NewBarkTown_Lab_Text_ElmDefeat:
 	.string "up with a CHAMPION!$"
 
 NewBarkTown_Lab_Text_ElmAfter:
-	.string "ELM: Remarkable. Every move you made\n"
-	.string "taught me something.\p"
-	.string "Thank you, {PLAYER}. I'll note it all\n"
-	.string "down. Come back any time.$"
+	.string "ELM: Remarkable. Every move you\n"
+	.string "made taught me something.\p"
+	.string "Thank you, {PLAYER}. I'll note it\n"
+	.string "all down. Come back any time.$"
 
 NewBarkTown_Lab_Text_ElmDecline:
 	.string "ELM: Of course. My door is always\n"
