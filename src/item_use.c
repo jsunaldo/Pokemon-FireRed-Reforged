@@ -11,6 +11,8 @@
 #include "event_object_movement.h"
 #include "field_player_avatar.h"
 #include "field_specials.h"
+#include "field_tools.h"
+#include "script_pokemon_util.h"
 #include "field_weather.h"
 #include "fieldmap.h"
 #include "item.h"
@@ -36,6 +38,7 @@
 #include "constants/item_effects.h"
 #include "constants/maps.h"
 #include "constants/moves.h"
+#include "constants/party_menu.h"
 #include "constants/songs.h"
 #include "constants/field_weather.h"
 
@@ -67,6 +70,8 @@ static void UseTownMapFromBag(void);
 static void Task_UseTownMapFromField(u8 taskId);
 static void UseFameCheckerFromBag(void);
 static void Task_UseFameCheckerFromField(u8 taskId);
+static void CB2_OpenFlyMapFromFieldTool(void);
+static void Task_OpenFlyMapFromField(u8 taskId);
 static void Task_BattleUse_StatBooster_DelayAndPrint(u8 taskId);
 static void Task_BattleUse_StatBooster_WaitButton_ReturnToBattle(u8 taskId);
 
@@ -676,6 +681,82 @@ static void Task_UseTownMapFromField(u8 taskId)
         InitRegionMapWithExitCB(REGIONMAP_TYPE_NORMAL, CB2_ReturnToField);
         DestroyTask(taskId);
     }
+}
+
+// HM replacement tools (LANTERN, MACHETE, FLY WHISTLE, PUSH BRACE, RAFT, PICKAXE,
+// ASCENDER). Same badge gate and "can it be used here" test as the party menu's field
+// moves; the lead Pokemon does the animation. The item's secondaryId is the FIELD_MOVE_*.
+void FieldUseFunc_FieldTool(u8 taskId)
+{
+    u8 fieldMove = ItemId_GetSecondaryId(gSpecialVar_ItemId);
+    bool8 inField = gTasks[taskId].data[3];
+    u8 monId = FieldTool_GetLeadMon();
+
+    StringCopy(gStringVar1, ItemId_GetName(gSpecialVar_ItemId));
+    if (monId == PARTY_SIZE)
+    {
+        DisplayItemMessageInCurrentContext(taskId, inField, FONT_NORMAL, gText_FieldToolCantUseHere);
+        return;
+    }
+    if (CountGymBadges() < fieldMove + 1)
+    {
+        DisplayItemMessageInCurrentContext(taskId, inField, FONT_NORMAL, gText_FieldToolNeedsBadge);
+        return;
+    }
+    if (PartyMenu_SetUpFieldMoveForTool(fieldMove, monId) != TRUE)
+    {
+        DisplayItemMessageInCurrentContext(taskId, inField, FONT_NORMAL, gText_FieldToolCantUseHere);
+        return;
+    }
+    if (fieldMove == FIELD_MOVE_FLY)
+    {
+        if (!inField)
+        {
+            ItemMenu_SetExitCallback(CB2_OpenFlyMapFromFieldTool);
+            ItemMenu_StartFadeToExitCallback(taskId);
+        }
+        else
+        {
+            StopPokemonLeagueLightingEffectTask();
+            FadeScreen(FADE_TO_BLACK, 0);
+            gTasks[taskId].func = Task_OpenFlyMapFromField;
+        }
+    }
+    else if (!inField)
+    {
+        // Leaves the bag exactly like the party menu does: CB2_ReturnToField runs the
+        // gFieldCallback2 the field move armed, which then calls its field callback.
+        SetUpItemUseCallback(taskId);
+    }
+    else
+    {
+        ClearPlayerHeldMovementAndUnfreezeObjectEvents();
+        PartyMenu_RunPostMenuFieldCallback();
+        DestroyTask(taskId);
+    }
+}
+
+static void CB2_OpenFlyMapFromFieldTool(void)
+{
+    gFlyMapOpenedByFieldTool = TRUE;
+    CB2_OpenFlyMap();
+}
+
+static void Task_OpenFlyMapFromField(u8 taskId)
+{
+    if (!gPaletteFade.active)
+    {
+        CleanupOverworldWindowsAndTilemaps();
+        gFlyMapOpenedByFieldTool = TRUE;
+        CB2_OpenFlyMap();
+        DestroyTask(taskId);
+    }
+}
+
+void ReturnToFieldFromFlyMapCancel(void)
+{
+    SetFieldCallback2ForItemUse();
+    SetMainCallback2(CB2_ReturnToField);
 }
 
 void FieldUseFunc_FameChecker(u8 taskId)

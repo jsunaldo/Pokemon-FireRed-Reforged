@@ -39,6 +39,7 @@
 #include "constants/maps.h"
 #include "constants/sound.h"
 #include "sloopsvc.h"
+#include "field_tools.h"
 
 extern u16 (*const gSpecials[])(void);
 extern u16 (*const gSpecialsEnd[])(void);
@@ -1793,6 +1794,16 @@ bool8 ScrCmd_checkpartymove(struct ScriptContext * ctx)
             gSpecialVar_Result = i;
             gSpecialVar_0x8004 = species;
             break;
+        }
+    }
+    // HM replacement tool (MACHETE, RAFT, ...): the lead Pokemon does the animation.
+    if (gSpecialVar_Result == PARTY_SIZE && FieldTool_HasForMove(moveId))
+    {
+        i = FieldTool_GetLeadMon();
+        if (i != PARTY_SIZE)
+        {
+            gSpecialVar_Result = i;
+            gSpecialVar_0x8004 = GetMonData(&gPlayerParty[i], MON_DATA_SPECIES, NULL);
         }
     }
     return FALSE;
