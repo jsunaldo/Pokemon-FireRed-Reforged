@@ -792,3 +792,24 @@ Skipped NPC candidates (logged in specs): RuinsOfAlph_Lab RuinsOfAlph_Lab_EventS
 
 Other dungeon candidates left alone, with reasons: Ice Path 1F kimono girl (scripted push scene, VAR_ICE_PATH_STATE); Sprout Tower 3F Sage Li (trainer, HM script) and Silver (plot); Mt. Mortar B1F Kiyo (Karate King, excluded); Dragon's Den, Burned Tower, Tin Tower roof, Whirl Islands Lugia chamber, Mt. Silver summit (owned by other jobs); Union Cave, Ice Path B1F-B4F, Whirl Islands, Mt. Mortar other floors and Dark Cave South have no non-trainer NPCs in HnS; Lapras objects (Union Cave B2F, Mt. Silver) are overworld Pokemon; Tin Tower sages A and B (legendary beast lore).
 
+
+## Emulator evidence (mGBA, test-hook build of this branch)
+
+Harness: `harness/run_items.py` (jt.py/frl_jtest.c from tools_hns/dialog/harness, paths for this worktree). Raw log: `harness/evidence.log`.
+
+```
+08:57:50 PASS ball_pickup Route29 ITEM_POTION (55,6) bag 0->1 flag 0->1 pages=['AAAAA found one POTION!', 'AAAAA put the POTION?in the ITEMS POCKET.']
+08:58:00 PASS ball_gone_after_reload Route29 (55,6) bag still 1 after reload+A; flag=1 pages=['AAAAA put the POTION?in the ITEMS POCKET.']
+08:58:21 PASS ball_pickup Route32 ITEM_GREAT_BALL (10,30) bag 0->1 flag 0->1 pages=['AAAAA put the POTION?in the ITEMS POCKET.', 'AAAAA found one GREAT BALL!', 'AAAAA put the GREAT BALL?in the POKé BALLS POCKET.']
+08:58:30 PASS ball_gone_after_reload Route32 (10,30) bag still 1 after reload+A; flag=1 pages=['AAAAA put the GREAT BALL?in the POKé BALLS POCKET.']
+08:59:01 PASS ball_pickup UnionCave_1F ITEM_POTION (7,3) bag 1->2 flag 0->1 pages=['AAAAA found one POTION!', 'AAAAA put the POTION?in the ITEMS POCKET.']
+08:59:09 PASS ball_gone_after_reload UnionCave_1F (7,3) bag still 2 after reload+A; flag=1 pages=['AAAAA put the POTION?in the ITEMS POCKET.']
+08:59:39 PASS hidden_pickup Route30 ITEM_POTION (37,6) bag 2->3 flag 0->1 pages=['AAAAA found one POTION!', 'AAAAA put the POTION?in the ITEMS POCKET.']
+08:59:49 PASS hidden_gone_after_reload Route30 (37,6) bag still 3 after reload+A; flag=1 pages=['AAAAA put the POTION?in the ITEMS POCKET.']
+09:00:13 PASS hidden_pickup IlexForest ITEM_ETHER (25,14) bag 0->1 flag 0->1 pages=['AAAAA found one ETHER!', 'AAAAA put the ETHER?in the ITEMS POCKET.']
+09:00:23 PASS hidden_gone_after_reload IlexForest (25,14) bag still 1 after reload+A; flag=1 pages=['AAAAA put the ETHER?in the ITEMS POCKET.']
+09:00:46 PASS tree_pickup Route31 ITEM_CHERI_BERRY (16,11) bag 0->1 flag 0->1 pages=['A BERRY is hanging from the tree!', 'Obtained the CHERI BERRY!', 'AAAAA put the CHERI BERRY?in the BERRY POUCH.']
+09:00:59 PASS tree_gone_after_reload Route31 (16,11) bag still 1 after reload+A; flag=1 pages=['The tree has no more BERRIES.']
+09:01:52 PASS rock_smash_pickaxe Route40 (16,13) blocked_before=True pos_after=(16,13) pages=['This rock appears to be breakable.?Would you like to use ROCK SMASH?', 'MEWTWO used ROCK SMASH!']
+09:01:52 DONE 13 checks, 0 failed []
+```

@@ -71,3 +71,7 @@ L.append("\nSkipped NPC candidates (logged in specs): " + "; ".join("%s %s (%s)"
 L.append("\nOther dungeon candidates left alone, with reasons: Ice Path 1F kimono girl (scripted push scene, VAR_ICE_PATH_STATE); Sprout Tower 3F Sage Li (trainer, HM script) and Silver (plot); Mt. Mortar B1F Kiyo (Karate King, excluded); Dragon's Den, Burned Tower, Tin Tower roof, Whirl Islands Lugia chamber, Mt. Silver summit (owned by other jobs); Union Cave, Ice Path B1F-B4F, Whirl Islands, Mt. Mortar other floors and Dark Cave South have no non-trainer NPCs in HnS; Lapras objects (Union Cave B2F, Mt. Silver) are overworld Pokemon; Tin Tower sages A and B (legendary beast lore).\n")
 (HERE / "ITEM_LOG.md").write_text("\n".join(L) + "\n")
 print("wrote ITEM_LOG.md", len(L), "lines")
+ev = HERE / "harness" / "evidence.log"
+if ev.exists():
+    with open(HERE / "ITEM_LOG.md", "a") as f:
+        f.write("\n## Emulator evidence (mGBA, test-hook build of this branch)\n\nHarness: `harness/run_items.py` (jt.py/frl_jtest.c from tools_hns/dialog/harness, paths for this worktree). Raw log: `harness/evidence.log`.\n\n```\n" + ev.read_text() + "```\n")
