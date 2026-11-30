@@ -1973,4 +1973,16 @@
 #define FLAG_JGIFT_DARKCAVE_NERD                     FLAG_EXT_GENERAL(615)
 // ---- v3-johto-items flags END ----
 
+// ---- v3-beast-story flags (FLAG_EXT_GENERAL 848-879 are this block's) ----
+#define FLAG_BEASTS_RELEASED            FLAG_EXT_GENERAL(848) // Burned Tower B1F release scene done; Suicune, Raikou and Entei wait at their homes
+#define FLAG_BEASTS_HIDE_CUTSCENE       FLAG_EXT_GENERAL(849) // hides the three beasts standing in Burned Tower B1F (set once released)
+#define FLAG_BEASTS_HIDE_SUICUNE        FLAG_EXT_GENERAL(850) // Mt. Silver grotto: hidden until released, and once defeated/caught
+#define FLAG_BEASTS_HIDE_RAIKOU         FLAG_EXT_GENERAL(851) // Route 43 storm plateau
+#define FLAG_BEASTS_HIDE_ENTEI          FLAG_EXT_GENERAL(852) // Mt. Mortar Entei chamber
+#define FLAG_BEASTS_FOUGHT_SUICUNE      FLAG_EXT_GENERAL(853) // battle won or caught: never returns
+#define FLAG_BEASTS_FOUGHT_RAIKOU       FLAG_EXT_GENERAL(854)
+#define FLAG_BEASTS_FOUGHT_ENTEI        FLAG_EXT_GENERAL(855)
+#define FLAG_BEASTS_HIDE_EUSINE         FLAG_EXT_GENERAL(856) // Eusine outside the Burned Tower (Ecruteak): appears once the beasts are released
+// ---- v3-beast-story flags END ----
+
 #endif // GUARD_CONSTANTS_FLAGS_H
