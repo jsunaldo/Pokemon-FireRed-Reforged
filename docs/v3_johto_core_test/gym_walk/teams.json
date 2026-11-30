@@ -1,0 +1,18 @@
+{
+ "badges0": {
+  "ok": true,
+  "detail": "mask=0"
+ },
+ "falkner_party5_ace66": {
+  "ok": true,
+  "detail": "levels at battle start [65, 64, 64, 65, 66, 0] (party size 5)"
+ },
+ "badge_zephyr_set": {
+  "ok": true,
+  "detail": "mask=1"
+ },
+ "morty_party5_ace67": {
+  "ok": true,
+  "detail": "levels at battle start [66, 65, 66, 65, 67, 0] (party size 5) with 1 badge"
+ }
+}
