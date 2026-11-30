@@ -53,7 +53,7 @@ def soften(rows, legend, classes, hard=(), floor_cls="F", wall_cls="W", water_cl
     return out, cls
 
 
-def build(pair, rows, legend, classes, fixed=None, border=(0x291,) * 4, pref=None, seed=0, log=print, soft=True, hard=(), flex=0, decor=None):
+def build(pair, rows, legend, classes, fixed=None, restrict=None, border=(0x291,) * 4, pref=None, seed=0, log=print, soft=True, hard=(), flex=0, decor=None, raster=False, max_nodes=20000, band=0):
     """rows: list[str]; legend: char->class; classes: class->dict(domain=[ids], elev=int, col=int|None)
     fixed: {(x,y): (mid, col, elev)} exact cells (also pinned for the solver).
     Returns (blocks(list raw u16), grid of ids)."""
@@ -79,9 +79,14 @@ def build(pair, rows, legend, classes, fixed=None, border=(0x291,) * 4, pref=Non
                 c = legend[ch]
                 cls_at[(x, y)] = c
                 dom[(x, y)] = classes[c]["domain"]
+    for c, allowed in (restrict or {}).items():
+        dom[c] = [v for v in dom[c] if v in allowed] or dom[c]
     for (x, y), (mid, col, el) in fixed.items():
         dom[(x, y)] = [mid]
-    ids = T.solve(P, W, H, dom, border=border, pref=pref, seed=seed, log=log)
+    if band:
+        ids = T.solve_banded(P, W, H, dom, border=border, band=band, pref=pref, seed=seed, log=log, max_nodes=max_nodes)
+    else:
+        ids = T.solve(P, W, H, dom, border=border, pref=pref, seed=seed, log=log, raster=raster, max_nodes=max_nodes)
     blocks = []
     for y in range(H):
         for x in range(W):

@@ -59,7 +59,7 @@ class Fail(Exception):
     cells = ()
 
 
-def solve(pair, W, H, domains, border=(0x291,) * 4, bw=2, bh=2, pref=None, seed=0, max_nodes=20000, log=print):
+def solve(pair, W, H, domains, border=(0x291,) * 4, bw=2, bh=2, pref=None, seed=0, max_nodes=20000, log=print, raster=False, ylimit=None):
     """domains: {(x, y): iterable of ids} for EVERY map cell. Returns {(x,y): id}."""
     P = Pair(pair) if not isinstance(pair, Pair) else pair
     S, idx = P.S, P.idx
@@ -95,11 +95,13 @@ def solve(pair, W, H, domains, border=(0x291,) * 4, bw=2, bh=2, pref=None, seed=
             if keep[i] != D[i]:
                 if not keep[i]:
                     return None
+                trail.append((cells[i], D[i]))
                 d[cells[i]] = keep[i]
                 changed.append(cells[i])
         return changed
 
     fail_info = [None]
+    trail = []
 
     def propagate(d, queue):
         inq = set(queue)
@@ -127,13 +129,16 @@ def solve(pair, W, H, domains, border=(0x291,) * 4, bw=2, bh=2, pref=None, seed=
         raise e
     nodes = [0]
     keys_free = sorted((c for c in dom if 0 <= c[0] < W and 0 <= c[1] < H), key=lambda c: (c[1], c[0]))
+    keys_all = keys_free
+    if ylimit is not None:
+        keys_free = [c for c in keys_free if c[1] <= ylimit]
 
     def order(c, vals):
         vals = list(vals)
         if pref:
-            vals.sort(key=lambda v: (-pref(c, v), rnd.random() if seed else -P.use[v], v))
+            vals.sort(key=lambda v: (-pref(c, v), -(P.use[v] * (0.3 + 1.4 * rnd.random())) if seed else -P.use[v], v))
         else:
-            vals.sort(key=lambda v: (-P.use[v], v))
+            vals.sort(key=lambda v: (-(P.use[v] * (0.3 + 1.4 * rnd.random())) if seed else -P.use[v], v))
         return vals
 
     def dfs(d):
@@ -144,23 +149,76 @@ def solve(pair, W, H, domains, border=(0x291,) * 4, bw=2, bh=2, pref=None, seed=
         bl = 10 ** 9
         for c in keys_free:
             n = len(d[c])
+            if raster:
+                if n > 1:
+                    best = c
+                    break
+                continue
             if 1 < n < bl:
                 best, bl = c, n
                 if n == 2:
                     break
         if best is None:
-            return d
-        for v in order(best, d[best]):
-            d2 = dict(d)
-            d2[best] = {v}
-            if propagate(d2, cellwins[best]):
-                r = dfs(d2)
-                if r is not None:
-                    return r
-        return None
+            return True
+        old = d[best]
+        for v in order(best, old):
+            mark = len(trail)
+            trail.append((best, old))
+            d[best] = {v}
+            if propagate(d, cellwins[best]):
+                if dfs(d):
+                    return True
+            while len(trail) > mark:
+                c, o = trail.pop()
+                d[c] = o
+        return False
 
-    res = dfs(dom)
-    if res is None:
+    ok = dfs(dom)
+    res = dom
+    if not ok:
         raise Fail("search exhausted: the mask has no valid tiling")
     log(f"solver: {nodes[0]} nodes")
     return {c: next(iter(res[c])) for c in keys_free}
+
+
+def solve_banded(pair, W, H, domains, border, band=12, tries=8, log=print, seed=0, **kw):
+    """Solve top-down in horizontal bands with restarts: each band is solved (several random value orderings if
+    needed) and frozen before the next; if a later band cannot be solved, the previous band is re-drawn.
+    Every accepted cell still satisfies the exact vanilla 2x2 window rule."""
+    P = Pair(pair) if not isinstance(pair, Pair) else pair
+    dom = {c: list(v) for c, v in domains.items()}
+    bands = []
+    y0 = 0
+    while y0 < H:
+        bands.append((y0, min(H - 1, y0 + band - 1)))
+        y0 = bands[-1][1] + 1
+    kw.pop("raster", None)
+    mn = kw.pop("max_nodes", 1500)
+    budget = [60 * len(bands) * tries]
+
+    def rec(i, done):
+        if i == len(bands):
+            return done
+        by0, by1 = bands[i]
+        for t in range(tries):
+            if budget[0] <= 0:
+                raise Fail("band search budget exhausted at band %d" % i)
+            budget[0] -= 1
+            d2 = {c: ([done[c]] if c in done else dom[c]) for c in dom}
+            try:
+                res = solve(P, W, H, d2, border=border, ylimit=by1, seed=(seed * 1000 + i * 31 + t + (1 if (t or seed) else 0)) if (t or seed) else 0, max_nodes=mn, log=lambda *a: None, **kw)
+            except Fail as e:
+                continue
+            nd = dict(done)
+            for (x, y), v in res.items():
+                if y <= by1:
+                    nd[(x, y)] = v
+            r = rec(i + 1, nd)
+            if r is not None:
+                return r
+        return None
+
+    r = rec(0, {})
+    if r is None:
+        raise Fail("banded search exhausted")
+    return r
