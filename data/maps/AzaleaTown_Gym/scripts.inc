@@ -57,6 +57,265 @@ AzaleaTown_Gym_EventScript_Al::
 	msgbox AzaleaTown_Gym_Text_BugCatcherAlAfter, MSGBOX_AUTOCLOSE
 	end
 
+
+@ Web rides (HnS): each pad launches the player over a pit along the web (no Ariados sprite; the player glides alone).
+@ Pit = rows 13-21 and 29-37, web node rows 17 and 33; the landing pad is a trigger too (never re-fires: scripted arrival).
+AzaleaTown_Gym_Movement_RideUpRight:
+	jump_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	jump_up
+	step_end
+
+AzaleaTown_Gym_Movement_RideUpLeft2:
+	jump_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	jump_up
+	step_end
+
+AzaleaTown_Gym_Movement_RideDownRight2:
+	jump_down
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	jump_down
+	step_end
+
+AzaleaTown_Gym_Movement_RideDownLeft:
+	jump_down
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	jump_down
+	step_end
+
+AzaleaTown_Gym_Movement_RideUpStraight:
+	jump_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	jump_up
+	step_end
+
+AzaleaTown_Gym_Movement_RideDownStraight:
+	jump_down
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	jump_down
+	step_end
+
+AzaleaTown_Gym_Movement_RideUpLeft:
+	jump_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	jump_up
+	step_end
+
+AzaleaTown_Gym_Movement_RideDownRight:
+	jump_down
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	jump_down
+	step_end
+
+AzaleaTown_Gym_EventScript_Pad_6_39::
+	lockall
+	playse SE_LEDGE
+	applymovement OBJ_EVENT_ID_PLAYER, AzaleaTown_Gym_Movement_RideUpRight
+	waitmovement 0
+	releaseall
+	end
+
+AzaleaTown_Gym_EventScript_Pad_11_39::
+	lockall
+	playse SE_LEDGE
+	applymovement OBJ_EVENT_ID_PLAYER, AzaleaTown_Gym_Movement_RideUpRight
+	waitmovement 0
+	releaseall
+	end
+
+AzaleaTown_Gym_EventScript_Pad_16_39::
+	lockall
+	playse SE_LEDGE
+	applymovement OBJ_EVENT_ID_PLAYER, AzaleaTown_Gym_Movement_RideUpLeft2
+	waitmovement 0
+	releaseall
+	end
+
+AzaleaTown_Gym_EventScript_Pad_6_27::
+	lockall
+	playse SE_LEDGE
+	applymovement OBJ_EVENT_ID_PLAYER, AzaleaTown_Gym_Movement_RideDownRight2
+	waitmovement 0
+	releaseall
+	end
+
+AzaleaTown_Gym_EventScript_Pad_11_27::
+	lockall
+	playse SE_LEDGE
+	applymovement OBJ_EVENT_ID_PLAYER, AzaleaTown_Gym_Movement_RideDownLeft
+	waitmovement 0
+	releaseall
+	end
+
+AzaleaTown_Gym_EventScript_Pad_16_27::
+	lockall
+	playse SE_LEDGE
+	applymovement OBJ_EVENT_ID_PLAYER, AzaleaTown_Gym_Movement_RideDownLeft
+	waitmovement 0
+	releaseall
+	end
+
+AzaleaTown_Gym_EventScript_Pad_6_23::
+	lockall
+	playse SE_LEDGE
+	applymovement OBJ_EVENT_ID_PLAYER, AzaleaTown_Gym_Movement_RideUpStraight
+	waitmovement 0
+	releaseall
+	end
+
+AzaleaTown_Gym_EventScript_Pad_11_23::
+	lockall
+	playse SE_LEDGE
+	applymovement OBJ_EVENT_ID_PLAYER, AzaleaTown_Gym_Movement_RideUpRight
+	waitmovement 0
+	releaseall
+	end
+
+AzaleaTown_Gym_EventScript_Pad_16_23::
+	lockall
+	playse SE_LEDGE
+	applymovement OBJ_EVENT_ID_PLAYER, AzaleaTown_Gym_Movement_RideUpLeft
+	waitmovement 0
+	releaseall
+	end
+
+AzaleaTown_Gym_EventScript_Pad_6_11::
+	lockall
+	playse SE_LEDGE
+	applymovement OBJ_EVENT_ID_PLAYER, AzaleaTown_Gym_Movement_RideDownStraight
+	waitmovement 0
+	releaseall
+	end
+
+AzaleaTown_Gym_EventScript_Pad_11_11::
+	lockall
+	playse SE_LEDGE
+	applymovement OBJ_EVENT_ID_PLAYER, AzaleaTown_Gym_Movement_RideDownRight
+	waitmovement 0
+	releaseall
+	end
+
+AzaleaTown_Gym_EventScript_Pad_16_11::
+	lockall
+	playse SE_LEDGE
+	applymovement OBJ_EVENT_ID_PLAYER, AzaleaTown_Gym_Movement_RideDownLeft
+	waitmovement 0
+	releaseall
+	end
+
 AzaleaTown_Gym_Text_BugsyIntro:
 	.string "I'm BUGSY!\p"
 	.string "I never lose when it comes\n"

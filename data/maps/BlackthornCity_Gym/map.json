@@ -94,7 +94,116 @@
     }
   ],
   "bg_events": [],
-  "coord_events": [],
+  "coord_events": [
+    {
+      "type": "trigger",
+      "x": 19,
+      "y": 55,
+      "elevation": 0,
+      "var": "VAR_TEMP_0",
+      "var_value": "0",
+      "script": "BlackthornCity_Gym_EventScript_TriggerBridge1"
+    },
+    {
+      "type": "trigger",
+      "x": 20,
+      "y": 55,
+      "elevation": 0,
+      "var": "VAR_TEMP_0",
+      "var_value": "0",
+      "script": "BlackthornCity_Gym_EventScript_TriggerBridge1"
+    },
+    {
+      "type": "trigger",
+      "x": 21,
+      "y": 55,
+      "elevation": 0,
+      "var": "VAR_TEMP_0",
+      "var_value": "0",
+      "script": "BlackthornCity_Gym_EventScript_TriggerBridge1"
+    },
+    {
+      "type": "trigger",
+      "x": 17,
+      "y": 41,
+      "elevation": 0,
+      "var": "VAR_TEMP_0",
+      "var_value": "0",
+      "script": "BlackthornCity_Gym_EventScript_TriggerBridge2"
+    },
+    {
+      "type": "trigger",
+      "x": 18,
+      "y": 41,
+      "elevation": 0,
+      "var": "VAR_TEMP_0",
+      "var_value": "0",
+      "script": "BlackthornCity_Gym_EventScript_TriggerBridge2"
+    },
+    {
+      "type": "trigger",
+      "x": 19,
+      "y": 41,
+      "elevation": 0,
+      "var": "VAR_TEMP_0",
+      "var_value": "0",
+      "script": "BlackthornCity_Gym_EventScript_TriggerBridge2"
+    },
+    {
+      "type": "trigger",
+      "x": 25,
+      "y": 26,
+      "elevation": 0,
+      "var": "VAR_TEMP_0",
+      "var_value": "0",
+      "script": "BlackthornCity_Gym_EventScript_TriggerBridge3"
+    },
+    {
+      "type": "trigger",
+      "x": 25,
+      "y": 27,
+      "elevation": 0,
+      "var": "VAR_TEMP_0",
+      "var_value": "0",
+      "script": "BlackthornCity_Gym_EventScript_TriggerBridge3"
+    },
+    {
+      "type": "trigger",
+      "x": 25,
+      "y": 28,
+      "elevation": 0,
+      "var": "VAR_TEMP_0",
+      "var_value": "0",
+      "script": "BlackthornCity_Gym_EventScript_TriggerBridge3"
+    },
+    {
+      "type": "trigger",
+      "x": 19,
+      "y": 16,
+      "elevation": 0,
+      "var": "VAR_TEMP_0",
+      "var_value": "0",
+      "script": "BlackthornCity_Gym_EventScript_TriggerBridge4"
+    },
+    {
+      "type": "trigger",
+      "x": 20,
+      "y": 16,
+      "elevation": 0,
+      "var": "VAR_TEMP_0",
+      "var_value": "0",
+      "script": "BlackthornCity_Gym_EventScript_TriggerBridge4"
+    },
+    {
+      "type": "trigger",
+      "x": 21,
+      "y": 16,
+      "elevation": 0,
+      "var": "VAR_TEMP_0",
+      "var_value": "0",
+      "script": "BlackthornCity_Gym_EventScript_TriggerBridge4"
+    }
+  ],
   "warp_events": [
     {
       "x": 20,

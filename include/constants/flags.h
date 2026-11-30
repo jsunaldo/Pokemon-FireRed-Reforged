@@ -2014,5 +2014,10 @@
 #define FLAG_JHID_MTSILVER_SUICUNEGROTTO_02          FLAG_EXT_GENERAL(977)  // Big Pearl, tip of the point
 
 #include "constants/flags_hoenn_interiors.h"
+// ---- v3-johto-gyms flags (FLAG_EXT_GENERAL 880-911 reserved) ----
+#define FLAG_BLACKTHORN_BRIDGE_1                     FLAG_EXT_GENERAL(880)  // Blackthorn Gym lava bridges built (persist: rebuilt on map load)
+#define FLAG_BLACKTHORN_BRIDGE_2                     FLAG_EXT_GENERAL(881)
+#define FLAG_BLACKTHORN_BRIDGE_3                     FLAG_EXT_GENERAL(882)
+#define FLAG_BLACKTHORN_BRIDGE_4                     FLAG_EXT_GENERAL(883)
 
 #endif // GUARD_CONSTANTS_FLAGS_H

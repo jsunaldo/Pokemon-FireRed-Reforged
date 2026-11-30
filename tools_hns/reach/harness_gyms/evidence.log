@@ -1,0 +1,48 @@
+12:22:03 PASS azalea ride (6, 39) -> (11, 27) arrived (11, 27), idle=1
+12:22:19 PASS azalea ride (11, 39) -> (16, 27) arrived (16, 27), idle=1
+12:24:05 PASS azalea ride (16, 39) -> (6, 27) arrived (6, 27), idle=0
+12:27:37 PASS azalea ride (6, 39) -> (11, 27) arrived (11, 27), idle=1
+12:27:57 PASS azalea ride (11, 39) -> (16, 27) arrived (16, 27), idle=1
+12:28:29 PASS azalea ride (16, 39) -> (6, 27) arrived (6, 27), idle=1
+12:28:58 PASS azalea ride (6, 27) -> (16, 39) arrived (16, 39), idle=1
+12:29:21 PASS azalea ride (11, 27) -> (6, 39) arrived (6, 39), idle=1
+12:50:21 PASS azalea walk to pad (16, 23) stopped at (11, 11) ; now (11, 11)
+12:50:38 PASS azalea reach Bugsy on goal (11, 7) after 4 keys
+12:56:39 PASS azalea Bugsy badge (fight seen, HIVE flag cleared first then set; manual re-run of the final step)
+12:57:03 PASS ecruteak walk hidden path to (10,40) on goal (10, 40) after 5 keys
+14:23:19 PASS ecruteak walk hidden path to (10,40) on goal (10, 40) after 5 keys
+14:23:39 PASS ecruteak fall -> entrance at (10, 43)
+14:33:15 PASS ecruteak walk entrance -> Morty on goal (4, 5) after 63 keys
+14:37:02 PASS ecruteak Morty badge 
+14:40:19 PASS mahogany walk (ice) entrance -> Pryce on goal (12, 5) after 24 keys
+15:08:17 PASS mahogany Pryce badge fresh PP; fight seen, flag cleared first then set
+15:09:26 PASS cianwood walk to west stairs on goal (4, 10) after 14 keys
+15:10:53 PASS cianwood up to row 8 (Yoshi fight) on goal (4, 8) after 2 keys
+15:11:18 PASS cianwood row 8 west end on goal (8, 8) after 5 keys
+15:21:53 PASS cianwood walk to west stairs on goal (4, 10) after 14 keys
+15:22:59 PASS cianwood up to row 8 (Yoshi fight) on goal (4, 8) after 2 keys
+15:23:19 PASS cianwood row 8 west end on goal (8, 8) after 5 keys
+15:33:13 PASS cianwood walk to west stairs on goal (4, 10) after 14 keys
+15:34:22 PASS cianwood up to row 8 (Yoshi fight) on goal (4, 8) after 2 keys
+15:34:43 PASS cianwood row 8 west end on goal (8, 8) after 5 keys
+15:43:12 PASS blackthorn walk to bridge-1 trigger (20, 55) on goal (20, 55) after 3 keys
+15:43:14 PASS blackthorn bridge 1 built (flag) 
+16:00:42 PASS cianwood walk to west stairs on goal (4, 10) after 14 keys
+16:01:30 PASS cianwood up to row 8 (Yoshi fight) on goal (4, 8) after 2 keys
+16:01:50 PASS cianwood row 8 west end on goal (8, 8) after 5 keys
+16:02:20 PASS cianwood boulder (10,8) pushed to (11,8) player at (10, 8)
+16:02:30 PASS cianwood boulder (10,6) pushed north player at (10, 6)
+16:03:52 PASS cianwood reach row 4 west player at (5, 4)
+16:04:09 PASS cianwood boulder (10,4) pushed to (11,4) player at (10, 4)
+16:04:12 PASS cianwood at Chuck player at (10, 3)
+16:06:58 PASS cianwood Chuck badge 
+16:07:14 PASS blackthorn walk to bridge-1 trigger (20, 55) on goal (20, 55) after 3 keys
+16:07:16 PASS blackthorn bridge 1 built (flag) 
+16:12:06 PASS blackthorn walk to bridge-2 trigger (18, 41) on goal (18, 41) after 20 keys
+16:12:08 PASS blackthorn bridge 2 built (flag) 
+16:14:20 PASS blackthorn walk to bridge-3 trigger (25, 27) on goal (25, 27) after 33 keys
+16:14:22 PASS blackthorn bridge 3 built (flag) 
+16:26:28 PASS blackthorn walk to bridge-4 trigger (20, 16) on goal (20, 16) after 1 keys
+16:26:30 PASS blackthorn bridge 4 built (flag) 
+16:27:12 PASS blackthorn walk to Clair on goal (20, 6) after 10 keys
+16:30:28 PASS blackthorn Clair badge 

@@ -78,12 +78,35 @@ class M:
         self.pass_objs = set()
 
 
+PUZZLES = HERE / "puzzle_patches.json"
+
+
+def apply_puzzles(w):
+    """puzzle_patches.json: the OPEN state of every gym puzzle, the way virtual_warps.json models warp scripts.
+      block: [x, y]          tile that is a fall / pit (stepping on it sends the player back, so it is never walked through)
+      set:   [x, y, mid, imp] a setmetatile done by a script once the puzzle is solved (bridges)"""
+    if not PUZZLES.exists():
+        return
+    for name, p in json.loads(PUZZLES.read_text()).get("maps", {}).items():
+        m = w.by_name.get(name)
+        if m is None:
+            continue
+        for x, y in p.get("block", []):
+            m.col[y][x] = 1
+        for x, y, mid, imp in p.get("set", []):
+            m.mid[y][x] = mid
+            m.col[y][x] = 1 if imp else 0
+            m.beh[y][x] = kit.behavior(m.lay.pair, mid) or 0
+
+
 class World:
-    def __init__(self, npcs="block", virtual=None, boulders_pass=True):
+    def __init__(self, npcs="block", virtual=None, boulders_pass=True, puzzles=True):
         names = johto_maps()
         self.maps = [M(i, n) for i, n in enumerate(names)]
         self.by_name = {m.name: m for m in self.maps}
         self.by_id = {m.mj["id"]: m for m in self.maps}
+        if puzzles:
+            apply_puzzles(self)
         self.npcs = npcs
         self.boulders_pass = boulders_pass
         self.virtual = virtual or []
@@ -265,10 +288,15 @@ class World:
                     if (nx, ny) in m2.warp_at:
                         fire(m2, nx, ny, ns)
                         continue
+                    consume = False
                     for v in virt_by_src.get((m2.name, nx, ny), []):
                         vfired.add(v["name"])
                         dm = self.by_name[v["dst_map"]]
                         arrive(dm, v["dst_x"], v["dst_y"], False, "virtual " + v.get("name", ""))
+                        consume = consume or v.get("consume", False)
+                    if consume:          # a trigger tile that always moves the player on: it is never a standing state
+                        tiles[m2.i].add((nx, ny))
+                        continue
                     if key in seen:
                         continue
                     seen.add(key)
