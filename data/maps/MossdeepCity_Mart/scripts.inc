@@ -25,7 +25,6 @@ MossdeepCity_Mart_Mart_Items0::
 	.2byte ITEM_TWISTED_SPOON
 	.2byte ITEM_NEVER_MELT_ICE
 	.2byte ITEM_NONE
-	.2byte ITEM_NONE
 	release
 	end
 

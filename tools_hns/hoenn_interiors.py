@@ -273,7 +273,7 @@ def reachable_marts(scripts_src, label, depth=0, seen=None):
 
 def mart_items(scripts_src, lab):
     m = re.search(r"^%s::?[ \t]*\n((?:[ \t]+.*\n|\n)*)" % re.escape(lab), scripts_src, re.M)
-    return re.findall(r"\.2byte (ITEM_\w+)", m.group(1)) if m else []
+    return [x for x in re.findall(r"\.2byte (ITEM_\w+)", m.group(1)) if x != "ITEM_NONE"] if m else []
 
 
 # ================================================================================ main
@@ -324,7 +324,8 @@ def main():
     # ids/dirs already taken by the committed tree (vanilla FR + Hoenn outdoor).  Emerald's shared ids (LAYOUT_POKEMON_CENTER_1F, ...)
     # clash with vanilla FR's, so they are renamed LAYOUT_HOENN_* and written to Hoenn_* dirs.
     import subprocess
-    base = json.loads(subprocess.run(["git", "show", "HEAD:data/layouts/layouts.json"], cwd=str(FR), capture_output=True, text=True, check=True).stdout)
+    mb = subprocess.run(["git", "merge-base", "HEAD", "v3"], cwd=str(FR), capture_output=True, text=True, check=True).stdout.strip()
+    base = json.loads(subprocess.run(["git", "show", mb + ":data/layouts/layouts.json"], cwd=str(FR), capture_output=True, text=True, check=True).stdout)
     other_ldirs = {Path(x["blockdata_filepath"]).parent.name for x in base["layouts"] if "blockdata_filepath" in x}
     other_lids = {x.get("id") for x in base["layouts"]}
 

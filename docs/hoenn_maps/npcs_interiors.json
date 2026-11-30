@@ -399,7 +399,7 @@
   "fr_gfx": "OBJ_EVENT_GFX_CLERK",
   "script": "EverGrandeCity_PokemonLeague_1F_EventScript_Clerk",
   "status": "wired",
-  "note": "FR pokemart, 19 items (EL postgame list EverGrandeCity_PokemonLeague_1F_Pokemart_PostGame)"
+  "note": "FR pokemart, 18 items (EL postgame list EverGrandeCity_PokemonLeague_1F_Pokemart_PostGame)"
  },
  {
   "map": "EverGrandeCity_PokemonLeague_1F",
@@ -526,7 +526,7 @@
   "fr_gfx": "OBJ_EVENT_GFX_CLERK",
   "script": "FallarborTown_Mart_EventScript_Clerk",
   "status": "wired",
-  "note": "FR pokemart, 9 items (EL postgame list FallarborTown_Mart_Pokemart_PostGame)"
+  "note": "FR pokemart, 8 items (EL postgame list FallarborTown_Mart_Pokemart_PostGame)"
  },
  {
   "map": "FallarborTown_Mart",
@@ -911,7 +911,7 @@
   "fr_gfx": "OBJ_EVENT_GFX_CLERK",
   "script": "FortreeCity_Mart_EventScript_Clerk",
   "status": "wired",
-  "note": "FR pokemart, 10 items (EL postgame list FortreeCity_Mart_Pokemart_PostGame)"
+  "note": "FR pokemart, 9 items (EL postgame list FortreeCity_Mart_Pokemart_PostGame)"
  },
  {
   "map": "FortreeCity_Mart",
@@ -1138,7 +1138,7 @@
   "fr_gfx": "OBJ_EVENT_GFX_CLERK",
   "script": "LavaridgeTown_Mart_EventScript_Clerk",
   "status": "wired",
-  "note": "FR pokemart, 11 items (EL postgame list LavaridgeTown_Mart_Pokemart_PostGame)"
+  "note": "FR pokemart, 10 items (EL postgame list LavaridgeTown_Mart_Pokemart_PostGame)"
  },
  {
   "map": "LavaridgeTown_Mart",
@@ -2663,7 +2663,7 @@
   "fr_gfx": "OBJ_EVENT_GFX_CLERK",
   "script": "MauvilleCity_Mart_EventScript_Clerk",
   "status": "wired",
-  "note": "FR pokemart, 13 items (EL postgame list MauvilleCity_Mart_Pokemart_PostGame)"
+  "note": "FR pokemart, 12 items (EL postgame list MauvilleCity_Mart_Pokemart_PostGame)"
  },
  {
   "map": "MauvilleCity_Mart",
@@ -3024,7 +3024,7 @@
   "fr_gfx": "OBJ_EVENT_GFX_CLERK",
   "script": "MossdeepCity_Mart_EventScript_Clerk",
   "status": "wired",
-  "note": "FR pokemart, 11 items (EL postgame list MossdeepCity_Mart_Pokemart_PostGame)"
+  "note": "FR pokemart, 10 items (EL postgame list MossdeepCity_Mart_Pokemart_PostGame)"
  },
  {
   "map": "MossdeepCity_Mart",
@@ -3437,7 +3437,7 @@
   "fr_gfx": "OBJ_EVENT_GFX_CLERK",
   "script": "OldaleTown_Mart_EventScript_Clerk",
   "status": "wired",
-  "note": "FR pokemart, 7 items (EL postgame list OldaleTown_Mart_Pokemart_PostGame)"
+  "note": "FR pokemart, 6 items (EL postgame list OldaleTown_Mart_Pokemart_PostGame)"
  },
  {
   "map": "OldaleTown_Mart",
@@ -3825,7 +3825,7 @@
   "fr_gfx": "OBJ_EVENT_GFX_CLERK",
   "script": "PetalburgCity_Mart_EventScript_Clerk",
   "status": "wired",
-  "note": "FR pokemart, 16 items (EL postgame list PetalburgCity_Mart_Pokemart_PostGame)"
+  "note": "FR pokemart, 15 items (EL postgame list PetalburgCity_Mart_Pokemart_PostGame)"
  },
  {
   "map": "PetalburgCity_Mart",
@@ -5074,7 +5074,7 @@
   "fr_gfx": "OBJ_EVENT_GFX_CLERK",
   "script": "RustboroCity_Mart_EventScript_Clerk",
   "status": "wired",
-  "note": "FR pokemart, 14 items (EL postgame list RustboroCity_Mart_Pokemart_PostGame)"
+  "note": "FR pokemart, 13 items (EL postgame list RustboroCity_Mart_Pokemart_PostGame)"
  },
  {
   "map": "RustboroCity_Mart",
@@ -5570,7 +5570,7 @@
   "fr_gfx": "OBJ_EVENT_GFX_CLERK",
   "script": "SlateportCity_Mart_EventScript_Clerk",
   "status": "wired",
-  "note": "FR pokemart, 13 items (EL postgame list SlateportCity_Mart_Pokemart_PostGame)"
+  "note": "FR pokemart, 12 items (EL postgame list SlateportCity_Mart_Pokemart_PostGame)"
  },
  {
   "map": "SlateportCity_Mart",
@@ -6078,7 +6078,7 @@
   "fr_gfx": "OBJ_EVENT_GFX_CLERK",
   "script": "SootopolisCity_Mart_EventScript_Clerk",
   "status": "wired",
-  "note": "FR pokemart, 12 items (EL postgame list SootopolisCity_Mart_Pokemart_PostGame)"
+  "note": "FR pokemart, 11 items (EL postgame list SootopolisCity_Mart_Pokemart_PostGame)"
  },
  {
   "map": "SootopolisCity_Mart",
@@ -6283,7 +6283,7 @@
   "fr_gfx": "OBJ_EVENT_GFX_CLERK",
   "script": "VerdanturfTown_Mart_EventScript_Clerk",
   "status": "wired",
-  "note": "FR pokemart, 13 items (EL postgame list VerdanturfTown_Mart_Pokemart_PostGame)"
+  "note": "FR pokemart, 12 items (EL postgame list VerdanturfTown_Mart_Pokemart_PostGame)"
  },
  {
   "map": "VerdanturfTown_Mart",

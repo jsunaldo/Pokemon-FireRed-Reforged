@@ -27,7 +27,6 @@ SlateportCity_Mart_Mart_Items0::
 	.2byte ITEM_HARBOR_MAIL
 	.2byte ITEM_BLACK_BELT
 	.2byte ITEM_NONE
-	.2byte ITEM_NONE
 	release
 	end
 

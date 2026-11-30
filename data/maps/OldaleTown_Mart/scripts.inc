@@ -21,7 +21,6 @@ OldaleTown_Mart_Mart_Items0::
 	.2byte ITEM_AWAKENING
 	.2byte ITEM_POISON_BARB
 	.2byte ITEM_NONE
-	.2byte ITEM_NONE
 	release
 	end
 

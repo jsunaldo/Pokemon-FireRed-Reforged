@@ -27,7 +27,6 @@ MauvilleCity_Mart_Mart_Items0::
 	.2byte ITEM_X_ACCURACY
 	.2byte ITEM_MAGNET
 	.2byte ITEM_NONE
-	.2byte ITEM_NONE
 	release
 	end
 

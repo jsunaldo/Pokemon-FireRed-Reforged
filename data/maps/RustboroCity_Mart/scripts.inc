@@ -28,7 +28,6 @@ RustboroCity_Mart_Mart_Items0::
 	.2byte ITEM_X_DEFEND
 	.2byte ITEM_HARD_STONE
 	.2byte ITEM_NONE
-	.2byte ITEM_NONE
 	release
 	end
 

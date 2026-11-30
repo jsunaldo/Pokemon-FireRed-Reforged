@@ -27,7 +27,6 @@ VerdanturfTown_Mart_Mart_Items0::
 	.2byte ITEM_FLUFFY_TAIL
 	.2byte ITEM_MIRACLE_SEED
 	.2byte ITEM_NONE
-	.2byte ITEM_NONE
 	release
 	end
 

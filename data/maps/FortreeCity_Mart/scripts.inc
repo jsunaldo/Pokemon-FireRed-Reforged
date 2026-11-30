@@ -24,7 +24,6 @@ FortreeCity_Mart_Mart_Items0::
 	.2byte ITEM_WOOD_MAIL
 	.2byte ITEM_SHARP_BEAK
 	.2byte ITEM_NONE
-	.2byte ITEM_NONE
 	release
 	end
 

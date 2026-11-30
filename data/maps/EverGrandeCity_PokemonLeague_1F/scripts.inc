@@ -40,7 +40,6 @@ EverGrandeCity_PokemonLeague_1F_Mart_Items1::
 	.2byte ITEM_BLACK_GLASSES
 	.2byte ITEM_SPELL_TAG
 	.2byte ITEM_NONE
-	.2byte ITEM_NONE
 	release
 	end
 

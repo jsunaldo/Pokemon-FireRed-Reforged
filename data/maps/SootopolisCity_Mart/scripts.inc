@@ -26,7 +26,6 @@ SootopolisCity_Mart_Mart_Items0::
 	.2byte ITEM_TM09_BULLET_SEED
 	.2byte ITEM_MYSTIC_WATER
 	.2byte ITEM_NONE
-	.2byte ITEM_NONE
 	release
 	end
 

@@ -25,7 +25,6 @@ LavaridgeTown_Mart_Mart_Items0::
 	.2byte ITEM_CHARCOAL
 	.2byte ITEM_SOFT_SAND
 	.2byte ITEM_NONE
-	.2byte ITEM_NONE
 	release
 	end
 

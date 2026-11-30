@@ -30,7 +30,6 @@ PetalburgCity_Mart_Mart_Items0::
 	.2byte ITEM_SILK_SCARF
 	.2byte ITEM_SILVER_POWDER
 	.2byte ITEM_NONE
-	.2byte ITEM_NONE
 	release
 	end
 

@@ -23,7 +23,6 @@ FallarborTown_Mart_Mart_Items0::
 	.2byte ITEM_REVIVE
 	.2byte ITEM_DRAGON_FANG
 	.2byte ITEM_NONE
-	.2byte ITEM_NONE
 	release
 	end
 

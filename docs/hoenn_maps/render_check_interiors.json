@@ -1,0 +1,2494 @@
+{
+ "maps": 226,
+ "total_diff_px": 0,
+ "maps_with_diff": [],
+ "render_errors": 0,
+ "results": [
+  {
+   "map": "CaveOfOrigin_Entrance",
+   "emerald_map": "CaveOfOrigin_Entrance",
+   "size_px": [
+    304,
+    416
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "DesertUnderpass",
+   "emerald_map": "DesertUnderpass",
+   "size_px": [
+    2224,
+    368
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "DewfordTown_Gym",
+   "emerald_map": "DewfordTown_Gym",
+   "size_px": [
+    288,
+    448
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "DewfordTown_Hall",
+   "emerald_map": "DewfordTown_Hall",
+   "size_px": [
+    272,
+    144
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "DewfordTown_House1",
+   "emerald_map": "DewfordTown_House1",
+   "size_px": [
+    160,
+    128
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "DewfordTown_House2",
+   "emerald_map": "DewfordTown_House2",
+   "size_px": [
+    160,
+    144
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "DewfordTown_PokemonCenter_1F",
+   "emerald_map": "DewfordTown_PokemonCenter_1F",
+   "size_px": [
+    224,
+    144
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "DewfordTown_PokemonCenter_2F",
+   "emerald_map": "DewfordTown_PokemonCenter_2F",
+   "size_px": [
+    224,
+    160
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "EverGrandeCity_ChampionsRoom",
+   "emerald_map": "EverGrandeCity_ChampionsRoom",
+   "size_px": [
+    208,
+    208
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "EverGrandeCity_DrakesRoom",
+   "emerald_map": "EverGrandeCity_DrakesRoom",
+   "size_px": [
+    208,
+    224
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "EverGrandeCity_GlaciasRoom",
+   "emerald_map": "EverGrandeCity_GlaciasRoom",
+   "size_px": [
+    208,
+    224
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "EverGrandeCity_Hall1",
+   "emerald_map": "EverGrandeCity_Hall1",
+   "size_px": [
+    176,
+    208
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "EverGrandeCity_Hall2",
+   "emerald_map": "EverGrandeCity_Hall2",
+   "size_px": [
+    176,
+    208
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "EverGrandeCity_Hall3",
+   "emerald_map": "EverGrandeCity_Hall3",
+   "size_px": [
+    176,
+    208
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "EverGrandeCity_Hall4",
+   "emerald_map": "EverGrandeCity_Hall4",
+   "size_px": [
+    176,
+    544
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "EverGrandeCity_Hall5",
+   "emerald_map": "EverGrandeCity_Hall5",
+   "size_px": [
+    176,
+    208
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "EverGrandeCity_HallOfFame",
+   "emerald_map": "EverGrandeCity_HallOfFame",
+   "size_px": [
+    240,
+    272
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "EverGrandeCity_PhoebesRoom",
+   "emerald_map": "EverGrandeCity_PhoebesRoom",
+   "size_px": [
+    208,
+    224
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "EverGrandeCity_PokemonCenter_1F",
+   "emerald_map": "EverGrandeCity_PokemonCenter_1F",
+   "size_px": [
+    224,
+    144
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "EverGrandeCity_PokemonCenter_2F",
+   "emerald_map": "EverGrandeCity_PokemonCenter_2F",
+   "size_px": [
+    224,
+    160
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "EverGrandeCity_PokemonLeague_1F",
+   "emerald_map": "EverGrandeCity_PokemonLeague_1F",
+   "size_px": [
+    304,
+    192
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "EverGrandeCity_PokemonLeague_2F",
+   "emerald_map": "EverGrandeCity_PokemonLeague_2F",
+   "size_px": [
+    224,
+    160
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "EverGrandeCity_SidneysRoom",
+   "emerald_map": "EverGrandeCity_SidneysRoom",
+   "size_px": [
+    208,
+    224
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "FallarborTown_CozmosHouse",
+   "emerald_map": "FallarborTown_CozmosHouse",
+   "size_px": [
+    160,
+    144
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "FallarborTown_Mart",
+   "emerald_map": "FallarborTown_Mart",
+   "size_px": [
+    176,
+    128
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "FallarborTown_MoveRelearnersHouse",
+   "emerald_map": "FallarborTown_MoveRelearnersHouse",
+   "size_px": [
+    176,
+    128
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "FallarborTown_PokemonCenter_1F",
+   "emerald_map": "FallarborTown_PokemonCenter_1F",
+   "size_px": [
+    224,
+    144
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "FallarborTown_PokemonCenter_2F",
+   "emerald_map": "FallarborTown_PokemonCenter_2F",
+   "size_px": [
+    224,
+    160
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "FieryPath",
+   "emerald_map": "FieryPath",
+   "size_px": [
+    560,
+    608
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "FortreeCity_DecorationShop",
+   "emerald_map": "FortreeCity_DecorationShop",
+   "size_px": [
+    128,
+    96
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "FortreeCity_Gym",
+   "emerald_map": "FortreeCity_Gym",
+   "size_px": [
+    320,
+    400
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "FortreeCity_House1",
+   "emerald_map": "FortreeCity_House1",
+   "size_px": [
+    128,
+    96
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "FortreeCity_House2",
+   "emerald_map": "FortreeCity_House2",
+   "size_px": [
+    128,
+    96
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "FortreeCity_House3",
+   "emerald_map": "FortreeCity_House3",
+   "size_px": [
+    128,
+    96
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "FortreeCity_House4",
+   "emerald_map": "FortreeCity_House4",
+   "size_px": [
+    128,
+    96
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "FortreeCity_House5",
+   "emerald_map": "FortreeCity_House5",
+   "size_px": [
+    128,
+    96
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "FortreeCity_Mart",
+   "emerald_map": "FortreeCity_Mart",
+   "size_px": [
+    176,
+    128
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "FortreeCity_PokemonCenter_1F",
+   "emerald_map": "FortreeCity_PokemonCenter_1F",
+   "size_px": [
+    224,
+    144
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "FortreeCity_PokemonCenter_2F",
+   "emerald_map": "FortreeCity_PokemonCenter_2F",
+   "size_px": [
+    224,
+    160
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "GraniteCave_1F",
+   "emerald_map": "GraniteCave_1F",
+   "size_px": [
+    672,
+    240
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "GraniteCave_B1F",
+   "emerald_map": "GraniteCave_B1F",
+   "size_px": [
+    512,
+    416
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "GraniteCave_B2F",
+   "emerald_map": "GraniteCave_B2F",
+   "size_px": [
+    512,
+    416
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "GraniteCave_StevensRoom",
+   "emerald_map": "GraniteCave_StevensRoom",
+   "size_px": [
+    240,
+    224
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "JaggedPass",
+   "emerald_map": "JaggedPass",
+   "size_px": [
+    480,
+    736
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "LavaridgeTown_Gym_1F",
+   "emerald_map": "LavaridgeTown_Gym_1F",
+   "size_px": [
+    272,
+    304
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "LavaridgeTown_Gym_B1F",
+   "emerald_map": "LavaridgeTown_Gym_B1F",
+   "size_px": [
+    272,
+    304
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "LavaridgeTown_HerbShop",
+   "emerald_map": "LavaridgeTown_HerbShop",
+   "size_px": [
+    176,
+    128
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "LavaridgeTown_House",
+   "emerald_map": "LavaridgeTown_House",
+   "size_px": [
+    160,
+    128
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "LavaridgeTown_Mart",
+   "emerald_map": "LavaridgeTown_Mart",
+   "size_px": [
+    176,
+    128
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "LavaridgeTown_PokemonCenter_1F",
+   "emerald_map": "LavaridgeTown_PokemonCenter_1F",
+   "size_px": [
+    224,
+    144
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "LavaridgeTown_PokemonCenter_2F",
+   "emerald_map": "LavaridgeTown_PokemonCenter_2F",
+   "size_px": [
+    224,
+    160
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "LilycoveCity_ContestLobby",
+   "emerald_map": "LilycoveCity_ContestLobby",
+   "size_px": [
+    496,
+    192
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "LilycoveCity_CoveLilyMotel_1F",
+   "emerald_map": "LilycoveCity_CoveLilyMotel_1F",
+   "size_px": [
+    192,
+    144
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "LilycoveCity_CoveLilyMotel_2F",
+   "emerald_map": "LilycoveCity_CoveLilyMotel_2F",
+   "size_px": [
+    192,
+    144
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "LilycoveCity_DepartmentStoreElevator",
+   "emerald_map": "LilycoveCity_DepartmentStoreElevator",
+   "size_px": [
+    80,
+    96
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "LilycoveCity_DepartmentStoreRooftop",
+   "emerald_map": "LilycoveCity_DepartmentStoreRooftop",
+   "size_px": [
+    288,
+    192
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "LilycoveCity_DepartmentStore_1F",
+   "emerald_map": "LilycoveCity_DepartmentStore_1F",
+   "size_px": [
+    288,
+    128
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "LilycoveCity_DepartmentStore_2F",
+   "emerald_map": "LilycoveCity_DepartmentStore_2F",
+   "size_px": [
+    288,
+    128
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "LilycoveCity_DepartmentStore_3F",
+   "emerald_map": "LilycoveCity_DepartmentStore_3F",
+   "size_px": [
+    288,
+    128
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "LilycoveCity_DepartmentStore_4F",
+   "emerald_map": "LilycoveCity_DepartmentStore_4F",
+   "size_px": [
+    288,
+    128
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "LilycoveCity_DepartmentStore_5F",
+   "emerald_map": "LilycoveCity_DepartmentStore_5F",
+   "size_px": [
+    288,
+    128
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "LilycoveCity_Harbor",
+   "emerald_map": "LilycoveCity_Harbor",
+   "size_px": [
+    384,
+    240
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "LilycoveCity_House1",
+   "emerald_map": "LilycoveCity_House1",
+   "size_px": [
+    160,
+    144
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "LilycoveCity_House2",
+   "emerald_map": "LilycoveCity_House2",
+   "size_px": [
+    128,
+    128
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "LilycoveCity_House3",
+   "emerald_map": "LilycoveCity_House3",
+   "size_px": [
+    176,
+    128
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "LilycoveCity_House4",
+   "emerald_map": "LilycoveCity_House4",
+   "size_px": [
+    160,
+    144
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "LilycoveCity_LilycoveMuseum_1F",
+   "emerald_map": "LilycoveCity_LilycoveMuseum_1F",
+   "size_px": [
+    336,
+    224
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "LilycoveCity_LilycoveMuseum_2F",
+   "emerald_map": "LilycoveCity_LilycoveMuseum_2F",
+   "size_px": [
+    352,
+    208
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "LilycoveCity_MoveDeletersHouse",
+   "emerald_map": "LilycoveCity_MoveDeletersHouse",
+   "size_px": [
+    176,
+    128
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "LilycoveCity_PokemonCenter_1F",
+   "emerald_map": "LilycoveCity_PokemonCenter_1F",
+   "size_px": [
+    224,
+    144
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "LilycoveCity_PokemonCenter_2F",
+   "emerald_map": "LilycoveCity_PokemonCenter_2F",
+   "size_px": [
+    224,
+    160
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "LilycoveCity_PokemonTrainerFanClub",
+   "emerald_map": "LilycoveCity_PokemonTrainerFanClub",
+   "size_px": [
+    192,
+    224
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "LittlerootTown_BrendansHouse_1F",
+   "emerald_map": "LittlerootTown_BrendansHouse_1F",
+   "size_px": [
+    176,
+    144
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "LittlerootTown_BrendansHouse_2F",
+   "emerald_map": "LittlerootTown_BrendansHouse_2F",
+   "size_px": [
+    144,
+    128
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "LittlerootTown_MaysHouse_1F",
+   "emerald_map": "LittlerootTown_MaysHouse_1F",
+   "size_px": [
+    176,
+    144
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "LittlerootTown_MaysHouse_2F",
+   "emerald_map": "LittlerootTown_MaysHouse_2F",
+   "size_px": [
+    144,
+    128
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "LittlerootTown_ProfessorBirchsLab",
+   "emerald_map": "LittlerootTown_ProfessorBirchsLab",
+   "size_px": [
+    208,
+    208
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "MauvilleCity_BikeShop",
+   "emerald_map": "MauvilleCity_BikeShop",
+   "size_px": [
+    192,
+    144
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "MauvilleCity_GameCorner",
+   "emerald_map": "MauvilleCity_GameCorner",
+   "size_px": [
+    352,
+    176
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "MauvilleCity_Gym",
+   "emerald_map": "MauvilleCity_Gym",
+   "size_px": [
+    160,
+    336
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "MauvilleCity_House1",
+   "emerald_map": "MauvilleCity_House1",
+   "size_px": [
+    176,
+    128
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "MauvilleCity_House2",
+   "emerald_map": "MauvilleCity_House2",
+   "size_px": [
+    160,
+    144
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "MauvilleCity_Mart",
+   "emerald_map": "MauvilleCity_Mart",
+   "size_px": [
+    176,
+    128
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "MauvilleCity_PokemonCenter_1F",
+   "emerald_map": "MauvilleCity_PokemonCenter_1F",
+   "size_px": [
+    224,
+    144
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "MauvilleCity_PokemonCenter_2F",
+   "emerald_map": "MauvilleCity_PokemonCenter_2F",
+   "size_px": [
+    224,
+    160
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "MeteorFalls_1F_1R",
+   "emerald_map": "MeteorFalls_1F_1R",
+   "size_px": [
+    480,
+    672
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "MeteorFalls_1F_2R",
+   "emerald_map": "MeteorFalls_1F_2R",
+   "size_px": [
+    480,
+    512
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "MeteorFalls_B1F_1R",
+   "emerald_map": "MeteorFalls_B1F_1R",
+   "size_px": [
+    464,
+    608
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "MeteorFalls_B1F_2R",
+   "emerald_map": "MeteorFalls_B1F_2R",
+   "size_px": [
+    176,
+    288
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "MeteorFalls_StevensCave",
+   "emerald_map": "MeteorFalls_StevensCave",
+   "size_px": [
+    480,
+    512
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "MossdeepCity_GameCorner_1F",
+   "emerald_map": "MossdeepCity_GameCorner_1F",
+   "size_px": [
+    192,
+    160
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "MossdeepCity_GameCorner_B1F",
+   "emerald_map": "MossdeepCity_GameCorner_B1F",
+   "size_px": [
+    192,
+    144
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "MossdeepCity_Gym",
+   "emerald_map": "MossdeepCity_Gym",
+   "size_px": [
+    416,
+    576
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "MossdeepCity_House1",
+   "emerald_map": "MossdeepCity_House1",
+   "size_px": [
+    176,
+    128
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "MossdeepCity_House2",
+   "emerald_map": "MossdeepCity_House2",
+   "size_px": [
+    160,
+    144
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "MossdeepCity_House3",
+   "emerald_map": "MossdeepCity_House3",
+   "size_px": [
+    176,
+    128
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "MossdeepCity_House4",
+   "emerald_map": "MossdeepCity_House4",
+   "size_px": [
+    160,
+    128
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "MossdeepCity_Mart",
+   "emerald_map": "MossdeepCity_Mart",
+   "size_px": [
+    176,
+    128
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "MossdeepCity_PokemonCenter_1F",
+   "emerald_map": "MossdeepCity_PokemonCenter_1F",
+   "size_px": [
+    224,
+    144
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "MossdeepCity_PokemonCenter_2F",
+   "emerald_map": "MossdeepCity_PokemonCenter_2F",
+   "size_px": [
+    224,
+    160
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "MossdeepCity_SpaceCenter_1F",
+   "emerald_map": "MossdeepCity_SpaceCenter_1F",
+   "size_px": [
+    256,
+    160
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "MossdeepCity_SpaceCenter_2F",
+   "emerald_map": "MossdeepCity_SpaceCenter_2F",
+   "size_px": [
+    256,
+    160
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "MossdeepCity_StevensHouse",
+   "emerald_map": "MossdeepCity_StevensHouse",
+   "size_px": [
+    176,
+    128
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "MtChimney",
+   "emerald_map": "MtChimney",
+   "size_px": [
+    640,
+    752
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "MtChimney_CableCarStation",
+   "emerald_map": "MtChimney_CableCarStation",
+   "size_px": [
+    208,
+    192
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "MtPyre_1F",
+   "emerald_map": "MtPyre_1F",
+   "size_px": [
+    352,
+    304
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "MtPyre_2F",
+   "emerald_map": "MtPyre_2F",
+   "size_px": [
+    208,
+    208
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "MtPyre_3F",
+   "emerald_map": "MtPyre_3F",
+   "size_px": [
+    208,
+    208
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "MtPyre_4F",
+   "emerald_map": "MtPyre_4F",
+   "size_px": [
+    208,
+    208
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "MtPyre_5F",
+   "emerald_map": "MtPyre_5F",
+   "size_px": [
+    208,
+    208
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "MtPyre_6F",
+   "emerald_map": "MtPyre_6F",
+   "size_px": [
+    208,
+    208
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "MtPyre_Exterior",
+   "emerald_map": "MtPyre_Exterior",
+   "size_px": [
+    608,
+    816
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "MtPyre_Summit",
+   "emerald_map": "MtPyre_Summit",
+   "size_px": [
+    800,
+    592
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "NewMauville_Entrance",
+   "emerald_map": "NewMauville_Entrance",
+   "size_px": [
+    144,
+    144
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "NewMauville_Inside",
+   "emerald_map": "NewMauville_Inside",
+   "size_px": [
+    656,
+    656
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "OldaleTown_House1",
+   "emerald_map": "OldaleTown_House1",
+   "size_px": [
+    160,
+    144
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "OldaleTown_House2",
+   "emerald_map": "OldaleTown_House2",
+   "size_px": [
+    176,
+    128
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "OldaleTown_Mart",
+   "emerald_map": "OldaleTown_Mart",
+   "size_px": [
+    176,
+    128
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "OldaleTown_PokemonCenter_1F",
+   "emerald_map": "OldaleTown_PokemonCenter_1F",
+   "size_px": [
+    224,
+    144
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "OldaleTown_PokemonCenter_2F",
+   "emerald_map": "OldaleTown_PokemonCenter_2F",
+   "size_px": [
+    224,
+    160
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "PacifidlogTown_House1",
+   "emerald_map": "PacifidlogTown_House1",
+   "size_px": [
+    160,
+    144
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "PacifidlogTown_House2",
+   "emerald_map": "PacifidlogTown_House2",
+   "size_px": [
+    160,
+    144
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "PacifidlogTown_House3",
+   "emerald_map": "PacifidlogTown_House3",
+   "size_px": [
+    160,
+    144
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "PacifidlogTown_House4",
+   "emerald_map": "PacifidlogTown_House4",
+   "size_px": [
+    160,
+    144
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "PacifidlogTown_House5",
+   "emerald_map": "PacifidlogTown_House5",
+   "size_px": [
+    160,
+    144
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "PacifidlogTown_PokemonCenter_1F",
+   "emerald_map": "PacifidlogTown_PokemonCenter_1F",
+   "size_px": [
+    224,
+    144
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "PacifidlogTown_PokemonCenter_2F",
+   "emerald_map": "PacifidlogTown_PokemonCenter_2F",
+   "size_px": [
+    224,
+    160
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "PetalburgCity_Gym",
+   "emerald_map": "PetalburgCity_Gym",
+   "size_px": [
+    144,
+    1792
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "PetalburgCity_House1",
+   "emerald_map": "PetalburgCity_House1",
+   "size_px": [
+    160,
+    144
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "PetalburgCity_House2",
+   "emerald_map": "PetalburgCity_House2",
+   "size_px": [
+    160,
+    128
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "PetalburgCity_Mart",
+   "emerald_map": "PetalburgCity_Mart",
+   "size_px": [
+    176,
+    128
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "PetalburgCity_PokemonCenter_1F",
+   "emerald_map": "PetalburgCity_PokemonCenter_1F",
+   "size_px": [
+    224,
+    144
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "PetalburgCity_PokemonCenter_2F",
+   "emerald_map": "PetalburgCity_PokemonCenter_2F",
+   "size_px": [
+    224,
+    160
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "PetalburgCity_WallysHouse",
+   "emerald_map": "PetalburgCity_WallysHouse",
+   "size_px": [
+    176,
+    128
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "PetalburgWoods",
+   "emerald_map": "PetalburgWoods",
+   "size_px": [
+    768,
+    704
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "Route104_MrBrineysHouse",
+   "emerald_map": "Route104_MrBrineysHouse",
+   "size_px": [
+    192,
+    144
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "Route104_PrettyPetalFlowerShop",
+   "emerald_map": "Route104_PrettyPetalFlowerShop",
+   "size_px": [
+    240,
+    144
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "Route109_SeashoreHouse",
+   "emerald_map": "Route109_SeashoreHouse",
+   "size_px": [
+    240,
+    160
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "Route110_SeasideCyclingRoadNorthEntrance",
+   "emerald_map": "Route110_SeasideCyclingRoadNorthEntrance",
+   "size_px": [
+    240,
+    96
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "Route110_SeasideCyclingRoadSouthEntrance",
+   "emerald_map": "Route110_SeasideCyclingRoadSouthEntrance",
+   "size_px": [
+    240,
+    96
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "Route110_TrickHouseCorridor",
+   "emerald_map": "Route110_TrickHouseCorridor",
+   "size_px": [
+    240,
+    384
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "Route110_TrickHouseEnd",
+   "emerald_map": "Route110_TrickHouseEnd",
+   "size_px": [
+    192,
+    128
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "Route110_TrickHouseEntrance",
+   "emerald_map": "Route110_TrickHouseEntrance",
+   "size_px": [
+    192,
+    128
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "Route110_TrickHousePuzzle1",
+   "emerald_map": "Route110_TrickHousePuzzle1",
+   "size_px": [
+    240,
+    352
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "Route111_OldLadysRestStop",
+   "emerald_map": "Route111_OldLadysRestStop",
+   "size_px": [
+    160,
+    128
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "Route111_WinstrateFamilysHouse",
+   "emerald_map": "Route111_WinstrateFamilysHouse",
+   "size_px": [
+    176,
+    128
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "Route112_CableCarStation",
+   "emerald_map": "Route112_CableCarStation",
+   "size_px": [
+    208,
+    192
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "Route113_GlassWorkshop",
+   "emerald_map": "Route113_GlassWorkshop",
+   "size_px": [
+    160,
+    144
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "Route114_FossilManiacsHouse",
+   "emerald_map": "Route114_FossilManiacsHouse",
+   "size_px": [
+    160,
+    128
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "Route114_FossilManiacsTunnel",
+   "emerald_map": "Route114_FossilManiacsTunnel",
+   "size_px": [
+    208,
+    416
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "Route114_LanettesHouse",
+   "emerald_map": "Route114_LanettesHouse",
+   "size_px": [
+    176,
+    128
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "Route116_TunnelersRestHouse",
+   "emerald_map": "Route116_TunnelersRestHouse",
+   "size_px": [
+    160,
+    144
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "Route117_PokemonDayCare",
+   "emerald_map": "Route117_PokemonDayCare",
+   "size_px": [
+    192,
+    144
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "Route119_House",
+   "emerald_map": "Route119_House",
+   "size_px": [
+    160,
+    144
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "Route119_WeatherInstitute_1F",
+   "emerald_map": "Route119_WeatherInstitute_1F",
+   "size_px": [
+    320,
+    208
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "Route119_WeatherInstitute_2F",
+   "emerald_map": "Route119_WeatherInstitute_2F",
+   "size_px": [
+    320,
+    176
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "Route121_SafariZoneEntrance",
+   "emerald_map": "Route121_SafariZoneEntrance",
+   "size_px": [
+    288,
+    224
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "Route123_BerryMastersHouse",
+   "emerald_map": "Route123_BerryMastersHouse",
+   "size_px": [
+    176,
+    128
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "Route124_DivingTreasureHuntersHouse",
+   "emerald_map": "Route124_DivingTreasureHuntersHouse",
+   "size_px": [
+    160,
+    144
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "RustboroCity_CuttersHouse",
+   "emerald_map": "RustboroCity_CuttersHouse",
+   "size_px": [
+    176,
+    144
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "RustboroCity_DevonCorp_1F",
+   "emerald_map": "RustboroCity_DevonCorp_1F",
+   "size_px": [
+    304,
+    144
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "RustboroCity_DevonCorp_2F",
+   "emerald_map": "RustboroCity_DevonCorp_2F",
+   "size_px": [
+    304,
+    144
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "RustboroCity_DevonCorp_3F",
+   "emerald_map": "RustboroCity_DevonCorp_3F",
+   "size_px": [
+    304,
+    144
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "RustboroCity_Flat1_1F",
+   "emerald_map": "RustboroCity_Flat1_1F",
+   "size_px": [
+    224,
+    128
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "RustboroCity_Flat1_2F",
+   "emerald_map": "RustboroCity_Flat1_2F",
+   "size_px": [
+    224,
+    128
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "RustboroCity_Flat2_1F",
+   "emerald_map": "RustboroCity_Flat2_1F",
+   "size_px": [
+    224,
+    144
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "RustboroCity_Flat2_2F",
+   "emerald_map": "RustboroCity_Flat2_2F",
+   "size_px": [
+    224,
+    144
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "RustboroCity_Flat2_3F",
+   "emerald_map": "RustboroCity_Flat2_3F",
+   "size_px": [
+    224,
+    144
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "RustboroCity_Gym",
+   "emerald_map": "RustboroCity_Gym",
+   "size_px": [
+    176,
+    320
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "RustboroCity_House1",
+   "emerald_map": "RustboroCity_House1",
+   "size_px": [
+    208,
+    128
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "RustboroCity_House2",
+   "emerald_map": "RustboroCity_House2",
+   "size_px": [
+    192,
+    144
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "RustboroCity_House3",
+   "emerald_map": "RustboroCity_House3",
+   "size_px": [
+    192,
+    144
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "RustboroCity_Mart",
+   "emerald_map": "RustboroCity_Mart",
+   "size_px": [
+    176,
+    128
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "RustboroCity_PokemonCenter_1F",
+   "emerald_map": "RustboroCity_PokemonCenter_1F",
+   "size_px": [
+    224,
+    144
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "RustboroCity_PokemonCenter_2F",
+   "emerald_map": "RustboroCity_PokemonCenter_2F",
+   "size_px": [
+    224,
+    160
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "RustboroCity_PokemonSchool",
+   "emerald_map": "RustboroCity_PokemonSchool",
+   "size_px": [
+    192,
+    176
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "RusturfTunnel",
+   "emerald_map": "RusturfTunnel",
+   "size_px": [
+    576,
+    384
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "HoennSafariZone_North",
+   "emerald_map": "SafariZone_North",
+   "size_px": [
+    640,
+    640
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "SafariZone_Northeast",
+   "emerald_map": "SafariZone_Northeast",
+   "size_px": [
+    640,
+    640
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "SafariZone_Northwest",
+   "emerald_map": "SafariZone_Northwest",
+   "size_px": [
+    640,
+    640
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "SafariZone_RestHouse",
+   "emerald_map": "SafariZone_RestHouse",
+   "size_px": [
+    160,
+    144
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "SafariZone_South",
+   "emerald_map": "SafariZone_South",
+   "size_px": [
+    640,
+    640
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "SafariZone_Southeast",
+   "emerald_map": "SafariZone_Southeast",
+   "size_px": [
+    640,
+    640
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "SafariZone_Southwest",
+   "emerald_map": "SafariZone_Southwest",
+   "size_px": [
+    640,
+    640
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "ShoalCave_HighTideEntranceRoom",
+   "emerald_map": "ShoalCave_HighTideEntranceRoom",
+   "size_px": [
+    560,
+    560
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "ShoalCave_HighTideInnerRoom",
+   "emerald_map": "ShoalCave_HighTideInnerRoom",
+   "size_px": [
+    736,
+    608
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "ShoalCave_LowTideEntranceRoom",
+   "emerald_map": "ShoalCave_LowTideEntranceRoom",
+   "size_px": [
+    560,
+    560
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "ShoalCave_LowTideIceRoom",
+   "emerald_map": "ShoalCave_LowTideIceRoom",
+   "size_px": [
+    320,
+    480
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "ShoalCave_LowTideInnerRoom",
+   "emerald_map": "ShoalCave_LowTideInnerRoom",
+   "size_px": [
+    736,
+    608
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "ShoalCave_LowTideLowerRoom",
+   "emerald_map": "ShoalCave_LowTideLowerRoom",
+   "size_px": [
+    496,
+    224
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "ShoalCave_LowTideStairsRoom",
+   "emerald_map": "ShoalCave_LowTideStairsRoom",
+   "size_px": [
+    336,
+    240
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "SlateportCity_Harbor",
+   "emerald_map": "SlateportCity_Harbor",
+   "size_px": [
+    384,
+    240
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "SlateportCity_House",
+   "emerald_map": "SlateportCity_House",
+   "size_px": [
+    176,
+    128
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "SlateportCity_Mart",
+   "emerald_map": "SlateportCity_Mart",
+   "size_px": [
+    176,
+    128
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "SlateportCity_NameRatersHouse",
+   "emerald_map": "SlateportCity_NameRatersHouse",
+   "size_px": [
+    160,
+    128
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "SlateportCity_OceanicMuseum_1F",
+   "emerald_map": "SlateportCity_OceanicMuseum_1F",
+   "size_px": [
+    320,
+    144
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "SlateportCity_OceanicMuseum_2F",
+   "emerald_map": "SlateportCity_OceanicMuseum_2F",
+   "size_px": [
+    320,
+    144
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "SlateportCity_PokemonCenter_1F",
+   "emerald_map": "SlateportCity_PokemonCenter_1F",
+   "size_px": [
+    224,
+    144
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "SlateportCity_PokemonCenter_2F",
+   "emerald_map": "SlateportCity_PokemonCenter_2F",
+   "size_px": [
+    224,
+    160
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "SlateportCity_PokemonFanClub",
+   "emerald_map": "SlateportCity_PokemonFanClub",
+   "size_px": [
+    224,
+    176
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "SlateportCity_SternsShipyard_1F",
+   "emerald_map": "SlateportCity_SternsShipyard_1F",
+   "size_px": [
+    336,
+    240
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "SlateportCity_SternsShipyard_2F",
+   "emerald_map": "SlateportCity_SternsShipyard_2F",
+   "size_px": [
+    272,
+    240
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "SootopolisCity_Gym_1F",
+   "emerald_map": "SootopolisCity_Gym_1F",
+   "size_px": [
+    272,
+    416
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "SootopolisCity_Gym_B1F",
+   "emerald_map": "SootopolisCity_Gym_B1F",
+   "size_px": [
+    272,
+    416
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "SootopolisCity_House1",
+   "emerald_map": "SootopolisCity_House1",
+   "size_px": [
+    128,
+    112
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "SootopolisCity_House2",
+   "emerald_map": "SootopolisCity_House2",
+   "size_px": [
+    128,
+    112
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "SootopolisCity_House3",
+   "emerald_map": "SootopolisCity_House3",
+   "size_px": [
+    128,
+    112
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "SootopolisCity_House4",
+   "emerald_map": "SootopolisCity_House4",
+   "size_px": [
+    128,
+    112
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "SootopolisCity_House5",
+   "emerald_map": "SootopolisCity_House5",
+   "size_px": [
+    128,
+    112
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "SootopolisCity_House6",
+   "emerald_map": "SootopolisCity_House6",
+   "size_px": [
+    128,
+    112
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "SootopolisCity_House7",
+   "emerald_map": "SootopolisCity_House7",
+   "size_px": [
+    128,
+    112
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "SootopolisCity_LotadAndSeedotHouse",
+   "emerald_map": "SootopolisCity_LotadAndSeedotHouse",
+   "size_px": [
+    128,
+    112
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "SootopolisCity_Mart",
+   "emerald_map": "SootopolisCity_Mart",
+   "size_px": [
+    176,
+    128
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "SootopolisCity_MysteryEventsHouse_1F",
+   "emerald_map": "SootopolisCity_MysteryEventsHouse_1F",
+   "size_px": [
+    176,
+    128
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "SootopolisCity_MysteryEventsHouse_B1F",
+   "emerald_map": "SootopolisCity_MysteryEventsHouse_B1F",
+   "size_px": [
+    192,
+    144
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "SootopolisCity_PokemonCenter_1F",
+   "emerald_map": "SootopolisCity_PokemonCenter_1F",
+   "size_px": [
+    224,
+    144
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "SootopolisCity_PokemonCenter_2F",
+   "emerald_map": "SootopolisCity_PokemonCenter_2F",
+   "size_px": [
+    224,
+    160
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "VerdanturfTown_FriendshipRatersHouse",
+   "emerald_map": "VerdanturfTown_FriendshipRatersHouse",
+   "size_px": [
+    176,
+    128
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "VerdanturfTown_House",
+   "emerald_map": "VerdanturfTown_House",
+   "size_px": [
+    160,
+    144
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "VerdanturfTown_Mart",
+   "emerald_map": "VerdanturfTown_Mart",
+   "size_px": [
+    176,
+    128
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "VerdanturfTown_PokemonCenter_1F",
+   "emerald_map": "VerdanturfTown_PokemonCenter_1F",
+   "size_px": [
+    224,
+    144
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "VerdanturfTown_PokemonCenter_2F",
+   "emerald_map": "VerdanturfTown_PokemonCenter_2F",
+   "size_px": [
+    224,
+    160
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "VerdanturfTown_WandasHouse",
+   "emerald_map": "VerdanturfTown_WandasHouse",
+   "size_px": [
+    272,
+    128
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "HoennVictoryRoad_1F",
+   "emerald_map": "VictoryRoad_1F",
+   "size_px": [
+    736,
+    720
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "VictoryRoad_B1F",
+   "emerald_map": "VictoryRoad_B1F",
+   "size_px": [
+    736,
+    496
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  },
+  {
+   "map": "VictoryRoad_B2F",
+   "emerald_map": "VictoryRoad_B2F",
+   "size_px": [
+    736,
+    496
+   ],
+   "diff_pixels": 0,
+   "render_errors": 0,
+   "block_bits_mismatch": 0
+  }
+ ]
+}
