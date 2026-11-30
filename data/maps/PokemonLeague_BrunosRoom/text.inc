@@ -32,3 +32,22 @@ PokemonLeague_BrunosRoom_Text_PostBattle::
     .string "My job is done.\n"
     .string "Go face your next challenge.$"
 
+
+PokemonLeague_BrunosRoom_Text_R2Intro::
+    .string "KOGA: Fwahahaha!\p"
+    .string "I am KOGA of the ELITE FOUR.\p"
+    .string "My daughter JANINE keeps the FUCHSIA GYM\n"
+    .string "now. I came back to the PLATEAU.\p"
+    .string "A ninja's poison is patient.\n"
+    .string "Your POKéMON will not outlast it!$"
+
+PokemonLeague_BrunosRoom_Text_R2Defeat::
+    .string "Humph! You have proven your worth!$"
+
+PokemonLeague_BrunosRoom_Text_R2PostBattle::
+    .string "You are no ordinary challenger.\p"
+    .string "Proceed. BRUNO is waiting.$"
+
+PokemonLeague_BrunosRoom_Text_R2Cleared::
+    .string "KOGA: A ninja never rests.\n"
+    .string "Neither should you.$"

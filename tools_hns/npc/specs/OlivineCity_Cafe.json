@@ -1,0 +1,32 @@
+{
+ "map": "OlivineCity_Cafe",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_SAILOR",
+   "x": 4,
+   "y": 3,
+   "movement": "MOVEMENT_TYPE_FACE_DOWN_AND_LEFT",
+   "rx": 0,
+   "ry": 0,
+   "script": "OlivineCity_Cafe_EventScript_SailorA"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_SAILOR",
+   "x": 6,
+   "y": 7,
+   "movement": "MOVEMENT_TYPE_NONE",
+   "rx": 0,
+   "ry": 0,
+   "script": "OlivineCity_Cafe_EventScript_SailorB"
+  }
+ ],
+ "asm": "OlivineCity_Cafe_EventScript_SailorA::\n\tmsgbox OlivineCity_Cafe_Text_SailorA, MSGBOX_NPC\n\tend\n\nOlivineCity_Cafe_Text_SailorA:\n\t.string \"On the sea, the only thing you\\n\"\n\t.string \"can count on is your own self!\\p\"\n\t.string \"I'm so proud of my buff bod!\\n\"\n\t.string \"You should train like me!$\"\n\nOlivineCity_Cafe_EventScript_SailorB::\n\tmsgbox OlivineCity_Cafe_Text_SailorB, MSGBOX_NPC\n\tend\n\nOlivineCity_Cafe_Text_SailorB:\n\t.string \"Whenever I roll into this town,\\n\"\n\t.string \"I always visit the OLIVINE CAFE.\\p\"\n\t.string \"Everything on the menu makes me\\n\"\n\t.string \"feel stronger. I can't stop eating!$\"\n",
+ "gifts": [],
+ "skips": [
+  {
+   "index": 0,
+   "script": "OlivineCity_EventScript_Cook",
+   "why": "excluded (clerk exists at same tile)"
+  }
+ ]
+}

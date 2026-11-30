@@ -63,3 +63,32 @@ BlackthornCity_Text_MoveDeletersHouseSign:
 BlackthornCitySignText:
 	.string "BLACKTHORN CITY\p"
 	.string "A Quiet Mountain Retreat$"
+
+@ ---- v3-npc ambient NPCs (tools_hns/npc/specs) BEGIN ----
+BlackthornCity_EventScript_GymBoy::
+	lock
+	faceplayer
+	goto_if_set FLAG_BADGE_JOHTO_RISING, BlackthornCity_EventScript_GymBoyBeaten
+	msgbox BlackthornCity_Text_ClairIsIn, MSGBOX_DEFAULT
+	release
+	end
+
+BlackthornCity_EventScript_GymBoyBeaten::
+	msgbox BlackthornCity_Text_ClairIsBeaten, MSGBOX_DEFAULT
+	release
+	end
+
+BlackthornCity_Text_ClairIsIn:
+	.string "CLAIR, our GYM LEADER, is waiting\n"
+	.string "for you.\p"
+	.string "It would be impossible for a run-\n"
+	.string "of-the-mill trainer to win.\p"
+	.string "But you are KANTO's CHAMPION.\n"
+	.string "She'll want to see that.$"
+
+BlackthornCity_Text_ClairIsBeaten:
+	.string "You defeated CLAIR?\p"
+	.string "That's amazing!\p"
+	.string "I've never heard of her losing to\n"
+	.string "anyone other than LANCE.$"
+@ ---- v3-npc END ----

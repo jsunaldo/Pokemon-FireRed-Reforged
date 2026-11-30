@@ -6,19 +6,31 @@ VioletCity_TrainerSchool_EventScript_Twin::
 	end
 
 VioletCity_TrainerSchool_Text_Twin:
-	.string "I'm not a GBA kid, but I love\n"
-	.string "playing POKéMON games!\p"
-	.string "In the old games, you had to battle\n"
-	.string "a lot of wild POKéMON to get enough\l"
-	.string "EXP.\p"
-	.string "But in newer games, the EXP. SHARE\n"
-	.string "makes your POKéMON level up too fast.\p"
-	.string "In this game, the EXP. SHARE is\n"
-	.string "balanced to put your POKéMON at just\l"
-	.string "the right level. Or slightly higher,\l"
-	.string "depending on how many battles you do.\p"
-	.string "If you want a traditional GEN 1-4\n"
-	.string "experience, turn EXP. SHARE off.\l"
-	.string "If you want a modern experience,\l"
-	.string "turn EXP. SHARE ON.\p"
-	.string "You choose how you want to play!$"
+	.string "I'm studying types for the big\n"
+	.string "exam at the TRAINER SCHOOL.\p"
+	.string "FIRE beats GRASS, GRASS beats\n"
+	.string "WATER, and WATER beats FIRE.\p"
+	.string "Our teacher says a good trainer\n"
+	.string "knows the chart by heart.$"
+
+@ ---- v3-npc ambient NPCs (tools_hns/npc/specs) BEGIN ----
+VioletCity_TrainerSchool_EventScript_Girl::
+	msgbox VioletCity_TrainerSchool_Text_Girl, MSGBOX_NPC
+	end
+
+VioletCity_TrainerSchool_Text_Girl:
+	.string "Opponents in JOHTO use teams\n"
+	.string "with good type coverage.\p"
+	.string "Even a CHAMPION should study\n"
+	.string "his matchups.$"
+
+VioletCity_TrainerSchool_EventScript_Earl::
+	msgbox VioletCity_TrainerSchool_Text_Earl, MSGBOX_NPC
+	end
+
+VioletCity_TrainerSchool_Text_Earl:
+	.string "EARL, I am!\p"
+	.string "Wonderful are POKéMON, yes!\p"
+	.string "Study hard at this ACADEMY,\n"
+	.string "the students do!$"
+@ ---- v3-npc END ----

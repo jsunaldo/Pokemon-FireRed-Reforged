@@ -1,0 +1,13 @@
+{
+ "map": "NewBarkTown_PlayersHouse_1F",
+ "objects": [],
+ "asm": "",
+ "gifts": [],
+ "skips": [
+  {
+   "index": 1,
+   "script": "NewBarkTown_PlayersHouse_1F_EventScript_MomsFriend",
+   "why": "excluded (Mom's friend, Gold's home)"
+  }
+ ]
+}

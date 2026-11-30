@@ -1,0 +1,33 @@
+{
+ "map": "AzaleaTown_House1",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_BLACK_BELT",
+   "x": 2,
+   "y": 4,
+   "movement": "MOVEMENT_TYPE_FACE_UP",
+   "rx": 0,
+   "ry": 0,
+   "script": "AzaleaTown_House1_EventScript_Boss"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_LITTLE_BOY",
+   "x": 4,
+   "y": 2,
+   "movement": "MOVEMENT_TYPE_FACE_LEFT",
+   "rx": 0,
+   "ry": 0,
+   "script": "AzaleaTown_House1_EventScript_Apprentice"
+  }
+ ],
+ "asm": "AzaleaTown_House1_EventScript_Boss::\n\tmsgbox AzaleaTown_House1_Text_Boss, MSGBOX_NPC\n\tend\n\nAzaleaTown_House1_Text_Boss:\n\t.string \"The SLOWPOKE are back in town.\\n\"\n\t.string \"Good to see them lazing about.\\p\"\n\t.string \"Charcoal burns slow and steady,\\n\"\n\t.string \"just like a SLOWPOKE naps.$\"\n\nAzaleaTown_House1_EventScript_Apprentice::\n\tlock\n\tfaceplayer\n\tgoto_if_set FLAG_JNPC_AZALEATOWN_HOUSE1_APPRENTICE, AzaleaTown_House1_EventScript_ApprenticeDone\n\tmsgbox AzaleaTown_House1_Text_ApprenticeIntro, MSGBOX_DEFAULT\n\tcheckitemspace ITEM_CHARCOAL, 1\n\tgoto_if_eq VAR_RESULT, FALSE, AzaleaTown_House1_EventScript_ApprenticeNoRoom\n\tgiveitem ITEM_CHARCOAL, 1\n\tsetflag FLAG_JNPC_AZALEATOWN_HOUSE1_APPRENTICE\n\tmsgbox AzaleaTown_House1_Text_ApprenticeAfter, MSGBOX_DEFAULT\n\trelease\n\tend\n\nAzaleaTown_House1_EventScript_ApprenticeDone::\n\tmsgbox AzaleaTown_House1_Text_ApprenticeDone, MSGBOX_DEFAULT\n\trelease\n\tend\n\nAzaleaTown_House1_EventScript_ApprenticeNoRoom::\n\tmsgbox AzaleaTown_House1_Text_ApprenticeNoRoom, MSGBOX_DEFAULT\n\trelease\n\tend\n\nAzaleaTown_House1_Text_ApprenticeIntro:\n\t.string \"I'm the CHARCOAL MAKER's apprentice.\\n\"\n\t.string \"Our kiln burns day and night.\\p\"\n\t.string \"Here, take some CHARCOAL I made.$\"\n\nAzaleaTown_House1_Text_ApprenticeAfter:\n\t.string \"FIRE-type POK\u00e9MON would be happy\\n\"\n\t.string \"to hold that.$\"\n\nAzaleaTown_House1_Text_ApprenticeDone:\n\t.string \"Is that CHARCOAL working out?\\n\"\n\t.string \"A FIRE-type POK\u00e9MON should hold it.$\"\n\nAzaleaTown_House1_Text_ApprenticeNoRoom:\n\t.string \"Your BAG is full.\\n\"\n\t.string \"Make room and come back for it.$\"\n",
+ "gifts": [
+  {
+   "npc": "AzaleaTown_House1_EventScript_Apprentice",
+   "item": "ITEM_CHARCOAL",
+   "qty": 1,
+   "flag": "FLAG_JNPC_AZALEATOWN_HOUSE1_APPRENTICE"
+  }
+ ],
+ "skips": []
+}

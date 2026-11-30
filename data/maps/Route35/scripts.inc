@@ -143,5 +143,6 @@ Route35_Text_BugCatcherArnieBeaten:
 	.string "Huh? I shouldn't have lost that...$"
 
 Route35_Text_BugCatcherArnieAfter:
-	.string "My VENONAT won me the Bug-Catching\n"
-	.string "Contest at the NATIONAL PARK.$"
+	.string "My VENONAT won the Bug-Catching\n"
+	.string "Contest, back when the NATIONAL\l"
+	.string "PARK still held it.$"

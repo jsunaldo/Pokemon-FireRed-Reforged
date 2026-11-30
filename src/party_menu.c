@@ -26,6 +26,7 @@
 #include "item.h"
 #include "item_menu.h"
 #include "item_use.h"
+#include "field_tools.h"
 #include "link.h"
 #include "link_rfu.h"
 #include "load_save.h"
@@ -130,7 +131,7 @@ struct PartyMenuInternal
     u32 spriteIdCancelPokeball:7;
     u32 messageId:14;
     u8 windowId[3];
-    u8 actions[8];
+    u8 actions[9];
     u8 numActions;
     u16 palBuffer[BG_PLTT_SIZE / sizeof(u16)];
     s16 data[16];
@@ -2980,6 +2981,37 @@ static void SetPartyMonFieldSelectionActions(struct Pokemon *mons, u8 slotId)
             }
         }
     }
+    // HM replacement tools (MACHETE, RAFT, ...) offer their move on every Pokemon, after the
+    // moves it knows itself. Flash, Fly, Surf and Waterfall only show where they could be used
+    // (cave, outdoors, not yet surfing, while surfing), and the list stops while there is still
+    // room for Switch, Item and Cancel.
+    for (i = 0; i < NUM_FIELD_TOOLS; ++i)
+    {
+        bool8 listed = FALSE;
+        u8 reserved = 2;
+
+        if (GetMonData(&mons[1], MON_DATA_SPECIES) != SPECIES_NONE)
+            reserved++;
+        if (sPartyMenuInternal->numActions + reserved >= ARRAY_COUNT(sPartyMenuInternal->actions))
+            break;
+        if (!CheckBagHasItem(FieldTool_GetItem(i), 1))
+            continue;
+        if (i == FIELD_MOVE_FLASH && (gMapHeader.cave != TRUE || FlagGet(FLAG_SYS_FLASH_ACTIVE)))
+            continue;
+        if (i == FIELD_MOVE_FLY && Overworld_MapTypeAllowsTeleportAndFly(gMapHeader.mapType) != TRUE)
+            continue;
+        if (i == FIELD_MOVE_SURF && TestPlayerAvatarFlags(PLAYER_AVATAR_FLAG_SURFING))
+            continue;
+        if (i == FIELD_MOVE_WATERFALL && !TestPlayerAvatarFlags(PLAYER_AVATAR_FLAG_SURFING))
+            continue;
+        for (j = 0; j < sPartyMenuInternal->numActions; ++j)
+        {
+            if (sPartyMenuInternal->actions[j] == i + CURSOR_OPTION_FIELD_MOVES)
+                listed = TRUE;
+        }
+        if (!listed)
+            AppendToList(sPartyMenuInternal->actions, &sPartyMenuInternal->numActions, i + CURSOR_OPTION_FIELD_MOVES);
+    }
     if (GetMonData(&mons[1], MON_DATA_SPECIES) != SPECIES_NONE)
         AppendToList(sPartyMenuInternal->actions, &sPartyMenuInternal->numActions, CURSOR_OPTION_SWITCH);
     if (ItemIsMail(GetMonData(&mons[slotId], MON_DATA_HELD_ITEM)))
@@ -4130,6 +4162,25 @@ static bool8 SetUpFieldMove_Waterfall(void)
         return TRUE;
     }
     return FALSE;
+}
+
+// Used by the HM replacement tools (item_use.c): runs the field move's "can it be used
+// here" check with the given party member doing the animation. On TRUE the same
+// gFieldCallback2/gPostMenuFieldCallback pair the party menu relies on is armed.
+bool8 PartyMenu_SetUpFieldMoveForTool(u8 fieldMove, u8 monId)
+{
+    gPartyMenu.slotId = monId;
+    if (sFieldMoveCursorCallbacks[fieldMove].fieldMoveFunc == NULL)
+        return FALSE;
+    return sFieldMoveCursorCallbacks[fieldMove].fieldMoveFunc();
+}
+
+// Runs the armed field-move callback right now, for a tool used while already in the field.
+void PartyMenu_RunPostMenuFieldCallback(void)
+{
+    gFieldCallback2 = NULL;
+    gFieldEffectArguments[0] = GetFieldMoveMonSpecies();
+    gPostMenuFieldCallback();
 }
 
 static void SetSwappedHeldItemQuestLogEvent(struct Pokemon *mon, u16 item, u16 item2)

@@ -786,7 +786,10 @@
 #define TRAINER_LEADER_SABRINA_REMATCH                 748
 #define TRAINER_LEADER_BLAINE_REMATCH                  749
 
-#define TRAINER_PROF_OAK                         750
+#define TRAINER_PROF_OAK                         750 // player picked Squirtle
+// Oak's other two variants reuse vanilla leftover slots that nothing references.
+#define TRAINER_PROF_OAK_BULBASAUR               TRAINER_PKMN_PROF_PROF_OAK
+#define TRAINER_PROF_OAK_CHARMANDER              TRAINER_BIKER_2
 #define TRAINER_COOLTRAINER_SMITH                751
 #define TRAINER_COOLTRAINER_CRAIG                752
 #define TRAINER_BUG_CATCHER_VICTOR               753
@@ -860,6 +863,10 @@
 
 #include "constants/opponents_johto_core.h"
 #include "constants/opponents_johto_route.h"
+#include "constants/opponents_babies.h"
+#include "constants/opponents_johto_rocket.h"
+#include "constants/opponents_e4r2.h"
+#include "constants/opponents_johto_cast.h"
 
 #define NUM_TRAINERS                             TRAINER_JOHTO_CORE_COUNT_END
 #define MAX_TRAINERS_COUNT                       1600 // gTrainers is padded to this; flag room exists to 1792

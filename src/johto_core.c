@@ -94,12 +94,15 @@ u8 JohtoCoreScaleLevel(u16 trainerNum, u8 lvl)
 //
 // Hard Mode: no scaled route trainer ever exceeds the player's level cap.
 #define JOHTO_ROUTE_TRAINER_GAP   8
+#define JOHTO_ROCKET_BOSS_BONUS   4   // Archer/Ariana/Giovanni top mon = next gym ace - 4
 #define KANTO_ROUTE_TRAINER_GAP   3
 #define KANTO_SCALING_MIN_BADGES  2
 
 bool8 IsJohtoRouteScaledTrainer(u16 trainerNum)
 {
-    return trainerNum >= TRAINER_JOHTO_ROUTE_FIRST && trainerNum <= TRAINER_JOHTO_ROUTE_LAST;
+    return (trainerNum >= TRAINER_JOHTO_ROUTE_FIRST && trainerNum <= TRAINER_JOHTO_ROUTE_LAST)
+        || trainerNum == TRAINER_KARATE_KING_KIYO
+        || (trainerNum >= TRAINER_ROCKET_FIRST && trainerNum <= TRAINER_ROCKET_LAST);
 }
 
 u8 GetKantoBadgeCount(void)
@@ -152,6 +155,10 @@ u8 JohtoRouteScaleLevel(u16 trainerNum, u8 lvl)
 {
     s32 target = JOHTO_ACE_BASE + GetJohtoBadgeCount() + 1 - JOHTO_ROUTE_TRAINER_GAP;
 
+    // v3 Rocket arc: Archer, Ariana and Giovanni sit closer to the next gym ace than grunts do.
+    if (trainerNum >= TRAINER_ROCKET_BOSS_FIRST && trainerNum <= TRAINER_ROCKET_LAST)
+        target += JOHTO_ROCKET_BOSS_BONUS;
+
     return FinishRouteLevel(target, (s32)GetPartyPeakLevel(trainerNum) - (s32)lvl);
 }
 
@@ -178,4 +185,91 @@ u8 KantoRouteScaleLevel(u16 trainerNum, u8 lvl)
     // Floor (Jason 2026-11-30): scaling only ever raises a Kanto route mon, never below its own data level.
     scaled = FinishRouteLevel(target, peak - (s32)lvl);
     return scaled < lvl ? lvl : scaled;
+}
+
+// ---------------------------------------------------------------------------------------------------------
+// v3.0 Elite Four round 2 and rematches.
+//
+// Fixed aces (rest of each team keeps its Crystal Legacy gap below its own peak mon): Will 74, Koga 75,
+// Bruno 76, Karen 77, Champion Lance 80; Red (Mt. Silver superboss) 100 (everything that is not a champion is 100).
+// Cap-scaled rematch trainers put their ace at GetProgressLevelCap() - the same number the Hard Mode cap
+// uses - and keep their data's gaps below it. See GetProgressLevelCap in pokemon.c for the ladder.
+
+
+#define RED_ACE_LEVEL  100
+
+u8 GetHoennBadgeCount(void)
+{
+    u16 flag;
+    u8 count = 0;
+
+    for (flag = FLAG_BADGE_HOENN_FIRST; flag <= FLAG_BADGE_HOENN_LAST; flag++)
+    {
+        if (FlagGet(flag))
+            count++;
+    }
+    return count;
+}
+
+bool8 E4Round2FourBeaten(void)
+{
+    return FlagGet(TRAINER_FLAG_ID(TRAINER_E4R2_WILL))
+        && FlagGet(TRAINER_FLAG_ID(TRAINER_E4R2_KOGA))
+        && FlagGet(TRAINER_FLAG_ID(TRAINER_E4R2_BRUNO))
+        && FlagGet(TRAINER_FLAG_ID(TRAINER_E4R2_KAREN));
+}
+
+bool8 IsE4Round2Trainer(u16 trainerNum)
+{
+    return trainerNum >= TRAINER_E4R2_WILL && trainerNum <= TRAINER_RED_SILVER;
+}
+
+static u8 GetE4Round2Ace(u16 trainerNum)
+{
+    switch (trainerNum)
+    {
+    case TRAINER_E4R2_WILL:  return 74;
+    case TRAINER_E4R2_KOGA:  return 75;
+    case TRAINER_E4R2_BRUNO: return 76;
+    case TRAINER_E4R2_KAREN: return 77;
+    case TRAINER_E4R2_LANCE: return 80;
+    default:                 return RED_ACE_LEVEL;
+    }
+}
+
+// Every post-game rematch except the E4 round 2 cast: the Kanto gym/E4/champion rematch tiers, the round-3
+// (Gen 1-3) versions, and the Janine / Blue / Lorelei-house / Agatha-tower rematch trainers.
+bool8 IsCapScaledRematchTrainer(u16 trainerNum)
+{
+    if (trainerNum >= TRAINER_JANINE_G12 && trainerNum <= TRAINER_E4R2_LAST)
+        return TRUE;
+    if (trainerNum >= TRAINER_LEADER_BROCK_R3 && trainerNum <= TRAINER_CHAMPION_R3)
+        return TRUE;
+    if (trainerNum >= TRAINER_ELITE_FOUR_LORELEI_2 && trainerNum <= TRAINER_CHAMPION_REMATCH_CHARMANDER)
+        return TRUE;
+    if (trainerNum >= TRAINER_LEADER_BROCK_REMATCH && trainerNum <= TRAINER_LEADER_BLAINE_REMATCH)
+        return TRUE;
+    if (trainerNum >= TRAINER_LEADER_BROCK_REMATCH2 && trainerNum <= TRAINER_LEADER_BLAINE_REMATCH2)
+        return TRUE;
+    return trainerNum == TRAINER_LEADER_GIOVANNI_REMATCH || trainerNum == TRAINER_LEADER_GIOVANNI_REMATCH2
+        || trainerNum == TRAINER_LEADER_GIOVANNI_R3;
+}
+
+// v3.0 Johto cast (Gold, Silver, Prof. Elm): rematch-style, scaled by E4Round2ScaleLevel like the other
+// cap-scaled rematch trainers (ace at GetProgressLevelCap(), rest keep their data gaps).
+bool8 IsJohtoCastTrainer(u16 trainerNum)
+{
+    return trainerNum >= TRAINER_CAST_FIRST && trainerNum <= TRAINER_CAST_LAST;
+}
+
+u8 E4Round2ScaleLevel(u16 trainerNum, u8 lvl)
+{
+    s32 target = IsE4Round2Trainer(trainerNum) ? GetE4Round2Ace(trainerNum) : GetProgressLevelCap();
+    s32 result = target - ((s32)GetPartyPeakLevel(trainerNum) - (s32)lvl);
+
+    if (result < 2)
+        result = 2;
+    if (result > MAX_LEVEL)
+        result = MAX_LEVEL;
+    return result;
 }

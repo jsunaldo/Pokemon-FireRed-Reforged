@@ -1,0 +1,26 @@
+{
+ "bill_text": {
+  "ok": false,
+  "detail": "EEVEE flag=0 pages=['BILL: Well, if it isn\u2019t AAAAA!?Long way from CERULEAN, huh??I\u2019m home in GOLDENROD visiting?my family. Thanks again for the?help with that SEVII network job.?Oh, and I linked the PC STORAGE?SYSTEM between KANTO and JOHTO.?Your BOXES work in both regions?now. Pr']"
+ },
+ "squirtbottle_no_badge": {
+  "ok": true,
+  "detail": "badge=0 can_flag=1 bag count 0->1 pages=['Apparently, there is an odd tree?on ROUTE 36. They say it dances?when you water it.?This is a flower shop, so we do?have watering cans.?You look like a capable trainer.?Take this SQUIRTBOTTLE, our best?watering can.?Use it on the odd tree on?ROUTE 36. Be caref', 'Obtained the SQUIRTBOTTLE!', 'AAAAA put the SQUIRTBOTTLE?in the KEY ITEMS POCKET.']"
+ },
+ "daycare_man_blocks_path": {
+  "ok": true,
+  "detail": "pos after DOWN into (30,30): (30,29)"
+ },
+ "egg_party_full": {
+  "ok": true,
+  "detail": "flag=0 party=6 pages=['Sorry, the DAY-CARE is closed.?My wife and I shut it down.?We were left with a pile of EGGS?that nobody ever came back for.?So we\u2019ve been finding them good?homes. You look like you\u2019d raise?one right.?Would you take a TOGEPI EGG?', 'Your party is full. Come back?when there\u2019s room for an EGG.']"
+ },
+ "egg_given": {
+  "ok": true,
+  "detail": "flag=1 party=6 pages=['Sorry, the DAY-CARE is closed.?My wife and I shut it down.?We were left with a pile of EGGS?that nobody ever came back for.?So we\u2019ve been finding them good?homes. You look like you\u2019d raise?one right.?Would you take a TOGEPI EGG?', 'AAAAA received an EGG?from the DAY-CARE MAN!', 'Keep it with you and keep?walking. It\u2019ll hatch in time.?It\u2019s brought us a lot of joy.?Take good care of it!']"
+ },
+ "egg_after_text": {
+  "ok": true,
+  "detail": "pages=['The DAY-CARE is closed, but it?was a lovely place while it?lasted.?I hope that EGG treats you well.']"
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "map": "Gate_IlexForest_Route34",
+ "objects": [],
+ "asm": "",
+ "gifts": [],
+ "skips": [
+  {
+   "index": 0,
+   "script": "Route34IlexForestGate_EventScript_Lass",
+   "why": "excluded shrine"
+  }
+ ]
+}

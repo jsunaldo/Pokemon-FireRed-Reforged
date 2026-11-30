@@ -9,6 +9,7 @@
 #include "field_effect.h"
 #include "field_effect_helpers.h"
 #include "field_player_avatar.h"
+#include "field_tools.h"
 #include "help_system.h"
 #include "metatile_behavior.h"
 #include "new_menu_helpers.h"
@@ -1209,6 +1210,9 @@ bool8 PartyHasMonWithSurf(void)
             if (MonKnowsMove(&gPlayerParty[i], MOVE_SURF))
                 return TRUE;
         }
+        // RAFT key item: no Pokemon needs to know SURF.
+        if (FieldTool_HasForMove(MOVE_SURF) && FieldTool_GetLeadMon() != PARTY_SIZE)
+            return TRUE;
     }
     return FALSE;
 }

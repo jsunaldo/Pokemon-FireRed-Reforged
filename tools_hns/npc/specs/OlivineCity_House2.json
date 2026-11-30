@@ -1,0 +1,26 @@
+{
+ "map": "OlivineCity_House2",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_LITTLE_BOY",
+   "x": 8,
+   "y": 5,
+   "movement": "MOVEMENT_TYPE_FACE_DOWN_AND_LEFT",
+   "rx": 0,
+   "ry": 0,
+   "script": "OlivineCity_House2_EventScript_PunisherBoy"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_COOLTRAINER_M",
+   "x": 1,
+   "y": 3,
+   "movement": "MOVEMENT_TYPE_WANDER_AROUND",
+   "rx": 1,
+   "ry": 1,
+   "script": "OlivineCity_House2_EventScript_Punisher"
+  }
+ ],
+ "asm": "OlivineCity_House2_EventScript_PunisherBoy::\n\tmsgbox OlivineCity_House2_Text_PunisherBoy, MSGBOX_NPC\n\tend\n\nOlivineCity_House2_Text_PunisherBoy:\n\t.string \"Whenever I get in trouble,\\n\"\n\t.string \"big bro always scares me.$\"\n\nOlivineCity_House2_EventScript_Punisher::\n\tmsgbox OlivineCity_House2_Text_Punisher, MSGBOX_NPC\n\tend\n\nOlivineCity_House2_Text_Punisher:\n\t.string \"Bad kids get sent up the whole\\n\"\n\t.string \"LIGHTHOUSE staircase at night!\\p\"\n\t.string \"That's how I keep my little\\n\"\n\t.string \"brother in line. Heh heh!$\"\n",
+ "gifts": [],
+ "skips": []
+}

@@ -1,0 +1,121 @@
+07:50:40 mGBA pid 13000 port 2345
+07:50:45 booting...
+Traceback (most recent call last):
+  File "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/wt-e4r2/tools_hns/e4r2/harness/main_final.py", line 77, in <module>
+    main()
+  File "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/wt-e4r2/tools_hns/e4r2/harness/main_final.py", line 13, in main
+    jt.start(); log('booting...'); boot(); command(1)
+  File "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/e4r2/jt.py", line 149, in boot
+    s = S()
+  File "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/e4r2/jt.py", line 74, in S
+    b = peek(GJT, 120)
+  File "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/e4r2/jt.py", line 70, in peek
+    def peek(a, n): g.halt(); v = g.read(a, n); g.go(); return v
+  File "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/e4r2/jt.py", line 57, in halt
+    while self._recv()[:1] not in ('S', 'T'): pass
+  File "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/e4r2/jt.py", line 38, in _recv
+    self.buf += self.s.recv(65536)
+socket.timeout: timed out
+07:51:55 mGBA pid 16334 port 2345
+07:52:00 booting...
+Traceback (most recent call last):
+  File "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/wt-e4r2/tools_hns/e4r2/harness/main_final.py", line 77, in <module>
+    main()
+  File "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/wt-e4r2/tools_hns/e4r2/harness/main_final.py", line 13, in main
+    jt.start(); log('booting...'); boot(); command(1)
+  File "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/e4r2/jt.py", line 149, in boot
+    s = S()
+  File "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/e4r2/jt.py", line 74, in S
+    b = peek(GJT, 120)
+  File "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/e4r2/jt.py", line 70, in peek
+    def peek(a, n): g.halt(); v = g.read(a, n); g.go(); return v
+  File "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/e4r2/jt.py", line 57, in halt
+    while self._recv()[:1] not in ('S', 'T'): pass
+  File "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/e4r2/jt.py", line 38, in _recv
+    self.buf += self.s.recv(65536)
+socket.timeout: timed out
+07:54:55 mGBA pid 22869 port 2345
+07:55:00 booting...
+Traceback (most recent call last):
+  File "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/wt-e4r2/tools_hns/e4r2/harness/main_final.py", line 77, in <module>
+    main()
+  File "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/wt-e4r2/tools_hns/e4r2/harness/main_final.py", line 13, in main
+    jt.start(); log('booting...'); boot(); command(1)
+  File "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/e4r2/jt.py", line 149, in boot
+    s = S()
+  File "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/e4r2/jt.py", line 74, in S
+    b = peek(GJT, 120)
+  File "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/e4r2/jt.py", line 70, in peek
+    def peek(a, n): g.halt(); v = g.read(a, n); g.go(); return v
+  File "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/e4r2/jt.py", line 57, in halt
+    while self._recv()[:1] not in ('S', 'T'): pass
+  File "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/e4r2/jt.py", line 38, in _recv
+    self.buf += self.s.recv(65536)
+socket.timeout: timed out
+08:00:31 mGBA pid 35950 port 2345
+08:00:36 booting...
+Traceback (most recent call last):
+  File "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/wt-e4r2/tools_hns/e4r2/harness/main_final.py", line 77, in <module>
+    main()
+  File "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/wt-e4r2/tools_hns/e4r2/harness/main_final.py", line 13, in main
+    jt.start(); log('booting...'); boot(); command(1)
+  File "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/e4r2/jt.py", line 149, in boot
+    time.sleep(5)
+  File "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/e4r2/jt.py", line 74, in S
+    def write(self, a, d):
+  File "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/e4r2/jt.py", line 70, in peek
+    self.s.sendall(f'$c#{sum(b"c") & 0xff:02x}'.encode()); self.running = True
+  File "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/e4r2/jt.py", line 57, in halt
+    self.s.sendall(b'\x03')
+  File "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/e4r2/jt.py", line 38, in _recv
+    self.buf += self.s.recv(65536)
+socket.timeout: timed out
+08:03:26 mGBA pid 43066 port 2345
+08:03:31 booting...
+Traceback (most recent call last):
+  File "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/wt-e4r2/tools_hns/e4r2/harness/main_final.py", line 77, in <module>
+    main()
+  File "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/wt-e4r2/tools_hns/e4r2/harness/main_final.py", line 13, in main
+    jt.start(); log('booting...'); boot(); command(1)
+  File "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/e4r2/jt.py", line 158, in boot
+    s = S()
+  File "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/e4r2/jt.py", line 83, in S
+    b = peek(GJT, 120)
+  File "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/e4r2/jt.py", line 79, in peek
+    def peek(a, n): g.halt(); v = g.read(a, n); g.go(); return v
+  File "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/e4r2/jt.py", line 67, in halt
+    raise RuntimeError('gdb halt failed')
+RuntimeError: gdb halt failed
+08:10:18 mGBA pid 80169 port 2345
+08:10:23 booting...
+08:10:40 fight_npc PokemonLeague_LoreleisRoom at 6 6 facing 2 idle 1
+08:11:42 fight_npc taps 68 battle 0 idle 0 script 1 'WILL: I still see a strong future?for yo'
+08:11:42 PASS B5_cleared_no_battle 'WILL: I still see a strong future?for you. Keep climbing.'
+08:12:04 fight_npc PokemonLeague_LoreleisRoom at 6 6 facing 2 idle 1
+08:13:06 fight_npc taps 71 battle 0 idle 1 script 0 'LORELEI: So, you wish to challenge?the E'
+08:13:06 PASS B1_locked_7_badges no battle; text 'LORELEI: So, you wish to challenge?the ELITE FOUR once more?'
+08:13:24 fight_npc MtSilver_SummitDay at 10 8 facing 2 idle 1
+08:14:25 fight_npc taps 68 battle 0 idle 1 script 0 'LORELEI: So, you wish to challenge?the E'
+08:14:25 PASS C1_red_hidden_before_clear object hidden by OnTransition before E4 r2 is cleared
+08:14:36 fight_npc MtSilver_SummitDay at 10 8 facing 2 idle 1
+08:14:43 fight_npc taps 6 battle 1 idle 0 script 1 '…?RED stands at the summit, silent.?He t'
+08:14:44 PASS C1_red_ace_100 levels [100, 82, 84, 84, 84, 87] species [25, 143, 6, 3, 9, 196] expected ace 100
+08:15:34 fight_npc FourIsland_LoreleisHouse at 7 5 facing 2 idle 1
+08:15:39 fight_npc taps 6 battle 1 idle 0 script 1 'LORELEI: The ELITE FOUR has new faces?no'
+08:15:40 PASS C2_lorelei_cap78 levels [78, 78, 78, 78, 78, 78] species [343, 121, 91, 347, 199, 131] expected ace 78
+Traceback (most recent call last):
+  File "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/wt-e4r2/tools_hns/e4r2/harness/main_final.py", line 77, in <module>
+    main()
+  File "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/wt-e4r2/tools_hns/e4r2/harness/main_final.py", line 34, in main
+    one('C3_agatha_cap78', 'PokemonTower_7F', 12, 10, 'TRAINER_AGATHA_TOWER', 78)
+  File "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/wt-e4r2/tools_hns/e4r2/harness/main_final.py", line 7, in one
+    r = fight_npc(mp, x, y, 'UP', trainer=trainer)
+  File "<string>", line 50, in fight_npc
+  File "<string>", line 42, in goto
+  File "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/e4r2/jt.py", line 123, in wait_idle
+    s = S(); raise RuntimeError('not idle: map=%s pos=(%d,%d) idle=%s script=%s battle=%s at=%s' % (mapname(s['group'], s['num']), s['x'], s['y'], s['idle'], s['script'], s['battle'], script_where()))
+  File "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/e4r2/jt.py", line 184, in script_where
+    GSP = sym('gJTScriptPtr'); GSS = sym('gJTScriptStatus')
+  File "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/e4r2/jt.py", line 15, in sym
+    return int(re.search(r'^\s+(0x[0-9a-f]+)\s+' + re.escape(n) + r'$', MAPTXT, re.M).group(1), 16)
+AttributeError: 'NoneType' object has no attribute 'group'

@@ -5103,15 +5103,15 @@ const struct Trainer gTrainers[] = {
         .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE,
         .party = NO_ITEM_DEFAULT_MOVES(sParty_HikerFranklin2),
     },
-    [TRAINER_PKMN_PROF_PROF_OAK] = {
+    [TRAINER_PKMN_PROF_PROF_OAK] = { // reused unreferenced leftover slot
         .trainerClass = TRAINER_CLASS_PKMN_PROF,
         .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_MALE,
         .trainerPic = TRAINER_PIC_PROFESSOR_OAK,
-        .trainerName = _("PROF. OAK"),
-        .items = {},
+        .trainerName = _("OAK"),
+        .items = {ITEM_FULL_RESTORE, ITEM_FULL_RESTORE},
         .doubleBattle = FALSE,
-        .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE,
-        .party = NO_ITEM_DEFAULT_MOVES(sParty_PkmnProfProfOak),
+        .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE | AI_SCRIPT_TRY_TO_FAINT | AI_SCRIPT_CHECK_VIABILITY,
+        .party = ITEM_CUSTOM_MOVES(sParty_ProfOakBulbasaur),
     },
     [TRAINER_PLAYER_BRENDAN] = {
         .trainerClass = TRAINER_CLASS_PLAYER,
@@ -5293,15 +5293,15 @@ const struct Trainer gTrainers[] = {
         .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE,
         .party = NO_ITEM_DEFAULT_MOVES(sParty_BikerGoon3),
     },
-    [TRAINER_BIKER_2] = {
-        .trainerClass = TRAINER_CLASS_BIKER,
+    [TRAINER_BIKER_2] = { // reused unreferenced leftover slot
+        .trainerClass = TRAINER_CLASS_PKMN_PROF,
         .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_MALE,
-        .trainerPic = TRAINER_PIC_BIKER,
-        .trainerName = _(""),
-        .items = {},
+        .trainerPic = TRAINER_PIC_PROFESSOR_OAK,
+        .trainerName = _("OAK"),
+        .items = {ITEM_FULL_RESTORE, ITEM_FULL_RESTORE},
         .doubleBattle = FALSE,
-        .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE,
-        .party = NO_ITEM_DEFAULT_MOVES(sParty_Biker2),
+        .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE | AI_SCRIPT_TRY_TO_FAINT | AI_SCRIPT_CHECK_VIABILITY,
+        .party = ITEM_CUSTOM_MOVES(sParty_ProfOakCharmander),
     },
     [TRAINER_BUG_CATCHER_ANTHONY] = {
         .trainerClass = TRAINER_CLASS_BUG_CATCHER,
@@ -7675,6 +7675,10 @@ const struct Trainer gTrainers[] = {
     },
     #include "trainers_johto_core.h"
     #include "trainers_johto_route.h"
+    #include "trainers_babies.h"
+    #include "trainers_johto_rocket.h"
+    #include "trainers_e4r2.h"
+    #include "trainers_johto_cast.h"
     [MAX_TRAINERS_COUNT - 1] = { // pad the table so any valid trainer id indexes real (empty) data
         .trainerName = _(""),
     },

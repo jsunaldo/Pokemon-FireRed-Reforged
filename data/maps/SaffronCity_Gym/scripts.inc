@@ -124,12 +124,13 @@ SaffronCity_Gym_EventScript_GymStatuePostVictory::
 SaffronCity_Gym_EventScript_SabrinaRematch::
 	msgbox SaffronCity_Gym_Text_SabrinaRematchAsk, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, SaffronCity_Gym_EventScript_SabrinaRematchDeclined
-	goto_if_set FLAG_JOHTO_CIRCUIT_CLEARED, SaffronCity_Gym_EventScript_SabrinaRematch3
+	goto_if_set FLAG_E4_ROUND2_CLEARED, SaffronCity_Gym_EventScript_SabrinaRematch3
 	goto_if_set FLAG_E4_REMATCH_CLEARED, SaffronCity_Gym_EventScript_SabrinaRematchChoice
 	goto SaffronCity_Gym_EventScript_SabrinaRematch2
 	cleartrainerflag TRAINER_LEADER_SABRINA_REMATCH
 	trainerbattle_no_intro TRAINER_LEADER_SABRINA_REMATCH, SaffronCity_Gym_Text_SabrinaRematchDefeat
 	setflag FLAG_KANTO_REMATCH_SABRINA
+	setflag FLAG_TIER_KANTO_6_G12
 	msgbox SaffronCity_Gym_Text_SabrinaRematchPost
 	release
 	end
@@ -143,6 +144,7 @@ SaffronCity_Gym_EventScript_SabrinaRematch2::
 	cleartrainerflag TRAINER_LEADER_SABRINA_REMATCH2
 	trainerbattle_no_intro TRAINER_LEADER_SABRINA_REMATCH2, SaffronCity_Gym_Text_SabrinaRematchDefeat
 	setflag FLAG_KANTO_REMATCH_SABRINA
+	setflag FLAG_TIER_KANTO_6_G12
 	msgbox SaffronCity_Gym_Text_SabrinaRematchPost
 	release
 	end
@@ -151,6 +153,7 @@ SaffronCity_Gym_EventScript_SabrinaRematch3::
 	cleartrainerflag TRAINER_LEADER_SABRINA_R3
 	trainerbattle_no_intro TRAINER_LEADER_SABRINA_R3, SaffronCity_Gym_Text_SabrinaRematchDefeat
 	setflag FLAG_KANTO_REMATCH_SABRINA
+	setflag FLAG_TIER_KANTO_6_G123
 	msgbox SaffronCity_Gym_Text_SabrinaRematchPost
 	release
 	end
@@ -163,6 +166,7 @@ SaffronCity_Gym_EventScript_SabrinaRematchChoice::
 	cleartrainerflag TRAINER_LEADER_SABRINA_REMATCH
 	trainerbattle_no_intro TRAINER_LEADER_SABRINA_REMATCH, SaffronCity_Gym_Text_SabrinaRematchDefeat
 	setflag FLAG_KANTO_REMATCH_SABRINA
+	setflag FLAG_TIER_KANTO_6_G12
 	msgbox SaffronCity_Gym_Text_SabrinaRematchPost
 	release
 	end

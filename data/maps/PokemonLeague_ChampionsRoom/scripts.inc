@@ -2,7 +2,15 @@ PokemonLeague_ChampionsRoom_MapScripts::
 	map_script MAP_SCRIPT_ON_WARP_INTO_MAP_TABLE, PokemonLeague_ChampionsRoom_OnWarp
 	map_script MAP_SCRIPT_ON_RESUME, PokemonLeague_ChampionsRoom_OnResume
 	map_script MAP_SCRIPT_ON_FRAME_TABLE, PokemonLeague_ChampionsRoom_OnFrame
+	map_script MAP_SCRIPT_ON_TRANSITION, PokemonLeague_ChampionsRoom_OnTransition
 	.byte 0
+
+PokemonLeague_ChampionsRoom_OnTransition::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_BLUE
+	setvar VAR_OBJ_GFX_ID_1, OBJ_EVENT_GFX_EEVEE
+	special CheckE4Round2Era
+	call_if_eq VAR_RESULT, TRUE, PokemonLeague_ChampionsRoom_EventScript_SetR2Gfx
+	end
 
 PokemonLeague_ChampionsRoom_OnResume::
 	setvar VAR_0x8004, 4
@@ -50,6 +58,8 @@ PokemonLeague_ChampionsRoom_EventScript_EnterRoom::
 	applymovement LOCALID_PLAYER, PokemonLeague_ChampionsRoom_Movement_PlayerEnter
 	waitmovement 0
 	delay 20
+	special CheckE4Round2Era
+	goto_if_eq VAR_RESULT, TRUE, PokemonLeague_ChampionsRoom_EventScript_Round2Enter
 	call_if_unset FLAG_SYS_GAME_CLEAR, PokemonLeague_ChampionsRoom_EventScript_Intro
 	call_if_set FLAG_SYS_GAME_CLEAR, PokemonLeague_ChampionsRoom_EventScript_RematchIntro
 	goto_if_questlog PokemonLeague_ChampionsRoom_EventScript_QuestLogEnd
@@ -108,7 +118,7 @@ PokemonLeague_ChampionsRoom_EventScript_Battle::
 	return
 
 PokemonLeague_ChampionsRoom_EventScript_Rematch::
-	goto_if_set FLAG_JOHTO_CIRCUIT_CLEARED, PokemonLeague_ChampionsRoom_EventScript_Rematch3
+	goto_if_set FLAG_E4_ROUND2_CLEARED, PokemonLeague_ChampionsRoom_EventScript_Rematch3
 	msgbox PokemonLeague_ChampionsRoom_Text_RivalBenchedEevee
 	call_if_eq VAR_STARTER_MON, 2, PokemonLeague_ChampionsRoom_EventScript_RematchSquirtle
 	call_if_eq VAR_STARTER_MON, 1, PokemonLeague_ChampionsRoom_EventScript_RematchBulbasaur
@@ -244,3 +254,53 @@ PokemonLeague_ChampionsRoom_EventScript_OakNextChallenge::
 PokemonLeague_ChampionsRoom_EventScript_OakFinal::
 	msgbox PokemonLeague_ChampionsRoom_Text_OakFinalLeague
 	return
+
+@ ---- v3 Elite Four round 2: LANCE is the Champion ----
+PokemonLeague_ChampionsRoom_EventScript_SetR2Gfx::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_LANCE
+	setvar VAR_OBJ_GFX_ID_1, OBJ_EVENT_GFX_DRAGONITE
+	return
+
+PokemonLeague_ChampionsRoom_EventScript_Round2Enter::
+	goto_if_set FLAG_E4_ROUND2_CLEARED, PokemonLeague_ChampionsRoom_EventScript_R2ClearedEnter
+	msgbox PokemonLeague_ChampionsRoom_Text_R2Intro
+	goto_if_questlog PokemonLeague_ChampionsRoom_EventScript_QuestLogEnd
+	setflag FLAG_TEMP_3
+	setflag FLAG_TEMP_5
+	savebgm MUS_VICTORY_GYM_LEADER
+	trainerbattle_no_intro TRAINER_E4R2_LANCE, PokemonLeague_ChampionsRoom_Text_R2Defeat
+	setflag FLAG_TEMP_4
+	clearflag FLAG_TEMP_5
+	setflag FLAG_DEFEATED_CHAMP
+	setflag FLAG_E4_ROUND2_CLEARED
+	playbgm MUS_SLOW_PALLET, 0
+	msgbox PokemonLeague_ChampionsRoom_Text_R2PostBattle
+	call EventScript_GiveHoennTicket
+	msgbox PokemonLeague_ChampionsRoom_Text_R2Farewell
+	closemessage
+	applymovement LOCALID_PLAYER, PokemonLeague_ChampionsRoom_Movement_PlayerExit
+	waitmovement 0
+	setvar VAR_TEMP_1, 1
+	warp MAP_POKEMON_LEAGUE_HALL_OF_FAME, 5, 12
+	waitstate
+	releaseall
+	end
+
+PokemonLeague_ChampionsRoom_EventScript_R2ClearedEnter::
+	setvar VAR_TEMP_1, 1
+	releaseall
+	end
+
+PokemonLeague_ChampionsRoom_EventScript_LanceTalk::
+	lock
+	faceplayer
+	special CheckE4Round2Era
+	goto_if_eq VAR_RESULT, FALSE, PokemonLeague_ChampionsRoom_EventScript_LanceTalkEnd
+	msgbox PokemonLeague_ChampionsRoom_Text_R2Cleared
+	release
+	end
+
+PokemonLeague_ChampionsRoom_EventScript_LanceTalkEnd::
+	release
+	end
+

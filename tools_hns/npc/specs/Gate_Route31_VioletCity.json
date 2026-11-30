@@ -1,0 +1,26 @@
+{
+ "map": "Gate_Route31_VioletCity",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_POLICEMAN",
+   "x": 6,
+   "y": 2,
+   "movement": "MOVEMENT_TYPE_FACE_DOWN",
+   "rx": 0,
+   "ry": 0,
+   "script": "Gate_Route31_VioletCity_EventScript_Policeman"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_CRUSH_GIRL",
+   "x": 8,
+   "y": 4,
+   "movement": "MOVEMENT_TYPE_WANDER_LEFT_AND_RIGHT",
+   "rx": 1,
+   "ry": 0,
+   "script": "Gate_Route31_VioletCity_EventScript_CooltrainerF"
+  }
+ ],
+ "asm": "\nGate_Route31_VioletCity_EventScript_Policeman::\n\tmsgbox Gate_Route31_VioletCity_Text_Policeman, MSGBOX_NPC\n\tend\n\nGate_Route31_VioletCity_Text_Policeman:\n\t.string \"Hi there! Did you visit\\n\"\n\t.string \"SPROUT TOWER?$\"\n\nGate_Route31_VioletCity_EventScript_CooltrainerF::\n\tmsgbox Gate_Route31_VioletCity_Text_CooltrainerF, MSGBOX_NPC\n\tend\n\nGate_Route31_VioletCity_Text_CooltrainerF:\n\t.string \"I saw the cutest POKéMON out\\n\"\n\t.string \"there.\\p\"\n\t.string \"It looked a lot like PIKACHU!$\"\n",
+ "gifts": [],
+ "skips": []
+}

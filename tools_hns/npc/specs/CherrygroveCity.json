@@ -1,0 +1,53 @@
+{
+ "map": "CherrygroveCity",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_FISHER",
+   "x": 18,
+   "y": 19,
+   "movement": "MOVEMENT_TYPE_FACE_RIGHT",
+   "rx": 0,
+   "ry": 0,
+   "script": "CherrygroveCity_EventScript_Fisherman"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_BOY",
+   "x": 48,
+   "y": 12,
+   "movement": "MOVEMENT_TYPE_FACE_DOWN",
+   "rx": 1,
+   "ry": 1,
+   "script": "CherrygroveCity_EventScript_Boy"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_LASS",
+   "x": 39,
+   "y": 11,
+   "movement": "MOVEMENT_TYPE_WANDER_AROUND",
+   "rx": 1,
+   "ry": 1,
+   "script": "CherrygroveCity_EventScript_Lass"
+  }
+ ],
+ "asm": "\nCherrygroveCity_EventScript_Fisherman::\n\tlock\n\tfaceplayer\n\tgoto_if_set FLAG_JNPC_CHERRYGROVE_FISHERMAN, CherrygroveCity_EventScript_Fisherman_Done\n\tmsgbox CherrygroveCity_Text_Fisherman_Intro, MSGBOX_DEFAULT\n\tcheckitemspace ITEM_MYSTIC_WATER, 1\n\tgoto_if_eq VAR_RESULT, FALSE, CherrygroveCity_EventScript_Fisherman_NoRoom\n\tgiveitem ITEM_MYSTIC_WATER, 1\n\tsetflag FLAG_JNPC_CHERRYGROVE_FISHERMAN\n\trelease\n\tend\n\nCherrygroveCity_EventScript_Fisherman_NoRoom:\n\tmsgbox CherrygroveCity_Text_Fisherman_NoRoomText, MSGBOX_DEFAULT\n\trelease\n\tend\n\nCherrygroveCity_EventScript_Fisherman_Done:\n\tmsgbox CherrygroveCity_Text_Fisherman_After, MSGBOX_DEFAULT\n\trelease\n\tend\n\nCherrygroveCity_Text_Fisherman_Intro:\n\t.string \"A POKéMON I caught had an\\n\"\n\t.string \"item.\\p\"\n\t.string \"I think it's MYSTIC WATER.\\p\"\n\t.string \"I don't need it, so you take it.$\"\n\nCherrygroveCity_Text_Fisherman_NoRoomText:\n\t.string \"Oh, your BAG is full.\\p\"\n\t.string \"Come back when you've made\\n\"\n\t.string \"room and I'll give it to you.$\"\n\nCherrygroveCity_Text_Fisherman_After:\n\t.string \"Back to fishing for me, then.$\"\n\nCherrygroveCity_EventScript_Boy::\n\tmsgbox CherrygroveCity_Text_Boy, MSGBOX_NPC\n\tend\n\nCherrygroveCity_Text_Boy:\n\t.string \"I battled the trainers on the\\n\"\n\t.string \"road.\\p\"\n\t.string \"My POKéMON lost. They're a\\n\"\n\t.string \"mess! I must take them to a\\l\"\n\t.string \"POKéMON CENTER.$\"\n\nCherrygroveCity_EventScript_Lass::\n\tmsgbox CherrygroveCity_Text_Lass, MSGBOX_NPC\n\tend\n\nCherrygroveCity_Text_Lass:\n\t.string \"When you're with POKéMON,\\n\"\n\t.string \"going anywhere is fun.$\"\n",
+ "gifts": [
+  {
+   "npc": "CherrygroveCity_EventScript_Fisherman",
+   "item": "ITEM_MYSTIC_WATER",
+   "qty": 1,
+   "flag": "FLAG_JNPC_CHERRYGROVE_FISHERMAN"
+  }
+ ],
+ "skips": [
+  {
+   "index": 0,
+   "script": "CherryGroveCity_EventScript_TriggerGent_Top",
+   "why": "plot (rookie tour)"
+  },
+  {
+   "index": 13,
+   "script": "(null)",
+   "why": "plot (Silver)"
+  }
+ ]
+}

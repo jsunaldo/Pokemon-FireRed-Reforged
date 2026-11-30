@@ -1,3 +1,5 @@
 WhirlIslands_LugiaChamber_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, Legends_LugiaChamber_OnTransition
+	map_script MAP_SCRIPT_ON_RESUME, Legends_LugiaChamber_OnResume
 	.byte 0
 

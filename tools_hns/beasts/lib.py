@@ -188,7 +188,7 @@ def baseline_blocks(layout_id):
     return l, list(struct.unpack(f"<{n}H", b[:n * 2]))
 
 
-def edit_region(layout_id, region, stamp, extra_ids=(), pref_current=True, log=print, border=None):
+def edit_region(layout_id, region, stamp, extra_ids=(), pref_current=True, log=print, border=None, force=None):
     """Re-tile `region` (x0,y0,x1,y1 inclusive) of a baseline layout with the exact-seam solver.
     stamp: {(x,y): raw block} cells forced to an exact block. Cells outside the region keep
     their baseline ids. Inside, a cell may take any id present in the region +-2 of the baseline
@@ -213,6 +213,8 @@ def edit_region(layout_id, region, stamp, extra_ids=(), pref_current=True, log=p
                 dom[(x, y)] = [cur]
     for (x, y), r in stamp.items():
         dom[(x, y)] = [r & 0x3FF]
+    for c, ids_ in (force or {}).items():
+        dom[c] = list(ids_)
     cur_id = {(x, y): blocks[y * W + x] & 0x3FF for y in range(H) for x in range(W)}
     pref = (lambda c, v: 1 if v == cur_id[c] else 0) if pref_current else None
     bord = border or (read_border(l))

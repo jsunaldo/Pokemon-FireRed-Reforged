@@ -1,0 +1,8430 @@
+{
+ "VioletCity": {
+  "balls": [
+   {
+    "x": 34,
+    "y": 12,
+    "script": "VioletCity_EventScript_ItemPechaBerry",
+    "hideflag": "FLAG_ITEM_VIOLET_CITY_PECHA_BERRY",
+    "elev": 0,
+    "tile": [
+     642,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_PECHA_BERRY",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_PECHA_BERRY",
+     "end"
+    ]
+   },
+   {
+    "x": 17,
+    "y": 12,
+    "script": "VioletCity_EventScript_ItemHyperPotion",
+    "hideflag": "FLAG_ITEM_VIOLET_CITY_HYPER_POTION",
+    "elev": 0,
+    "tile": [
+     0,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_HYPER_POTION",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_HYPER_POTION",
+     "end"
+    ]
+   },
+   {
+    "x": 46,
+    "y": 33,
+    "script": "VioletCity_EventScript_ItemRareCandy",
+    "hideflag": "FLAG_ITEM_VIOLET_CITY_RARE_CANDY",
+    "elev": 0,
+    "tile": [
+     0,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_RARE_CANDY",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_RARE_CANDY",
+     "end"
+    ]
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [
+   {
+    "x": 18,
+    "y": 49,
+    "script": "BerryTreeScript",
+    "hideflag": "0",
+    "elev": 3,
+    "tile": [
+     46,
+     1,
+     0
+    ],
+    "berry": "BERRY_TREE_CHERI_2"
+   }
+  ],
+  "cuts": [
+   {
+    "x": 43,
+    "y": 38,
+    "script": "EventScript_CutTree",
+    "hideflag": "FLAG_TEMP_1",
+    "elev": 0,
+    "tile": [
+     0,
+     0,
+     3
+    ]
+   }
+  ],
+  "cl_balls": [
+   {
+    "x": 4,
+    "y": 1,
+    "item": "PP_UP",
+    "qty": 1,
+    "cl": "VioletCity",
+    "dims": [
+     40,
+     36
+    ]
+   },
+   {
+    "x": 35,
+    "y": 5,
+    "item": "RARE_CANDY",
+    "qty": 1,
+    "cl": "VioletCity",
+    "dims": [
+     40,
+     36
+    ]
+   }
+  ],
+  "cl_hidden": [
+   {
+    "x": 37,
+    "y": 14,
+    "item": "HYPER_POTION",
+    "cl": "VioletCity",
+    "dims": [
+     40,
+     36
+    ]
+   }
+  ],
+  "cl_maps": [
+   "VioletCity"
+  ],
+  "dims": [
+   54,
+   55
+  ]
+ },
+ "AzaleaTown": {
+  "balls": [],
+  "rocks": [],
+  "boulders": [],
+  "trees": [
+   {
+    "x": 12,
+    "y": 7,
+    "script": "BerryTreeScript",
+    "hideflag": "0",
+    "elev": 3,
+    "tile": [
+     655,
+     1,
+     0
+    ],
+    "berry": "BERRY_TREE_PECHA_2"
+   }
+  ],
+  "cuts": [],
+  "cl_balls": [],
+  "cl_hidden": [
+   {
+    "x": 31,
+    "y": 6,
+    "item": "FULL_HEAL",
+    "cl": "AzaleaTown",
+    "dims": [
+     40,
+     18
+    ]
+   }
+  ],
+  "cl_maps": [
+   "AzaleaTown"
+  ],
+  "dims": [
+   62,
+   36
+  ]
+ },
+ "EcruteakCity": {
+  "balls": [
+   {
+    "x": 19,
+    "y": 15,
+    "script": "EcruteakCity_EventScript_Item_RareCandy",
+    "hideflag": "FLAG_ITEM_ECRUTEAK_RARE_CANDY",
+    "elev": 0,
+    "tile": [
+     113,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_RARE_CANDY",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_RARE_CANDY",
+     "end"
+    ]
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "cl_balls": [],
+  "cl_hidden": [
+   {
+    "x": 23,
+    "y": 14,
+    "item": "HYPER_POTION",
+    "cl": "EcruteakCity",
+    "dims": [
+     40,
+     36
+    ]
+   }
+  ],
+  "cl_maps": [
+   "EcruteakCity"
+  ],
+  "dims": [
+   66,
+   61
+  ]
+ },
+ "OlivineCity": {
+  "balls": [
+   {
+    "x": 53,
+    "y": 47,
+    "script": "OlivineCity_EventScript_Item_Shockwave",
+    "hideflag": "FLAG_ITEM_OLIVINE_TM_SHOCKWAVE",
+    "elev": 0,
+    "tile": null,
+    "hns_item": "ITEM_TM_SHOCK_WAVE",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_TM_SHOCK_WAVE",
+     "end"
+    ]
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "cl_balls": [],
+  "cl_hidden": [],
+  "cl_maps": [
+   "OlivineCity"
+  ],
+  "dims": [
+   52,
+   72
+  ]
+ },
+ "CianwoodCity": {
+  "balls": [],
+  "rocks": [
+   {
+    "x": 10,
+    "y": 26,
+    "script": "EventScript_RockSmash",
+    "hideflag": "FLAG_TEMP_1",
+    "elev": 0,
+    "tile": [
+     212,
+     0,
+     3
+    ]
+   },
+   {
+    "x": 10,
+    "y": 27,
+    "script": "EventScript_RockSmash",
+    "hideflag": "FLAG_TEMP_2",
+    "elev": 0,
+    "tile": [
+     277,
+     0,
+     3
+    ]
+   },
+   {
+    "x": 11,
+    "y": 27,
+    "script": "EventScript_RockSmash",
+    "hideflag": "FLAG_TEMP_3",
+    "elev": 0,
+    "tile": [
+     277,
+     0,
+     3
+    ]
+   },
+   {
+    "x": 12,
+    "y": 31,
+    "script": "EventScript_RockSmash",
+    "hideflag": "FLAG_TEMP_5",
+    "elev": 0,
+    "tile": [
+     8,
+     0,
+     3
+    ]
+   },
+   {
+    "x": 13,
+    "y": 31,
+    "script": "EventScript_RockSmash",
+    "hideflag": "FLAG_TEMP_4",
+    "elev": 0,
+    "tile": [
+     9,
+     0,
+     3
+    ]
+   },
+   {
+    "x": 12,
+    "y": 30,
+    "script": "EventScript_RockSmash",
+    "hideflag": "FLAG_TEMP_6",
+    "elev": 0,
+    "tile": [
+     0,
+     0,
+     3
+    ]
+   }
+  ],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "cl_balls": [],
+  "cl_hidden": [
+   {
+    "x": 4,
+    "y": 19,
+    "item": "REVIVE",
+    "cl": "CianwoodCity",
+    "dims": [
+     30,
+     54
+    ]
+   },
+   {
+    "x": 5,
+    "y": 29,
+    "item": "MAX_ETHER",
+    "cl": "CianwoodCity",
+    "dims": [
+     30,
+     54
+    ]
+   }
+  ],
+  "cl_maps": [
+   "CianwoodCity"
+  ],
+  "dims": [
+   37,
+   61
+  ]
+ },
+ "Route26": {
+  "balls": [],
+  "rocks": [],
+  "boulders": [],
+  "trees": [
+   {
+    "x": 19,
+    "y": 9,
+    "script": "BerryTreeScript",
+    "hideflag": "0",
+    "elev": 3,
+    "tile": [
+     46,
+     1,
+     0
+    ],
+    "berry": "BERRY_TREE_ROUTE_118_SITRUS_1"
+   }
+  ],
+  "cuts": [],
+  "cl_balls": [
+   {
+    "x": 9,
+    "y": 15,
+    "item": "MAX_ELIXER",
+    "qty": 1,
+    "cl": "Route26",
+    "dims": [
+     20,
+     108
+    ]
+   }
+  ],
+  "cl_hidden": [],
+  "cl_maps": [
+   "Route26"
+  ],
+  "dims": [
+   39,
+   81
+  ]
+ },
+ "Route27": {
+  "balls": [
+   {
+    "x": 76,
+    "y": 26,
+    "script": "Route27_EventScript_Item_RareCandy",
+    "hideflag": "FLAG_ITEM_ROUTE27_RARECANDY",
+    "elev": 0,
+    "tile": [
+     0,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_RARE_CANDY",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_RARE_CANDY",
+     "end"
+    ]
+   },
+   {
+    "x": 69,
+    "y": 14,
+    "script": "Route27_EventScript_Item_Moonstone",
+    "hideflag": "FLAG_ITEM_ROUTE27_MOONSTONE",
+    "elev": 0,
+    "tile": [
+     13,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_MOON_STONE",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_MOON_STONE",
+     "end"
+    ]
+   },
+   {
+    "x": 133,
+    "y": 17,
+    "script": "Route27_EventScript_Item_SolarBeam",
+    "hideflag": "FLAG_ITEM_ROUTE27_SOLARBEAM",
+    "elev": 0,
+    "tile": [
+     0,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_TM_SOLAR_BEAM",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_TM_SOLAR_BEAM",
+     "end"
+    ]
+   },
+   {
+    "x": 93,
+    "y": 14,
+    "script": "Route27_EventScript_Item_Revive",
+    "hideflag": "FLAG_ITEM_ROUTE27_REVIVE",
+    "elev": 0,
+    "tile": [
+     1,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_REVIVE",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_REVIVE",
+     "end"
+    ]
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "cl_balls": [
+   {
+    "x": 60,
+    "y": 12,
+    "item": "TM_SOLARBEAM",
+    "qty": 1,
+    "cl": "Route27",
+    "dims": [
+     80,
+     18
+    ]
+   },
+   {
+    "x": 53,
+    "y": 12,
+    "item": "RARE_CANDY",
+    "qty": 1,
+    "cl": "Route27",
+    "dims": [
+     80,
+     18
+    ]
+   }
+  ],
+  "cl_hidden": [],
+  "cl_maps": [
+   "Route27"
+  ],
+  "dims": [
+   160,
+   40
+  ]
+ },
+ "Route28": {
+  "balls": [],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "cl_balls": [],
+  "cl_hidden": [
+   {
+    "x": 25,
+    "y": 2,
+    "item": "RARE_CANDY",
+    "cl": "Route28",
+    "dims": [
+     40,
+     18
+    ]
+   }
+  ],
+  "cl_maps": [
+   "Route28"
+  ],
+  "dims": [
+   67,
+   36
+  ]
+ },
+ "Route29": {
+  "balls": [
+   {
+    "x": 55,
+    "y": 6,
+    "script": "Route29_EventScript_ItemPotion",
+    "hideflag": "FLAG_ITEM_ROUTE_29_POTION",
+    "elev": 0,
+    "tile": [
+     1,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_POTION",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_POTION",
+     "end"
+    ]
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [
+   {
+    "x": 15,
+    "y": 11,
+    "script": "BerryTreeScript",
+    "hideflag": "0",
+    "elev": 3,
+    "tile": [
+     479,
+     1,
+     0
+    ],
+    "berry": "BERRY_TREE_ORAN_1"
+   }
+  ],
+  "cuts": [
+   {
+    "x": 31,
+    "y": 23,
+    "script": "EventScript_CutTree",
+    "hideflag": "FLAG_TEMP_1",
+    "elev": 0,
+    "tile": [
+     15,
+     0,
+     3
+    ]
+   }
+  ],
+  "cl_balls": [
+   {
+    "x": 48,
+    "y": 2,
+    "item": "POTION",
+    "qty": 1,
+    "cl": "Route29",
+    "dims": [
+     60,
+     18
+    ]
+   }
+  ],
+  "cl_hidden": [],
+  "cl_maps": [
+   "Route29"
+  ],
+  "dims": [
+   70,
+   32
+  ]
+ },
+ "Route30": {
+  "balls": [],
+  "rocks": [],
+  "boulders": [],
+  "trees": [
+   {
+    "x": 30,
+    "y": 4,
+    "script": "BerryTreeScript",
+    "hideflag": "0",
+    "elev": 3,
+    "tile": [
+     46,
+     1,
+     0
+    ],
+    "berry": "BERRY_TREE_ROUTE_102_ORAN"
+   },
+   {
+    "x": 23,
+    "y": 38,
+    "script": "BerryTreeScript",
+    "hideflag": "0",
+    "elev": 3,
+    "tile": [
+     46,
+     1,
+     0
+    ],
+    "berry": "BERRY_TREE_ORAN_2"
+   }
+  ],
+  "cuts": [
+   {
+    "x": 30,
+    "y": 10,
+    "script": "EventScript_CutTree",
+    "hideflag": "FLAG_TEMP_1",
+    "elev": 0,
+    "tile": [
+     14,
+     0,
+     3
+    ]
+   }
+  ],
+  "cl_balls": [
+   {
+    "x": 8,
+    "y": 35,
+    "item": "ANTIDOTE",
+    "qty": 1,
+    "cl": "Route30",
+    "dims": [
+     20,
+     54
+    ]
+   }
+  ],
+  "cl_hidden": [
+   {
+    "x": 14,
+    "y": 9,
+    "item": "POTION",
+    "cl": "Route30",
+    "dims": [
+     20,
+     54
+    ]
+   }
+  ],
+  "cl_maps": [
+   "Route30"
+  ],
+  "dims": [
+   58,
+   58
+  ]
+ },
+ "Route31": {
+  "balls": [
+   {
+    "x": 44,
+    "y": 8,
+    "script": "Route31_EventScript_ItemPokeBall",
+    "hideflag": "FLAG_ITEM_ROUTE_31_POKEBALL",
+    "elev": 0,
+    "tile": [
+     0,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_POKE_BALL",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_POKE_BALL",
+     "end"
+    ]
+   },
+   {
+    "x": 13,
+    "y": 17,
+    "script": "Route31_EventScript_ItemAntidote",
+    "hideflag": "FLAG_ITEM_ROUTE_31_ANTIDOE",
+    "elev": 0,
+    "tile": [
+     13,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_ANTIDOTE",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_ANTIDOTE",
+     "end"
+    ]
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [
+   {
+    "x": 16,
+    "y": 11,
+    "script": "BerryTreeScript",
+    "hideflag": "0",
+    "elev": 3,
+    "tile": [
+     46,
+     1,
+     0
+    ],
+    "berry": "BERRY_TREE_CHERI_1"
+   }
+  ],
+  "cuts": [
+   {
+    "x": 32,
+    "y": 15,
+    "script": "EventScript_CutTree",
+    "hideflag": "FLAG_TEMP_1",
+    "elev": 0,
+    "tile": [
+     0,
+     0,
+     3
+    ]
+   }
+  ],
+  "cl_balls": [
+   {
+    "x": 29,
+    "y": 5,
+    "item": "POTION",
+    "qty": 1,
+    "cl": "Route31",
+    "dims": [
+     40,
+     18
+    ]
+   },
+   {
+    "x": 19,
+    "y": 15,
+    "item": "POKE_BALL",
+    "qty": 1,
+    "cl": "Route31",
+    "dims": [
+     40,
+     18
+    ]
+   }
+  ],
+  "cl_hidden": [],
+  "cl_maps": [
+   "Route31"
+  ],
+  "dims": [
+   60,
+   23
+  ]
+ },
+ "Route32": {
+  "balls": [
+   {
+    "x": 18,
+    "y": 11,
+    "script": "Route32_EventScript_SuperPotion",
+    "hideflag": "FLAG_ITEM_ROUTE_32_SUPERPOTION",
+    "elev": 0,
+    "tile": [
+     217,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_SUPER_POTION",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_SUPER_POTION",
+     "end"
+    ]
+   },
+   {
+    "x": 10,
+    "y": 30,
+    "script": "Route32_EventScript_GreatBall",
+    "hideflag": "FLAG_ITEM_ROUTE_32_GREATBALL",
+    "elev": 0,
+    "tile": [
+     13,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_GREAT_BALL",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_GREAT_BALL",
+     "end"
+    ]
+   },
+   {
+    "x": 16,
+    "y": 59,
+    "script": "Route32_EventScript_Potion",
+    "hideflag": "FLAG_ITEM_ROUTE_32_POTION",
+    "elev": 0,
+    "tile": [
+     891,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_POTION",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_POTION",
+     "end"
+    ]
+   },
+   {
+    "x": 8,
+    "y": 70,
+    "script": "Route32_EventScript_GreatBallII",
+    "hideflag": "FLAG_ITEM_ROUTE_32_GREATBALL2",
+    "elev": 0,
+    "tile": [
+     14,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_GREAT_BALL",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_GREAT_BALL",
+     "end"
+    ]
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [
+   {
+    "x": 18,
+    "y": 20,
+    "script": "EventScript_CutTree",
+    "hideflag": "FLAG_TEMP_1",
+    "elev": 0,
+    "tile": [
+     0,
+     0,
+     3
+    ]
+   },
+   {
+    "x": 22,
+    "y": 79,
+    "script": "EventScript_CutTree",
+    "hideflag": "FLAG_TEMP_2",
+    "elev": 0,
+    "tile": [
+     8,
+     0,
+     3
+    ]
+   }
+  ],
+  "cl_balls": [
+   {
+    "x": 6,
+    "y": 53,
+    "item": "GREAT_BALL",
+    "qty": 1,
+    "cl": "Route32",
+    "dims": [
+     20,
+     90
+    ]
+   },
+   {
+    "x": 3,
+    "y": 30,
+    "item": "REPEL",
+    "qty": 1,
+    "cl": "Route32",
+    "dims": [
+     20,
+     90
+    ]
+   }
+  ],
+  "cl_hidden": [
+   {
+    "x": 12,
+    "y": 67,
+    "item": "GREAT_BALL",
+    "cl": "Route32",
+    "dims": [
+     20,
+     90
+    ]
+   },
+   {
+    "x": 11,
+    "y": 40,
+    "item": "SUPER_POTION",
+    "cl": "Route32",
+    "dims": [
+     20,
+     90
+    ]
+   }
+  ],
+  "cl_maps": [
+   "Route32"
+  ],
+  "dims": [
+   42,
+   103
+  ]
+ },
+ "Route33": {
+  "balls": [],
+  "rocks": [],
+  "boulders": [],
+  "trees": [
+   {
+    "x": 30,
+    "y": 26,
+    "script": "BerryTreeScript",
+    "hideflag": "0",
+    "elev": 3,
+    "tile": [
+     46,
+     1,
+     0
+    ],
+    "berry": "BERRY_TREE_PECHA_1"
+   }
+  ],
+  "cuts": [],
+  "cl_balls": [],
+  "cl_hidden": [],
+  "cl_maps": [
+   "Route33"
+  ],
+  "dims": [
+   44,
+   40
+  ]
+ },
+ "Route34": {
+  "balls": [
+   {
+    "x": 29,
+    "y": 84,
+    "script": "Route34_EventScript_Item_SoftSand",
+    "hideflag": "FLAG_ITEM_ROUTE34_SOFTSAND",
+    "elev": 0,
+    "tile": [
+     9,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_SOFT_SAND",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_SOFT_SAND",
+     "end"
+    ]
+   },
+   {
+    "x": 26,
+    "y": 53,
+    "script": "Route34_EventScript_Item_RareCandy",
+    "hideflag": "FLAG_ITEM_ROUTE34_RARECANDY",
+    "elev": 0,
+    "tile": [
+     13,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_RARE_CANDY",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_RARE_CANDY",
+     "end"
+    ]
+   },
+   {
+    "x": 33,
+    "y": 21,
+    "script": "Route34_EventScript_Item_SuperPotion",
+    "hideflag": "FLAG_ITEM_ROUTE34_SUPERPOTION",
+    "elev": 0,
+    "tile": [
+     12,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_SUPER_POTION",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_SUPER_POTION",
+     "end"
+    ]
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "cl_balls": [
+   {
+    "x": 7,
+    "y": 30,
+    "item": "NUGGET",
+    "qty": 1,
+    "cl": "Route34",
+    "dims": [
+     20,
+     54
+    ]
+   }
+  ],
+  "cl_hidden": [
+   {
+    "x": 8,
+    "y": 32,
+    "item": "RARE_CANDY",
+    "cl": "Route34",
+    "dims": [
+     20,
+     54
+    ]
+   },
+   {
+    "x": 17,
+    "y": 19,
+    "item": "SUPER_POTION",
+    "cl": "Route34",
+    "dims": [
+     20,
+     54
+    ]
+   }
+  ],
+  "cl_maps": [
+   "Route34"
+  ],
+  "dims": [
+   60,
+   90
+  ]
+ },
+ "Route35": {
+  "balls": [
+   {
+    "x": 35,
+    "y": 45,
+    "script": "Route35_EventScript_Item_RockTomb",
+    "hideflag": "FLAG_ITEM_ROUTE35_ROCK_TOMB",
+    "elev": 0,
+    "tile": [
+     8,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_TM_ROCK_TOMB",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_TM_ROCK_TOMB",
+     "end"
+    ]
+   },
+   {
+    "x": 11,
+    "y": 12,
+    "script": "Route35_EventScript_Item_Nugget",
+    "hideflag": "FLAG_ITEM_ROUTE35_BIG_NUGGET",
+    "elev": 0,
+    "tile": [
+     0,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_BIG_NUGGET",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_BIG_NUGGET",
+     "end"
+    ]
+   },
+   {
+    "x": 27,
+    "y": 17,
+    "script": "Route35_EventScript_Item_ParalyzeHeal",
+    "hideflag": "FLAG_ITEM_ROUTE35_PARALYZE_HEAL",
+    "elev": 0,
+    "tile": [
+     0,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_PARALYZE_HEAL",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_PARALYZE_HEAL",
+     "end"
+    ]
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [
+   {
+    "x": 11,
+    "y": 25,
+    "script": "BerryTreeScript",
+    "hideflag": "0",
+    "elev": 3,
+    "tile": [
+     46,
+     1,
+     0
+    ],
+    "berry": "BERRY_TREE_PERSIM_1"
+   }
+  ],
+  "cuts": [
+   {
+    "x": 31,
+    "y": 6,
+    "script": "EventScript_CutTree",
+    "hideflag": "FLAG_TEMP_1",
+    "elev": 0,
+    "tile": [
+     8,
+     0,
+     3
+    ]
+   }
+  ],
+  "cl_balls": [
+   {
+    "x": 13,
+    "y": 16,
+    "item": "TM_ROLLOUT",
+    "qty": 1,
+    "cl": "Route35",
+    "dims": [
+     20,
+     36
+    ]
+   }
+  ],
+  "cl_hidden": [],
+  "cl_maps": [
+   "Route35"
+  ],
+  "dims": [
+   40,
+   49
+  ]
+ },
+ "Route36": {
+  "balls": [],
+  "rocks": [],
+  "boulders": [],
+  "trees": [
+   {
+    "x": 20,
+    "y": 13,
+    "script": "BerryTreeScript",
+    "hideflag": "0",
+    "elev": 3,
+    "tile": [
+     479,
+     1,
+     0
+    ],
+    "berry": "BERRY_TREE_PERSIM_2"
+   }
+  ],
+  "cuts": [],
+  "cl_balls": [],
+  "cl_hidden": [],
+  "cl_maps": [
+   "Route36"
+  ],
+  "dims": [
+   66,
+   30
+  ]
+ },
+ "Route37": {
+  "balls": [],
+  "rocks": [],
+  "boulders": [],
+  "trees": [
+   {
+    "x": 33,
+    "y": 24,
+    "script": "BerryTreeScript",
+    "hideflag": "0",
+    "elev": 3,
+    "tile": [
+     479,
+     1,
+     0
+    ],
+    "berry": "BERRY_TREE_CHESTO_1"
+   }
+  ],
+  "cuts": [],
+  "cl_balls": [],
+  "cl_hidden": [
+   {
+    "x": 4,
+    "y": 2,
+    "item": "ETHER",
+    "cl": "Route37",
+    "dims": [
+     20,
+     18
+    ]
+   }
+  ],
+  "cl_maps": [
+   "Route37"
+  ],
+  "dims": [
+   44,
+   41
+  ]
+ },
+ "Route38": {
+  "balls": [
+   {
+    "x": 1,
+    "y": 30,
+    "script": "Route38_EventScript_Item_LaxIncense",
+    "hideflag": "FLAG_ITEM_ROUTE38_LAX_INCENSE",
+    "elev": 0,
+    "tile": [
+     0,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_LAX_INCENSE",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_LAX_INCENSE",
+     "end"
+    ]
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [
+   {
+    "x": 21,
+    "y": 24,
+    "script": "BerryTreeScript",
+    "hideflag": "0",
+    "elev": 3,
+    "tile": [
+     479,
+     1,
+     0
+    ],
+    "berry": "BERRY_TREE_RAWST_1"
+   }
+  ],
+  "cuts": [],
+  "cl_balls": [],
+  "cl_hidden": [],
+  "cl_maps": [
+   "Route38"
+  ],
+  "dims": [
+   52,
+   50
+  ]
+ },
+ "Route39": {
+  "balls": [
+   {
+    "x": 11,
+    "y": 13,
+    "script": "Route39_EventScript_Item_TM",
+    "hideflag": "FLAG_ITEM_ROUTE39_TM_BRICK_BREAK",
+    "elev": 0,
+    "tile": [
+     0,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_TM_BRICK_BREAK",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_TM_BRICK_BREAK",
+     "end"
+    ]
+   },
+   {
+    "x": 16,
+    "y": 32,
+    "script": "Route39_EventScript_Item_Nugget",
+    "hideflag": "FLAG_ITEM_ROUTE39_NUGGET",
+    "elev": 0,
+    "tile": [
+     13,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_BIG_NUGGET",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_BIG_NUGGET",
+     "end"
+    ]
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [
+   {
+    "x": 12,
+    "y": 27,
+    "script": "BerryTreeScript",
+    "hideflag": "0",
+    "elev": 3,
+    "tile": [
+     46,
+     1,
+     0
+    ],
+    "berry": "BERRY_TREE_RAWST_2"
+   }
+  ],
+  "cuts": [],
+  "cl_balls": [],
+  "cl_hidden": [
+   {
+    "x": 5,
+    "y": 13,
+    "item": "NUGGET",
+    "cl": "Route39",
+    "dims": [
+     20,
+     36
+    ]
+   }
+  ],
+  "cl_maps": [
+   "Route39"
+  ],
+  "dims": [
+   40,
+   54
+  ]
+ },
+ "Route40": {
+  "balls": [],
+  "rocks": [
+   {
+    "x": 16,
+    "y": 13,
+    "script": "EventScript_RockSmash",
+    "hideflag": "FLAG_TEMP_1",
+    "elev": 0,
+    "tile": [
+     212,
+     0,
+     3
+    ]
+   },
+   {
+    "x": 9,
+    "y": 14,
+    "script": "EventScript_RockSmash",
+    "hideflag": "FLAG_TEMP_3",
+    "elev": 0,
+    "tile": [
+     277,
+     0,
+     3
+    ]
+   },
+   {
+    "x": 9,
+    "y": 16,
+    "script": "EventScript_RockSmash",
+    "hideflag": "FLAG_TEMP_2",
+    "elev": 0,
+    "tile": [
+     277,
+     0,
+     3
+    ]
+   },
+   {
+    "x": 13,
+    "y": 14,
+    "script": "EventScript_RockSmash",
+    "hideflag": "FLAG_TEMP_4",
+    "elev": 0,
+    "tile": [
+     277,
+     0,
+     3
+    ]
+   }
+  ],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "cl_balls": [],
+  "cl_hidden": [
+   {
+    "x": 7,
+    "y": 8,
+    "item": "HYPER_POTION",
+    "cl": "Route40",
+    "dims": [
+     20,
+     36
+    ]
+   }
+  ],
+  "cl_maps": [
+   "Route40"
+  ],
+  "dims": [
+   34,
+   71
+  ]
+ },
+ "Route41": {
+  "balls": [],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "cl_balls": [],
+  "cl_hidden": [
+   {
+    "x": 9,
+    "y": 35,
+    "item": "MAX_ETHER",
+    "cl": "Route41",
+    "dims": [
+     50,
+     54
+    ]
+   }
+  ],
+  "cl_maps": [
+   "Route41"
+  ],
+  "dims": [
+   74,
+   89
+  ]
+ },
+ "Route42": {
+  "balls": [
+   {
+    "x": 12,
+    "y": 6,
+    "script": "Route42_EventScript_Item_SuperPotion",
+    "hideflag": "FLAG_ITEM_ROUTE42_SUPER_POTION",
+    "elev": 0,
+    "tile": [
+     8,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_SUPER_POTION",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_SUPER_POTION",
+     "end"
+    ]
+   },
+   {
+    "x": 31,
+    "y": 9,
+    "script": "Route42_EventScript_Item_UltraBall",
+    "hideflag": "FLAG_ITEM_ROUTE42_ULTRA_BALL",
+    "elev": 0,
+    "tile": [
+     9,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_ULTRA_BALL",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_ULTRA_BALL",
+     "end"
+    ]
+   },
+   {
+    "x": 52,
+    "y": 8,
+    "script": "Route42_EventScript_Item_Mint",
+    "hideflag": "FLAG_ITEM_ROUTE42_MODEST_MINT",
+    "elev": 0,
+    "tile": [
+     1,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_MODEST_MINT",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_MODEST_MINT",
+     "end"
+    ]
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [
+   {
+    "x": 40,
+    "y": 19,
+    "script": "BerryTreeScript",
+    "hideflag": "0",
+    "elev": 3,
+    "tile": [
+     46,
+     1,
+     0
+    ],
+    "berry": "BERRY_TREE_CHESTO_2"
+   }
+  ],
+  "cuts": [
+   {
+    "x": 36,
+    "y": 15,
+    "script": "EventScript_CutTree",
+    "hideflag": "FLAG_TEMP_1",
+    "elev": 0,
+    "tile": [
+     17,
+     0,
+     3
+    ]
+   }
+  ],
+  "cl_balls": [
+   {
+    "x": 6,
+    "y": 4,
+    "item": "ULTRA_BALL",
+    "qty": 1,
+    "cl": "Route42",
+    "dims": [
+     60,
+     18
+    ]
+   },
+   {
+    "x": 33,
+    "y": 8,
+    "item": "SUPER_POTION",
+    "qty": 1,
+    "cl": "Route42",
+    "dims": [
+     60,
+     18
+    ]
+   }
+  ],
+  "cl_hidden": [
+   {
+    "x": 16,
+    "y": 11,
+    "item": "MAX_POTION",
+    "cl": "Route42",
+    "dims": [
+     60,
+     18
+    ]
+   }
+  ],
+  "cl_maps": [
+   "Route42"
+  ],
+  "dims": [
+   76,
+   26
+  ]
+ },
+ "Route43": {
+  "balls": [
+   {
+    "x": 4,
+    "y": 23,
+    "script": "Route43_EventScript_Item_Max_Ether",
+    "hideflag": "FLAG_ITEM_ROUTE43_MAX_ETHER",
+    "elev": 0,
+    "tile": [
+     8,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_MAX_ETHER",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_MAX_ETHER",
+     "end"
+    ]
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [
+   {
+    "x": 3,
+    "y": 27,
+    "script": "BerryTreeScript",
+    "hideflag": "0",
+    "elev": 3,
+    "tile": [
+     46,
+     1,
+     0
+    ],
+    "berry": "BERRY_TREE_LEPPA_1"
+   },
+   {
+    "x": 4,
+    "y": 25,
+    "script": "BerryTreeScript",
+    "hideflag": "0",
+    "elev": 3,
+    "tile": [
+     46,
+     1,
+     0
+    ],
+    "berry": "BERRY_TREE_LEPPA_2"
+   }
+  ],
+  "cuts": [],
+  "cl_balls": [
+   {
+    "x": 12,
+    "y": 32,
+    "item": "MAX_ETHER",
+    "qty": 1,
+    "cl": "Route43",
+    "dims": [
+     20,
+     54
+    ]
+   }
+  ],
+  "cl_hidden": [],
+  "cl_maps": [
+   "Route43"
+  ],
+  "dims": [
+   34,
+   53
+  ]
+ },
+ "Route44": {
+  "balls": [
+   {
+    "x": 41,
+    "y": 12,
+    "script": "Route44_EventScript_Item_Elixir",
+    "hideflag": "FLAG_ITEM_ROUTE44_ELIXIR",
+    "elev": 0,
+    "tile": [
+     13,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_ELIXIR",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_ELIXIR",
+     "end"
+    ]
+   },
+   {
+    "x": 69,
+    "y": 18,
+    "script": "Route44_EventScript_Item_MaxRepel",
+    "hideflag": "FLAG_ITEM_ROUTE44_MAX_REPEL",
+    "elev": 0,
+    "tile": [
+     9,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_MAX_REPEL",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_MAX_REPEL",
+     "end"
+    ]
+   },
+   {
+    "x": 13,
+    "y": 3,
+    "script": "Route44_EventScript_Item_UltraBall",
+    "hideflag": "FLAG_ITEM_ROUTE44_ULTRA_BALL",
+    "elev": 0,
+    "tile": [
+     1,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_ULTRA_BALL",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_ULTRA_BALL",
+     "end"
+    ]
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [
+   {
+    "x": 7,
+    "y": 10,
+    "script": "BerryTreeScript",
+    "hideflag": "0",
+    "elev": 3,
+    "tile": [
+     194,
+     0,
+     3
+    ],
+    "berry": "BERRY_TREE_ASPEAR_1"
+   }
+  ],
+  "cuts": [],
+  "cl_balls": [
+   {
+    "x": 30,
+    "y": 8,
+    "item": "MAX_REVIVE",
+    "qty": 1,
+    "cl": "Route44",
+    "dims": [
+     60,
+     18
+    ]
+   },
+   {
+    "x": 45,
+    "y": 4,
+    "item": "ULTRA_BALL",
+    "qty": 1,
+    "cl": "Route44",
+    "dims": [
+     60,
+     18
+    ]
+   },
+   {
+    "x": 14,
+    "y": 9,
+    "item": "MAX_REPEL",
+    "qty": 1,
+    "cl": "Route44",
+    "dims": [
+     60,
+     18
+    ]
+   }
+  ],
+  "cl_hidden": [
+   {
+    "x": 32,
+    "y": 9,
+    "item": "ELIXER",
+    "cl": "Route44",
+    "dims": [
+     60,
+     18
+    ]
+   }
+  ],
+  "cl_maps": [
+   "Route44"
+  ],
+  "dims": [
+   78,
+   36
+  ]
+ },
+ "Route45": {
+  "balls": [
+   {
+    "x": 21,
+    "y": 17,
+    "script": "Route45_EventScript_Item_Full_Heal",
+    "hideflag": "FLAG_ITEM_ROUTE45_FULL_HEAL",
+    "elev": 0,
+    "tile": [
+     263,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_FULL_HEAL",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_FULL_HEAL",
+     "end"
+    ]
+   },
+   {
+    "x": 37,
+    "y": 32,
+    "script": "Route45_EventScript_Item_Nugget",
+    "hideflag": "FLAG_ITEM_ROUTE45_NUGGET",
+    "elev": 0,
+    "tile": [
+     254,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_NUGGET",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_NUGGET",
+     "end"
+    ]
+   },
+   {
+    "x": 35,
+    "y": 67,
+    "script": "Route45_EventScript_Item_Elixir",
+    "hideflag": "FLAG_ITEM_ROUTE45_ELIXIR",
+    "elev": 0,
+    "tile": [
+     217,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_ELIXIR",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_ELIXIR",
+     "end"
+    ]
+   },
+   {
+    "x": 12,
+    "y": 46,
+    "script": "Route45_EventScript_Item_Max_Potion",
+    "hideflag": "FLAG_ITEM_ROUTE45_MAX_POTION",
+    "elev": 0,
+    "tile": [
+     0,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_MAX_POTION",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_MAX_POTION",
+     "end"
+    ]
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [
+   {
+    "x": 24,
+    "y": 87,
+    "script": "BerryTreeScript",
+    "hideflag": "0",
+    "elev": 3,
+    "tile": [
+     194,
+     1,
+     0
+    ],
+    "berry": "BERRY_TREE_ASPEAR_2"
+   }
+  ],
+  "cuts": [],
+  "cl_balls": [
+   {
+    "x": 6,
+    "y": 51,
+    "item": "NUGGET",
+    "qty": 1,
+    "cl": "Route45",
+    "dims": [
+     20,
+     90
+    ]
+   },
+   {
+    "x": 5,
+    "y": 66,
+    "item": "REVIVE",
+    "qty": 1,
+    "cl": "Route45",
+    "dims": [
+     20,
+     90
+    ]
+   },
+   {
+    "x": 6,
+    "y": 20,
+    "item": "ELIXER",
+    "qty": 1,
+    "cl": "Route45",
+    "dims": [
+     20,
+     90
+    ]
+   },
+   {
+    "x": 7,
+    "y": 33,
+    "item": "MAX_POTION",
+    "qty": 1,
+    "cl": "Route45",
+    "dims": [
+     20,
+     90
+    ]
+   }
+  ],
+  "cl_hidden": [
+   {
+    "x": 13,
+    "y": 80,
+    "item": "PP_UP",
+    "cl": "Route45",
+    "dims": [
+     20,
+     90
+    ]
+   }
+  ],
+  "cl_maps": [
+   "Route45"
+  ],
+  "dims": [
+   46,
+   100
+  ]
+ },
+ "Route46": {
+  "balls": [
+   {
+    "x": 2,
+    "y": 21,
+    "script": "Route46_EventScript_Item_Revive",
+    "hideflag": "FLAG_ITEM_ROUTE46_REVIVE",
+    "elev": 0,
+    "tile": [
+     14,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_REVIVE",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_REVIVE",
+     "end"
+    ]
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [
+   {
+    "x": 9,
+    "y": 11,
+    "script": "BerryTreeScript",
+    "hideflag": "0",
+    "elev": 3,
+    "tile": [
+     194,
+     1,
+     0
+    ],
+    "berry": "BERRY_TREE_LUM_1"
+   }
+  ],
+  "cuts": [],
+  "cl_balls": [
+   {
+    "x": 1,
+    "y": 15,
+    "item": "X_SPEED",
+    "qty": 1,
+    "cl": "Route46",
+    "dims": [
+     20,
+     36
+    ]
+   }
+  ],
+  "cl_hidden": [],
+  "cl_maps": [
+   "Route46"
+  ],
+  "dims": [
+   27,
+   46
+  ]
+ },
+ "Route47": {
+  "balls": [
+   {
+    "x": 72,
+    "y": 43,
+    "script": "Route47_EventScript_Item_Revive",
+    "hideflag": "FLAG_ITEM_ROUTE47_REVIVE",
+    "elev": 0,
+    "tile": [
+     113,
+     0,
+     4
+    ],
+    "hns_item": "ITEM_REVIVE",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_REVIVE",
+     "end"
+    ]
+   },
+   {
+    "x": 59,
+    "y": 33,
+    "script": "Route47_EventScript_Item_WhiteFlute",
+    "hideflag": "FLAG_ITEM_ROUTE47_WHITE_FLUTE",
+    "elev": 0,
+    "tile": [
+     0,
+     0,
+     4
+    ],
+    "hns_item": "ITEM_WHITE_FLUTE",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_WHITE_FLUTE",
+     "end"
+    ]
+   },
+   {
+    "x": 83,
+    "y": 14,
+    "script": "Route47_EventScript_Item_Pearl",
+    "hideflag": "FLAG_ITEM_ROUTE47_PEARL",
+    "elev": 0,
+    "tile": [
+     0,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_PEARL",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_PEARL",
+     "end"
+    ]
+   },
+   {
+    "x": 31,
+    "y": 13,
+    "script": "Route47_EventScript_Item_Stardust",
+    "hideflag": "FLAG_ITEM_ROUTE47_STARDUST",
+    "elev": 0,
+    "tile": [
+     13,
+     0,
+     4
+    ],
+    "hns_item": "ITEM_STARDUST",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_STARDUST",
+     "end"
+    ]
+   },
+   {
+    "x": 32,
+    "y": 10,
+    "script": "Route47_EventScript_Item_LuckyPunch",
+    "hideflag": "FLAG_ITEM_LUCKY_PUNCH",
+    "elev": 0,
+    "tile": [
+     13,
+     0,
+     4
+    ],
+    "hns_item": "ITEM_LUCKY_PUNCH",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_LUCKY_PUNCH",
+     "end"
+    ]
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [
+   {
+    "x": 51,
+    "y": 8,
+    "script": "BerryTreeScript",
+    "hideflag": "0",
+    "elev": 3,
+    "tile": [
+     46,
+     1,
+     0
+    ],
+    "berry": "BERRY_TREE_SITRUS_1"
+   }
+  ],
+  "cuts": [],
+  "cl_balls": [],
+  "cl_hidden": [],
+  "cl_maps": [],
+  "dims": [
+   120,
+   61
+  ]
+ },
+ "LakeOfRage": {
+  "balls": [
+   {
+    "x": 21,
+    "y": 3,
+    "script": "LakeOfRage_EventScript_Item_Full_Restore",
+    "hideflag": "FLAG_ITEM_LAKEOFRAGE_FULL_RESTORE",
+    "elev": 0,
+    "tile": [
+     1,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_FULL_RESTORE",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_FULL_RESTORE",
+     "end"
+    ]
+   },
+   {
+    "x": 37,
+    "y": 1,
+    "script": "LakeOfRage_EventScript_Item_Max_Revive",
+    "hideflag": "FLAG_ITEM_LAKEOFRAGE_MAX_REVIVE",
+    "elev": 0,
+    "tile": [
+     0,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_MAX_REVIVE",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_MAX_REVIVE",
+     "end"
+    ]
+   },
+   {
+    "x": 54,
+    "y": 9,
+    "script": "LakeOfRage_EventScript_Item_Red_Flute",
+    "hideflag": "FLAG_ITEM_LAKEOFRAGE_RED_FLUTE",
+    "elev": 0,
+    "tile": [
+     8,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_RED_FLUTE",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_RED_FLUTE",
+     "end"
+    ]
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "cl_balls": [
+   {
+    "x": 7,
+    "y": 10,
+    "item": "ELIXER",
+    "qty": 1,
+    "cl": "LakeOfRage",
+    "dims": [
+     40,
+     36
+    ]
+   },
+   {
+    "x": 35,
+    "y": 2,
+    "item": "TM_DETECT",
+    "qty": 1,
+    "cl": "LakeOfRage",
+    "dims": [
+     40,
+     36
+    ]
+   }
+  ],
+  "cl_hidden": [
+   {
+    "x": 11,
+    "y": 28,
+    "item": "FULL_RESTORE",
+    "cl": "LakeOfRage",
+    "dims": [
+     40,
+     36
+    ]
+   },
+   {
+    "x": 4,
+    "y": 4,
+    "item": "RARE_CANDY",
+    "cl": "LakeOfRage",
+    "dims": [
+     40,
+     36
+    ]
+   },
+   {
+    "x": 35,
+    "y": 5,
+    "item": "MAX_POTION",
+    "cl": "LakeOfRage",
+    "dims": [
+     40,
+     36
+    ]
+   }
+  ],
+  "cl_maps": [
+   "LakeOfRage"
+  ],
+  "dims": [
+   64,
+   47
+  ]
+ },
+ "BellchimeTrail": {
+  "balls": [
+   {
+    "x": 12,
+    "y": 55,
+    "script": "EcruteakBellchimeTrail_EventScript_Item_BigMushroom",
+    "hideflag": "FLAG_ITEM_BELLCHIME_BIG_MUSHROOM",
+    "elev": 0,
+    "tile": [
+     4,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_BIG_MUSHROOM",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_BIG_MUSHROOM",
+     "end"
+    ]
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "cl_balls": [],
+  "cl_hidden": [],
+  "cl_maps": [],
+  "dims": [
+   70,
+   69
+  ]
+ },
+ "BurnedTower_1F": {
+  "balls": [
+   {
+    "x": 23,
+    "y": 18,
+    "script": "BurnedTower_1F_EventScript_Item_HpUp",
+    "hideflag": "FLAG_ITEM_BURNED_TOWER_1F_HP_UP",
+    "elev": 0,
+    "tile": [
+     640,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_HP_UP",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_HP_UP",
+     "end"
+    ]
+   },
+   {
+    "x": 3,
+    "y": 7,
+    "script": "BurnedTower_1F_EventScript_Item_Ether",
+    "hideflag": "FLAG_ITEM_BURNED_TOWER_1F_ETHER",
+    "elev": 0,
+    "tile": [
+     640,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_ETHER",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_ETHER",
+     "end"
+    ]
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "cl_balls": [
+   {
+    "x": 14,
+    "y": 2,
+    "item": "HP_UP",
+    "qty": 1,
+    "cl": "BurnedTower1F",
+    "dims": [
+     20,
+     18
+    ]
+   }
+  ],
+  "cl_hidden": [
+   {
+    "x": 8,
+    "y": 7,
+    "item": "ETHER",
+    "cl": "BurnedTower1F",
+    "dims": [
+     20,
+     18
+    ]
+   },
+   {
+    "x": 13,
+    "y": 11,
+    "item": "TWISTEDSPOON",
+    "cl": "BurnedTower1F",
+    "dims": [
+     20,
+     18
+    ]
+   }
+  ],
+  "cl_maps": [
+   "BurnedTower1F"
+  ],
+  "dims": [
+   27,
+   25
+  ]
+ },
+ "BurnedTower_B1F": {
+  "balls": [
+   {
+    "x": 6,
+    "y": 9,
+    "script": "BurnedTower_B1F_EventScript_Item_UltraBall",
+    "hideflag": "FLAG_ITEM_BURNED_TOWER_B1F_ULTRA_BALL",
+    "elev": 0,
+    "tile": [
+     640,
+     0,
+     4
+    ],
+    "hns_item": "ITEM_ULTRA_BALL",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_ULTRA_BALL",
+     "end"
+    ]
+   },
+   {
+    "x": 5,
+    "y": 15,
+    "script": "BurnedTower_B1F_EventScript_Item_Taunt",
+    "hideflag": "FLAG_ITEM_BURNED_TOWER_B1F_TM_TAUNT",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_TM_TAUNT",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_TM_TAUNT",
+     "end"
+    ]
+   }
+  ],
+  "rocks": [],
+  "boulders": [
+   {
+    "x": 6,
+    "y": 13,
+    "script": "EventScript_StrengthBoulder",
+    "hideflag": "0",
+    "elev": 0,
+    "tile": [
+     640,
+     0,
+     3
+    ]
+   }
+  ],
+  "trees": [],
+  "cuts": [],
+  "cl_balls": [
+   {
+    "x": 16,
+    "y": 4,
+    "item": "TM_ENDURE",
+    "qty": 1,
+    "cl": "BurnedTowerB1F",
+    "dims": [
+     20,
+     18
+    ]
+   }
+  ],
+  "cl_hidden": [],
+  "cl_maps": [
+   "BurnedTowerB1F"
+  ],
+  "dims": [
+   28,
+   19
+  ]
+ },
+ "CianwoodGym": {
+  "balls": [],
+  "rocks": [
+   {
+    "x": 11,
+    "y": 2,
+    "script": "EventScript_RockSmash",
+    "hideflag": "0",
+    "elev": 0,
+    "tile": [
+     744,
+     0,
+     4
+    ]
+   },
+   {
+    "x": 9,
+    "y": 2,
+    "script": "EventScript_RockSmash",
+    "hideflag": "0",
+    "elev": 0,
+    "tile": [
+     744,
+     0,
+     4
+    ]
+   }
+  ],
+  "boulders": [
+   {
+    "x": 10,
+    "y": 8,
+    "script": "EventScript_StrengthBoulder",
+    "hideflag": "0",
+    "elev": 0,
+    "tile": [
+     746,
+     0,
+     4
+    ]
+   },
+   {
+    "x": 10,
+    "y": 4,
+    "script": "EventScript_StrengthBoulder",
+    "hideflag": "0",
+    "elev": 0,
+    "tile": [
+     746,
+     0,
+     4
+    ]
+   },
+   {
+    "x": 10,
+    "y": 6,
+    "script": "EventScript_StrengthBoulder",
+    "hideflag": "0",
+    "elev": 0,
+    "tile": [
+     746,
+     0,
+     4
+    ]
+   }
+  ],
+  "trees": [],
+  "cuts": [],
+  "cl_balls": [],
+  "cl_hidden": [],
+  "cl_maps": [
+   "CianwoodGym"
+  ],
+  "dims": [
+   21,
+   17
+  ]
+ },
+ "CliffEdgeCave": {
+  "balls": [],
+  "rocks": [
+   {
+    "x": 21,
+    "y": 25,
+    "script": "EventScript_RockSmash",
+    "hideflag": "FLAG_TEMP_8",
+    "elev": 0,
+    "tile": [
+     729,
+     0,
+     3
+    ]
+   },
+   {
+    "x": 21,
+    "y": 24,
+    "script": "EventScript_RockSmash",
+    "hideflag": "FLAG_TEMP_5",
+    "elev": 0,
+    "tile": [
+     729,
+     0,
+     3
+    ]
+   },
+   {
+    "x": 22,
+    "y": 24,
+    "script": "EventScript_RockSmash",
+    "hideflag": "FLAG_TEMP_6",
+    "elev": 0,
+    "tile": [
+     729,
+     0,
+     3
+    ]
+   },
+   {
+    "x": 11,
+    "y": 8,
+    "script": "EventScript_RockSmash",
+    "hideflag": "FLAG_TEMP_2",
+    "elev": 0,
+    "tile": [
+     729,
+     0,
+     3
+    ]
+   },
+   {
+    "x": 31,
+    "y": 11,
+    "script": "EventScript_RockSmash",
+    "hideflag": "FLAG_TEMP_4",
+    "elev": 0,
+    "tile": [
+     729,
+     0,
+     3
+    ]
+   },
+   {
+    "x": 12,
+    "y": 9,
+    "script": "EventScript_RockSmash",
+    "hideflag": "FLAG_TEMP_3",
+    "elev": 0,
+    "tile": [
+     729,
+     0,
+     3
+    ]
+   },
+   {
+    "x": 10,
+    "y": 7,
+    "script": "EventScript_RockSmash",
+    "hideflag": "FLAG_TEMP_1",
+    "elev": 0,
+    "tile": [
+     729,
+     0,
+     3
+    ]
+   },
+   {
+    "x": 21,
+    "y": 26,
+    "script": "EventScript_RockSmash",
+    "hideflag": "FLAG_TEMP_10",
+    "elev": 0,
+    "tile": [
+     729,
+     0,
+     3
+    ]
+   },
+   {
+    "x": 22,
+    "y": 25,
+    "script": "EventScript_RockSmash",
+    "hideflag": "FLAG_TEMP_9",
+    "elev": 0,
+    "tile": [
+     729,
+     0,
+     3
+    ]
+   },
+   {
+    "x": 23,
+    "y": 24,
+    "script": "EventScript_RockSmash",
+    "hideflag": "FLAG_TEMP_7",
+    "elev": 0,
+    "tile": [
+     729,
+     0,
+     3
+    ]
+   }
+  ],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "cl_balls": [],
+  "cl_hidden": [],
+  "cl_maps": [],
+  "dims": [
+   44,
+   34
+  ]
+ },
+ "DarkCave_NorthSide": {
+  "balls": [
+   {
+    "x": 13,
+    "y": 33,
+    "script": "DarkCave2_EventScript_Item_BlackFlute",
+    "hideflag": "FLAG_ITEM_DARKCAVE2_BLACK_FLUTE",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_BLACK_FLUTE",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_BLACK_FLUTE",
+     "end"
+    ]
+   },
+   {
+    "x": 31,
+    "y": 31,
+    "script": "DarkCave2_EventScript_Item_StarPiece",
+    "hideflag": "FLAG_ITEM_DARKCAVE2_STAR_PIECE",
+    "elev": 0,
+    "tile": [
+     725,
+     0,
+     4
+    ],
+    "hns_item": "ITEM_STAR_PIECE",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_STAR_PIECE",
+     "end"
+    ]
+   }
+  ],
+  "rocks": [
+   {
+    "x": 28,
+    "y": 5,
+    "script": "EventScript_RockSmash",
+    "hideflag": "FLAG_TEMP_1",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ]
+   },
+   {
+    "x": 5,
+    "y": 6,
+    "script": "EventScript_RockSmash",
+    "hideflag": "FLAG_TEMP_2",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ]
+   }
+  ],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "cl_balls": [
+   {
+    "x": 6,
+    "y": 8,
+    "item": "POTION",
+    "qty": 1,
+    "cl": "DarkCaveVioletEntrance",
+    "dims": [
+     40,
+     36
+    ]
+   },
+   {
+    "x": 36,
+    "y": 22,
+    "item": "FULL_HEAL",
+    "qty": 1,
+    "cl": "DarkCaveVioletEntrance",
+    "dims": [
+     40,
+     36
+    ]
+   },
+   {
+    "x": 35,
+    "y": 9,
+    "item": "HYPER_POTION",
+    "qty": 1,
+    "cl": "DarkCaveVioletEntrance",
+    "dims": [
+     40,
+     36
+    ]
+   },
+   {
+    "x": 30,
+    "y": 28,
+    "item": "DIRE_HIT",
+    "qty": 1,
+    "cl": "DarkCaveVioletEntrance",
+    "dims": [
+     40,
+     36
+    ]
+   }
+  ],
+  "cl_hidden": [
+   {
+    "x": 26,
+    "y": 3,
+    "item": "ELIXER",
+    "cl": "DarkCaveVioletEntrance",
+    "dims": [
+     40,
+     36
+    ]
+   }
+  ],
+  "cl_maps": [
+   "DarkCaveVioletEntrance"
+  ],
+  "dims": [
+   57,
+   44
+  ]
+ },
+ "DarkCave_SouthSide": {
+  "balls": [
+   {
+    "x": 10,
+    "y": 7,
+    "script": "DarkCave1_EventScript_Item_Potion",
+    "hideflag": "FLAG_ITEM_DARKCAVE1_POTION",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_POTION",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_POTION",
+     "end"
+    ]
+   },
+   {
+    "x": 45,
+    "y": 8,
+    "script": "DarkCave1_EventScript_Item_Revive",
+    "hideflag": "FLAG_ITEM_DARKCAVE1_REVIVE",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_REVIVE",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_REVIVE",
+     "end"
+    ]
+   },
+   {
+    "x": 51,
+    "y": 41,
+    "script": "DarkCave1_EventScript_Item_MaxRevive",
+    "hideflag": "FLAG_ITEM_DARKCAVE1_MAX_REVIVE",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_MAX_REVIVE",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_MAX_REVIVE",
+     "end"
+    ]
+   },
+   {
+    "x": 59,
+    "y": 47,
+    "script": "DarkCave1_EventScript_Item_Elixir",
+    "hideflag": "FLAG_ITEM_DARKCAVE1_ELIXIR",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_ELIXIR",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_ELIXIR",
+     "end"
+    ]
+   }
+  ],
+  "rocks": [
+   {
+    "x": 23,
+    "y": 19,
+    "script": "EventScript_RockSmash",
+    "hideflag": "FLAG_TEMP_2",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ]
+   },
+   {
+    "x": 18,
+    "y": 19,
+    "script": "EventScript_RockSmash",
+    "hideflag": "FLAG_TEMP_1",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ]
+   },
+   {
+    "x": 43,
+    "y": 12,
+    "script": "EventScript_RockSmash",
+    "hideflag": "FLAG_TEMP_3",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ]
+   },
+   {
+    "x": 58,
+    "y": 43,
+    "script": "EventScript_RockSmash",
+    "hideflag": "FLAG_TEMP_4",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ]
+   }
+  ],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "cl_balls": [
+   {
+    "x": 21,
+    "y": 24,
+    "item": "REVIVE",
+    "qty": 1,
+    "cl": "DarkCaveBlackthornEntrance",
+    "dims": [
+     30,
+     36
+    ]
+   },
+   {
+    "x": 7,
+    "y": 22,
+    "item": "TM_SNORE",
+    "qty": 1,
+    "cl": "DarkCaveBlackthornEntrance",
+    "dims": [
+     30,
+     36
+    ]
+   }
+  ],
+  "cl_hidden": [],
+  "cl_maps": [
+   "DarkCaveBlackthornEntrance"
+  ],
+  "dims": [
+   78,
+   50
+  ]
+ },
+ "DragonsDen_Cavern": {
+  "balls": [
+   {
+    "x": 54,
+    "y": 50,
+    "script": "DragonsDen_Cavern_EventScript_Item_PP_Max",
+    "hideflag": "FLAG_ITEM_DRAGONSDEN2_PP_MAX",
+    "elev": 0,
+    "tile": [
+     730,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_PP_MAX",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_PP_MAX",
+     "end"
+    ]
+   },
+   {
+    "x": 7,
+    "y": 35,
+    "script": "DragonsDen_Cavern_EventScript_Item_Max_Potion",
+    "hideflag": "FLAG_ITEM_DRAGONSDEN2_MAX_POTION",
+    "elev": 0,
+    "tile": [
+     728,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_MAX_POTION",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_MAX_POTION",
+     "end"
+    ]
+   },
+   {
+    "x": 54,
+    "y": 28,
+    "script": "DragonsDen_Cavern_EventScript_Item_Dragon_Fang",
+    "hideflag": "FLAG_ITEM_DRAGONSDEN2_DRAGON_FANG",
+    "elev": 0,
+    "tile": [
+     722,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_DRAGON_FANG",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_DRAGON_FANG",
+     "end"
+    ]
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "cl_balls": [
+   {
+    "x": 30,
+    "y": 4,
+    "item": "CALCIUM",
+    "qty": 1,
+    "cl": "DragonsDenB1F",
+    "dims": [
+     40,
+     36
+    ]
+   },
+   {
+    "x": 5,
+    "y": 20,
+    "item": "MAX_ELIXER",
+    "qty": 1,
+    "cl": "DragonsDenB1F",
+    "dims": [
+     40,
+     36
+    ]
+   }
+  ],
+  "cl_hidden": [
+   {
+    "x": 33,
+    "y": 29,
+    "item": "REVIVE",
+    "cl": "DragonsDenB1F",
+    "dims": [
+     40,
+     36
+    ]
+   },
+   {
+    "x": 21,
+    "y": 17,
+    "item": "MAX_POTION",
+    "cl": "DragonsDenB1F",
+    "dims": [
+     40,
+     36
+    ]
+   },
+   {
+    "x": 31,
+    "y": 15,
+    "item": "MAX_ELIXER",
+    "cl": "DragonsDenB1F",
+    "dims": [
+     40,
+     36
+    ]
+   }
+  ],
+  "cl_maps": [
+   "DragonsDenB1F"
+  ],
+  "dims": [
+   60,
+   54
+  ]
+ },
+ "GoldenrodCity_DepartmentStoreBasement": {
+  "balls": [
+   {
+    "x": 16,
+    "y": 3,
+    "script": "GoldenrodCity_DepartmentStoreBasement_EventScript_Item_AmuletCoin",
+    "hideflag": "FLAG_ITEM_GOLDENROD_UNDERGROUND_AMULET_COIN",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_AMULET_COIN",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_AMULET_COIN",
+     "end"
+    ]
+   },
+   {
+    "x": 7,
+    "y": 3,
+    "script": "GoldenrodCity_DepartmentStoreBasement_EventScript_Item_UltraBall",
+    "hideflag": "FLAG_ITEM_GOLDENROD_UNDERGROUND_ULTRA_BALL",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_ULTRA_BALL",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_ULTRA_BALL",
+     "end"
+    ]
+   },
+   {
+    "x": 17,
+    "y": 19,
+    "script": "GoldenrodCity_DepartmentStoreBasement_EventScript_Item_ExpShare",
+    "hideflag": "FLAG_ITEM_GOLDENROD_UNDERGROUND_EXP_SHARE",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_EXP_SHARE_SMALL",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_EXP_SHARE_SMALL",
+     "end"
+    ]
+   },
+   {
+    "x": 10,
+    "y": 20,
+    "script": "GoldenrodCity_DepartmentStoreBasement_EventScript_Item_Ether",
+    "hideflag": "FLAG_ITEM_GOLDENROD_UNDERGROUND_ETHER",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_ETHER",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_ETHER",
+     "end"
+    ]
+   }
+  ],
+  "rocks": [],
+  "boulders": [
+   {
+    "x": 4,
+    "y": 11,
+    "script": "NULL",
+    "hideflag": "0",
+    "elev": 0,
+    "tile": [
+     737,
+     0,
+     3
+    ]
+   },
+   {
+    "x": 13,
+    "y": 11,
+    "script": "NULL",
+    "hideflag": "0",
+    "elev": 0,
+    "tile": [
+     736,
+     0,
+     3
+    ]
+   },
+   {
+    "x": 13,
+    "y": 16,
+    "script": "NULL",
+    "hideflag": "0",
+    "elev": 0,
+    "tile": [
+     665,
+     0,
+     3
+    ]
+   }
+  ],
+  "trees": [],
+  "cuts": [],
+  "cl_balls": [
+   {
+    "x": 10,
+    "y": 15,
+    "item": "ETHER",
+    "qty": 1,
+    "cl": "GoldenrodDeptStoreB1F",
+    "dims": [
+     20,
+     18
+    ]
+   },
+   {
+    "x": 14,
+    "y": 2,
+    "item": "AMULET_COIN",
+    "qty": 1,
+    "cl": "GoldenrodDeptStoreB1F",
+    "dims": [
+     20,
+     18
+    ]
+   },
+   {
+    "x": 6,
+    "y": 3,
+    "item": "BRICK_PIECE",
+    "qty": 1,
+    "cl": "GoldenrodDeptStoreB1F",
+    "dims": [
+     20,
+     18
+    ]
+   },
+   {
+    "x": 15,
+    "y": 15,
+    "item": "ULTRA_BALL",
+    "qty": 1,
+    "cl": "GoldenrodDeptStoreB1F",
+    "dims": [
+     20,
+     18
+    ]
+   }
+  ],
+  "cl_hidden": [],
+  "cl_maps": [
+   "GoldenrodDeptStoreB1F"
+  ],
+  "dims": [
+   30,
+   24
+  ]
+ },
+ "GoldenrodCity_UndergroundStorage": {
+  "balls": [
+   {
+    "x": 1,
+    "y": 2,
+    "script": "GoldenrodCity_UndergroundStorage_EventScript_Item_UltraBall",
+    "hideflag": "FLAG_ITEM_GOLDENROD_UNDERGROUND_ULTRA_BALL2",
+    "elev": 0,
+    "tile": [
+     642,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_ULTRA_BALL",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_ULTRA_BALL",
+     "end"
+    ]
+   },
+   {
+    "x": 21,
+    "y": 16,
+    "script": "GoldenrodCity_UndergroundStorage_EventScript_Item_MaxEther",
+    "hideflag": "FLAG_ITEM_GOLDENROD_UNDERGROUND_MAX_ETHER",
+    "elev": 0,
+    "tile": [
+     643,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_MAX_ETHER",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_MAX_ETHER",
+     "end"
+    ]
+   },
+   {
+    "x": 14,
+    "y": 9,
+    "script": "GoldenrodCity_UndergroundStorage_EventScript_Item_TM_CALM_MIND",
+    "hideflag": "FLAG_ITEM_GOLDENROD_UNDERGROUND_TM_CALM_MIND",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_TM_CALM_MIND",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_TM_CALM_MIND",
+     "end"
+    ]
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "cl_balls": [
+   {
+    "x": 18,
+    "y": 15,
+    "item": "MAX_ETHER",
+    "qty": 1,
+    "cl": "GoldenrodUndergroundWarehouse",
+    "dims": [
+     20,
+     18
+    ]
+   },
+   {
+    "x": 13,
+    "y": 9,
+    "item": "TM_SLEEP_TALK",
+    "qty": 1,
+    "cl": "GoldenrodUndergroundWarehouse",
+    "dims": [
+     20,
+     18
+    ]
+   },
+   {
+    "x": 2,
+    "y": 1,
+    "item": "ULTRA_BALL",
+    "qty": 1,
+    "cl": "GoldenrodUndergroundWarehouse",
+    "dims": [
+     20,
+     18
+    ]
+   }
+  ],
+  "cl_hidden": [],
+  "cl_maps": [
+   "GoldenrodUndergroundWarehouse"
+  ],
+  "dims": [
+   30,
+   19
+  ]
+ },
+ "GoldenrodCity_UndergroundSwitches": {
+  "balls": [
+   {
+    "x": 19,
+    "y": 9,
+    "script": "GoldenrodCity_UndergroundSwitches_EventScript_Item_Revive",
+    "hideflag": "FLAG_ITEM_GOLDENROD_UNDERGROUND_REVIVE",
+    "elev": 0,
+    "tile": [
+     642,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_MAX_REVIVE",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_MAX_REVIVE",
+     "end"
+    ]
+   },
+   {
+    "x": 20,
+    "y": 13,
+    "script": "GoldenrodCity_UndergroundSwitches_EventScript_Item_MaxPotion",
+    "hideflag": "FLAG_ITEM_GOLDENROD_UNDERGROUND_MAX_POTION",
+    "elev": 0,
+    "tile": [
+     642,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_MAX_POTION",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_MAX_POTION",
+     "end"
+    ]
+   },
+   {
+    "x": 3,
+    "y": 13,
+    "script": "GoldenrodCity_UndergroundSwitches_EventScript_Item_SmokeBall",
+    "hideflag": "FLAG_ITEM_GOLDENROD_UNDERGROUND_SMOKE_BALL",
+    "elev": 0,
+    "tile": [
+     642,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_SMOKE_BALL",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_SMOKE_BALL",
+     "end"
+    ]
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "cl_balls": [
+   {
+    "x": 1,
+    "y": 12,
+    "item": "SMOKE_BALL",
+    "qty": 1,
+    "cl": "GoldenrodUndergroundSwitchRoomEntrances",
+    "dims": [
+     30,
+     36
+    ]
+   },
+   {
+    "x": 14,
+    "y": 9,
+    "item": "FULL_HEAL",
+    "qty": 1,
+    "cl": "GoldenrodUndergroundSwitchRoomEntrances",
+    "dims": [
+     30,
+     36
+    ]
+   }
+  ],
+  "cl_hidden": [
+   {
+    "x": 8,
+    "y": 9,
+    "item": "MAX_POTION",
+    "cl": "GoldenrodUndergroundSwitchRoomEntrances",
+    "dims": [
+     30,
+     36
+    ]
+   },
+   {
+    "x": 1,
+    "y": 8,
+    "item": "REVIVE",
+    "cl": "GoldenrodUndergroundSwitchRoomEntrances",
+    "dims": [
+     30,
+     36
+    ]
+   }
+  ],
+  "cl_maps": [
+   "GoldenrodUndergroundSwitchRoomEntrances"
+  ],
+  "dims": [
+   60,
+   18
+  ]
+ },
+ "GoldenrodCity_UndergroundTunnel": {
+  "balls": [
+   {
+    "x": 13,
+    "y": 13,
+    "script": "GoldenrodCity_UndergroundTunnel_EventScript_Item_CoinCase",
+    "hideflag": "FLAG_ITEM_GOLDENROD_UNDERGROUND_COIN_CASE",
+    "elev": 0,
+    "tile": [
+     649,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_COIN_CASE",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_COIN_CASE",
+     "end"
+    ]
+   },
+   {
+    "x": 1,
+    "y": 8,
+    "script": "GoldenrodCity_UndergroundTunnel_EventScript_Item_ParalyzeHeal",
+    "hideflag": "FLAG_ITEM_GOLDENROD_UNDERGROUND_PARALYZE_HEAL",
+    "elev": 0,
+    "tile": [
+     648,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_PARALYZE_HEAL",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_PARALYZE_HEAL",
+     "end"
+    ]
+   },
+   {
+    "x": 1,
+    "y": 23,
+    "script": "GoldenrodCity_UndergroundTunnel_EventScript_Item_Antidote",
+    "hideflag": "FLAG_ITEM_GOLDENROD_UNDERGROUND_ANTIDOTE",
+    "elev": 0,
+    "tile": [
+     664,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_ANTIDOTE",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_ANTIDOTE",
+     "end"
+    ]
+   },
+   {
+    "x": 5,
+    "y": 26,
+    "script": "GoldenrodCity_UndergroundTunnel_EventScript_Item_SuperPotion",
+    "hideflag": "FLAG_ITEM_GOLDENROD_UNDERGROUND_SUPER_POTION",
+    "elev": 0,
+    "tile": [
+     649,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_SUPER_POTION",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_SUPER_POTION",
+     "end"
+    ]
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "cl_balls": [
+   {
+    "x": 7,
+    "y": 25,
+    "item": "COIN_CASE",
+    "qty": 1,
+    "cl": "GoldenrodUnderground",
+    "dims": [
+     30,
+     36
+    ]
+   }
+  ],
+  "cl_hidden": [
+   {
+    "x": 6,
+    "y": 13,
+    "item": "PARLYZ_HEAL",
+    "cl": "GoldenrodUnderground",
+    "dims": [
+     30,
+     36
+    ]
+   },
+   {
+    "x": 4,
+    "y": 18,
+    "item": "SUPER_POTION",
+    "cl": "GoldenrodUnderground",
+    "dims": [
+     30,
+     36
+    ]
+   },
+   {
+    "x": 17,
+    "y": 8,
+    "item": "ANTIDOTE",
+    "cl": "GoldenrodUnderground",
+    "dims": [
+     30,
+     36
+    ]
+   }
+  ],
+  "cl_maps": [
+   "GoldenrodUnderground"
+  ],
+  "dims": [
+   16,
+   36
+  ]
+ },
+ "IcePath_1F": {
+  "balls": [
+   {
+    "x": 48,
+    "y": 14,
+    "script": "IcePath_1F_EventScript_Item_PpUp",
+    "hideflag": "FLAG_ITEM_ICEPATH1_PP_UP",
+    "elev": 0,
+    "tile": [
+     729,
+     0,
+     4
+    ],
+    "hns_item": "ITEM_PP_UP",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_PP_UP",
+     "end"
+    ]
+   },
+   {
+    "x": 41,
+    "y": 12,
+    "script": "IcePath_1F_EventScript_Item_HM_Waterfall",
+    "hideflag": "FLAG_ITEM_ICEPATH1_HM_WATERFALL",
+    "elev": 0,
+    "tile": [
+     729,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_HM_WATERFALL",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_HM_WATERFALL",
+     "end"
+    ]
+   },
+   {
+    "x": 47,
+    "y": 29,
+    "script": "IcePath_1F_EventScript_Item_Protein",
+    "hideflag": "FLAG_ITEM_ICEPATH1_PROTEIN",
+    "elev": 0,
+    "tile": [
+     851,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_PROTEIN",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_PROTEIN",
+     "end"
+    ]
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "cl_balls": [
+   {
+    "x": 31,
+    "y": 7,
+    "item": "HM_WATERFALL",
+    "qty": 1,
+    "cl": "IcePath1F",
+    "dims": [
+     40,
+     36
+    ]
+   },
+   {
+    "x": 32,
+    "y": 23,
+    "item": "PP_UP",
+    "qty": 1,
+    "cl": "IcePath1F",
+    "dims": [
+     40,
+     36
+    ]
+   },
+   {
+    "x": 35,
+    "y": 9,
+    "item": "PROTEIN",
+    "qty": 1,
+    "cl": "IcePath1F",
+    "dims": [
+     40,
+     36
+    ]
+   }
+  ],
+  "cl_hidden": [],
+  "cl_maps": [
+   "IcePath1F"
+  ],
+  "dims": [
+   53,
+   35
+  ]
+ },
+ "IcePath_B1F": {
+  "balls": [
+   {
+    "x": 23,
+    "y": 32,
+    "script": "IcePath_B1F_EventScript_Item_Iron",
+    "hideflag": "FLAG_ITEM_ICEPATH2_IRON",
+    "elev": 0,
+    "tile": [
+     729,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_IRON",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_IRON",
+     "end"
+    ]
+   },
+   {
+    "x": 11,
+    "y": 42,
+    "script": "IcePath_B1F_EventScript_Item_Revive",
+    "hideflag": "FLAG_ITEM_ICEPATH2_REVIVE",
+    "elev": 0,
+    "tile": [
+     842,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_REVIVE",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_REVIVE",
+     "end"
+    ]
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "cl_balls": [
+   {
+    "x": 5,
+    "y": 35,
+    "item": "IRON",
+    "qty": 1,
+    "cl": "IcePathB1F",
+    "dims": [
+     20,
+     36
+    ]
+   }
+  ],
+  "cl_hidden": [
+   {
+    "x": 17,
+    "y": 30,
+    "item": "MAX_POTION",
+    "cl": "IcePathB1F",
+    "dims": [
+     20,
+     36
+    ]
+   }
+  ],
+  "cl_maps": [
+   "IcePathB1F"
+  ],
+  "dims": [
+   35,
+   50
+  ]
+ },
+ "IcePath_B2F": {
+  "balls": [
+   {
+    "x": 16,
+    "y": 14,
+    "script": "IcePath_B2F_EventScript_Item_MaxPotion",
+    "hideflag": "FLAG_ITEM_ICEPATH3_MAX_POTION",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_MAX_POTION",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_MAX_POTION",
+     "end"
+    ]
+   },
+   {
+    "x": 7,
+    "y": 6,
+    "script": "IcePath_B2F_EventScript_Item_FullHeal",
+    "hideflag": "FLAG_ITEM_ICEPATH3_FULL_HEAL",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_FULL_HEAL",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_FULL_HEAL",
+     "end"
+    ]
+   },
+   {
+    "x": 26,
+    "y": 5,
+    "script": "IcePath_B2F_EventScript_Item_Carbos",
+    "hideflag": "FLAG_ITEM_ICEPATH3_CARBOS",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_CARBOS",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_CARBOS",
+     "end"
+    ]
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "cl_balls": [
+   {
+    "x": 8,
+    "y": 16,
+    "item": "TM_REST",
+    "qty": 1,
+    "cl": "IcePathB2FBlackthornSide",
+    "dims": [
+     10,
+     18
+    ]
+   },
+   {
+    "x": 8,
+    "y": 9,
+    "item": "FULL_HEAL",
+    "qty": 1,
+    "cl": "IcePathB2FMahoganySide",
+    "dims": [
+     20,
+     18
+    ]
+   },
+   {
+    "x": 0,
+    "y": 2,
+    "item": "MAX_POTION",
+    "qty": 1,
+    "cl": "IcePathB2FMahoganySide",
+    "dims": [
+     20,
+     18
+    ]
+   }
+  ],
+  "cl_hidden": [
+   {
+    "x": 2,
+    "y": 10,
+    "item": "ICE_HEAL",
+    "cl": "IcePathB2FBlackthornSide",
+    "dims": [
+     10,
+     18
+    ]
+   },
+   {
+    "x": 0,
+    "y": 17,
+    "item": "CARBOS",
+    "cl": "IcePathB2FMahoganySide",
+    "dims": [
+     20,
+     18
+    ]
+   }
+  ],
+  "cl_maps": [
+   "IcePathB2FBlackthornSide",
+   "IcePathB2FMahoganySide"
+  ],
+  "dims": [
+   34,
+   28
+  ]
+ },
+ "IcePath_B4F": {
+  "balls": [
+   {
+    "x": 11,
+    "y": 20,
+    "script": "IcePath_B4F_EventScript_Item_NeverMeltIce",
+    "hideflag": "FLAG_ITEM_ICEPATH3_NEVER_MELT_ICE",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_NEVER_MELT_ICE",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_NEVER_MELT_ICE",
+     "end"
+    ]
+   }
+  ],
+  "rocks": [
+   {
+    "x": 12,
+    "y": 19,
+    "script": "EventScript_RockSmash",
+    "hideflag": "FLAG_TEMP_1",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ]
+   },
+   {
+    "x": 9,
+    "y": 20,
+    "script": "EventScript_RockSmash",
+    "hideflag": "FLAG_TEMP_2",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ]
+   },
+   {
+    "x": 7,
+    "y": 19,
+    "script": "EventScript_RockSmash",
+    "hideflag": "FLAG_TEMP_3",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ]
+   },
+   {
+    "x": 13,
+    "y": 13,
+    "script": "EventScript_RockSmash",
+    "hideflag": "FLAG_TEMP_4",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ]
+   },
+   {
+    "x": 17,
+    "y": 13,
+    "script": "EventScript_RockSmash",
+    "hideflag": "FLAG_TEMP_5",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ]
+   },
+   {
+    "x": 19,
+    "y": 14,
+    "script": "EventScript_RockSmash",
+    "hideflag": "FLAG_TEMP_6",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ]
+   },
+   {
+    "x": 21,
+    "y": 15,
+    "script": "EventScript_RockSmash",
+    "hideflag": "FLAG_TEMP_7",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ]
+   },
+   {
+    "x": 23,
+    "y": 17,
+    "script": "EventScript_RockSmash",
+    "hideflag": "FLAG_TEMP_8",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ]
+   },
+   {
+    "x": 20,
+    "y": 22,
+    "script": "EventScript_RockSmash",
+    "hideflag": "FLAG_TEMP_9",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ]
+   },
+   {
+    "x": 14,
+    "y": 22,
+    "script": "EventScript_RockSmash",
+    "hideflag": "FLAG_TEMP_A",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ]
+   }
+  ],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "cl_balls": [
+   {
+    "x": 5,
+    "y": 7,
+    "item": "NEVERMELTICE",
+    "qty": 1,
+    "cl": "IcePathB3F",
+    "dims": [
+     20,
+     18
+    ]
+   }
+  ],
+  "cl_hidden": [],
+  "cl_maps": [
+   "IcePathB3F"
+  ],
+  "dims": [
+   30,
+   28
+  ]
+ },
+ "IlexForest": {
+  "balls": [
+   {
+    "x": 71,
+    "y": 42,
+    "script": "IlexForest_EventScript_SunnyDay",
+    "hideflag": "FLAG_ITEM_ILEX_FOREST_TM_SUNNY_DAY",
+    "elev": 0,
+    "tile": [
+     642,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_TM_SUNNY_DAY",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_TM_SUNNY_DAY",
+     "end"
+    ]
+   },
+   {
+    "x": 45,
+    "y": 16,
+    "script": "IlexForest_EventScript_FullHeal",
+    "hideflag": "FLAG_ITEM_ILEX_FOREST_FULL_HEAL",
+    "elev": 0,
+    "tile": [
+     655,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_FULL_HEAL",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_FULL_HEAL",
+     "end"
+    ]
+   },
+   {
+    "x": 34,
+    "y": 28,
+    "script": "IlexForest_EventScript_Ether",
+    "hideflag": "FLAG_ITEM_ILEX_FOREST_ETHER",
+    "elev": 0,
+    "tile": [
+     654,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_ETHER",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_ETHER",
+     "end"
+    ]
+   },
+   {
+    "x": 50,
+    "y": 48,
+    "script": "IlexForest_EventScript_SuperPotion",
+    "hideflag": "FLAG_ITEM_ILEX_FOREST_SUPER_POTION",
+    "elev": 0,
+    "tile": [
+     654,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_SUPER_POTION",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_SUPER_POTION",
+     "end"
+    ]
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [
+   {
+    "x": 32,
+    "y": 40,
+    "script": "EventScript_CutTree",
+    "hideflag": "FLAG_TEMP_1",
+    "elev": 0,
+    "tile": [
+     16,
+     0,
+     3
+    ]
+   }
+  ],
+  "cl_balls": [
+   {
+    "x": 20,
+    "y": 32,
+    "item": "REVIVE",
+    "qty": 1,
+    "cl": "IlexForest",
+    "dims": [
+     30,
+     54
+    ]
+   },
+   {
+    "x": 9,
+    "y": 17,
+    "item": "SILVERPOWDER",
+    "qty": 1,
+    "cl": "IlexForest",
+    "dims": [
+     30,
+     54
+    ]
+   },
+   {
+    "x": 17,
+    "y": 7,
+    "item": "ANTIDOTE",
+    "qty": 1,
+    "cl": "IlexForest",
+    "dims": [
+     30,
+     54
+    ]
+   },
+   {
+    "x": 27,
+    "y": 1,
+    "item": "ETHER",
+    "qty": 1,
+    "cl": "IlexForest",
+    "dims": [
+     30,
+     54
+    ]
+   }
+  ],
+  "cl_hidden": [
+   {
+    "x": 11,
+    "y": 7,
+    "item": "ETHER",
+    "cl": "IlexForest",
+    "dims": [
+     30,
+     54
+    ]
+   },
+   {
+    "x": 22,
+    "y": 14,
+    "item": "SUPER_POTION",
+    "cl": "IlexForest",
+    "dims": [
+     30,
+     54
+    ]
+   },
+   {
+    "x": 1,
+    "y": 17,
+    "item": "FULL_HEAL",
+    "cl": "IlexForest",
+    "dims": [
+     30,
+     54
+    ]
+   }
+  ],
+  "cl_maps": [
+   "IlexForest"
+  ],
+  "dims": [
+   82,
+   73
+  ]
+ },
+ "MtMortar_1F_North": {
+  "balls": [
+   {
+    "x": 16,
+    "y": 10,
+    "script": "MtMortar_1F_North_EventScript_Item_MaxRepel",
+    "hideflag": "FLAG_ITEM_MTMORTAR2_MAX_REPEL",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_MAX_REPEL",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_MAX_REPEL",
+     "end"
+    ]
+   },
+   {
+    "x": 35,
+    "y": 19,
+    "script": "MtMortar_1F_North_EventScript_Item_EscapeRope",
+    "hideflag": "FLAG_ITEM_MTMORTAR2_ESCAPE_ROPE",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_ESCAPE_ROPE",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_ESCAPE_ROPE",
+     "end"
+    ]
+   },
+   {
+    "x": 22,
+    "y": 20,
+    "script": "MtMortar_1F_North_EventScript_Item_UltraBall",
+    "hideflag": "FLAG_ITEM_MTMORTAR2_ULTRA_BALL",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_ULTRA_BALL",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_ULTRA_BALL",
+     "end"
+    ]
+   },
+   {
+    "x": 16,
+    "y": 17,
+    "script": "MtMortar_1F_North_EventScript_Item_Nugget",
+    "hideflag": "FLAG_ITEM_MTMORTAR2_NUGGET",
+    "elev": 0,
+    "tile": [
+     657,
+     0,
+     4
+    ],
+    "hns_item": "ITEM_NUGGET",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_NUGGET",
+     "end"
+    ]
+   },
+   {
+    "x": 8,
+    "y": 16,
+    "script": "MtMortar_1F_North_EventScript_Item_MaxPotion",
+    "hideflag": "FLAG_ITEM_MTMORTAR2_MAX_POTION",
+    "elev": 0,
+    "tile": [
+     730,
+     0,
+     5
+    ],
+    "hns_item": "ITEM_MAX_POTION",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_MAX_POTION",
+     "end"
+    ]
+   },
+   {
+    "x": 11,
+    "y": 27,
+    "script": "MtMortar_1F_North_EventScript_Item_FullIncense",
+    "hideflag": "FLAG_ITEM_MTMORTAR2_REVIVE",
+    "elev": 0,
+    "tile": [
+     657,
+     0,
+     4
+    ],
+    "hns_item": "ITEM_REVIVE",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_REVIVE",
+     "end"
+    ]
+   },
+   {
+    "x": 35,
+    "y": 38,
+    "script": "MtMortar_1F_North_EventScript_Item_KingsRock",
+    "hideflag": "FLAG_ITEM_MTMORTAR2_KINGS_ROCK",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_KINGS_ROCK",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_KINGS_ROCK",
+     "end"
+    ]
+   }
+  ],
+  "rocks": [],
+  "boulders": [
+   {
+    "x": 22,
+    "y": 43,
+    "script": "EventScript_StrengthBoulder",
+    "hideflag": "0",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ]
+   }
+  ],
+  "trees": [],
+  "cuts": [],
+  "cl_balls": [
+   {
+    "x": 35,
+    "y": 38,
+    "item": "ESCAPE_ROPE",
+    "qty": 1,
+    "cl": "MountMortar1FInside",
+    "dims": [
+     40,
+     54
+    ]
+   },
+   {
+    "x": 16,
+    "y": 10,
+    "item": "MAX_REVIVE",
+    "qty": 1,
+    "cl": "MountMortar1FInside",
+    "dims": [
+     40,
+     54
+    ]
+   },
+   {
+    "x": 10,
+    "y": 27,
+    "item": "HYPER_POTION",
+    "qty": 1,
+    "cl": "MountMortar1FInside",
+    "dims": [
+     40,
+     54
+    ]
+   },
+   {
+    "x": 22,
+    "y": 20,
+    "item": "MAX_POTION",
+    "qty": 1,
+    "cl": "MountMortar1FInside",
+    "dims": [
+     40,
+     54
+    ]
+   },
+   {
+    "x": 35,
+    "y": 19,
+    "item": "NUGGET",
+    "qty": 1,
+    "cl": "MountMortar1FInside",
+    "dims": [
+     40,
+     54
+    ]
+   },
+   {
+    "x": 8,
+    "y": 16,
+    "item": "IRON",
+    "qty": 1,
+    "cl": "MountMortar1FInside",
+    "dims": [
+     40,
+     54
+    ]
+   },
+   {
+    "x": 17,
+    "y": 17,
+    "item": "ULTRA_BALL",
+    "qty": 1,
+    "cl": "MountMortar1FInside",
+    "dims": [
+     40,
+     54
+    ]
+   }
+  ],
+  "cl_hidden": [
+   {
+    "x": 30,
+    "y": 11,
+    "item": "MAX_REPEL",
+    "cl": "MountMortar1FInside",
+    "dims": [
+     40,
+     54
+    ]
+   }
+  ],
+  "cl_maps": [
+   "MountMortar1FInside"
+  ],
+  "dims": [
+   40,
+   50
+  ]
+ },
+ "MtMortar_1F_South": {
+  "balls": [
+   {
+    "x": 41,
+    "y": 33,
+    "script": "MtMortar_1F_South_EventScript_Item_Elixir",
+    "hideflag": "FLAG_ITEM_MTMORTAR1_ELIXIR",
+    "elev": 0,
+    "tile": [
+     729,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_ELIXIR",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_ELIXIR",
+     "end"
+    ]
+   },
+   {
+    "x": 24,
+    "y": 33,
+    "script": "MtMortar_1F_South_EventScript_Item_Revive",
+    "hideflag": "FLAG_ITEM_MTMORTAR1_REVIVE",
+    "elev": 0,
+    "tile": [
+     729,
+     0,
+     0
+    ],
+    "hns_item": "ITEM_REVIVE",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_REVIVE",
+     "end"
+    ]
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "cl_balls": [
+   {
+    "x": 13,
+    "y": 15,
+    "item": "TM_DEFENSE_CURL",
+    "qty": 1,
+    "cl": "MountMortar1FOutside",
+    "dims": [
+     40,
+     36
+    ]
+   },
+   {
+    "x": 31,
+    "y": 18,
+    "item": "REVIVE",
+    "qty": 1,
+    "cl": "MountMortar1FOutside",
+    "dims": [
+     40,
+     36
+    ]
+   }
+  ],
+  "cl_hidden": [
+   {
+    "x": 25,
+    "y": 22,
+    "item": "HYPER_POTION",
+    "cl": "MountMortar1FOutside",
+    "dims": [
+     40,
+     36
+    ]
+   }
+  ],
+  "cl_maps": [
+   "MountMortar1FOutside"
+  ],
+  "dims": [
+   72,
+   54
+  ]
+ },
+ "MtMortar_2F": {
+  "balls": [
+   {
+    "x": 16,
+    "y": 9,
+    "script": "MtMortar_2F_EventScript_Item_Iron",
+    "hideflag": "FLAG_ITEM_MTMORTAR3_IRON",
+    "elev": 0,
+    "tile": [
+     729,
+     0,
+     4
+    ],
+    "hns_item": "ITEM_IRON",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_IRON",
+     "end"
+    ]
+   },
+   {
+    "x": 29,
+    "y": 9,
+    "script": "MtMortar_2F_EventScript_Item_MaxRevive",
+    "hideflag": "FLAG_ITEM_MTMORTAR3_MAX_REVIVE",
+    "elev": 0,
+    "tile": [
+     729,
+     0,
+     4
+    ],
+    "hns_item": "ITEM_MAX_REVIVE",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_MAX_REVIVE",
+     "end"
+    ]
+   },
+   {
+    "x": 9,
+    "y": 15,
+    "script": "MtMortar_2F_EventScript_Item_Ether",
+    "hideflag": "FLAG_ITEM_MTMORTAR3_ETHER",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_ETHER",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_ETHER",
+     "end"
+    ]
+   },
+   {
+    "x": 19,
+    "y": 21,
+    "script": "MtMortar_2F_EventScript_Item_RareCandy",
+    "hideflag": "FLAG_ITEM_MTMORTAR3_RARE_CANDY",
+    "elev": 0,
+    "tile": [
+     729,
+     0,
+     4
+    ],
+    "hns_item": "ITEM_RARE_CANDY",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_RARE_CANDY",
+     "end"
+    ]
+   },
+   {
+    "x": 28,
+    "y": 26,
+    "script": "MtMortar_2F_EventScript_Item_DragonScale",
+    "hideflag": "FLAG_ITEM_MTMORTAR3_DRAGON_SCALE",
+    "elev": 0,
+    "tile": [
+     730,
+     0,
+     4
+    ],
+    "hns_item": "ITEM_DRAGON_SCALE",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_DRAGON_SCALE",
+     "end"
+    ]
+   },
+   {
+    "x": 2,
+    "y": 37,
+    "script": "MtMortar_2F_EventScript_Item_Elixir",
+    "hideflag": "FLAG_ITEM_MTMORTAR3_ELIXIR",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_ELIXIR",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_ELIXIR",
+     "end"
+    ]
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "cl_balls": [
+   {
+    "x": 28,
+    "y": 22,
+    "item": "MAX_POTION",
+    "qty": 1,
+    "cl": "MountMortar2FInside",
+    "dims": [
+     40,
+     36
+    ]
+   },
+   {
+    "x": 2,
+    "y": 33,
+    "item": "RARE_CANDY",
+    "qty": 1,
+    "cl": "MountMortar2FInside",
+    "dims": [
+     40,
+     36
+    ]
+   },
+   {
+    "x": 19,
+    "y": 17,
+    "item": "ETHER",
+    "qty": 1,
+    "cl": "MountMortar2FInside",
+    "dims": [
+     40,
+     36
+    ]
+   },
+   {
+    "x": 16,
+    "y": 5,
+    "item": "DRAGON_SCALE",
+    "qty": 1,
+    "cl": "MountMortar2FInside",
+    "dims": [
+     40,
+     36
+    ]
+   },
+   {
+    "x": 9,
+    "y": 11,
+    "item": "ELIXER",
+    "qty": 1,
+    "cl": "MountMortar2FInside",
+    "dims": [
+     40,
+     36
+    ]
+   },
+   {
+    "x": 28,
+    "y": 5,
+    "item": "ESCAPE_ROPE",
+    "qty": 1,
+    "cl": "MountMortar2FInside",
+    "dims": [
+     40,
+     36
+    ]
+   }
+  ],
+  "cl_hidden": [
+   {
+    "x": 24,
+    "y": 8,
+    "item": "FULL_RESTORE",
+    "cl": "MountMortar2FInside",
+    "dims": [
+     40,
+     36
+    ]
+   }
+  ],
+  "cl_maps": [
+   "MountMortar2FInside"
+  ],
+  "dims": [
+   40,
+   40
+  ]
+ },
+ "MtMortar_B1F": {
+  "balls": [
+   {
+    "x": 4,
+    "y": 16,
+    "script": "MtMortar_B1F_EventScript_Item_PPUp",
+    "hideflag": "FLAG_ITEM_MTMORTAR4_PP_UP",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_PP_UP",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_PP_UP",
+     "end"
+    ]
+   },
+   {
+    "x": 21,
+    "y": 26,
+    "script": "MtMortar_B1F_EventScript_Item_MaxRevive",
+    "hideflag": "FLAG_ITEM_MTMORTAR4_MAX_REVIVE",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_MAX_REVIVE",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_MAX_REVIVE",
+     "end"
+    ]
+   },
+   {
+    "x": 29,
+    "y": 12,
+    "script": "MtMortar_B1F_EventScript_Item_Carbos",
+    "hideflag": "FLAG_ITEM_MTMORTAR4_CARBOS",
+    "elev": 0,
+    "tile": [
+     723,
+     0,
+     4
+    ],
+    "hns_item": "ITEM_CARBOS",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_CARBOS",
+     "end"
+    ]
+   },
+   {
+    "x": 34,
+    "y": 24,
+    "script": "MtMortar_B1F_EventScript_Item_MaxEther",
+    "hideflag": "FLAG_ITEM_MTMORTAR4_MAX_ETHER",
+    "elev": 0,
+    "tile": [
+     724,
+     0,
+     4
+    ],
+    "hns_item": "ITEM_MAX_ETHER",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_MAX_ETHER",
+     "end"
+    ]
+   },
+   {
+    "x": 33,
+    "y": 4,
+    "script": "MtMortar_B1F_EventScript_Item_HyperPotion",
+    "hideflag": "FLAG_ITEM_MTMORTAR4_HYPER_POTION",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_HYPER_POTION",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_HYPER_POTION",
+     "end"
+    ]
+   }
+  ],
+  "rocks": [],
+  "boulders": [
+   {
+    "x": 9,
+    "y": 10,
+    "script": "EventScript_StrengthBoulder",
+    "hideflag": "0",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ]
+   }
+  ],
+  "trees": [],
+  "cuts": [],
+  "cl_balls": [
+   {
+    "x": 29,
+    "y": 12,
+    "item": "HYPER_POTION",
+    "qty": 1,
+    "cl": "MountMortarB1F",
+    "dims": [
+     40,
+     36
+    ]
+   },
+   {
+    "x": 4,
+    "y": 16,
+    "item": "CARBOS",
+    "qty": 1,
+    "cl": "MountMortarB1F",
+    "dims": [
+     40,
+     36
+    ]
+   },
+   {
+    "x": 16,
+    "y": 4,
+    "item": "TM_CURSE",
+    "qty": 1,
+    "cl": "MountMortarB1F",
+    "dims": [
+     40,
+     36
+    ]
+   },
+   {
+    "x": 34,
+    "y": 24,
+    "item": "FULL_RESTORE",
+    "qty": 1,
+    "cl": "MountMortarB1F",
+    "dims": [
+     40,
+     36
+    ]
+   },
+   {
+    "x": 32,
+    "y": 3,
+    "item": "MAX_ETHER",
+    "qty": 1,
+    "cl": "MountMortarB1F",
+    "dims": [
+     40,
+     36
+    ]
+   },
+   {
+    "x": 21,
+    "y": 26,
+    "item": "PP_UP",
+    "qty": 1,
+    "cl": "MountMortarB1F",
+    "dims": [
+     40,
+     36
+    ]
+   }
+  ],
+  "cl_hidden": [
+   {
+    "x": 4,
+    "y": 6,
+    "item": "MAX_REVIVE",
+    "cl": "MountMortarB1F",
+    "dims": [
+     40,
+     36
+    ]
+   }
+  ],
+  "cl_maps": [
+   "MountMortarB1F"
+  ],
+  "dims": [
+   40,
+   36
+  ]
+ },
+ "MtSilver_1F_ItemRoom": {
+  "balls": [
+   {
+    "x": 10,
+    "y": 7,
+    "script": "MtSilver_1F_WaterfallRoom_EventScript_SpellTag",
+    "hideflag": "FLAG_ITEM_MTSILVER_SPELL_TAG",
+    "elev": 0,
+    "tile": [
+     729,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_SPELL_TAG",
+    "qty": 1,
+    "cmds": []
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "cl_balls": [
+   {
+    "x": 6,
+    "y": 3,
+    "item": "MAX_REVIVE",
+    "qty": 1,
+    "cl": "SilverCaveItemRooms",
+    "dims": [
+     20,
+     18
+    ]
+   },
+   {
+    "x": 15,
+    "y": 11,
+    "item": "FULL_RESTORE",
+    "qty": 1,
+    "cl": "SilverCaveItemRooms",
+    "dims": [
+     20,
+     18
+    ]
+   }
+  ],
+  "cl_hidden": [],
+  "cl_maps": [
+   "SilverCaveItemRooms"
+  ],
+  "dims": [
+   20,
+   20
+  ]
+ },
+ "MtSilver_1F_WaterfallRoom": {
+  "balls": [
+   {
+    "x": 9,
+    "y": 23,
+    "script": "MtSilver_1F_WaterfallRoom_EventScript_FullRestore",
+    "hideflag": "FLAG_ITEM_MTSILVER_FULLRESTORE",
+    "elev": 0,
+    "tile": [
+     733,
+     0,
+     4
+    ],
+    "hns_item": "ITEM_FULL_RESTORE",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_FULL_RESTORE",
+     "end"
+    ]
+   },
+   {
+    "x": 42,
+    "y": 35,
+    "script": "MtSilver_1F_WaterfallRoom_EventScript_MaxPotion",
+    "hideflag": "FLAG_ITEM_MTSILVER_MAXPOTION",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_MAX_POTION",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_MAX_POTION",
+     "end"
+    ]
+   },
+   {
+    "x": 49,
+    "y": 11,
+    "script": "MtSilver_1F_WaterfallRoom_EventScript_DireHit",
+    "hideflag": "FLAG_ITEM_MTSILVER_DIREHIT",
+    "elev": 0,
+    "tile": [
+     657,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_DIRE_HIT",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_DIRE_HIT",
+     "end"
+    ]
+   },
+   {
+    "x": 9,
+    "y": 35,
+    "script": "MtSilver_1F_WaterfallRoom_EventScript_UltraBall",
+    "hideflag": "FLAG_ITEM_MTSILVER_ULTRABALL",
+    "elev": 0,
+    "tile": [
+     657,
+     0,
+     4
+    ],
+    "hns_item": "ITEM_ULTRA_BALL",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_ULTRA_BALL",
+     "end"
+    ]
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "cl_balls": [
+   {
+    "x": 4,
+    "y": 9,
+    "item": "MAX_ELIXER",
+    "qty": 1,
+    "cl": "SilverCaveRoom1",
+    "dims": [
+     20,
+     36
+    ]
+   },
+   {
+    "x": 15,
+    "y": 29,
+    "item": "PROTEIN",
+    "qty": 1,
+    "cl": "SilverCaveRoom1",
+    "dims": [
+     20,
+     36
+    ]
+   },
+   {
+    "x": 5,
+    "y": 30,
+    "item": "ESCAPE_ROPE",
+    "qty": 1,
+    "cl": "SilverCaveRoom1",
+    "dims": [
+     20,
+     36
+    ]
+   },
+   {
+    "x": 7,
+    "y": 18,
+    "item": "ULTRA_BALL",
+    "qty": 1,
+    "cl": "SilverCaveRoom1",
+    "dims": [
+     20,
+     36
+    ]
+   }
+  ],
+  "cl_hidden": [
+   {
+    "x": 16,
+    "y": 23,
+    "item": "DIRE_HIT",
+    "cl": "SilverCaveRoom1",
+    "dims": [
+     20,
+     36
+    ]
+   },
+   {
+    "x": 17,
+    "y": 12,
+    "item": "ULTRA_BALL",
+    "cl": "SilverCaveRoom1",
+    "dims": [
+     20,
+     36
+    ]
+   }
+  ],
+  "cl_maps": [
+   "SilverCaveRoom1"
+  ],
+  "dims": [
+   60,
+   50
+  ]
+ },
+ "MtSilver_2F": {
+  "balls": [],
+  "rocks": [
+   {
+    "x": 48,
+    "y": 3,
+    "script": "EventScript_RockSmash",
+    "hideflag": "FLAG_TEMP_5",
+    "elev": 0,
+    "tile": [
+     732,
+     0,
+     3
+    ]
+   },
+   {
+    "x": 47,
+    "y": 2,
+    "script": "EventScript_RockSmash",
+    "hideflag": "FLAG_TEMP_4",
+    "elev": 0,
+    "tile": [
+     729,
+     0,
+     3
+    ]
+   },
+   {
+    "x": 3,
+    "y": 26,
+    "script": "EventScript_RockSmash",
+    "hideflag": "FLAG_TEMP_3",
+    "elev": 0,
+    "tile": [
+     730,
+     0,
+     3
+    ]
+   },
+   {
+    "x": 3,
+    "y": 25,
+    "script": "EventScript_RockSmash",
+    "hideflag": "FLAG_TEMP_2",
+    "elev": 0,
+    "tile": [
+     730,
+     0,
+     3
+    ]
+   },
+   {
+    "x": 3,
+    "y": 24,
+    "script": "EventScript_RockSmash",
+    "hideflag": "FLAG_TEMP_1",
+    "elev": 0,
+    "tile": [
+     730,
+     0,
+     3
+    ]
+   }
+  ],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "cl_balls": [
+   {
+    "x": 24,
+    "y": 10,
+    "item": "CALCIUM",
+    "qty": 1,
+    "cl": "SilverCaveRoom2",
+    "dims": [
+     30,
+     36
+    ]
+   },
+   {
+    "x": 22,
+    "y": 24,
+    "item": "ULTRA_BALL",
+    "qty": 1,
+    "cl": "SilverCaveRoom2",
+    "dims": [
+     30,
+     36
+    ]
+   },
+   {
+    "x": 4,
+    "y": 20,
+    "item": "PP_UP",
+    "qty": 1,
+    "cl": "SilverCaveRoom2",
+    "dims": [
+     30,
+     36
+    ]
+   }
+  ],
+  "cl_hidden": [
+   {
+    "x": 14,
+    "y": 31,
+    "item": "MAX_POTION",
+    "cl": "SilverCaveRoom2",
+    "dims": [
+     30,
+     36
+    ]
+   }
+  ],
+  "cl_maps": [
+   "SilverCaveRoom2"
+  ],
+  "dims": [
+   51,
+   51
+  ]
+ },
+ "MtSilver_Snow": {
+  "balls": [
+   {
+    "x": 10,
+    "y": 40,
+    "script": "MtSilver_Snow_EventScript_RareCandy",
+    "hideflag": "FLAG_ITEM_MTSILVER_RARECANDY",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_RARE_CANDY",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_RARE_CANDY",
+     "end"
+    ]
+   },
+   {
+    "x": 31,
+    "y": 41,
+    "script": "MtSilver_Snow_EventScript_NevermeltIce",
+    "hideflag": "FLAG_ITEM_MTSILVER_NERVERMELTICE",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_NEVER_MELT_ICE",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_NEVER_MELT_ICE",
+     "end"
+    ]
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "cl_balls": [],
+  "cl_hidden": [
+   {
+    "x": 9,
+    "y": 25,
+    "item": "FULL_RESTORE",
+    "cl": "SilverCaveOutside",
+    "dims": [
+     40,
+     36
+    ]
+   }
+  ],
+  "cl_maps": [
+   "SilverCaveOutside"
+  ],
+  "dims": [
+   55,
+   64
+  ]
+ },
+ "NationalPark_BugContest": {
+  "balls": [],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "cl_balls": [
+   {
+    "x": 35,
+    "y": 12,
+    "item": "PARLYZ_HEAL",
+    "qty": 1,
+    "cl": "NationalParkBugContest",
+    "dims": [
+     40,
+     54
+    ]
+   },
+   {
+    "x": 1,
+    "y": 43,
+    "item": "TM_DIG",
+    "qty": 1,
+    "cl": "NationalParkBugContest",
+    "dims": [
+     40,
+     54
+    ]
+   }
+  ],
+  "cl_hidden": [
+   {
+    "x": 6,
+    "y": 47,
+    "item": "FULL_HEAL",
+    "cl": "NationalParkBugContest",
+    "dims": [
+     40,
+     54
+    ]
+   }
+  ],
+  "cl_maps": [
+   "NationalParkBugContest"
+  ],
+  "dims": [
+   48,
+   56
+  ]
+ },
+ "NationalPark_Normal": {
+  "balls": [
+   {
+    "x": 3,
+    "y": 43,
+    "script": "NationalPark_Normal_EventScript_TM_Dig",
+    "hideflag": "FLAG_ITEM_NATIONAL_PARK_TM_DIG",
+    "elev": 0,
+    "tile": [
+     12,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_TM_DIG",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_TM_DIG",
+     "end"
+    ]
+   },
+   {
+    "x": 39,
+    "y": 15,
+    "script": "NationalPark_Normal_EventScript_Item_Soothe_Bell",
+    "hideflag": "FLAG_ITEM_NATIONAL_PARK_SOOTHE_BELL",
+    "elev": 0,
+    "tile": [
+     17,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_SOOTHE_BELL",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_SOOTHE_BELL",
+     "end"
+    ]
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [
+   {
+    "x": 26,
+    "y": 3,
+    "script": "EventScript_CutTree",
+    "hideflag": "FLAG_TEMP_1",
+    "elev": 0,
+    "tile": [
+     8,
+     0,
+     3
+    ]
+   }
+  ],
+  "cl_balls": [
+   {
+    "x": 35,
+    "y": 12,
+    "item": "GOLD_LEAF",
+    "qty": 1,
+    "cl": "NationalPark",
+    "dims": [
+     40,
+     54
+    ]
+   },
+   {
+    "x": 1,
+    "y": 43,
+    "item": "TM_DIG",
+    "qty": 1,
+    "cl": "NationalPark",
+    "dims": [
+     40,
+     54
+    ]
+   }
+  ],
+  "cl_hidden": [
+   {
+    "x": 6,
+    "y": 47,
+    "item": "FULL_HEAL",
+    "cl": "NationalPark",
+    "dims": [
+     40,
+     54
+    ]
+   }
+  ],
+  "cl_maps": [
+   "NationalPark"
+  ],
+  "dims": [
+   48,
+   56
+  ]
+ },
+ "NewBarkTown_Lab": {
+  "balls": [
+   {
+    "x": 8,
+    "y": 4,
+    "script": "NewBarkTown_Lab_EventScript_ChikoritaBall",
+    "hideflag": "FLAG_HIDE_CHIKORITABALL",
+    "elev": 0,
+    "tile": [
+     680,
+     1,
+     0
+    ],
+    "hns_item": null,
+    "qty": 1,
+    "cmds": [
+     "lock",
+     "goto_if_set FLAG_SYS_POKEMON_GET, NewBarkTown_Lab_EventScript_ShouldntTouch",
+     "goto_if_eq VAR_NEWBARKTOWN_LABSTATE, 1, NewBarkTown_Lab_EventScript_ChikoritaBall_Choice",
+     "msgbox NewBarkTown_Lab_Text_ShouldntTouch, MSGBOX_DEFAULT",
+     "release",
+     "closemessage",
+     "end"
+    ]
+   },
+   {
+    "x": 9,
+    "y": 4,
+    "script": "NewBarkTown_Lab_EventScript_CyndaquilBall",
+    "hideflag": "FLAG_HIDE_CYNDAQUILBALL",
+    "elev": 0,
+    "tile": [
+     681,
+     1,
+     0
+    ],
+    "hns_item": null,
+    "qty": 1,
+    "cmds": [
+     "lock",
+     "goto_if_set FLAG_SYS_POKEMON_GET, NewBarkTown_Lab_EventScript_ShouldntTouch",
+     "goto_if_eq VAR_NEWBARKTOWN_LABSTATE, 1, NewBarkTown_Lab_EventScript_CyndaquilBall_Choice",
+     "msgbox NewBarkTown_Lab_Text_ShouldntTouch, MSGBOX_DEFAULT",
+     "closemessage",
+     "release",
+     "end"
+    ]
+   },
+   {
+    "x": 10,
+    "y": 4,
+    "script": "NewBarkTown_Lab_EventScript_TotodileBall",
+    "hideflag": "FLAG_HIDE_TOTODILEBALL",
+    "elev": 0,
+    "tile": [
+     682,
+     1,
+     0
+    ],
+    "hns_item": null,
+    "qty": 1,
+    "cmds": [
+     "lock",
+     "goto_if_set FLAG_SYS_POKEMON_GET, NewBarkTown_Lab_EventScript_ShouldntTouch",
+     "goto_if_eq VAR_NEWBARKTOWN_LABSTATE, 1, NewBarkTown_Lab_EventScript_TotodileBall_Choice",
+     "msgbox NewBarkTown_Lab_Text_ShouldntTouch, MSGBOX_DEFAULT",
+     "release",
+     "closemessage",
+     "end"
+    ]
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "cl_balls": [],
+  "cl_hidden": [],
+  "cl_maps": [],
+  "dims": [
+   40,
+   14
+  ]
+ },
+ "OlivineCity_Lighthouse": {
+  "balls": [
+   {
+    "x": 149,
+    "y": 3,
+    "script": "OlivineLighthouse_EventScript_Item_Protein",
+    "hideflag": "FLAG_ITEM_LIGHTHOUSE_PROTEIN",
+    "elev": 0,
+    "tile": [
+     644,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_PROTEIN",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_PROTEIN",
+     "end"
+    ]
+   },
+   {
+    "x": 135,
+    "y": 14,
+    "script": "OlivineLighthouse_EventScript_Item_HyperPotion",
+    "hideflag": "FLAG_ITEM_LIGHTHOUSE_HYPER_POTION",
+    "elev": 0,
+    "tile": [
+     644,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_HYPER_POTION",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_HYPER_POTION",
+     "end"
+    ]
+   },
+   {
+    "x": 125,
+    "y": 15,
+    "script": "OlivineCity_EventScript_Item_Shockwave",
+    "hideflag": "FLAG_ITEM_OLIVINE_TM_SHOCKWAVE",
+    "elev": 0,
+    "tile": [
+     644,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_TM_SHOCK_WAVE",
+    "qty": 1,
+    "cmds": []
+   },
+   {
+    "x": 119,
+    "y": 13,
+    "script": "OlivineLighthouse_EventScript_Item_RareCandy",
+    "hideflag": "FLAG_ITEM_LIGHTHOUSE_RARE_CANDY",
+    "elev": 0,
+    "tile": [
+     644,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_RARE_CANDY",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_RARE_CANDY",
+     "end"
+    ]
+   },
+   {
+    "x": 66,
+    "y": 3,
+    "script": "OlivineLighthouse_EventScript_Item_Ether",
+    "hideflag": "FLAG_ITEM_LIGHTHOUSE_ETHER",
+    "elev": 0,
+    "tile": [
+     652,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_ETHER",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_ETHER",
+     "end"
+    ]
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "cl_balls": [
+   {
+    "x": 8,
+    "y": 2,
+    "item": "ETHER",
+    "qty": 1,
+    "cl": "OlivineLighthouse3F",
+    "dims": [
+     20,
+     18
+    ]
+   },
+   {
+    "x": 15,
+    "y": 12,
+    "item": "RARE_CANDY",
+    "qty": 1,
+    "cl": "OlivineLighthouse5F",
+    "dims": [
+     20,
+     18
+    ]
+   },
+   {
+    "x": 6,
+    "y": 15,
+    "item": "SUPER_REPEL",
+    "qty": 1,
+    "cl": "OlivineLighthouse5F",
+    "dims": [
+     20,
+     18
+    ]
+   },
+   {
+    "x": 2,
+    "y": 13,
+    "item": "TM_SWAGGER",
+    "qty": 1,
+    "cl": "OlivineLighthouse5F",
+    "dims": [
+     20,
+     18
+    ]
+   },
+   {
+    "x": 3,
+    "y": 4,
+    "item": "SUPER_POTION",
+    "qty": 1,
+    "cl": "OlivineLighthouse6F",
+    "dims": [
+     20,
+     18
+    ]
+   }
+  ],
+  "cl_hidden": [
+   {
+    "x": 3,
+    "y": 13,
+    "item": "HYPER_POTION",
+    "cl": "OlivineLighthouse5F",
+    "dims": [
+     20,
+     18
+    ]
+   }
+  ],
+  "cl_maps": [
+   "OlivineLighthouse3F",
+   "OlivineLighthouse5F",
+   "OlivineLighthouse6F"
+  ],
+  "dims": [
+   170,
+   20
+  ]
+ },
+ "RocketHideout_B1F": {
+  "balls": [
+   {
+    "x": 50,
+    "y": 12,
+    "script": "RocketHideout_B1F_EventScript_Item_HyperPotion",
+    "hideflag": "FLAG_ITEM_ROCKETHIDEOUT1_HYPER_POTION",
+    "elev": 0,
+    "tile": null,
+    "hns_item": "ITEM_HYPER_POTION",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_HYPER_POTION",
+     "end"
+    ]
+   },
+   {
+    "x": 21,
+    "y": 13,
+    "script": "RocketHideout_B1F_EventScript_Item_Revive",
+    "hideflag": "FLAG_ITEM_ROCKETHIDEOUT1_REVIVE",
+    "elev": 0,
+    "tile": [
+     642,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_REVIVE",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_REVIVE",
+     "end"
+    ]
+   },
+   {
+    "x": 42,
+    "y": 16,
+    "script": "RocketHideout_B1F_EventScript_Item_BigNugget",
+    "hideflag": "FLAG_ITEM_ROCKETHIDEOUT1_BIG_NUGGET",
+    "elev": 0,
+    "tile": null,
+    "hns_item": "ITEM_BIG_NUGGET",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_BIG_NUGGET",
+     "end"
+    ]
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "cl_balls": [
+   {
+    "x": 27,
+    "y": 6,
+    "item": "HYPER_POTION",
+    "qty": 1,
+    "cl": "TeamRocketBaseB1F",
+    "dims": [
+     30,
+     18
+    ]
+   },
+   {
+    "x": 14,
+    "y": 15,
+    "item": "NUGGET",
+    "qty": 1,
+    "cl": "TeamRocketBaseB1F",
+    "dims": [
+     30,
+     18
+    ]
+   },
+   {
+    "x": 21,
+    "y": 12,
+    "item": "GUARD_SPEC",
+    "qty": 1,
+    "cl": "TeamRocketBaseB1F",
+    "dims": [
+     30,
+     18
+    ]
+   }
+  ],
+  "cl_hidden": [
+   {
+    "x": 3,
+    "y": 11,
+    "item": "REVIVE",
+    "cl": "TeamRocketBaseB1F",
+    "dims": [
+     30,
+     18
+    ]
+   }
+  ],
+  "cl_maps": [
+   "TeamRocketBaseB1F"
+  ],
+  "dims": [
+   28,
+   34
+  ]
+ },
+ "RocketHideout_B2F": {
+  "balls": [
+   {
+    "x": 3,
+    "y": 17,
+    "script": "RocketHideout_EventScript_Item_Thief",
+    "hideflag": "FLAG_ITEM_ROCKETHIDEOUT2_TM_THIEF",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_TM_THIEF",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_TM_THIEF",
+     "end"
+    ]
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "cl_balls": [
+   {
+    "x": 3,
+    "y": 10,
+    "item": "TM_THIEF",
+    "qty": 1,
+    "cl": "TeamRocketBaseB2F",
+    "dims": [
+     30,
+     18
+    ]
+   }
+  ],
+  "cl_hidden": [
+   {
+    "x": 26,
+    "y": 7,
+    "item": "FULL_HEAL",
+    "cl": "TeamRocketBaseB2F",
+    "dims": [
+     30,
+     18
+    ]
+   }
+  ],
+  "cl_maps": [
+   "TeamRocketBaseB2F"
+  ],
+  "dims": [
+   32,
+   22
+  ]
+ },
+ "RocketHideout_B3F": {
+  "balls": [
+   {
+    "x": 34,
+    "y": 13,
+    "script": "RocketHideout_B3F_EventScript_Item_Protein",
+    "hideflag": "FLAG_ITEM_ROCKETHIDEOUT3_PROTEIN",
+    "elev": 0,
+    "tile": null,
+    "hns_item": "ITEM_PROTEIN",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_PROTEIN",
+     "end"
+    ]
+   },
+   {
+    "x": 22,
+    "y": 4,
+    "script": "RocketHideout_B3F_EventScript_Item_IceHeal",
+    "hideflag": "FLAG_ITEM_ROCKETHIDEOUT3_ICE_HEAL",
+    "elev": 0,
+    "tile": null,
+    "hns_item": "ITEM_ICE_HEAL",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_ICE_HEAL",
+     "end"
+    ]
+   },
+   {
+    "x": 16,
+    "y": 13,
+    "script": "RocketHideout_B3F_EventScript_Item_HyperPotion",
+    "hideflag": "FLAG_ITEM_ROCKETHIDEOUT3_HYPER_POTION",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_HYPER_POTION",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_HYPER_POTION",
+     "end"
+    ]
+   },
+   {
+    "x": 3,
+    "y": 16,
+    "script": "RocketHideout_B3F_EventScript_Item_GuardSpec",
+    "hideflag": "FLAG_ITEM_ROCKETHIDEOUT3_GUARD_SPEC",
+    "elev": 0,
+    "tile": [
+     681,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_GUARD_SPEC",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_GUARD_SPEC",
+     "end"
+    ]
+   },
+   {
+    "x": 1,
+    "y": 16,
+    "script": "RocketHideout_B3F_EventScript_Item_FullHeal",
+    "hideflag": "FLAG_ITEM_ROCKETHIDEOUT3_FULL_HEAL",
+    "elev": 0,
+    "tile": [
+     642,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_FULL_HEAL",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_FULL_HEAL",
+     "end"
+    ]
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "cl_balls": [
+   {
+    "x": 1,
+    "y": 12,
+    "item": "PROTEIN",
+    "qty": 1,
+    "cl": "TeamRocketBaseB3F",
+    "dims": [
+     30,
+     18
+    ]
+   },
+   {
+    "x": 3,
+    "y": 12,
+    "item": "X_SPECIAL",
+    "qty": 1,
+    "cl": "TeamRocketBaseB3F",
+    "dims": [
+     30,
+     18
+    ]
+   },
+   {
+    "x": 28,
+    "y": 9,
+    "item": "FULL_HEAL",
+    "qty": 1,
+    "cl": "TeamRocketBaseB3F",
+    "dims": [
+     30,
+     18
+    ]
+   },
+   {
+    "x": 17,
+    "y": 2,
+    "item": "ICE_HEAL",
+    "qty": 1,
+    "cl": "TeamRocketBaseB3F",
+    "dims": [
+     30,
+     18
+    ]
+   },
+   {
+    "x": 14,
+    "y": 10,
+    "item": "ULTRA_BALL",
+    "qty": 1,
+    "cl": "TeamRocketBaseB3F",
+    "dims": [
+     30,
+     18
+    ]
+   }
+  ],
+  "cl_hidden": [],
+  "cl_maps": [
+   "TeamRocketBaseB3F"
+  ],
+  "dims": [
+   22,
+   27
+  ]
+ },
+ "RuinsOfAlph_B1F": {
+  "balls": [
+   {
+    "x": 21,
+    "y": 4,
+    "script": "RuinsOfAlph_PuzzleAndRewardChambers_EventScript_DomeFossil",
+    "hideflag": "FLAG_ITEM_DOME_FOSSIL",
+    "elev": 0,
+    "tile": [
+     648,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_DOME_FOSSIL",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_DOME_FOSSIL",
+     "end"
+    ]
+   },
+   {
+    "x": 21,
+    "y": 21,
+    "script": "RuinsOfAlph_PuzzleAndRewardChambers_EventScript_OldAmber",
+    "hideflag": "FLAG_ITEM_OLD_AMBER",
+    "elev": 0,
+    "tile": [
+     648,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_OLD_AMBER",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_OLD_AMBER",
+     "end"
+    ]
+   },
+   {
+    "x": 5,
+    "y": 21,
+    "script": "RuinsOfAlph_PuzzleAndRewardChambers_EventScript_HelixFossil",
+    "hideflag": "FLAG_ITEM_HELIX_FOSSIL",
+    "elev": 0,
+    "tile": [
+     648,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_HELIX_FOSSIL",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_HELIX_FOSSIL",
+     "end"
+    ]
+   },
+   {
+    "x": 5,
+    "y": 4,
+    "script": "RuinsOfAlph_PuzzleAndRewardChambers_EventScript_GSBALL",
+    "hideflag": "FLAG_ITEM_GS_BALL",
+    "elev": 0,
+    "tile": [
+     701,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_GS_BALL",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_GS_BALL",
+     "end"
+    ]
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "cl_balls": [],
+  "cl_hidden": [],
+  "cl_maps": [],
+  "dims": [
+   29,
+   32
+  ]
+ },
+ "RuinsOfAlph_PuzzleAndRewardChambers": {
+  "balls": [
+   {
+    "x": 3,
+    "y": 38,
+    "script": "RuinsOfAlph_EventScript_Item_LumBerry1",
+    "hideflag": "FLAG_ITEM_RUINSOFALPH_LUM_BERRY_1",
+    "elev": 0,
+    "tile": [
+     777,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_LUM_BERRY",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_LUM_BERRY",
+     "end"
+    ]
+   },
+   {
+    "x": 6,
+    "y": 38,
+    "script": "RuinsOfAlph_EventScript_Item_Charcoal",
+    "hideflag": "FLAG_ITEM_RUINSOFALPH_CHARCOAL",
+    "elev": 0,
+    "tile": [
+     777,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_CHARCOAL",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_CHARCOAL",
+     "end"
+    ]
+   },
+   {
+    "x": 3,
+    "y": 41,
+    "script": "RuinsOfAlph_EventScript_Item_MaxRevive1",
+    "hideflag": "FLAG_ITEM_RUINSOFALPH_MAX_REVIVE_1",
+    "elev": 0,
+    "tile": [
+     777,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_MAX_REVIVE",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_MAX_REVIVE",
+     "end"
+    ]
+   },
+   {
+    "x": 6,
+    "y": 41,
+    "script": "RuinsOfAlph_EventScript_Item_SacredAsh",
+    "hideflag": "FLAG_ITEM_RUINSOFALPH_SACRED_ASH",
+    "elev": 0,
+    "tile": [
+     777,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_SACRED_ASH",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_SACRED_ASH",
+     "end"
+    ]
+   },
+   {
+    "x": 19,
+    "y": 55,
+    "script": "RuinsOfAlph_EventScript_Item_HealPowder1",
+    "hideflag": "FLAG_ITEM_RUINSOFALPH_HEAL_POWDER_1",
+    "elev": 0,
+    "tile": [
+     777,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_HEAL_POWDER",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_HEAL_POWDER",
+     "end"
+    ]
+   },
+   {
+    "x": 22,
+    "y": 55,
+    "script": "RuinsOfAlph_EventScript_Item_EnergyRoot",
+    "hideflag": "FLAG_ITEM_RUINSOFALPH_ENERGY_ROOT",
+    "elev": 0,
+    "tile": [
+     777,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_ENERGY_ROOT",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_ENERGY_ROOT",
+     "end"
+    ]
+   },
+   {
+    "x": 19,
+    "y": 58,
+    "script": "RuinsOfAlph_EventScript_Item_SitrusBerry2",
+    "hideflag": "FLAG_ITEM_RUINSOFALPH_SITRUS_BERRY_2",
+    "elev": 0,
+    "tile": [
+     777,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_SITRUS_BERRY",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_SITRUS_BERRY",
+     "end"
+    ]
+   },
+   {
+    "x": 22,
+    "y": 58,
+    "script": "RuinsOfAlph_EventScript_Item_MoonStone",
+    "hideflag": "FLAG_ITEM_RUINSOFALPH_MOON_STONE",
+    "elev": 0,
+    "tile": [
+     777,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_MOON_STONE",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_MOON_STONE",
+     "end"
+    ]
+   },
+   {
+    "x": 22,
+    "y": 41,
+    "script": "RuinsOfAlph_EventScript_Item_PechaBerry",
+    "hideflag": "FLAG_ITEM_RUINSOFALPH_PECHA_BERRY",
+    "elev": 0,
+    "tile": [
+     777,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_PECHA_BERRY",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_PECHA_BERRY",
+     "end"
+    ]
+   },
+   {
+    "x": 22,
+    "y": 38,
+    "script": "RuinsOfAlph_EventScript_Item_EnergyPowder",
+    "hideflag": "FLAG_ITEM_RUINSOFALPH_ENERGY_POWDER",
+    "elev": 0,
+    "tile": [
+     777,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_ENERGY_POWDER",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_ENERGY_POWDER",
+     "end"
+    ]
+   },
+   {
+    "x": 19,
+    "y": 38,
+    "script": "RuinsOfAlph_EventScript_Item_HealPowder2",
+    "hideflag": "FLAG_ITEM_RUINSOFALPH_HEAL_POWDER_2",
+    "elev": 0,
+    "tile": [
+     777,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_HEAL_POWDER",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_HEAL_POWDER",
+     "end"
+    ]
+   },
+   {
+    "x": 19,
+    "y": 41,
+    "script": "RuinsOfAlph_EventScript_Item_OranBerry",
+    "hideflag": "FLAG_ITEM_RUINSOFALPH_ORAN_BERRY",
+    "elev": 0,
+    "tile": [
+     777,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_ORAN_BERRY",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_ORAN_BERRY",
+     "end"
+    ]
+   },
+   {
+    "x": 6,
+    "y": 58,
+    "script": "RuinsOfAlph_EventScript_Item_WaterStone",
+    "hideflag": "FLAG_ITEM_RUINSOFALPH_WATER_STONE",
+    "elev": 0,
+    "tile": [
+     777,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_WATER_STONE",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_WATER_STONE",
+     "end"
+    ]
+   },
+   {
+    "x": 6,
+    "y": 55,
+    "script": "RuinsOfAlph_EventScript_Item_StarPiece",
+    "hideflag": "FLAG_ITEM_RUINSOFALPH_STAR_PIECE",
+    "elev": 0,
+    "tile": [
+     777,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_STAR_PIECE",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_STAR_PIECE",
+     "end"
+    ]
+   },
+   {
+    "x": 3,
+    "y": 55,
+    "script": "RuinsOfAlph_EventScript_Item_Stardust",
+    "hideflag": "FLAG_ITEM_RUINSOFALPH_STARDUST",
+    "elev": 0,
+    "tile": [
+     777,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_STARDUST",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_STARDUST",
+     "end"
+    ]
+   },
+   {
+    "x": 3,
+    "y": 58,
+    "script": "RuinsOfAlph_EventScript_Item_LumBerry2",
+    "hideflag": "FLAG_ITEM_RUINSOFALPH_LUM_BERRY_2",
+    "elev": 0,
+    "tile": [
+     777,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_LUM_BERRY",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_LUM_BERRY",
+     "end"
+    ]
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "cl_balls": [
+   {
+    "x": 2,
+    "y": 6,
+    "item": "GOLD_BERRY",
+    "qty": 1,
+    "cl": "RuinsOfAlphAerodactylItemRoom",
+    "dims": [
+     8,
+     10
+    ]
+   },
+   {
+    "x": 5,
+    "y": 6,
+    "item": "SUN_STONE",
+    "qty": 1,
+    "cl": "RuinsOfAlphAerodactylItemRoom",
+    "dims": [
+     8,
+     10
+    ]
+   },
+   {
+    "x": 2,
+    "y": 4,
+    "item": "NUGGET",
+    "qty": 1,
+    "cl": "RuinsOfAlphAerodactylItemRoom",
+    "dims": [
+     8,
+     10
+    ]
+   },
+   {
+    "x": 5,
+    "y": 4,
+    "item": "SHARP_BEAK",
+    "qty": 1,
+    "cl": "RuinsOfAlphAerodactylItemRoom",
+    "dims": [
+     8,
+     10
+    ]
+   },
+   {
+    "x": 2,
+    "y": 6,
+    "item": "GOLD_BERRY",
+    "qty": 1,
+    "cl": "RuinsOfAlphHoOhItemRoom",
+    "dims": [
+     8,
+     10
+    ]
+   },
+   {
+    "x": 5,
+    "y": 6,
+    "item": "MYSTERYBERRY",
+    "qty": 1,
+    "cl": "RuinsOfAlphHoOhItemRoom",
+    "dims": [
+     8,
+     10
+    ]
+   },
+   {
+    "x": 2,
+    "y": 4,
+    "item": "KINGS_ROCK",
+    "qty": 1,
+    "cl": "RuinsOfAlphHoOhItemRoom",
+    "dims": [
+     8,
+     10
+    ]
+   },
+   {
+    "x": 5,
+    "y": 4,
+    "item": "SPELL_TAG",
+    "qty": 1,
+    "cl": "RuinsOfAlphHoOhItemRoom",
+    "dims": [
+     8,
+     10
+    ]
+   },
+   {
+    "x": 2,
+    "y": 6,
+    "item": "MIRACLEBERRY",
+    "qty": 1,
+    "cl": "RuinsOfAlphKabutoItemRoom",
+    "dims": [
+     8,
+     10
+    ]
+   },
+   {
+    "x": 5,
+    "y": 6,
+    "item": "BERRY_JUICE",
+    "qty": 1,
+    "cl": "RuinsOfAlphKabutoItemRoom",
+    "dims": [
+     8,
+     10
+    ]
+   },
+   {
+    "x": 2,
+    "y": 4,
+    "item": "MOON_STONE",
+    "qty": 1,
+    "cl": "RuinsOfAlphKabutoItemRoom",
+    "dims": [
+     8,
+     10
+    ]
+   },
+   {
+    "x": 5,
+    "y": 4,
+    "item": "POISON_BARB",
+    "qty": 1,
+    "cl": "RuinsOfAlphKabutoItemRoom",
+    "dims": [
+     8,
+     10
+    ]
+   },
+   {
+    "x": 2,
+    "y": 6,
+    "item": "MYSTERYBERRY",
+    "qty": 1,
+    "cl": "RuinsOfAlphOmanyteItemRoom",
+    "dims": [
+     8,
+     10
+    ]
+   },
+   {
+    "x": 5,
+    "y": 6,
+    "item": "TWISTEDSPOON",
+    "qty": 1,
+    "cl": "RuinsOfAlphOmanyteItemRoom",
+    "dims": [
+     8,
+     10
+    ]
+   },
+   {
+    "x": 2,
+    "y": 4,
+    "item": "NUGGET",
+    "qty": 1,
+    "cl": "RuinsOfAlphOmanyteItemRoom",
+    "dims": [
+     8,
+     10
+    ]
+   },
+   {
+    "x": 5,
+    "y": 4,
+    "item": "MIRACLEBERRY",
+    "qty": 1,
+    "cl": "RuinsOfAlphOmanyteItemRoom",
+    "dims": [
+     8,
+     10
+    ]
+   }
+  ],
+  "cl_hidden": [],
+  "cl_maps": [
+   "RuinsOfAlphAerodactylItemRoom",
+   "RuinsOfAlphHoOhItemRoom",
+   "RuinsOfAlphKabutoItemRoom",
+   "RuinsOfAlphOmanyteItemRoom"
+  ],
+  "dims": [
+   26,
+   68
+  ]
+ },
+ "SlowpokeWell_B1F": {
+  "balls": [
+   {
+    "x": 22,
+    "y": 6,
+    "script": "SlowpokeWell_B1F_EventScript_Item_Super_Potion_1",
+    "hideflag": "FLAG_ITEM_SLOWPOKE_WELL_SUPER_POTION",
+    "elev": 0,
+    "tile": [
+     737,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_SUPER_POTION",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_SUPER_POTION",
+     "end"
+    ]
+   },
+   {
+    "x": 12,
+    "y": 15,
+    "script": "SlowpokeWell_B1F_EventScript_Item_Super_Potion_2",
+    "hideflag": "FLAG_ITEM_SLOWPOKE_WELL_SUPER_POTION2",
+    "elev": 0,
+    "tile": [
+     889,
+     0,
+     4
+    ],
+    "hns_item": "ITEM_SUPER_POTION",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_SUPER_POTION",
+     "end"
+    ]
+   },
+   {
+    "x": 21,
+    "y": 15,
+    "script": "SlowpokeWell_B1F_EventScript_Item_Great_Ball",
+    "hideflag": "FLAG_ITEM_SLOWPOKE_WELL_GREAT_BALL",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_GREAT_BALL",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_GREAT_BALL",
+     "end"
+    ]
+   },
+   {
+    "x": 23,
+    "y": 21,
+    "script": "SlowpokeWell_B1F_EventScript_Item_Full_Heal",
+    "hideflag": "FLAG_ITEM_SLOWPOKE_WELL_FULL_HEAL",
+    "elev": 0,
+    "tile": [
+     738,
+     0,
+     5
+    ],
+    "hns_item": "ITEM_FULL_HEAL",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_FULL_HEAL",
+     "end"
+    ]
+   }
+  ],
+  "rocks": [],
+  "boulders": [
+   {
+    "x": 10,
+    "y": 3,
+    "script": "EventScript_StrengthBoulder",
+    "hideflag": "0",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ]
+   }
+  ],
+  "trees": [],
+  "cuts": [],
+  "cl_balls": [
+   {
+    "x": 10,
+    "y": 3,
+    "item": "SUPER_POTION",
+    "qty": 1,
+    "cl": "SlowpokeWellB1F",
+    "dims": [
+     20,
+     18
+    ]
+   }
+  ],
+  "cl_hidden": [],
+  "cl_maps": [
+   "SlowpokeWellB1F"
+  ],
+  "dims": [
+   32,
+   32
+  ]
+ },
+ "SlowpokeWell_B2F": {
+  "balls": [
+   {
+    "x": 22,
+    "y": 10,
+    "script": "SlowpokeWell_EventScript_Item_Kings_Rock",
+    "hideflag": "FLAG_ITEM_SLOWPOKE_WELL_KINGS_ROCK",
+    "elev": 0,
+    "tile": [
+     729,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_KINGS_ROCK",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_KINGS_ROCK",
+     "end"
+    ]
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "cl_balls": [
+   {
+    "x": 15,
+    "y": 5,
+    "item": "TM_RAIN_DANCE",
+    "qty": 1,
+    "cl": "SlowpokeWellB2F",
+    "dims": [
+     20,
+     18
+    ]
+   }
+  ],
+  "cl_hidden": [],
+  "cl_maps": [
+   "SlowpokeWellB2F"
+  ],
+  "dims": [
+   34,
+   30
+  ]
+ },
+ "SproutTower_1F": {
+  "balls": [
+   {
+    "x": 19,
+    "y": 7,
+    "script": "SproutTower_1F_EventScript_ItemParalyzeHeal",
+    "hideflag": "FLAG_ITEM_SPROUT_TOWER_PARALYZE_HEAL",
+    "elev": 0,
+    "tile": [
+     568,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_PARALYZE_HEAL",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_PARALYZE_HEAL",
+     "end"
+    ]
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "cl_balls": [
+   {
+    "x": 16,
+    "y": 7,
+    "item": "PARLYZ_HEAL",
+    "qty": 1,
+    "cl": "SproutTower1F",
+    "dims": [
+     20,
+     16
+    ]
+   }
+  ],
+  "cl_hidden": [],
+  "cl_maps": [
+   "SproutTower1F"
+  ],
+  "dims": [
+   25,
+   25
+  ]
+ },
+ "SproutTower_2F": {
+  "balls": [
+   {
+    "x": 1,
+    "y": 2,
+    "script": "SproutTower_2F_EventScript_Xdefend",
+    "hideflag": "FLAG_ITEM_SPROUT_TOWER_X_DEFEND",
+    "elev": 0,
+    "tile": [
+     802,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_X_DEFEND",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_X_DEFEND",
+     "end"
+    ]
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "cl_balls": [
+   {
+    "x": 3,
+    "y": 1,
+    "item": "X_ACCURACY",
+    "qty": 1,
+    "cl": "SproutTower2F",
+    "dims": [
+     20,
+     16
+    ]
+   }
+  ],
+  "cl_hidden": [],
+  "cl_maps": [
+   "SproutTower2F"
+  ],
+  "dims": [
+   25,
+   25
+  ]
+ },
+ "SproutTower_3F": {
+  "balls": [
+   {
+    "x": 16,
+    "y": 3,
+    "script": "SproutTower_3F_EventScript_EscapeRope",
+    "hideflag": "FLAG_ITEM_SPROUT_TOWER_ESCAPE_ROPE",
+    "elev": 0,
+    "tile": [
+     804,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_ESCAPE_ROPE",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_ESCAPE_ROPE",
+     "end"
+    ]
+   },
+   {
+    "x": 7,
+    "y": 16,
+    "script": "SproutTower_3F_EventScript_Potion",
+    "hideflag": "FLAG_ITEM_SPROUT_TOWER_POTION",
+    "elev": 0,
+    "tile": [
+     804,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_POTION",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_POTION",
+     "end"
+    ]
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "cl_balls": [
+   {
+    "x": 6,
+    "y": 14,
+    "item": "POTION",
+    "qty": 1,
+    "cl": "SproutTower3F",
+    "dims": [
+     20,
+     16
+    ]
+   },
+   {
+    "x": 14,
+    "y": 1,
+    "item": "ESCAPE_ROPE",
+    "qty": 1,
+    "cl": "SproutTower3F",
+    "dims": [
+     20,
+     16
+    ]
+   }
+  ],
+  "cl_hidden": [],
+  "cl_maps": [
+   "SproutTower3F"
+  ],
+  "dims": [
+   25,
+   25
+  ]
+ },
+ "TinTower_3F": {
+  "balls": [
+   {
+    "x": 4,
+    "y": 16,
+    "script": "TinTower_3F_EvetScript_Item_FullHeal",
+    "hideflag": "FLAG_ITEM_TIN_TOWER_3F_FULL_HEAL",
+    "elev": 0,
+    "tile": [
+     568,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_FULL_HEAL",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_FULL_HEAL",
+     "end"
+    ]
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "cl_balls": [
+   {
+    "x": 3,
+    "y": 14,
+    "item": "FULL_HEAL",
+    "qty": 1,
+    "cl": "TinTower3F",
+    "dims": [
+     20,
+     18
+    ]
+   }
+  ],
+  "cl_hidden": [],
+  "cl_maps": [
+   "TinTower3F"
+  ],
+  "dims": [
+   21,
+   18
+  ]
+ },
+ "TinTower_4F": {
+  "balls": [
+   {
+    "x": 10,
+    "y": 9,
+    "script": "TinTower_4F_EventScript_Item_MaxPotion",
+    "hideflag": "FLAG_ITEM_TIN_TOWER_4F_MAX_POTION",
+    "elev": 0,
+    "tile": [
+     803,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_MAX_POTION",
+    "qty": 1,
+    "cmds": []
+   },
+   {
+    "x": 15,
+    "y": 17,
+    "script": "TinTower_4F_EventScript_Item_EscapeRope",
+    "hideflag": "FLAG_ITEM_TIN_TOWER_4F_ESCAPE_ROPE",
+    "elev": 0,
+    "tile": [
+     568,
+     0,
+     0
+    ],
+    "hns_item": "ITEM_ESCAPE_ROPE",
+    "qty": 1,
+    "cmds": []
+   },
+   {
+    "x": 1,
+    "y": 15,
+    "script": "TinTower_4F_EventScript_Item_UltraBall",
+    "hideflag": "FLAG_ITEM_TIN_TOWER_4F_ULTRA_BALL",
+    "elev": 0,
+    "tile": [
+     803,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_ULTRA_BALL",
+    "qty": 1,
+    "cmds": []
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "cl_balls": [
+   {
+    "x": 14,
+    "y": 10,
+    "item": "ULTRA_BALL",
+    "qty": 1,
+    "cl": "TinTower4F",
+    "dims": [
+     20,
+     18
+    ]
+   },
+   {
+    "x": 17,
+    "y": 14,
+    "item": "PP_UP",
+    "qty": 1,
+    "cl": "TinTower4F",
+    "dims": [
+     20,
+     18
+    ]
+   },
+   {
+    "x": 2,
+    "y": 12,
+    "item": "ESCAPE_ROPE",
+    "qty": 1,
+    "cl": "TinTower4F",
+    "dims": [
+     20,
+     18
+    ]
+   }
+  ],
+  "cl_hidden": [
+   {
+    "x": 11,
+    "y": 6,
+    "item": "MAX_POTION",
+    "cl": "TinTower4F",
+    "dims": [
+     20,
+     18
+    ]
+   }
+  ],
+  "cl_maps": [
+   "TinTower4F"
+  ],
+  "dims": [
+   22,
+   18
+  ]
+ },
+ "TinTower_5F": {
+  "balls": [
+   {
+    "x": 9,
+    "y": 11,
+    "script": "TinTower_5F_EventScript_Item_RareCandy",
+    "hideflag": "FLAG_ITEM_TIN_TOWER_5F_RARE_CANDY",
+    "elev": 0,
+    "tile": [
+     804,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_RARE_CANDY",
+    "qty": 1,
+    "cmds": []
+   },
+   {
+    "x": 16,
+    "y": 2,
+    "script": "TinTower_5F_EventScript_Item_Carbos",
+    "hideflag": "FLAG_ITEM_TIN_TOWER_5F_CARBOS",
+    "elev": 0,
+    "tile": [
+     804,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_CARBOS",
+    "qty": 1,
+    "cmds": []
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "cl_balls": [
+   {
+    "x": 9,
+    "y": 9,
+    "item": "RARE_CANDY",
+    "qty": 1,
+    "cl": "TinTower5F",
+    "dims": [
+     20,
+     18
+    ]
+   }
+  ],
+  "cl_hidden": [
+   {
+    "x": 16,
+    "y": 14,
+    "item": "FULL_RESTORE",
+    "cl": "TinTower5F",
+    "dims": [
+     20,
+     18
+    ]
+   },
+   {
+    "x": 3,
+    "y": 15,
+    "item": "CARBOS",
+    "cl": "TinTower5F",
+    "dims": [
+     20,
+     18
+    ]
+   }
+  ],
+  "cl_maps": [
+   "TinTower5F"
+  ],
+  "dims": [
+   22,
+   18
+  ]
+ },
+ "TinTower_6F": {
+  "balls": [
+   {
+    "x": 7,
+    "y": 10,
+    "script": "TinTower_5F_EventScript_Item_MaxPotion",
+    "hideflag": "FLAG_ITEM_TIN_TOWER_5F_MAX_POTION",
+    "elev": 0,
+    "tile": [
+     781,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_MAX_POTION",
+    "qty": 1,
+    "cmds": []
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "cl_balls": [
+   {
+    "x": 8,
+    "y": 8,
+    "item": "MAX_POTION",
+    "qty": 1,
+    "cl": "TinTower6F",
+    "dims": [
+     20,
+     18
+    ]
+   }
+  ],
+  "cl_hidden": [],
+  "cl_maps": [
+   "TinTower6F"
+  ],
+  "dims": [
+   22,
+   18
+  ]
+ },
+ "TinTower_7F": {
+  "balls": [
+   {
+    "x": 14,
+    "y": 4,
+    "script": "TinTower_7F_EventScript_Item_MaxRevive",
+    "hideflag": "FLAG_ITEM_TIN_TOWER_7F_MAX_REVIVE",
+    "elev": 0,
+    "tile": [
+     573,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_MAX_REVIVE",
+    "qty": 1,
+    "cmds": []
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "cl_balls": [
+   {
+    "x": 16,
+    "y": 1,
+    "item": "MAX_REVIVE",
+    "qty": 1,
+    "cl": "TinTower7F",
+    "dims": [
+     20,
+     18
+    ]
+   }
+  ],
+  "cl_hidden": [],
+  "cl_maps": [
+   "TinTower7F"
+  ],
+  "dims": [
+   22,
+   18
+  ]
+ },
+ "TinTower_8F": {
+  "balls": [
+   {
+    "x": 9,
+    "y": 4,
+    "script": "TinTower_8F_EventScript_Item_FullRestore",
+    "hideflag": "FLAG_ITEM_TIN_TOWER_8F_FULL_RESTORE",
+    "elev": 0,
+    "tile": [
+     573,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_FULL_RESTORE",
+    "qty": 1,
+    "cmds": []
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "cl_balls": [
+   {
+    "x": 7,
+    "y": 13,
+    "item": "NUGGET",
+    "qty": 1,
+    "cl": "TinTower8F",
+    "dims": [
+     20,
+     18
+    ]
+   },
+   {
+    "x": 11,
+    "y": 6,
+    "item": "MAX_ELIXER",
+    "qty": 1,
+    "cl": "TinTower8F",
+    "dims": [
+     20,
+     18
+    ]
+   },
+   {
+    "x": 3,
+    "y": 1,
+    "item": "FULL_RESTORE",
+    "qty": 1,
+    "cl": "TinTower8F",
+    "dims": [
+     20,
+     18
+    ]
+   }
+  ],
+  "cl_hidden": [],
+  "cl_maps": [
+   "TinTower8F"
+  ],
+  "dims": [
+   22,
+   18
+  ]
+ },
+ "TinTower_9F": {
+  "balls": [
+   {
+    "x": 11,
+    "y": 10,
+    "script": "TinTower_8F_EventScript_Item_MaxElixir",
+    "hideflag": "FLAG_ITEM_TIN_TOWER_8F_MAX_ELIXIR",
+    "elev": 0,
+    "tile": [
+     803,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_MAX_ELIXIR",
+    "qty": 1,
+    "cmds": []
+   },
+   {
+    "x": 6,
+    "y": 15,
+    "script": "TinTower_8F_EventScript_Item_BigNugget",
+    "hideflag": "FLAG_ITEM_TIN_TOWER_8F_BIG_NUGGET",
+    "elev": 0,
+    "tile": [
+     804,
+     0,
+     3
+    ],
+    "hns_item": null,
+    "qty": 1,
+    "cmds": []
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "cl_balls": [
+   {
+    "x": 9,
+    "y": 1,
+    "item": "HP_UP",
+    "qty": 1,
+    "cl": "TinTower9F",
+    "dims": [
+     20,
+     18
+    ]
+   }
+  ],
+  "cl_hidden": [],
+  "cl_maps": [
+   "TinTower9F"
+  ],
+  "dims": [
+   21,
+   18
+  ]
+ },
+ "TohjoFalls_Cavern": {
+  "balls": [
+   {
+    "x": 15,
+    "y": 11,
+    "script": "TohjoFalls_Cavern_EventScript_HeartScale",
+    "hideflag": "FLAG_ITEM_TOHJOFALLS_HEART_SCALE",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_HEART_SCALE",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_HEART_SCALE",
+     "end"
+    ]
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "cl_balls": [
+   {
+    "x": 2,
+    "y": 6,
+    "item": "MOON_STONE",
+    "qty": 1,
+    "cl": "TohjoFalls",
+    "dims": [
+     30,
+     18
+    ]
+   }
+  ],
+  "cl_hidden": [],
+  "cl_maps": [
+   "TohjoFalls"
+  ],
+  "dims": [
+   78,
+   30
+  ]
+ },
+ "TohjoFalls_GiovanniRoom": {
+  "balls": [],
+  "rocks": [
+   {
+    "x": 2,
+    "y": 6,
+    "script": "EventScript_RockSmash",
+    "hideflag": "FLAG_TEMP_6",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ]
+   },
+   {
+    "x": 3,
+    "y": 4,
+    "script": "EventScript_RockSmash",
+    "hideflag": "FLAG_TEMP_3",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ]
+   },
+   {
+    "x": 3,
+    "y": 8,
+    "script": "EventScript_RockSmash",
+    "hideflag": "FLAG_TEMP_5",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ]
+   },
+   {
+    "x": 8,
+    "y": 5,
+    "script": "EventScript_RockSmash",
+    "hideflag": "FLAG_TEMP_4",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ]
+   },
+   {
+    "x": 8,
+    "y": 2,
+    "script": "EventScript_RockSmash",
+    "hideflag": "FLAG_TEMP_2",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ]
+   },
+   {
+    "x": 7,
+    "y": 2,
+    "script": "EventScript_RockSmash",
+    "hideflag": "FLAG_TEMP_1",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ]
+   },
+   {
+    "x": 8,
+    "y": 8,
+    "script": "EventScript_RockSmash",
+    "hideflag": "FLAG_TEMP_6",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ]
+   }
+  ],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "cl_balls": [],
+  "cl_hidden": [],
+  "cl_maps": [],
+  "dims": [
+   11,
+   11
+  ]
+ },
+ "UnionCave_1F": {
+  "balls": [
+   {
+    "x": 7,
+    "y": 3,
+    "script": "UnionCave_1F_EventScript_Item_Potion",
+    "hideflag": "FLAG_ITEM_UNION_CAVE_POTION",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_POTION",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_POTION",
+     "end"
+    ]
+   },
+   {
+    "x": 11,
+    "y": 18,
+    "script": "UnionCave_1F_EventScript_Item_Awakening",
+    "hideflag": "FLAG_ITEM_UNION_CAVE_AWAKENING",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_AWAKENING",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_AWAKENING",
+     "end"
+    ]
+   },
+   {
+    "x": 32,
+    "y": 32,
+    "script": "UnionCave_1F_EventScript_Item_GreatBall",
+    "hideflag": "FLAG_ITEM_UNION_CAVE_GREAT_BALL",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_GREAT_BALL",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_GREAT_BALL",
+     "end"
+    ]
+   },
+   {
+    "x": 22,
+    "y": 55,
+    "script": "UnionCave_1F_EventScript_Item_Xattack",
+    "hideflag": "FLAG_ITEM_UNION_CAVE_X_ATTACK",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_X_ATTACK",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_X_ATTACK",
+     "end"
+    ]
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "cl_balls": [
+   {
+    "x": 17,
+    "y": 21,
+    "item": "GREAT_BALL",
+    "qty": 1,
+    "cl": "UnionCave1F",
+    "dims": [
+     20,
+     36
+    ]
+   },
+   {
+    "x": 4,
+    "y": 2,
+    "item": "X_ATTACK",
+    "qty": 1,
+    "cl": "UnionCave1F",
+    "dims": [
+     20,
+     36
+    ]
+   },
+   {
+    "x": 4,
+    "y": 17,
+    "item": "POTION",
+    "qty": 1,
+    "cl": "UnionCave1F",
+    "dims": [
+     20,
+     36
+    ]
+   },
+   {
+    "x": 12,
+    "y": 33,
+    "item": "AWAKENING",
+    "qty": 1,
+    "cl": "UnionCave1F",
+    "dims": [
+     20,
+     36
+    ]
+   }
+  ],
+  "cl_hidden": [],
+  "cl_maps": [
+   "UnionCave1F"
+  ],
+  "dims": [
+   48,
+   60
+  ]
+ },
+ "UnionCave_B1F": {
+  "balls": [
+   {
+    "x": 14,
+    "y": 3,
+    "script": "UnionCave_B1F_EventScript_Item_SecretPower",
+    "hideflag": "FLAG_ITEM_UNION_CAVE_SECRET_POWER",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_TM_SECRET_POWER",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_TM_SECRET_POWER",
+     "end"
+    ]
+   },
+   {
+    "x": 2,
+    "y": 18,
+    "script": "UnionCave_B1F_EventScript_Item_Xdefend",
+    "hideflag": "FLAG_ITEM_UNION_CAVE_X_DEFEND",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_X_DEFEND",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_X_DEFEND",
+     "end"
+    ]
+   }
+  ],
+  "rocks": [],
+  "boulders": [
+   {
+    "x": 11,
+    "y": 11,
+    "script": "EventScript_StrengthBoulder",
+    "hideflag": "0",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ]
+   },
+   {
+    "x": 17,
+    "y": 5,
+    "script": "EventScript_StrengthBoulder",
+    "hideflag": "0",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ]
+   }
+  ],
+  "trees": [],
+  "cuts": [],
+  "cl_balls": [
+   {
+    "x": 2,
+    "y": 16,
+    "item": "TM_SWIFT",
+    "qty": 1,
+    "cl": "UnionCaveB1F",
+    "dims": [
+     20,
+     36
+    ]
+   },
+   {
+    "x": 17,
+    "y": 23,
+    "item": "X_DEFEND",
+    "qty": 1,
+    "cl": "UnionCaveB1F",
+    "dims": [
+     20,
+     36
+    ]
+   }
+  ],
+  "cl_hidden": [],
+  "cl_maps": [
+   "UnionCaveB1F"
+  ],
+  "dims": [
+   48,
+   48
+  ]
+ },
+ "UnionCave_B2F": {
+  "balls": [
+   {
+    "x": 23,
+    "y": 2,
+    "script": "UnionCave_B2F_EventScript_Item_Ether",
+    "hideflag": "FLAG_ITEM_UNION_CAVE_ETHER",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_ETHER",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_ETHER",
+     "end"
+    ]
+   },
+   {
+    "x": 16,
+    "y": 21,
+    "script": "UnionCave_B2F_EventScript_Item_MaxRevive",
+    "hideflag": "FLAG_ITEM_UNION_CAVE_MAXREVIVE",
+    "elev": 0,
+    "tile": [
+     657,
+     0,
+     4
+    ],
+    "hns_item": "ITEM_MAX_REVIVE",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_MAX_REVIVE",
+     "end"
+    ]
+   },
+   {
+    "x": 3,
+    "y": 12,
+    "script": "UnionCave_B2F_EventScript_Item_HyperPotion",
+    "hideflag": "FLAG_ITEM_UNION_CAVE_HYPERPOTION",
+    "elev": 0,
+    "tile": [
+     657,
+     0,
+     4
+    ],
+    "hns_item": "ITEM_HYPER_POTION",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_HYPER_POTION",
+     "end"
+    ]
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "cl_balls": [
+   {
+    "x": 16,
+    "y": 2,
+    "item": "ELIXER",
+    "qty": 1,
+    "cl": "UnionCaveB2F",
+    "dims": [
+     20,
+     36
+    ]
+   },
+   {
+    "x": 12,
+    "y": 19,
+    "item": "HYPER_POTION",
+    "qty": 1,
+    "cl": "UnionCaveB2F",
+    "dims": [
+     20,
+     36
+    ]
+   }
+  ],
+  "cl_hidden": [],
+  "cl_maps": [
+   "UnionCaveB2F"
+  ],
+  "dims": [
+   40,
+   50
+  ]
+ },
+ "WhirlIslands_1F": {
+  "balls": [
+   {
+    "x": 50,
+    "y": 16,
+    "script": "WhirlIslands_1F_EventScript_Item_Rare_Candy",
+    "hideflag": "FLAG_ITEM_WHIRL_ISLANDS_1F_RARE_CANDY",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_RARE_CANDY",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_RARE_CANDY",
+     "end"
+    ]
+   },
+   {
+    "x": 15,
+    "y": 51,
+    "script": "WhirlIslands_1F_EventScript_Item_Guard_Spec",
+    "hideflag": "FLAG_ITEM_WHIRL_ISLANDS_1F_GUARD_SPEC",
+    "elev": 0,
+    "tile": [
+     657,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_GUARD_SPEC",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_GUARD_SPEC",
+     "end"
+    ]
+   },
+   {
+    "x": 51,
+    "y": 10,
+    "script": "WhirlIslands_1F_EventScript_Item_Ultra_Ball",
+    "hideflag": "FLAG_ITEM_WHIRL_ISLANDS_1F_ULTRA_BALL",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_ULTRA_BALL",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_ULTRA_BALL",
+     "end"
+    ]
+   },
+   {
+    "x": 8,
+    "y": 41,
+    "script": "WhirlIslands_1F_EventScript_Item_Full_Restore",
+    "hideflag": "FLAG_ITEM_WHIRL_ISLANDS_1F_FULL_RESTORE",
+    "elev": 0,
+    "tile": [
+     756,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_FULL_RESTORE",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_FULL_RESTORE",
+     "end"
+    ]
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "cl_balls": [
+   {
+    "x": 11,
+    "y": 11,
+    "item": "ULTRA_BALL",
+    "qty": 1,
+    "cl": "WhirlIslandNE",
+    "dims": [
+     20,
+     18
+    ]
+   },
+   {
+    "x": 15,
+    "y": 2,
+    "item": "ULTRA_BALL",
+    "qty": 1,
+    "cl": "WhirlIslandSW",
+    "dims": [
+     20,
+     18
+    ]
+   }
+  ],
+  "cl_hidden": [],
+  "cl_maps": [
+   "WhirlIslandNE",
+   "WhirlIslandSW"
+  ],
+  "dims": [
+   60,
+   60
+  ]
+ },
+ "WhirlIslands_B1F": {
+  "balls": [
+   {
+    "x": 65,
+    "y": 62,
+    "script": "WhirlIslands_B1F_EventScript_Item_Big_Nugget",
+    "hideflag": "FLAG_ITEM_WHIRL_ISLANDS_B2F_BIG_NUGGET",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_BIG_NUGGET",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_BIG_NUGGET",
+     "end"
+    ]
+   },
+   {
+    "x": 29,
+    "y": 16,
+    "script": "WhirlIslands_B1F_EventScript_Item_Full_Restore",
+    "hideflag": "FLAG_ITEM_WHIRL_ISLANDS_B2F_FULL_RESTORE",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_FULL_RESTORE",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_FULL_RESTORE",
+     "end"
+    ]
+   },
+   {
+    "x": 43,
+    "y": 27,
+    "script": "WhirlIslands_B1F_EventScript_Item_Carbos",
+    "hideflag": "FLAG_ITEM_WHIRL_ISLANDS_B2F_CARBOS",
+    "elev": 0,
+    "tile": [
+     721,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_CARBOS",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_CARBOS",
+     "end"
+    ]
+   },
+   {
+    "x": 57,
+    "y": 9,
+    "script": "WhirlIslands_B1F_EventScript_Item_Escape_Rope",
+    "hideflag": "FLAG_ITEM_WHIRL_ISLANDS_B2F_ESCAPE_ROPE",
+    "elev": 0,
+    "tile": [
+     756,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_ESCAPE_ROPE",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_ESCAPE_ROPE",
+     "end"
+    ]
+   },
+   {
+    "x": 12,
+    "y": 64,
+    "script": "WhirlIslands_B1F_EventScript_Item_Calcium",
+    "hideflag": "FLAG_ITEM_WHIRL_ISLANDS_B2F_CALCIUM",
+    "elev": 0,
+    "tile": [
+     649,
+     0,
+     4
+    ],
+    "hns_item": "ITEM_CALCIUM",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_CALCIUM",
+     "end"
+    ]
+   }
+  ],
+  "rocks": [],
+  "boulders": [
+   {
+    "x": 22,
+    "y": 66,
+    "script": "EventScript_StrengthBoulder",
+    "hideflag": "0",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ]
+   }
+  ],
+  "trees": [],
+  "cuts": [],
+  "cl_balls": [
+   {
+    "x": 7,
+    "y": 13,
+    "item": "FULL_RESTORE",
+    "qty": 1,
+    "cl": "WhirlIslandB1F",
+    "dims": [
+     40,
+     36
+    ]
+   },
+   {
+    "x": 2,
+    "y": 18,
+    "item": "CARBOS",
+    "qty": 1,
+    "cl": "WhirlIslandB1F",
+    "dims": [
+     40,
+     36
+    ]
+   },
+   {
+    "x": 33,
+    "y": 23,
+    "item": "CALCIUM",
+    "qty": 1,
+    "cl": "WhirlIslandB1F",
+    "dims": [
+     40,
+     36
+    ]
+   },
+   {
+    "x": 17,
+    "y": 8,
+    "item": "NUGGET",
+    "qty": 1,
+    "cl": "WhirlIslandB1F",
+    "dims": [
+     40,
+     36
+    ]
+   },
+   {
+    "x": 19,
+    "y": 26,
+    "item": "ESCAPE_ROPE",
+    "qty": 1,
+    "cl": "WhirlIslandB1F",
+    "dims": [
+     40,
+     36
+    ]
+   }
+  ],
+  "cl_hidden": [
+   {
+    "x": 30,
+    "y": 4,
+    "item": "RARE_CANDY",
+    "cl": "WhirlIslandB1F",
+    "dims": [
+     40,
+     36
+    ]
+   },
+   {
+    "x": 36,
+    "y": 18,
+    "item": "ULTRA_BALL",
+    "cl": "WhirlIslandB1F",
+    "dims": [
+     40,
+     36
+    ]
+   },
+   {
+    "x": 2,
+    "y": 23,
+    "item": "FULL_RESTORE",
+    "cl": "WhirlIslandB1F",
+    "dims": [
+     40,
+     36
+    ]
+   }
+  ],
+  "cl_maps": [
+   "WhirlIslandB1F"
+  ],
+  "dims": [
+   86,
+   80
+  ]
+ },
+ "WhirlIslands_B2F": {
+  "balls": [],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "cl_balls": [
+   {
+    "x": 10,
+    "y": 11,
+    "item": "FULL_RESTORE",
+    "qty": 1,
+    "cl": "WhirlIslandB2F",
+    "dims": [
+     20,
+     36
+    ]
+   },
+   {
+    "x": 6,
+    "y": 4,
+    "item": "MAX_REVIVE",
+    "qty": 1,
+    "cl": "WhirlIslandB2F",
+    "dims": [
+     20,
+     36
+    ]
+   },
+   {
+    "x": 5,
+    "y": 12,
+    "item": "MAX_ELIXER",
+    "qty": 1,
+    "cl": "WhirlIslandB2F",
+    "dims": [
+     20,
+     36
+    ]
+   }
+  ],
+  "cl_hidden": [],
+  "cl_maps": [
+   "WhirlIslandB2F"
+  ],
+  "dims": [
+   70,
+   27
+  ]
+ },
+ "WhirlIslands_Descent": {
+  "balls": [
+   {
+    "x": 59,
+    "y": 55,
+    "script": "WhirlIslands_Descent_EventScript_Item_PP_Max",
+    "hideflag": "FLAG_ITEM_WHIRL_ISLANDS_B1F_PP_MAX",
+    "elev": 0,
+    "tile": [
+     641,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_PP_MAX",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_PP_MAX",
+     "end"
+    ]
+   },
+   {
+    "x": 47,
+    "y": 29,
+    "script": "WhirlIslands_Descent_EventScript_Item_Full_Restore",
+    "hideflag": "FLAG_ITEM_WHIRL_ISLANDS_B1F_FULL_RESTORE",
+    "elev": 0,
+    "tile": [
+     749,
+     0,
+     3
+    ],
+    "hns_item": "ITEM_FULL_RESTORE",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_FULL_RESTORE",
+     "end"
+    ]
+   },
+   {
+    "x": 27,
+    "y": 10,
+    "script": "WhirlIslands_Descent_EventScript_Item_Max_Revive",
+    "hideflag": "FLAG_ITEM_WHIRL_ISLANDS_B1F_MAX_REVIVE",
+    "elev": 0,
+    "tile": [
+     747,
+     0,
+     0
+    ],
+    "hns_item": "ITEM_MAX_REVIVE",
+    "qty": 1,
+    "cmds": [
+     "finditem ITEM_MAX_REVIVE",
+     "end"
+    ]
+   }
+  ],
+  "rocks": [],
+  "boulders": [],
+  "trees": [],
+  "cuts": [],
+  "cl_balls": [],
+  "cl_hidden": [],
+  "cl_maps": [],
+  "dims": [
+   70,
+   101
+  ]
+ }
+}

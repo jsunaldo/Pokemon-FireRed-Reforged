@@ -13,9 +13,76 @@
   "weather": "WEATHER_NONE",
   "floor_number": 0,
   "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
-  "object_events": [],
+  "object_events": [
+    {
+      "local_id": "LOCALID_RA_SHOP_GRANNY",
+      "graphics_id": "OBJ_EVENT_GFX_OLD_WOMAN",
+      "x": 2,
+      "y": 5,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "MahoganyTown_Shop_EventScript_Granny",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_RA_SHOP_LANCE",
+      "graphics_id": "OBJ_EVENT_GFX_LANCE",
+      "x": 5,
+      "y": 7,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "MahoganyTown_Shop_EventScript_LanceIdle",
+      "flag": "FLAG_HIDE_MAHOGANY_SHOP_LANCE"
+    },
+    {
+      "local_id": "LOCALID_RA_SHOP_ARIANA",
+      "graphics_id": "OBJ_EVENT_GFX_ROCKET_F",
+      "x": 8,
+      "y": 4,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "MahoganyTown_Shop_EventScript_ArianaIdle",
+      "flag": "FLAG_HIDE_MAHOGANY_SHOP_ARIANA"
+    },
+    {
+      "local_id": "LOCALID_RA_SHOP_GUARD",
+      "graphics_id": "OBJ_EVENT_GFX_WORKER_M",
+      "x": 8,
+      "y": 5,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_FACE_UP",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "MahoganyTown_Shop_EventScript_Guard",
+      "flag": "FLAG_HIDE_MAHOGANY_SHOP_GUARD"
+    }
+  ],
   "bg_events": [],
-  "coord_events": [],
+  "coord_events": [
+    {
+      "type": "trigger",
+      "x": 5,
+      "y": 9,
+      "elevation": 0,
+      "var": "VAR_ROCKET_ARC",
+      "var_value": "2",
+      "script": "RA_MahoganyTown_Shop_EventScript_LanceScene"
+    }
+  ],
   "warp_events": [
     {
       "x": 5,
@@ -23,13 +90,6 @@
       "elevation": 0,
       "dest_map": "MAP_MAHOGANYTOWN",
       "dest_warp_id": "1"
-    },
-    {
-      "x": 8,
-      "y": 4,
-      "elevation": 0,
-      "dest_map": "MAP_MAHOGANY_HIDEOUT_B1F",
-      "dest_warp_id": "0"
     }
   ]
 }

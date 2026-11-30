@@ -1,5 +1,15 @@
 FuchsiaCity_Gym_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, FuchsiaCity_Gym_OnTransition
 	.byte 0
+
+@ v3 E4 round 2: after the game is cleared Koga has left for the Indigo Plateau and JANINE holds the gym (Gen 1-2 rematch tier).
+FuchsiaCity_Gym_OnTransition::
+	goto_if_unset FLAG_SYS_GAME_CLEAR, FuchsiaCity_Gym_OnTransitionEnd
+	setflag FLAG_HIDE_FUCHSIA_KOGA
+	setobjectxyperm LOCALID_FUCHSIA_GYM_JANINE, 7, 13
+	setobjectmovementtype LOCALID_FUCHSIA_GYM_JANINE, MOVEMENT_TYPE_FACE_DOWN
+FuchsiaCity_Gym_OnTransitionEnd::
+	end
 
 FuchsiaCity_Gym_EventScript_Koga::
 	famechecker FAMECHECKER_KOGA, FCPICKSTATE_COLORED, UpdatePickStateFromSpecialVar8005
@@ -92,6 +102,8 @@ FuchsiaCity_Gym_EventScript_Nate::
 
 @ FRLG Legacy: Janine, KOGA's daughter — optional tribute battle (Yellow Legacy parity).
 FuchsiaCity_Gym_EventScript_Janine::
+	goto_if_set FLAG_SYS_GAME_CLEAR, FuchsiaCity_Gym_EventScript_JanineLeaderCheck
+FuchsiaCity_Gym_EventScript_JanineTribute::
 	trainerbattle_single TRAINER_JANINE, FuchsiaCity_Gym_Text_JanineIntro, FuchsiaCity_Gym_Text_JanineDefeat
 	msgbox FuchsiaCity_Gym_Text_JaninePostBattle, MSGBOX_AUTOCLOSE
 	end
@@ -124,7 +136,7 @@ FuchsiaCity_Gym_EventScript_GymStatuePostVictory::
 FuchsiaCity_Gym_EventScript_KogaRematch::
 	msgbox FuchsiaCity_Gym_Text_KogaRematchAsk, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, FuchsiaCity_Gym_EventScript_KogaRematchDeclined
-	goto_if_set FLAG_JOHTO_CIRCUIT_CLEARED, FuchsiaCity_Gym_EventScript_KogaRematch3
+	goto_if_set FLAG_E4_ROUND2_CLEARED, FuchsiaCity_Gym_EventScript_KogaRematch3
 	goto_if_set FLAG_E4_REMATCH_CLEARED, FuchsiaCity_Gym_EventScript_KogaRematchChoice
 	goto FuchsiaCity_Gym_EventScript_KogaRematch2
 	cleartrainerflag TRAINER_LEADER_KOGA_REMATCH
@@ -164,5 +176,38 @@ FuchsiaCity_Gym_EventScript_KogaRematchChoice::
 	trainerbattle_no_intro TRAINER_LEADER_KOGA_REMATCH, FuchsiaCity_Gym_Text_KogaRematchDefeat
 	setflag FLAG_KANTO_REMATCH_KOGA
 	msgbox FuchsiaCity_Gym_Text_KogaRematchPost
+	release
+	end
+
+@ ---- v3: JANINE, Fuchsia Gym leader (rematch). Ace = the current level cap; Gen 1-2 team (Crystal Legacy), Gen 1-3 after E4 round 2. ----
+FuchsiaCity_Gym_EventScript_JanineLeaderCheck::
+	goto_if_defeated TRAINER_JANINE, FuchsiaCity_Gym_EventScript_JanineLeader
+	goto FuchsiaCity_Gym_EventScript_JanineTribute
+
+FuchsiaCity_Gym_EventScript_JanineLeader::
+	lock
+	faceplayer
+	msgbox FuchsiaCity_Gym_Text_JanineRematchAsk, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, FuchsiaCity_Gym_EventScript_JanineRematchNo
+	goto_if_set FLAG_E4_ROUND2_CLEARED, FuchsiaCity_Gym_EventScript_JanineRematch3
+	cleartrainerflag TRAINER_JANINE_G12
+	trainerbattle_no_intro TRAINER_JANINE_G12, FuchsiaCity_Gym_Text_JanineRematchDefeat
+	setflag FLAG_KANTO_REMATCH_KOGA
+	setflag FLAG_TIER_KANTO_5_G12
+	msgbox FuchsiaCity_Gym_Text_JanineRematchPost
+	release
+	end
+
+FuchsiaCity_Gym_EventScript_JanineRematch3::
+	cleartrainerflag TRAINER_JANINE_R3
+	trainerbattle_no_intro TRAINER_JANINE_R3, FuchsiaCity_Gym_Text_JanineRematchDefeat
+	setflag FLAG_KANTO_REMATCH_KOGA
+	setflag FLAG_TIER_KANTO_5_G123
+	msgbox FuchsiaCity_Gym_Text_JanineRematchPost
+	release
+	end
+
+FuchsiaCity_Gym_EventScript_JanineRematchNo::
+	msgbox FuchsiaCity_Gym_Text_JanineRematchNo
 	release
 	end

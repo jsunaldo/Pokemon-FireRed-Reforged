@@ -1,0 +1,17 @@
+{
+ "map": "RuinsOfAlph_PuzzleAndRewardChambers",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_CLERK",
+   "x": 24,
+   "y": 5,
+   "movement": "MOVEMENT_TYPE_FACE_DOWN",
+   "rx": 0,
+   "ry": 0,
+   "script": "RuinsOfAlph_PuzzleAndRewardChambers_EventScript_Receptionist"
+  }
+ ],
+ "asm": "\nRuinsOfAlph_PuzzleAndRewardChambers_EventScript_Receptionist::\n\tmsgbox RuinsOfAlph_PuzzleAndRewardChambers_Text_Receptionist, MSGBOX_NPC\n\tend\n\nRuinsOfAlph_PuzzleAndRewardChambers_Text_Receptionist:\n\t.string \"Welcome to the chambers.\\p\"\n\t.string \"The ancients drew a POK\u00e9MON on\\n\"\n\t.string \"each of these walls.\\p\"\n\t.string \"Scientists in the lab are examining\\n\"\n\t.string \"some newly found patterns.$\"\n\n",
+ "gifts": [],
+ "skips": []
+}

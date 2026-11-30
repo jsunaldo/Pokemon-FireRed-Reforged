@@ -1,0 +1,37 @@
+{
+ "map": "GoldenrodCity_DepartmentStore_2F",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_BALDING_MAN",
+   "x": 10,
+   "y": 9,
+   "movement": "MOVEMENT_TYPE_FACE_LEFT",
+   "rx": 0,
+   "ry": 0,
+   "script": "GoldenrodCity_DepartmentStore_2F_EventScript_Gent"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_WOMAN_1",
+   "x": 20,
+   "y": 9,
+   "movement": "MOVEMENT_TYPE_FACE_UP",
+   "rx": 0,
+   "ry": 0,
+   "script": "GoldenrodCity_DepartmentStore_2F_EventScript_CooltrainerF"
+  }
+ ],
+ "asm": "GoldenrodCity_DepartmentStore_2F_EventScript_Gent::\n\tmsgbox GoldenrodCity_DepartmentStore_2F_Text_Gent, MSGBOX_NPC\n\tend\n\nGoldenrodCity_DepartmentStore_2F_Text_Gent:\n\t.string \"This DEPT.STORE makes me realize\\n\"\n\t.string \"that GOLDENROD is a big city.\\p\"\n\t.string \"The selection here is unmatched\\n\"\n\t.string \"anywhere else.$\"\n\nGoldenrodCity_DepartmentStore_2F_EventScript_CooltrainerF::\n\tmsgbox GoldenrodCity_DepartmentStore_2F_Text_CooltrainerF, MSGBOX_NPC\n\tend\n\nGoldenrodCity_DepartmentStore_2F_Text_CooltrainerF:\n\t.string \"I got my ABRA at the GAME CORNER.\\p\"\n\t.string \"Now it's my best partner.$\"\n",
+ "gifts": [],
+ "skips": [
+  {
+   "index": 0,
+   "script": "LilycoveCity_DepartmentStore_2F_EventScript_ClerkLeft",
+   "why": "clerk done"
+  },
+  {
+   "index": 2,
+   "script": "GoldenrodDeptStore2_EventScript_Youngster",
+   "why": "phone"
+  }
+ ]
+}

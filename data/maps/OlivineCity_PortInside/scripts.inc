@@ -23,7 +23,8 @@ OlivinePort_Text_Youngster:
 
 OlivinePort_Text_CooltrainerF:
     .string "There are lots of POKéMON in KANTO.\p"
-    .string "I wish I could go…$"
+    .string "I hear the S.S.AQUA sails there\n"
+    .string "again. I'd love to go someday!$"
 
 OlivinePort_Text_FishingGuru2:
     .string "How many RODS do you have?\p"

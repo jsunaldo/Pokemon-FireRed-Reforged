@@ -738,12 +738,13 @@ CinnabarIsland_Gym_EventScript_OpenDoor6::
 CinnabarIsland_Gym_EventScript_BlaineRematch::
 	msgbox CinnabarIsland_Gym_Text_BlaineRematchAsk, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, CinnabarIsland_Gym_EventScript_BlaineRematchDeclined
-	goto_if_set FLAG_JOHTO_CIRCUIT_CLEARED, CinnabarIsland_Gym_EventScript_BlaineRematch3
+	goto_if_set FLAG_E4_ROUND2_CLEARED, CinnabarIsland_Gym_EventScript_BlaineRematch3
 	goto_if_set FLAG_E4_REMATCH_CLEARED, CinnabarIsland_Gym_EventScript_BlaineRematchChoice
 	goto CinnabarIsland_Gym_EventScript_BlaineRematch2
 	cleartrainerflag TRAINER_LEADER_BLAINE_REMATCH
 	trainerbattle_no_intro TRAINER_LEADER_BLAINE_REMATCH, CinnabarIsland_Gym_Text_BlaineRematchDefeat
 	setflag FLAG_KANTO_REMATCH_BLAINE
+	setflag FLAG_TIER_KANTO_7_G12
 	msgbox CinnabarIsland_Gym_Text_BlaineRematchPost
 	release
 	end
@@ -757,6 +758,7 @@ CinnabarIsland_Gym_EventScript_BlaineRematch2::
 	cleartrainerflag TRAINER_LEADER_BLAINE_REMATCH2
 	trainerbattle_no_intro TRAINER_LEADER_BLAINE_REMATCH2, CinnabarIsland_Gym_Text_BlaineRematchDefeat
 	setflag FLAG_KANTO_REMATCH_BLAINE
+	setflag FLAG_TIER_KANTO_7_G12
 	msgbox CinnabarIsland_Gym_Text_BlaineRematchPost
 	release
 	end
@@ -765,6 +767,7 @@ CinnabarIsland_Gym_EventScript_BlaineRematch3::
 	cleartrainerflag TRAINER_LEADER_BLAINE_R3
 	trainerbattle_no_intro TRAINER_LEADER_BLAINE_R3, CinnabarIsland_Gym_Text_BlaineRematchDefeat
 	setflag FLAG_KANTO_REMATCH_BLAINE
+	setflag FLAG_TIER_KANTO_7_G123
 	msgbox CinnabarIsland_Gym_Text_BlaineRematchPost
 	release
 	end
@@ -777,6 +780,7 @@ CinnabarIsland_Gym_EventScript_BlaineRematchChoice::
 	cleartrainerflag TRAINER_LEADER_BLAINE_REMATCH
 	trainerbattle_no_intro TRAINER_LEADER_BLAINE_REMATCH, CinnabarIsland_Gym_Text_BlaineRematchDefeat
 	setflag FLAG_KANTO_REMATCH_BLAINE
+	setflag FLAG_TIER_KANTO_7_G12
 	msgbox CinnabarIsland_Gym_Text_BlaineRematchPost
 	release
 	end

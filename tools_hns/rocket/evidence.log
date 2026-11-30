@@ -1,0 +1,127 @@
+05:22:42 mGBA pid 16411 port 2345
+05:22:47 booting...
+05:22:55 FAIL phase_azalea_crashed ConnectionResetError(54, 'Connection reset by peer')
+05:24:23 mGBA pid 17579 port 2345
+05:24:28 booting...
+05:24:54 FAIL phase_azalea_crashed AttributeError("'NoneType' object has no attribute 'group'")
+05:29:38 mGBA pid 44021 port 2345
+05:29:43 port 2345 owned by ['44022'], not my pid 44021: backing off
+05:32:35 mGBA pid 46927 port 2345
+05:32:40 booting...
+05:33:05 FAIL azalea_kurt_script ('Std_MsgboxDefault+0x6', 0)
+05:33:19 FAIL azalea_gramps_script ('Std_MsgboxDefault+0x6', 0)
+05:33:33 FAIL azalea_youngster_script ('Std_MsgboxDefault+0x6', 0)
+05:33:48 FAIL azalea_lass_script ('Std_MsgboxDefault+0x6', 0)
+05:33:56 PASS well_no_rockets_SlowpokeWell_B1F 0 objects, 0 coord events
+05:33:56 PASS well_no_rockets_SlowpokeWell_B2F 0 objects, 0 coord events
+05:39:14 mGBA pid 75827 port 2345
+05:39:19 booting...
+05:39:44 FAIL azalea_kurt_text AzaleaTown_KurtsHouse_EventScript_Girl+0xc
+05:40:03 FAIL azalea_gramps_text AzaleaTown_EventScript_Lass+0xc
+05:40:15 FAIL azalea_youngster_text AzaleaTown_EventScript_Lass+0xae
+05:40:26 FAIL azalea_lass_text AzaleaTown_EventScript_Lass+0x156
+05:40:34 PASS well_no_rockets_SlowpokeWell_B1F 0 objects, 0 coord events
+05:40:34 PASS well_no_rockets_SlowpokeWell_B2F 0 objects, 0 coord events
+05:45:15 mGBA pid 83528 port 2345
+05:45:20 port 2345 owned by ['83519'] (7717d74870/scratchpad/e4r2/test_2345.gba), not mine: backing off
+05:45:53 mGBA pid 84044 port 2345
+05:45:58 port 2345 owned by ['84040'] (17d74870/scratchpad/babies/test_2345.gba), not mine: backing off
+06:13:06 mGBA pid 15983 port 2345
+06:15:26 mGBA pid 21827 port 2345
+06:15:29 booting...
+06:15:53 FAIL azalea_kurt_text KURT: Hm? You want BALLs made?/You will have to wait your turn.//I lost days of work. TEAM ROCKET/stormed into the SLOWPOKE WELL and/started cutting off SLOWPOKE tails.//It was not that long ago. They h
+06:16:04 PASS azalea_gramps_text Folks say TEAM ROCKET fell apart,/yet a pack of them showed up and/raided our SLOWPOKE WELL.//A trainer named GOLD stopped them./The SLOWPOKE are back to napping.
+06:16:17 PASS azalea_youngster_text The ROCKETs were all over town the/other day, and they were mean!//Then GOLD went into the WELL and/they were gone in no time!//I want to be a trainer like GOLD/someday.
+06:16:29 PASS azalea_lass_text TEAM ROCKET disbanded not long ago,/so we never thought we would see/them again.//Thanks to GOLD, they never got the/SLOWPOKE TAILs they were after.
+06:16:41 PASS well_no_rockets_SlowpokeWell_B1F 0 objects, 0 coord events
+06:16:41 PASS well_no_rockets_SlowpokeWell_B2F 0 objects, 0 coord events
+06:19:12 mGBA pid 29221 port 2345
+06:19:15 booting...
+06:20:11 PASS lake_red_gyarados_battle enemy [130] levels [50]
+06:20:11 PASS lake_gyarados_species 130
+06:21:06 PASS lake_gyarados_gone_state1 VAR_ROCKET_ARC=1
+06:21:08 PASS lake_nugget_given nuggets 1
+06:21:10 PASS lake_lance_shown hide flags clear
+06:21:55 PASS lake_refuse_keeps_state1 VAR=1 refused=1
+06:22:32 PASS lake_accept_state2 VAR=2
+06:28:36 mGBA pid 67648 port 2345
+06:28:39 booting...
+06:31:24 PASS mahogany_scene_state3 VAR=3 pos=('MahoganyTown_Shop', 5, 9)
+06:31:27 PASS mahogany_paddle_given paddle=1
+06:31:31 PASS mahogany_stairs_sealed pos after stepping on (8,4): ('MahoganyTown_Shop', 7, 4)
+06:31:37 PASS mahogany_guard_text The stairs behind the counter are/sealed on LANCE’s orders.//The hideout down there has been/cleaned out and the transmitter is/wrecked. There is nothing left to/see.
+06:36:51 mGBA pid 45782 port 2345
+06:36:55 port 2345 owned by ['45783'] (7717d74870/scratchpad/e4r2/test_2345.gba), not mine: backing off
+06:40:18 mGBA pid 52705 port 2345
+06:40:21 booting...
+06:40:48 PASS whirl_no_paddle_blocked The water is swirling and spinning/around with a mighty roar.//Nothing in the bag could get you/across it.
+06:40:49 PASS whirl_no_paddle_stays ('Route41', 41, 46)
+06:41:03 PASS whirl_with_paddle_crosses ('Route41', 44, 46)
+06:41:56 mGBA pid 55377 port 2345
+06:41:59 booting...
+06:42:55 FAIL tower_1f_grunt_sight enemy [0, 0, 0] levels [0, 0, 0]
+06:43:07 PASS tower_3f_card_reader_blocks ('GoldenrodCity_RadioTower_3F', 29, 7)
+06:45:59 PASS tower_5f_card_key VAR=4 card=1
+06:46:05 PASS tower_3f_card_reader_open ('GoldenrodCity_RadioTower_3F', 29, 5)
+06:47:46 FAIL phase_tower_crashed RuntimeError("not idle: map=GoldenrodCity_RadioTower_5F pos=(28,7) idle=0 script=1 battle=0 at=('EventScript_DoTrainerBattle+0x4', 0)")
+06:51:56 mGBA pid 42776 port 2345
+06:51:59 booting...
+06:52:54 FAIL tower_1f_grunt_sight enemy [0, 0, 0] levels [0, 0, 0]
+06:54:34 PASS tower_3f_card_reader_blocks ('GoldenrodCity_RadioTower_3F', 29, 7)
+06:57:45 PASS tower_5f_card_key VAR=4 card=1
+06:57:50 PASS tower_3f_card_reader_open ('GoldenrodCity_RadioTower_3F', 29, 5)
+06:59:32 goto: not idle on arrival (sight trigger?) -> not idle: map=GoldenrodCity_RadioTower_5F pos=(28,7) idle=0 script=1 battle=0 at=('EventSc
+07:00:02 FAIL tower_5f_ariana_battle enemy [89, 31, 110, 34, 112] levels [60, 61, 60, 61, 62]
+07:09:08 battles seen [(110, [65, 64, 65, 64, 66])]
+07:09:08 FAIL tower_archer_giovanni_battles [(110, [65, 64, 65, 64, 66])]
+07:10:08 FAIL phase_tower_crashed RuntimeError("not idle: map=GoldenrodCity_RadioTower_5F pos=(25,13) idle=0 script=1 battle=1 at=('EventScript_DoNoIntroTrainerBattle+0xa', 0)")
+07:14:17 mGBA pid 95614 port 2345
+07:14:20 booting...
+07:15:17 FAIL tower_1f_grunt_sight pos ('GoldenrodCity_RadioTower_1F', 10, 7) enemy [0, 0, 0] levels [0, 0, 0]
+07:16:41 PASS tower_1f_grunt_talk pos ('GoldenrodCity_RadioTower_1F', 13, 7) script 1
+07:17:02 PASS tower_3f_card_reader_blocks ('GoldenrodCity_RadioTower_3F', 29, 7)
+07:19:53 PASS tower_5f_card_key VAR=4 card=1
+07:19:58 PASS tower_3f_card_reader_open ('GoldenrodCity_RadioTower_3F', 29, 5)
+07:21:40 goto: not idle on arrival (sight trigger?) -> not idle: map=GoldenrodCity_RadioTower_5F pos=(28,7) idle=0 script=1 battle=0 at=('EventSc
+07:22:11 FAIL tower_5f_ariana_battle enemy [89, 31, 110, 34, 112] levels [60, 61, 60, 61, 62]
+07:49:39 battles seen [(110, [65, 64, 65, 64, 66], 65)]
+07:49:39 FAIL tower_archer_giovanni_battles [(110, [65, 64, 65, 64, 66], 65)]
+07:50:40 FAIL phase_tower_crashed RuntimeError("not idle: map=GoldenrodCity_RadioTower_5F pos=(25,13) idle=0 script=1 battle=1 at=('EventScript_DoNoIntroTrainerBattle+0xa', 0)")
+07:50:41 mGBA pid 13011 port 2345
+07:50:44 booting...
+07:51:10 PASS azalea_kurt_text KURT: Hm? You want BALLs made?/You will have to wait your turn.//I lost days of work. TEAM ROCKET/stormed into the SLOWPOKE WELL and/started cutting off SLOWPOKE tails.//It was not that long ago. They had/only just broken up, and there they/were again!//A young trainer named GOLD went down/there and drove every one of them/out. The WELL is quiet again.//Good lad. I still owe him a BALL.
+07:51:24 PASS azalea_gramps_text Folks say TEAM ROCKET fell apart,/yet a pack of them showed up and/raided our SLOWPOKE WELL.//A trainer named GOLD stopped them./The SLOWPOKE are back to napping.
+07:51:37 PASS azalea_youngster_text The ROCKETs were all over town the/other day, and they were mean!//Then GOLD went into the WELL and/they were gone in no time!//I want to be a trainer like GOLD/someday.
+07:51:48 PASS azalea_lass_text TEAM ROCKET disbanded not long ago,/so we never thought we would see/them again.//Thanks to GOLD, they never got the/SLOWPOKE TAILs they were after.
+07:51:55 PASS well_no_rockets_SlowpokeWell_B1F 0 objects, 0 coord events
+07:51:55 PASS well_no_rockets_SlowpokeWell_B2F 0 objects, 0 coord events
+07:54:45 mGBA pid 22371 port 2345
+07:54:48 port 2345 owned by ['22367'] (17d74870/scratchpad/dialog/test_2345.gba), not mine: backing off
+07:54:55 mGBA pid 22853 port 2345
+07:54:58 booting...
+07:55:23 dbg t=0 battle=0 enemy=[0, 0, 0, 0, 0] lv=[0, 0, 0, 0, 0] ehp?=- pHp=[330, 320, 339] script=('Std_MsgboxDefault+0x6', 0)
+07:55:44 dbg t=21 battle=0 enemy=[0, 0, 0, 0, 0] lv=[0, 0, 0, 0, 0] ehp?=- pHp=[330, 320, 339] script=('EventScript_DoNoIntroTrainerBattle+0xa', 0)
+07:56:05 dbg t=41 battle=1 enemy=[110, 128, 130, 229, 80] lv=[65, 64, 65, 64, 66] ehp?=- pHp=[330, 320, 339] script=('EventScript_DoNoIntroTrainerBattle+0xa', 0)
+07:56:25 dbg t=62 battle=1 enemy=[110, 128, 130, 229, 80] lv=[65, 64, 65, 64, 66] ehp?=- pHp=[330, 320, 339] script=('EventScript_DoNoIntroTrainerBattle+0xa', 0)
+07:56:46 dbg t=82 battle=1 enemy=[110, 128, 130, 229, 80] lv=[65, 64, 65, 64, 66] ehp?=- pHp=[330, 320, 339] script=('EventScript_DoNoIntroTrainerBattle+0xa', 0)
+07:57:06 dbg t=103 battle=1 enemy=[110, 128, 130, 229, 80] lv=[65, 64, 65, 64, 66] ehp?=- pHp=[330, 320, 339] script=('EventScript_DoNoIntroTrainerBattle+0xa', 0)
+07:57:26 dbg t=123 battle=0 enemy=[110, 128, 130, 229, 80] lv=[65, 64, 65, 64, 66] ehp?=- pHp=[330, 320, 339] script=('Std_MsgboxDefault+0x6', 0)
+07:57:47 dbg t=144 battle=0 enemy=[110, 128, 130, 229, 80] lv=[65, 64, 65, 64, 66] ehp?=- pHp=[330, 320, 339] script=('EventScript_DoNoIntroTrainerBattle+0xa', 0)
+07:58:09 dbg t=165 battle=1 enemy=[115, 31, 53, 208, 34] lv=[64, 65, 65, 64, 66] ehp?=- pHp=[330, 320, 339] script=('EventScript_DoNoIntroTrainerBattle+0xa', 0)
+07:58:29 dbg t=185 battle=1 enemy=[115, 31, 53, 208, 34] lv=[64, 65, 65, 64, 66] ehp?=- pHp=[330, 320, 339] script=('EventScript_DoNoIntroTrainerBattle+0xa', 0)
+07:58:49 dbg t=206 battle=1 enemy=[115, 31, 53, 208, 34] lv=[64, 65, 65, 64, 66] ehp?=- pHp=[330, 320, 339] script=('EventScript_DoNoIntroTrainerBattle+0xa', 0)
+07:59:10 dbg t=226 battle=1 enemy=[115, 31, 53, 208, 34] lv=[64, 65, 65, 64, 66] ehp?=- pHp=[330, 320, 339] script=('EventScript_DoNoIntroTrainerBattle+0xa', 0)
+07:59:30 dbg t=246 battle=0 enemy=[115, 31, 53, 208, 34] lv=[64, 65, 65, 64, 66] ehp?=- pHp=[330, 320, 339] script=('GoldenrodCity_RadioTower_5F_EventScript_GiovanniFight+0x33', 0)
+07:59:50 dbg t=266 battle=0 enemy=[115, 31, 53, 208, 34] lv=[64, 65, 65, 64, 66] ehp?=- pHp=[330, 320, 339] script=('Std_MsgboxDefault+0x7', 0)
+08:00:11 dbg t=287 battle=0 enemy=[115, 31, 53, 208, 34] lv=[64, 65, 65, 64, 66] ehp?=- pHp=[330, 320, 339] script=('GoldenrodCity_RadioTower_5F_EventScript_GiovanniFight+0x5d', 0)
+08:00:30 battles seen [(110, [65, 64, 65, 64, 66]), (115, [64, 65, 65, 64, 66])]
+08:00:30 PASS archer_giovanni_battles [(110, [65, 64, 65, 64, 66]), (115, [64, 65, 65, 64, 66])]
+08:00:31 PASS archer_disbanded_state6 VAR=6
+08:03:26 mGBA pid 43067 port 2345
+08:03:29 booting...
+08:05:31 goto: not idle on arrival (sight trigger?) -> not idle: map=GoldenrodCity_RadioTower_5F pos=(28,7) idle=0 script=1 battle=0 at=('EventSc
+08:05:39 PASS tower_5f_ariana_battle enemy [24, 53, 45, 130, 198] levels [65, 66, 65, 66, 66]
+08:09:01 goto: not idle on arrival (sight trigger?) -> not idle: map=GoldenrodCity_RadioTower_1F pos=(10,7) idle=0 script=1 battle=0 at=('EventSc
+08:09:17 PASS tower_1f_grunt_sight pos ('GoldenrodCity_RadioTower_1F', 10, 7) enemy [20, 20, 20] levels [62, 62, 62]
+08:10:13 PASS tower_rockets_hidden hide rockets set, director shown
+08:10:17 PASS tower_real_director DIRECTOR: Programs are back on the/air. Thank you again, ?À!

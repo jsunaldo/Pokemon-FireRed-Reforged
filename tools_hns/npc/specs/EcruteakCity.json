@@ -1,0 +1,62 @@
+{
+ "map": "EcruteakCity",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_LASS",
+   "x": 35,
+   "y": 43,
+   "movement": "MOVEMENT_TYPE_LOOK_AROUND",
+   "rx": 0,
+   "ry": 0,
+   "script": "EcruteakCity_EventScript_Lass"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_OLD_MAN_2",
+   "x": 51,
+   "y": 34,
+   "movement": "MOVEMENT_TYPE_FACE_DOWN_AND_LEFT",
+   "rx": 0,
+   "ry": 0,
+   "script": "EcruteakCity_EventScript_SageRight"
+  }
+ ],
+ "asm": "EcruteakCity_EventScript_Lass::\n\tmsgbox EcruteakCity_Text_Lass, MSGBOX_NPC\n\tend\n\nEcruteakCity_Text_Lass:\n\t.string \"I'm going to practice at the DANCE\\n\"\n\t.string \"THEATER. Care to join me?$\"\n\nEcruteakCity_EventScript_SageRight::\n\tmsgbox EcruteakCity_Text_SageRight, MSGBOX_NPC\n\tend\n\nEcruteakCity_Text_SageRight:\n\t.string \"Ah, young one. The KIMONO GIRLS\\n\"\n\t.string \"dance in the DANCE THEATER.\\p\"\n\t.string \"Their grace is a sight worth\\n\"\n\t.string \"seeing, even for a CHAMPION.$\"\n",
+ "gifts": [],
+ "skips": [
+  {
+   "index": 1,
+   "script": "EcruteakCity_EventScript_SageGym",
+   "why": "plot"
+  },
+  {
+   "index": 3,
+   "script": "EcruteakCity_EventScript_Gramps",
+   "why": "burned-tower/tin-tower lore"
+  },
+  {
+   "index": 4,
+   "script": "EcruteakCity_EventScript_SageTower",
+   "why": "burned-tower legend"
+  },
+  {
+   "index": 5,
+   "script": "EcruteakCity_EventScrip_Man",
+   "why": "plot (Ampharos flag)"
+  },
+  {
+   "index": 6,
+   "script": "EcruteakCity_EventScript_Girl",
+   "why": "burned-tower/beasts"
+  },
+  {
+   "index": 31,
+   "script": "EcruteakCity_EventScript_Youngster",
+   "why": "excluded (Lake of Rage)"
+  },
+  {
+   "index": 32,
+   "script": "NULL",
+   "why": "plot (Silver)"
+  }
+ ]
+}

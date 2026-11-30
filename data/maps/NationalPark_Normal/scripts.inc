@@ -70,3 +70,30 @@ NationalPark_Normal_Text_PokefanmWilliam_Beaten:
 NationalPark_Normal_Text_PokefanmWilliam_After:
 	.string "I lost the battle, but my POKéMON win\n"
 	.string "the prize for being most lovely.$"
+
+@ ---- v3-npc ambient NPCs (tools_hns/npc/specs) BEGIN ----
+NationalPark_Normal_EventScript_Lass::
+	msgbox NationalPark_Normal_Text_Lass, MSGBOX_NPC
+	end
+
+NationalPark_Normal_Text_Lass:
+	.string "Look! Check out my bag!\p"
+	.string "I printed out my favorites from my\n"
+	.string "POKéDEX and stuck them on my bag.$"
+
+NationalPark_Normal_EventScript_Teacher2::
+	lock
+	faceplayer
+	msgbox NationalPark_Normal_Text_Teacher2Intro, MSGBOX_DEFAULT
+	closemessage
+	call EventScript_OutOfCenterPartyHeal
+	release
+	end
+
+NationalPark_Normal_Text_Teacher2Intro:
+	.string "I take walks in the PARK, but I\n"
+	.string "never go into the grass.\p"
+	.string "Trainers always want to battle.\n"
+	.string "You must have been in many battles.\p"
+	.string "Let me heal your POKéMON for you.$"
+@ ---- v3-npc END ----

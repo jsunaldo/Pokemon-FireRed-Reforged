@@ -1,0 +1,26 @@
+{
+ "map": "VioletCity_House2",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_WOMAN_3",
+   "x": 5,
+   "y": 4,
+   "movement": "MOVEMENT_TYPE_FACE_DOWN_AND_RIGHT",
+   "rx": 0,
+   "ry": 0,
+   "script": "VioletCity_House2_EventScript_Teacher"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_WOMAN_1",
+   "x": 8,
+   "y": 5,
+   "movement": "MOVEMENT_TYPE_FACE_UP_AND_LEFT",
+   "rx": 0,
+   "ry": 0,
+   "script": "VioletCity_House2_EventScript_Lass"
+  }
+ ],
+ "asm": "\nVioletCity_House2_EventScript_Teacher::\n\tmsgbox VioletCity_House2_Text_Teacher, MSGBOX_NPC\n\tend\n\nVioletCity_House2_Text_Teacher:\n\t.string \"She uses the names of her\\n\"\n\t.string \"favorite things to eat.\\p\"\n\t.string \"For the nicknames she gives to\\n\"\n\t.string \"her POKéMON, I mean.$\"\n\nVioletCity_House2_EventScript_Lass::\n\tmsgbox VioletCity_House2_Text_Lass, MSGBOX_NPC\n\tend\n\nVioletCity_House2_Text_Lass:\n\t.string \"I call my PIDGEY STRAWBERRY!$\"\n",
+ "gifts": [],
+ "skips": []
+}

@@ -2,12 +2,6 @@
   "_doc": "map_lint.py allowlist. Each entry: {\"map\", \"check\", optional x/y/ids/local_id/index to narrow it, \"why\": one line, \"approved\": true}. Only Claude (the coordinator) sets approved; unapproved entries suppress nothing. Builders may instead put entries in their own design file's lint_allow list.",
   "entries": [
     {
-      "map": "MtMortar_EnteiChamber",
-      "check": "copy6x6",
-      "why": "62 6x6 windows match vanilla Rock Tunnel/Union Cave/Six Island/Moon/Ember cave maps only along straight wall-floor edges (floor 281, rim, 291 fill); layout itself is original and every 2x2 window is valid",
-      "approved": false
-    },
-    {
       "map": "Route43",
       "check": "tile",
       "x": 7,
@@ -75,6 +69,29 @@
       "map": "MtSilver_SuicuneGrotto",
       "check": "copy6x6",
       "why": "151 6x6 windows match vanilla (New Bark/Route 27-36/Pewter/Viridian/Lake of Rage): 148 are plain straight strips (tree wall | grass, rock | tree wall, tree belt over shore), 3 are the plain grass corner where the east and south tree walls meet (36..37,28..29); every 2x2 window is valid and the floor plan is original",
+      "approved": false
+    },
+    {
+      "map": "MtMortar_B1F",
+      "check": "tile",
+      "x": 9,
+      "y": 1,
+      "why": "cave-exit arch carpet (vanilla Silver 2F stamp) abuts the NW room: removing the cave rock at (9,2) is the only way to reach it without Surf; no vanilla window has floor beside the carpet under a wall",
+      "approved": false
+    },
+    {
+      "map": "MtMortar_B1F",
+      "check": "tile",
+      "x": 9,
+      "y": 2,
+      "why": "same opening: the carpet edge beside the removed cave rock at (9,2)",
+      "approved": false
+    },
+    {
+      "map": "MtMortar_EnteiChamber",
+      "check": "reach",
+      "local_id": "object#4",
+      "why": "Charcoal ball sits in a side pocket sealed by two Rock Smash rock objects (Pickaxe key item); lint treats every object as a wall. Verified with Rock Smash rocks passable by reach_entei.py",
       "approved": false
     }
   ]

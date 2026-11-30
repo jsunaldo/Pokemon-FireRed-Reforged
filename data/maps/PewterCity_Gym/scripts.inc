@@ -85,12 +85,13 @@ PewterCity_Gym_EventScript_GymStatuePostVictory::
 PewterCity_Gym_EventScript_BrockRematch::
 	msgbox PewterCity_Gym_Text_BrockRematchAsk, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, PewterCity_Gym_EventScript_BrockRematchDeclined
-	goto_if_set FLAG_JOHTO_CIRCUIT_CLEARED, PewterCity_Gym_EventScript_BrockRematch3
+	goto_if_set FLAG_E4_ROUND2_CLEARED, PewterCity_Gym_EventScript_BrockRematch3
 	goto_if_set FLAG_E4_REMATCH_CLEARED, PewterCity_Gym_EventScript_BrockRematchChoice
 	goto PewterCity_Gym_EventScript_BrockRematch2
 	cleartrainerflag TRAINER_LEADER_BROCK_REMATCH
 	trainerbattle_no_intro TRAINER_LEADER_BROCK_REMATCH, PewterCity_Gym_Text_BrockRematchDefeat
 	setflag FLAG_KANTO_REMATCH_BROCK
+	setflag FLAG_TIER_KANTO_1_G12
 	msgbox PewterCity_Gym_Text_BrockRematchPost
 	release
 	end
@@ -104,6 +105,7 @@ PewterCity_Gym_EventScript_BrockRematch2::
 	cleartrainerflag TRAINER_LEADER_BROCK_REMATCH2
 	trainerbattle_no_intro TRAINER_LEADER_BROCK_REMATCH2, PewterCity_Gym_Text_BrockRematchDefeat
 	setflag FLAG_KANTO_REMATCH_BROCK
+	setflag FLAG_TIER_KANTO_1_G12
 	msgbox PewterCity_Gym_Text_BrockRematchPost
 	release
 	end
@@ -112,6 +114,7 @@ PewterCity_Gym_EventScript_BrockRematch3::
 	cleartrainerflag TRAINER_LEADER_BROCK_R3
 	trainerbattle_no_intro TRAINER_LEADER_BROCK_R3, PewterCity_Gym_Text_BrockRematchDefeat
 	setflag FLAG_KANTO_REMATCH_BROCK
+	setflag FLAG_TIER_KANTO_1_G123
 	msgbox PewterCity_Gym_Text_BrockRematchPost
 	release
 	end
@@ -124,6 +127,7 @@ PewterCity_Gym_EventScript_BrockRematchChoice::
 	cleartrainerflag TRAINER_LEADER_BROCK_REMATCH
 	trainerbattle_no_intro TRAINER_LEADER_BROCK_REMATCH, PewterCity_Gym_Text_BrockRematchDefeat
 	setflag FLAG_KANTO_REMATCH_BROCK
+	setflag FLAG_TIER_KANTO_1_G12
 	msgbox PewterCity_Gym_Text_BrockRematchPost
 	release
 	end

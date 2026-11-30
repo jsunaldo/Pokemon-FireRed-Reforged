@@ -133,3 +133,62 @@ Route32_Text_BirdKeeperPeter_Beaten:
 Route32_Text_BirdKeeperPeter_After:
 	.string "I should train again at the\n"
 	.string "GYM in VIOLET CITY.$"
+
+@ ---- v3-npc ambient NPCs (tools_hns/npc/specs) BEGIN ----
+Route32_EventScript_BaldingMan::
+	msgbox Route32_Text_BaldingMan, MSGBOX_NPC
+	end
+
+Route32_Text_BaldingMan:
+	.string "Your experiences in VIOLET CITY\n"
+	.string "should be useful for your journey.$"
+
+Route32_EventScript_Roar::
+	lock
+	faceplayer
+	goto_if_set FLAG_JNPC_ROUTE32_ROAR, Route32_EventScript_Roar_Done
+	msgbox Route32_Text_Roar_Intro, MSGBOX_DEFAULT
+	checkitemspace ITEM_TM05_ROAR, 1
+	goto_if_eq VAR_RESULT, FALSE, Route32_EventScript_Roar_NoRoom
+	giveitem ITEM_TM05_ROAR, 1
+	setflag FLAG_JNPC_ROUTE32_ROAR
+	release
+	end
+
+Route32_EventScript_Roar_NoRoom:
+	msgbox Route32_Text_Roar_NoRoomText, MSGBOX_DEFAULT
+	release
+	end
+
+Route32_EventScript_Roar_Done:
+	msgbox Route32_Text_Roar_After, MSGBOX_DEFAULT
+	release
+	end
+
+Route32_Text_Roar_Intro:
+	.string "WROOOOAR! PEOPLE RUN WHEN I\n"
+	.string "ROAR! BUT YOU CAME LOOKING!\p"
+	.string "THAT PLEASES ME! THEN TAKE THIS!$"
+
+Route32_Text_Roar_NoRoomText:
+	.string "Oh, your BAG is full.\p"
+	.string "Come back when you've made\n"
+	.string "room and I'll give it to you.$"
+
+Route32_Text_Roar_After:
+	.string "WROOOOAR! IT'S ROAR!\p"
+	.string "EVEN POKéMON RUN FROM A GOOD\n"
+	.string "ROAR!$"
+
+Route32_EventScript_SlowpokeTail::
+	msgbox Route32_Text_SlowpokeTail, MSGBOX_NPC
+	end
+
+Route32_Text_SlowpokeTail:
+	.string "How would you like this tasty,\n"
+	.string "nutritious SLOWPOKETAIL?\p"
+	.string "For you right now, just\n"
+	.string "¥1,000,000!\p"
+	.string "No? Tch! I thought trainers\n"
+	.string "these days were loaded.$"
+@ ---- v3-npc END ----

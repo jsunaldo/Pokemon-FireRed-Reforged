@@ -1,0 +1,57 @@
+# Run A (Ho-Oh + Lugia, then events up to GS BALL), 2026-11-30 08:19-08:27
+08:20:16 === hooh
+08:20:21 PASS hooh_hidden_without_item hide flag=1
+08:20:29 PASS hooh_visible_with_item hide flag=0
+08:20:42 PASS hooh_battle_species_level species 250 level 60 (expected 250/60)
+08:21:05 run_away finished after 23s: idle=1 battle=0
+08:21:06 PASS hooh_flee_leaves_it fought flag=0 after fleeing
+08:21:14 PASS hooh_reappears_after_flee hide flag=0 on re-entry
+08:21:54 PASS hooh_fought_flag_after_win fought flag=1
+08:22:02 PASS hooh_gone_after_win hide flag=1 on re-entry
+08:22:02 === lugia
+08:22:09 PASS lugia_hidden_without_item hide flag=1
+08:22:20 PASS lugia_visible_with_item hide flag=0
+08:22:55 PASS lugia_battle_species_level species 249 level 60 (expected 249/60)
+08:23:41 run_away finished after 46s: idle=1 battle=0
+08:23:41 PASS lugia_flee_leaves_it fought flag=0 after fleeing
+08:23:51 PASS lugia_reappears_after_flee hide flag=0 on re-entry
+08:24:50 PASS lugia_fought_flag_after_win fought flag=1
+08:24:59 PASS lugia_gone_after_win hide flag=1 on re-entry
+08:24:59 === rainbow_wing
+08:25:17 PASS rainbow_wing_nothing_before_gate item count 0, got flag 0
+08:25:41 PASS rainbow_wing_given_after_gate item count 1, got flag 1
+08:25:48 PASS rainbow_wing_only_once item count 1 after a second talk
+08:25:48 === silver_wing
+08:26:07 PASS silver_wing_nothing_before_gate item count 0, got flag 0
+08:26:36 PASS silver_wing_given_after_gate item count 1, got flag 1
+08:26:42 PASS silver_wing_only_once item count 1 after a second talk
+08:26:43 === gs_ball
+08:26:58 PASS gs_ball_nothing_before_gate item count 0, got flag 0
+08:27:22 PASS gs_ball_given_after_gate item count 1, got flag 1
+08:27:30 PASS gs_ball_only_once item count 1 after a second talk
+08:27:31 PASS gs_ball_state_1 state 1
+
+# Run B (events only, after fixing the harness talk() helper), 08:28-08:35
+08:29:35 === rainbow_wing
+08:29:44 PASS rainbow_wing_nothing_before_gate item count 0, got flag 0
+08:30:19 PASS rainbow_wing_given_after_gate item count 1, got flag 1
+08:30:27 PASS rainbow_wing_only_once item count 1 after a second talk
+08:30:27 === silver_wing
+08:30:39 PASS silver_wing_nothing_before_gate item count 0, got flag 0
+08:31:12 PASS silver_wing_given_after_gate item count 1, got flag 1
+08:31:22 PASS silver_wing_only_once item count 1 after a second talk
+08:31:23 === gs_ball
+08:31:31 PASS gs_ball_nothing_before_gate item count 0, got flag 0
+08:31:58 PASS gs_ball_given_after_gate item count 1, got flag 1
+08:32:05 PASS gs_ball_only_once item count 1 after a second talk
+08:32:05 PASS gs_ball_state_1 state 1
+08:32:58 FAIL kurt_advances state 2, ball count 2
+08:33:05 PASS kurt_reminder_keeps_state state 2
+08:33:19 PASS shrine_plain_before_event battle=0
+08:33:48 PASS celebi_battle_species_level species 251 level 40
+08:34:18 run_away finished after 30s: idle=1 battle=0
+08:34:19 PASS celebi_flee_retry_allowed state 2 done 0
+08:35:27 PASS celebi_done_after_win state 3 done 1
+08:35:36 PASS shrine_plain_after_event battle=0
+08:35:47 PASS kurt_normal_after_event state 3
+08:35:47 DONE 18 checks, 1 failed ['kurt_advances']

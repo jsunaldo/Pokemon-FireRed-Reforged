@@ -49,6 +49,6 @@ UnionCave_B2F_Text_CooltrainerfEmmaBeaten:
 	.string "I'd rather pet my babies than this!$"
 
 UnionCave_B2F_Text_CooltrainerfEmmaAfter:
-	.string "Just once a week, a POKéMON comes to\n"
-	.string "the water's edge.\p"
+	.string "Once in a while, a POKéMON comes\n"
+	.string "to the water's edge.\p"
 	.string "I wanted to see that POKéMON...$"

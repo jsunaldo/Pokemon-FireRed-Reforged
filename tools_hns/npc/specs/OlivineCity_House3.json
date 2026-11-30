@@ -1,0 +1,24 @@
+{
+ "map": "OlivineCity_House3",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_FISHER",
+   "x": 4,
+   "y": 4,
+   "movement": "MOVEMENT_TYPE_NONE",
+   "rx": 0,
+   "ry": 0,
+   "script": "OlivineCity_House3_EventScript_FishingGuru"
+  }
+ ],
+ "asm": "OlivineCity_House3_EventScript_FishingGuru::\n\tlock\n\tfaceplayer\n\tgoto_if_set FLAG_JNPC_OLIVINEHOUSE3_FISHER, OlivineCity_House3_EventScript_FishingGuruHave\n\tcheckitemspace ITEM_SHELL_BELL, 1\n\tgoto_if_eq VAR_RESULT, FALSE, OlivineCity_House3_EventScript_FishingGuruNoRoom\n\tmsgbox OlivineCity_House3_Text_Offer, MSGBOX_DEFAULT\n\tgiveitem ITEM_SHELL_BELL, 1\n\tsetflag FLAG_JNPC_OLIVINEHOUSE3_FISHER\n\tmsgbox OlivineCity_House3_Text_Gave, MSGBOX_DEFAULT\n\trelease\n\tend\n\nOlivineCity_House3_EventScript_FishingGuruHave::\n\tmsgbox OlivineCity_House3_Text_Have, MSGBOX_DEFAULT\n\trelease\n\tend\n\nOlivineCity_House3_EventScript_FishingGuruNoRoom::\n\tmsgbox OlivineCity_House3_Text_NoRoom, MSGBOX_DEFAULT\n\trelease\n\tend\n\nOlivineCity_House3_Text_Offer:\n\t.string \"OLIVINE is on the sea!\\p\"\n\t.string \"I've walked this beach for 30\\n\"\n\t.string \"years, and just yesterday I\\l\"\n\t.string \"found this SHELL BELL in the sand.\\p\"\n\t.string \"Its chime soothes POKéMON. A\\n\"\n\t.string \"CHAMPION ought to have it. Take\\l\"\n\t.string \"it!$\"\n\nOlivineCity_House3_Text_Gave:\n\t.string \"Hold it, and your POKéMON will\\n\"\n\t.string \"recover a little HP with each\\l\"\n\t.string \"hit it lands.$\"\n\nOlivineCity_House3_Text_Have:\n\t.string \"How are things?\\n\"\n\t.string \"Did you land the big one?$\"\n\nOlivineCity_House3_Text_NoRoom:\n\t.string \"Your PACK is full. Make some\\n\"\n\t.string \"room and come see me again.$\"\n",
+ "gifts": [
+  {
+   "npc": "OlivineCity_House3_EventScript_FishingGuru",
+   "item": "ITEM_SHELL_BELL",
+   "qty": 1,
+   "flag": "FLAG_JNPC_OLIVINEHOUSE3_FISHER"
+  }
+ ],
+ "skips": []
+}

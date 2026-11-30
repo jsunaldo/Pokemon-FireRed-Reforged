@@ -83,7 +83,8 @@ Route38_Text_BirdKeeperTobyBeaten:
 
 Route38_Text_BirdKeeperTobyAfter:
 	.string "I plan to train in CIANWOOD CITY\n"
-	.string "to teach my POKéMON how to FLY.$"
+	.string "so my bird POKéMON can soar\l"
+	.string "farther than ever.$"
 
 Route38_Text_SchoolboyChad1Seen:
 	.string "Let me try something\n"

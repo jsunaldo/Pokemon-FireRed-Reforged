@@ -1805,6 +1805,12 @@
 	callstd STD_PUT_ITEM_AWAY
 	.endm
 
+	@ HM replacement key item (LANTERN, MACHETE, ...), handed over together with its HM.
+	.macro givefieldtool item:req
+	giveitem \item
+	call_if_eq VAR_RESULT, FALSE, EventScript_FieldToolNoRoom
+	.endm
+
 	@ Prints the provided message after playing the fanfare music (can only be MUS_LEVEL_UP or MUS_OBTAIN_KEY_ITEM).
 	@ It then prints the message shown by using putitemaway.
 	.macro msgreceiveditem msg:req, item:req, amount=1, fanfare=MUS_LEVEL_UP

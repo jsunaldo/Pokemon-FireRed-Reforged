@@ -1,0 +1,94 @@
+10:16:00 mGBA pid 26611 port 2345
+10:16:05 booting...
+Traceback (most recent call last):
+  File "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/wt-e4r2/tools_hns/e4r2/harness/main_lance.py", line 31, in <module>
+    main()
+  File "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/wt-e4r2/tools_hns/e4r2/harness/main_lance.py", line 3, in main
+    jt.start(); log('booting...'); boot(); command(1)
+  File "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/e4r2/jt.py", line 160, in boot
+    s = S()
+  File "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/e4r2/jt.py", line 83, in S
+    b = peek(GJT, 120)
+  File "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/e4r2/jt.py", line 79, in peek
+    def peek(a, n): g.halt(); v = g.read(a, n); g.go(); return v
+  File "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/e4r2/jt.py", line 67, in halt
+    raise RuntimeError('gdb halt failed')
+RuntimeError: gdb halt failed
+10:22:33 mGBA pid 32698 port 2345
+10:22:38 booting...
+Traceback (most recent call last):
+  File "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/wt-e4r2/tools_hns/e4r2/harness/main_lance.py", line 31, in <module>
+    main()
+  File "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/wt-e4r2/tools_hns/e4r2/harness/main_lance.py", line 3, in main
+    jt.start(); log('booting...'); boot(); command(1)
+  File "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/e4r2/jt.py", line 160, in boot
+    s = S()
+  File "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/e4r2/jt.py", line 83, in S
+    b = peek(GJT, 120)
+  File "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/e4r2/jt.py", line 79, in peek
+    def peek(a, n): g.halt(); v = g.read(a, n); g.go(); return v
+  File "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/e4r2/jt.py", line 67, in halt
+    raise RuntimeError('gdb halt failed')
+RuntimeError: gdb halt failed
+10:28:59 mGBA pid 46382 port 2345
+10:29:04 booting...
+Traceback (most recent call last):
+  File "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/wt-e4r2/tools_hns/e4r2/harness/main_lance.py", line 31, in <module>
+    main()
+  File "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/wt-e4r2/tools_hns/e4r2/harness/main_lance.py", line 3, in main
+    jt.start(); log('booting...'); boot(); command(1)
+  File "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/e4r2/jt.py", line 160, in boot
+    s = S()
+  File "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/e4r2/jt.py", line 83, in S
+    b = peek(GJT, 120)
+  File "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/e4r2/jt.py", line 79, in peek
+    def peek(a, n): g.halt(); v = g.read(a, n); g.go(); return v
+  File "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/e4r2/jt.py", line 60, in halt
+    while self._recv()[:1] not in ('S', 'T'): pass
+  File "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/e4r2/jt.py", line 38, in _recv
+    self.buf += self.s.recv(65536)
+ConnectionResetError: [Errno 54] Connection reset by peer
+10:35:07 mGBA pid 56993 port 2345
+10:35:12 booting...
+Traceback (most recent call last):
+  File "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/wt-e4r2/tools_hns/e4r2/harness/main_lance.py", line 31, in <module>
+    main()
+  File "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/wt-e4r2/tools_hns/e4r2/harness/main_lance.py", line 3, in main
+    jt.start(); log('booting...'); boot(); command(1)
+  File "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/e4r2/jt.py", line 166, in boot
+    if i % 8 == 0: tap(START, 0.05)
+  File "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/e4r2/jt.py", line 101, in tap
+    if peek(GTAP, 2) == b'\0\0': break
+  File "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/e4r2/jt.py", line 79, in peek
+    def peek(a, n): g.halt(); v = g.read(a, n); g.go(); return v
+  File "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/e4r2/jt.py", line 60, in halt
+    while self._recv()[:1] not in ('S', 'T'): pass
+  File "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/e4r2/jt.py", line 38, in _recv
+    self.buf += self.s.recv(65536)
+ConnectionResetError: [Errno 54] Connection reset by peer
+10:42:13 mGBA pid 66810 port 2345
+10:42:18 booting...
+Traceback (most recent call last):
+  File "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/wt-e4r2/tools_hns/e4r2/harness/main_lance.py", line 31, in <module>
+    main()
+  File "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/wt-e4r2/tools_hns/e4r2/harness/main_lance.py", line 3, in main
+    jt.start(); log('booting...'); boot(); command(1)
+  File "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/e4r2/jt.py", line 165, in boot
+    tap(A, 0.05)
+  File "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/e4r2/jt.py", line 101, in tap
+    if peek(GTAP, 2) == b'\0\0': break
+  File "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/e4r2/jt.py", line 79, in peek
+    def peek(a, n): g.halt(); v = g.read(a, n); g.go(); return v
+  File "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/e4r2/jt.py", line 60, in halt
+    while self._recv()[:1] not in ('S', 'T'): pass
+  File "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/e4r2/jt.py", line 38, in _recv
+    self.buf += self.s.recv(65536)
+ConnectionResetError: [Errno 54] Connection reset by peer
+10:51:40 mGBA pid 24929 port 2345
+10:51:45 booting...
+10:52:07 PASS B4_lance_ace_80 levels [79, 78, 79, 78, 79, 80] species [248, 149, 130, 6, 142, 149]
+10:54:05 post 0 DisableInterrupts+0xa9 PokemonLeague_HallOfFame live[cleared,ticketflag,ticketbag,champflag]= [1, 1, 1, 0] 'OAK: Er-hem!?Congratulations, '
+10:54:05 PASS B4_cleared_flag FLAG_E4_ROUND2_CLEARED live=[1, 1, 1, 0]
+10:54:05 PASS B4_hoenn_ticket FLAG_GOT_HOENN_TICKET and ITEM_HOENN_TICKET in bag, live=[1, 1, 1, 0]
+10:54:05 PASS B4_warp_to_hof PokemonLeague_HallOfFame
+10:54:05 DONE 1

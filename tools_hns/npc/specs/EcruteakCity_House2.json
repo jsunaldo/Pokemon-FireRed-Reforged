@@ -1,0 +1,17 @@
+{
+ "map": "EcruteakCity_House2",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_BALDING_MAN",
+   "x": 5,
+   "y": 4,
+   "movement": "MOVEMENT_TYPE_FACE_DOWN_AND_RIGHT",
+   "rx": 0,
+   "ry": 0,
+   "script": "EcruteakCity_House2_EventScript_Scholar"
+  }
+ ],
+ "asm": "EcruteakCity_House2_EventScript_Scholar::\n\tmsgbox EcruteakCity_House2_Text_Scholar, MSGBOX_NPC\n\tend\n\nEcruteakCity_House2_Text_Scholar:\n\t.string \"ECRUTEAK is a very old city.\\n\"\n\t.string \"Many generations passed down\\l\"\n\t.string \"their history in books like these.$\"\n",
+ "gifts": [],
+ "skips": []
+}

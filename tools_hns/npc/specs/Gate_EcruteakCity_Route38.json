@@ -1,0 +1,17 @@
+{
+ "map": "Gate_EcruteakCity_Route38",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_POLICEMAN",
+   "x": 6,
+   "y": 2,
+   "movement": "MOVEMENT_TYPE_NONE",
+   "rx": 0,
+   "ry": 0,
+   "script": "Gate_EcruteakCity_Route38_EventScript_Officer"
+  }
+ ],
+ "asm": "Gate_EcruteakCity_Route38_EventScript_Officer::\n\tmsgbox Gate_EcruteakCity_Route38_Text_Officer, MSGBOX_NPC\n\tend\n\nGate_EcruteakCity_Route38_Text_Officer:\n\t.string \"Aren't you KANTO's CHAMPION?\\p\"\n\t.string \"You've come a long way to get\\n\"\n\t.string \"here. Welcome to ECRUTEAK.$\"\n",
+ "gifts": [],
+ "skips": []
+}

@@ -1,0 +1,28 @@
+{
+ "map": "CliffEdgeGate",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_WOMAN_3",
+   "x": 24,
+   "y": 11,
+   "movement": "MOVEMENT_TYPE_FACE_DOWN",
+   "rx": 1,
+   "ry": 1,
+   "script": "CliffEdgeGate_EventScript_Woman"
+  }
+ ],
+ "asm": "CliffEdgeGate_EventScript_Woman::\n\tmsgbox CliffEdgeGate_Text_IntroOpen, MSGBOX_NPC\n\tend\n\nCliffEdgeGate_Text_IntroOpen:\n\t.string \"Did you know? There's a SAFARI ZONE\\n\"\n\t.string \"just around the corner.\\p\"\n\t.string \"It's really fun!\\n\"\n\t.string \"You will see many different kinds of\\l\"\n\t.string \"POK\u00e9MON, and it's all you can catch!\\p\"\n\t.string \"There is no reason not to go, right?\\n\"\n\t.string \"Just around the corner.$\"\n\n",
+ "gifts": [],
+ "skips": [
+  {
+   "index": 3,
+   "script": "CliffEdgeGate_EventScript_Picnicker",
+   "why": "plot"
+  },
+  {
+   "index": 4,
+   "script": "CliffEdgeGate_EventScript_Picnicker",
+   "why": "plot"
+  }
+ ]
+}

@@ -12,3 +12,13 @@ GoldenrodCity_DepartmentStore_6F_EventScript_Elevator::
 	goto GoldenrodDeptElevator_EventScript_Ride
 	end
 
+@ ---- v3-npc ambient NPCs (tools_hns/npc/specs) BEGIN ----
+GoldenrodCity_DepartmentStore_6F_EventScript_Nerd::
+	msgbox GoldenrodCity_DepartmentStore_6F_Text_Nerd, MSGBOX_NPC
+	end
+
+GoldenrodCity_DepartmentStore_6F_Text_Nerd:
+	.string "If you're tired, try the vending\n"
+	.string "machine's drinks.\p"
+	.string "Your POKéMON will love them too.$"
+@ ---- v3-npc END ----

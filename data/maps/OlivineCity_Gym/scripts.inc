@@ -65,3 +65,24 @@ JohtoCore_Text_MineralBadgeSpeech:
 
 JohtoCore_Text_ReceivedTMMineral:
 	.string "{PLAYER} received TM23 IRON TAIL!$"
+
+@ ---- v3-npc ambient NPCs (tools_hns/npc/specs) BEGIN ----
+OlivineCity_Gym_EventScript_Lass::
+	msgbox OlivineCity_Gym_Text_Lass, MSGBOX_NPC
+	end
+
+OlivineCity_Gym_Text_Lass:
+	.string "Giggle... A CHAMPION from KANTO!\p"
+	.string "JASMINE is gentle, but her STEEL\n"
+	.string "POKéMON are tough. Good luck!$"
+
+OlivineCity_Gym_EventScript_Gent::
+	msgbox OlivineCity_Gym_Text_Gent, MSGBOX_NPC
+	end
+
+OlivineCity_Gym_Text_Gent:
+	.string "I knew you'd come here.\p"
+	.string "JASMINE is a GYM LEADER. Battle\n"
+	.string "is battle, even for a CHAMPION.\p"
+	.string "Go for it!$"
+@ ---- v3-npc END ----

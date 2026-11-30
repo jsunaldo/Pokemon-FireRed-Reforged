@@ -100,6 +100,62 @@
       "trainer_sight_or_berry_tree_id": "4",
       "script": "LakeOfRage_EventScript_Aaron",
       "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_RA_LAKE_LANCE",
+      "graphics_id": "OBJ_EVENT_GFX_LANCE",
+      "x": 30,
+      "y": 37,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "LakeOfRage_EventScript_Lance",
+      "flag": "FLAG_HIDE_LAKE_RAGE_LANCE"
+    },
+    {
+      "local_id": "LOCALID_RA_LAKE_GIO",
+      "graphics_id": "OBJ_EVENT_GFX_OLD_MAN_2",
+      "x": 28,
+      "y": 37,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "LakeOfRage_EventScript_Gio",
+      "flag": "FLAG_HIDE_LAKE_RAGE_GIOVANNI"
+    },
+    {
+      "local_id": "LOCALID_RA_LAKE_GYARADOS",
+      "graphics_id": "OBJ_EVENT_GFX_SHINY_GYARADOS",
+      "x": 32,
+      "y": 28,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "LakeOfRage_EventScript_RedGyarados",
+      "flag": "FLAG_HIDE_LAKE_RAGE_GYARADOS"
+    },
+    {
+      "local_id": "LOCALID_RA_LAKE_GRAMPS",
+      "graphics_id": "OBJ_EVENT_GFX_OLD_MAN_1",
+      "x": 32,
+      "y": 35,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "LakeOfRage_EventScript_Gramps",
+      "flag": "0"
     }
   ],
   "bg_events": [

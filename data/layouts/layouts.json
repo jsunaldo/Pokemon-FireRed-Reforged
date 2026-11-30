@@ -7042,12 +7042,12 @@
     {
       "id": "LAYOUT_MT_MORTAR_ENTEI_CHAMBER",
       "name": "MtMortar_EnteiChamber_Layout",
-      "width": 40,
-      "height": 36,
+      "width": 29,
+      "height": 32,
       "border_width": 2,
       "border_height": 2,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_MtEmber",
+      "secondary_tileset": "gTileset_SeviiIslands123",
       "border_filepath": "data/layouts/MtMortar_EnteiChamber/border.bin",
       "blockdata_filepath": "data/layouts/MtMortar_EnteiChamber/map.bin"
     }

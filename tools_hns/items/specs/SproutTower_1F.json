@@ -1,0 +1,44 @@
+{
+ "map": "SproutTower_1F",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_LASS",
+   "x": 15,
+   "y": 9,
+   "movement": "MOVEMENT_TYPE_LOOK_AROUND",
+   "rx": 0,
+   "ry": 0,
+   "script": "SproutTower_1F_EventScript_Teacher"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_OLD_MAN_2",
+   "x": 10,
+   "y": 4,
+   "movement": "MOVEMENT_TYPE_WANDER_AROUND",
+   "rx": 1,
+   "ry": 1,
+   "script": "SproutTower_1F_EventScript_Sage2"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_OLD_MAN_2",
+   "x": 6,
+   "y": 8,
+   "movement": "MOVEMENT_TYPE_WANDER_AROUND",
+   "rx": 1,
+   "ry": 1,
+   "script": "SproutTower_1F_EventScript_Sage1"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_OLD_WOMAN",
+   "x": 16,
+   "y": 4,
+   "movement": "MOVEMENT_TYPE_LOOK_AROUND",
+   "rx": 0,
+   "ry": 0,
+   "script": "SproutTower_1F_EventScript_Granny"
+  }
+ ],
+ "asm": "\nSproutTower_1F_EventScript_Teacher::\n\tmsgbox SproutTower_1F_Text_Teacher, MSGBOX_NPC\n\tend\n\nSproutTower_1F_Text_Teacher:\n\t.string \"See the pillar shaking?\\p\"\n\t.string \"People are training upstairs.$\"\n\nSproutTower_1F_EventScript_Sage2::\n\tmsgbox SproutTower_1F_Text_Sage2, MSGBOX_NPC\n\tend\n\nSproutTower_1F_Text_Sage2:\n\t.string \"SPROUT TOWER was built long ago\\n\"\n\t.string \"as a place for POK\u00e9MON training.$\"\n\nSproutTower_1F_EventScript_Sage1::\n\tmsgbox SproutTower_1F_Text_Sage1, MSGBOX_NPC\n\tend\n\nSproutTower_1F_Text_Sage1:\n\t.string \"Climb to the top, and you will\\n\"\n\t.string \"meet our elder.\\p\"\n\t.string \"He is the final test.$\"\n\nSproutTower_1F_EventScript_Granny::\n\tmsgbox SproutTower_1F_Text_Granny, MSGBOX_NPC\n\tend\n\nSproutTower_1F_Text_Granny:\n\t.string \"A BELLSPROUT over 100 feet\\n\"\n\t.string \"tall.\\p\"\n\t.string \"People say that it became the\\n\"\n\t.string \"center pillar here.$\"\n\n",
+ "gifts": [],
+ "skips": []
+}

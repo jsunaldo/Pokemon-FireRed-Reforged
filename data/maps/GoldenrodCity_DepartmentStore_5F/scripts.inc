@@ -33,3 +33,15 @@ GoldenrodCity_DepartmentStore_5F_Items::
 	.2byte ITEM_NONE
 	release
 	end
+
+@ ---- v3-npc ambient NPCs (tools_hns/npc/specs) BEGIN ----
+GoldenrodCity_DepartmentStore_5F_EventScript_PokefanM::
+	msgbox GoldenrodCity_DepartmentStore_5F_Text_PokefanM, MSGBOX_NPC
+	end
+
+GoldenrodCity_DepartmentStore_5F_Text_PokefanM:
+	.string "You can't rename a POKéMON you get\n"
+	.string "in a trade.\p"
+	.string "The name is a reflection of the\n"
+	.string "original trainer's feelings for it.$"
+@ ---- v3-npc END ----
