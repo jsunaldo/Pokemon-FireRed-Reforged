@@ -112,6 +112,11 @@ def walk(mname, goal, limit=400, stop=None):
     return False, 'step limit'
 
 
+def hold(key, secs=1.2):
+    """hold a direction like a player does (a 2-frame tap only turns the player or misses an arrow warp)"""
+    poke(GKEYS, key.to_bytes(2, 'little')); time.sleep(secs); poke(GKEYS, (0).to_bytes(2, 'little')); time.sleep(0.3)
+
+
 def press_until(cond, key=A, timeout=90):
     t0 = time.time()
     while time.time() - t0 < timeout:
@@ -158,13 +163,13 @@ def t_route48():
         r = W.try_move(m, x, 0, m.elev[0][x], False, (0, -1), 'N')
         if r and r[0][0] is gate and r[0][1] == 16: cand = (x, r[0][1], r[0][2]); break   # gate x=16: the door column
     assert cand, 'no walkable Route48 -> gate crossing'
-    goto('Route48', cand[0], 0, 'UP'); tap(UP, 0.6); wait_idle(); time.sleep(0.5)
+    goto('Route48', cand[0], 0, 'UP'); hold(UP, 1.0); wait_idle(); time.sleep(0.5)
     n, pos = cur()
     check('route 48: walking north crosses into the Safari gate (map connection)', n == 'JohtoSafariGate', '%s %s (expected gate tile %s)' % (n, pos, cand[1:]))
-    ok, d = walk('JohtoSafariGate', (16, 9)); tap(UP, 0.6); time.sleep(2); wait_idle(1, 60)
+    ok, d = walk('JohtoSafariGate', (16, 9)); hold(UP, 1.2); time.sleep(2); wait_idle(1, 60)
     n, pos = cur()
     check('route 48: gate door (16,8) leads into the lobby', n == 'JohtoSafariGate_Lobby', '%s %s %s' % (n, pos, d))
-    ok, d = walk('JohtoSafariGate_Lobby', (9, 12)); tap(DOWN, 0.3); tap(DOWN, 0.3); tap(DOWN, 0.6); time.sleep(2); wait_idle(1, 60)
+    ok, d = walk('JohtoSafariGate_Lobby', (9, 12)); hold(DOWN, 2.0); time.sleep(2); wait_idle(1, 60)
     n, pos = cur()
     check('route 48: lobby south door leads back out to the gate', n == 'JohtoSafariGate' and pos == (16, 9), '%s %s %s' % (n, pos, d))
 
@@ -182,7 +187,7 @@ def t_safari_game():
     check('safari game: 30 SAFARI BALLS, 600-step counter', u8('gNumSafariBalls') == 30 and u16('gSafariZoneStepCounter') == 600,
           'balls %d steps %d which %d scene %d' % (u8('gNumSafariBalls'), u16('gSafariZoneStepCounter'), var('VAR_SAFARI_WHICH'), var('VAR_MAP_SCENE_FUCHSIA_CITY_SAFARI_ZONE_ENTRANCE')))
     ok, d = walk('JohtoSafari_Entrance', (14, 0))
-    tap(UP, 0.6); wait_idle(); time.sleep(0.5)
+    hold(UP, 1.2); wait_idle(); time.sleep(0.5)
     n, pos = cur()
     check('safari game: walked Entrance -> Low_Mid through the connection', n == 'JohtoSafari_Low_Mid', '%s %s %s' % (n, pos, d))
     st0 = u16('gSafariZoneStepCounter')
@@ -209,7 +214,7 @@ def t_safari_exit():
     setflag('FLAG_SYS_SAFARI_MODE', True); setvar('VAR_SAFARI_WHICH', 1); setvar('VAR_MAP_SCENE_FUCHSIA_CITY_SAFARI_ZONE_ENTRANCE', 2)
     poke(sym('gNumSafariBalls'), bytes([12])); poke(sym('gSafariZoneStepCounter'), (300).to_bytes(2, 'little'))
     goto('JohtoSafari_Entrance', 14, 8, 'DOWN')
-    tap(DOWN, 0.5); tap(DOWN, 0.5)       # onto the (14,9) south-arrow warp, press down again
+    hold(DOWN, 2.0)                      # onto the (14,9) south-arrow warp and keep pressing down
     time.sleep(2); wait_idle(1, 60)
     n, pos = cur()
     log('after door: %s %s' % (n, pos))
@@ -235,13 +240,13 @@ def t_free_roam():
             seen.append(t); break
         tap(A, 0.12)
     check('free roam: gate asks SAFARI GAME or FREE ROAM once the Johto stamp is set', bool(seen), (seen[0].replace('\n', ' / ') if seen else sv4())[:90])
-    time.sleep(1.0); tap(DOWN, 0.3); tap(A, 0.4)
+    time.sleep(3.0); tap(DOWN, 0.4); tap(A, 0.4)
     ok = press_until(lambda: cur()[0] == 'JohtoSafari_Entrance' and S()['idle'], A, 60)
     time.sleep(1.5); wait_idle()
     check('free roam: in the zone with no safari flag, no balls, no money spent',
           ok and not flag('FLAG_SYS_SAFARI_MODE') and var('VAR_SAFARI_WHICH') == 2 and S()['money'] == m0 and u8('gNumSafariBalls') == 0,
           'map %s which=%d balls=%d money %d -> %d' % (cur(), var('VAR_SAFARI_WHICH'), u8('gNumSafariBalls'), m0, S()['money']))
-    ok, d = walk('JohtoSafari_Entrance', (14, 0)); tap(UP, 0.6); wait_idle(); time.sleep(0.5)
+    ok, d = walk('JohtoSafari_Entrance', (14, 0)); hold(UP, 1.2); wait_idle(); time.sleep(0.5)
     st = u16('gSafariZoneStepCounter')
     got = to_grass_and_battle('JohtoSafari_Low_Mid')
     bt = u32('gBattleTypeFlags'); en = S()['eSp'][0]
@@ -249,7 +254,7 @@ def t_free_roam():
           'battle=%s type=%#x enemy %d steps counter %d' % (got, bt, en, u16('gSafariZoneStepCounter')))
     autopilot(True); finish_battle(); autopilot(False); time.sleep(1); wait_idle(1, 90)
     # walk back out through the entrance door; FreeRoamReturn must clear the state and not re-prompt
-    goto('JohtoSafari_Entrance', 14, 8, 'DOWN'); tap(DOWN, 0.5); tap(DOWN, 0.5)
+    goto('JohtoSafari_Entrance', 14, 8, 'DOWN'); hold(DOWN, 2.0)
     time.sleep(3); wait_idle(1, 60)
     n, pos = cur()
     time.sleep(2); wait_idle(1, 30)
@@ -326,14 +331,14 @@ def t_fuchsia():
         if 'FREE ROAM' in txt and 'SAFARI GAME' in txt: break
         tap(A, 0.12)
     check('fuchsia gate: Kanto stamp set -> SAFARI GAME or FREE ROAM', 'FREE ROAM' in txt and 'SAFARI GAME' in txt, txt.replace('\n', ' / ')[:70])
-    time.sleep(1.0); tap(DOWN, 0.3); tap(A, 0.4)
+    time.sleep(3.0); tap(DOWN, 0.4); tap(A, 0.4)
     ok = press_until(lambda: cur()[0] == 'SafariZone_Center' and S()['idle'], A, 60)
     time.sleep(1.5)
     check('fuchsia gate: FREE ROAM walks into the Safari Zone with no safari flag', ok and not flag('FLAG_SYS_SAFARI_MODE') and var('VAR_SAFARI_WHICH') == 3,
           '%s which=%d balls=%d' % (cur(), var('VAR_SAFARI_WHICH'), u8('gNumSafariBalls')))
     # exit: walk the zone's door back; the entrance FreeRoamReturn clears the state
     goto('SafariZone_Center', 26, 29, 'DOWN')
-    tap(DOWN, 0.5); tap(DOWN, 0.5); time.sleep(3); wait_idle(1, 60); time.sleep(2); wait_idle(1, 30)
+    hold(DOWN, 2.0); time.sleep(3); wait_idle(1, 60); time.sleep(2); wait_idle(1, 30)
     n, pos = cur()
     check('fuchsia gate: exit from free roam works (lobby, state cleared)', n == 'FuchsiaCity_SafariZone_Entrance' and var('VAR_SAFARI_WHICH') == 0 and S()['idle'], '%s %s' % (n, pos))
     # safari game from Fuchsia still works and returns to Fuchsia (VAR_SAFARI_WHICH 0)
