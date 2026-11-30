@@ -7006,12 +7006,12 @@
     {
       "id": "LAYOUT_ROUTE43_STORM_PLATEAU",
       "name": "Route43_StormPlateau_Layout",
-      "width": 40,
-      "height": 36,
+      "width": 53,
+      "height": 50,
       "border_width": 2,
       "border_height": 2,
       "primary_tileset": "gTileset_HnsJohtoNorthEast",
-      "secondary_tileset": "gTileset_HnsMahoganyTown",
+      "secondary_tileset": "gTileset_HnsBlackthorn",
       "border_filepath": "data/layouts/Route43_StormPlateau/border.bin",
       "blockdata_filepath": "data/layouts/Route43_StormPlateau/map.bin"
     },

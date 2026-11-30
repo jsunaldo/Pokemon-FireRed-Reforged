@@ -17,8 +17,8 @@
     {
       "local_id": "LOCALID_ROUTE43_STORM_PLATEAU_RAIKOU",
       "graphics_id": "OBJ_EVENT_GFX_RAIKOU",
-      "x": 24,
-      "y": 20,
+      "x": 16,
+      "y": 3,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 0,
@@ -27,14 +27,87 @@
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Route43_StormPlateau_EventScript_Raikou",
       "flag": "0"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_HIKER",
+      "x": 43,
+      "y": 14,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NORMAL",
+      "trainer_sight_or_berry_tree_id": "4",
+      "script": "Route43_StormPlateau_EventScript_Dwight",
+      "flag": "0"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_ROCKER",
+      "x": 27,
+      "y": 19,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NORMAL",
+      "trainer_sight_or_berry_tree_id": "3",
+      "script": "Route43_StormPlateau_EventScript_Wren",
+      "flag": "0"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "x": 49,
+      "y": 30,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Route43_StormPlateau_EventScript_ThunderStone",
+      "flag": "FLAG_JITEM_ROUTE43_STORM_PLATEAU_01"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "x": 47,
+      "y": 10,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "JohtoItem_Find_Ether",
+      "flag": "FLAG_JITEM_ROUTE43_STORM_PLATEAU_02"
     }
   ],
-  "bg_events": [],
+  "bg_events": [
+    {
+      "type": "hidden_item",
+      "x": 26,
+      "y": 7,
+      "elevation": 3,
+      "item": "ITEM_REVIVE",
+      "flag": "FLAG_JHID_ROUTE43_STORM_PLATEAU_01",
+      "quantity": 1,
+      "underfoot": false
+    },
+    {
+      "type": "hidden_item",
+      "x": 48,
+      "y": 46,
+      "elevation": 3,
+      "item": "ITEM_ZINC",
+      "flag": "FLAG_JHID_ROUTE43_STORM_PLATEAU_02",
+      "quantity": 1,
+      "underfoot": false
+    }
+  ],
   "coord_events": [],
   "warp_events": [
     {
-      "x": 5,
-      "y": 4,
+      "x": 37,
+      "y": 35,
       "elevation": 0,
       "dest_map": "MAP_ROUTE43",
       "dest_warp_id": "5"

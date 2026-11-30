@@ -2,67 +2,9 @@
   "_doc": "map_lint.py allowlist. Each entry: {\"map\", \"check\", optional x/y/ids/local_id/index to narrow it, \"why\": one line, \"approved\": true}. Only Claude (the coordinator) sets approved; unapproved entries suppress nothing. Builders may instead put entries in their own design file's lint_allow list.",
   "entries": [
     {
-      "map": "Route43",
-      "check": "tile",
-      "x": 7,
-      "y": 38,
-      "ids": [
-        "071",
-        "071",
-        "019",
-        "0A9"
-      ],
-      "why": "new cave mouth 0A9 set into the existing south rock face (same 0A9 tile + face art as Route 42/Mt Silver Outside); exact seam beside the tree canopy/rock corner has no vanilla twin, art continues cleanly",
-      "approved": false
-    },
-    {
-      "map": "Route43",
-      "check": "tile",
-      "x": 8,
-      "y": 38,
-      "ids": [
-        "071",
-        "072",
-        "0A9",
-        "07A"
-      ],
-      "why": "new cave mouth 0A9 set into the existing south rock face (same 0A9 tile + face art as Route 42/Mt Silver Outside); exact seam beside the tree canopy/rock corner has no vanilla twin, art continues cleanly",
-      "approved": false
-    },
-    {
-      "map": "Route43",
-      "check": "tile",
-      "x": 7,
-      "y": 39,
-      "ids": [
-        "019",
-        "0A9",
-        "01B",
-        "000"
-      ],
-      "why": "new cave mouth 0A9 set into the existing south rock face (same 0A9 tile + face art as Route 42/Mt Silver Outside); exact seam beside the tree canopy/rock corner has no vanilla twin, art continues cleanly",
-      "approved": false
-    },
-    {
-      "map": "Route43",
-      "check": "tile",
-      "x": 8,
-      "y": 39,
-      "ids": [
-        "0A9",
-        "07A",
-        "000",
-        "001"
-      ],
-      "why": "new cave mouth 0A9 set into the existing south rock face (same 0A9 tile + face art as Route 42/Mt Silver Outside); exact seam beside the tree canopy/rock corner has no vanilla twin, art continues cleanly",
-      "approved": false
-    },
-    {
-      "map": "Route43_StormPlateau",
+      "map": "MtMortar_EnteiChamber",
       "check": "copy6x6",
-      "x": 16,
-      "y": 12,
-      "why": "one 6x6 window (rock-face corner at the NW of the north corridor, mostly rock fill + 1 edge) coincides with a window of vanilla Route 8; two shape nudges did not remove it",
+      "why": "62 6x6 windows match vanilla Rock Tunnel/Union Cave/Six Island/Moon/Ember cave maps only along straight wall-floor edges (floor 281, rim, 291 fill); layout itself is original and every 2x2 window is valid",
       "approved": false
     },
     {

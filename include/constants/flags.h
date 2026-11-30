@@ -1992,5 +1992,10 @@
 #define FLAG_JHID_MTMORTAR_ENTEICHAMBER_01           FLAG_EXT_GENERAL(987)  // hidden STAR PIECE (summit)
 #define FLAG_JHID_MTMORTAR_ENTEICHAMBER_02           FLAG_EXT_GENERAL(988)  // hidden MAX ELIXIR (under the apron ledge)
 #include "constants/flags_hoenn_maps.h"
+// ---- v3 beast homes: Raikou's storm summit (Route43_StormPlateau). Reserved block FLAG_EXT_GENERAL(992..999). ----
+#define FLAG_JITEM_ROUTE43_STORM_PLATEAU_01          FLAG_EXT_GENERAL(992)  // THUNDER STONE, east arm
+#define FLAG_JITEM_ROUTE43_STORM_PLATEAU_02          FLAG_EXT_GENERAL(993)  // ETHER, NE bulge
+#define FLAG_JHID_ROUTE43_STORM_PLATEAU_01           FLAG_EXT_GENERAL(994)  // hidden, summit
+#define FLAG_JHID_ROUTE43_STORM_PLATEAU_02           FLAG_EXT_GENERAL(995)  // hidden, pocket
 
 #endif // GUARD_CONSTANTS_FLAGS_H
