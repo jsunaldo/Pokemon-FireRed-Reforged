@@ -321,6 +321,11 @@
 #define VAR_TEAM_TIER              VAR_EXT(0)
 // v3.0 Johto core uses VAR_EXT(32)..VAR_EXT(63)
 #define VAR_JOHTO_ELEVATOR         VAR_EXT(32) // Goldenrod Dept Store: 1 while stepping out of the elevator after a floor change
+// v3.0 UI (branch v3-ui) reserves VAR_EXT(64)..VAR_EXT(95)
+// Fly "visited" bits (set in C the first time the player stands in that town; see region_map.c)
+#define VAR_UI_JOHTO_FLY           VAR_EXT(64) // bit n = Johto town n visited (order of JOHTO_FLY_* in region_map.h)
+#define VAR_UI_HOENN_FLY           VAR_EXT(65) // bit n = Hoenn town n visited (placeholders until Hoenn maps land)
+#define VAR_UI_JOHTO_DUNGEON       VAR_EXT(66) // bit n = Johto dungeon n visited (MAPSEC_DARK_CAVE + n); shown as the dungeon icon
 
 #define SPECIAL_VARS_START         0x8000
 

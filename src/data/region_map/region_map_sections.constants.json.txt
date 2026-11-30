@@ -16,6 +16,12 @@ enum {
 // Values starting from SEVII_MAPSEC_START are assumed to have data in sSeviiMapsecs.
 #define SEVII_MAPSEC_START   MAPSEC_ONE_ISLAND
 
+// v3.0: the Johto MAPSECs are appended after the Sevii/Crown ones, in the order of tools_hns/ui/johto_mapsecs.py.
+#define JOHTO_MAPSEC_START   MAPSEC_NEW_BARK_TOWN
+#define JOHTO_MAPSEC_END     MAPSEC_RUINS_OF_ALPH
+// v3.0: the 88 reserved Emerald ids (MAPSEC_LITTLEROOT_TOWN ...) are the Hoenn MAPSECs: ids below KANTO_MAPSEC_START.
+#define HOENN_MAPSEC_COUNT   KANTO_MAPSEC_START
+
 // Special location IDs that use the same value space as MAPSECs.
 #define METLOC_SPECIAL_EGG         0xFD
 #define METLOC_IN_GAME_TRADE       0xFE

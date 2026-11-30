@@ -16,6 +16,8 @@
 #include "constants/region_map_sections.h"
 #include "constants/heal_locations.h"
 #include "constants/maps.h"
+#include "constants/flags.h"
+#include "constants/vars.h"
 
 #define MAP_WIDTH 22
 #define MAP_HEIGHT 15
@@ -31,6 +33,9 @@ enum {
     REGIONMAP_SEVII123,
     REGIONMAP_SEVII45,
     REGIONMAP_SEVII67,
+    REGIONMAP_BASE_COUNT, // the original Kanto + Sevii pages: their icons are all created up front
+    REGIONMAP_JOHTO = REGIONMAP_BASE_COUNT, // v3.0 pages (L/R on the Town Map and Fly map)
+    REGIONMAP_HOENN,
     REGIONMAP_COUNT
 };
 
@@ -54,6 +59,7 @@ enum {
     WIN_MAP_PREVIEW,
     WIN_TOPBAR_LEFT,
     WIN_TOPBAR_RIGHT,
+    WIN_PAGE_LABEL, // v3.0: "JOHTO  L R PAGE" at the top left
 };
 
 #define CLEAR_NAME 2
@@ -65,7 +71,9 @@ enum {
     MAP_INPUT_MOVE_END,
     MAP_INPUT_A_BUTTON,
     MAP_INPUT_SWITCH,
-    MAP_INPUT_CANCEL
+    MAP_INPUT_CANCEL,
+    MAP_INPUT_PAGE_PREV, // v3.0: L
+    MAP_INPUT_PAGE_NEXT  // v3.0: R
 };
 
 enum {
@@ -100,8 +108,11 @@ struct RegionMap
     u16 bgTilemapBuffers[3][BG_SCREEN_SIZE];
     u8 type; // REGIONMAP_TYPE_*
     bool8 permissions[MAPPERM_COUNT];
-    u8 selectedRegion; // REGIONMAP_KANTO, REGIONMAP_SEVII*
+    u8 selectedRegion; // REGIONMAP_KANTO, REGIONMAP_SEVII*, REGIONMAP_JOHTO, REGIONMAP_HOENN
     u8 playersRegion;
+    u8 pendingRegion;  // v3.0 L/R page switch
+    u8 pageState;
+    TaskFunc pageExitTask;
     u8 ALIGNED(4) mainState;
     u8 ALIGNED(4) openState;
     u8 ALIGNED(4) loadGfxState;
@@ -387,6 +398,12 @@ static void Task_FlyMap(u8);
 static void InitFlyMap(void);
 static void FreeFlyMap(u8);
 static void SetFlyWarpDestination(u16);
+static bool8 IsRegionPageAvailable(u8);
+static bool8 RegionPagingEnabled(void);
+static bool8 IsSwitchButtonShown(void);
+static void InitPageSwitch(s8, u8, TaskFunc);
+static void Task_PageSwitch(u8);
+static void PrintPageLabel(void);
 
 #include "data/region_map/region_map_entry_strings.h"
 
@@ -411,6 +428,14 @@ static const u32 sKanto_Tilemap[] = INCBIN_U32("graphics/region_map/kanto.bin.lz
 static const u32 sSevii123_Tilemap[] = INCBIN_U32("graphics/region_map/sevii_123.bin.lz");
 static const u32 sSevii45_Tilemap[] = INCBIN_U32("graphics/region_map/sevii_45.bin.lz");
 static const u32 sSevii67_Tilemap[] = INCBIN_U32("graphics/region_map/sevii_67.bin.lz");
+// v3.0: Johto page (Pokemon Heart & Soul's Johto map, see CREDITS_HNS.md) and the Hoenn placeholder page (Emerald's map).
+// Both draw with region_map_ext tiles (loaded after FireRed's 320 tiles) in palette banks 5-9. Made by tools_hns/ui/make_region_pages.py.
+static const u32 sJohto_Tilemap[] = INCBIN_U32("graphics/region_map/johto.bin.lz");
+static const u32 sHoenn_Tilemap[] = INCBIN_U32("graphics/region_map/hoenn.bin.lz");
+static const u16 sRegionMapExt_Pal[] = INCBIN_U16("graphics/region_map/region_map_ext.gbapal");
+static const u32 sRegionMapExt_Gfx[] = INCBIN_U32("graphics/region_map/region_map_ext.4bpp.lz");
+#define REGIONMAP_EXT_TILE_BASE 320
+#define REGIONMAP_EXT_PAL_BASE  5
 static const u32 sMapEdge_Tilemap[] = INCBIN_U32("graphics/region_map/map_edge.bin.lz");
 static const u32 sSwitchMap_KantoSeviiAll_Tilemap[] = INCBIN_U32("graphics/region_map/switch_map_kanto_sevii_all.bin.lz");
 static const u32 sSwitchMap_KantoSevii123_Tilemap[] = INCBIN_U32("graphics/region_map/switch_map_kanto_sevii_123.bin.lz");
@@ -512,6 +537,16 @@ static const struct WindowTemplate sRegionMapWindowTemplates[] = {
         .height = 2,
         .paletteNum = 12,
         .baseBlock = 0x15a
+    },
+    [WIN_PAGE_LABEL] =
+    {
+        .bg = 3,
+        .tilemapLeft = 1,
+        .tilemapTop = 0,
+        .width = 16,
+        .height = 2,
+        .paletteNum = 12,
+        .baseBlock = 0x164
     }, DUMMY_WIN_TEMPLATE
 };
 
@@ -587,9 +622,6 @@ static const u8 sSeviiMapsecs[3][30] = {
         MAPSEC_CANYON_ENTRANCE,
         MAPSEC_SEVAULT_CANYON,
         MAPSEC_TANOBY_RUINS,
-        MAPSEC_SEVII_ISLE_22,
-        MAPSEC_SEVII_ISLE_23,
-        MAPSEC_SEVII_ISLE_24,
         MAPSEC_TRAINER_TOWER_2,
         MAPSEC_DOTTED_HOLE,
         MAPSEC_PATTERN_BUSH,
@@ -840,6 +872,63 @@ static const u8 sTextColors[] = {TEXT_DYNAMIC_COLOR_6, TEXT_COLOR_WHITE, TEXT_CO
 #include "data/region_map/region_map_layout_sevii_123.h"
 #include "data/region_map/region_map_layout_sevii_45.h"
 #include "data/region_map/region_map_layout_sevii_67.h"
+#include "data/region_map/region_map_layout_johto.h"
+#include "data/region_map/region_map_layout_hoenn.h"
+#include "data/region_map/region_map_hoenn.h"
+
+// ---- v3.0 Johto / Hoenn pages -------------------------------------------------------------------------------------
+// "Visited" bookkeeping for the new pages lives in VAR_UI_* bit fields, filled by RegionMap_NoteVisit() (called on every
+// map load), so no per-map script has to set a world-map flag:
+//   VAR_UI_JOHTO_FLY      bit n = Johto town n (MAPSEC_NEW_BARK_TOWN + n) visited; Fly icons
+//   VAR_UI_JOHTO_DUNGEON  bit n = Johto dungeon n (MAPSEC_DARK_CAVE + n) visited
+//   VAR_UI_HOENN_FLY      bit n = sHoennFlyTowns[n] visited
+#define IS_JOHTO_MAPSEC(m)   ((m) >= JOHTO_MAPSEC_START && (m) <= JOHTO_MAPSEC_END)
+#define IS_JOHTO_TOWN(m)     ((m) >= MAPSEC_NEW_BARK_TOWN && (m) <= MAPSEC_BLACKTHORN_CITY)
+#define IS_JOHTO_DUNGEON(m)  ((m) >= MAPSEC_DARK_CAVE && (m) <= MAPSEC_RUINS_OF_ALPH)
+
+static const struct HoennMapsecInfo *GetHoennMapsecInfo(u8 mapsec)
+{
+    u8 i;
+    for (i = 0; i < ARRAY_COUNT(sHoennMapsecs); i++)
+        if (sHoennMapsecs[i].id == mapsec)
+            return &sHoennMapsecs[i];
+    return NULL;
+}
+
+static s8 GetHoennFlyTownBit(u8 mapsec)
+{
+    u8 i;
+    for (i = 0; i < ARRAY_COUNT(sHoennFlyTowns); i++)
+        if (sHoennFlyTowns[i] == mapsec)
+            return i;
+    return -1;
+}
+
+static bool8 GetPageVisitBit(u16 var, u8 bit)
+{
+    return (VarGet(var) >> bit) & 1;
+}
+
+static void SetPageVisitBit(u16 var, u8 bit)
+{
+    u16 v = VarGet(var);
+    if (!(v & (1 << bit)))
+        VarSet(var, v | (1 << bit));
+}
+
+// Called when a map loads: remember that the player has been to this Johto/Hoenn section.
+void RegionMap_NoteVisit(void)
+{
+    u8 mapsec = gMapHeader.regionMapSectionId;
+    s8 bit;
+
+    if (IS_JOHTO_TOWN(mapsec))
+        SetPageVisitBit(VAR_UI_JOHTO_FLY, mapsec - MAPSEC_NEW_BARK_TOWN);
+    else if (IS_JOHTO_DUNGEON(mapsec))
+        SetPageVisitBit(VAR_UI_JOHTO_DUNGEON, mapsec - MAPSEC_DARK_CAVE);
+    else if (mapsec < HOENN_MAPSEC_COUNT && (bit = GetHoennFlyTownBit(mapsec)) >= 0)
+        SetPageVisitBit(VAR_UI_HOENN_FLY, bit);
+}
 
 static const u8 sMapFlyDestinations[][3] = {
     [MAPSEC_PALLET_TOWN         - KANTO_MAPSEC_START] = {MAP(MAP_PALLET_TOWN),                           HEAL_LOCATION_PALLET_TOWN},
@@ -925,9 +1014,6 @@ static const u8 sMapFlyDestinations[][3] = {
     [MAPSEC_CANYON_ENTRANCE     - KANTO_MAPSEC_START] = {MAP(MAP_SEVEN_ISLAND_SEVAULT_CANYON_ENTRANCE),  HEAL_LOCATION_NONE},
     [MAPSEC_SEVAULT_CANYON      - KANTO_MAPSEC_START] = {MAP(MAP_SEVEN_ISLAND_SEVAULT_CANYON),           HEAL_LOCATION_NONE},
     [MAPSEC_TANOBY_RUINS        - KANTO_MAPSEC_START] = {MAP(MAP_SEVEN_ISLAND_TANOBY_RUINS),             HEAL_LOCATION_NONE},
-    [MAPSEC_SEVII_ISLE_22       - KANTO_MAPSEC_START] = {MAP(MAP_PALLET_TOWN),                           HEAL_LOCATION_NONE},
-    [MAPSEC_SEVII_ISLE_23       - KANTO_MAPSEC_START] = {MAP(MAP_PALLET_TOWN),                           HEAL_LOCATION_NONE},
-    [MAPSEC_SEVII_ISLE_24       - KANTO_MAPSEC_START] = {MAP(MAP_PALLET_TOWN),                           HEAL_LOCATION_NONE},
     [MAPSEC_NAVEL_ROCK          - KANTO_MAPSEC_START] = {MAP(MAP_NAVEL_ROCK_EXTERIOR),                   HEAL_LOCATION_NONE},
     [MAPSEC_MT_EMBER            - KANTO_MAPSEC_START] = {MAP(MAP_PALLET_TOWN),                           HEAL_LOCATION_NONE},
     [MAPSEC_BERRY_FOREST        - KANTO_MAPSEC_START] = {MAP(MAP_PALLET_TOWN),                           HEAL_LOCATION_NONE},
@@ -958,6 +1044,23 @@ static const u8 sMapFlyDestinations[][3] = {
     [MAPSEC_FOUNDRY_ISLE     - KANTO_MAPSEC_START] = {MAP(MAP_JOHTO_ISLE_JASMINE), HEAL_LOCATION_CROWN_FOUNDRY},
     [MAPSEC_GLACIER_ISLE     - KANTO_MAPSEC_START] = {MAP(MAP_JOHTO_ISLE_PRYCE), HEAL_LOCATION_CROWN_GLACIER},
     [MAPSEC_WYRMSPIRE_ISLE   - KANTO_MAPSEC_START] = {MAP(MAP_JOHTO_ISLE_CLAIR), HEAL_LOCATION_CROWN_WYRMSPIRE},
+    // v3.0 Johto. New Bark has no Pokemon Center heal spot: SetFlyWarpDestination lands in front of the player's house.
+    [MAPSEC_NEW_BARK_TOWN    - KANTO_MAPSEC_START] = {MAP(MAP_NEW_BARK_TOWN),     HEAL_LOCATION_NONE},
+    [MAPSEC_CHERRYGROVE_CITY - KANTO_MAPSEC_START] = {MAP(MAP_CHERRYGROVE_CITY),  HEAL_LOCATION_JOHTO_CHERRYGROVE},
+    [MAPSEC_VIOLET_CITY      - KANTO_MAPSEC_START] = {MAP(MAP_VIOLET_CITY),       HEAL_LOCATION_JOHTO_VIOLET},
+    [MAPSEC_AZALEA_TOWN      - KANTO_MAPSEC_START] = {MAP(MAP_AZALEA_TOWN),       HEAL_LOCATION_JOHTO_AZALEA},
+    [MAPSEC_GOLDENROD_CITY   - KANTO_MAPSEC_START] = {MAP(MAP_GOLDENROD_CITY),    HEAL_LOCATION_JOHTO_GOLDENROD},
+    [MAPSEC_ECRUTEAK_CITY    - KANTO_MAPSEC_START] = {MAP(MAP_ECRUTEAK_CITY),     HEAL_LOCATION_JOHTO_ECRUTEAK},
+    [MAPSEC_OLIVINE_CITY     - KANTO_MAPSEC_START] = {MAP(MAP_OLIVINE_CITY),      HEAL_LOCATION_JOHTO_OLIVINE},
+    [MAPSEC_CIANWOOD_CITY    - KANTO_MAPSEC_START] = {MAP(MAP_CIANWOOD_CITY),     HEAL_LOCATION_JOHTO_CIANWOOD},
+    [MAPSEC_MAHOGANY_TOWN    - KANTO_MAPSEC_START] = {MAP(MAP_MAHOGANYTOWN),      HEAL_LOCATION_JOHTO_MAHOGANY},
+    [MAPSEC_BLACKTHORN_CITY  - KANTO_MAPSEC_START] = {MAP(MAP_BLACKTHORN_CITY),   HEAL_LOCATION_JOHTO_BLACKTHORN},
+};
+
+// v3.0 Hoenn placeholder Fly destinations, same order as sHoennFlyTowns. 0xFF = no map yet (the Hoenn port fills these in).
+static const u8 sHoennFlyDestinations[ARRAY_COUNT(sHoennFlyTowns)][3] = {
+    {0xFF, 0xFF, 0}, {0xFF, 0xFF, 0}, {0xFF, 0xFF, 0}, {0xFF, 0xFF, 0}, {0xFF, 0xFF, 0}, {0xFF, 0xFF, 0}, {0xFF, 0xFF, 0}, {0xFF, 0xFF, 0},
+    {0xFF, 0xFF, 0}, {0xFF, 0xFF, 0}, {0xFF, 0xFF, 0}, {0xFF, 0xFF, 0}, {0xFF, 0xFF, 0}, {0xFF, 0xFF, 0}, {0xFF, 0xFF, 0}, {0xFF, 0xFF, 0},
 };
 
 static void RegionMap_DarkenPalette(u16 *pal, u16 size, u16 tint)
@@ -1049,19 +1152,26 @@ static void InitRegionMapType(void)
     {
         sRegionMap->permissions[i] = sRegionMapPermissions[sRegionMap->type][i];
     }
-    // Reforged: the FR/LG Fly map only shows the page you're on. Once the CROWN
-    // ISLES are open (postgame) it gets the Town Map's page switch, so Kanto,
-    // Sevii and the isles can all be reached by Fly from anywhere.
-    if (sRegionMap->type == REGIONMAP_TYPE_FLY && FlagGet(FLAG_E4_REMATCH_CLEARED))
-        sRegionMap->permissions[MAPPERM_HAS_SWITCH_BUTTON] = TRUE;
+    // v3.0: the Fly map no longer uses the Town Map's Switch button; L/R flips between the region pages instead
+    // (KANTO, SEVII 1-3 / 4-5 / 6-7, JOHTO, HOENN - the ones that are unlocked). See Task_PageSwitch.
+    if (sRegionMap->type == REGIONMAP_TYPE_FLY)
+        sRegionMap->permissions[MAPPERM_HAS_SWITCH_BUTTON] = FALSE;
     if (!FlagGet(FLAG_SYS_SEVII_MAP_123))
         sRegionMap->permissions[MAPPERM_HAS_SWITCH_BUTTON] = FALSE;
     region = REGIONMAP_KANTO;
     j = REGIONMAP_KANTO;
-    if (gMapHeader.regionMapSectionId >= SEVII_MAPSEC_START)
+    if (IS_JOHTO_MAPSEC(gMapHeader.regionMapSectionId))
+    {
+        region = REGIONMAP_JOHTO;
+    }
+    else if (gMapHeader.regionMapSectionId < HOENN_MAPSEC_COUNT)
+    {
+        region = REGIONMAP_HOENN;
+    }
+    else if (gMapHeader.regionMapSectionId >= SEVII_MAPSEC_START && gMapHeader.regionMapSectionId != MAPSEC_NONE)
     {
         // Mapsec is in Sevii Islands, determine which map to use
-        while (region == REGIONMAP_KANTO)
+        while (region == REGIONMAP_KANTO && j < REGIONMAP_BASE_COUNT - 1)
         {
             for (i = 0; sSeviiMapsecs[j][i] != MAPSEC_NONE; i++)
             {
@@ -1138,6 +1248,7 @@ static bool8 LoadRegionMapGfx(void)
         break;
     case 1:
         LoadPalette(sRegionMap_Pal, 0, sizeof(sRegionMap_Pal));
+        LoadPalette(sRegionMapExt_Pal, BG_PLTT_ID(REGIONMAP_EXT_PAL_BASE), sizeof(sRegionMapExt_Pal));
         TintMapEdgesPalette();
         if (sRegionMap->type != REGIONMAP_TYPE_NORMAL)
         {
@@ -1153,6 +1264,7 @@ static bool8 LoadRegionMapGfx(void)
         break;
     case 3:
         DecompressAndCopyTileDataToVram(0, sRegionMap_Gfx, 0, 0, 0);
+        DecompressAndCopyTileDataToVram(0, sRegionMapExt_Gfx, 0, REGIONMAP_EXT_TILE_BASE, 0);
         if (sRegionMap->type != REGIONMAP_TYPE_NORMAL)
             DecompressAndCopyTileDataToVram(1, sBackground_Gfx, 0, 0, 0);
         break;
@@ -1171,6 +1283,12 @@ static bool8 LoadRegionMapGfx(void)
         break;
     case 8:
         LZ77UnCompWram(sSevii67_Tilemap, sRegionMap->layouts[REGIONMAP_SEVII67]);
+        break;
+    case 9:
+        LZ77UnCompWram(sJohto_Tilemap, sRegionMap->layouts[REGIONMAP_JOHTO]);
+        break;
+    case 10:
+        LZ77UnCompWram(sHoenn_Tilemap, sRegionMap->layouts[REGIONMAP_HOENN]);
         break;
     default:
         LZ77UnCompWram(sBackground_Tilemap, sRegionMap->layouts[REGIONMAP_COUNT]);
@@ -1201,7 +1319,7 @@ static void PlaySEForSelectedMapsec(void)
         if ((GetSelectedMapsecType(LAYER_MAP) != MAPSECTYPE_ROUTE && GetSelectedMapsecType(LAYER_MAP) != MAPSECTYPE_NONE) 
          || (GetSelectedMapsecType(LAYER_DUNGEON) != MAPSECTYPE_ROUTE && GetSelectedMapsecType(LAYER_DUNGEON) != MAPSECTYPE_NONE))
             PlaySE(SE_DEX_SCROLL);
-        if (GetMapCursorX() == SWITCH_BUTTON_X && GetMapCursorY() == SWITCH_BUTTON_Y && GetRegionMapPermission(MAPPERM_HAS_SWITCH_BUTTON) == TRUE)
+        if (GetMapCursorX() == SWITCH_BUTTON_X && GetMapCursorY() == SWITCH_BUTTON_Y && IsSwitchButtonShown() == TRUE)
             PlaySE(SE_M_SPIT_UP);
         else if (GetMapCursorX() == CANCEL_BUTTON_X && GetMapCursorY() == CANCEL_BUTTON_Y)
             PlaySE(SE_M_SPIT_UP);
@@ -1277,7 +1395,7 @@ static void Task_RegionMap(u8 taskId)
             }
             else
             {
-                if (GetMapCursorX() == SWITCH_BUTTON_X && GetMapCursorY() == SWITCH_BUTTON_Y && GetRegionMapPermission(MAPPERM_HAS_SWITCH_BUTTON) == TRUE)
+                if (GetMapCursorX() == SWITCH_BUTTON_X && GetMapCursorY() == SWITCH_BUTTON_Y && IsSwitchButtonShown() == TRUE)
                 {
                     PrintTopBarTextRight(gText_RegionMap_AButtonSwitch);
                 }
@@ -1297,6 +1415,12 @@ static void Task_RegionMap(u8 taskId)
             break;
         case MAP_INPUT_SWITCH:
             InitSwitchMapMenu(sRegionMap->selectedRegion, taskId, SaveMainMapTask);
+            break;
+        case MAP_INPUT_PAGE_PREV:
+            InitPageSwitch(-1, taskId, SaveMainMapTask);
+            break;
+        case MAP_INPUT_PAGE_NEXT:
+            InitPageSwitch(1, taskId, SaveMainMapTask);
             break;
         case MAP_INPUT_CANCEL:
             sRegionMap->mainState++;
@@ -1344,6 +1468,201 @@ static TaskFunc GetMainMapTask(void)
 static void SaveMainMapTask(u8 taskId)
 {
     gTasks[taskId].func = sRegionMap->mainTask;
+}
+
+
+// ---- v3.0 region pages (L/R) ---------------------------------------------------------------------------------------
+
+static bool8 IsRegionPageAvailable(u8 region)
+{
+    switch (region)
+    {
+    case REGIONMAP_KANTO:
+        return TRUE;
+    case REGIONMAP_SEVII123:
+        return FlagGet(FLAG_SYS_SEVII_MAP_123);
+    case REGIONMAP_SEVII45:
+    case REGIONMAP_SEVII67:
+        return FlagGet(FLAG_SYS_SEVII_MAP_4567);
+    case REGIONMAP_JOHTO:
+        return FlagGet(FLAG_GOT_JOHTO_TICKET) || sRegionMap->playersRegion == REGIONMAP_JOHTO;
+    case REGIONMAP_HOENN:
+        return FlagGet(FLAG_GOT_HOENN_TICKET) || sRegionMap->playersRegion == REGIONMAP_HOENN;
+    }
+    return FALSE;
+}
+
+static u8 GetNextRegionPage(s8 dir)
+{
+    u8 i;
+    u8 region = sRegionMap->selectedRegion;
+
+    for (i = 0; i < REGIONMAP_COUNT; i++)
+    {
+        region = (region + REGIONMAP_COUNT + dir) % REGIONMAP_COUNT;
+        if (IsRegionPageAvailable(region))
+            return region;
+    }
+    return sRegionMap->selectedRegion;
+}
+
+static bool8 RegionPagingEnabled(void)
+{
+    u8 i;
+    u8 count = 0;
+
+    if (sRegionMap->type == REGIONMAP_TYPE_WALL)
+        return FALSE;
+    for (i = 0; i < REGIONMAP_COUNT; i++)
+        if (IsRegionPageAvailable(i))
+            count++;
+    return count > 1;
+}
+
+// The Town Map's Switch button only exists on the original Kanto/Sevii pages.
+static bool8 IsSwitchButtonShown(void)
+{
+    return sRegionMap->permissions[MAPPERM_HAS_SWITCH_BUTTON] == TRUE && sRegionMap->selectedRegion < REGIONMAP_BASE_COUNT;
+}
+
+static const u8 sPageHomeMapsec[REGIONMAP_COUNT] = {
+    [REGIONMAP_KANTO]    = MAPSEC_PALLET_TOWN,
+    [REGIONMAP_SEVII123] = MAPSEC_ONE_ISLAND,
+    [REGIONMAP_SEVII45]  = MAPSEC_FOUR_ISLAND,
+    [REGIONMAP_SEVII67]  = MAPSEC_SEVEN_ISLAND,
+    [REGIONMAP_JOHTO]    = MAPSEC_NEW_BARK_TOWN,
+    [REGIONMAP_HOENN]    = MAPSEC_LITTLEROOT_TOWN,
+};
+
+// Cursor start on a page that the player is not standing on: the page's "home" town.
+static void PlaceCursorOnPage(void)
+{
+    u8 region = sRegionMap->selectedRegion;
+    u8 home = sPageHomeMapsec[region];
+
+    if (sRegionMap->playersRegion == region)
+    {
+        sMapCursor->x = GetPlayerIconX();
+        sMapCursor->y = GetPlayerIconY();
+    }
+    else if (home < HOENN_MAPSEC_COUNT)
+    {
+        const struct HoennMapsecInfo *info = GetHoennMapsecInfo(home);
+        sMapCursor->x = info != NULL ? info->x : 10;
+        sMapCursor->y = info != NULL ? info->y : 7;
+    }
+    else
+    {
+        sMapCursor->x = sMapSectionTopLeftCorners[home - KANTO_MAPSEC_START][0];
+        sMapCursor->y = sMapSectionTopLeftCorners[home - KANTO_MAPSEC_START][1];
+    }
+    sMapCursor->selectedMapsec = GetSelectedMapSection(region, LAYER_MAP, sMapCursor->y, sMapCursor->x);
+    sMapCursor->selectedMapsecType = GetMapsecType(sMapCursor->selectedMapsec);
+    sMapCursor->selectedDungeonType = GetDungeonMapsecType(GetSelectedMapSection(region, LAYER_DUNGEON, sMapCursor->y, sMapCursor->x));
+    sMapCursor->snapId = 0;
+    sMapCursor->moveCounter = 0;
+    sMapCursor->horizontalMove = 0;
+    sMapCursor->verticalMove = 0;
+    sMapCursor->inputHandler = HandleRegionMapInput;
+}
+
+static void InitPageSwitch(s8 dir, u8 taskId, TaskFunc exitTask)
+{
+    u8 target = GetNextRegionPage(dir);
+
+    if (target == sRegionMap->selectedRegion)
+        return;
+    sRegionMap->pendingRegion = target;
+    sRegionMap->pageState = 0;
+    sRegionMap->pageExitTask = exitTask;
+    gTasks[taskId].func = Task_PageSwitch;
+}
+
+// Fade out, swap the page (tilemap + icons), fade in. The Johto/Hoenn art lives in the ext tile set that is loaded with
+// the rest of the region map graphics, so no tile data has to be reloaded here.
+static void Task_PageSwitch(u8 taskId)
+{
+    switch (sRegionMap->pageState)
+    {
+    case 0:
+        PlaySE(SE_DEX_PAGE);
+        BeginNormalPaletteFade(PALETTES_ALL, 0, 0, 16, RGB_BLACK);
+        sRegionMap->pageState++;
+        break;
+    case 1:
+        if (!gPaletteFade.active)
+            sRegionMap->pageState++;
+        break;
+    case 2:
+        SetMapCursorInvisibility(TRUE);
+        SetPlayerIconInvisibility(TRUE);
+        FreeMapIcons();
+        sRegionMap->selectedRegion = sRegionMap->pendingRegion;
+        BufferRegionMapBg(0, sRegionMap->layouts[sRegionMap->selectedRegion]);
+        CopyBgTilemapBufferToVram(0);
+        PlaceCursorOnPage();
+        sRegionMap->pageState++;
+        break;
+    case 3:
+        if (!IsDma3ManagerBusyWithBgCopy())
+        {
+            sRegionMap->pageState++;
+            InitMapIcons(sRegionMap->selectedRegion, taskId, Task_PageSwitch); // fades back in; returns here
+        }
+        break;
+    default:
+        if (!gPaletteFade.active)
+        {
+            if (sRegionMap->playersRegion == sRegionMap->selectedRegion)
+                SetPlayerIconInvisibility(FALSE);
+            SetFlyIconInvisibility(sRegionMap->selectedRegion, NELEMS(sMapIcons->flyIcons), FALSE);
+            SetDungeonIconInvisibility(sRegionMap->selectedRegion, NELEMS(sMapIcons->dungeonIcons), FALSE);
+            SetMapCursorInvisibility(FALSE);
+            PrintTopBarTextLeft(gText_RegionMap_DPadMove);
+            if (sRegionMap->type == REGIONMAP_TYPE_FLY && GetSelectedMapsecType(LAYER_MAP) == MAPSECTYPE_VISITED)
+                PrintTopBarTextRight(gText_RegionMap_AButtonOK);
+            else
+                PrintTopBarTextRight(gText_RegionMap_Space);
+            DisplayCurrentMapName();
+            PutWindowTilemap(WIN_MAP_NAME);
+            DisplayCurrentDungeonName();
+            PutWindowTilemap(WIN_DUNGEON_NAME);
+            DrawDungeonNameBox();
+            gTasks[taskId].func = sRegionMap->pageExitTask;
+        }
+        break;
+    }
+}
+
+static void PrintPageLabel(void)
+{
+    static const u8 sText_Kanto[] = _("KANTO");
+    static const u8 sText_Sevii123[] = _("SEVII 1-3");
+    static const u8 sText_Sevii45[] = _("SEVII 4-5");
+    static const u8 sText_Sevii67[] = _("SEVII 6-7");
+    static const u8 sText_Johto[] = _("JOHTO");
+    static const u8 sText_Hoenn[] = _("HOENN");
+    static const u8 sText_PageHint[] = _("  {L_BUTTON}{R_BUTTON}PAGE");
+    static const u8 *const sPageNames[REGIONMAP_COUNT] = {
+        [REGIONMAP_KANTO]    = sText_Kanto,
+        [REGIONMAP_SEVII123] = sText_Sevii123,
+        [REGIONMAP_SEVII45]  = sText_Sevii45,
+        [REGIONMAP_SEVII67]  = sText_Sevii67,
+        [REGIONMAP_JOHTO]    = sText_Johto,
+        [REGIONMAP_HOENN]    = sText_Hoenn,
+    };
+    u8 buffer[32];
+
+    if (sRegionMap->permissions[MAPPERM_HAS_OPEN_ANIM] == TRUE)
+        FillWindowPixelBuffer(WIN_PAGE_LABEL, PIXEL_FILL(0));
+    else
+        FillWindowPixelBuffer(WIN_PAGE_LABEL, PIXEL_FILL(15));
+    if (RegionPagingEnabled())
+    {
+        StringCopy(StringCopy(buffer, sPageNames[sRegionMap->selectedRegion]), sText_PageHint);
+        AddTextPrinterParameterized3(WIN_PAGE_LABEL, FONT_SMALL, 0, 0, sTextColors, 0, buffer);
+    }
+    CopyWindowToVram(WIN_PAGE_LABEL, COPYWIN_FULL);
 }
 
 static void FreeRegionMap(u8 taskId)
@@ -1537,16 +1856,17 @@ static void BufferRegionMapBg(u8 bg, u16 *map)
                 buffer[32 * i + j] = map[0];
         }
     }
-    if (sRegionMap->permissions[MAPPERM_HAS_SWITCH_BUTTON] == TRUE)
+    if (sSwitchMapMenu != NULL)
+        whichMap = sSwitchMapMenu->currentSelection;
+    else
+        whichMap = sRegionMap->selectedRegion;
+    // the Switch button belongs to the original Kanto/Sevii pages; the Johto/Hoenn pages page with L/R only
+    if (sRegionMap->permissions[MAPPERM_HAS_SWITCH_BUTTON] == TRUE && whichMap < REGIONMAP_BASE_COUNT)
     {
         WriteSequenceToBgTilemapBuffer(0, 0x0F0, 0x18, 14, 3, 1, 0x3, 0x001);
         WriteSequenceToBgTilemapBuffer(0, 0x100, 0x18, 15, 3, 1, 0x3, 0x001);
         WriteSequenceToBgTilemapBuffer(0, 0x110, 0x18, 16, 3, 1, 0x3, 0x001);
     }
-    if (sSwitchMapMenu != NULL)
-        whichMap = sSwitchMapMenu->currentSelection;
-    else
-        whichMap = sRegionMap->selectedRegion;
     if (whichMap == REGIONMAP_SEVII45 && !FlagGet(FLAG_WORLD_MAP_NAVEL_ROCK_EXTERIOR))
         FillBgTilemapBufferRect_Palette0(0, 0x003, 13, 11, 3, 2);
     if (whichMap == REGIONMAP_SEVII67 && !FlagGet(FLAG_WORLD_MAP_BIRTH_ISLAND_EXTERIOR))
@@ -2837,7 +3157,7 @@ static u8 HandleRegionMapInput(void)
         }
         if (sMapCursor->x == SWITCH_BUTTON_X 
          && sMapCursor->y == SWITCH_BUTTON_Y 
-         && GetRegionMapPermission(MAPPERM_HAS_SWITCH_BUTTON) == TRUE)
+         && IsSwitchButtonShown() == TRUE)
         {
             PlaySE(SE_M_HYPER_BEAM2);
             input = MAP_INPUT_SWITCH;
@@ -2856,6 +3176,14 @@ static u8 HandleRegionMapInput(void)
         else if (JOY_NEW(SELECT_BUTTON) && sRegionMap->savedCallback == CB2_ReturnToField)
         {
             input = MAP_INPUT_CANCEL;
+        }
+        else if (JOY_NEW(L_BUTTON) && RegionPagingEnabled())
+        {
+            return MAP_INPUT_PAGE_PREV;
+        }
+        else if (JOY_NEW(R_BUTTON) && RegionPagingEnabled())
+        {
+            return MAP_INPUT_PAGE_NEXT;
         }
     }
     else
@@ -2898,7 +3226,7 @@ static u8 GetRegionMapInput(void)
 // Pressing repeatedly cycles between them
 static void SnapToIconOrButton(void)
 {
-    if (GetRegionMapPermission(MAPPERM_HAS_SWITCH_BUTTON) == TRUE)
+    if (IsSwitchButtonShown() == TRUE)
     {
         sMapCursor->snapId++;
         sMapCursor->snapId %= 3;
@@ -2990,6 +3318,15 @@ static u16 GetDungeonMapsecUnderCursor(void)
 
 static u8 GetMapsecType(u8 mapsec)
 {
+    if (IS_JOHTO_TOWN(mapsec))
+        return GetPageVisitBit(VAR_UI_JOHTO_FLY, mapsec - MAPSEC_NEW_BARK_TOWN) ? MAPSECTYPE_VISITED : MAPSECTYPE_NOT_VISITED;
+    if (mapsec < HOENN_MAPSEC_COUNT)
+    {
+        s8 bit = GetHoennFlyTownBit(mapsec);
+        if (bit >= 0)
+            return GetPageVisitBit(VAR_UI_HOENN_FLY, bit) ? MAPSECTYPE_VISITED : MAPSECTYPE_NOT_VISITED;
+        return GetHoennMapsecInfo(mapsec) != NULL ? MAPSECTYPE_ROUTE : MAPSECTYPE_NONE;
+    }
     switch (mapsec)
     {
     case MAPSEC_PALLET_TOWN:
@@ -3055,6 +3392,8 @@ static u8 GetMapsecType(u8 mapsec)
 
 static u8 GetDungeonMapsecType(u8 mapsec)
 {
+    if (IS_JOHTO_DUNGEON(mapsec))
+        return GetPageVisitBit(VAR_UI_JOHTO_DUNGEON, mapsec - MAPSEC_DARK_CAVE) ? MAPSECTYPE_VISITED : MAPSECTYPE_NOT_VISITED;
     switch (mapsec)
     {
     case MAPSEC_NONE:
@@ -3205,21 +3544,44 @@ static void GetPlayerPositionOnRegionMap(void)
         break;
     }
 
-    sMapCursor->selectedMapsec -= KANTO_MAPSEC_START;
-    divisor = width / sMapSectionDimensions[sMapCursor->selectedMapsec][0];
-    if (divisor == 0)
-        divisor = 1;
-    x /= divisor;
-    if (x >= sMapSectionDimensions[sMapCursor->selectedMapsec][0])
-        x = sMapSectionDimensions[sMapCursor->selectedMapsec][0] - 1;
-    divisor = height / sMapSectionDimensions[sMapCursor->selectedMapsec][1];
-    if (divisor == 0)
-        divisor = 1;
-    y /= divisor;
-    if (y >= sMapSectionDimensions[sMapCursor->selectedMapsec][1])
-        y = sMapSectionDimensions[sMapCursor->selectedMapsec][1] - 1;
-    sMapCursor->x = x + sMapSectionTopLeftCorners[sMapCursor->selectedMapsec][0];
-    sMapCursor->y = y + sMapSectionTopLeftCorners[sMapCursor->selectedMapsec][1];
+    // v3.0: Hoenn ids (below KANTO_MAPSEC_START) come from the Hoenn placeholder table, everything else from the json tables
+    {
+        u16 secW, secH, secX, secY;
+        if (sMapCursor->selectedMapsec < HOENN_MAPSEC_COUNT)
+        {
+            const struct HoennMapsecInfo *info = GetHoennMapsecInfo(sMapCursor->selectedMapsec);
+            secW = info != NULL ? info->width : 1;
+            secH = info != NULL ? info->height : 1;
+            secX = info != NULL ? info->x : 0;
+            secY = info != NULL ? info->y : 0;
+        }
+        else
+        {
+            sMapCursor->selectedMapsec -= KANTO_MAPSEC_START;
+            secW = sMapSectionDimensions[sMapCursor->selectedMapsec][0];
+            secH = sMapSectionDimensions[sMapCursor->selectedMapsec][1];
+            secX = sMapSectionTopLeftCorners[sMapCursor->selectedMapsec][0];
+            secY = sMapSectionTopLeftCorners[sMapCursor->selectedMapsec][1];
+        }
+        if (secW == 0)
+            secW = 1;
+        if (secH == 0)
+            secH = 1;
+        divisor = width / secW;
+        if (divisor == 0)
+            divisor = 1;
+        x /= divisor;
+        if (x >= secW)
+            x = secW - 1;
+        divisor = height / secH;
+        if (divisor == 0)
+            divisor = 1;
+        y /= divisor;
+        if (y >= secH)
+            y = secH - 1;
+        sMapCursor->x = x + secX;
+        sMapCursor->y = y + secY;
+    }
 }
 
 static void GetPlayerPositionOnRegionMap_HandleOverrides(void)
@@ -3414,6 +3776,10 @@ static u8 GetSelectedMapSection(u8 whichMap, u8 layer, s16 y, s16 x)
         return sRegionMapSections_Sevii45[layer][y][x];
     case REGIONMAP_SEVII67:
         return sRegionMapSections_Sevii67[layer][y][x];
+    case REGIONMAP_JOHTO:
+        return sRegionMapSections_Johto[layer][y][x];
+    case REGIONMAP_HOENN:
+        return sRegionMapSections_Hoenn[layer][y][x];
     default:
         return MAPSEC_NONE;
     }
@@ -3564,6 +3930,8 @@ static void CreateFlyIconSprite(u8 whichMap, u8 numIcons, u16 x, u16 y, u8 tileT
     LoadSpritePalette(&spritePalette);
     spriteId = CreateSprite(&template, 8 * x + 36, 8 * y + 36, 1);
     sMapIcons->flyIcons[numIcons].sprite = &gSprites[spriteId];
+    sMapIcons->flyIcons[numIcons].tileTag = tileTag; // v3.0: so FreeMapIcons can release them when paging
+    sMapIcons->flyIcons[numIcons].palTag = palTag;
     gSprites[spriteId].invisible = TRUE;
     sMapIcons->flyIcons[numIcons].region = whichMap;
 }
@@ -3602,6 +3970,8 @@ static void CreateDungeonIconSprite(u8 whichMap, u8 numIcons, u16 x, u16 y, u8 t
 
     spriteId = CreateSprite(&template, 8 * x + 36 + offset, 8 * y + 36 + offset, 3);
     sMapIcons->dungeonIcons[numIcons].sprite = &gSprites[spriteId];
+    sMapIcons->dungeonIcons[numIcons].tileTag = tileTag;
+    sMapIcons->dungeonIcons[numIcons].palTag = palTag;
     gSprites[spriteId].invisible = TRUE;
     sMapIcons->dungeonIcons[numIcons].region = whichMap;
 }
@@ -3612,7 +3982,10 @@ static void CreateFlyIcons(void)
     u8 numIcons = 0;
     if (GetRegionMapPermission(MAPPERM_HAS_FLY_DESTINATIONS))
     {
-        for (i = 0; i < REGIONMAP_COUNT; i++)
+        // v3.0: the Johto/Hoenn pages build their own icon set when you page to them (REGIONMAP_BASE_COUNT pages are kept together)
+        u8 first = sMapIcons->region >= REGIONMAP_BASE_COUNT ? sMapIcons->region : 0;
+        u8 end = sMapIcons->region >= REGIONMAP_BASE_COUNT ? sMapIcons->region + 1 : REGIONMAP_BASE_COUNT;
+        for (i = first; i < end; i++)
         {
             for (y = 0; y < MAP_HEIGHT; y++)
             {
@@ -3634,7 +4007,9 @@ static void CreateDungeonIcons(void)
     u16 i, y, x;
     u8 numIcons = 0;
     u8 mapsec;
-    for (i = 0; i < REGIONMAP_COUNT; i++)
+    u8 first = sMapIcons->region >= REGIONMAP_BASE_COUNT ? sMapIcons->region : 0;
+    u8 end = sMapIcons->region >= REGIONMAP_BASE_COUNT ? sMapIcons->region + 1 : REGIONMAP_BASE_COUNT;
+    for (i = first; i < end; i++)
     {
         for (y = 0; y < MAP_HEIGHT; y++)
         {
@@ -3854,7 +4229,18 @@ u8 *GetMapName(u8 *dst0, u16 mapsec, u16 fill)
     u8 *dst;
     u16 i;
     u16 idx;
-    if ((idx = mapsec - KANTO_MAPSEC_START) < MAPSEC_NONE - KANTO_MAPSEC_START)
+    if (mapsec < HOENN_MAPSEC_COUNT)
+    {
+        const struct HoennMapsecInfo *info = GetHoennMapsecInfo(mapsec);
+        if (info == NULL)
+        {
+            if (fill == 0)
+                fill = 18;
+            return StringFill(dst0, CHAR_SPACE, fill);
+        }
+        dst = StringCopy(dst0, info->name);
+    }
+    else if ((idx = mapsec - KANTO_MAPSEC_START) < MAPSEC_NONE - KANTO_MAPSEC_START)
     {
         if (IsCeladonDeptStoreMapsec(mapsec) == TRUE)
             dst = StringCopy(dst0, sMapsecName_CELADON_DEPT_);
@@ -3895,6 +4281,7 @@ static void PrintTopBarTextLeft(const u8 *str)
         FillWindowPixelBuffer(WIN_TOPBAR_LEFT, PIXEL_FILL(15));
     AddTextPrinterParameterized3(WIN_TOPBAR_LEFT, FONT_SMALL, 0, 0, sTextColors, 0, str);
     CopyWindowToVram(WIN_TOPBAR_LEFT, COPYWIN_GFX);
+    PrintPageLabel();
 }
 
 static void PrintTopBarTextRight(const u8 *str)
@@ -3913,11 +4300,13 @@ static void ClearOrDrawTopBar(bool8 clear)
     {
         PutWindowTilemap(WIN_TOPBAR_LEFT);
         PutWindowTilemap(WIN_TOPBAR_RIGHT);
+        PutWindowTilemap(WIN_PAGE_LABEL);
     }
     else
     {
         ClearWindowTilemap(WIN_TOPBAR_LEFT);
         ClearWindowTilemap(WIN_TOPBAR_RIGHT);
+        ClearWindowTilemap(WIN_PAGE_LABEL);
     }
 }
 
@@ -4024,6 +4413,12 @@ static void Task_FlyMap(u8 taskId)
         case MAP_INPUT_SWITCH:
             InitSwitchMapMenu(GetSelectedRegionMap(), taskId, SaveMainMapTask);
             break;
+        case MAP_INPUT_PAGE_PREV:
+            InitPageSwitch(-1, taskId, SaveMainMapTask);
+            break;
+        case MAP_INPUT_PAGE_NEXT:
+            InitPageSwitch(1, taskId, SaveMainMapTask);
+            break;
         }
         break;
     case 5:
@@ -4073,7 +4468,26 @@ static void FreeFlyMap(u8 taskId)
 
 static void SetFlyWarpDestination(u16 mapsec)
 {
-    u16 idx = mapsec - KANTO_MAPSEC_START;
+    u16 idx;
+    if (mapsec < HOENN_MAPSEC_COUNT)
+    {
+        // Hoenn placeholder: no Hoenn maps yet, so nothing to warp to (the town can't be "visited" until they exist)
+        s8 bit = GetHoennFlyTownBit(mapsec);
+        if (bit >= 0 && sHoennFlyDestinations[bit][0] != 0xFF)
+        {
+            SetWarpDestinationToMapWarp(sHoennFlyDestinations[bit][0], sHoennFlyDestinations[bit][1], -1);
+            ReturnToFieldFromFlyMapSelect();
+        }
+        return;
+    }
+    if (mapsec == MAPSEC_NEW_BARK_TOWN)
+    {
+        // no heal spot here: land just south of the player's front door
+        SetWarpDestination(MAP_GROUP(MAP_NEW_BARK_TOWN), MAP_NUM(MAP_NEW_BARK_TOWN), -1, 20, 12);
+        ReturnToFieldFromFlyMapSelect();
+        return;
+    }
+    idx = mapsec - KANTO_MAPSEC_START;
     if (sMapFlyDestinations[idx][2])
     {
         SetWarpDestinationToHealLocation(sMapFlyDestinations[idx][2]);
