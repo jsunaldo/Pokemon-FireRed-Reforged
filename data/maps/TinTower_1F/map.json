@@ -40,10 +40,52 @@
       "trainer_sight_or_berry_tree_id": "0",
       "script": "TinTower_1F_EventScript_SageC",
       "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_TT1F_GATE_SAGE",
+      "graphics_id": "OBJ_EVENT_GFX_OLD_MAN_2",
+      "x": 10,
+      "y": 3,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "TinTower_1F_EventScript_GateSage",
+      "flag": "0"
     }
   ],
   "bg_events": [],
-  "coord_events": [],
+  "coord_events": [
+    {
+      "type": "trigger",
+      "x": 8,
+      "y": 4,
+      "elevation": 0,
+      "var": "VAR_TEMP_1",
+      "var_value": "0",
+      "script": "TinTower_1F_EventScript_GateLeft"
+    },
+    {
+      "type": "trigger",
+      "x": 10,
+      "y": 4,
+      "elevation": 0,
+      "var": "VAR_TEMP_1",
+      "var_value": "0",
+      "script": "TinTower_1F_EventScript_GateRight"
+    },
+    {
+      "type": "trigger",
+      "x": 9,
+      "y": 5,
+      "elevation": 0,
+      "var": "VAR_TEMP_1",
+      "var_value": "0",
+      "script": "TinTower_1F_EventScript_GateSouth"
+    }
+  ],
   "warp_events": [
     {
       "x": 9,

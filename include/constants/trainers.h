@@ -170,6 +170,18 @@
 #define TRAINER_PIC_OFFICER_JENNY         149 // FRLG Legacy: secret post-game boss
 #define TRAINER_PIC_JANINE                150 // FRLG Legacy: Fuchsia Gym tribute (YL art)
 #define TRAINER_PIC_NAVEL_MAXIE_ARCHIE    151 // Reforged: Navel Rock summit (EL art, combined)
+#define TRAINER_PIC_ELITE_FOUR_WILL                   152 // HnS art
+#define TRAINER_PIC_ELITE_FOUR_KAREN                  153 // HnS art
+#define TRAINER_PIC_EUSINE                            154 // HnS art
+#define TRAINER_PIC_KIMONO_GIRL                       155 // HnS art
+#define TRAINER_PIC_LEADER_FALKNER                    156 // HnS art
+#define TRAINER_PIC_LEADER_BUGSY                      157 // HnS art
+#define TRAINER_PIC_LEADER_WHITNEY                    158 // HnS art
+#define TRAINER_PIC_LEADER_MORTY                      159 // HnS art
+#define TRAINER_PIC_LEADER_CHUCK                      160 // HnS art
+#define TRAINER_PIC_LEADER_JASMINE                    161 // HnS art
+#define TRAINER_PIC_LEADER_PRYCE                      162 // HnS art
+#define TRAINER_PIC_LEADER_CLAIR                      163 // HnS art
 
 // The player back pics are assumed to alternate according to the gender values (MALE/FEMALE)
 #define TRAINER_BACK_PIC_RED                    0

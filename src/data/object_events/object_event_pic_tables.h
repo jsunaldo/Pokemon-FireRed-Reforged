@@ -2339,3 +2339,51 @@ static const struct SpriteFrameImage sPicTable_Invisible[] = {
     overworld_frame(gObjectEventPic_Invisible, 2, 2, 0),
     overworld_frame(gObjectEventPic_Invisible, 2, 2, 0),
 };
+
+static const struct SpriteFrameImage sPicTable_E4Will[] = {
+    overworld_frame(gObjectEventPic_E4Will, 2, 4, 0),
+    overworld_frame(gObjectEventPic_E4Will, 2, 4, 1),
+    overworld_frame(gObjectEventPic_E4Will, 2, 4, 2),
+    overworld_frame(gObjectEventPic_E4Will, 2, 4, 0),
+    overworld_frame(gObjectEventPic_E4Will, 2, 4, 0),
+    overworld_frame(gObjectEventPic_E4Will, 2, 4, 1),
+    overworld_frame(gObjectEventPic_E4Will, 2, 4, 1),
+    overworld_frame(gObjectEventPic_E4Will, 2, 4, 2),
+    overworld_frame(gObjectEventPic_E4Will, 2, 4, 2),
+};
+
+static const struct SpriteFrameImage sPicTable_E4Karen[] = {
+    overworld_frame(gObjectEventPic_E4Karen, 2, 4, 0),
+    overworld_frame(gObjectEventPic_E4Karen, 2, 4, 1),
+    overworld_frame(gObjectEventPic_E4Karen, 2, 4, 2),
+    overworld_frame(gObjectEventPic_E4Karen, 2, 4, 0),
+    overworld_frame(gObjectEventPic_E4Karen, 2, 4, 0),
+    overworld_frame(gObjectEventPic_E4Karen, 2, 4, 1),
+    overworld_frame(gObjectEventPic_E4Karen, 2, 4, 1),
+    overworld_frame(gObjectEventPic_E4Karen, 2, 4, 2),
+    overworld_frame(gObjectEventPic_E4Karen, 2, 4, 2),
+};
+
+static const struct SpriteFrameImage sPicTable_Eusine[] = {
+    overworld_frame(gObjectEventPic_Eusine, 2, 4, 0),
+    overworld_frame(gObjectEventPic_Eusine, 2, 4, 1),
+    overworld_frame(gObjectEventPic_Eusine, 2, 4, 2),
+    overworld_frame(gObjectEventPic_Eusine, 2, 4, 3),
+    overworld_frame(gObjectEventPic_Eusine, 2, 4, 4),
+    overworld_frame(gObjectEventPic_Eusine, 2, 4, 5),
+    overworld_frame(gObjectEventPic_Eusine, 2, 4, 6),
+    overworld_frame(gObjectEventPic_Eusine, 2, 4, 7),
+    overworld_frame(gObjectEventPic_Eusine, 2, 4, 8),
+};
+
+static const struct SpriteFrameImage sPicTable_KimonoGirl[] = {
+    overworld_frame(gObjectEventPic_KimonoGirl, 2, 4, 0),
+    overworld_frame(gObjectEventPic_KimonoGirl, 2, 4, 1),
+    overworld_frame(gObjectEventPic_KimonoGirl, 2, 4, 2),
+    overworld_frame(gObjectEventPic_KimonoGirl, 2, 4, 3),
+    overworld_frame(gObjectEventPic_KimonoGirl, 2, 4, 4),
+    overworld_frame(gObjectEventPic_KimonoGirl, 2, 4, 5),
+    overworld_frame(gObjectEventPic_KimonoGirl, 2, 4, 6),
+    overworld_frame(gObjectEventPic_KimonoGirl, 2, 4, 7),
+    overworld_frame(gObjectEventPic_KimonoGirl, 2, 4, 8),
+};

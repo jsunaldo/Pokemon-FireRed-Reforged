@@ -182,7 +182,7 @@ PokemonLeague_LancesRoom_Movement_LanceMoveOutOfWayRight::
 
 @ ---- v3 Elite Four round 2: KAREN holds this room ----
 PokemonLeague_LancesRoom_EventScript_SetR2Gfx::
-	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_COOLTRAINER_F
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_E4_KAREN
 	setvar VAR_OBJ_GFX_ID_1, OBJ_EVENT_GFX_GENGAR
 	return
 

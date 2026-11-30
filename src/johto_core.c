@@ -256,6 +256,13 @@ bool8 IsCapScaledRematchTrainer(u16 trainerNum)
         || trainerNum == TRAINER_LEADER_GIOVANNI_R3;
 }
 
+// v3.0 Johto cast (Gold, Silver, Prof. Elm): rematch-style, scaled by E4Round2ScaleLevel like the other
+// cap-scaled rematch trainers (ace at GetProgressLevelCap(), rest keep their data gaps).
+bool8 IsJohtoCastTrainer(u16 trainerNum)
+{
+    return trainerNum >= TRAINER_CAST_FIRST && trainerNum <= TRAINER_CAST_LAST;
+}
+
 u8 E4Round2ScaleLevel(u16 trainerNum, u8 lvl)
 {
     s32 target = IsE4Round2Trainer(trainerNum) ? GetE4Round2Ace(trainerNum) : GetProgressLevelCap();

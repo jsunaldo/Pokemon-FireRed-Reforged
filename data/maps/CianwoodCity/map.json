@@ -155,9 +155,9 @@
   "bg_events": [
     {
       "type": "hidden_item",
-      "x": 5,
-      "y": 21,
-      "elevation": 4,
+      "x": 11,
+      "y": 26,
+      "elevation": 3,
       "item": "ITEM_REVIVE",
       "flag": "FLAG_JHID_CIANWOODCITY_01",
       "quantity": 1,
@@ -165,9 +165,9 @@
     },
     {
       "type": "hidden_item",
-      "x": 6,
-      "y": 33,
-      "elevation": 4,
+      "x": 12,
+      "y": 28,
+      "elevation": 3,
       "item": "ITEM_MAX_ETHER",
       "flag": "FLAG_JHID_CIANWOODCITY_02",
       "quantity": 1,

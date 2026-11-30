@@ -126,7 +126,7 @@ PokemonLeague_LoreleisRoom_EventScript_DefeatedLorelei::
 
 @ ---- v3 Elite Four round 2: WILL holds this room ----
 PokemonLeague_LoreleisRoom_EventScript_SetR2Gfx::
-	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_COOLTRAINER_M
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_E4_WILL
 	return
 
 PokemonLeague_LoreleisRoom_EventScript_Round2::

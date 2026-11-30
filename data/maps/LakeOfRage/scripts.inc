@@ -34,7 +34,7 @@ LakeOfRage_EventScript_RedGyarados::
 LakeOfRage_EventScript_RedGyaradosDown::
 	setflag FLAG_HIDE_LAKE_RAGE_GYARADOS
 	removeobject LOCALID_RA_LAKE_GYARADOS
-	giveitem ITEM_NUGGET
+	giveitem ITEM_RED_SCALE
 	goto_if_ne VAR_ROCKET_ARC, 0, LakeOfRage_EventScript_RedGyaradosDone
 	setvar VAR_ROCKET_ARC, ROCKET_ARC_GYARADOS_DONE
 	msgbox LakeOfRage_Text_LanceCallsOut, MSGBOX_DEFAULT

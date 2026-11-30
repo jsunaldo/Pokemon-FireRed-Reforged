@@ -125,6 +125,12 @@ GoldenrodCity_RadioTower_5F_EventScript_Director::
 
 GoldenrodCity_RadioTower_5F_EventScript_DirectorThanks::
 	msgbox GoldenrodCity_RadioTower_5F_Text_DirectorThanks, MSGBOX_DEFAULT
+	goto_if_set FLAG_JITEM_GOT_CLEAR_BELL, GoldenrodCity_RadioTower_5F_EventScript_DirectorThanksDone
+	giveitem ITEM_CLEAR_BELL
+	goto_if_eq VAR_RESULT, FALSE, EventScript_BagIsFull
+	setflag FLAG_JITEM_GOT_CLEAR_BELL
+	msgbox GoldenrodCity_RadioTower_5F_Text_DirectorBell, MSGBOX_DEFAULT
+GoldenrodCity_RadioTower_5F_EventScript_DirectorThanksDone::
 	clearflag FLAG_GOT_RADIO_TOWER_CARD_KEY
 	release
 	end
@@ -257,6 +263,13 @@ GoldenrodCity_RadioTower_5F_Text_DirectorThanks:
 	.string "for a day, but I was never\l"
 	.string "frightened. Not with a trainer like\n"
 	.string "you out there!$"
+
+GoldenrodCity_RadioTower_5F_Text_DirectorBell:
+	.string "DIRECTOR: Please, take this CLEAR\n"
+	.string "BELL. The monks of TIN TOWER gave\l"
+	.string "it to our station long ago.\p"
+	.string "Its chime tells the tower you are\n"
+	.string "a trusted soul. It is yours now.$"
 
 GoldenrodCity_RadioTower_5F_Text_DirectorAgain:
 	.string "DIRECTOR: Programs are back on the\n"

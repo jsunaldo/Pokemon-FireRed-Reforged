@@ -1,0 +1,20 @@
+09:28:19 PASS SILVER_cooldown_blocks immediate re-talk, no battle
+09:31:26 PASS ELM_ace_at_cap12 got [8, 9, 9, 10, 11, 12] expected [8, 9, 9, 10, 11, 12] species [222, 185, 176, 169, 196, 233]
+09:31:26 PASS ELM_fires_cap12 cap 12
+09:31:26 PASS ELM_met_flag 
+09:31:38 PASS ELM_cooldown_blocks immediate re-talk, no battle
+09:32:32 PASS ELM_repeat_ace_at_cap69 got [65, 66, 66, 67, 68, 69] expected [65, 66, 66, 67, 68, 69]
+09:56:47 PASS ELM_repeat_ace_uncapped100 got [96, 97, 97, 98, 99, 100] expected [96, 97, 97, 98, 99, 100]
+10:16:56 PASS GOLD_ace_at_cap12 got [8, 9, 9, 11, 11, 12] expected [8, 9, 9, 11, 11, 12] species [190, 186, 26, 154, 160, 157]
+10:16:56 PASS GOLD_fires_cap12 cap 12
+10:16:56 PASS GOLD_met_flag 
+10:17:09 PASS GOLD_cooldown_blocks immediate re-talk, no battle
+10:18:08 PASS GOLD_repeat_ace_at_cap69 got [65, 66, 66, 68, 68, 69] expected [65, 66, 66, 68, 68, 69]
+10:30:03 PASS GOLD_repeat_ace_uncapped100 got [96, 97, 97, 99, 99, 100] expected [96, 97, 97, 99, 99, 100]
+10:59:58 PASS SILVER_ace_at_cap12 got [12, 12, 12, 12, 12, 12] expected [12, 12, 12, 12, 12, 12] species [217, 169, 71, 229, 160, 248]
+10:59:58 PASS SILVER_fires_cap12 cap 12
+10:59:59 PASS SILVER_met_flag 
+11:00:12 PASS SILVER_cooldown_blocks immediate re-talk, no battle
+11:01:08 PASS SILVER_repeat_ace_at_cap69 got [69, 69, 69, 69, 69, 69] expected [69, 69, 69, 69, 69, 69]
+11:02:08 PASS SILVER_repeat_ace_uncapped100 got [100, 100, 100, 100, 100, 100] expected [100, 100, 100, 100, 100, 100]
+11:02:12 PASS silver_bridge_east_end_open east end (38,47) pressing LEFT -> (25,47)

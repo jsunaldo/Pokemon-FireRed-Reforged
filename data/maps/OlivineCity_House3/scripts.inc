@@ -5,13 +5,11 @@ OlivineCity_House3_MapScripts::
 OlivineCity_House3_EventScript_FishingGuru::
 	lock
 	faceplayer
-	checkitem ITEM_GOOD_ROD
-	goto_if_eq VAR_RESULT, TRUE, OlivineCity_House3_EventScript_FishingGuruHave
 	goto_if_set FLAG_JNPC_OLIVINEHOUSE3_FISHER, OlivineCity_House3_EventScript_FishingGuruHave
-	checkitemspace ITEM_GOOD_ROD, 1
+	checkitemspace ITEM_SHELL_BELL, 1
 	goto_if_eq VAR_RESULT, FALSE, OlivineCity_House3_EventScript_FishingGuruNoRoom
 	msgbox OlivineCity_House3_Text_Offer, MSGBOX_DEFAULT
-	giveitem ITEM_GOOD_ROD, 1
+	giveitem ITEM_SHELL_BELL, 1
 	setflag FLAG_JNPC_OLIVINEHOUSE3_FISHER
 	msgbox OlivineCity_House3_Text_Gave, MSGBOX_DEFAULT
 	release
@@ -29,16 +27,17 @@ OlivineCity_House3_EventScript_FishingGuruNoRoom::
 
 OlivineCity_House3_Text_Offer:
 	.string "OLIVINE is on the sea!\p"
-	.string "And if it's on the sea, there\n"
-	.string "are bound to be fish!\p"
-	.string "I've fished here for 30 years.\n"
-	.string "A CHAMPION ought to know the\l"
-	.string "sea's bounty. Take this ROD!$"
+	.string "I've walked this beach for 30\n"
+	.string "years, and just yesterday I\l"
+	.string "found this SHELL BELL in the sand.\p"
+	.string "Its chime soothes POKéMON. A\n"
+	.string "CHAMPION ought to have it. Take\l"
+	.string "it!$"
 
 OlivineCity_House3_Text_Gave:
-	.string "Fish aren't only found in the\n"
-	.string "sea, they're wherever there's\l"
-	.string "water.$"
+	.string "Hold it, and your POKéMON will\n"
+	.string "recover a little HP with each\l"
+	.string "hit it lands.$"
 
 OlivineCity_House3_Text_Have:
 	.string "How are things?\n"

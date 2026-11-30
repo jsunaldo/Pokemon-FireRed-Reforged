@@ -70,7 +70,7 @@
       "y": 11,
       "elevation": 0,
       "dest_map": "MAP_TIN_TOWER_8F",
-      "dest_warp_id": "6"
+      "dest_warp_id": "5"
     },
     {
       "x": 1,
@@ -84,7 +84,7 @@
       "y": 17,
       "elevation": 0,
       "dest_map": "MAP_TIN_TOWER_8F",
-      "dest_warp_id": "5"
+      "dest_warp_id": "4"
     }
   ]
 }

@@ -2,7 +2,7 @@
     [TRAINER_KIMONO_NAOKO] = {
         .trainerClass = TRAINER_CLASS_KIMONO_GIRL,
         .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_FEMALE,
-        .trainerPic = TRAINER_PIC_LASS,
+        .trainerPic = TRAINER_PIC_KIMONO_GIRL,
         .trainerName = _("NAOKO"),
         .items = {},
         .doubleBattle = FALSE,
@@ -12,7 +12,7 @@
     [TRAINER_KIMONO_SAYO] = {
         .trainerClass = TRAINER_CLASS_KIMONO_GIRL,
         .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_FEMALE,
-        .trainerPic = TRAINER_PIC_LASS,
+        .trainerPic = TRAINER_PIC_KIMONO_GIRL,
         .trainerName = _("SAYO"),
         .items = {},
         .doubleBattle = FALSE,
@@ -22,7 +22,7 @@
     [TRAINER_KIMONO_ZUKI] = {
         .trainerClass = TRAINER_CLASS_KIMONO_GIRL,
         .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_FEMALE,
-        .trainerPic = TRAINER_PIC_LASS,
+        .trainerPic = TRAINER_PIC_KIMONO_GIRL,
         .trainerName = _("ZUKI"),
         .items = {},
         .doubleBattle = FALSE,
@@ -32,7 +32,7 @@
     [TRAINER_KIMONO_KUNI] = {
         .trainerClass = TRAINER_CLASS_KIMONO_GIRL,
         .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_FEMALE,
-        .trainerPic = TRAINER_PIC_LASS,
+        .trainerPic = TRAINER_PIC_KIMONO_GIRL,
         .trainerName = _("KUNI"),
         .items = {},
         .doubleBattle = FALSE,
@@ -42,7 +42,7 @@
     [TRAINER_KIMONO_MIKI] = {
         .trainerClass = TRAINER_CLASS_KIMONO_GIRL,
         .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_FEMALE,
-        .trainerPic = TRAINER_PIC_LASS,
+        .trainerPic = TRAINER_PIC_KIMONO_GIRL,
         .trainerName = _("MIKI"),
         .items = {},
         .doubleBattle = FALSE,
