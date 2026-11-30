@@ -19,6 +19,20 @@ Pacifidlog, Ever Grande) and Routes 101 to 134 (surface only).
 
 Not used: Emerald Legacy music, sprites, code or scripts beyond plain text lines.
 
+## What the ported Hoenn interior and cave maps use
+
+Ported in the Hoenn interiors job (branch `v3-hoenn-interiors`): 226 Emerald Legacy interior, cave and dungeon maps (Pokemon Centers,
+Marts, houses, gyms, labs, harbors, museums, Devon Corp, Space Center, Weather Institute, Trick House, Mt. Pyre, the League halls, Petalburg
+Woods, Rusturf Tunnel, Granite Cave, Fiery Path, Meteor Falls, Jagged Pass, Mt. Chimney, New Mauville, Shoal Cave, Victory Road, Safari Zone,
+Desert Underpass, the Cave of Origin entrance room, ...).
+
+| Ported asset | Where it came from | Credit group |
+|---|---|---|
+| Building primary tileset (`hoenn_int_building`) and 39 secondary tilesets (`hoenn_int_*`), pruned to the metatiles the interiors use | Emerald Legacy `data/tilesets/primary/building`, `data/tilesets/secondary/*` (pret pokeemerald art) | Creators / pret |
+| Layouts, borders, collision and elevation, connections, warps, signs, plain-text NPC dialogue, wild tables, item ball and hidden item placements (Emerald Legacy's own) | Emerald Legacy `data/layouts`, `data/maps`, `src/data/wild_encounters.json`, `data/scripts/item_ball_scripts.inc` | Creators |
+| Mart stock (postgame lists) | Emerald Legacy `data/maps/*Mart*/scripts.inc` | Creators |
+| Interior converter, render, warp and smoke checks | original work in this repo (`tools_hns/hoenn_interiors.py`, `hoenn_int_*.py`) | n/a |
+
 ## Emerald Legacy credits, copied from its README
 
 ### Creators

@@ -1,0 +1,71 @@
+# Emerald -> FireRed metatile behaviour remap, Hoenn outdoor maps (226 maps)
+
+SAME = identical id and meaning, REMAP = nearest FR behaviour (different id/name or lossy), NONE = no FR equivalent (MB_NORMAL), UNUSED = Emerald-unused id.
+
+| Emerald | id | FR | id | status | enc | blocks (total) | maps |
+|---|---|---|---|---|---|---|---|
+| MB_NORMAL | 0x00 | MB_NORMAL | 0x00 | SAME | - | 49612 | 226 |
+| MB_SECRET_BASE_WALL | 0x01 | MB_NORMAL | 0x00 | NONE | - | 1 | 1 |
+| MB_TALL_GRASS | 0x02 | MB_TALL_GRASS | 0x02 | SAME | land | 1329 | 10 |
+| MB_CAVE | 0x08 | MB_CAVE | 0x08 | SAME | land | 11413 | 32 |
+| MB_INDOOR_ENCOUNTER | 0x0B | MB_INDOOR_ENCOUNTER | 0x0B | SAME | land | 866 | 2 |
+| MB_MOUNTAIN_TOP | 0x0C | MB_MOUNTAIN_TOP | 0x0C | SAME | - | 3935 | 9 |
+| MB_MOSSDEEP_GYM_WARP | 0x0E | MB_REGULAR_WARP | 0x67 | REMAP | - | 13 | 1 |
+| MB_MT_PYRE_HOLE | 0x0F | MB_FALL_WARP | 0x66 | REMAP | - | 8 | 5 |
+| MB_POND_WATER | 0x10 | MB_POND_WATER | 0x10 | SAME | water | 363 | 3 |
+| MB_WATERFALL | 0x13 | MB_WATERFALL | 0x13 | SAME | - | 85 | 3 |
+| MB_OCEAN_WATER | 0x15 | MB_OCEAN_WATER | 0x15 | SAME | water | 1833 | 10 |
+| MB_PUDDLE | 0x16 | MB_PUDDLE | 0x16 | SAME | - | 121 | 3 |
+| MB_SHALLOW_WATER | 0x17 | MB_SHALLOW_WATER | 0x17 | SAME | - | 389 | 3 |
+| MB_SHOAL_CAVE_ENTRANCE | 0x1C | MB_NORMAL | 0x00 | NONE | - | 2 | 2 |
+| MB_ICE | 0x20 | MB_ICE | 0x23 | REMAP | - | 340 | 2 |
+| MB_SAND | 0x21 | MB_SAND | 0x21 | SAME | - | 177 | 1 |
+| MB_ASHGRASS | 0x24 | MB_TALL_GRASS | 0x02 | REMAP | land | 17 | 1 |
+| MB_THIN_ICE | 0x26 | MB_THIN_ICE | 0x26 | SAME | - | 64 | 1 |
+| MB_LAVARIDGE_GYM_B1F_WARP | 0x29 | MB_REGULAR_WARP | 0x67 | REMAP | - | 15 | 1 |
+| MB_IMPASSABLE_EAST | 0x30 | MB_IMPASSABLE_EAST | 0x30 | SAME | - | 4 | 1 |
+| MB_IMPASSABLE_WEST | 0x31 | MB_IMPASSABLE_WEST | 0x31 | SAME | - | 4 | 1 |
+| MB_IMPASSABLE_NORTH | 0x32 | MB_IMPASSABLE_NORTH | 0x32 | SAME | - | 1489 | 14 |
+| MB_JUMP_EAST | 0x38 | MB_JUMP_EAST | 0x38 | SAME | - | 17 | 6 |
+| MB_JUMP_WEST | 0x39 | MB_JUMP_WEST | 0x39 | SAME | - | 36 | 10 |
+| MB_JUMP_SOUTH | 0x3B | MB_JUMP_SOUTH | 0x3B | SAME | - | 311 | 20 |
+| MB_JUMP_SOUTHEAST | 0x3E | MB_JUMP_SOUTH | 0x3B | REMAP | - | 16 | 2 |
+| MB_JUMP_SOUTHWEST | 0x3F | MB_JUMP_SOUTH | 0x3B | REMAP | - | 21 | 7 |
+| MB_SLIDE_SOUTH | 0x47 | MB_SLIDE_SOUTH | 0x47 | SAME | - | 12 | 2 |
+| MB_NON_ANIMATED_DOOR | 0x60 | MB_CAVE_DOOR | 0x60 | REMAP | - | 130 | 79 |
+| MB_LADDER | 0x61 | MB_LADDER | 0x61 | SAME | - | 48 | 16 |
+| MB_NORTH_ARROW_WARP | 0x64 | MB_NORTH_ARROW_WARP | 0x64 | SAME | - | 6 | 3 |
+| MB_SOUTH_ARROW_WARP | 0x65 | MB_SOUTH_ARROW_WARP | 0x65 | SAME | - | 314 | 154 |
+| MB_LAVARIDGE_GYM_1F_WARP | 0x68 | MB_LAVARIDGE_1F_WARP | 0x68 | REMAP | - | 20 | 1 |
+| MB_ANIMATED_DOOR | 0x69 | MB_WARP_DOOR | 0x69 | REMAP | - | 39 | 23 |
+| MB_UP_ESCALATOR | 0x6A | MB_UP_ESCALATOR | 0x6A | SAME | - | 16 | 16 |
+| MB_DOWN_ESCALATOR | 0x6B | MB_DOWN_ESCALATOR | 0x6B | SAME | - | 16 | 16 |
+| MB_COUNTER | 0x80 | MB_COUNTER | 0x80 | SAME | - | 410 | 75 |
+| MB_PC | 0x83 | MB_PC | 0x83 | SAME | - | 37 | 37 |
+| MB_REGION_MAP | 0x85 | MB_REGION_MAP | 0x85 | SAME | - | 34 | 18 |
+| MB_TELEVISION | 0x86 | MB_TELEVISION | 0x86 | SAME | - | 34 | 34 |
+| MB_POKEBLOCK_FEEDER | 0x87 | MB_NORMAL | 0x00 | NONE | - | 11 | 6 |
+| MB_SLOT_MACHINE | 0x89 | MB_NORMAL | 0x00 | NONE | - | 20 | 1 |
+| MB_ROULETTE | 0x8A | MB_NORMAL | 0x00 | NONE | - | 12 | 1 |
+| MB_TRICK_HOUSE_PUZZLE_DOOR | 0x8C | MB_NORMAL | 0x00 | NONE | - | 1 | 1 |
+| MB_QUESTIONNAIRE | 0x8F | MB_QUESTIONNAIRE | 0x8F | SAME | - | 11 | 11 |
+| MB_HOLDS_SMALL_DECORATION | 0xB5 | MB_NORMAL | 0x00 | NONE | - | 34 | 3 |
+| MB_IMPASSABLE_SOUTH_AND_NORTH | 0xC0 | MB_NORMAL | 0x00 | NONE | - | 3 | 3 |
+| MB_HOLDS_LARGE_DECORATION | 0xC3 | MB_NORMAL | 0x00 | NONE | - | 8 | 2 |
+| MB_MUDDY_SLOPE | 0xD0 | MB_NORMAL | 0x00 | NONE | - | 4 | 2 |
+| MB_BUMPY_SLOPE | 0xD1 | MB_NORMAL | 0x00 | NONE | - | 17 | 2 |
+| MB_CRACKED_FLOOR | 0xD2 | MB_NORMAL | 0x00 | NONE | - | 62 | 1 |
+| MB_ISOLATED_HORIZONTAL_RAIL | 0xD4 | MB_NORMAL | 0x00 | NONE | - | 2 | 1 |
+| MB_HORIZONTAL_RAIL | 0xD6 | MB_NORMAL | 0x00 | NONE | - | 11 | 1 |
+| MB_PICTURE_BOOK_SHELF | 0xE0 | MB_BOOKSHELF | 0x81 | REMAP | - | 21 | 18 |
+| MB_BOOKSHELF | 0xE1 | MB_BOOKSHELF | 0x81 | REMAP | - | 34 | 17 |
+| MB_POKEMON_CENTER_BOOKSHELF | 0xE2 | MB_BOOKSHELF | 0x81 | REMAP | - | 28 | 14 |
+| MB_VASE | 0xE3 | MB_CABINET | 0x89 | REMAP | - | 20 | 8 |
+| MB_TRASH_CAN | 0xE4 | MB_TRASH_BIN | 0x9A | REMAP | - | 7 | 5 |
+| MB_SHOP_SHELF | 0xE5 | MB_POKEMART_SHELF | 0x82 | REMAP | - | 237 | 16 |
+| MB_BLUEPRINT | 0xE6 | MB_BLUEPRINTS | 0x93 | REMAP | - | 32 | 4 |
+| MB_CABLE_BOX_RESULTS_2 | 0xE7 | MB_BATTLE_RECORDS | 0x8E | REMAP | - | 16 | 16 |
+| MB_WIRELESS_BOX_RESULTS | 0xE8 | MB_CABLE_CLUB_WIRELESS_MONITOR | 0x8D | REMAP | - | 16 | 16 |
+
+Checked blocks: 74204, mismatches: 0
+
