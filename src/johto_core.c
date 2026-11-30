@@ -127,19 +127,24 @@ static bool8 TrainerInList(const u16 *list, u32 size, u16 trainerNum)
     return FALSE;
 }
 
-static u8 FinishRouteLevel(s32 result)
+// target = the team's top-mon level, gap = how far this mon sits under its team's top mon.
+// Hard Mode: the top mon is held at or under the player's level cap (the whole team shifts down with it).
+static u8 FinishRouteLevel(s32 target, s32 gap)
 {
-    if (result < 2)
-        result = 2;
-    if (result > MAX_LEVEL)
-        result = MAX_LEVEL;
+    s32 result;
+
     if (FlagGet(FLAG_HARD_MODE))
     {
         u8 cap = GetLevelCap();
 
-        if (cap < MAX_LEVEL && result > cap)
-            result = cap;
+        if (cap < MAX_LEVEL && target > cap)
+            target = cap;
     }
+    result = target - gap;
+    if (result < 2)
+        result = 2;
+    if (result > MAX_LEVEL)
+        result = MAX_LEVEL;
     return result;
 }
 
@@ -147,7 +152,7 @@ u8 JohtoRouteScaleLevel(u16 trainerNum, u8 lvl)
 {
     s32 target = JOHTO_ACE_BASE + GetJohtoBadgeCount() + 1 - JOHTO_ROUTE_TRAINER_GAP;
 
-    return FinishRouteLevel(target - ((s32)GetPartyPeakLevel(trainerNum) - (s32)lvl));
+    return FinishRouteLevel(target, (s32)GetPartyPeakLevel(trainerNum) - (s32)lvl);
 }
 
 // returns lvl unchanged when the trainer is not a scaled Kanto route trainer (or fewer than 2 badges)
@@ -169,5 +174,5 @@ u8 KantoRouteScaleLevel(u16 trainerNum, u8 lvl)
     peak = GetPartyPeakLevel(trainerNum);
     if (raiseOnly && target < peak)
         target = peak;
-    return FinishRouteLevel(target - (peak - (s32)lvl));
+    return FinishRouteLevel(target, peak - (s32)lvl);
 }
