@@ -16,6 +16,7 @@ from consts import val
 import region_reach as R
 from collections import deque
 os.chdir(WT)
+jt.script_where = lambda: ('n/a', 0)      # this harness build has no gJTScriptPtr
 RES = {}
 
 
@@ -40,6 +41,16 @@ def goto(name, x, y, face=None):
     s = wait_idle()
     if face: command(3, FACE[face])
     time.sleep(0.3); return s
+
+
+def recover(timeout=40):
+    """after a failed step: B-mash until the overworld is idle again (never leaves a dialogue/battle/naming screen behind)"""
+    t0 = time.time()
+    while time.time() - t0 < timeout:
+        s = S()
+        if s['magic'] == 0x4A545354 and s['idle'] and not s['battle']: return True
+        tap(B, 0.15)
+    return False
 
 
 def flag(name):
@@ -153,7 +164,7 @@ def t_route48():
     ok, d = walk('JohtoSafariGate', (16, 9)); tap(UP, 0.6); time.sleep(2); wait_idle(1, 60)
     n, pos = cur()
     check('route 48: gate door (16,8) leads into the lobby', n == 'JohtoSafariGate_Lobby', '%s %s %s' % (n, pos, d))
-    ok, d = walk('JohtoSafariGate_Lobby', (9, 12)); tap(DOWN, 0.3); tap(DOWN, 0.6); time.sleep(2); wait_idle(1, 60)
+    ok, d = walk('JohtoSafariGate_Lobby', (9, 12)); tap(DOWN, 0.3); tap(DOWN, 0.3); tap(DOWN, 0.6); time.sleep(2); wait_idle(1, 60)
     n, pos = cur()
     check('route 48: lobby south door leads back out to the gate', n == 'JohtoSafariGate' and pos == (16, 9), '%s %s %s' % (n, pos, d))
 
@@ -179,10 +190,18 @@ def t_safari_game():
     bt = u32('gBattleTypeFlags'); st1 = u16('gSafariZoneStepCounter'); es = S()['eSp'][0]
     check('safari game: step counter counts down', st1 < st0 <= 600, 'steps %d -> %d' % (st0, st1))
     check('safari game: wild battle is a SAFARI battle (balls/bait/rock)', got and bool(bt & (1 << 7)), 'battle=%s type=%#x enemy species %d balls %d' % (got, bt, es, u8('gNumSafariBalls')))
-    # throw balls until the battle ends (autopilot presses A = BALL)
-    autopilot(True); finish_battle(); autopilot(False); time.sleep(1); wait_idle(1, 90)
-    check('safari game: battle ended, safari mode still on', flag('FLAG_SYS_SAFARI_MODE') or cur()[0] != 'JohtoSafari_Low_Mid',
-          'balls %d steps %d at %s' % (u8('gNumSafariBalls'), u16('gSafariZoneStepCounter'), cur()))
+    # last ball: the throw ends the game whether it catches or not (out-of-balls paths) and the Johto gate takes the player back
+    poke(sym('gNumSafariBalls'), bytes([1]))
+    t0 = time.time()
+    while u8('gNumSafariBalls') == 1 and time.time() - t0 < 60: tap(A, 0.2)     # A = BALL
+    check('safari game: throwing a SAFARI BALL uses one up', u8('gNumSafariBalls') == 0, 'balls now %d' % u8('gNumSafariBalls'))
+    ok = press_until(lambda: cur()[0] == 'JohtoSafariGate_Lobby' and S()['idle'] and not S()['battle'], B, 150)    # B: skips text, answers NO to a nickname
+    time.sleep(1.5); wait_idle(1, 60)
+    n, pos = cur()
+    check('safari game: out of balls -> back at the Johto gate lobby, safari mode off, state reset',
+          ok and n == 'JohtoSafariGate_Lobby' and not flag('FLAG_SYS_SAFARI_MODE') and var('VAR_SAFARI_WHICH') == 0 and
+          var('VAR_MAP_SCENE_FUCHSIA_CITY_SAFARI_ZONE_ENTRANCE') == 0 and u8('gNumSafariBalls') == 0,
+          '%s %s flag=%s which=%d scene=%d' % (n, pos, flag('FLAG_SYS_SAFARI_MODE'), var('VAR_SAFARI_WHICH'), var('VAR_MAP_SCENE_FUCHSIA_CITY_SAFARI_ZONE_ENTRANCE')))
 
 
 def t_safari_exit():
@@ -190,7 +209,7 @@ def t_safari_exit():
     setflag('FLAG_SYS_SAFARI_MODE', True); setvar('VAR_SAFARI_WHICH', 1); setvar('VAR_MAP_SCENE_FUCHSIA_CITY_SAFARI_ZONE_ENTRANCE', 2)
     poke(sym('gNumSafariBalls'), bytes([12])); poke(sym('gSafariZoneStepCounter'), (300).to_bytes(2, 'little'))
     goto('JohtoSafari_Entrance', 14, 8, 'DOWN')
-    tap(DOWN, 0.5)                       # onto the (14,9) door warp
+    tap(DOWN, 0.5); tap(DOWN, 0.5)       # onto the (14,9) south-arrow warp, press down again
     time.sleep(2); wait_idle(1, 60)
     n, pos = cur()
     log('after door: %s %s' % (n, pos))
@@ -230,7 +249,7 @@ def t_free_roam():
           'battle=%s type=%#x enemy %d steps counter %d' % (got, bt, en, u16('gSafariZoneStepCounter')))
     autopilot(True); finish_battle(); autopilot(False); time.sleep(1); wait_idle(1, 90)
     # walk back out through the entrance door; FreeRoamReturn must clear the state and not re-prompt
-    goto('JohtoSafari_Entrance', 14, 8, 'DOWN'); tap(DOWN, 0.5)
+    goto('JohtoSafari_Entrance', 14, 8, 'DOWN'); tap(DOWN, 0.5); tap(DOWN, 0.5)
     time.sleep(3); wait_idle(1, 60)
     n, pos = cur()
     time.sleep(2); wait_idle(1, 30)
@@ -314,7 +333,7 @@ def t_fuchsia():
           '%s which=%d balls=%d' % (cur(), var('VAR_SAFARI_WHICH'), u8('gNumSafariBalls')))
     # exit: walk the zone's door back; the entrance FreeRoamReturn clears the state
     goto('SafariZone_Center', 26, 29, 'DOWN')
-    tap(DOWN, 0.5); time.sleep(3); wait_idle(1, 60); time.sleep(2); wait_idle(1, 30)
+    tap(DOWN, 0.5); tap(DOWN, 0.5); time.sleep(3); wait_idle(1, 60); time.sleep(2); wait_idle(1, 30)
     n, pos = cur()
     check('fuchsia gate: exit from free roam works (lobby, state cleared)', n == 'FuchsiaCity_SafariZone_Entrance' and var('VAR_SAFARI_WHICH') == 0 and S()['idle'], '%s %s' % (n, pos))
     # safari game from Fuchsia still works and returns to Fuchsia (VAR_SAFARI_WHICH 0)
@@ -338,6 +357,7 @@ def main():
         for fn in (t_route48, t_safari_game, t_safari_exit, t_free_roam, t_warden_kanto, t_baoba, t_fuchsia):
             if only and fn.__name__ not in only.split(','): continue
             log('--- %s' % fn.__name__)
+            recover()
             try:
                 fn()
             except Exception as e:
