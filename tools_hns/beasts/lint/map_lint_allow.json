@@ -1,0 +1,4 @@
+{
+  "_doc": "map_lint.py allowlist. Each entry: {\"map\", \"check\", optional x/y/ids/local_id/index to narrow it, \"why\": one line, \"approved\": true}. Only Claude (the coordinator) sets approved; unapproved entries suppress nothing. Builders may instead put entries in their own design file's lint_allow list.",
+  "entries": []
+}
