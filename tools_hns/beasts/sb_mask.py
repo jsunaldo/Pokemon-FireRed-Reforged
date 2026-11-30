@@ -46,19 +46,22 @@ for x in list(range(0, 4)) + list(range(38, 45)):
     g[7][x] = "T"
 
 # --- the lake: one sheet of water below the cliff-foot shore, split from the south by Suicune's grassy spit,
-#     which runs up from the south meadow to two rows short of the shore, straight across from the cave
-#     mouth. Arriving, the player looks across that channel at Suicune on the spit's tip ---
+#     which runs up from the south meadow to the middle of the lake (tip at row 18), straight across from the
+#     cave mouth; north of the tip the two arms join into one open lake. Arriving, the player looks across that channel at Suicune on the spit's tip ---
 WEST = {10: 12, 11: 12, 12: 12, 13: 12, 14: 12, 15: 12, 16: 12, 17: 12}
 for y in range(10, 25):
     rect("~", WEST.get(y, 8), y, 35, y)
-SPIT = (20, 12, 27, 24)     # x0, y0, x1, y1: land
+SPIT = (20, 18, 27, 24)     # x0, y0, x1, y1: land
 rect(".", *SPIT)
 # the spit's flanks are wooded: vanilla only closes a 12C / 12A shore column against a spit through tree pieces
 # (12C 00B / 12C 01A ... 022 001 / 133 000 on the west, 133 12A / 00F 12A ... 01B 12A / 023 133 on the east),
 # so the solver may put whole trees (K: tree / grass) down both flanks
-rect("K", 20, 13, 21, 25)
-rect("K", 26, 13, 27, 25)   # (an unbroken tree line to the shore would have to run on through the meadow to the
+rect("K", 20, 19, 21, 25)
+rect("K", 26, 19, 27, 25)   # (an unbroken tree line to the shore would have to run on through the meadow to the
                             #  south wall, cutting the SE meadow off; vanilla ends it 023 / 005 as Mt Silver Outside does)
+# the tip row over each flank may be a tree lip (2E3 2E4) so a flank tree can start right at the tip
+for _x in (20, 21, 26, 27):
+    g[SPIT[1]][_x] = "L"
 
 # small tree islets in the open water (Lake of Rage 308 309 / 310 311) with a log washed up under two of them
 for (ix, iy) in [(31, 18), (14, 19), (32, 11)]:
@@ -67,7 +70,7 @@ for (ix, iy) in [(31, 18), (14, 19), (32, 11)]:
 for (lx, ly) in [(32, 20), (14, 21)]:
     fix(lx, ly, 0x30A, "~")
 
-SUICUNE = (23, 12)          # tip of the spit, facing back across the water to the cave mouth (23, 7)
+SUICUNE = (23, 18)          # tip of the (shortened) spit, facing north across the open lake to the cave mouth (23, 7)
 
 USE_FLEX = False
 FLEX = set()
@@ -93,7 +96,7 @@ EVENTS = {"door": DOOR, "suicune": SUICUNE, "fixed": {**FIX, DOOR: 0x0A9}, "flex
                      (35, 28, "ITEM_BIG_PEARL", "FLAG_JHID_MTSILVER_SUICUNEGROTTO_02")],
           # decoration pass: tall grass / flower beds grown into the finished tiling (x0, y0, x1, y1, id)
           "decor": [(4, 15, 7, 23, 0x00D), (5, 11, 8, 14, 0x00D), (13, 27, 18, 28, 0x00D), (28, 27, 33, 28, 0x00D),
-                    (22, 15, 22, 16, 0x004), (25, 15, 25, 16, 0x004), (9, 26, 10, 27, 0x004),
+                    (22, 22, 23, 22, 0x004), (24, 23, 25, 23, 0x004), (9, 26, 10, 27, 0x004),
                     (33, 26, 34, 26, 0x004)]}
 
 if __name__ == "__main__":

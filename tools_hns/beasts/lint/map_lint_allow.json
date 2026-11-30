@@ -68,7 +68,7 @@
     {
       "map": "MtSilver_SuicuneGrotto",
       "check": "copy6x6",
-      "why": "194 6x6 windows match vanilla (New Bark/Viridian/Route 29/34/Pewter/Violet/Lake of Rage ...): 192 are plain straight strips (136 solid forest fill inside the tree walls, 35 tree wall | grass, 16 tree wall | water, 4 shore | water, 1 open water); 2 are the plain grass notch where the east tree wall steps back for the SE meadow (37,22) and meets the south wall (37,29); every 2x2 window is valid and the floor plan (lake, wooded spit, shore path) is original",
+      "why": "178 6x6 windows match vanilla (New Bark/Viridian/Route 27/34/Pewter/Violet/Lake of Rage ...) after the spit was shortened (tip row 18): plain straight strips (solid forest fill inside the tree walls, tree wall | grass, tree wall | water, cliff-foot shore | water, shore | water, open water); 2 (Lake of Rage, corners 16,13 / 16,14) are open water over the straight 12C edge where the west flank tree's lip (2E3 2E4) tops the spit tip, the only tip the solver admits there; 2 are the plain grass notch where the east tree wall steps back for the SE meadow; every 2x2 window is valid and the floor plan (lake, wooded spit, shore path) is original",
       "approved": false
     },
     {

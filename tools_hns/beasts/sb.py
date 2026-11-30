@@ -46,6 +46,8 @@ CLASSES["K"] = sorted(set(TREE) | set(GRASS) - {0x133, 0x134, 0x2E3, 0x2E4} | se
 CLASSES["J"] = sorted(set(ROCKX) | set(TREE) | set(GRASS) - {0x133, 0x134, 0x2E3, 0x2E4} | set(TALL))
 # plateau end against the border forest: plain rock, its straight right edge (072/075 over 07A) or whole trees
 CLASSES["E"] = sorted({0x071, 0x072, 0x075, 0x079, 0x07A} | set(TREE))
+# spit-tip shore over a wooded flank: plain shore (133 134) or a tree lip (2E3 2E4) whose tree runs on below
+CLASSES["L"] = [0x133, 0x134, 0x2E3, 0x2E4]
 CLASSES["5"] = [0x075]
 CLASSES["2"] = [0x072]
 
