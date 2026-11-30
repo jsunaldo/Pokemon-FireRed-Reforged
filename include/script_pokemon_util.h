@@ -8,5 +8,6 @@ void HealPlayerParty(void);
 void ReducePlayerPartyToThree(void);
 void CreateScriptedWildMon(u16 species, u8 level, u16 item);
 u8 CountGymBadges(void);
+void CreateRedGyarados(void);
 
 #endif //GUARD_SCRIPT_POKEMON_UTIL_H

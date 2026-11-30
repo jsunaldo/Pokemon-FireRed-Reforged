@@ -13,7 +13,36 @@
   "weather": "WEATHER_NONE",
   "floor_number": 0,
   "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
-  "object_events": [],
+  "object_events": [
+    {
+      "local_id": "LOCALID_RA_RT2_GRUNT_M",
+      "graphics_id": "OBJ_EVENT_GFX_ROCKET_M",
+      "x": 19,
+      "y": 7,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NORMAL",
+      "trainer_sight_or_berry_tree_id": "3",
+      "script": "GoldenrodCity_RadioTower_2F_EventScript_GruntM",
+      "flag": "FLAG_HIDE_RADIO_TOWER_ROCKETS"
+    },
+    {
+      "local_id": "LOCALID_RA_RT2_GRUNT_F",
+      "graphics_id": "OBJ_EVENT_GFX_ROCKET_F",
+      "x": 12,
+      "y": 9,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NORMAL",
+      "trainer_sight_or_berry_tree_id": "3",
+      "script": "GoldenrodCity_RadioTower_2F_EventScript_GruntF",
+      "flag": "FLAG_HIDE_RADIO_TOWER_ROCKETS"
+    }
+  ],
   "bg_events": [],
   "coord_events": [],
   "warp_events": [

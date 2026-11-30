@@ -1597,7 +1597,7 @@
 #define FLAG_HIDE_RADIO_TOWER_DIRECTOR  FLAG_EXT_GENERAL(24) // the real Director (visible after Rocket disbands)
 #define FLAG_GOT_WHIRL_PADDLE           FLAG_EXT_GENERAL(25)
 #define FLAG_GOT_RADIO_TOWER_CARD_KEY   FLAG_EXT_GENERAL(26)
-#define FLAG_ROCKET_SHOP_SEALED         FLAG_EXT_GENERAL(27) // Mahogany shop stairs to the hideout are sealed (Lance scene done)
+#define FLAG_HIDE_MAHOGANY_SHOP_GUARD   FLAG_EXT_GENERAL(27) // guard in front of the sealed hideout stairs (shown once VAR_ROCKET_ARC >= 3)
 
 // v3.0 region link (branch v3-region-link). Reserved block: FLAG_EXT_GENERAL(128) .. FLAG_EXT_GENERAL(191), VAR_EXT(96..127).
 #define FLAG_GOT_JOHTO_TICKET       FLAG_EXT_GENERAL(128) // Celio gave the JOHTO TICKET (S.S. AQUA, Vermilion <-> Olivine)
