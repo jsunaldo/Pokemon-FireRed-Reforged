@@ -3796,9 +3796,19 @@ static bool8 AllKantoGymsRematched(void)
     return TRUE;
 }
 
+// Kanto: the level cap with N badges is the ace level of the NEXT gym (or the Elite Four at 8). Route trainers
+// scale off the same numbers (see KantoRouteScaleLevel in johto_core.c).
+static const u8 sBadgeLevelCaps[NUM_BADGES + 1] = {12, 21, 24, 35, 43, 50, 53, 55, 65};
+
+u8 GetKantoNextGymAceLevel(u8 badges)
+{
+    if (badges > NUM_BADGES)
+        badges = NUM_BADGES;
+    return sBadgeLevelCaps[badges];
+}
+
 static u8 GetLevelCapBase(void)
 {
-    static const u8 sBadgeLevelCaps[NUM_BADGES + 1] = {12, 21, 24, 35, 43, 50, 53, 55, 65};
     u32 badges = 0;
     u16 flag;
 

@@ -859,6 +859,7 @@
 #define TRAINER_LEADER_BROCK_TIER2               768 // proof case: dummy Gen 1-2 tier party
 
 #include "constants/opponents_johto_core.h"
+#include "constants/opponents_johto_route.h"
 
 #define NUM_TRAINERS                             TRAINER_JOHTO_CORE_COUNT_END
 #define MAX_TRAINERS_COUNT                       1600 // gTrainers is padded to this; flag room exists to 1792

@@ -1548,11 +1548,13 @@ static u8 BossLevel(u16 trainerNum, u8 lvl)
 {
     if (IsJohtoCoreScaledTrainer(trainerNum))
         return JohtoCoreScaleLevel(trainerNum, lvl);
+    if (IsJohtoRouteScaledTrainer(trainerNum))
+        return JohtoRouteScaleLevel(trainerNum, lvl);
     if (FlagGet(FLAG_E4_TIER3_CLEARED)
      && ((trainerNum >= TRAINER_JOHTO_FALKNER && trainerNum <= TRAINER_HOENN_FLANNERY)
       || trainerNum == TRAINER_LEADER_GIOVANNI_R3))
         return MAX_LEVEL;
-    return lvl;
+    return KantoRouteScaleLevel(trainerNum, lvl);
 }
 
 static u8 CreateNPCTrainerParty(struct Pokemon *party, u16 trainerNum)
