@@ -6,7 +6,20 @@ FuchsiaCity_SafariZone_Entrance_OnFrame::
 	map_script_2 VAR_MAP_SCENE_FUCHSIA_CITY_SAFARI_ZONE_ENTRANCE, 1, FuchsiaCity_SafariZone_Entrance_EventScript_ExitWarpIn
 	map_script_2 VAR_MAP_SCENE_FUCHSIA_CITY_SAFARI_ZONE_ENTRANCE, 2, FuchsiaCity_SafariZone_Entrance_EventScript_ExitEarly
 	map_script_2 VAR_MAP_SCENE_FUCHSIA_CITY_SAFARI_ZONE_ENTRANCE, 3, FuchsiaCity_SafariZone_Entrance_EventScript_ExitWalkIn
+	map_script_2 VAR_SAFARI_WHICH, 3, FuchsiaCity_SafariZone_Entrance_EventScript_FreeRoamReturn
 	.2byte 0
+
+@ Back from FREE ROAM (v3 Ranger Pass): clear the visit state and step the player out from under the entry triggers
+FuchsiaCity_SafariZone_Entrance_EventScript_FreeRoamReturn::
+	lockall
+	setvar VAR_SAFARI_WHICH, 0
+	getplayerxy VAR_0x8004, VAR_0x8005
+	goto_if_ge VAR_0x8005, 3, FuchsiaCity_SafariZone_Entrance_EventScript_FreeRoamReturnDone
+	applymovement LOCALID_PLAYER, FuchsiaCity_SafariZone_Entrance_Movement_Exit
+	waitmovement 0
+FuchsiaCity_SafariZone_Entrance_EventScript_FreeRoamReturnDone::
+	releaseall
+	end
 
 @ When player runs out of balls mid-battle
 FuchsiaCity_SafariZone_Entrance_EventScript_ExitWalkIn::
@@ -102,6 +115,34 @@ FuchsiaCity_SafariZone_Entrance_EventScript_AskEnterSafariZone::
 	msgbox FuchsiaCity_SafariZone_Entrance_Text_WelcomeToSafariZone
 	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterRight
 	waitmovement 0
+	goto_if_set FLAG_RANGER_STAMP_KANTO, FuchsiaCity_SafariZone_Entrance_EventScript_AskMode
+	goto FuchsiaCity_SafariZone_Entrance_EventScript_AskSafariGame
+	end
+
+@ v3 Ranger Pass: with the Kanto stamp the gate asks SAFARI GAME or FREE ROAM
+FuchsiaCity_SafariZone_Entrance_EventScript_AskMode::
+	message FuchsiaCity_SafariZone_Entrance_Text_PassStampedChoose
+	waitmessage
+	multichoicedefault 0, 0, MULTICHOICE_SAFARI_MODE, 0, FALSE
+	goto_if_eq VAR_RESULT, 0, FuchsiaCity_SafariZone_Entrance_EventScript_AskSafariGame
+	goto_if_eq VAR_RESULT, 1, FuchsiaCity_SafariZone_Entrance_EventScript_FreeRoam
+	msgbox FuchsiaCity_SafariZone_Entrance_Text_OkayPleaseComeAgain
+	goto FuchsiaCity_SafariZone_Entrance_EventScript_ForcePlayerBack
+	end
+
+@ FREE ROAM: no safari mode flag, no step counter, own balls, normal battles
+FuchsiaCity_SafariZone_Entrance_EventScript_FreeRoam::
+	msgbox FuchsiaCity_SafariZone_Entrance_Text_FreeRoamGoRight
+	closemessage
+	call_if_eq VAR_TEMP_2, 0, FuchsiaCity_SafariZone_Entrance_EventScript_EnterSafariZoneMid
+	call_if_eq VAR_TEMP_2, 1, FuchsiaCity_SafariZone_Entrance_EventScript_EnterSafariZoneRight
+	call_if_eq VAR_TEMP_2, 2, FuchsiaCity_SafariZone_Entrance_EventScript_EnterSafariZoneLeft
+	setvar VAR_SAFARI_WHICH, 3
+	warp MAP_SAFARI_ZONE_CENTER, 255, 26, 30
+	waitstate
+	end
+
+FuchsiaCity_SafariZone_Entrance_EventScript_AskSafariGame::
 	showmoneybox 0, 0
 	msgbox FuchsiaCity_SafariZone_Entrance_Text_PlaySafariGameFor500, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, YES, FuchsiaCity_SafariZone_Entrance_EventScript_TryEnterSafariZone
@@ -128,6 +169,7 @@ FuchsiaCity_SafariZone_Entrance_EventScript_TryEnterSafariZone::
 	call_if_eq VAR_TEMP_2, 1, FuchsiaCity_SafariZone_Entrance_EventScript_EnterSafariZoneRight
 	call_if_eq VAR_TEMP_2, 2, FuchsiaCity_SafariZone_Entrance_EventScript_EnterSafariZoneLeft
 	special EnterSafariMode
+	setvar VAR_SAFARI_WHICH, 0
 	setvar VAR_MAP_SCENE_FUCHSIA_CITY_SAFARI_ZONE_ENTRANCE, 2
 	warp MAP_SAFARI_ZONE_CENTER, 255, 26, 30
 	waitstate

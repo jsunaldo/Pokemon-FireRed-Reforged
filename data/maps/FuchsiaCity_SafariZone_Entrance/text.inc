@@ -71,3 +71,16 @@ FuchsiaCity_SafariZone_Entrance_Text_ExplainSafariZone::
 FuchsiaCity_SafariZone_Entrance_Text_SorryYoureARegularHere::
     .string "Sorry, you're a regular here!$"
 
+FuchsiaCity_SafariZone_Entrance_Text_PassStampedChoose::
+    .string "Is that a RANGER PASS with the\n"
+    .string "KANTO stamp? You're a regular\l"
+    .string "ranger around here!\p"
+    .string "SAFARI GAME or FREE ROAM?$"
+
+FuchsiaCity_SafariZone_Entrance_Text_FreeRoamGoRight::
+    .string "FREE ROAM it is!\p"
+    .string "No SAFARI BALLS and no step limit.\n"
+    .string "Use your own POKé BALLS, and wild\l"
+    .string "POKéMON battle the usual way.\p"
+    .string "Walk back through here when you're\n"
+    .string "done. Enjoy!$"

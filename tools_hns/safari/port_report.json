@@ -1,20 +1,5 @@
 {
- "tilesets": {
-  "secondary/safari_zone_johto": {
-   "tiles_in": 384,
-   "metatiles": 312,
-   "palette_above_12_original": [],
-   "palette_relocated": {},
-   "palette_merged_into_nearest": {}
-  },
-  "secondary/safari_zone_entrance": {
-   "tiles_in": 384,
-   "metatiles": 200,
-   "palette_above_12_original": [],
-   "palette_relocated": {},
-   "palette_merged_into_nearest": {}
-  }
- },
+ "tilesets": {},
  "dropped": {
   "JohtoSafariGate": {
    "hns_map_id": "MAP_SAFARI_ZONE_GATE",

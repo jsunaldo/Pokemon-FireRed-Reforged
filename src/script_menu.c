@@ -528,6 +528,14 @@ static const u8 sText_NuzlockeFullRestore[] = _("FULL RESTORE x999");
 static const u8 sText_NuzlockeMaxRepel[] = _("MAX REPEL x999");
 static const u8 sText_NuzlockeMaxElixir[] = _("MAX ELIXIR x999");
 
+static const u8 sText_SafariGame[] = _("SAFARI GAME");
+static const u8 sText_FreeRoam[] = _("FREE ROAM");
+
+static const struct MenuAction sMultichoiceList_SafariMode[] = {
+    { sText_SafariGame },
+    { sText_FreeRoam }
+};
+
 // FRLG Legacy: Pallet Town Nuzlocke supply NPC
 static const struct MenuAction sMultichoiceList_NuzlockeItems[] = {
     { sText_NuzlockeEverything },
@@ -607,6 +615,7 @@ static const struct MultichoiceListStruct sMultichoiceLists[] = {
     [MULTICHOICE_TRAINER_TOWER_MODE]                         = MULTICHOICE(sMultichoiceList_TrainerTowerMode),
     [MULTICHOICE_NUZLOCKE_ITEMS]                             = MULTICHOICE(sMultichoiceList_NuzlockeItems),
     [MULTICHOICE_GOLDENROD_ELEVATOR]                         = MULTICHOICE(sMultichoiceList_GoldenrodElevator),
+    [MULTICHOICE_SAFARI_MODE]                                = MULTICHOICE(sMultichoiceList_SafariMode),
 };
 
 // From Cool to Berries goes unused

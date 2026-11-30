@@ -237,7 +237,7 @@ def main():
 
         (FR / "data/maps" / fr).mkdir(parents=True, exist_ok=True)
         sp = FR / "data/maps" / fr / "scripts.inc"
-        if not sp.exists() or not os.environ.get("KEEP_SCRIPTS"):
+        if not (sp.exists() and n in HAND_OBJECTS):     # hand-authored scripts.inc are never overwritten
             seen, out, txt = set(), ["%s_MapScripts::\n\t.byte 0\n\n" % fr], []
             for lab, port, tb in want:
                 if lab in seen:

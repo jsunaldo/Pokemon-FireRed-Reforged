@@ -4,7 +4,7 @@ FuchsiaCity_WardensHouse_MapScripts::
 FuchsiaCity_WardensHouse_EventScript_Warden::
 	lock
 	faceplayer
-	goto_if_set FLAG_GOT_HM04, FuchsiaCity_WardensHouse_EventScript_ExplainStrength
+	goto_if_set FLAG_GOT_HM04, FuchsiaCity_WardensHouse_EventScript_WardenTeethBack
 	goto_if_set FLAG_HIDE_SAFARI_ZONE_WEST_GOLD_TEETH, FuchsiaCity_WardensHouse_EventScript_GiveGoldTeeth
 	msgbox FuchsiaCity_WardensHouse_Text_HifFuffHefifoo, MSGBOX_YESNO
 	call_if_eq VAR_RESULT, YES, FuchsiaCity_WardensHouse_EventScript_WardenYes
@@ -45,6 +45,39 @@ FuchsiaCity_WardensHouse_EventScript_WardenYes::
 FuchsiaCity_WardensHouse_EventScript_WardenNo::
 	msgbox FuchsiaCity_WardensHouse_Text_HeOhayHeHaHoo
 	return
+
+@ v3 Ranger Pass: once his teeth are back and the player has cleared the Kanto E4 (FLAG_SYS_GAME_CLEAR) he offers the warden battle.
+@ A win gives the RANGER PASS and the Kanto stamp (the Fuchsia gate then offers FREE ROAM).
+FuchsiaCity_WardensHouse_EventScript_WardenTeethBack::
+	goto_if_set FLAG_RANGER_STAMP_KANTO, FuchsiaCity_WardensHouse_EventScript_WardenStamped
+	goto_if_unset FLAG_SYS_GAME_CLEAR, FuchsiaCity_WardensHouse_EventScript_ExplainStrength
+	msgbox FuchsiaCity_WardensHouse_Text_WardenOffer, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, FuchsiaCity_WardensHouse_EventScript_WardenDecline
+	msgbox FuchsiaCity_WardensHouse_Text_WardenStart, MSGBOX_DEFAULT
+	trainerbattle_no_intro TRAINER_WARDEN_KANTO, FuchsiaCity_WardensHouse_Text_WardenDefeat
+	setflag FLAG_RANGER_STAMP_KANTO
+	msgbox FuchsiaCity_WardensHouse_Text_WardenGivePass, MSGBOX_DEFAULT
+	checkitem ITEM_RANGER_PASS
+	goto_if_eq VAR_RESULT, TRUE, FuchsiaCity_WardensHouse_EventScript_WardenStampOnly
+	giveitem ITEM_RANGER_PASS
+	msgbox FuchsiaCity_WardensHouse_Text_WardenExplainPass, MSGBOX_DEFAULT
+	release
+	end
+
+FuchsiaCity_WardensHouse_EventScript_WardenStampOnly::
+	msgbox FuchsiaCity_WardensHouse_Text_WardenExplainPass, MSGBOX_DEFAULT
+	release
+	end
+
+FuchsiaCity_WardensHouse_EventScript_WardenDecline::
+	msgbox FuchsiaCity_WardensHouse_Text_WardenDecline, MSGBOX_DEFAULT
+	release
+	end
+
+FuchsiaCity_WardensHouse_EventScript_WardenStamped::
+	msgbox FuchsiaCity_WardensHouse_Text_WardenStamped, MSGBOX_DEFAULT
+	release
+	end
 
 FuchsiaCity_WardensHouse_EventScript_ExplainStrength::
 	msgbox FuchsiaCity_WardensHouse_Text_ExplainStrength

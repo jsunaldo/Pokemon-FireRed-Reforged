@@ -251,6 +251,8 @@ bool8 IsCapScaledRematchTrainer(u16 trainerNum)
         return TRUE;
     if (trainerNum >= TRAINER_LEADER_BROCK_REMATCH2 && trainerNum <= TRAINER_LEADER_BLAINE_REMATCH2)
         return TRUE;
+    if (trainerNum >= TRAINER_WARDEN_FIRST && trainerNum <= TRAINER_WARDEN_LAST)    // v3 Safari wardens (Kanto Warden, Baoba)
+        return TRUE;
     return trainerNum == TRAINER_LEADER_GIOVANNI_REMATCH || trainerNum == TRAINER_LEADER_GIOVANNI_REMATCH2
         || trainerNum == TRAINER_LEADER_GIOVANNI_R3;
 }
