@@ -17,7 +17,7 @@ Reserved: FLAG_EXT_GENERAL(192..255), VAR_EXT(128..159). Trainer ids: 1000..1399
 ## Results
 1. [x] Clean build passes (`make clean && DEVKITARM=/opt/devkitpro/devkitARM make modern -j8`), twice (before and after the Hard Mode clamp change).
 2. [x] `python3 -B tools_hns/rt/rt_check.py`: 221 HnS trainer objects = 156 restored + 65 skipped with a reason, 0 holes. Skip list and reasons: `tools_hns/rt/rt_report.md`.
-3. [x] Placement from HnS (x, y, sight, facing, movement); all 156 sit on passable tiles. Teams: 144 objects Crystal Legacy (class+name), 12 objects (9 trainers) HnS teams; 1 species substitution (Dudunsparce -> Dunsparce).
+3. [x] Placement from HnS (x, y, sight, facing, movement); all 156 sit on passable tiles. Teams: 148 objects Crystal Legacy (class+name; Ruth, Beverly, Jamie and Darin matched by name across a class HnS renamed), 8 objects (6 trainers: Devin, Grant, Thom & Kae, Duff & Eda, Nard, Richardo) HnS teams; 1 species substitution (Dudunsparce -> Dunsparce).
 4. [x] Johto: `JohtoRouteScaleLevel`, top = 65 + JohtoBadges + 1 - 8.
 5. [x] Kanto: `KantoRouteScaleLevel`, top = next-gym-ace(KantoBadges) - 3 from 2 badges; list in `src/data/route_trainer_scaling.h` (200 base + 73 rematch raise-only). Table: `tools_hns/rt/kanto_table.md`.
 6. [x] Hard Mode: top mon clamped to `GetLevelCap()`; test hardmode_clamp.
