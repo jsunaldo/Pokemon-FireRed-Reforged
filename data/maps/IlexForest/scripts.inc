@@ -1,4 +1,5 @@
 IlexForest_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, Legends_IlexForest_OnTransition
 	.byte 0
 
 IlexForest_EventScript_BugcatcherWayne::

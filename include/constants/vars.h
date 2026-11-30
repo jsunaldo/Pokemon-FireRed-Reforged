@@ -332,6 +332,8 @@
 #define ROCKET_ARC_ARCHER_DOWN     5
 #define ROCKET_ARC_DISBANDED       6
 
+// v3.0 Johto legendaries (branch v3-legends) uses VAR_EXT(56)..VAR_EXT(63)
+#define VAR_LEGENDS_GS_STATE       VAR_EXT(56) // 0 none, 1 GS BALL received, 2 KURT studied it (shrine is live), 3 finished
 // v3.0 UI (branch v3-ui) reserves VAR_EXT(64)..VAR_EXT(95)
 // Fly "visited" bits (set in C the first time the player stands in that town; see region_map.c)
 #define VAR_UI_JOHTO_FLY           VAR_EXT(64) // bit n = Johto town n visited (order of JOHTO_FLY_* in region_map.h)

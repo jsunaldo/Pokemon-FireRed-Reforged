@@ -1,5 +1,6 @@
 #include "constants/global.h"
 #include "constants/flags.h"
+#include "constants/legends.h"
 #include "constants/event_objects.h"
 #include "constants/event_object_movement.h"
 #include "constants/decorations.h"
@@ -1074,6 +1075,7 @@ EventScript_ResetAllMapFlags::
 	.include "data/scripts/johto_dept_elevator.inc"
 	.include "data/scripts/johto_babies.inc"
 	.include "data/scripts/rocket_arc.inc"
+	.include "data/scripts/johto_legends.inc"
 	.include "data/scripts/obtain_item.inc"
 	.include "data/scripts/pc.inc"
 

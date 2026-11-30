@@ -1,10 +1,14 @@
 AzaleaTown_KurtsHouse_MapScripts::
 	.byte 0
 
+@ The GS BALL event (data/scripts/johto_legends.inc) takes over his talk while it is active.
 AzaleaTown_KurtsHouse_EventScript_Kurt::
 	lock
 	faceplayer
+	call Legends_Kurt_GSBall
+	goto_if_eq VAR_RESULT, TRUE, AzaleaTown_KurtsHouse_EventScript_KurtDone
 	msgbox AzaleaTown_KurtsHouse_Text_Kurt, MSGBOX_DEFAULT
+AzaleaTown_KurtsHouse_EventScript_KurtDone::
 	release
 	end
 

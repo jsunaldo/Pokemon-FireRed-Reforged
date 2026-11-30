@@ -248,9 +248,9 @@
 #define ITEM_0ED 237
 #define ITEM_0EE 238
 #define ITEM_0EF 239
-#define ITEM_0F0 240
-#define ITEM_0F1 241
-#define ITEM_0F2 242
+#define ITEM_GS_BALL 240
+#define ITEM_RAINBOW_WING 241
+#define ITEM_SILVER_WING 242
 #define ITEM_0F3 243
 #define ITEM_0F4 244
 #define ITEM_RADIO_CARD_KEY 245
