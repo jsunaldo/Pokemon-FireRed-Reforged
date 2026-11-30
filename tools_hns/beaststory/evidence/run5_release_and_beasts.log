@@ -1,0 +1,35 @@
+12:01:13 PASS suicune_hidden_before_release hide flag=1
+12:01:18 PASS raikou_hidden_before_release hide flag=1
+12:01:23 PASS entei_hidden_before_release hide flag=1
+12:01:28 PASS eusine_hidden_before_release hide flag=1
+12:01:37 PASS kimono_naoko_declines_before_release battle=0 text=['We cannot dance or battle now.?The beasts of the BURNED TOWER?are still bound beneath it.']
+12:01:47 PASS kimono_sayo_declines_before_release battle=0 text=['Our dance is not ready yet.?Not while the tower’s beasts?remain trapped in the dark.']
+12:01:54 PASS kimono_kuni_declines_before_release battle=0 text=['Not today. Our hearts are with?the beasts beneath the BURNED?TOWER.']
+12:02:01 PASS kimono_miki_declines_before_release battle=0 text=['Please come back later.?We cannot battle while the tower?still holds its secret.']
+12:02:08 PASS kimono_zuki_declines_before_release battle=0 text=['I am sorry. We do not battle?while the BURNED TOWER’s beasts?are not free.']
+12:02:15 PASS morty_no_entei_hint_before_release ['I see...?Your journey has taken you to?far-off places.?You’ve witnessed more than I?ever have.?I envy you for that...']
+12:04:43 PASS release_scene_sets_flag FLAG_BEASTS_RELEASED=1
+12:04:44 PASS release_scene_hides_cutscene_beasts FLAG_BEASTS_HIDE_CUTSCENE=1
+12:04:44 PASS release_scene_end_text ['The three beasts burst from the?ashes and fled into the wild!?Someone is calling from outside?the tower.']
+12:04:58 PASS release_scene_not_replayed idle on re-entry
+12:05:08 PASS suicune_visible_after_release hide flag=0
+12:05:21 PASS suicune_battle_species_level species 245 level 40 (expected 245/40)
+12:05:50 PASS suicune_flee_leaves_it fought flag=0 after fleeing
+12:06:00 PASS suicune_reappears_after_flee hide flag=0 on re-entry
+12:06:41 PASS suicune_fought_flag_after_win fought flag=1
+12:06:52 PASS suicune_gone_after_win hide flag=1 on re-entry
+12:07:01 PASS raikou_visible_after_release hide flag=0
+12:07:22 PASS raikou_battle_species_level species 243 level 40 (expected 243/40)
+12:07:55 PASS raikou_flee_leaves_it fought flag=0 after fleeing
+12:08:03 PASS raikou_reappears_after_flee hide flag=0 on re-entry
+12:08:50 PASS raikou_fought_flag_after_win fought flag=1
+12:08:58 PASS raikou_gone_after_win hide flag=1 on re-entry
+12:09:06 PASS entei_visible_after_release hide flag=0
+12:09:22 PASS entei_battle_species_level species 244 level 40 (expected 244/40)
+12:10:15 PASS entei_flee_leaves_it fought flag=0 after fleeing
+12:10:24 PASS entei_reappears_after_flee hide flag=0 on re-entry
+12:11:11 PASS entei_fought_flag_after_win fought flag=1
+12:11:20 PASS entei_gone_after_win hide flag=1 on re-entry
+12:11:25 PASS eusine_visible_after_release hide flag=0
+12:11:51 FAIL eusine_hint_suicune ['EUSINE: AAAAA! Did you see it??SUICUNE shot out of the tower?and was gone like the wind.?For ten years I chased that?beast. Today I finally saw it!?I followed its trail to the?north as far as I could.?It leads up MT. SILVER,
+12:12:06 PASS morty_hint_entei ['MORTY: I felt a stirring from the?BURNED TOWER earlier.?The three beasts are free.?ENTEI, the one that burns with?the old fire, fled to the?summit of MT. MORTAR.?I can see what others cannot,?and I see you meeting it.?Go and me
