@@ -1,0 +1,35 @@
+{
+  "id": "MAP_JOHTO_SAFARI_GATE_LOBBY",
+  "name": "JohtoSafariGate_Lobby",
+  "layout": "LAYOUT_JOHTO_SAFARI_GATE_LOBBY",
+  "music": "MUS_FUCHSIA",
+  "region_map_section": "MAPSEC_ROUTE_48",
+  "requires_flash": false,
+  "allow_cycling": false,
+  "allow_escaping": false,
+  "allow_running": false,
+  "map_type": "MAP_TYPE_INDOOR",
+  "show_map_name": false,
+  "weather": "WEATHER_NONE",
+  "floor_number": 0,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "object_events": [],
+  "bg_events": [],
+  "coord_events": [],
+  "warp_events": [
+    {
+      "x": 9,
+      "y": 1,
+      "elevation": 0,
+      "dest_map": "MAP_JOHTO_SAFARI_ENTRANCE",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 9,
+      "y": 13,
+      "elevation": 0,
+      "dest_map": "MAP_JOHTO_SAFARI_GATE",
+      "dest_warp_id": "0"
+    }
+  ]
+}

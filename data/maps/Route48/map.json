@@ -18,6 +18,11 @@
       "map": "MAP_ROUTE47",
       "offset": -19,
       "direction": "down"
+    },
+    {
+      "map": "MAP_JOHTO_SAFARI_GATE",
+      "offset": 7,
+      "direction": "up"
     }
   ],
   "object_events": [],

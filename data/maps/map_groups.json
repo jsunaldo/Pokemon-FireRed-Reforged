@@ -46,7 +46,8 @@
     "gMapGroup_Hoenn",
     "gMapGroup_JohtoHnS",
     "gMapGroup_JohtoHnSInterior",
-    "gMapGroup_JohtoHnSInterior2"
+    "gMapGroup_JohtoHnSInterior2",
+    "gMapGroup_JohtoSafari"
   ],
   "gMapGroup_Link": [
     "BattleColosseum_2P",
@@ -665,7 +666,17 @@
     "IlexForest",
     "MtSilver_Outside",
     "OlivineCity_PortOutside",
-    "RuinsOfAlph_Outside"
+    "RuinsOfAlph_Outside",
+    "JohtoSafariGate",
+    "JohtoSafariGate_PokemonCenter",
+    "JohtoSafariGate_Lobby",
+    "JohtoSafari_Entrance",
+    "JohtoSafari_Low_Left",
+    "JohtoSafari_Low_Mid",
+    "JohtoSafari_Low_Right",
+    "JohtoSafari_Top_Left",
+    "JohtoSafari_Top_Mid",
+    "JohtoSafari_Top_Right"
   ],
   "gMapGroup_Hoenn": [
     "LittlerootTown",
@@ -896,5 +907,17 @@
     "WhirlIslands_Descent",
     "WhirlIslands_LugiaChamber",
     "JohtoOutOfRegionStub"
+  ],
+  "gMapGroup_JohtoSafari": [
+    "JohtoSafariGate",
+    "JohtoSafariGate_PokemonCenter",
+    "JohtoSafariGate_Lobby",
+    "JohtoSafari_Entrance",
+    "JohtoSafari_Low_Left",
+    "JohtoSafari_Low_Mid",
+    "JohtoSafari_Low_Right",
+    "JohtoSafari_Top_Left",
+    "JohtoSafari_Top_Mid",
+    "JohtoSafari_Top_Right"
   ]
 }

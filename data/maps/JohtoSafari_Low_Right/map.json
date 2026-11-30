@@ -1,0 +1,32 @@
+{
+  "id": "MAP_JOHTO_SAFARI_LOW_RIGHT",
+  "name": "JohtoSafari_Low_Right",
+  "layout": "LAYOUT_JOHTO_SAFARI_LOW_RIGHT",
+  "music": "MUS_FUCHSIA",
+  "region_map_section": "MAPSEC_ROUTE_48",
+  "requires_flash": false,
+  "allow_cycling": false,
+  "allow_escaping": false,
+  "allow_running": false,
+  "map_type": "MAP_TYPE_ROUTE",
+  "show_map_name": false,
+  "weather": "WEATHER_NONE",
+  "floor_number": 0,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": [
+    {
+      "map": "MAP_JOHTO_SAFARI_LOW_MID",
+      "offset": 6,
+      "direction": "left"
+    },
+    {
+      "map": "MAP_JOHTO_SAFARI_TOP_RIGHT",
+      "offset": 0,
+      "direction": "up"
+    }
+  ],
+  "object_events": [],
+  "bg_events": [],
+  "coord_events": [],
+  "warp_events": []
+}
