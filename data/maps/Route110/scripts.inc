@@ -1,5 +1,4 @@
 Route110_MapScripts::
-	map_script MAP_SCRIPT_ON_TRANSITION, Hoenn_OnTransition_HideTrainerStubs
 	.byte 0
 
 Route110_EventScript_Boy2::
@@ -173,3 +172,236 @@ Route110_Text_TrainerTipsRegisterItems:
 Route110_Text_TrickHouseSign:
 	.string "“Three steps {RIGHT_ARROW} and two steps {UP_ARROW}\n"
 	.string "to reach the wondrous TRICK HOUSE.”$"
+
+Route110_EventScript_Jasmine::
+	trainerbattle_single TRAINER_HR_JASMINE, Route110_Text_JasmineIntro, Route110_Text_JasmineDefeated
+	msgbox Route110_Text_JasminePostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route110_EventScript_Anthony::
+	trainerbattle_single TRAINER_HR_ANTHONY, Route110_Text_AnthonyIntro, Route110_Text_AnthonyDefeated
+	msgbox Route110_Text_AnthonyPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route110_EventScript_Abigail::
+	trainerbattle_single TRAINER_HR_ABIGAIL_1, Route110_Text_AbigailIntro, Route110_Text_AbigailDefeated
+	msgbox Route110_Text_AbigailPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route110_EventScript_Benjamin::
+	trainerbattle_single TRAINER_HR_BENJAMIN_1, Route110_Text_BenjaminIntro, Route110_Text_BenjaminDefeated
+	msgbox Route110_Text_BenjaminPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route110_EventScript_Edward::
+	trainerbattle_single TRAINER_HR_EDWARD, Route110_Text_EdwardIntro, Route110_Text_EdwardDefeated
+	msgbox Route110_Text_EdwardPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route110_EventScript_Jaclyn::
+	trainerbattle_single TRAINER_HR_JACLYN, Route110_Text_JaclynIntro, Route110_Text_JaclynDefeated
+	msgbox Route110_Text_JaclynPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route110_EventScript_Edwin::
+	trainerbattle_single TRAINER_HR_EDWIN_1, Route110_Text_EdwinIntro, Route110_Text_EdwinDefeated
+	msgbox Route110_Text_EdwinPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route110_EventScript_Dale::
+	trainerbattle_single TRAINER_HR_DALE, Route110_Text_DaleIntro, Route110_Text_DaleDefeated
+	msgbox Route110_Text_DalePostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route110_EventScript_Jacob::
+	trainerbattle_single TRAINER_HR_JACOB, Route110_Text_JacobIntro, Route110_Text_JacobDefeated
+	msgbox Route110_Text_JacobPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route110_EventScript_Timmy::
+	trainerbattle_single TRAINER_HR_TIMMY, Route110_Text_TimmyIntro, Route110_Text_TimmyDefeated
+	msgbox Route110_Text_TimmyPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route110_EventScript_Isabel::
+	trainerbattle_single TRAINER_HR_ISABEL_1, Route110_Text_IsabelIntro, Route110_Text_IsabelDefeated
+	msgbox Route110_Text_IsabelPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route110_EventScript_Kaleb::
+	trainerbattle_single TRAINER_HR_KALEB, Route110_Text_KalebIntro, Route110_Text_KalebDefeated
+	msgbox Route110_Text_KalebPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route110_EventScript_Alyssa::
+	trainerbattle_single TRAINER_HR_ALYSSA, Route110_Text_AlyssaIntro, Route110_Text_AlyssaDefeated
+	msgbox Route110_Text_AlyssaPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route110_EventScript_Joseph::
+	trainerbattle_single TRAINER_HR_JOSEPH, Route110_Text_JosephIntro, Route110_Text_JosephDefeated
+	msgbox Route110_Text_JosephPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route110_Text_JasmineIntro:
+	.string "I've been riding without stopping.\n"
+	.string "My thighs are like rocks!$"
+
+Route110_Text_JasmineDefeated:
+	.string "I'm worried about muscle cramps...$"
+
+Route110_Text_JasminePostBattle:
+	.string "Oh, you have some GYM BADGES?\n"
+	.string "No wonder you're so strong!$"
+
+Route110_Text_AnthonyIntro:
+	.string "Yo, you!\n"
+	.string "Can you keep up with my speed?$"
+
+Route110_Text_AnthonyDefeated:
+	.string "Crash and burn!$"
+
+Route110_Text_AnthonyPostBattle:
+	.string "Speed alone won't let me win at POKéMON.\n"
+	.string "I need to reconsider this...$"
+
+Route110_Text_AbigailIntro:
+	.string "The triathlon is hard in the extreme.\p"
+	.string "You have to complete the three events\n"
+	.string "of swimming, cycling, and running.$"
+
+Route110_Text_AbigailDefeated:
+	.string "POKéMON battles are hard, too!$"
+
+Route110_Text_AbigailPostBattle:
+	.string "I'm exhausted, so I need a break.\n"
+	.string "It's important to get proper rest.$"
+
+Route110_Text_BenjaminIntro:
+	.string "Don't panic if your BIKE's going fast!$"
+
+Route110_Text_BenjaminDefeated:
+	.string "I shouldn't panic during POKéMON\n"
+	.string "battles...$"
+
+Route110_Text_BenjaminPostBattle:
+	.string "There's no need to panic or stress.\n"
+	.string "Take it easy. There's plenty of time.$"
+
+Route110_Text_EdwardIntro:
+	.string "I have foreseen your intentions!\n"
+	.string "I cannot possibly lose!$"
+
+Route110_Text_EdwardDefeated:
+	.string "I failed to prophesize my own demise!$"
+
+Route110_Text_EdwardPostBattle:
+	.string "I see your future...\p"
+	.string "Hmm...\n"
+	.string "I see a shining light...$"
+
+Route110_Text_JaclynIntro:
+	.string "Ahahahaha!\n"
+	.string "I'll dazzle you with my wonders!$"
+
+Route110_Text_JaclynDefeated:
+	.string "I wondrously lost!$"
+
+Route110_Text_JaclynPostBattle:
+	.string "You managed to win only because it was\n"
+	.string "a wonder! Yes, a wonder!\l"
+	.string "Don't think you can win all the time!$"
+
+Route110_Text_EdwinIntro:
+	.string "Could I see your POKéMON?\n"
+	.string "Just one look, please?$"
+
+Route110_Text_EdwinDefeated:
+	.string "I wanted to complete\n"
+	.string "my collection...$"
+
+Route110_Text_EdwinPostBattle:
+	.string "When I see a POKéMON that I don't know,\n"
+	.string "my passion as a collector is ignited!$"
+
+Route110_Text_DaleIntro:
+	.string "Hey!\n"
+	.string "Don't sneak up behind me like that!$"
+
+Route110_Text_DaleDefeated:
+	.string "I lost!\n"
+	.string "Drat!$"
+
+Route110_Text_DalePostBattle:
+	.string "Fishing is all about concentration.\n"
+	.string "You have to focus on the floater.$"
+
+Route110_Text_JacobIntro:
+	.string "Whoa! Watch it!\n"
+	.string "I guess you're not used to BIKE racing.$"
+
+Route110_Text_JacobDefeated:
+	.string "Whoa!\n"
+	.string "My brakes failed!$"
+
+Route110_Text_JacobPostBattle:
+	.string "Flat tires and brake problems can\n"
+	.string "cause serious injury!\l"
+	.string "Inspect your BIKE for problems!$"
+
+Route110_Text_TimmyIntro:
+	.string "I found some cool POKéMON in the grass\n"
+	.string "around here!$"
+
+Route110_Text_TimmyDefeated:
+	.string "Being cool isn't enough to win...$"
+
+Route110_Text_TimmyPostBattle:
+	.string "It's hard to battle with POKéMON you\n"
+	.string "just caught.$"
+
+Route110_Text_IsabelIntro:
+	.string "Ahahaha! I would go anywhere to show\n"
+	.string "off my delightful POKéMON.$"
+
+Route110_Text_IsabelDefeated:
+	.string "Oh, dear, this won't do.$"
+
+Route110_Text_IsabelPostBattle:
+	.string "Rather than battling, perhaps I should\n"
+	.string "show off my POKéMON at the FAN CLUB.$"
+
+Route110_Text_KalebIntro:
+	.string "When cute POKéMON help each other...\n"
+	.string "You won't see a more adorable sight!$"
+
+Route110_Text_KalebDefeated:
+	.string "Have you no compassion or pity?$"
+
+Route110_Text_KalebPostBattle:
+	.string "Okay, okay, you've done the best you\n"
+	.string "could, my pretties.$"
+
+Route110_Text_AlyssaIntro:
+	.string "I fell off CYCLING ROAD...\p"
+	.string "I'll get over my embarrassment by\n"
+	.string "battling with you!$"
+
+Route110_Text_AlyssaDefeated:
+	.string "Oops!\n"
+	.string "I ended up losing!$"
+
+Route110_Text_AlyssaPostBattle:
+	.string "Falling... Losing...\n"
+	.string "This is so humiliating for me!$"
+
+Route110_Text_JosephIntro:
+	.string "Okay! Full-throttle time! If you can't\n"
+	.string "groove, you get left behind!$"
+
+Route110_Text_JosephDefeated:
+	.string "You got into the groove all right...$"
+
+Route110_Text_JosephPostBattle:
+	.string "This isn't going to bring me down!\n"
+	.string "Losing has made me a better man!$"

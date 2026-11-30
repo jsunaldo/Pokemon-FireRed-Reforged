@@ -1,5 +1,4 @@
 Route109_MapScripts::
-	map_script MAP_SCRIPT_ON_TRANSITION, Hoenn_OnTransition_HideTrainerStubs
 	.byte 0
 
 Route109_EventScript_SeashoreHouseGirl::
@@ -72,3 +71,246 @@ Route109_Text_TrainerTipsSign:
 	.string "You can see the IVs and EVs that cause\n"
 	.string "this difference by pressing A from the\l"
 	.string "SUMMARY screen.$"
+
+Route109_EventScript_David::
+	trainerbattle_single TRAINER_HR_DAVID, Route109_Text_DavidIntro, Route109_Text_DavidDefeated
+	msgbox Route109_Text_DavidPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route109_EventScript_Alice::
+	trainerbattle_single TRAINER_HR_ALICE, Route109_Text_AliceIntro, Route109_Text_AliceDefeated
+	msgbox Route109_Text_AlicePostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route109_EventScript_Huey::
+	trainerbattle_single TRAINER_HR_HUEY, Route109_Text_HueyIntro, Route109_Text_HueyDefeated
+	msgbox Route109_Text_HueyPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route109_EventScript_Edmond::
+	trainerbattle_single TRAINER_HR_EDMOND, Route109_Text_EdmondIntro, Route109_Text_EdmondDefeated
+	msgbox Route109_Text_EdmondPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route109_EventScript_Ricky::
+	trainerbattle_single TRAINER_HR_RICKY_1, Route109_Text_RickyIntro, Route109_Text_RickyDefeated
+	msgbox Route109_Text_RickyPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route109_EventScript_Lola::
+	trainerbattle_single TRAINER_HR_LOLA_1, Route109_Text_LolaIntro, Route109_Text_LolaDefeated
+	msgbox Route109_Text_LolaPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route109_EventScript_Gwen::
+	trainerbattle_single TRAINER_HR_GWEN, Route109_Text_GwenIntro, Route109_Text_GwenDefeated
+	msgbox Route109_Text_GwenPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route109_EventScript_Austina::
+	trainerbattle_single TRAINER_HR_AUSTINA, Route109_Text_AustinaIntro, Route109_Text_AustinaDefeated
+	msgbox Route109_Text_AustinaPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route109_EventScript_Carter::
+	trainerbattle_single TRAINER_HR_CARTER, Route109_Text_CarterIntro, Route109_Text_CarterDefeated
+	msgbox Route109_Text_CarterPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route109_EventScript_Mel::
+	trainerbattle_double TRAINER_HR_MEL_AND_PAUL, Route109_Text_MelIntro, Route109_Text_MelDefeated, Route109_Text_MelNotEnoughPokemon
+	msgbox Route109_Text_MelPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route109_EventScript_Paul::
+	trainerbattle_double TRAINER_HR_MEL_AND_PAUL, Route109_Text_PaulIntro, Route109_Text_PaulDefeated, Route109_Text_PaulNotEnoughPokemon
+	msgbox Route109_Text_PaulPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route109_EventScript_Hailey::
+	trainerbattle_single TRAINER_HR_HAILEY, Route109_Text_HaileyIntro, Route109_Text_HaileyDefeated
+	msgbox Route109_Text_HaileyPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route109_EventScript_Chandler::
+	trainerbattle_single TRAINER_HR_CHANDLER, Route109_Text_ChandlerIntro, Route109_Text_ChandlerDefeated
+	msgbox Route109_Text_ChandlerPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route109_EventScript_Elijah::
+	trainerbattle_single TRAINER_HR_ELIJAH, Route109_Text_ElijahIntro, Route109_Text_ElijahDefeated
+	msgbox Route109_Text_ElijahPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route109_Text_DavidIntro:
+	.string "Hiyah! Look at my chiseled abs!\n"
+	.string "This is what you call “cut”!$"
+
+Route109_Text_DavidDefeated:
+	.string "Aiyah!\n"
+	.string "Flubbed out!$"
+
+Route109_Text_DavidPostBattle:
+	.string "Hiyah!\p"
+	.string "My sculpted abs have nothing to do\n"
+	.string "with POKéMON battles!$"
+
+Route109_Text_AliceIntro:
+	.string "Are you properly protected against\n"
+	.string "the sun?$"
+
+Route109_Text_AliceDefeated:
+	.string "Ouch, ouch, ouch!$"
+
+Route109_Text_AlicePostBattle:
+	.string "Cheeks are the most prone to burning!$"
+
+Route109_Text_HueyIntro:
+	.string "I've laid anchor in ports around\n"
+	.string "the world, but SLATEPORT's the best.$"
+
+Route109_Text_HueyDefeated:
+	.string "You're the best!$"
+
+Route109_Text_HueyPostBattle:
+	.string "In the best port was the best\n"
+	.string "TRAINER...$"
+
+Route109_Text_EdmondIntro:
+	.string "Urrrrppp...\n"
+	.string "Battle? With me?$"
+
+Route109_Text_EdmondDefeated:
+	.string "Urp... Ooooooohhhhhh...\n"
+	.string "Urrrrpppp...$"
+
+Route109_Text_EdmondPostBattle:
+	.string "I'm usually stronger than this!\n"
+	.string "I'm just seasick as a dog!\p"
+	.string "I'm a SAILOR, but...$"
+
+Route109_Text_RickyIntro:
+	.string "I'm thirsty... I could go for a SODA POP\n"
+	.string "at the SEASHORE HOUSE...$"
+
+Route109_Text_RickyDefeated:
+	.string "Groan...$"
+
+Route109_Text_RickyPostBattle:
+	.string "I'm getting famished... My inner tube\n"
+	.string "looks like a giant doughnut...$"
+
+Route109_Text_LolaIntro:
+	.string "Doesn't a beach umbrella look like\n"
+	.string "a giant flower?$"
+
+Route109_Text_LolaDefeated:
+	.string "Mommy!$"
+
+Route109_Text_LolaPostBattle:
+	.string "If you look at the beach from the sky,\n"
+	.string "it looks like a big flower garden!$"
+
+Route109_Text_GwenIntro:
+	.string "Hi, big TRAINER.\n"
+	.string "Will you battle with me?$"
+
+Route109_Text_GwenDefeated:
+	.string "Oh, you're strong.$"
+
+Route109_Text_GwenPostBattle:
+	.string "How did you get to be so strong?$"
+
+Route109_Text_AustinaIntro:
+	.string "I can't swim without my inner tube,\n"
+	.string "but I won't lose at POKéMON!$"
+
+Route109_Text_AustinaDefeated:
+	.string "Did I lose because I have an inner\n"
+	.string "tube?$"
+
+Route109_Text_AustinaPostBattle:
+	.string "My inner tube is a fashion item.\n"
+	.string "I can't be seen without it.$"
+
+Route109_Text_CarterIntro:
+	.string "Wahahah! This dude's going to catch\n"
+	.string "himself a big one!$"
+
+Route109_Text_CarterDefeated:
+	.string "This dude just lost one...$"
+
+Route109_Text_CarterPostBattle:
+	.string "This dude thinks you're a big one.\n"
+	.string "No, you're a big-one-to-be!$"
+
+Route109_Text_MelIntro:
+	.string "MEL: We're, like, totally in love.\n"
+	.string "Our romance is heating up all of HOENN!$"
+
+Route109_Text_MelDefeated:
+	.string "MEL: We lost, and it's my fault!\n"
+	.string "PAUL will hate me!$"
+
+Route109_Text_MelPostBattle:
+	.string "MEL: Um, PAUL, are you angry with me?\n"
+	.string "Please don't be angry.$"
+
+Route109_Text_MelNotEnoughPokemon:
+	.string "MEL: We're, like, deeply and truly in love.\n"
+	.string "That's why we make our POKéMON\l"
+	.string "battle together.$"
+
+Route109_Text_PaulIntro:
+	.string "PAUL: Well, this is a mood-breaker.\p"
+	.string "I wish you wouldn't disturb our\n"
+	.string "precious time together.$"
+
+Route109_Text_PaulDefeated:
+	.string "PAUL: Well, I give up.$"
+
+Route109_Text_PaulPostBattle:
+	.string "PAUL: Well, don't tell anyone that\n"
+	.string "we're here.\l"
+	.string "This is just our private world of two!$"
+
+Route109_Text_PaulNotEnoughPokemon:
+	.string "PAUL: We're totally, deeply in love.\n"
+	.string "That's why we make our POKéMON battle\l"
+	.string "together.$"
+
+Route109_Text_HaileyIntro:
+	.string "I can't swim, so I'm pretending\n"
+	.string "to swim.$"
+
+Route109_Text_HaileyDefeated:
+	.string "I thought so!\n"
+	.string "I didn't think we could win.$"
+
+Route109_Text_HaileyPostBattle:
+	.string "When I learn how to swim, I think\n"
+	.string "my POKéMON will become tougher.$"
+
+Route109_Text_ChandlerIntro:
+	.string "Tadaah! See?\n"
+	.string "My inner tube's round!$"
+
+Route109_Text_ChandlerDefeated:
+	.string "Oh, oh!\n"
+	.string "Too bad!$"
+
+Route109_Text_ChandlerPostBattle:
+	.string "After I showed you my round inner\n"
+	.string "tube, too...$"
+
+Route109_Text_ElijahIntro:
+	.string "For a guy as macho as me, this kind\n"
+	.string "of POKéMON is the perfect match!$"
+
+Route109_Text_ElijahDefeated:
+	.string "I'm cool even in defeat, hey?$"
+
+Route109_Text_ElijahPostBattle:
+	.string "For a guy as macho as me, a port\n"
+	.string "is the perfect setting!\p"
+	.string "I guess I'll head for SLATEPORT.$"

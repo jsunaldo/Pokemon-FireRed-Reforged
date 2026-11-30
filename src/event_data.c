@@ -269,8 +269,10 @@ u8 *GetFlagAddr(u16 idx)
     if (idx >= FLAGS_EXT_START && idx < SPECIAL_FLAGS_START)
     {
         // v3.0 extended flags (general + trainer-defeated); never stored in the Quest Log
-        if (idx > FLAGS_EXT_END)
+        if (idx > FLAGS_EXT2_END)
             return NULL;
+        if (idx > FLAGS_EXT_END)
+            return &gSaveBlock2Ptr->ext.trainerFlags2[(idx - TRAINER_FLAGS_EXT2_START) / 8];
         return &gSaveBlock2Ptr->ext.flags[(idx - FLAGS_EXT_START) / 8];
     }
     if (idx < SPECIAL_FLAGS_START)

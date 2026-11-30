@@ -7682,9 +7682,11 @@ const struct Trainer gTrainers[] = {
     #include "trainers_beast_story.h"
     #include "trainers_johto_cast.h"
     #include "trainers_storm_plateau.h"
+    #include "trainers_hoenn.h"
     [MAX_TRAINERS_COUNT - 1] = { // pad the table so any valid trainer id indexes real (empty) data
         .trainerName = _(""),
     },
 };
 
-STATIC_ASSERT(MAX_TRAINERS_COUNT <= TRAINER_FLAGS_LEGACY_COUNT + TRAINER_FLAGS_EXT_COUNT, TrainerFlagRoom);
+STATIC_ASSERT(MAX_TRAINERS_COUNT <= TRAINER_FLAGS_LEGACY_COUNT + TRAINER_FLAGS_EXT_COUNT + TRAINER_FLAGS_EXT2_COUNT, TrainerFlagRoom);
+

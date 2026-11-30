@@ -1,0 +1,18 @@
+{
+ "npc": [
+  {
+   "map": "MtPyre_Summit",
+   "index": 4,
+   "x": 24,
+   "y": 14,
+   "gfx": "OBJ_EVENT_GFX_AQUA_MEMBER_F",
+   "fr_gfx": "OBJ_EVENT_GFX_ROCKET_F",
+   "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+   "sight": "3",
+   "trainer_const": null,
+   "emerald_script": "MtPyre_Summit_EventScript_BusyAquaGrunt",
+   "trainer_type": "TRAINER_TYPE_NORMAL",
+   "elevation": 3
+  }
+ ]
+}

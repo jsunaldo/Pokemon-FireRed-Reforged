@@ -36,10 +36,10 @@
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 0,
       "movement_range_y": 0,
-      "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "0",
-      "script": "Hoenn_EventScript_TrainerStub",
-      "flag": "FLAG_HIDE_HOENN_TRAINER_STUBS",
+      "trainer_type": "TRAINER_TYPE_NORMAL",
+      "trainer_sight_or_berry_tree_id": "3",
+      "script": "FortreeCity_Gym_EventScript_Jared",
+      "flag": "0",
       "type": "object"
     },
     {
@@ -50,10 +50,10 @@
       "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
       "movement_range_x": 0,
       "movement_range_y": 0,
-      "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "0",
-      "script": "Hoenn_EventScript_TrainerStub",
-      "flag": "FLAG_HIDE_HOENN_TRAINER_STUBS",
+      "trainer_type": "TRAINER_TYPE_NORMAL",
+      "trainer_sight_or_berry_tree_id": "2",
+      "script": "FortreeCity_Gym_EventScript_Flint",
+      "flag": "0",
       "type": "object"
     },
     {
@@ -64,10 +64,10 @@
       "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
       "movement_range_x": 0,
       "movement_range_y": 0,
-      "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "0",
-      "script": "Hoenn_EventScript_TrainerStub",
-      "flag": "FLAG_HIDE_HOENN_TRAINER_STUBS",
+      "trainer_type": "TRAINER_TYPE_NORMAL",
+      "trainer_sight_or_berry_tree_id": "1",
+      "script": "FortreeCity_Gym_EventScript_Ashley",
+      "flag": "0",
       "type": "object"
     },
     {
@@ -78,10 +78,10 @@
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 0,
       "movement_range_y": 0,
-      "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "0",
-      "script": "Hoenn_EventScript_TrainerStub",
-      "flag": "FLAG_HIDE_HOENN_TRAINER_STUBS",
+      "trainer_type": "TRAINER_TYPE_NORMAL",
+      "trainer_sight_or_berry_tree_id": "2",
+      "script": "FortreeCity_Gym_EventScript_Edwardo",
+      "flag": "0",
       "type": "object"
     },
     {
@@ -106,10 +106,10 @@
       "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
       "movement_range_x": 1,
       "movement_range_y": 1,
-      "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "0",
-      "script": "Hoenn_EventScript_TrainerStub",
-      "flag": "FLAG_HIDE_HOENN_TRAINER_STUBS",
+      "trainer_type": "TRAINER_TYPE_NORMAL",
+      "trainer_sight_or_berry_tree_id": "1",
+      "script": "FortreeCity_Gym_EventScript_Humberto",
+      "flag": "0",
       "type": "object"
     },
     {
@@ -120,10 +120,10 @@
       "movement_type": "MOVEMENT_TYPE_FACE_UP",
       "movement_range_x": 1,
       "movement_range_y": 1,
-      "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "0",
-      "script": "Hoenn_EventScript_TrainerStub",
-      "flag": "FLAG_HIDE_HOENN_TRAINER_STUBS",
+      "trainer_type": "TRAINER_TYPE_NORMAL",
+      "trainer_sight_or_berry_tree_id": "3",
+      "script": "FortreeCity_Gym_EventScript_Darius",
+      "flag": "0",
       "type": "object"
     }
   ],

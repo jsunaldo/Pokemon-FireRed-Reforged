@@ -1,8 +1,23 @@
 MtPyre_5F_MapScripts::
-	map_script MAP_SCRIPT_ON_TRANSITION, Hoenn_OnTransition_HideTrainerStubs
 	.byte 0
 
 MtPyre_5F_EventScript_Item1::
 	finditem ITEM_LAX_INCENSE
 	end
 
+MtPyre_5F_EventScript_Atsushi::
+	trainerbattle_single TRAINER_HR_ATSUSHI, MtPyre_5F_Text_AtsushiIntro, MtPyre_5F_Text_AtsushiDefeat
+	msgbox MtPyre_5F_Text_AtsushiPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+MtPyre_5F_Text_AtsushiIntro:
+	.string "Teacher...\n"
+	.string "Please watch over my progress!$"
+
+MtPyre_5F_Text_AtsushiDefeat:
+	.string "Teacher...\n"
+	.string "Please forgive me!$"
+
+MtPyre_5F_Text_AtsushiPostBattle:
+	.string "Until I improve, my teacher, who rests\n"
+	.string "here, will never find true peace...$"
