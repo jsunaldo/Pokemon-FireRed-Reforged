@@ -1,0 +1,13 @@
+{
+ "map": "Gate_Route40_TrainerHill_Courtyard",
+ "objects": [],
+ "asm": "",
+ "gifts": [],
+ "skips": [
+  {
+   "index": 0,
+   "script": "LilycoveCity_DepartmentStoreRooftop_EventScript_SubstituteTutor",
+   "why": "engine (tutor script not in ROM)"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "map": "Route40",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_BOY",
+   "x": 25,
+   "y": 21,
+   "movement": "MOVEMENT_TYPE_WANDER_AROUND",
+   "rx": 1,
+   "ry": 1,
+   "script": "Route40_EventScript_Youngster"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_WOMAN_2",
+   "x": 21,
+   "y": 18,
+   "movement": "MOVEMENT_TYPE_LOOK_AROUND",
+   "rx": 1,
+   "ry": 1,
+   "script": "Route40_EventScript_Woman1"
+  }
+ ],
+ "asm": "Route40_EventScript_Youngster::\n\tmsgbox Route40_Text_Youngster, MSGBOX_NPC\n\tend\n\nRoute40_Text_Youngster:\n\t.string \"Have you gone to the TRAINER\\n\"\n\t.string \"HILL?\\p\"\n\t.string \"I think a lot of tough trainers\\n\"\n\t.string \"have gathered there already.\\p\"\n\t.string \"But since you're KANTO's CHAMPION\\n\"\n\t.string \"you shouldn't do badly at all.$\"\n\nRoute40_EventScript_Woman1::\n\tmsgbox Route40_Text_Woman1, MSGBOX_NPC\n\tend\n\nRoute40_Text_Woman1:\n\t.string \"Although you can't see it from here,\\n\"\n\t.string \"CIANWOOD is across the sea.$\"\n",
+ "gifts": [],
+ "skips": [
+  {
+   "index": 19,
+   "script": "Rotue40_EventScript_Monica",
+   "why": "clock (weekday)"
+  }
+ ]
+}

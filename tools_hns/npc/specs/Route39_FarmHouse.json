@@ -1,0 +1,33 @@
+{
+ "map": "Route39_FarmHouse",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_BALDING_MAN",
+   "x": 4,
+   "y": 4,
+   "movement": "MOVEMENT_TYPE_FACE_DOWN_AND_RIGHT",
+   "rx": 0,
+   "ry": 0,
+   "script": "Route39_FarmHouse_EventScript_FarmerM"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_WOMAN_3",
+   "x": 7,
+   "y": 5,
+   "movement": "MOVEMENT_TYPE_FACE_DOWN_AND_LEFT",
+   "rx": 0,
+   "ry": 0,
+   "script": "Route39_FarmHouse_EventScript_FarmerF"
+  }
+ ],
+ "asm": "Route39_FarmHouse_EventScript_FarmerM::\n\tmsgbox Route39_FarmHouse_Text_FarmerM, MSGBOX_NPC\n\tend\n\nRoute39_FarmHouse_Text_FarmerM:\n\t.string \"This here FARM's got famous milk.\\n\"\n\t.string \"Most everyone wants a drink.\\p\"\n\t.string \"My MILTANK gives lots o' milk if'n\\n\"\n\t.string \"I feed it lots o' BERRIES,\\l\"\n\t.string \"I reckon.$\"\n\nRoute39_FarmHouse_EventScript_FarmerF::\n\tlock\n\tfaceplayer\n\tgoto_if_set FLAG_JNPC_ROUTE39FARM_FARMERF, Route39_FarmHouse_EventScript_FarmerFDone\n\tcheckitemspace ITEM_MOOMOO_MILK, 1\n\tgoto_if_eq VAR_RESULT, FALSE, Route39_FarmHouse_EventScript_FarmerFNoRoom\n\tmsgbox Route39_FarmHouse_Text_FarmerFGift, MSGBOX_DEFAULT\n\tgiveitem ITEM_MOOMOO_MILK, 1\n\tsetflag FLAG_JNPC_ROUTE39FARM_FARMERF\n\tmsgbox Route39_FarmHouse_Text_FarmerFDone, MSGBOX_DEFAULT\n\trelease\n\tend\n\nRoute39_FarmHouse_EventScript_FarmerFDone::\n\tmsgbox Route39_FarmHouse_Text_FarmerFDone, MSGBOX_DEFAULT\n\trelease\n\tend\n\nRoute39_FarmHouse_EventScript_FarmerFNoRoom::\n\tmsgbox Route39_FarmHouse_Text_FarmerFNoRoom, MSGBOX_DEFAULT\n\trelease\n\tend\n\nRoute39_FarmHouse_Text_FarmerFGift:\n\t.string \"Our milk even goes out to KANTO.\\n\"\n\t.string \"So you must be the CHAMPION!\\p\"\n\t.string \"Here, hon. Take a bottle of our\\n\"\n\t.string \"MOOMOO MILK.$\"\n\nRoute39_FarmHouse_Text_FarmerFDone:\n\t.string \"Drink it when your POK\u00e9MON\\n\"\n\t.string \"are worn out. Good for 'em!$\"\n\nRoute39_FarmHouse_Text_FarmerFNoRoom:\n\t.string \"Your PACK is full, hon.\\n\"\n\t.string \"Make some room and come back.$\"\n",
+ "gifts": [
+  {
+   "npc": "Route39_FarmHouse_EventScript_FarmerF",
+   "item": "ITEM_MOOMOO_MILK",
+   "qty": 1,
+   "flag": "FLAG_JNPC_ROUTE39FARM_FARMERF"
+  }
+ ],
+ "skips": []
+}

@@ -1,0 +1,18 @@
+{
+ "map": "BlackthornCity_House3",
+ "objects": [],
+ "asm": "",
+ "gifts": [],
+ "skips": [
+  {
+   "index": 0,
+   "script": "MoveDeleter",
+   "why": "engine"
+  },
+  {
+   "index": 1,
+   "script": "MoveRelearner",
+   "why": "engine"
+  }
+ ]
+}

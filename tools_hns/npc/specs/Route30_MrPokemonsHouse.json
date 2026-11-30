@@ -1,0 +1,23 @@
+{
+ "map": "Route30_MrPokemonsHouse",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_GENTLEMAN",
+   "x": 5,
+   "y": 4,
+   "movement": "MOVEMENT_TYPE_FACE_LEFT",
+   "rx": 0,
+   "ry": 0,
+   "script": "Route30_MrPokemonsHouse_EventScript_MrPokemon"
+  }
+ ],
+ "asm": "\nRoute30_MrPokemonsHouse_EventScript_MrPokemon::\n\tmsgbox Route30_MrPokemonsHouse_Text_MrPokemon, MSGBOX_NPC\n\tend\n\nRoute30_MrPokemonsHouse_Text_MrPokemon:\n\t.string \"Life is delightful!\\n\"\n\t.string \"Always, new discoveries to be made.\\p\"\n\t.string \"PROF.OAK and I trade notes\\n\"\n\t.string \"about POKéMON all the time.$\"\n",
+ "gifts": [],
+ "skips": [
+  {
+   "index": 1,
+   "script": "MrPokemonHouse_EventScript_MrPokemon",
+   "why": "plot (duplicate, egg state)"
+  }
+ ]
+}

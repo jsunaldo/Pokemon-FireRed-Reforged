@@ -1,0 +1,13 @@
+{
+ "map": "GoldenrodCity_UndergroundSwitches",
+ "objects": [],
+ "asm": "",
+ "gifts": [],
+ "skips": [
+  {
+   "index": 6,
+   "script": "",
+   "why": "plot Silver"
+  }
+ ]
+}

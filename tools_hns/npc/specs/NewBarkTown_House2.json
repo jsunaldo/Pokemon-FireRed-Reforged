@@ -1,0 +1,26 @@
+{
+ "map": "NewBarkTown_House2",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_LITTLE_BOY",
+   "x": 7,
+   "y": 4,
+   "movement": "MOVEMENT_TYPE_FACE_DOWN_AND_RIGHT",
+   "rx": 0,
+   "ry": 0,
+   "script": "NewBarkTown_House2_EventScript_ElmsSon"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_WOMAN_3",
+   "x": 2,
+   "y": 5,
+   "movement": "MOVEMENT_TYPE_WANDER_AROUND",
+   "rx": 2,
+   "ry": 2,
+   "script": "NewBarkTown_House2_EventScript_ElmsWife"
+  }
+ ],
+ "asm": "\nNewBarkTown_House2_EventScript_ElmsSon::\n\tmsgbox NewBarkTown_House2_Text_ElmsSon, MSGBOX_NPC\n\tend\n\nNewBarkTown_House2_Text_ElmsSon:\n\t.string \"When I grow up, I'm going to\\n\"\n\t.string \"help my dad!\\p\"\n\t.string \"I'm going to be a great\\n\"\n\t.string \"POKéMON professor!$\"\n\nNewBarkTown_House2_EventScript_ElmsWife::\n\tmsgbox NewBarkTown_House2_Text_ElmsWife, MSGBOX_NPC\n\tend\n\nNewBarkTown_House2_Text_ElmsWife:\n\t.string \"My husband's always so busy.\\n\"\n\t.string \"I hope he's OK.\\p\"\n\t.string \"When he's caught up in his\\n\"\n\t.string \"POKéMON research, he even\\l\"\n\t.string \"forgets to eat.$\"\n",
+ "gifts": [],
+ "skips": []
+}

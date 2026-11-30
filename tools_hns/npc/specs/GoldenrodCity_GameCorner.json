@@ -1,0 +1,86 @@
+{
+ "map": "GoldenrodCity_GameCorner",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_OLD_MAN_2",
+   "x": 3,
+   "y": 2,
+   "movement": "MOVEMENT_TYPE_FACE_DOWN",
+   "rx": 0,
+   "ry": 0,
+   "script": "CeladonCity_GameCorner_EventScript_CoinsClerk"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_FAT_MAN",
+   "x": 2,
+   "y": 6,
+   "movement": "MOVEMENT_TYPE_LOOK_AROUND",
+   "rx": 0,
+   "ry": 0,
+   "script": "GoldenrodCity_GameCorner_EventScript_PokefanM"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_LASS",
+   "x": 9,
+   "y": 4,
+   "movement": "MOVEMENT_TYPE_WANDER_AROUND",
+   "rx": 1,
+   "ry": 1,
+   "script": "GoldenrodCity_GameCorner_EventScript_PokefanF"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_GENTLEMAN",
+   "x": 4,
+   "y": 9,
+   "movement": "MOVEMENT_TYPE_FACE_RIGHT",
+   "rx": 0,
+   "ry": 0,
+   "script": "GoldenrodCity_GameCorner_EventScript_Gentleman"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_BALDING_MAN",
+   "x": 11,
+   "y": 8,
+   "movement": "MOVEMENT_TYPE_FACE_RIGHT",
+   "rx": 0,
+   "ry": 0,
+   "script": "GoldenrodCity_GameCorner_EventScript_Pharmacist"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_ROCKER",
+   "x": 14,
+   "y": 8,
+   "movement": "MOVEMENT_TYPE_FACE_LEFT",
+   "rx": 0,
+   "ry": 0,
+   "script": "GoldenrodCity_GameCorner_EventScript_CooltrainerM"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_WOMAN_3",
+   "x": 18,
+   "y": 6,
+   "movement": "MOVEMENT_TYPE_FACE_DOWN",
+   "rx": 0,
+   "ry": 0,
+   "script": "GoldenrodCity_GameCorner_EventScript_Woman"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_HIKER",
+   "x": 19,
+   "y": 9,
+   "movement": "MOVEMENT_TYPE_FACE_UP",
+   "rx": 0,
+   "ry": 0,
+   "script": "GoldenrodCity_GameCorner_EventScript_Hiker"
+  }
+ ],
+ "asm": "GoldenrodCity_GameCorner_EventScript_PokefanM::\n\tmsgbox GoldenrodCity_GameCorner_Text_PokefanM, MSGBOX_NPC\n\tend\n\nGoldenrodCity_GameCorner_Text_PokefanM:\n\t.string \"I just love this new slot machine.\\p\"\n\t.string \"It's more of a challenge than the\\n\"\n\t.string \"ones in CELADON.$\"\n\nGoldenrodCity_GameCorner_EventScript_PokefanF::\n\tmsgbox GoldenrodCity_GameCorner_Text_PokefanF, MSGBOX_NPC\n\tend\n\nGoldenrodCity_GameCorner_Text_PokefanF:\n\t.string \"Roulette is my game.\\p\"\n\t.string \"I prefer it over the slots because\\n\"\n\t.string \"it's easier to figure the odds.\\p\"\n\t.string \"But the payout is much lower.$\"\n\nGoldenrodCity_GameCorner_EventScript_Gentleman::\n\tmsgbox GoldenrodCity_GameCorner_Text_Gentleman, MSGBOX_NPC\n\tend\n\nGoldenrodCity_GameCorner_Text_Gentleman:\n\t.string \"I wanted ICE BEAM for my POK\u00e9MON.\\p\"\n\t.string \"It was hard to get enough coins for\\n\"\n\t.string \"it, but it was worth it.$\"\n\nGoldenrodCity_GameCorner_EventScript_Pharmacist::\n\tmsgbox GoldenrodCity_GameCorner_Text_Pharmacist, MSGBOX_NPC\n\tend\n\nGoldenrodCity_GameCorner_Text_Pharmacist:\n\t.string \"I always play this slot machine.\\p\"\n\t.string \"It pays out more than others,\\n\"\n\t.string \"I think.$\"\n\nGoldenrodCity_GameCorner_EventScript_CooltrainerM::\n\tmsgbox GoldenrodCity_GameCorner_Text_CooltrainerM, MSGBOX_NPC\n\tend\n\nGoldenrodCity_GameCorner_Text_CooltrainerM:\n\t.string \"Life is a gamble. I'm going to pull\\n\"\n\t.string \"till I drop!$\"\n\nGoldenrodCity_GameCorner_EventScript_Woman::\n\tmsgbox GoldenrodCity_GameCorner_Text_Woman, MSGBOX_NPC\n\tend\n\nGoldenrodCity_GameCorner_Text_Woman:\n\t.string \"I can't stop winning!$\"\n\nGoldenrodCity_GameCorner_EventScript_Hiker::\n\tmsgbox GoldenrodCity_GameCorner_Text_Hiker, MSGBOX_NPC\n\tend\n\nGoldenrodCity_GameCorner_Text_Hiker:\n\t.string \"Wahahah! The coins keep rolling in!$\"\n",
+ "gifts": [],
+ "skips": [
+  {
+   "index": 1,
+   "script": "GoldenrodCity_GameCorner_PrizeRoom_EventScript_PrizeClerkMons",
+   "why": "excluded prize clerk"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "map": "Route30",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_LITTLE_BOY",
+   "x": 26,
+   "y": 31,
+   "movement": "MOVEMENT_TYPE_WANDER_AROUND",
+   "rx": 1,
+   "ry": 1,
+   "script": "Route30_EventScript_Boy"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_WOMAN_1",
+   "x": 20,
+   "y": 13,
+   "movement": "MOVEMENT_TYPE_WANDER_AROUND",
+   "rx": 1,
+   "ry": 1,
+   "script": "Route30_EventScript_Girl"
+  }
+ ],
+ "asm": "\nRoute30_EventScript_Boy::\n\tmsgbox Route30_Text_Boy, MSGBOX_NPC\n\tend\n\nRoute30_Text_Boy:\n\t.string \"Everyone's having fun\\n\"\n\t.string \"battling!\\p\"\n\t.string \"You should too!$\"\n\nRoute30_EventScript_Girl::\n\tmsgbox Route30_Text_Girl, MSGBOX_NPC\n\tend\n\nRoute30_Text_Girl:\n\t.string \"I'm not a trainer.\\p\"\n\t.string \"But if you look one in the\\n\"\n\t.string \"eyes, prepare to battle.$\"\n",
+ "gifts": [],
+ "skips": [
+  {
+   "index": 5,
+   "script": "Route30_EventScript_Youngster_Joey_Fighting",
+   "why": "plot (scripted battle scene)"
+  }
+ ]
+}

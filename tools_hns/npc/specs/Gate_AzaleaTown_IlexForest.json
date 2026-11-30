@@ -1,0 +1,26 @@
+{
+ "map": "Gate_AzaleaTown_IlexForest",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_POLICEMAN",
+   "x": 6,
+   "y": 2,
+   "movement": "MOVEMENT_TYPE_FACE_DOWN",
+   "rx": 0,
+   "ry": 0,
+   "script": "Gate_AzaleaTown_IlexForest_EventScript_Officer"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_OLD_WOMAN",
+   "x": 4,
+   "y": 6,
+   "movement": "MOVEMENT_TYPE_WANDER_LEFT_AND_RIGHT",
+   "rx": 1,
+   "ry": 0,
+   "script": "Gate_AzaleaTown_IlexForest_EventScript_Granny"
+  }
+ ],
+ "asm": "Gate_AzaleaTown_IlexForest_EventScript_Officer::\n\tmsgbox Gate_AzaleaTown_IlexForest_Text_Officer, MSGBOX_NPC\n\tend\n\nGate_AzaleaTown_IlexForest_Text_Officer:\n\t.string \"ILEX FOREST is huge and dark.\\p\"\n\t.string \"Even a strong trainer can get lost\\n\"\n\t.string \"in there. Stay on the path!$\"\n\nGate_AzaleaTown_IlexForest_EventScript_Granny::\n\tmsgbox Gate_AzaleaTown_IlexForest_Text_Granny, MSGBOX_NPC\n\tend\n\nGate_AzaleaTown_IlexForest_Text_Granny:\n\t.string \"The old trees of ILEX FOREST have\\n\"\n\t.string \"stood there for ages.\\p\"\n\t.string \"Stay out of mischief!$\"\n",
+ "gifts": [],
+ "skips": []
+}

@@ -1,0 +1,13 @@
+{
+ "map": "MahoganyTown_House1",
+ "objects": [],
+ "asm": "",
+ "gifts": [],
+ "skips": [
+  {
+   "index": 0,
+   "script": "MahoganyTown_House1_EventScript_Teacher",
+   "why": "radio"
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "map": "VioletCity_TrainerSchool",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_WOMAN_1",
+   "x": 6,
+   "y": 10,
+   "movement": "MOVEMENT_TYPE_FACE_UP",
+   "rx": 0,
+   "ry": 0,
+   "script": "VioletCity_TrainerSchool_EventScript_Girl"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_SCIENTIST",
+   "x": 6,
+   "y": 3,
+   "movement": "MOVEMENT_TYPE_FACE_DOWN",
+   "rx": 0,
+   "ry": 0,
+   "script": "VioletCity_TrainerSchool_EventScript_Earl"
+  }
+ ],
+ "asm": "\nVioletCity_TrainerSchool_EventScript_Girl::\n\tmsgbox VioletCity_TrainerSchool_Text_Girl, MSGBOX_NPC\n\tend\n\nVioletCity_TrainerSchool_Text_Girl:\n\t.string \"Opponents in JOHTO use teams\\n\"\n\t.string \"with good type coverage.\\p\"\n\t.string \"Even a CHAMPION should study\\n\"\n\t.string \"his matchups.$\"\n\nVioletCity_TrainerSchool_EventScript_Earl::\n\tmsgbox VioletCity_TrainerSchool_Text_Earl, MSGBOX_NPC\n\tend\n\nVioletCity_TrainerSchool_Text_Earl:\n\t.string \"EARL, I am!\\p\"\n\t.string \"Wonderful are POKéMON, yes!\\p\"\n\t.string \"Study hard at this ACADEMY,\\n\"\n\t.string \"the students do!$\"\n",
+ "gifts": [],
+ "skips": [
+  {
+   "index": 3,
+   "script": "VioletCity_TrainerSchool_EventScript_Kid",
+   "why": "none-fits (unverified evolution levels)"
+  }
+ ]
+}

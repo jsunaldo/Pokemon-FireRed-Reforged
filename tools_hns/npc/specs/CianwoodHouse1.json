@@ -1,0 +1,17 @@
+{
+ "map": "CianwoodHouse1",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_OLD_WOMAN",
+   "x": 4,
+   "y": 4,
+   "movement": "MOVEMENT_TYPE_FACE_DOWN_AND_RIGHT",
+   "rx": 0,
+   "ry": 0,
+   "script": "CianwoodHouse1_EventScript_Hermit"
+  }
+ ],
+ "asm": "CianwoodHouse1_EventScript_Hermit::\n\tmsgbox CianwoodCity_Text_OldManIntro, MSGBOX_NPC\n\tend\n\nCianwoodCity_Text_OldManIntro:\n\t.string \"I don't remember the last time\\n\"\n\t.string \"someone came to visit me.\\p\"\n\t.string \"When I was young, I was a\\n\"\n\t.string \"POK\u00e9MON Trainer, too.\\l\"\n\t.string \"I tried to reach the tower and\\n\"\n\t.string \"dive into the ocean.\\p\"\n\t.string \"I put a lot of effort into many\\n\"\n\t.string \"things.\\p\"\n\t.string \"Well, I take things easy now,\\n\"\n\t.string \"listening to the waves and winds\\l\"\n\t.string \"on this beach.$\"\n\n",
+ "gifts": [],
+ "skips": []
+}

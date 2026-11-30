@@ -1,0 +1,13 @@
+{
+ "map": "Route47",
+ "objects": [],
+ "asm": "",
+ "gifts": [],
+ "skips": [
+  {
+   "index": 6,
+   "script": "Route47_EventScript_Sage",
+   "why": "plot (hide flag)"
+  }
+ ]
+}

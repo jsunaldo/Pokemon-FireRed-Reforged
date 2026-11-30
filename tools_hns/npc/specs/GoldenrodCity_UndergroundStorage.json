@@ -1,0 +1,13 @@
+{
+ "map": "GoldenrodCity_UndergroundStorage",
+ "objects": [],
+ "asm": "",
+ "gifts": [],
+ "skips": [
+  {
+   "index": 6,
+   "script": "GoldenrodCity_UndergroundStorage_EventScript_Director",
+   "why": "plot"
+  }
+ ]
+}

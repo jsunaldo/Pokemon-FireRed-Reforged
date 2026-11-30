@@ -1,0 +1,13 @@
+{
+ "map": "BlackthornCity_House2",
+ "objects": [],
+ "asm": "",
+ "gifts": [],
+ "skips": [
+  {
+   "index": 0,
+   "script": "BlackthornCity_House2_EventScript_Emy",
+   "why": "mon-gift (trade)"
+  }
+ ]
+}

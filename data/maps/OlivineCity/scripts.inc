@@ -43,3 +43,30 @@ OlivineCity_Text_CafeSign:
 	.string "OLIVINE CAFE\n"
 	.string "WHERE STRONG SAILORS ENJOY\l"
 	.string "HEARTY MEALS OF STRENGTH$"
+
+@ ---- v3-npc ambient NPCs (tools_hns/npc/specs) BEGIN ----
+OlivineCity_EventScript_Sailor2::
+	msgbox OlivineCity_Text_Sailor2, MSGBOX_NPC
+	end
+
+OlivineCity_Text_Sailor2:
+	.string "The LEAGUE has JASMINE pegged\n"
+	.string "as the sixth strongest GYM LEADER!\p"
+	.string "Hah! That's a load of crud.\p"
+	.string "There's no way PRYCE could hurt\n"
+	.string "JASMINE's STEEL-type POKéMON!\p"
+	.string "She's something to be feared,\n"
+	.string "that's for sure!$"
+
+OlivineCity_EventScript_Sailor1::
+	msgbox OlivineCity_Text_Sailor1, MSGBOX_NPC
+	end
+
+OlivineCity_Text_Sailor1:
+	.string "Dark roads are dangerous at night.\p"
+	.string "But in the pitch-black of night,\n"
+	.string "the sea is even more treacherous!\p"
+	.string "Without the beacon of the\n"
+	.string "LIGHTHOUSE to guide it,\l"
+	.string "no ship can sail.$"
+@ ---- v3-npc END ----

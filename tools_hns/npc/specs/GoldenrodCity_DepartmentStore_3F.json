@@ -1,0 +1,32 @@
+{
+ "map": "GoldenrodCity_DepartmentStore_3F",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_CRUSH_GIRL",
+   "x": 11,
+   "y": 9,
+   "movement": "MOVEMENT_TYPE_WANDER_AROUND",
+   "rx": 1,
+   "ry": 1,
+   "script": "GoldenrodCity_DepartmentStore_3F_EventScript_Nerd"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_ROCKER",
+   "x": 23,
+   "y": 10,
+   "movement": "MOVEMENT_TYPE_WANDER_AROUND",
+   "rx": 1,
+   "ry": 1,
+   "script": "GoldenrodCity_DepartmentStore_3F_EventScript_Rocker"
+  }
+ ],
+ "asm": "GoldenrodCity_DepartmentStore_3F_EventScript_Nerd::\n\tmsgbox GoldenrodCity_DepartmentStore_3F_Text_Nerd, MSGBOX_NPC\n\tend\n\nGoldenrodCity_DepartmentStore_3F_Text_Nerd:\n\t.string \"I, I, I'm really impatient!\\p\"\n\t.string \"I use X SPEED in battle to speed up\\n\"\n\t.string \"my POK\u00e9MON.$\"\n\nGoldenrodCity_DepartmentStore_3F_EventScript_Rocker::\n\tmsgbox GoldenrodCity_DepartmentStore_3F_Text_Rocker, MSGBOX_NPC\n\tend\n\nGoldenrodCity_DepartmentStore_3F_Text_Rocker:\n\t.string \"Hey! When you battle, do you use\\n\"\n\t.string \"X SPECIAL?\\p\"\n\t.string \"It's awesome. It really jacks up\\n\"\n\t.string \"SPECIAL ATTACK!$\"\n",
+ "gifts": [],
+ "skips": [
+  {
+   "index": 2,
+   "script": "LilycoveCity_DepartmentStore_3F_EventScript_ClerkRight",
+   "why": "clerk done"
+  }
+ ]
+}

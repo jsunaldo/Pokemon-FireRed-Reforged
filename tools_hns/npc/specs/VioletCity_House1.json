@@ -1,0 +1,23 @@
+{
+ "map": "VioletCity_House1",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_HIKER",
+   "x": 4,
+   "y": 4,
+   "movement": "MOVEMENT_TYPE_FACE_DOWN_AND_RIGHT",
+   "rx": 0,
+   "ry": 0,
+   "script": "VioletCity_House1_EventScript_Kyle"
+  }
+ ],
+ "asm": "\nVioletCity_House1_EventScript_Kyle::\n\tmsgbox VioletCity_House1_Text_Kyle, MSGBOX_NPC\n\tend\n\nVioletCity_House1_Text_Kyle:\n\t.string \"A POKéMON you get in a trade\\n\"\n\t.string \"grows quickly.\\p\"\n\t.string \"But if you don't have the right\\n\"\n\t.string \"GYM BADGE, they may disobey you.$\"\n",
+ "gifts": [],
+ "skips": [
+  {
+   "index": 1,
+   "script": "VioletCity_House1_EventScript_Rudy",
+   "why": "mon-gift (in-game trade)"
+  }
+ ]
+}

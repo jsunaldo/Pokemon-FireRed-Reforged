@@ -12,3 +12,30 @@ GoldenrodCity_DepartmentStore_1F_EventScript_Elevator::
 	goto GoldenrodDeptElevator_EventScript_Ride
 	end
 
+@ ---- v3-npc ambient NPCs (tools_hns/npc/specs) BEGIN ----
+GoldenrodCity_DepartmentStore_1F_EventScript_PokefanF::
+	msgbox GoldenrodCity_DepartmentStore_1F_Text_PokefanF, MSGBOX_NPC
+	end
+
+GoldenrodCity_DepartmentStore_1F_Text_PokefanF:
+	.string "I'm raring to shop again today!$"
+
+GoldenrodCity_DepartmentStore_1F_EventScript_BugCatcher::
+	msgbox GoldenrodCity_DepartmentStore_1F_Text_BugCatcher, MSGBOX_NPC
+	end
+
+GoldenrodCity_DepartmentStore_1F_Text_BugCatcher:
+	.string "My dad is good at bargain hunting.\p"
+	.string "He always buys stuff at lower\n"
+	.string "prices.$"
+
+GoldenrodCity_DepartmentStore_1F_EventScript_Gentleman::
+	msgbox GoldenrodCity_DepartmentStore_1F_Text_Gentleman, MSGBOX_NPC
+	end
+
+GoldenrodCity_DepartmentStore_1F_Text_Gentleman:
+	.string "The DEPT.STORE has a decent\n"
+	.string "selection.\p"
+	.string "But some items are only available\n"
+	.string "as GAME CORNER prizes.$"
+@ ---- v3-npc END ----

@@ -1,0 +1,35 @@
+{
+ "map": "Route31",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_YOUNGSTER",
+   "x": 50,
+   "y": 13,
+   "movement": "MOVEMENT_TYPE_WANDER_AROUND",
+   "rx": 1,
+   "ry": 1,
+   "script": "Route31_EventScript_Youngster"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_FAT_MAN",
+   "x": 18,
+   "y": 11,
+   "movement": "MOVEMENT_TYPE_FACE_DOWN",
+   "rx": 0,
+   "ry": 0,
+   "script": "Route31_EventScript_SleepyMan"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_BOY",
+   "x": 9,
+   "y": 9,
+   "movement": "MOVEMENT_TYPE_FACE_DOWN",
+   "rx": 0,
+   "ry": 0,
+   "script": "Route31_EventScript_Boy"
+  }
+ ],
+ "asm": "\nRoute31_EventScript_Youngster::\n\tmsgbox Route31_Text_Youngster, MSGBOX_NPC\n\tend\n\nRoute31_Text_Youngster:\n\t.string \"DARK CAVE is pitch black.\\p\"\n\t.string \"If POKéMON could light it up,\\n\"\n\t.string \"I'd explore it.$\"\n\nRoute31_EventScript_SleepyMan::\n\tmsgbox Route31_Text_SleepyMan, MSGBOX_NPC\n\tend\n\nRoute31_Text_SleepyMan:\n\t.string \"Hnuurg... Huh?\\p\"\n\t.string \"I walked too far today looking\\n\"\n\t.string \"for POKéMON.\\p\"\n\t.string \"My feet hurt and I'm sleepy.\\p\"\n\t.string \"If I were a wild POKéMON, I'd\\n\"\n\t.string \"be easy to catch.\\p\"\n\t.string \"Zzzz.$\"\n\nRoute31_EventScript_Boy::\n\tmsgbox Route31_Text_Boy, MSGBOX_NPC\n\tend\n\nRoute31_Text_Boy:\n\t.string \"I found a good POKéMON in DARK\\n\"\n\t.string \"CAVE.\\p\"\n\t.string \"I'm going to raise it to take\\n\"\n\t.string \"on FALKNER.\\p\"\n\t.string \"He's the leader of VIOLET\\n\"\n\t.string \"CITY's GYM.$\"\n",
+ "gifts": [],
+ "skips": []
+}
