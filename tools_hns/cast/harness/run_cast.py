@@ -44,10 +44,22 @@ def talk_until(done, timeout=60):
     raise RuntimeError('talk timeout')
 def finish_battle():
     autopilot(True)
-    t0 = time.time()
-    while time.time() - t0 < 180:
+    t0 = time.time(); last = 0
+    while time.time() - t0 < 150:
         s = S()
         if s['magic'] == 0x4A545354 and s['idle'] and not s['battle']: break
+        if time.time() - last > 30 and time.time() - t0 > 60:
+            try:
+                bm = peek(sym('gBattleMons'), 0x58 * 2); cur = u(peek(sym('gBattlescriptCurrInstr'), 4), 0, 4)
+                for k in range(2):
+                    o = 0x58 * k
+                    log('  mon%d sp=%d hp=%d/%d moves=%s pp=%s st1=%x st2=%x' % (k, u(bm, o, 2), u(bm, o + 0x1C, 2), u(bm, o + 0x20, 2), [u(bm, o + 0xC + 2 * j, 2) for j in range(4)], list(bm[o + 0x18:o + 0x1C]), u(bm, o + 0x4C, 4), u(bm, o + 0x50, 4)))
+                log('  bs at ' + where_ptr(cur))
+            except Exception as e: log('  diag failed', e)
+        if time.time() - last > 30:
+            last = time.time(); log('  battling: battle=%s idle=%s script=%s pHp=%s eSp=%s eLv=%s' % (s['battle'], s['idle'], s['script'], s['pHp'], s['eSp'], s['eLevel'] if 'eLevel' in s else s['eFirst']))
+        if s['magic'] == 0x4A545354 and not s['battle'] and not s['idle']:
+            autopilot(False); tap(A, 0.4)   # post-battle text: advance it with A
         time.sleep(0.5)
     autopilot(False)
     for _ in range(8): tap(B, 0.2)
@@ -81,12 +93,13 @@ def expected(party, cap):
     lv = data_levels(party); peak = max(lv)
     return [max(2, min(100, cap - (peak - l))) for l in lv]
 NPCS = [
-    ('GOLD',   'AzaleaTown',        (52, 9),  'RIGHT', 'sParty_CastGold'),
-    ('SILVER', 'DragonsDen_Cavern', (30, 47), 'DOWN',  'sParty_CastSilver'),
+    ('GOLD',   'TinTower_8F',       (8, 11),  'LEFT',  'sParty_CastGold'),
+    ('SILVER', 'DragonsDen_Cavern', (24, 48), 'UP',    'sParty_CastSilver'),
     ('ELM',    'NewBarkTown_Lab',   (6, 4),   'UP',    'sParty_CastElm'),
 ]
 def main():
-    only = sys.argv[1:] 
+    only = [a for a in sys.argv[1:] if not a.startswith('p')]
+    ph = ''.join(a[1:] for a in sys.argv[1:] if a.startswith('p')) or '123'
     jt.start(); log('booting...'); boot()
     command(1)
     try:
@@ -95,23 +108,26 @@ def main():
             tid = val('TRAINER_CAST_' + n)
             command(5, fl('FLAG_CAST_%s_COOLDOWN' % n)); command(5, fl('FLAG_CAST_%s_MET' % n))
             # cap 12: Hard Mode, 0 Kanto badges
-            set_caps(0, 0, True); command(15, tid); cap = S()['res'][1]
-            r = battle(n, mp, pos, face)
-            check('%s_fires_cap%d' % (n, cap), r is not None, 'cap %d' % cap)
-            if r:
+            if '1' in ph:
+              set_caps(0, 0, True); command(15, tid); cap = S()['res'][1]
+              r = battle(n, mp, pos, face)
+              check('%s_fires_cap%d' % (n, cap), r is not None, 'cap %d' % cap)
+              if r:
                 check('%s_ace_at_cap%d' % (n, cap), r[0] == expected(party, cap) and max(r[0]) == cap, 'got %s expected %s species %s' % (r[0], expected(party, cap), r[1]))
-            check('%s_met_flag' % n, (command(11, fl('FLAG_CAST_%s_MET' % n), 0) or True) and S()['res'][0] == 1, '')
-            # cooldown: talking again right away must not start a battle
-            check('%s_cooldown_blocks' % n, no_battle_talk(mp, pos, face), 'immediate re-talk, no battle')
+              check('%s_met_flag' % n, (command(11, fl('FLAG_CAST_%s_MET' % n), 0) or True) and S()['res'][0] == 1, '')
+              # cooldown: talking again right away must not start a battle
+              check('%s_cooldown_blocks' % n, no_battle_talk(mp, pos, face), 'immediate re-talk, no battle')
             # re-entry (warp to a different tile, then back) clears the cooldown; second cap value 69 (8 Kanto + 3 Johto badges)
-            set_caps(8, 3, True)
-            command(15, tid); cap2 = S()['res'][1]
-            r = battle(n, mp, pos, face)
-            check('%s_repeat_ace_at_cap%d' % (n, cap2), r is not None and r[0] == expected(party, cap2) and max(r[0]) == cap2, 'got %s expected %s' % (r and r[0], expected(party, cap2)))
+            if '2' in ph:
+              set_caps(8, 3, True)
+              command(15, tid); cap2 = S()['res'][1]
+              r = battle(n, mp, pos, face)
+              check('%s_repeat_ace_at_cap%d' % (n, cap2), r is not None and r[0] == expected(party, cap2) and max(r[0]) == cap2, 'got %s expected %s' % (r and r[0], expected(party, cap2)))
             # uncapped: ace 100
-            set_caps(8, 3, False); command(15, tid); cap3 = S()['res'][1]
-            r = battle(n, mp, pos, face)
-            check('%s_repeat_ace_uncapped%d' % (n, cap3), r is not None and r[0] == expected(party, cap3) and max(r[0]) == 100, 'got %s expected %s' % (r and r[0], expected(party, cap3)))
+            if '3' in ph:
+              set_caps(8, 3, False); command(15, tid); cap3 = S()['res'][1]
+              r = battle(n, mp, pos, face)
+              check('%s_repeat_ace_uncapped%d' % (n, cap3), r is not None and r[0] == expected(party, cap3) and max(r[0]) == 100, 'got %s expected %s' % (r and r[0], expected(party, cap3)))
     finally:
         jt.stop()
     bad = [k for k, v in RES.items() if not v['ok']]

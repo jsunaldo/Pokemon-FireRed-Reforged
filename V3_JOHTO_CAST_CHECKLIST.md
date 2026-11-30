@@ -1,6 +1,6 @@
 # v3 Johto cast checklist (branch v3-johto-cast)
 
-Gold (Azalea Town, by the Slowpoke Well), Silver (Dragon's Den Cavern, below the shrine), Prof. Elm (New Bark lab).
+Gold (Tin Tower 8F, corridor in front of the roof warp; vanishes after a win, back on re-entry from below), Silver (Dragon's Den Cavern, below the shrine), Prof. Elm (New Bark lab).
 Rematch-style: ace = GetLevelCap(), rest keep their gaps. Trainers 1510-1512, flags FLAG_EXT_GENERAL 28-33, no vars needed.
 
 ## Build / data

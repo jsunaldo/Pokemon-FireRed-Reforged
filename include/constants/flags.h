@@ -1705,7 +1705,7 @@
 #define FLAG_CAST_GOLD_MET          FLAG_EXT_GENERAL(28)  // beaten Gold at least once (changes his lines)
 #define FLAG_CAST_SILVER_MET        FLAG_EXT_GENERAL(29)  // beaten Silver at least once
 #define FLAG_CAST_ELM_MET           FLAG_EXT_GENERAL(30)  // beaten Prof. Elm at least once
-#define FLAG_CAST_GOLD_COOLDOWN     FLAG_EXT_GENERAL(31)  // set after a win, cleared by the map's OnTransition (any re-entry)
+#define FLAG_CAST_GOLD_COOLDOWN     FLAG_EXT_GENERAL(31)  // set after a win, cleared by the map's OnTransition (any re-entry); also Gold's hide flag on Tin Tower 8F
 #define FLAG_CAST_SILVER_COOLDOWN   FLAG_EXT_GENERAL(32)
 #define FLAG_CAST_ELM_COOLDOWN      FLAG_EXT_GENERAL(33)
 

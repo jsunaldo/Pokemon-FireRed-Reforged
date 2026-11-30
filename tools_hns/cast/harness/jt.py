@@ -31,7 +31,7 @@ class Gdb:
                 self.s = socket.create_connection(('127.0.0.1', port)); break
             except OSError:
                 time.sleep(0.2)
-        self.s.settimeout(15); self.buf = b''; self.running = False
+        self.s.settimeout(90); self.buf = b''; self.running = False
     def _recv(self):
         while True:
             while b'#' not in self.buf or len(self.buf) < self.buf.index(b'#') + 3:
@@ -118,21 +118,29 @@ def mash(done, key=A, timeout=120, battle_ok=True):
 
 def port_free(port):
     return subprocess.run(['lsof', '-nP', '-iTCP:%d' % port, '-sTCP:LISTEN'], capture_output=True, text=True).stdout.strip() == ''
-def start(port=2345, wait=3600):
-    """mGBA's -g stub always listens on 2345 (no CLI port option in 0.10.5); other agents use it too, so wait until it is free."""
+def listener_pid(port):
+    out = subprocess.run(['lsof', '-nP', '-iTCP:%d' % port, '-sTCP:LISTEN', '-t'], capture_output=True, text=True).stdout.split()
+    return int(out[0]) if out else None
+def start(port=2345, wait=7200):
+    """mGBA's -g stub always listens on 2345 (no CLI port option in 0.10.5); other agents use it too, so wait until it is free.
+    Two agents can launch in the same second: after launch, confirm OUR pid owns the listener, else kill only ours and retry."""
     global g, proc
     t0 = time.time()
-    while not port_free(port):
-        if time.time() - t0 > wait: raise RuntimeError('port %d busy' % port)
-        time.sleep(0.25)
-    sav = H + '/test_%d.sav' % port  # own scratch dir (link); mGBA writes <rom>.sav next to the rom
-    if os.path.exists(sav): os.remove(sav)
-    if os.path.exists(H + '/base.sav'): subprocess.run(['cp', H + '/base.sav', sav], check=True)
-    rom = H + '/test_%d.gba' % port
-    subprocess.run(['cp', CL + '/pokefirered_modern.gba', rom], check=True)
-    proc = subprocess.Popen(['/Applications/mGBA.app/Contents/MacOS/mGBA', '-C', 'gdb.port=%d' % port, '-C', 'fpsTarget=240', '-g', rom], stdout=open(H + '/mgba_%d.out' % port, 'w'), stderr=subprocess.STDOUT)
+    while True:
+        while not port_free(port):
+            if time.time() - t0 > wait: raise RuntimeError('port %d busy' % port)
+            time.sleep(0.05)
+        sav = H + '/test_%d.sav' % port  # own scratch dir (link); mGBA writes <rom>.sav next to the rom
+        if os.path.exists(sav): os.remove(sav)
+        if os.path.exists(H + '/base.sav'): subprocess.run(['cp', H + '/base.sav', sav], check=True)
+        rom = H + '/test_%d.gba' % port
+        subprocess.run(['cp', CL + '/pokefirered_modern.gba', rom], check=True)
+        proc = subprocess.Popen(['/Applications/mGBA.app/Contents/MacOS/mGBA', '-C', 'gdb.port=%d' % port, '-C', 'fpsTarget=240', '-g', rom], stdout=open(H + '/mgba_%d.out' % port, 'w'), stderr=subprocess.STDOUT)
+        time.sleep(5)
+        if listener_pid(port) == proc.pid: break
+        log('port race lost (listener %s, mine %d); retrying' % (listener_pid(port), proc.pid))
+        proc.kill(); time.sleep(2)
     log('mGBA pid', proc.pid, 'port', port)
-    time.sleep(5)
     g = Gdb(port); g.go()
     return proc.pid
 def savebase():
