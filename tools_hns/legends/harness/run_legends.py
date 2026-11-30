@@ -32,17 +32,20 @@ def goto(name, x, y, face=None):
     s = wait_idle()
     if face: command(3, FACE[face])
     time.sleep(0.3); return s
-def talk(stop_on_battle=False, timeout=60):
-    """Tap A until the script finishes (idle) or a battle starts."""
-    tap(A, 0.2); t0 = time.time()
+def talk(stop_on_battle=False, timeout=90):
+    """Press A to start a conversation, then tap A only while a script is running (never when idle, or A would re-trigger the NPC)."""
+    tap(A, 0.2); t0 = time.time(); seen = False; idle_n = 0
     while time.time() - t0 < timeout:
         s = S()
         if s['battle']: return s
-        if s['idle']:
-            time.sleep(0.5); s = S()
-            if s['idle'] and not s['battle']: return s
-        tap(A, 0.15)
-    raise RuntimeError('talk timeout %s' % (script_where(),))
+        if not s['idle']:
+            seen = True; idle_n = 0
+            tap(A, 0.15); continue
+        idle_n += 1
+        if idle_n >= 6 and (seen or time.time() - t0 > 3): return s
+        time.sleep(0.15)
+    s = S(); raise RuntimeError('talk timeout: %s' % ({k: s[k] for k in ('idle', 'script', 'battle', 'x', 'y', 'facing')},))
+
 def to_battle(timeout=60):
     t0 = time.time()
     while time.time() - t0 < timeout:
@@ -61,12 +64,18 @@ def win_battle():
     for _ in range(4): tap(B, 0.2)
     wait_idle(timeout=90)
 def run_away():
-    """Select RUN (bottom right of the fight menu) until the battle ends."""
-    t0 = time.time(); time.sleep(4)
-    while time.time() - t0 < 90 and S()['battle']:
-        tap(DOWN, 0.15); tap(RIGHT, 0.15); tap(A, 0.4); time.sleep(0.6)
-    for _ in range(6): tap(B, 0.2)
-    return wait_idle(timeout=90)
+    """Select RUN (bottom right of the fight menu) until the field is idle again (A also advances the 'flew away' text)."""
+    t0 = time.time(); ok = 0; time.sleep(3)
+    while time.time() - t0 < 120:
+        s = S()
+        if s['idle'] and not s['battle']:
+            ok += 1
+            if ok >= 4: break
+            time.sleep(0.4); continue
+        ok = 0
+        tap(DOWN, 0.15); tap(RIGHT, 0.15); tap(A, 0.5); time.sleep(0.5)
+    log('run_away finished after %.0fs: idle=%s battle=%s' % (time.time() - t0, S()['idle'], S()['battle']))
+    return S()
 
 def legend_case(label, map_, spot, face, item, hide_flag, fought_flag, species, level, obj_xy):
     log('=== %s' % label)
@@ -95,14 +104,14 @@ def legend_case(label, map_, spot, face, item, hide_flag, fought_flag, species, 
     goto(other, gx, gy); goto(map_, *spot, face)
     check(label + '_gone_after_win', flag(hide_flag) == 1, 'hide flag=%d on re-entry' % flag(hide_flag))
 
-def main():
-    jt.start(); log('booting...'); boot()
-    command(1)
-    try:
+def body():
+    if True:
         legend_case('hooh', 'TinTower_RoofDay', (10, 7), 'UP', 'ITEM_RAINBOW_WING', 'FLAG_LEGENDS_HIDE_HOOH', 'FLAG_LEGENDS_FOUGHT_HOOH', 'SPECIES_HO_OH', 60, (10, 6))
         legend_case('lugia', 'WhirlIslands_LugiaChamber', (29, 13), 'UP', 'ITEM_SILVER_WING', 'FLAG_LEGENDS_HIDE_LUGIA', 'FLAG_LEGENDS_FOUGHT_LUGIA', 'SPECIES_LUGIA', 60, (29, 12))
-    finally:
-        jt.stop()
+
+if __name__ == '__main__':
+    jt.start(); log('booting...'); boot(); command(1)
+    try: body()
+    finally: jt.stop()
     bad = [k for k, v in RES.items() if not v['ok']]
     log('DONE %d checks, %d failed %s' % (len(RES), len(bad), bad))
-main()

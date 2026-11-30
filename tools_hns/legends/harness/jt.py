@@ -174,6 +174,9 @@ def where_ptr(addr):
     return '%s+0x%x' % (best[1], addr - best[0]) if best else hex(addr)
 GSP, GSS = None, None
 def script_where():
+    try: return _script_where()
+    except Exception as e: return 'n/a'
+def _script_where():
     global GSP, GSS
     if GSP is None:
         GSP = sym('gJTScriptPtr'); GSS = sym('gJTScriptStatus')
