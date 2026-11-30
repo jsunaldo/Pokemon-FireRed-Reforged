@@ -66,6 +66,7 @@ def finish_battle():
     wait_idle(timeout=90)
 def battle(npc, mapname, pos, face):
     """Warp next to the NPC, talk, mash A to the battle; returns the enemy levels at battle start, or None."""
+    wait_idle(); command(1)   # fresh Lv100 party: refills Ice Beam PP (it ran dry on the 3rd battle of a session)
     goto(mapname, pos[0], pos[1], face)
     command(3, FACE[face]); tap(A, 0.3)
     t0 = time.time(); s = S()

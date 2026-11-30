@@ -31,7 +31,7 @@ class Gdb:
                 self.s = socket.create_connection(('127.0.0.1', port)); break
             except OSError:
                 time.sleep(0.2)
-        self.s.settimeout(90); self.buf = b''; self.running = False
+        self.s.settimeout(400); self.buf = b''; self.running = False
     def _recv(self):
         while True:
             while b'#' not in self.buf or len(self.buf) < self.buf.index(b'#') + 3:
