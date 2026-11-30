@@ -187,6 +187,8 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_E4Will;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_E4Karen;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Eusine;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_KimonoGirl;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_HoennTate;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_HoennJuan;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Invisible;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Gengar;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Machamp;
@@ -398,6 +400,8 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_E4_KAREN] = &gObjectEventGraphicsInfo_E4Karen,
     [OBJ_EVENT_GFX_EUSINE] = &gObjectEventGraphicsInfo_Eusine,
     [OBJ_EVENT_GFX_KIMONO_GIRL] = &gObjectEventGraphicsInfo_KimonoGirl,
+    [OBJ_EVENT_GFX_HOENN_TATE] = &gObjectEventGraphicsInfo_HoennTate,
+    [OBJ_EVENT_GFX_HOENN_JUAN] = &gObjectEventGraphicsInfo_HoennJuan,
     [OBJ_EVENT_GFX_INVISIBLE] = &gObjectEventGraphicsInfo_Invisible,
     [OBJ_EVENT_GFX_GENGAR] = &gObjectEventGraphicsInfo_Gengar,
     [OBJ_EVENT_GFX_MACHAMP] = &gObjectEventGraphicsInfo_Machamp,

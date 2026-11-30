@@ -182,6 +182,7 @@
 #define TRAINER_PIC_LEADER_JASMINE                    161 // HnS art
 #define TRAINER_PIC_LEADER_PRYCE                      162 // HnS art
 #define TRAINER_PIC_LEADER_CLAIR                      163 // HnS art
+#define TRAINER_PIC_LEADER_JUAN                       164 // Emerald Legacy art (v3 Hoenn)
 
 // The player back pics are assumed to alternate according to the gender values (MALE/FEMALE)
 #define TRAINER_BACK_PIC_RED                    0

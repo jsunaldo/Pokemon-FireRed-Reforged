@@ -1,0 +1,27 @@
+{
+ "MtChimney_Text_TabithaIntro": [
+  ".string \"Hehehe!\\p\"",
+  ".string \"So you came all the way up here!\\n\"",
+  ".string \"TEAM MAGMA may have lost the big\\n\"",
+  ".string \"plan, but we still hold this volcano!$\""
+ ],
+ "MtChimney_Text_TabithaPostBattle": [
+  ".string \"Hehehe...\\p\"",
+  ".string \"Even if we lose today, TEAM MAGMA\\n\"",
+  ".string \"isn't finished yet!$\""
+ ],
+ "MtPyre_Summit_Text_Grunt1Intro": [
+  ".string \"TEAM AQUA?! They're up here, too!\\p\"",
+  ".string \"I won't let them near the ORBS\\n\"",
+  ".string \"again!$\""
+ ],
+ "MtPyre_Summit_Text_Grunt2Intro": [
+  ".string \"You're caught in the middle now!\\p\"",
+  ".string \"TEAM MAGMA and TEAM AQUA both want\\n\"",
+  ".string \"this place, and I won't give it up!$\""
+ ],
+ "MtPyre_Summit_Text_AquaGruntOnGuard": [
+  ".string \"I'm on guard duty. I can't talk now.\\p\"",
+  ".string \"Please don't disturb the ORBS here.$\""
+ ]
+}

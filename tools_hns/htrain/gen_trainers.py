@@ -393,6 +393,24 @@ for mapname, rs in by_map.items():
     with open(spath, "w") as f:
         f.write(s + "\n\n" + "\n".join(blocks) + "\n" + "\n".join(texts))
 
+# placeholders with no battle (only the Mt. Pyre summit guard): a plain NPC with post-Emerald text
+for r in npc_recs:
+    st = r["stub"]
+    mpath = ROOT + "/data/maps/%s/map.json" % st["map"]
+    d = json.load(open(mpath), object_pairs_hook=collections.OrderedDict)
+    o = [o for o in d["object_events"] if o["x"] == st["x"] and o["y"] == st["y"] and o["script"] == "Hoenn_EventScript_TrainerStub"][0]
+    o["script"] = st["emerald_script"]; o["flag"] = "0"; o["trainer_type"] = "TRAINER_TYPE_NONE"; o["trainer_sight_or_berry_tree_id"] = "0"
+    still = [x for x in d["object_events"] if x.get("flag") == "FLAG_HIDE_HOENN_TRAINER_STUBS"]
+    spath = ROOT + "/data/maps/%s/scripts.inc" % st["map"]
+    s2 = open(spath).read().rstrip("\n")
+    if not still:
+        s2 = re.sub(r"\tmap_script MAP_SCRIPT_ON_TRANSITION, Hoenn_OnTransition_HideTrainerStubs\n", "", s2)
+    tl = "MtPyre_Summit_Text_AquaGruntOnGuard"
+    s2 += "\n\n%s::\n\tmsgbox %s, MSGBOX_NPC\n\tend\n\n%s" % (st["emerald_script"], tl, text_block(tl, st))
+    open(spath, "w").write(s2)
+    with open(mpath, "w") as f:
+        json.dump(d, f, indent=2); f.write("\n")
+
 md = ["# Hoenn trainers (Emerald Legacy -> FR)", "",
       "Ids %d..%d. Leaders = largest EL rematch team (single battles; Tate&Liza double). League = EL second teams (6 mons), Steven = STEVEN_2." % (FIRST_ID, nid - 1), "",
       "Placeholders converted: %d objects, %d unique trainers, %d placeholders without a battle (plain NPCs, see below)." % (nobj, len(info) - 8 - 5 - 1, len(npc_recs)), ""]

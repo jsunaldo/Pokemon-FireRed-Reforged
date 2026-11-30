@@ -83,3 +83,30 @@ def text_lines(elmapname, label):
 def clean_text(s):
     # no ellipsis / dash characters in v3 text; the charmap keeps curly quotes and apostrophes
     return s.replace("\u2026", "...").replace("\u2014", ", ").replace("\u2013", "-")
+
+# ------------------------------------------------------------------ layouts / metatile id mapping (EL id -> FR id)
+import struct
+def _layout(repo, mapname):
+    m = json.load(open("%s/data/maps/%s/map.json" % (repo, mapname)))
+    lid = m["layout"]
+    for l in json.load(open("%s/data/layouts/layouts.json" % repo))["layouts"]:
+        if l.get("id") == lid:
+            data = open("%s/%s" % (repo, l["blockdata_filepath"]), "rb").read()
+            return l["width"], l["height"], struct.unpack("<%dH" % (len(data) // 2), data), l
+    raise KeyError(lid)
+
+def metatile_map(frmap):
+    """EL metatile id -> FR metatile id for one map (derived by comparing the two layouts block by block)"""
+    w1, h1, a, _ = _layout(EL, elmap(frmap))
+    w2, h2, b, _ = _layout(ROOT, frmap)
+    assert (w1, h1) == (w2, h2), (w1, h1, w2, h2)
+    out = {}
+    for x, y in zip(a, b):
+        out.setdefault(x & 0x3FF, set()).add(y & 0x3FF)
+    return out
+
+def el_metatile_consts():
+    d = {}
+    for m in re.finditer(r"#define (METATILE_\w+)\s+(0x[0-9A-Fa-f]+|\d+)", open(EL + "/include/constants/metatile_labels.h").read()):
+        d[m.group(1)] = int(m.group(2), 0)
+    return d

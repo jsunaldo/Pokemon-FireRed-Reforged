@@ -536,6 +536,8 @@ static const u8 gInitialMovementTypeFacingDirections[MOVEMENT_TYPES_COUNT] = {
 #define OBJ_EVENT_PAL_TAG_RS_GROUDON                  0x1119
 #define OBJ_EVENT_PAL_TAG_RS_GROUDON_REFLECTION       0x111A
 #define OBJ_EVENT_PAL_TAG_RS_SUBMARINE_SHADOW         0x111B
+#define OBJ_EVENT_PAL_TAG_HOENN_JUAN 0x116D // own palette, loaded via the ace hook
+#define OBJ_EVENT_PAL_TAG_HOENN_TATE 0x116E // own palette, loaded via the ace hook
 #define OBJ_EVENT_PAL_TAG_NONE                        0x11FF
 
 #include "data/object_events/object_event_graphics_info_pointers.h"
@@ -604,6 +606,8 @@ static const struct SpritePalette sObjectEventSpritePalettes[] = {
     {gObjectEventPal_E4Karen, OBJ_EVENT_PAL_TAG_E4_KAREN},
     {gObjectEventPal_Eusine, OBJ_EVENT_PAL_TAG_EUSINE},
     {gObjectEventPal_KimonoGirl, OBJ_EVENT_PAL_TAG_KIMONO_GIRL},
+    {gObjectEventPal_HoennTate, OBJ_EVENT_PAL_TAG_HOENN_TATE},
+    {gObjectEventPal_HoennJuan, OBJ_EVENT_PAL_TAG_HOENN_JUAN},
     {gObjectEventPal_Suicune, OBJ_EVENT_PAL_TAG_LEG_SUICUNE},
     {gObjectEventPal_Raikou, OBJ_EVENT_PAL_TAG_LEG_RAIKOU},
     {gObjectEventPal_Entei, OBJ_EVENT_PAL_TAG_LEG_ENTEI},

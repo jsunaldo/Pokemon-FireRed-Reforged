@@ -55,10 +55,9 @@ MtChimney_EventScript_Sawyer::
 
 MtChimney_Text_TabithaIntro:
 	.string "Hehehe!\p"
-	.string "So you've come all the way here!\p"
-	.string "But you're too late!\n"
-	.string "I've already delivered the METEORITE\l"
-	.string "from METEOR FALLS to the BOSS!$"
+	.string "So you came all the way up here!\n"
+	.string "TEAM MAGMA may have lost the big\n"
+	.string "plan, but we still hold this volcano!$"
 
 MtChimney_Text_TabithaDefeat:
 	.string "Hehehe...\p"
@@ -66,9 +65,9 @@ MtChimney_Text_TabithaDefeat:
 	.string "awakens that thing...$"
 
 MtChimney_Text_TabithaPostBattle:
-	.string "BOSS, hurry!\n"
-	.string "Give it the METEORITE's energy!\p"
-	.string "Hehehe...$"
+	.string "Hehehe...\p"
+	.string "Even if we lose today, TEAM MAGMA\n"
+	.string "isn't finished yet!$"
 
 MtChimney_Text_Grunt2Intro:
 	.string "We of TEAM MAGMA are working hard for\n"

@@ -1,5 +1,4 @@
 MtPyre_Summit_MapScripts::
-	map_script MAP_SCRIPT_ON_TRANSITION, Hoenn_OnTransition_HideTrainerStubs
 	.byte 0
 
 MtPyre_Summit_EventScript_OldMan::
@@ -21,8 +20,9 @@ MtPyre_Summit_EventScript_Grunt1::
 	end
 
 MtPyre_Summit_Text_Grunt2Intro:
-	.string "You’re caught in the middle now!\n"
-	.string "We’ll take that ORB before MAGMA does!$"
+	.string "You're caught in the middle now!\p"
+	.string "TEAM MAGMA and TEAM AQUA both want\n"
+	.string "this place, and I won't give it up!$"
 
 MtPyre_Summit_Text_Grunt2Defeat:
 	.string "I should’ve let TEAM MAGMA wear you\n"
@@ -33,9 +33,9 @@ MtPyre_Summit_Text_Grunt2PostBattle:
 	.string "So why are you messing with us?$"
 
 MtPyre_Summit_Text_Grunt1Intro:
-	.string "TEAM AQUA?! They're trying to get\n"
-	.string "ahead of us!\p"
-	.string "I won’t let them take the ORB!$"
+	.string "TEAM AQUA?! They're up here, too!\p"
+	.string "I won't let them near the ORBS\n"
+	.string "again!$"
 
 MtPyre_Summit_Text_Grunt1Defeat:
 	.string "Ugh... I thought you were just another\n"
@@ -44,3 +44,11 @@ MtPyre_Summit_Text_Grunt1Defeat:
 MtPyre_Summit_Text_Grunt1PostBattle:
 	.string "Yeah, you’re tough...\n"
 	.string "But TEAM MAGMA won’t give up!$"
+
+MtPyre_Summit_EventScript_BusyAquaGrunt::
+	msgbox MtPyre_Summit_Text_AquaGruntOnGuard, MSGBOX_NPC
+	end
+
+MtPyre_Summit_Text_AquaGruntOnGuard:
+	.string "I'm on guard duty. I can't talk now.\p"
+	.string "Please don't disturb the ORBS here.$"

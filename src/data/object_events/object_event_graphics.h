@@ -348,3 +348,7 @@ const u16 gObjectEventPic_Eusine[] = INCBIN_U16("graphics/object_events/pics/peo
 const u16 gObjectEventPal_Eusine[] = INCBIN_U16("graphics/object_events/palettes/eusine.gbapal");
 const u16 gObjectEventPic_KimonoGirl[] = INCBIN_U16("graphics/object_events/pics/people/kimono_girl.4bpp");
 const u16 gObjectEventPal_KimonoGirl[] = INCBIN_U16("graphics/object_events/palettes/kimono_girl.gbapal");
+const u16 gObjectEventPic_HoennJuan[] = INCBIN_U16("graphics/object_events/pics/people/hoenn_juan.4bpp");
+const u16 gObjectEventPal_HoennJuan[] = INCBIN_U16("graphics/object_events/palettes/hoenn_juan.gbapal");
+const u16 gObjectEventPic_HoennTate[] = INCBIN_U16("graphics/object_events/pics/people/hoenn_tate.4bpp");
+const u16 gObjectEventPal_HoennTate[] = INCBIN_U16("graphics/object_events/palettes/hoenn_tate.gbapal");

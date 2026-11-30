@@ -477,6 +477,8 @@ const u32 gTrainerFrontPic_LeaderPryce[] = INCBIN_U32("graphics/trainers/front_p
 const u32 gTrainerPalette_LeaderPryce[] = INCBIN_U32("graphics/trainers/palettes/leader_pryce.gbapal.lz");
 const u32 gTrainerFrontPic_LeaderClair[] = INCBIN_U32("graphics/trainers/front_pics/leader_clair_front_pic.4bpp.lz");
 const u32 gTrainerPalette_LeaderClair[] = INCBIN_U32("graphics/trainers/palettes/leader_clair.gbapal.lz");
+const u32 gTrainerFrontPic_LeaderJuan[] = INCBIN_U32("graphics/trainers/front_pics/leader_juan_front_pic.4bpp.lz");
+const u32 gTrainerPalette_LeaderJuan[] = INCBIN_U32("graphics/trainers/palettes/leader_juan.gbapal.lz");
 
 const u8 gTrainerBackPic_Red[] = INCBIN_U8("graphics/trainers/back_pics/red_back_pic.4bpp");
 const u8 gTrainerBackPic_Leaf[] = INCBIN_U8("graphics/trainers/back_pics/leaf_back_pic.4bpp");
