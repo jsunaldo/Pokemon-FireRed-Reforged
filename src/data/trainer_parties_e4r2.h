@@ -71,20 +71,20 @@ static const struct TrainerMonItemCustomMoves sParty_E4R2_JanineG12[] = {
     { .iv = 250, .lvl = 64, .species = SPECIES_VENOMOTH, .heldItem = ITEM_BRIGHT_POWDER, .moves = {MOVE_GIGA_DRAIN, MOVE_PSYCHIC, MOVE_TOXIC, MOVE_DOUBLE_TEAM} },
 };
 
-static const struct TrainerMonItemDefaultMoves sParty_E4R2_LoreleiHouse[] = {
-    { .iv = 250, .lvl = 58, .species = SPECIES_DEWGONG, .heldItem = ITEM_NONE },
-    { .iv = 250, .lvl = 58, .species = SPECIES_CLOYSTER, .heldItem = ITEM_NONE },
-    { .iv = 250, .lvl = 59, .species = SPECIES_SLOWKING, .heldItem = ITEM_NONE },
-    { .iv = 250, .lvl = 59, .species = SPECIES_JYNX, .heldItem = ITEM_NONE },
-    { .iv = 250, .lvl = 59, .species = SPECIES_PILOSWINE, .heldItem = ITEM_NONE },
-    { .iv = 250, .lvl = 61, .species = SPECIES_LAPRAS, .heldItem = ITEM_NONE },
+static const struct TrainerMonItemCustomMoves sParty_E4R2_LoreleiHouse[] = {
+    { .iv = 250, .lvl = 58, .species = SPECIES_DEWGONG, .heldItem = ITEM_NEVER_MELT_ICE, .moves = {MOVE_SURF, MOVE_ICE_BEAM, MOVE_REST, MOVE_TOXIC} },
+    { .iv = 250, .lvl = 58, .species = SPECIES_CLOYSTER, .heldItem = ITEM_MYSTIC_WATER, .moves = {MOVE_SURF, MOVE_ICE_BEAM, MOVE_SPIKES, MOVE_TOXIC} },
+    { .iv = 250, .lvl = 59, .species = SPECIES_SLOWKING, .heldItem = ITEM_LEFTOVERS, .moves = {MOVE_SURF, MOVE_PSYCHIC, MOVE_ICE_BEAM, MOVE_CALM_MIND} },
+    { .iv = 250, .lvl = 59, .species = SPECIES_JYNX, .heldItem = ITEM_TWISTED_SPOON, .moves = {MOVE_LOVELY_KISS, MOVE_PSYCHIC, MOVE_ICE_BEAM, MOVE_SHADOW_BALL} },
+    { .iv = 250, .lvl = 59, .species = SPECIES_PILOSWINE, .heldItem = ITEM_SOFT_SAND, .moves = {MOVE_EARTHQUAKE, MOVE_ICE_BEAM, MOVE_ROCK_TOMB, MOVE_REST} },
+    { .iv = 250, .lvl = 61, .species = SPECIES_LAPRAS, .heldItem = ITEM_SITRUS_BERRY, .moves = {MOVE_SURF, MOVE_THUNDERBOLT, MOVE_ICE_BEAM, MOVE_BODY_SLAM} },
 };
 
-static const struct TrainerMonItemDefaultMoves sParty_E4R2_AgathaTower[] = {
-    { .iv = 250, .lvl = 58, .species = SPECIES_ARBOK, .heldItem = ITEM_NONE },
-    { .iv = 250, .lvl = 59, .species = SPECIES_CROBAT, .heldItem = ITEM_NONE },
-    { .iv = 250, .lvl = 58, .species = SPECIES_MISDREAVUS, .heldItem = ITEM_NONE },
-    { .iv = 250, .lvl = 59, .species = SPECIES_HAUNTER, .heldItem = ITEM_NONE },
-    { .iv = 250, .lvl = 60, .species = SPECIES_GENGAR, .heldItem = ITEM_NONE },
-    { .iv = 250, .lvl = 61, .species = SPECIES_GENGAR, .heldItem = ITEM_NONE },
+static const struct TrainerMonItemCustomMoves sParty_E4R2_AgathaTower[] = {
+    { .iv = 250, .lvl = 58, .species = SPECIES_ARBOK, .heldItem = ITEM_POISON_BARB, .moves = {MOVE_SLUDGE_BOMB, MOVE_GLARE, MOVE_EARTHQUAKE, MOVE_REST} },
+    { .iv = 250, .lvl = 59, .species = SPECIES_CROBAT, .heldItem = ITEM_SHARP_BEAK, .moves = {MOVE_FLY, MOVE_TOXIC, MOVE_CONFUSE_RAY, MOVE_SHADOW_BALL} },
+    { .iv = 250, .lvl = 58, .species = SPECIES_MISDREAVUS, .heldItem = ITEM_SPELL_TAG, .moves = {MOVE_SHADOW_BALL, MOVE_THUNDERBOLT, MOVE_MEAN_LOOK, MOVE_PERISH_SONG} },
+    { .iv = 250, .lvl = 59, .species = SPECIES_HAUNTER, .heldItem = ITEM_LUM_BERRY, .moves = {MOVE_HYPNOSIS, MOVE_SHADOW_BALL, MOVE_DREAM_EATER, MOVE_SLUDGE_BOMB} },
+    { .iv = 250, .lvl = 60, .species = SPECIES_UMBREON, .heldItem = ITEM_LEFTOVERS, .moves = {MOVE_MEAN_LOOK, MOVE_MOONLIGHT, MOVE_TOXIC, MOVE_FAINT_ATTACK} },
+    { .iv = 250, .lvl = 61, .species = SPECIES_GENGAR, .heldItem = ITEM_SITRUS_BERRY, .moves = {MOVE_SHADOW_BALL, MOVE_PSYCHIC, MOVE_THUNDERBOLT, MOVE_HYPNOSIS} },
 };

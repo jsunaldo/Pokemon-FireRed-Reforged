@@ -34,13 +34,13 @@ REUSE = [
 ]
 
 # Lorelei / Agatha have no Crystal Legacy team, and the existing v2 rematch teams (EliteFourLorelei2 / Agatha2) contain Gen 3
-# species, so their Gen 1-2 tier is built here from their own Kanto cast + Gen 2 additions (default level-up moves).
+# species, so their Gen 1-2 tier is built here from their own Kanto cast + Gen 2 additions (custom moves/items).
 # Levels are placeholders: the ace is rescaled to the level cap at battle time and the rest keeps these gaps.
 GEN12 = [
     ("LORELEI_HOUSE", "LORELEI", "ELITE_FOUR", "ELITE_FOUR_LORELEI", "FEMALE",
-     [("DEWGONG", 58), ("CLOYSTER", 58), ("SLOWKING", 59), ("JYNX", 59), ("PILOSWINE", 59), ("LAPRAS", 61)]),
+     [(58, "DEWGONG", "NEVER_MELT_ICE", ["SURF", "ICE_BEAM", "REST", "TOXIC"]), (58, "CLOYSTER", "MYSTIC_WATER", ["SURF", "ICE_BEAM", "SPIKES", "TOXIC"]), (59, "SLOWKING", "LEFTOVERS", ["SURF", "PSYCHIC", "ICE_BEAM", "CALM_MIND"]), (59, "JYNX", "TWISTED_SPOON", ["LOVELY_KISS", "PSYCHIC", "ICE_BEAM", "SHADOW_BALL"]), (59, "PILOSWINE", "SOFT_SAND", ["EARTHQUAKE", "ICE_BEAM", "ROCK_TOMB", "REST"]), (61, "LAPRAS", "SITRUS_BERRY", ["SURF", "THUNDERBOLT", "ICE_BEAM", "BODY_SLAM"])]),
     ("AGATHA_TOWER", "AGATHA", "ELITE_FOUR", "ELITE_FOUR_AGATHA", "ELITE_FOUR",
-     [("ARBOK", 58), ("CROBAT", 59), ("MISDREAVUS", 58), ("HAUNTER", 59), ("GENGAR", 60), ("GENGAR", 61)]),
+     [(58, "ARBOK", "POISON_BARB", ["SLUDGE_BOMB", "GLARE", "EARTHQUAKE", "REST"]), (59, "CROBAT", "SHARP_BEAK", ["FLY", "TOXIC", "CONFUSE_RAY", "SHADOW_BALL"]), (58, "MISDREAVUS", "SPELL_TAG", ["SHADOW_BALL", "THUNDERBOLT", "MEAN_LOOK", "PERISH_SONG"]), (59, "HAUNTER", "LUM_BERRY", ["HYPNOSIS", "SHADOW_BALL", "DREAM_EATER", "SLUDGE_BOMB"]), (60, "UMBREON", "LEFTOVERS", ["MEAN_LOOK", "MOONLIGHT", "TOXIC", "FAINT_ATTACK"]), (61, "GENGAR", "SITRUS_BERRY", ["SHADOW_BALL", "PSYCHIC", "THUNDERBOLT", "HYPNOSIS"])]),
 ]
 
 def music(m):
@@ -82,12 +82,12 @@ for key, jk, name, cls, pic, mus in NEW:
     nid += 1
 for key, name, cls, pic, mus, mons in GEN12:
     pname = "sParty_E4R2_" + key.title().replace("_", "")
-    lines = ["    { .iv = 250, .lvl = %d, .species = SPECIES_%s, .heldItem = ITEM_NONE }," % (lv, sp) for sp, lv in mons]
-    parties.append("static const struct TrainerMonItemDefaultMoves %s[] = {\n%s\n};\n" % (pname, "\n".join(lines)))
+    lines = ["    { .iv = 250, .lvl = %d, .species = SPECIES_%s, .heldItem = ITEM_%s, .moves = {%s} }," % (lv, sp, it, ", ".join("MOVE_" + x for x in mv)) for lv, sp, it, mv in mons]
+    parties.append("static const struct TrainerMonItemCustomMoves %s[] = {\n%s\n};\n" % (pname, "\n".join(lines)))
     cname = "TRAINER_" + key
     ids.append("#define %-34s %d" % (cname, nid))
-    rows.append(row(cname, cls, pic, name, mus, "ITEM_DEFAULT_MOVES(%s)" % pname, AI))
-    md.append("- %s (id %d) = hand-built Gen 1-2 team (default moves): %s" % (key, nid, ", ".join("%s L%d" % m for m in mons)))
+    rows.append(row(cname, cls, pic, name, mus, "ITEM_CUSTOM_MOVES(%s)" % pname, AI))
+    md.append("- %s (id %d) = hand-built Gen 1-2 team (custom moves/items): %s" % (key, nid, ", ".join("%s L%d" % (m[1], m[0]) for m in mons)))
     nid += 1
 for key, party, name, cls, pic, mus in REUSE:
     cname = "TRAINER_" + key

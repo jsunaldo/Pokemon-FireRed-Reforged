@@ -4,9 +4,9 @@
 // GOLD: all three Johto starter lines + 3 extra slots (Aipom, Politoed, Raichu: PROPOSAL pending the owner's OK).
 // Ace (Typhlosion) last, Crystal Legacy style.
 static const struct TrainerMonItemCustomMoves sParty_CastGold[] = {
-    { .iv = 250, .lvl = 66, .species = SPECIES_AIPOM, .heldItem = ITEM_QUICK_CLAW, .moves = {MOVE_RETURN, MOVE_SWIFT, MOVE_FURY_SWIPES, MOVE_AGILITY} },
-    { .iv = 250, .lvl = 67, .species = SPECIES_POLITOED, .heldItem = ITEM_LEFTOVERS, .moves = {MOVE_SURF, MOVE_ICE_BEAM, MOVE_HYPNOSIS, MOVE_PERISH_SONG} },
-    { .iv = 250, .lvl = 67, .species = SPECIES_RAICHU, .heldItem = ITEM_MAGNET, .moves = {MOVE_THUNDERBOLT, MOVE_THUNDER, MOVE_THUNDER_WAVE, MOVE_QUICK_ATTACK} },
+    { .iv = 250, .lvl = 66, .species = SPECIES_GLIGAR, .heldItem = ITEM_SOFT_SAND, .moves = {MOVE_EARTHQUAKE, MOVE_SLASH, MOVE_AERIAL_ACE, MOVE_TOXIC} },
+    { .iv = 250, .lvl = 67, .species = SPECIES_URSARING, .heldItem = ITEM_SILK_SCARF, .moves = {MOVE_RETURN, MOVE_EARTHQUAKE, MOVE_BRICK_BREAK, MOVE_REST} },
+    { .iv = 250, .lvl = 67, .species = SPECIES_AMPHAROS, .heldItem = ITEM_MAGNET, .moves = {MOVE_THUNDERBOLT, MOVE_THUNDER_PUNCH, MOVE_LIGHT_SCREEN, MOVE_THUNDER_WAVE} },
     { .iv = 250, .lvl = 69, .species = SPECIES_MEGANIUM, .heldItem = ITEM_MIRACLE_SEED, .moves = {MOVE_GIGA_DRAIN, MOVE_BODY_SLAM, MOVE_SYNTHESIS, MOVE_REFLECT} },
     { .iv = 250, .lvl = 69, .species = SPECIES_FERALIGATR, .heldItem = ITEM_MYSTIC_WATER, .moves = {MOVE_SURF, MOVE_ICE_BEAM, MOVE_SLASH, MOVE_EARTHQUAKE} },
     { .iv = 250, .lvl = 70, .species = SPECIES_TYPHLOSION, .heldItem = ITEM_CHARCOAL, .moves = {MOVE_FLAMETHROWER, MOVE_THUNDER_PUNCH, MOVE_EARTHQUAKE, MOVE_QUICK_ATTACK} },

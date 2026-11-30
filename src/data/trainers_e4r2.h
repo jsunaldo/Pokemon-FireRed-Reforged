@@ -87,7 +87,7 @@
         .items = {ITEM_FULL_RESTORE, ITEM_FULL_RESTORE},
         .doubleBattle = FALSE,
         .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE | AI_SCRIPT_TRY_TO_FAINT | AI_SCRIPT_CHECK_VIABILITY,
-        .party = ITEM_DEFAULT_MOVES(sParty_E4R2_LoreleiHouse),
+        .party = ITEM_CUSTOM_MOVES(sParty_E4R2_LoreleiHouse),
     },
     [TRAINER_AGATHA_TOWER] = {
         .trainerClass = TRAINER_CLASS_ELITE_FOUR,
@@ -97,7 +97,7 @@
         .items = {ITEM_FULL_RESTORE, ITEM_FULL_RESTORE},
         .doubleBattle = FALSE,
         .aiFlags = AI_SCRIPT_CHECK_BAD_MOVE | AI_SCRIPT_TRY_TO_FAINT | AI_SCRIPT_CHECK_VIABILITY,
-        .party = ITEM_DEFAULT_MOVES(sParty_E4R2_AgathaTower),
+        .party = ITEM_CUSTOM_MOVES(sParty_E4R2_AgathaTower),
     },
     [TRAINER_JANINE_R3] = {
         .trainerClass = TRAINER_CLASS_LEADER,
