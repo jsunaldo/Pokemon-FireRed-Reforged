@@ -142,7 +142,7 @@ def report(res):
         if not rows:
             L += ["No species of this generation to check.", ""]
             continue
-        if region == "Hoenn" and not w:
+        if region == "Hoenn":
             L += ["Hoenn maps are not ported yet (only Route 101). Every Gen 3 species "
                   "except those on Route 101 is a gap until the Hoenn port; notes:",
                   "- Azurill: Route 104 ponds (approved 2026-11-29, rare slot).",

@@ -99,7 +99,8 @@ u8 JohtoCoreScaleLevel(u16 trainerNum, u8 lvl)
 
 bool8 IsJohtoRouteScaledTrainer(u16 trainerNum)
 {
-    return trainerNum >= TRAINER_JOHTO_ROUTE_FIRST && trainerNum <= TRAINER_JOHTO_ROUTE_LAST;
+    return (trainerNum >= TRAINER_JOHTO_ROUTE_FIRST && trainerNum <= TRAINER_JOHTO_ROUTE_LAST)
+        || trainerNum == TRAINER_KARATE_KING_KIYO;
 }
 
 u8 GetKantoBadgeCount(void)

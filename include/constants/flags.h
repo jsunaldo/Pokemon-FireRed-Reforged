@@ -1681,6 +1681,12 @@
                                      TRAINER_FLAGS_START + (trainerId) : \
                                      TRAINER_FLAGS_EXT_START + (trainerId) - TRAINER_FLAGS_LEGACY_COUNT)
 
+// v3.0 babies + canon gifts (branch v3-babies). Uses FLAG_EXT_GENERAL(40) .. FLAG_EXT_GENERAL(47) of the Johto core block.
+#define FLAG_JOHTO_GOT_TYROGUE      FLAG_EXT_GENERAL(40)  // Karate King Kiyo, Mt. Mortar B1F
+#define FLAG_JOHTO_GOT_EEVEE        FLAG_EXT_GENERAL(41)  // Bill, Goldenrod
+#define FLAG_JOHTO_SUDOWOODO_GONE   FLAG_EXT_GENERAL(42)  // Route 36 tree fought (hides the object)
+#define FLAG_JOHTO_GOT_WATERING_CAN FLAG_EXT_GENERAL(43)  // Goldenrod flower shop gives the WAILMER PAIL (Squirtbottle)
+
 // Special Flags (Stored in EWRAM (sSpecialFlags, not in the SaveBlock)
 #define SPECIAL_FLAGS_START           0x4000
 #define FLAG_DONT_SHOW_MAP_NAME_POPUP (SPECIAL_FLAGS_START + 0x0)
