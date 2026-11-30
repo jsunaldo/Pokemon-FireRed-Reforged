@@ -1720,6 +1720,14 @@
 #define FLAG_LEGENDS_CELEBI_DONE         FLAG_EXT_GENERAL(56)  // Celebi caught or defeated: GS BALL event finished
 // (57..63 spare)
 
+// v3.0 Johto cast (branch v3-johto-cast). Uses FLAG_EXT_GENERAL(28) .. FLAG_EXT_GENERAL(39) of the Johto core block.
+#define FLAG_CAST_GOLD_MET          FLAG_EXT_GENERAL(28)  // beaten Gold at least once (changes his lines)
+#define FLAG_CAST_SILVER_MET        FLAG_EXT_GENERAL(29)  // beaten Silver at least once
+#define FLAG_CAST_ELM_MET           FLAG_EXT_GENERAL(30)  // beaten Prof. Elm at least once
+#define FLAG_CAST_GOLD_COOLDOWN     FLAG_EXT_GENERAL(31)  // set after a win, cleared by the map's OnTransition (any re-entry)
+#define FLAG_CAST_SILVER_COOLDOWN   FLAG_EXT_GENERAL(32)
+#define FLAG_CAST_ELM_COOLDOWN      FLAG_EXT_GENERAL(33)
+
 // Special Flags (Stored in EWRAM (sSpecialFlags, not in the SaveBlock)
 #define SPECIAL_FLAGS_START           0x4000
 #define FLAG_DONT_SHOW_MAP_NAME_POPUP (SPECIAL_FLAGS_START + 0x0)
