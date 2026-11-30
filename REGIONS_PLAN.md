@@ -1,0 +1,1 @@
+- **Kanto route-trainer floor (Jason 2026-11-30):** scaling only raises. Every Kanto route mon is held at or above its own data level (Wade stays Lv 30–40 at 3 badges). Clean build.

@@ -90,7 +90,7 @@ u8 JohtoCoreScaleLevel(u16 trainerNum, u8 lvl)
 // KANTO_ROUTE_TRAINER_GAP levels under the next Kanto gym ace (GetKantoNextGymAceLevel(badges), the same
 // numbers the Hard Mode cap uses), so the middle gyms can be done in any order. With 0 or 1 badge, and for
 // the early routes (not in the list), levels are the data's own, so the opening is unchanged.
-// Rematch variants (VS Seeker) only ever go UP to that level, never below their own data.
+// Every Kanto route mon is floored at its own data level: scaling only raises, never lowers.
 //
 // Hard Mode: no scaled route trainer ever exceeds the player's level cap.
 #define JOHTO_ROUTE_TRAINER_GAP   8
@@ -161,6 +161,7 @@ u8 KantoRouteScaleLevel(u16 trainerNum, u8 lvl)
     u8 badges = GetKantoBadgeCount();
     bool8 raiseOnly = FALSE;
     s32 target, peak;
+    u8 scaled;
 
     if (badges < KANTO_SCALING_MIN_BADGES)
         return lvl;
@@ -174,5 +175,7 @@ u8 KantoRouteScaleLevel(u16 trainerNum, u8 lvl)
     peak = GetPartyPeakLevel(trainerNum);
     if (raiseOnly && target < peak)
         target = peak;
-    return FinishRouteLevel(target, peak - (s32)lvl);
+    // Floor (Jason 2026-11-30): scaling only ever raises a Kanto route mon, never below its own data level.
+    scaled = FinishRouteLevel(target, peak - (s32)lvl);
+    return scaled < lvl ? lvl : scaled;
 }
