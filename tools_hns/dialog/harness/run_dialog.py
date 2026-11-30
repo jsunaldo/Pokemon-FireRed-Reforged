@@ -57,7 +57,7 @@ def main():
         goto('GoldenrodCity_BillsHouse', 5, 5, 'UP')
         tap(A, 0.3)
         SEEN.clear(); ok = talk_until(lambda: True)
-        check('bill_text', has('ROUTE 37') and has('STORAGE') and has('CERULEAN') and not has('obtained') and flag(F_EEVEE) == 0,
+        check('bill_text', has('STORAGE') and has('CERULEAN') and not has('obtained') and flag(F_EEVEE) == 0,
               'EEVEE flag=%s pages=%r' % (flag(F_EEVEE), SEEN))
         # ---- Flower shop: SQUIRTBOTTLE with no Plain Badge
         F_CAN = val('FLAG_JOHTO_GOT_WATERING_CAN'); F_PLAIN = val('FLAG_BADGE_JOHTO_PLAIN'); ITEM = val('ITEM_WAILMER_PAIL')

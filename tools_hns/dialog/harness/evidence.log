@@ -1,0 +1,14 @@
+07:54:55 mGBA pid 22870 port 2345
+07:55:00 port owner ['22853'] is not our pid; retrying
+08:03:26 mGBA pid 43058 port 2345
+08:03:31 port owner ['43067'] is not our pid; retrying
+08:18:00 mGBA pid 42222 port 2345
+08:18:05 booting...
+08:18:30 FAIL bill_text EEVEE flag=0 pages=['BILL: Well, if it isn’t AAAAA!?Long way from CERULEAN, huh??I’m home in GOLDENROD visiting?my family. Thanks again for the?help with that SEVII network job.?Oh, and I linked the PC STORAGE?SYSTEM between KANTO and JOHTO.?Your BOXES work in both regions?now. Pr']
+08:18:55 PASS squirtbottle_no_badge badge=0 can_flag=1 bag count 0->1 pages=['Apparently, there is an odd tree?on ROUTE 36. They say it dances?when you water it.?This is a flower shop, so we do?have watering cans.?You look like a capable trainer.?Take this SQUIRTBOTTLE, our best?watering can.?Use it on the odd tree on?ROUTE 36. Be caref', 'Obtained the SQUIRTBOTTLE!', 'AAAAA put the SQUIRTBOTTLE?in the KEY ITEMS POCKET.']
+08:19:00 PASS daycare_man_blocks_path pos after DOWN into (30,30): (30,29)
+08:19:13 PASS egg_party_full flag=0 party=6 pages=['Sorry, the DAY-CARE is closed.?My wife and I shut it down.?We were left with a pile of EGGS?that nobody ever came back for.?So we’ve been finding them good?homes. You look like you’d raise?one right.?Would you take a TOGEPI EGG?', 'Your party is full. Come back?when there’s room for an EGG.']
+08:19:32 PASS egg_given flag=1 party=6 pages=['Sorry, the DAY-CARE is closed.?My wife and I shut it down.?We were left with a pile of EGGS?that nobody ever came back for.?So we’ve been finding them good?homes. You look like you’d raise?one right.?Would you take a TOGEPI EGG?', 'AAAAA received an EGG?from the DAY-CARE MAN!', 'Keep it with you and keep?walking. It’ll hatch in time.?It’s brought us a lot of joy.?Take good care of it!']
+08:19:49 PASS egg_after_text pages=['The DAY-CARE is closed, but it?was a lovely place while it?lasted.?I hope that EGG treats you well.']
+08:19:55 INFO after UP,UP from (31,32): map=Route34 pos=(31,31)
+08:19:55 DONE 6 checks, 1 failed ['bill_text']
