@@ -1686,6 +1686,7 @@
 #define FLAG_JOHTO_GOT_EEVEE        FLAG_EXT_GENERAL(41)  // Bill, Goldenrod
 #define FLAG_JOHTO_SUDOWOODO_GONE   FLAG_EXT_GENERAL(42)  // Route 36 tree fought (hides the object)
 #define FLAG_JOHTO_GOT_WATERING_CAN FLAG_EXT_GENERAL(43)  // Goldenrod flower shop gives the SQUIRTBOTTLE (Squirtbottle)
+#define FLAG_JOHTO_GOT_TOGEPI_EGG   FLAG_EXT_GENERAL(44)  // Route 34 Day-Care Man gives a TOGEPI EGG (v3-dialog)
 
 // Special Flags (Stored in EWRAM (sSpecialFlags, not in the SaveBlock)
 #define SPECIAL_FLAGS_START           0x4000

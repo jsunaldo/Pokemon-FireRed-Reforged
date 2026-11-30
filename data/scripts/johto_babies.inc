@@ -1,6 +1,6 @@
 @ v3 babies + canon gifts (branch v3-babies).
 @ Tyrogue (Karate King Kiyo), Eevee (Bill), Porygon (Goldenrod Game Corner prize), Route 36 Sudowoodo tree
-@ with the Goldenrod flower shop's watering can (ITEM_WAILMER_PAIL stands in for the Squirtbottle).
+@ with the Goldenrod flower shop's SQUIRTBOTTLE (ITEM_WAILMER_PAIL stands in; no badge needed).
 @ Every gift goes through Randomizer_PreviewGift + givemon, the same pattern as the Dojo and the Celadon prize room.
 
 @ call JohtoGift_GiveMon with VAR_TEMP_1 = vanilla species, VAR_TEMP_2 = level.
@@ -88,57 +88,30 @@ MtMortar_B1F_Text_KarateKingAfter:
 	.string "TYROGUE will grow into a fine\n"
 	.string "fighter if you train it right.$"
 
-@ ---------------------------------------------------------------- Goldenrod: Bill's house -> Eevee
+@ ---------------------------------------------------------------- Goldenrod: Bill's house (v3: no gift, just news)
+@ Bill no longer gives an EEVEE (FLAG_JOHTO_GOT_EEVEE stays defined, unused); wild EEVEE live on Route 37.
 GoldenrodCity_BillsHouse_EventScript_Bill::
 	lock
 	faceplayer
-	goto_if_set FLAG_JOHTO_GOT_EEVEE, GoldenrodCity_BillsHouse_EventScript_BillAfter
-	msgbox GoldenrodCity_BillsHouse_Text_TakeThisEevee, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, NO, GoldenrodCity_BillsHouse_EventScript_BillRefused
-	msgbox GoldenrodCity_BillsHouse_Text_CountingOnYou, MSGBOX_DEFAULT
-	setvar VAR_TEMP_1, SPECIES_EEVEE
-	setvar VAR_TEMP_2, 20
-	call JohtoGift_GiveMon
-	goto_if_eq VAR_RESULT, FALSE, GoldenrodCity_BillsHouse_EventScript_BillEnd
-	setflag FLAG_JOHTO_GOT_EEVEE
-	msgbox GoldenrodCity_BillsHouse_Text_EeveeMayEvolve, MSGBOX_DEFAULT
-	goto GoldenrodCity_BillsHouse_EventScript_BillEnd
-
-GoldenrodCity_BillsHouse_EventScript_BillRefused::
-	msgbox GoldenrodCity_BillsHouse_Text_NoEevee, MSGBOX_DEFAULT
-	goto GoldenrodCity_BillsHouse_EventScript_BillEnd
-
-GoldenrodCity_BillsHouse_EventScript_BillAfter::
-	msgbox GoldenrodCity_BillsHouse_Text_BillAfter, MSGBOX_DEFAULT
-GoldenrodCity_BillsHouse_EventScript_BillEnd::
+	msgbox GoldenrodCity_BillsHouse_Text_BillNews, MSGBOX_DEFAULT
 	release
 	end
 
-GoldenrodCity_BillsHouse_Text_TakeThisEevee:
-	.string "BILL: Hi, {PLAYER}! Do us a favor and\n"
-	.string "take this EEVEE.\p"
-	.string "It was left in our care while\n"
-	.string "I was away working on my system.\p"
-	.string "Someone has to take care of it,\n"
-	.string "but I don't like being outside.\p"
-	.string "Can I count on you to play with it,\n"
-	.string "{PLAYER}?$"
-
-GoldenrodCity_BillsHouse_Text_CountingOnYou:
-	.string "BILL: I knew you'd come through!\p"
-	.string "OK, I'm counting on you.\n"
-	.string "Take good care of it!$"
-
-GoldenrodCity_BillsHouse_Text_EeveeMayEvolve:
-	.string "BILL: PROF. ELM claims EEVEE may\n"
-	.string "evolve in new and unknown ways.$"
-
-GoldenrodCity_BillsHouse_Text_NoEevee:
-	.string "Oh... Now what to do?$"
-
-GoldenrodCity_BillsHouse_Text_BillAfter:
-	.string "BILL: Pop won't work. All he does\n"
-	.string "is goof off all day long.$"
+GoldenrodCity_BillsHouse_Text_BillNews:
+	.string "BILL: Well, if it isn't {PLAYER}!\n"
+	.string "Long way from CERULEAN, huh?\p"
+	.string "I'm home in GOLDENROD visiting\n"
+	.string "my family. Thanks again for the\l"
+	.string "help with that SEVII network job.\p"
+	.string "Oh, and I linked the PC STORAGE\n"
+	.string "SYSTEM between KANTO and JOHTO.\p"
+	.string "Your BOXES work in both regions\n"
+	.string "now. Pretty neat, huh?\p"
+	.string "Here's a tip, too. Wild EEVEE\n"
+	.string "have been seen around ROUTE 37,\l"
+	.string "up near ECRUTEAK CITY.\p"
+	.string "That's the KIMONO GIRLS' town.\n"
+	.string "Keep an eye on the tall grass!$"
 
 @ ---------------------------------------------------------------- Goldenrod Game Corner: Porygon prize
 GoldenrodCity_GameCorner_EventScript_PrizeClerk::
@@ -193,15 +166,10 @@ GoldenrodCity_FlowerShop_EventScript_Owner::
 	faceplayer
 	goto_if_set FLAG_JOHTO_SUDOWOODO_GONE, GoldenrodCity_FlowerShop_EventScript_OwnerAfter
 	goto_if_set FLAG_JOHTO_GOT_WATERING_CAN, GoldenrodCity_FlowerShop_EventScript_OwnerHasCan
-	goto_if_unset FLAG_BADGE_JOHTO_PLAIN, GoldenrodCity_FlowerShop_EventScript_OwnerNoBadge
 	msgbox GoldenrodCity_FlowerShop_Text_GiveCan, MSGBOX_DEFAULT
 	giveitem ITEM_WAILMER_PAIL
 	goto_if_eq VAR_RESULT, FALSE, GoldenrodCity_FlowerShop_EventScript_OwnerEnd
 	setflag FLAG_JOHTO_GOT_WATERING_CAN
-	goto GoldenrodCity_FlowerShop_EventScript_OwnerEnd
-
-GoldenrodCity_FlowerShop_EventScript_OwnerNoBadge::
-	msgbox GoldenrodCity_FlowerShop_Text_NoBadge, MSGBOX_DEFAULT
 	goto GoldenrodCity_FlowerShop_EventScript_OwnerEnd
 
 GoldenrodCity_FlowerShop_EventScript_OwnerHasCan::
@@ -214,23 +182,14 @@ GoldenrodCity_FlowerShop_EventScript_OwnerEnd::
 	release
 	end
 
-GoldenrodCity_FlowerShop_Text_NoBadge:
+GoldenrodCity_FlowerShop_Text_GiveCan:
 	.string "Apparently, there is an odd tree\n"
-	.string "on ROUTE 36.\p"
-	.string "They say it dances when you water\n"
-	.string "it...\p"
+	.string "on ROUTE 36. They say it dances\l"
+	.string "when you water it.\p"
 	.string "This is a flower shop, so we do\n"
 	.string "have watering cans.\p"
-	.string "But I cannot let you have one!\n"
-	.string "It's too dangerous!\p"
-	.string "Well, maybe if you manage to\n"
-	.string "defeat gym leader WHITNEY, it\l"
-	.string "might be okay.$"
-
-GoldenrodCity_FlowerShop_Text_GiveCan:
-	.string "You beat WHITNEY? Then it should\n"
-	.string "be fine.\p"
-	.string "Take this SQUIRTBOTTLE, our best\n"
+	.string "You look like a capable trainer.\n"
+	.string "Take this SQUIRTBOTTLE, our best\l"
 	.string "watering can.\p"
 	.string "Use it on the odd tree on\n"
 	.string "ROUTE 36. Be careful!$"
@@ -307,3 +266,74 @@ Route36_Text_TreeAttacked:
 	.string "The weird tree doesn't like the\n"
 	.string "watering!\p"
 	.string "The weird tree attacked!$"
+
+@ ---------------------------------------------------------------- Route 34: the closed Day Care -> Togepi egg (v3-dialog)
+@ giveegg already runs through the randomizer's gift mapping (ScriptGiveEgg). Needs a free party slot.
+Route34_EventScript_DayCareMan::
+	lock
+	faceplayer
+	goto_if_set FLAG_JOHTO_GOT_TOGEPI_EGG, Route34_EventScript_DayCareManAfter
+	msgbox Route34_Text_DayCareManIntro, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, Route34_EventScript_DayCareManNo
+	getpartysize
+	goto_if_eq VAR_RESULT, PARTY_SIZE, Route34_EventScript_DayCareManFull
+	giveegg SPECIES_TOGEPI
+	setflag FLAG_JOHTO_GOT_TOGEPI_EGG
+	textcolor NPC_TEXT_COLOR_NEUTRAL
+	playfanfare MUS_LEVEL_UP
+	message Route34_Text_ReceivedEgg
+	waitmessage
+	waitfanfare
+	call EventScript_RestorePrevTextColor
+	msgbox Route34_Text_DayCareManGave, MSGBOX_DEFAULT
+	release
+	end
+
+Route34_EventScript_DayCareManNo::
+	msgbox Route34_Text_DayCareManNo, MSGBOX_DEFAULT
+	release
+	end
+
+Route34_EventScript_DayCareManFull::
+	msgbox Route34_Text_DayCareManFull, MSGBOX_DEFAULT
+	release
+	end
+
+Route34_EventScript_DayCareManAfter::
+	msgbox Route34_Text_DayCareManAfter, MSGBOX_DEFAULT
+	release
+	end
+
+Route34_Text_DayCareManIntro:
+	.string "Sorry, the DAY-CARE is closed.\n"
+	.string "My wife and I shut it down.\p"
+	.string "We were left with a pile of EGGS\n"
+	.string "that nobody ever came back for.\p"
+	.string "So we've been finding them good\n"
+	.string "homes. You look like you'd raise\l"
+	.string "one right.\p"
+	.string "Would you take a TOGEPI EGG?$"
+
+Route34_Text_ReceivedEgg:
+	.string "{PLAYER} received an EGG\n"
+	.string "from the DAY-CARE MAN!$"
+
+Route34_Text_DayCareManGave:
+	.string "Keep it with you and keep\n"
+	.string "walking. It'll hatch in time.\p"
+	.string "It's brought us a lot of joy.\n"
+	.string "Take good care of it!$"
+
+Route34_Text_DayCareManNo:
+	.string "Oh, that's a shame. Come find\n"
+	.string "me if you change your mind.$"
+
+Route34_Text_DayCareManFull:
+	.string "Your party is full. Come back\n"
+	.string "when there's room for an EGG.$"
+
+Route34_Text_DayCareManAfter:
+	.string "The DAY-CARE is closed, but it\n"
+	.string "was a lovely place while it\l"
+	.string "lasted.\p"
+	.string "I hope that EGG treats you well.$"
