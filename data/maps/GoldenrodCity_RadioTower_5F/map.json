@@ -3,7 +3,7 @@
   "name": "GoldenrodCity_RadioTower_5F",
   "layout": "LAYOUT_GOLDENROD_CITY_RADIO_TOWER_5F",
   "music": "MUS_POKE_TOWER",
-  "region_map_section": "MAPSEC_NONE",
+  "region_map_section": "MAPSEC_GOLDENROD_CITY",
   "requires_flash": false,
   "allow_cycling": false,
   "allow_escaping": false,
