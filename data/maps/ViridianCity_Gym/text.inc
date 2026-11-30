@@ -195,3 +195,20 @@ ViridianCity_Gym_Text_GiovanniRematchChoice::
 	.string "KANTO POKéMON only?\p"
 	.string "Say no, and I will bring my full\n"
 	.string "team to bear.$"
+
+ViridianCity_Gym_Text_BlueRematchAsk::
+    .string "BLUE: Gramps' favorite ended up with\n"
+    .string "this gym. Giovanni is gone, so I\n"
+    .string "look after it now.\p"
+    .string "Come on, give me a real battle!$"
+
+ViridianCity_Gym_Text_BlueRematchDefeat::
+    .string "What?! I lost again?$"
+
+ViridianCity_Gym_Text_BlueRematchPost::
+    .string "BLUE: Hmph. Next time I'm winning.\n"
+    .string "Come back and try me!$"
+
+ViridianCity_Gym_Text_BlueRematchNo::
+    .string "BLUE: Scared? Fine. Come back when\n"
+    .string "you're ready.$"

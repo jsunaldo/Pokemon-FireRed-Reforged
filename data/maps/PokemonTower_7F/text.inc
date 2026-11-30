@@ -48,3 +48,21 @@ PokemonTower_7F_Text_MrFujiThankYouFollowMe::
     .string "Follow me to my home, POKéMON\n"
     .string "HOUSE, at the foot of this tower.$"
 
+
+PokemonTower_7F_Text_AgathaRematchAsk::
+    .string "AGATHA: Heh heh heh.\n"
+    .string "The young ones run the League now.\p"
+    .string "I come here to sit with the spirits.\n"
+    .string "But an old woman can still battle.\p"
+    .string "Well, child? Do you want to try me?$"
+
+PokemonTower_7F_Text_AgathaRematchDefeat::
+    .string "Oh, ho! You are a wild one!$"
+
+PokemonTower_7F_Text_AgathaRematchPost::
+    .string "AGATHA: Heh heh heh.\n"
+    .string "You keep an old woman young.$"
+
+PokemonTower_7F_Text_AgathaRematchNo::
+    .string "AGATHA: Hmph. Come back when you\n"
+    .string "have some spine, child.$"

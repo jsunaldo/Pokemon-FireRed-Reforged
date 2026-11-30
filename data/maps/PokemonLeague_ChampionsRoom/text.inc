@@ -119,3 +119,31 @@ PokemonLeague_ChampionsRoom_Text_OakFinalLeague::
     .string "and the CHAMPION will now battle\l"
     .string "you with full teams at Lv. 100.\p"
     .string "Go show them what you've got!$"
+
+PokemonLeague_ChampionsRoom_Text_R2Intro::
+    .string "LANCE: I have been waiting for you.\n"
+    .string "\p"
+    .string "I am LANCE, the POKéMON LEAGUE\n"
+    .string "CHAMPION.\p"
+    .string "You have climbed through KANTO and JOHTO,\n"
+    .string "and past my ELITE FOUR.\p"
+    .string "Now it comes down to just the two of us.\n"
+    .string "Show me everything you have!$"
+
+PokemonLeague_ChampionsRoom_Text_R2Defeat::
+    .string "…It's over.\n"
+    .string "You are the better trainer.$"
+
+PokemonLeague_ChampionsRoom_Text_R2PostBattle::
+    .string "LANCE: I am proud of you.\p"
+    .string "You have conquered both regions. But\n"
+    .string "there is one more land across the sea.\p"
+    .string "Take this. It is a ticket for HOENN.$"
+
+PokemonLeague_ChampionsRoom_Text_R2Farewell::
+    .string "LANCE: Go. And remember, the road\n"
+    .string "ahead is long.$"
+
+PokemonLeague_ChampionsRoom_Text_R2Cleared::
+    .string "LANCE: A ticket for HOENN is yours.\n"
+    .string "I will be here when you return.$"

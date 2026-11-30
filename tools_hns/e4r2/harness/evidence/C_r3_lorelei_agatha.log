@@ -1,0 +1,9 @@
+09:44:13 mGBA pid 25816 port 2345
+09:44:18 booting...
+09:44:36 fight_npc FourIsland_LoreleisHouse at 7 5 facing 2 idle 1
+09:44:39 fight_npc taps 5 battle 1 idle 0 script 1 'LORELEI: The ELITE FOUR has new faces?no'
+09:44:40 PASS C2_lorelei_r3_cap83 levels [83, 83, 83, 83, 83, 83] species [87, 91, 347, 343, 199, 131] expected ace 83
+09:45:13 fight_npc PokemonTower_7F at 12 10 facing 2 idle 1
+09:45:21 fight_npc taps 7 battle 1 idle 0 script 1 'AGATHA: Heh heh heh.?The young ones run '
+09:45:22 PASS C3_agatha_r3_cap83 levels [83, 83, 83, 83, 83, 83] species [200, 378, 362, 229, 169, 94] expected ace 83
+09:45:53 DONE 2 checks, 0 failed []

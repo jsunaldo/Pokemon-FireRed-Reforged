@@ -8,6 +8,8 @@
 #include "party_menu.h"
 #include "pokedex.h"
 #include "randomizer.h"
+#include "johto_core.h"
+#include "constants/flags.h"
 #include "script_pokemon_util.h"
 #include "constants/items.h"
 #include "constants/pokemon.h"
@@ -94,6 +96,21 @@ void CheckAllKantoGymsRematched(void)
             break;
         }
     }
+}
+
+// v3.0 E4 round 2. VAR_RESULT = TRUE while the Indigo Plateau runs round 2: post-game, all 8 Johto badges, Lance not yet beaten.
+void CheckE4Round2Unlocked(void)
+{
+    gSpecialVar_Result = FlagGet(FLAG_SYS_GAME_CLEAR) && GetJohtoBadgeCount() >= NUM_JOHTO_BADGES
+                      && !FlagGet(FLAG_E4_ROUND2_CLEARED);
+}
+
+// VAR_RESULT = TRUE from the moment round 2 unlocks, also after it is cleared: Lorelei and Agatha have left the
+// League for their rematch posts, and the Round 2 cast holds the Indigo rooms.
+void CheckE4Round2Era(void)
+{
+    gSpecialVar_Result = FlagGet(FLAG_SYS_GAME_CLEAR) && (GetJohtoBadgeCount() >= NUM_JOHTO_BADGES
+                      || FlagGet(FLAG_E4_ROUND2_CLEARED));
 }
 
 u8 ScriptGiveMon(u16 species, u8 level, u16 item, u32 unused1, u32 unused2, u8 unused3)

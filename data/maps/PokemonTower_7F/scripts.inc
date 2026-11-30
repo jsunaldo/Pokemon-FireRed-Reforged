@@ -1,5 +1,17 @@
 PokemonTower_7F_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, PokemonTower_7F_OnTransition
 	.byte 0
+
+@ v3 E4 round 2: Agatha has left the League and visits the Tower summit (rematch), from round 2 on.
+PokemonTower_7F_OnTransition::
+	setflag FLAG_HIDE_TOWER_AGATHA
+	special CheckE4Round2Era
+	call_if_eq VAR_RESULT, TRUE, PokemonTower_7F_EventScript_ShowAgatha
+	end
+
+PokemonTower_7F_EventScript_ShowAgatha::
+	clearflag FLAG_HIDE_TOWER_AGATHA
+	return
 
 PokemonTower_7F_EventScript_MrFuji::
 	lock
@@ -229,3 +241,28 @@ PokemonTower_7F_Movement_Grunt3ExitLeft::
 	walk_down
 	walk_down
 	step_end
+
+@ ---- v3: AGATHA rematch at the Tower summit. Ace = the current level cap. ----
+PokemonTower_7F_EventScript_Agatha::
+	lock
+	faceplayer
+	msgbox PokemonTower_7F_Text_AgathaRematchAsk, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, PokemonTower_7F_EventScript_AgathaRematchNo
+	goto_if_set FLAG_E4_ROUND2_CLEARED, PokemonTower_7F_EventScript_AgathaRematch3
+	cleartrainerflag TRAINER_AGATHA_TOWER
+	trainerbattle_no_intro TRAINER_AGATHA_TOWER, PokemonTower_7F_Text_AgathaRematchDefeat
+	msgbox PokemonTower_7F_Text_AgathaRematchPost
+	release
+	end
+
+PokemonTower_7F_EventScript_AgathaRematch3::
+	cleartrainerflag TRAINER_AGATHA_TOWER_R3
+	trainerbattle_no_intro TRAINER_AGATHA_TOWER_R3, PokemonTower_7F_Text_AgathaRematchDefeat
+	msgbox PokemonTower_7F_Text_AgathaRematchPost
+	release
+	end
+
+PokemonTower_7F_EventScript_AgathaRematchNo::
+	msgbox PokemonTower_7F_Text_AgathaRematchNo
+	release
+	end

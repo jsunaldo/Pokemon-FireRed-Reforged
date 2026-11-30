@@ -13,6 +13,7 @@ PokemonLeague_LoreleisRoom_OnResume::
 
 PokemonLeague_LoreleisRoom_OnLoad::
 	call_if_set FLAG_DEFEATED_LORELEI, PokemonLeague_LoreleisRoom_EventScript_SetDoorOpen
+	call_if_set FLAG_E4_ROUND2_CLEARED, PokemonLeague_LoreleisRoom_EventScript_SetDoorOpen
 	call_if_eq VAR_MAP_SCENE_POKEMON_LEAGUE, 1, PokemonLeague_LoreleisRoom_EventScript_CloseEntry
 	end
 
@@ -25,6 +26,9 @@ PokemonLeague_LoreleisRoom_EventScript_SetDoorOpen::
 	return
 
 PokemonLeague_LoreleisRoom_OnTransition::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_LORELEI
+	special CheckE4Round2Era
+	call_if_eq VAR_RESULT, TRUE, PokemonLeague_LoreleisRoom_EventScript_SetR2Gfx
 	setworldmapflag FLAG_WORLD_MAP_POKEMON_LEAGUE_LORELEIS_ROOM
 	end
 
@@ -50,6 +54,8 @@ PokemonLeague_LoreleisRoom_EventScript_EnterRoom::
 PokemonLeague_LoreleisRoom_EventScript_Lorelei::
 	lock
 	faceplayer
+	special CheckE4Round2Era
+	goto_if_eq VAR_RESULT, TRUE, PokemonLeague_LoreleisRoom_EventScript_Round2
 	famechecker FAMECHECKER_LORELEI, FCPICKSTATE_COLORED, UpdatePickStateFromSpecialVar8005
 	goto_if_set FLAG_DEFEATED_LORELEI, PokemonLeague_LoreleisRoom_EventScript_PostBattle
 	goto_if_set FLAG_SYS_GAME_CLEAR, PokemonLeague_LoreleisRoom_EventScript_RematchGate
@@ -98,7 +104,7 @@ PokemonLeague_LoreleisRoom_EventScript_Battle::
 	return
 
 PokemonLeague_LoreleisRoom_EventScript_Rematch::
-	goto_if_set FLAG_JOHTO_CIRCUIT_CLEARED, PokemonLeague_LoreleisRoom_EventScript_Rematch3
+	goto_if_set FLAG_E4_ROUND2_CLEARED, PokemonLeague_LoreleisRoom_EventScript_Rematch3
 	trainerbattle_no_intro TRAINER_ELITE_FOUR_LORELEI_2, PokemonLeague_LoreleisRoom_Text_Defeat
 	return
 
@@ -115,5 +121,34 @@ PokemonLeague_LoreleisRoom_EventScript_DefeatedLorelei::
 	setflag FLAG_DEFEATED_LORELEI
 	call PokemonLeague_EventScript_OpenDoor
 	msgbox PokemonLeague_LoreleisRoom_Text_PostBattle
+	release
+	end
+
+@ ---- v3 Elite Four round 2: WILL holds this room ----
+PokemonLeague_LoreleisRoom_EventScript_SetR2Gfx::
+	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_COOLTRAINER_M
+	return
+
+PokemonLeague_LoreleisRoom_EventScript_Round2::
+	goto_if_set FLAG_E4_ROUND2_CLEARED, PokemonLeague_LoreleisRoom_EventScript_R2Cleared
+	goto_if_set FLAG_DEFEATED_LORELEI, PokemonLeague_LoreleisRoom_EventScript_R2PostBattle
+	msgbox PokemonLeague_LoreleisRoom_Text_R2Intro
+	setflag FLAG_TEMP_3
+	setflag FLAG_TEMP_5
+	trainerbattle_no_intro TRAINER_E4R2_WILL, PokemonLeague_LoreleisRoom_Text_R2Defeat
+	clearflag FLAG_TEMP_5
+	setflag FLAG_DEFEATED_LORELEI
+	call PokemonLeague_EventScript_OpenDoor
+	msgbox PokemonLeague_LoreleisRoom_Text_R2PostBattle
+	release
+	end
+
+PokemonLeague_LoreleisRoom_EventScript_R2PostBattle::
+	msgbox PokemonLeague_LoreleisRoom_Text_R2PostBattle
+	release
+	end
+
+PokemonLeague_LoreleisRoom_EventScript_R2Cleared::
+	msgbox PokemonLeague_LoreleisRoom_Text_R2Cleared
 	release
 	end
