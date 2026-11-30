@@ -59,7 +59,7 @@ class Fail(Exception):
     cells = ()
 
 
-def solve(pair, W, H, domains, border=(0x291,) * 4, bw=2, bh=2, pref=None, seed=0, max_nodes=20000, log=print, raster=False, ylimit=None):
+def solve(pair, W, H, domains, border=(0x291,) * 4, bw=2, bh=2, pref=None, seed=0, max_nodes=20000, log=print, free_edges=None, scan=False, free_sides=None, raster=False, ylimit=None):
     """domains: {(x, y): iterable of ids} for EVERY map cell. Returns {(x,y): id}."""
     P = Pair(pair) if not isinstance(pair, Pair) else pair
     S, idx = P.S, P.idx
@@ -69,6 +69,8 @@ def solve(pair, W, H, domains, border=(0x291,) * 4, bw=2, bh=2, pref=None, seed=
         for x in range(-2, W + 2):
             if 0 <= x < W and 0 <= y < H:
                 dom[(x, y)] = set(domains[(x, y)])
+            elif free_edges is not None and (free_sides is None or (free_sides.get('L') and x < 0) or (free_sides.get('R') and x >= W) or (free_sides.get('T') and y < 0) or (free_sides.get('B') and y >= H)):
+                dom[(x, y)] = set(free_edges)
             else:
                 dom[(x, y)] = {border[(y % bh) * bw + (x % bw)]}
     wins = []
@@ -143,13 +145,16 @@ def solve(pair, W, H, domains, border=(0x291,) * 4, bw=2, bh=2, pref=None, seed=
 
     def dfs(d):
         nodes[0] += 1
+        if nodes[0] % 100 == 0:
+            _u = [c for c in keys_free if len(d[c]) > 1]
+            log(f'  node {nodes[0]} unresolved {len(_u)} first {_u[0] if _u else None} dom {sorted(d[_u[0]]) if _u else None}')
         if nodes[0] > max_nodes:
             raise Fail("node limit")
         best = None
         bl = 10 ** 9
         for c in keys_free:
             n = len(d[c])
-            if raster:
+            if scan or raster:
                 if n > 1:
                     best = c
                     break

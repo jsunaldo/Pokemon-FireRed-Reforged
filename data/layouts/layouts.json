@@ -6994,12 +6994,12 @@
     {
       "id": "LAYOUT_MT_SILVER_SUICUNE_GROTTO",
       "name": "MtSilver_SuicuneGrotto_Layout",
-      "width": 32,
-      "height": 30,
+      "width": 45,
+      "height": 36,
       "border_width": 2,
       "border_height": 2,
       "primary_tileset": "gTileset_HnsJohtoNorthEast",
-      "secondary_tileset": "gTileset_HnsCaveGray",
+      "secondary_tileset": "gTileset_HnsMahoganyTown",
       "border_filepath": "data/layouts/MtSilver_SuicuneGrotto/border.bin",
       "blockdata_filepath": "data/layouts/MtSilver_SuicuneGrotto/map.bin"
     },

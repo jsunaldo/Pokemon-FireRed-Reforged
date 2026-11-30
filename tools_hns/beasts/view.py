@@ -5,7 +5,7 @@ from PIL import Image, ImageDraw
 sys.path.insert(0, str(Path(__file__).parent))
 sys.path.insert(0, str(Path(__file__).parent / "lint" / "crown_v2"))
 import kit, render_maps
-SCR = "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/"
+SCR = "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/suicune/"
 def main():
     name = sys.argv[1]; x0, y0, x1, y1 = map(int, sys.argv[2:6]); sc = int(sys.argv[6]) if len(sys.argv) > 6 else 3
     layouts = {l["id"]: l for l in kit.layouts_json()["layouts"] if l}

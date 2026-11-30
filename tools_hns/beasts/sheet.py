@@ -4,7 +4,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw
 sys.path.insert(0, str(Path(__file__).parent)); sys.path.insert(0, str(Path(__file__).parent / "lint" / "crown_v2"))
 import kit, render_maps as R
-SCR = "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/"
+SCR = "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/suicune/"
 def metatile_img(pair, mid):
     ptiles,pmeta,ppals,_=R.load_tileset(pair[0],True); stiles,smeta,spals,_=R.load_tileset(pair[1],False)
     import struct

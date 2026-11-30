@@ -2008,5 +2008,8 @@
 #define FLAG_JITEM_ROUTE43_STORM_PLATEAU_02          FLAG_EXT_GENERAL(993)  // ETHER, NE bulge
 #define FLAG_JHID_ROUTE43_STORM_PLATEAU_01           FLAG_EXT_GENERAL(994)  // hidden, summit
 #define FLAG_JHID_ROUTE43_STORM_PLATEAU_02           FLAG_EXT_GENERAL(995)  // hidden, pocket
+// ---- v3-beast-suicune hidden items (reserved FLAG_EXT_GENERAL 976..983) ----
+#define FLAG_JHID_MTSILVER_SUICUNEGROTTO_01          FLAG_EXT_GENERAL(976)  // Mystic Water, Suicune's rise
+#define FLAG_JHID_MTSILVER_SUICUNEGROTTO_02          FLAG_EXT_GENERAL(977)  // Big Pearl, tip of the point
 
 #endif // GUARD_CONSTANTS_FLAGS_H

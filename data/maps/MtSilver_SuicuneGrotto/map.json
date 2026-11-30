@@ -8,7 +8,7 @@
   "allow_cycling": true,
   "allow_escaping": true,
   "allow_running": true,
-  "map_type": "MAP_TYPE_UNDERGROUND",
+  "map_type": "MAP_TYPE_ROUTE",
   "show_map_name": true,
   "weather": "WEATHER_NONE",
   "floor_number": 0,
@@ -17,10 +17,10 @@
     {
       "local_id": "LOCALID_MT_SILVER_SUICUNE_GROTTO_SUICUNE",
       "graphics_id": "OBJ_EVENT_GFX_SUICUNE",
-      "x": 8,
-      "y": 8,
+      "x": 23,
+      "y": 18,
       "elevation": 3,
-      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_type": "MOVEMENT_TYPE_FACE_UP",
       "movement_range_x": 0,
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
@@ -29,12 +29,33 @@
       "flag": "FLAG_BEASTS_HIDE_SUICUNE"
     }
   ],
-  "bg_events": [],
+  "bg_events": [
+    {
+      "type": "hidden_item",
+      "x": 24,
+      "y": 21,
+      "elevation": 3,
+      "item": "ITEM_MYSTIC_WATER",
+      "flag": "FLAG_JHID_MTSILVER_SUICUNEGROTTO_01",
+      "quantity": 1,
+      "underfoot": false
+    },
+    {
+      "type": "hidden_item",
+      "x": 35,
+      "y": 28,
+      "elevation": 3,
+      "item": "ITEM_BIG_PEARL",
+      "flag": "FLAG_JHID_MTSILVER_SUICUNEGROTTO_02",
+      "quantity": 1,
+      "underfoot": false
+    }
+  ],
   "coord_events": [],
   "warp_events": [
     {
-      "x": 10,
-      "y": 25,
+      "x": 23,
+      "y": 7,
       "elevation": 0,
       "dest_map": "MAP_MT_SILVER_1F_WATERFALL_ROOM",
       "dest_warp_id": "7"
