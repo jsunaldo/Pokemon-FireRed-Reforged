@@ -30,7 +30,14 @@ EventScript_GiveHoennTicket::
 	giveitem ITEM_HOENN_TICKET
 	setflag FLAG_GOT_HOENN_TICKET
 	msgbox Text_HoennTicketGiven
+	call EventScript_HoennNotSailingYet @ BETA GATE: delete this line when the Hoenn ship is wired
 EventScript_GiveHoennTicketDone::
+	return
+
+@ BETA GATE (Johto playtest): Hoenn is not playable yet. No ship, warp or connection leads there, and the Hoenn
+@ Fly page only flies to visited towns, so this line is the whole gate. Remove it, and the call above, with the ship.
+EventScript_HoennNotSailingYet::
+	msgbox Text_HoennNotSailingYet
 	return
 
 EventScript_HoennTicketNoRoom::
@@ -104,6 +111,10 @@ Text_HoennTicketGiven::
 	.string "You received a HOENN TICKET!\p"
 	.string "Keep it safe. It will get you\n"
 	.string "aboard the ship to HOENN.$"
+
+Text_HoennNotSailingYet::
+	.string "The ship to HOENN isn't sailing yet.\n"
+	.string "Hold on to the ticket for now!$"
 
 Text_HoennTicketNoRoom::
 	.string "Your BAG is full. Make some room\n"
