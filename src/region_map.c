@@ -1054,10 +1054,26 @@ static const u8 sMapFlyDestinations[][3] = {
     [MAPSEC_BLACKTHORN_CITY  - KANTO_MAPSEC_START] = {MAP(MAP_BLACKTHORN_CITY),   HEAL_LOCATION_JOHTO_BLACKTHORN},
 };
 
-// v3.0 Hoenn placeholder Fly destinations, same order as sHoennFlyTowns. 0xFF = no map yet (the Hoenn port fills these in).
-static const u8 sHoennFlyDestinations[ARRAY_COUNT(sHoennFlyTowns)][3] = {
-    {0xFF, 0xFF, 0}, {0xFF, 0xFF, 0}, {0xFF, 0xFF, 0}, {0xFF, 0xFF, 0}, {0xFF, 0xFF, 0}, {0xFF, 0xFF, 0}, {0xFF, 0xFF, 0}, {0xFF, 0xFF, 0},
-    {0xFF, 0xFF, 0}, {0xFF, 0xFF, 0}, {0xFF, 0xFF, 0}, {0xFF, 0xFF, 0}, {0xFF, 0xFF, 0}, {0xFF, 0xFF, 0}, {0xFF, 0xFF, 0}, {0xFF, 0xFF, 0},
+// v3.0 Hoenn Fly destinations, same order as sHoennFlyTowns: {map group, map num, x, y}.
+// Landing spots are Emerald Legacy's own heal locations (outside the Pokemon Center / the player's house).
+#define HOENN_FLY(map, x, y) {MAP_GROUP(map), MAP_NUM(map), x, y}
+static const u8 sHoennFlyDestinations[ARRAY_COUNT(sHoennFlyTowns)][4] = {
+    HOENN_FLY(MAP_LITTLEROOT_TOWN, 5, 9),    // Littleroot
+    HOENN_FLY(MAP_OLDALE_TOWN, 6, 17),       // Oldale
+    HOENN_FLY(MAP_DEWFORD_TOWN, 2, 11),      // Dewford
+    HOENN_FLY(MAP_LAVARIDGE_TOWN, 9, 7),     // Lavaridge
+    HOENN_FLY(MAP_FALLARBOR_TOWN, 14, 8),    // Fallarbor
+    HOENN_FLY(MAP_VERDANTURF_TOWN, 16, 4),   // Verdanturf
+    HOENN_FLY(MAP_PACIFIDLOG_TOWN, 8, 16),   // Pacifidlog
+    HOENN_FLY(MAP_PETALBURG_CITY, 20, 17),   // Petalburg
+    HOENN_FLY(MAP_SLATEPORT_CITY, 19, 20),   // Slateport
+    HOENN_FLY(MAP_MAUVILLE_CITY, 22, 6),     // Mauville
+    HOENN_FLY(MAP_RUSTBORO_CITY, 16, 39),    // Rustboro
+    HOENN_FLY(MAP_FORTREE_CITY, 5, 7),       // Fortree
+    HOENN_FLY(MAP_LILYCOVE_CITY, 24, 15),    // Lilycove
+    HOENN_FLY(MAP_MOSSDEEP_CITY, 28, 17),    // Mossdeep
+    HOENN_FLY(MAP_SOOTOPOLIS_CITY, 43, 32),  // Sootopolis (Fly flag set by Steven's Skarmory trip)
+    HOENN_FLY(MAP_EVER_GRANDE_CITY, 27, 49), // Ever Grande
 };
 
 static void RegionMap_DarkenPalette(u16 *pal, u16 size, u16 tint)
@@ -4478,11 +4494,11 @@ static void SetFlyWarpDestination(u16 mapsec)
     u16 idx;
     if (mapsec < HOENN_MAPSEC_COUNT)
     {
-        // Hoenn placeholder: no Hoenn maps yet, so nothing to warp to (the town can't be "visited" until they exist)
         s8 bit = GetHoennFlyTownBit(mapsec);
-        if (bit >= 0 && sHoennFlyDestinations[bit][0] != 0xFF)
+        if (bit >= 0)
         {
-            SetWarpDestinationToMapWarp(sHoennFlyDestinations[bit][0], sHoennFlyDestinations[bit][1], -1);
+            SetWarpDestination(sHoennFlyDestinations[bit][0], sHoennFlyDestinations[bit][1], -1,
+                               sHoennFlyDestinations[bit][2], sHoennFlyDestinations[bit][3]);
             ReturnToFieldFromFlyMapSelect();
         }
         return;

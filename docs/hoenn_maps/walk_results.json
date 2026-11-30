@@ -1,0 +1,242 @@
+[
+ {
+  "from": "LittlerootTown",
+  "dir": "up",
+  "to": "Route101",
+  "start": [
+   10,
+   0
+  ],
+  "arrived": [
+   "Route101",
+   10,
+   19
+  ],
+  "ok": true
+ },
+ {
+  "from": "OldaleTown",
+  "dir": "up",
+  "to": "Route103",
+  "start": [
+   8,
+   0
+  ],
+  "arrived": [
+   "Route103",
+   8,
+   21
+  ],
+  "ok": true
+ },
+ {
+  "from": "OldaleTown",
+  "dir": "down",
+  "to": "Route101",
+  "start": [
+   8,
+   19
+  ],
+  "arrived": [
+   "Route101",
+   8,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "from": "OldaleTown",
+  "dir": "left",
+  "to": "Route102",
+  "start": [
+   0,
+   10
+  ],
+  "arrived": [
+   "Route102",
+   49,
+   10
+  ],
+  "ok": true
+ },
+ {
+  "from": "PetalburgCity",
+  "dir": "left",
+  "to": "Route104",
+  "start": [
+   0,
+   12
+  ],
+  "arrived": [
+   "Route104",
+   39,
+   62
+  ],
+  "ok": true
+ },
+ {
+  "from": "PetalburgCity",
+  "dir": "right",
+  "to": "Route102",
+  "start": [
+   29,
+   16
+  ],
+  "arrived": [
+   "Route102",
+   0,
+   6
+  ],
+  "ok": true
+ },
+ {
+  "from": "RustboroCity",
+  "dir": "up",
+  "to": "Route115",
+  "start": [
+   19,
+   0
+  ],
+  "arrived": [
+   "Route115",
+   19,
+   79
+  ],
+  "ok": true
+ },
+ {
+  "from": "RustboroCity",
+  "dir": "down",
+  "to": "Route104",
+  "start": [
+   12,
+   59
+  ],
+  "arrived": [
+   "Route104",
+   12,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "from": "RustboroCity",
+  "dir": "right",
+  "to": "Route116",
+  "start": [
+   39,
+   8
+  ],
+  "arrived": [
+   "Route116",
+   0,
+   8
+  ],
+  "ok": true
+ },
+ {
+  "from": "SlateportCity",
+  "dir": "up",
+  "to": "Route110",
+  "start": [
+   15,
+   0
+  ],
+  "arrived": [
+   "Route110",
+   15,
+   99
+  ],
+  "ok": true
+ },
+ {
+  "from": "MauvilleCity",
+  "dir": "up",
+  "to": "Route111",
+  "start": [
+   2,
+   0
+  ],
+  "arrived": [
+   "Route111",
+   2,
+   139
+  ],
+  "ok": true
+ },
+ {
+  "from": "MauvilleCity",
+  "dir": "down",
+  "to": "Route110",
+  "start": [
+   12,
+   19
+  ],
+  "arrived": [
+   "Route110",
+   12,
+   0
+  ],
+  "ok": true
+ },
+ {
+  "from": "MauvilleCity",
+  "dir": "left",
+  "to": "Route117",
+  "start": [
+   0,
+   7
+  ],
+  "arrived": [
+   "Route117",
+   59,
+   7
+  ],
+  "ok": true
+ },
+ {
+  "from": "MauvilleCity",
+  "dir": "right",
+  "to": "Route118",
+  "start": [
+   39,
+   7
+  ],
+  "arrived": [
+   "Route118",
+   0,
+   7
+  ],
+  "ok": true
+ },
+ {
+  "from": "VerdanturfTown",
+  "dir": "right",
+  "to": "Route117",
+  "start": [
+   19,
+   6
+  ],
+  "arrived": [
+   "Route117",
+   0,
+   6
+  ],
+  "ok": true
+ },
+ {
+  "from": "FallarborTown",
+  "dir": "left",
+  "to": "Route114",
+  "start": [
+   0,
+   0
+  ],
+  "arrived": [
+   "Route114",
+   39,
+   0
+  ],
+  "ok": true
+ }
+]

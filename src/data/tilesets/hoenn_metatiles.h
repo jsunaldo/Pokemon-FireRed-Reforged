@@ -2,6 +2,48 @@
 const u16 gMetatiles_HoennGeneral[] = INCBIN_U16("data/tilesets/primary/hoenn_general/metatiles.bin");
 const u32 gMetatileAttributes_HoennGeneral[] = INCBIN_U32("data/tilesets/primary/hoenn_general/metatile_attributes.bin");
 
+const u16 gMetatiles_HoennDewford[] = INCBIN_U16("data/tilesets/secondary/hoenn_dewford/metatiles.bin");
+const u32 gMetatileAttributes_HoennDewford[] = INCBIN_U32("data/tilesets/secondary/hoenn_dewford/metatile_attributes.bin");
+
+const u16 gMetatiles_HoennEverGrande[] = INCBIN_U16("data/tilesets/secondary/hoenn_ever_grande/metatiles.bin");
+const u32 gMetatileAttributes_HoennEverGrande[] = INCBIN_U32("data/tilesets/secondary/hoenn_ever_grande/metatile_attributes.bin");
+
+const u16 gMetatiles_HoennFallarbor[] = INCBIN_U16("data/tilesets/secondary/hoenn_fallarbor/metatiles.bin");
+const u32 gMetatileAttributes_HoennFallarbor[] = INCBIN_U32("data/tilesets/secondary/hoenn_fallarbor/metatile_attributes.bin");
+
+const u16 gMetatiles_HoennFortree[] = INCBIN_U16("data/tilesets/secondary/hoenn_fortree/metatiles.bin");
+const u32 gMetatileAttributes_HoennFortree[] = INCBIN_U32("data/tilesets/secondary/hoenn_fortree/metatile_attributes.bin");
+
+const u16 gMetatiles_HoennLavaridge[] = INCBIN_U16("data/tilesets/secondary/hoenn_lavaridge/metatiles.bin");
+const u32 gMetatileAttributes_HoennLavaridge[] = INCBIN_U32("data/tilesets/secondary/hoenn_lavaridge/metatile_attributes.bin");
+
+const u16 gMetatiles_HoennLilycove[] = INCBIN_U16("data/tilesets/secondary/hoenn_lilycove/metatiles.bin");
+const u32 gMetatileAttributes_HoennLilycove[] = INCBIN_U32("data/tilesets/secondary/hoenn_lilycove/metatile_attributes.bin");
+
+const u16 gMetatiles_HoennMauvilleA[] = INCBIN_U16("data/tilesets/secondary/hoenn_mauville_a/metatiles.bin");
+const u32 gMetatileAttributes_HoennMauvilleA[] = INCBIN_U32("data/tilesets/secondary/hoenn_mauville_a/metatile_attributes.bin");
+
+const u16 gMetatiles_HoennMauvilleB[] = INCBIN_U16("data/tilesets/secondary/hoenn_mauville_b/metatiles.bin");
+const u32 gMetatileAttributes_HoennMauvilleB[] = INCBIN_U32("data/tilesets/secondary/hoenn_mauville_b/metatile_attributes.bin");
+
+const u16 gMetatiles_HoennMossdeep[] = INCBIN_U16("data/tilesets/secondary/hoenn_mossdeep/metatiles.bin");
+const u32 gMetatileAttributes_HoennMossdeep[] = INCBIN_U32("data/tilesets/secondary/hoenn_mossdeep/metatile_attributes.bin");
+
+const u16 gMetatiles_HoennPacifidlog[] = INCBIN_U16("data/tilesets/secondary/hoenn_pacifidlog/metatiles.bin");
+const u32 gMetatileAttributes_HoennPacifidlog[] = INCBIN_U32("data/tilesets/secondary/hoenn_pacifidlog/metatile_attributes.bin");
+
 const u16 gMetatiles_HoennPetalburg[] = INCBIN_U16("data/tilesets/secondary/hoenn_petalburg/metatiles.bin");
 const u32 gMetatileAttributes_HoennPetalburg[] = INCBIN_U32("data/tilesets/secondary/hoenn_petalburg/metatile_attributes.bin");
+
+const u16 gMetatiles_HoennRustboro[] = INCBIN_U16("data/tilesets/secondary/hoenn_rustboro/metatiles.bin");
+const u32 gMetatileAttributes_HoennRustboro[] = INCBIN_U32("data/tilesets/secondary/hoenn_rustboro/metatile_attributes.bin");
+
+const u16 gMetatiles_HoennSlateportA[] = INCBIN_U16("data/tilesets/secondary/hoenn_slateport_a/metatiles.bin");
+const u32 gMetatileAttributes_HoennSlateportA[] = INCBIN_U32("data/tilesets/secondary/hoenn_slateport_a/metatile_attributes.bin");
+
+const u16 gMetatiles_HoennSlateportB[] = INCBIN_U16("data/tilesets/secondary/hoenn_slateport_b/metatiles.bin");
+const u32 gMetatileAttributes_HoennSlateportB[] = INCBIN_U32("data/tilesets/secondary/hoenn_slateport_b/metatile_attributes.bin");
+
+const u16 gMetatiles_HoennSootopolis[] = INCBIN_U16("data/tilesets/secondary/hoenn_sootopolis/metatiles.bin");
+const u32 gMetatileAttributes_HoennSootopolis[] = INCBIN_U32("data/tilesets/secondary/hoenn_sootopolis/metatile_attributes.bin");
 

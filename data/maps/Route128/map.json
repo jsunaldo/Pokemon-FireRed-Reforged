@@ -1,0 +1,150 @@
+{
+  "id": "MAP_ROUTE128",
+  "name": "Route128",
+  "layout": "LAYOUT_ROUTE128",
+  "music": "MUS_SURF",
+  "region_map_section": "MAPSEC_ROUTE_128",
+  "requires_flash": false,
+  "map_type": "MAP_TYPE_OCEAN_ROUTE",
+  "allow_cycling": true,
+  "allow_escaping": false,
+  "allow_running": true,
+  "show_map_name": true,
+  "weather": "WEATHER_SUNNY",
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "floor_number": 0,
+  "connections": [
+    {
+      "map": "MAP_ROUTE127",
+      "offset": 0,
+      "direction": "up"
+    },
+    {
+      "map": "MAP_ROUTE129",
+      "offset": 0,
+      "direction": "down"
+    },
+    {
+      "map": "MAP_EVER_GRANDE_CITY",
+      "offset": -40,
+      "direction": "right"
+    }
+  ],
+  "object_events": [
+    {
+      "graphics_id": "OBJ_EVENT_GFX_SWIMMER_M_WATER",
+      "x": 35,
+      "y": 33,
+      "elevation": 1,
+      "movement_type": "MOVEMENT_TYPE_WALK_SEQUENCE_RIGHT_UP_LEFT_DOWN",
+      "movement_range_x": 5,
+      "movement_range_y": 5,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Hoenn_EventScript_TrainerStub",
+      "flag": "FLAG_HIDE_HOENN_TRAINER_STUBS",
+      "type": "object"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_SWIMMER_F_WATER",
+      "x": 78,
+      "y": 24,
+      "elevation": 1,
+      "movement_type": "MOVEMENT_TYPE_WALK_RIGHT_AND_LEFT",
+      "movement_range_x": 5,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Hoenn_EventScript_TrainerStub",
+      "flag": "FLAG_HIDE_HOENN_TRAINER_STUBS",
+      "type": "object"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_FISHER",
+      "x": 63,
+      "y": 28,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_UP",
+      "movement_range_x": 1,
+      "movement_range_y": 1,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Hoenn_EventScript_TrainerStub",
+      "flag": "FLAG_HIDE_HOENN_TRAINER_STUBS",
+      "type": "object"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_MAN",
+      "x": 47,
+      "y": 9,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_range_x": 1,
+      "movement_range_y": 1,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Hoenn_EventScript_TrainerStub",
+      "flag": "FLAG_HIDE_HOENN_TRAINER_STUBS",
+      "type": "object"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_WOMAN_2",
+      "x": 24,
+      "y": 8,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN_AND_LEFT",
+      "movement_range_x": 1,
+      "movement_range_y": 1,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Hoenn_EventScript_TrainerStub",
+      "flag": "FLAG_HIDE_HOENN_TRAINER_STUBS",
+      "type": "object"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_SWIMMER_F_WATER",
+      "x": 101,
+      "y": 29,
+      "elevation": 1,
+      "movement_type": "MOVEMENT_TYPE_WALK_UP_AND_DOWN",
+      "movement_range_x": 1,
+      "movement_range_y": 3,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Hoenn_EventScript_TrainerStub",
+      "flag": "FLAG_HIDE_HOENN_TRAINER_STUBS",
+      "type": "object"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_SWIMMER_M_WATER",
+      "x": 101,
+      "y": 22,
+      "elevation": 1,
+      "movement_type": "MOVEMENT_TYPE_WALK_DOWN_AND_UP",
+      "movement_range_x": 1,
+      "movement_range_y": 3,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Hoenn_EventScript_TrainerStub",
+      "flag": "FLAG_HIDE_HOENN_TRAINER_STUBS",
+      "type": "object"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "x": 71,
+      "y": 29,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Route128_EventScript_Item10",
+      "flag": "FLAG_ITEM_ROUTE_128_YELLOW_SHARD",
+      "type": "object"
+    }
+  ],
+  "bg_events": [],
+  "coord_events": [],
+  "warp_events": []
+}

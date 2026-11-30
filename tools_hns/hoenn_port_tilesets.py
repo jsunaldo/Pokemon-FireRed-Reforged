@@ -112,6 +112,8 @@ BEHAVIOR_MAP.update({
     "MB_CABLE_BOX_RESULTS_1": "MB_BATTLE_RECORDS", "MB_CABLE_BOX_RESULTS_2": "MB_BATTLE_RECORDS",
     "MB_WIRELESS_BOX_RESULTS": "MB_CABLE_CLUB_WIRELESS_MONITOR",
     "MB_PLAYER_ROOM_PC_ON": "MB_PC",
+    # FR has no bridge behaviours (bridges stay MB_NORMAL; logged as a mechanics gap).  v3 Hoenn maps job
+    "MB_DEEP_SOUTH_WARP": "MB_SOUTH_ARROW_WARP",
     # no FR equivalent -> MB_NORMAL (listed here so the report can show them explicitly)
     "MB_IMPASSABLE_SOUTH_AND_NORTH": "MB_NORMAL", "MB_IMPASSABLE_WEST_AND_EAST": "MB_NORMAL",
     # diagonal ledge ends: FR only has the four cardinal jumps; keep the N/S hop (approximation)

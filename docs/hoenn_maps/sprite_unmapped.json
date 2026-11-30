@@ -1,0 +1,73 @@
+{
+ "OBJ_EVENT_GFX_TRUCK": [
+  "LittlerootTown"
+ ],
+ "OBJ_EVENT_GFX_VAR_0": [
+  "LavaridgeTown",
+  "LilycoveCity",
+  "LittlerootTown",
+  "OldaleTown",
+  "Route103",
+  "Route104",
+  "Route110",
+  "Route111",
+  "Route119",
+  "RustboroCity"
+ ],
+ "OBJ_EVENT_GFX_MR_BRINEYS_BOAT": [
+  "DewfordTown",
+  "Route104",
+  "Route109"
+ ],
+ "OBJ_EVENT_GFX_AZURILL": [
+  "FallarborTown"
+ ],
+ "OBJ_EVENT_GFX_VAR_3": [
+  "LavaridgeTown",
+  "Route110",
+  "Route119"
+ ],
+ "OBJ_EVENT_GFX_KECLEON": [
+  "FortreeCity",
+  "Route117",
+  "Route119",
+  "Route120"
+ ],
+ "OBJ_EVENT_GFX_BIRCHS_BAG": [
+  "Route101"
+ ],
+ "OBJ_EVENT_GFX_ZIGZAGOON_1": [
+  "Route101"
+ ],
+ "OBJ_EVENT_GFX_BERRY_TREE": [
+  "Route102",
+  "Route103",
+  "Route104",
+  "Route110",
+  "Route111",
+  "Route112",
+  "Route114",
+  "Route115",
+  "Route116",
+  "Route117",
+  "Route118",
+  "Route119",
+  "Route120",
+  "Route121",
+  "Route123",
+  "Route130"
+ ],
+ "OBJ_EVENT_GFX_ZIGZAGOON_2": [
+  "Route109",
+  "Route117"
+ ],
+ "OBJ_EVENT_GFX_POOCHYENA": [
+  "Route114"
+ ],
+ "OBJ_EVENT_GFX_AZUMARILL": [
+  "Route117"
+ ],
+ "OBJ_EVENT_GFX_KECLEON_BRIDGE_SHADOW": [
+  "Route120"
+ ]
+}

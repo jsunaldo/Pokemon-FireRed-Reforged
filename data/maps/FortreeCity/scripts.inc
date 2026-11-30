@@ -1,0 +1,78 @@
+FortreeCity_MapScripts::
+	.byte 0
+
+FortreeCity_EventScript_Man::
+	msgbox FortreeCity_Text_SawGiganticPokemonInSky, MSGBOX_NPC
+	end
+
+FortreeCity_EventScript_Girl::
+	msgbox FortreeCity_Text_TreesGrowByDrinkingRainwater, MSGBOX_NPC
+	end
+
+FortreeCity_EventScript_Woman::
+	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	end
+
+FortreeCity_EventScript_Boy::
+	msgbox FortreeCity_Text_BugPokemonComeThroughWindow, MSGBOX_NPC
+	end
+
+FortreeCity_EventScript_OldMan::
+	msgbox FortreeCity_Text_EveryoneHealthyAndLively, MSGBOX_NPC
+	end
+
+FortreeCity_EventScript_GameboyKid::
+	msgbox FortreeCity_Text_PokemonThatEvolveWhenTraded, MSGBOX_NPC
+	end
+
+FortreeCity_EventScript_CitySign::
+	msgbox FortreeCity_Text_CitySign, MSGBOX_SIGN
+	end
+
+FortreeCity_EventScript_GymSign::
+	msgbox FortreeCity_Text_GymSign, MSGBOX_SIGN
+	end
+
+FortreeCity_Text_SawGiganticPokemonInSky:
+	.string "No one believes me, but I saw this\n"
+	.string "gigantic POKéMON in the sky.\p"
+	.string "It seemed to squirm as it flew toward\n"
+	.string "ROUTE 131.\p"
+	.string "By the way… Sniff…\n"
+	.string "Um… You, uh…smell singed.\p"
+	.string "Were you at a volcano or something?$"
+
+FortreeCity_Text_TreesGrowByDrinkingRainwater:
+	.string "The ground absorbs rainwater, and\n"
+	.string "trees grow by drinking that water…\p"
+	.string "Our FORTREE CITY exists because\n"
+	.string "there's both water and soil.$"
+
+FortreeCity_Text_BugPokemonComeThroughWindow:
+	.string "Living on top of trees is okay.\p"
+	.string "But sometimes BUG POKéMON come in\n"
+	.string "through windows.\l"
+	.string "It can be really startling.$"
+
+FortreeCity_Text_EveryoneHealthyAndLively:
+	.string "The CITY consists of homes built on\n"
+	.string "trees.\p"
+	.string "Perhaps because of that lifestyle,\n"
+	.string "everyone is healthy and lively.\p"
+	.string "Why, even myself--I feel as if I've\n"
+	.string "grown thirty years younger.$"
+
+FortreeCity_Text_PokemonThatEvolveWhenTraded:
+	.string "There are POKéMON that evolve when\n"
+	.string "you trade them! That's what I heard.$"
+
+FortreeCity_Text_CitySign:
+	.string "FORTREE CITY\n"
+	.string "“The treetop city that frolics with\l"
+	.string "nature.”$"
+
+FortreeCity_Text_GymSign:
+	.string "FORTREE CITY POKéMON GYM\n"
+	.string "LEADER: WINONA\p"
+	.string "“The bird user taking flight into\n"
+	.string "the world.”$"

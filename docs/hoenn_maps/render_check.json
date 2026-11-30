@@ -1,0 +1,678 @@
+[
+ {
+  "map": "LittlerootTown",
+  "size_px": [
+   320,
+   320
+  ],
+  "diff_pixels": 0,
+  "diff_pct": 0.0,
+  "diff_metatiles": [],
+  "render_errors_em": [
+   [
+    4,
+    13,
+    "tile 800 missing"
+   ],
+   [
+    4,
+    13,
+    "tile 801 missing"
+   ],
+   [
+    4,
+    13,
+    "tile 816 missing"
+   ],
+   [
+    4,
+    13,
+    "tile 817 missing"
+   ],
+   [
+    5,
+    13,
+    "tile 802 missing"
+   ]
+  ],
+  "render_errors_fr": [],
+  "block_id_or_bits_mismatch": 0
+ },
+ {
+  "map": "OldaleTown",
+  "size_px": [
+   320,
+   320
+  ],
+  "diff_pixels": 0,
+  "diff_pct": 0.0,
+  "diff_metatiles": [],
+  "render_errors_em": [],
+  "render_errors_fr": [],
+  "block_id_or_bits_mismatch": 0
+ },
+ {
+  "map": "PetalburgCity",
+  "size_px": [
+   480,
+   480
+  ],
+  "diff_pixels": 0,
+  "diff_pct": 0.0,
+  "diff_metatiles": [],
+  "render_errors_em": [],
+  "render_errors_fr": [],
+  "block_id_or_bits_mismatch": 0
+ },
+ {
+  "map": "RustboroCity",
+  "size_px": [
+   640,
+   960
+  ],
+  "diff_pixels": 0,
+  "diff_pct": 0.0,
+  "diff_metatiles": [],
+  "render_errors_em": [],
+  "render_errors_fr": [],
+  "block_id_or_bits_mismatch": 0
+ },
+ {
+  "map": "DewfordTown",
+  "size_px": [
+   320,
+   320
+  ],
+  "diff_pixels": 0,
+  "diff_pct": 0.0,
+  "diff_metatiles": [],
+  "render_errors_em": [],
+  "render_errors_fr": [],
+  "block_id_or_bits_mismatch": 0
+ },
+ {
+  "map": "SlateportCity",
+  "size_px": [
+   640,
+   960
+  ],
+  "diff_pixels": 0,
+  "diff_pct": 0.0,
+  "diff_metatiles": [],
+  "render_errors_em": [],
+  "render_errors_fr": [],
+  "block_id_or_bits_mismatch": 0
+ },
+ {
+  "map": "MauvilleCity",
+  "size_px": [
+   640,
+   320
+  ],
+  "diff_pixels": 0,
+  "diff_pct": 0.0,
+  "diff_metatiles": [],
+  "render_errors_em": [],
+  "render_errors_fr": [],
+  "block_id_or_bits_mismatch": 0
+ },
+ {
+  "map": "VerdanturfTown",
+  "size_px": [
+   320,
+   320
+  ],
+  "diff_pixels": 0,
+  "diff_pct": 0.0,
+  "diff_metatiles": [],
+  "render_errors_em": [],
+  "render_errors_fr": [],
+  "block_id_or_bits_mismatch": 0
+ },
+ {
+  "map": "FallarborTown",
+  "size_px": [
+   320,
+   320
+  ],
+  "diff_pixels": 0,
+  "diff_pct": 0.0,
+  "diff_metatiles": [],
+  "render_errors_em": [],
+  "render_errors_fr": [],
+  "block_id_or_bits_mismatch": 0
+ },
+ {
+  "map": "LavaridgeTown",
+  "size_px": [
+   320,
+   320
+  ],
+  "diff_pixels": 0,
+  "diff_pct": 0.0,
+  "diff_metatiles": [],
+  "render_errors_em": [],
+  "render_errors_fr": [],
+  "block_id_or_bits_mismatch": 0
+ },
+ {
+  "map": "FortreeCity",
+  "size_px": [
+   640,
+   320
+  ],
+  "diff_pixels": 0,
+  "diff_pct": 0.0,
+  "diff_metatiles": [],
+  "render_errors_em": [],
+  "render_errors_fr": [],
+  "block_id_or_bits_mismatch": 0
+ },
+ {
+  "map": "LilycoveCity",
+  "size_px": [
+   1280,
+   640
+  ],
+  "diff_pixels": 0,
+  "diff_pct": 0.0,
+  "diff_metatiles": [],
+  "render_errors_em": [],
+  "render_errors_fr": [],
+  "block_id_or_bits_mismatch": 0
+ },
+ {
+  "map": "MossdeepCity",
+  "size_px": [
+   1280,
+   640
+  ],
+  "diff_pixels": 0,
+  "diff_pct": 0.0,
+  "diff_metatiles": [],
+  "render_errors_em": [],
+  "render_errors_fr": [],
+  "block_id_or_bits_mismatch": 0
+ },
+ {
+  "map": "SootopolisCity",
+  "size_px": [
+   960,
+   960
+  ],
+  "diff_pixels": 0,
+  "diff_pct": 0.0,
+  "diff_metatiles": [],
+  "render_errors_em": [],
+  "render_errors_fr": [],
+  "block_id_or_bits_mismatch": 0
+ },
+ {
+  "map": "PacifidlogTown",
+  "size_px": [
+   320,
+   640
+  ],
+  "diff_pixels": 0,
+  "diff_pct": 0.0,
+  "diff_metatiles": [],
+  "render_errors_em": [],
+  "render_errors_fr": [],
+  "block_id_or_bits_mismatch": 0
+ },
+ {
+  "map": "EverGrandeCity",
+  "size_px": [
+   640,
+   1280
+  ],
+  "diff_pixels": 0,
+  "diff_pct": 0.0,
+  "diff_metatiles": [],
+  "render_errors_em": [],
+  "render_errors_fr": [],
+  "block_id_or_bits_mismatch": 0
+ },
+ {
+  "map": "Route101",
+  "size_px": [
+   320,
+   320
+  ],
+  "diff_pixels": 0,
+  "diff_pct": 0.0,
+  "diff_metatiles": [],
+  "render_errors_em": [],
+  "render_errors_fr": [],
+  "block_id_or_bits_mismatch": 0
+ },
+ {
+  "map": "Route102",
+  "size_px": [
+   800,
+   320
+  ],
+  "diff_pixels": 0,
+  "diff_pct": 0.0,
+  "diff_metatiles": [],
+  "render_errors_em": [],
+  "render_errors_fr": [],
+  "block_id_or_bits_mismatch": 0
+ },
+ {
+  "map": "Route103",
+  "size_px": [
+   1280,
+   352
+  ],
+  "diff_pixels": 0,
+  "diff_pct": 0.0,
+  "diff_metatiles": [],
+  "render_errors_em": [],
+  "render_errors_fr": [],
+  "block_id_or_bits_mismatch": 0
+ },
+ {
+  "map": "Route104",
+  "size_px": [
+   640,
+   1280
+  ],
+  "diff_pixels": 0,
+  "diff_pct": 0.0,
+  "diff_metatiles": [],
+  "render_errors_em": [],
+  "render_errors_fr": [],
+  "block_id_or_bits_mismatch": 0
+ },
+ {
+  "map": "Route105",
+  "size_px": [
+   640,
+   1280
+  ],
+  "diff_pixels": 0,
+  "diff_pct": 0.0,
+  "diff_metatiles": [],
+  "render_errors_em": [],
+  "render_errors_fr": [],
+  "block_id_or_bits_mismatch": 0
+ },
+ {
+  "map": "Route106",
+  "size_px": [
+   1280,
+   320
+  ],
+  "diff_pixels": 0,
+  "diff_pct": 0.0,
+  "diff_metatiles": [],
+  "render_errors_em": [],
+  "render_errors_fr": [],
+  "block_id_or_bits_mismatch": 0
+ },
+ {
+  "map": "Route107",
+  "size_px": [
+   960,
+   320
+  ],
+  "diff_pixels": 0,
+  "diff_pct": 0.0,
+  "diff_metatiles": [],
+  "render_errors_em": [],
+  "render_errors_fr": [],
+  "block_id_or_bits_mismatch": 0
+ },
+ {
+  "map": "Route108",
+  "size_px": [
+   960,
+   320
+  ],
+  "diff_pixels": 0,
+  "diff_pct": 0.0,
+  "diff_metatiles": [],
+  "render_errors_em": [],
+  "render_errors_fr": [],
+  "block_id_or_bits_mismatch": 0
+ },
+ {
+  "map": "Route109",
+  "size_px": [
+   640,
+   1008
+  ],
+  "diff_pixels": 0,
+  "diff_pct": 0.0,
+  "diff_metatiles": [],
+  "render_errors_em": [],
+  "render_errors_fr": [],
+  "block_id_or_bits_mismatch": 0
+ },
+ {
+  "map": "Route110",
+  "size_px": [
+   640,
+   1600
+  ],
+  "diff_pixels": 0,
+  "diff_pct": 0.0,
+  "diff_metatiles": [],
+  "render_errors_em": [],
+  "render_errors_fr": [],
+  "block_id_or_bits_mismatch": 0
+ },
+ {
+  "map": "Route111",
+  "size_px": [
+   640,
+   2240
+  ],
+  "diff_pixels": 0,
+  "diff_pct": 0.0,
+  "diff_metatiles": [],
+  "render_errors_em": [],
+  "render_errors_fr": [],
+  "block_id_or_bits_mismatch": 0
+ },
+ {
+  "map": "Route112",
+  "size_px": [
+   640,
+   960
+  ],
+  "diff_pixels": 0,
+  "diff_pct": 0.0,
+  "diff_metatiles": [],
+  "render_errors_em": [],
+  "render_errors_fr": [],
+  "block_id_or_bits_mismatch": 0
+ },
+ {
+  "map": "Route113",
+  "size_px": [
+   1600,
+   320
+  ],
+  "diff_pixels": 0,
+  "diff_pct": 0.0,
+  "diff_metatiles": [],
+  "render_errors_em": [],
+  "render_errors_fr": [],
+  "block_id_or_bits_mismatch": 0
+ },
+ {
+  "map": "Route114",
+  "size_px": [
+   640,
+   1280
+  ],
+  "diff_pixels": 0,
+  "diff_pct": 0.0,
+  "diff_metatiles": [],
+  "render_errors_em": [],
+  "render_errors_fr": [],
+  "block_id_or_bits_mismatch": 0
+ },
+ {
+  "map": "Route115",
+  "size_px": [
+   640,
+   1280
+  ],
+  "diff_pixels": 0,
+  "diff_pct": 0.0,
+  "diff_metatiles": [],
+  "render_errors_em": [],
+  "render_errors_fr": [],
+  "block_id_or_bits_mismatch": 0
+ },
+ {
+  "map": "Route116",
+  "size_px": [
+   1600,
+   320
+  ],
+  "diff_pixels": 0,
+  "diff_pct": 0.0,
+  "diff_metatiles": [],
+  "render_errors_em": [],
+  "render_errors_fr": [],
+  "block_id_or_bits_mismatch": 0
+ },
+ {
+  "map": "Route117",
+  "size_px": [
+   960,
+   320
+  ],
+  "diff_pixels": 0,
+  "diff_pct": 0.0,
+  "diff_metatiles": [],
+  "render_errors_em": [],
+  "render_errors_fr": [],
+  "block_id_or_bits_mismatch": 0
+ },
+ {
+  "map": "Route118",
+  "size_px": [
+   1280,
+   320
+  ],
+  "diff_pixels": 0,
+  "diff_pct": 0.0,
+  "diff_metatiles": [],
+  "render_errors_em": [],
+  "render_errors_fr": [],
+  "block_id_or_bits_mismatch": 0
+ },
+ {
+  "map": "Route119",
+  "size_px": [
+   640,
+   2240
+  ],
+  "diff_pixels": 0,
+  "diff_pct": 0.0,
+  "diff_metatiles": [],
+  "render_errors_em": [],
+  "render_errors_fr": [],
+  "block_id_or_bits_mismatch": 0
+ },
+ {
+  "map": "Route120",
+  "size_px": [
+   640,
+   1600
+  ],
+  "diff_pixels": 0,
+  "diff_pct": 0.0,
+  "diff_metatiles": [],
+  "render_errors_em": [],
+  "render_errors_fr": [],
+  "block_id_or_bits_mismatch": 0
+ },
+ {
+  "map": "Route121",
+  "size_px": [
+   1280,
+   320
+  ],
+  "diff_pixels": 0,
+  "diff_pct": 0.0,
+  "diff_metatiles": [],
+  "render_errors_em": [],
+  "render_errors_fr": [],
+  "block_id_or_bits_mismatch": 0
+ },
+ {
+  "map": "Route122",
+  "size_px": [
+   640,
+   640
+  ],
+  "diff_pixels": 0,
+  "diff_pct": 0.0,
+  "diff_metatiles": [],
+  "render_errors_em": [],
+  "render_errors_fr": [],
+  "block_id_or_bits_mismatch": 0
+ },
+ {
+  "map": "Route123",
+  "size_px": [
+   2240,
+   320
+  ],
+  "diff_pixels": 0,
+  "diff_pct": 0.0,
+  "diff_metatiles": [],
+  "render_errors_em": [],
+  "render_errors_fr": [],
+  "block_id_or_bits_mismatch": 0
+ },
+ {
+  "map": "Route124",
+  "size_px": [
+   1280,
+   1280
+  ],
+  "diff_pixels": 0,
+  "diff_pct": 0.0,
+  "diff_metatiles": [],
+  "render_errors_em": [],
+  "render_errors_fr": [],
+  "block_id_or_bits_mismatch": 0
+ },
+ {
+  "map": "Route125",
+  "size_px": [
+   1280,
+   640
+  ],
+  "diff_pixels": 0,
+  "diff_pct": 0.0,
+  "diff_metatiles": [],
+  "render_errors_em": [],
+  "render_errors_fr": [],
+  "block_id_or_bits_mismatch": 0
+ },
+ {
+  "map": "Route126",
+  "size_px": [
+   1280,
+   1280
+  ],
+  "diff_pixels": 0,
+  "diff_pct": 0.0,
+  "diff_metatiles": [],
+  "render_errors_em": [],
+  "render_errors_fr": [],
+  "block_id_or_bits_mismatch": 0
+ },
+ {
+  "map": "Route127",
+  "size_px": [
+   1280,
+   1280
+  ],
+  "diff_pixels": 0,
+  "diff_pct": 0.0,
+  "diff_metatiles": [],
+  "render_errors_em": [],
+  "render_errors_fr": [],
+  "block_id_or_bits_mismatch": 0
+ },
+ {
+  "map": "Route128",
+  "size_px": [
+   1920,
+   640
+  ],
+  "diff_pixels": 0,
+  "diff_pct": 0.0,
+  "diff_metatiles": [],
+  "render_errors_em": [],
+  "render_errors_fr": [],
+  "block_id_or_bits_mismatch": 0
+ },
+ {
+  "map": "Route129",
+  "size_px": [
+   1280,
+   640
+  ],
+  "diff_pixels": 0,
+  "diff_pct": 0.0,
+  "diff_metatiles": [],
+  "render_errors_em": [],
+  "render_errors_fr": [],
+  "block_id_or_bits_mismatch": 0
+ },
+ {
+  "map": "Route130",
+  "size_px": [
+   1280,
+   640
+  ],
+  "diff_pixels": 0,
+  "diff_pct": 0.0,
+  "diff_metatiles": [],
+  "render_errors_em": [],
+  "render_errors_fr": [],
+  "block_id_or_bits_mismatch": 0
+ },
+ {
+  "map": "Route131",
+  "size_px": [
+   960,
+   640
+  ],
+  "diff_pixels": 0,
+  "diff_pct": 0.0,
+  "diff_metatiles": [],
+  "render_errors_em": [],
+  "render_errors_fr": [],
+  "block_id_or_bits_mismatch": 0
+ },
+ {
+  "map": "Route132",
+  "size_px": [
+   1280,
+   640
+  ],
+  "diff_pixels": 0,
+  "diff_pct": 0.0,
+  "diff_metatiles": [],
+  "render_errors_em": [],
+  "render_errors_fr": [],
+  "block_id_or_bits_mismatch": 0
+ },
+ {
+  "map": "Route133",
+  "size_px": [
+   1280,
+   640
+  ],
+  "diff_pixels": 0,
+  "diff_pct": 0.0,
+  "diff_metatiles": [],
+  "render_errors_em": [],
+  "render_errors_fr": [],
+  "block_id_or_bits_mismatch": 0
+ },
+ {
+  "map": "Route134",
+  "size_px": [
+   1280,
+   640
+  ],
+  "diff_pixels": 0,
+  "diff_pct": 0.0,
+  "diff_metatiles": [],
+  "render_errors_em": [],
+  "render_errors_fr": [],
+  "block_id_or_bits_mismatch": 0
+ }
+]

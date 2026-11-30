@@ -1,0 +1,892 @@
+[
+ {
+  "map": "PetalburgCity",
+  "x": 19,
+  "y": 2,
+  "item": "ITEM_WATER_STONE",
+  "qty": "1",
+  "flag": "FLAG_ITEM_PETALBURG_CITY_MAX_REVIVE",
+  "ext_flag_n": 1024,
+  "emerald_script": "PetalburgCity_EventScript_ItemMaxRevive"
+ },
+ {
+  "map": "PetalburgCity",
+  "x": 3,
+  "y": 28,
+  "item": "ITEM_ETHER",
+  "qty": "1",
+  "flag": "FLAG_ITEM_PETALBURG_CITY_ETHER",
+  "ext_flag_n": 1025,
+  "emerald_script": "PetalburgCity_EventScript_ItemEther"
+ },
+ {
+  "map": "RustboroCity",
+  "x": 36,
+  "y": 51,
+  "item": "ITEM_X_DEFEND",
+  "qty": "1",
+  "flag": "FLAG_ITEM_RUSTBORO_CITY_X_DEFEND",
+  "ext_flag_n": 1026,
+  "emerald_script": "RustboroCity_EventScript_ItemXDefend"
+ },
+ {
+  "map": "MauvilleCity",
+  "x": 28,
+  "y": 19,
+  "item": "ITEM_X_SPEED",
+  "qty": "1",
+  "flag": "FLAG_ITEM_MAUVILLE_CITY_X_SPEED",
+  "ext_flag_n": 1027,
+  "emerald_script": "MauvilleCity_EventScript_ItemXSpeed"
+ },
+ {
+  "map": "LilycoveCity",
+  "x": 61,
+  "y": 36,
+  "item": "ITEM_MAX_REPEL",
+  "qty": "1",
+  "flag": "FLAG_ITEM_LILYCOVE_CITY_MAX_REPEL",
+  "ext_flag_n": 1028,
+  "emerald_script": "LilycoveCity_EventScript_ItemMaxRepel"
+ },
+ {
+  "map": "MossdeepCity",
+  "x": 62,
+  "y": 35,
+  "item": "ITEM_NET_BALL",
+  "qty": "1",
+  "flag": "FLAG_ITEM_MOSSDEEP_CITY_NET_BALL",
+  "ext_flag_n": 1029,
+  "emerald_script": "MossdeepCity_EventScript_ItemNetBall"
+ },
+ {
+  "map": "Route102",
+  "x": 11,
+  "y": 15,
+  "item": "ITEM_POTION",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_102_POTION",
+  "ext_flag_n": 1030,
+  "emerald_script": "Route102_EventScript_ItemPotion"
+ },
+ {
+  "map": "Route103",
+  "x": 50,
+  "y": 5,
+  "item": "ITEM_GUARD_SPEC",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_103_GUARD_SPEC",
+  "ext_flag_n": 1031,
+  "emerald_script": "Route103_EventScript_ItemGuardSpec"
+ },
+ {
+  "map": "Route103",
+  "x": 64,
+  "y": 7,
+  "item": "ITEM_PP_UP",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_103_PP_UP",
+  "ext_flag_n": 1034,
+  "emerald_script": "Route103_EventScript_ItemPPUp"
+ },
+ {
+  "map": "Route104",
+  "x": 39,
+  "y": 15,
+  "item": "ITEM_PP_UP",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_104_PP_UP",
+  "ext_flag_n": 1035,
+  "emerald_script": "Route104_EventScript_ItemPPUp"
+ },
+ {
+  "map": "Route104",
+  "x": 29,
+  "y": 53,
+  "item": "ITEM_POKE_BALL",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_104_POKE_BALL",
+  "ext_flag_n": 1036,
+  "emerald_script": "Route104_EventScript_ItemPokeBall"
+ },
+ {
+  "map": "Route104",
+  "x": 37,
+  "y": 22,
+  "item": "ITEM_X_ACCURACY",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_104_X_ACCURACY",
+  "ext_flag_n": 1037,
+  "emerald_script": "Route104_EventScript_ItemXAccuracy"
+ },
+ {
+  "map": "Route104",
+  "x": 5,
+  "y": 8,
+  "item": "ITEM_POTION",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_104_POTION",
+  "ext_flag_n": 1039,
+  "emerald_script": "Route104_EventScript_ItemPotion"
+ },
+ {
+  "map": "Route105",
+  "x": 8,
+  "y": 73,
+  "item": "ITEM_IRON",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_105_IRON",
+  "ext_flag_n": 1040,
+  "emerald_script": "Route105_EventScript_ItemIron"
+ },
+ {
+  "map": "Route106",
+  "x": 29,
+  "y": 14,
+  "item": "ITEM_PROTEIN",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_106_PROTEIN",
+  "ext_flag_n": 1041,
+  "emerald_script": "Route106_EventScript_ItemProtein"
+ },
+ {
+  "map": "Route108",
+  "x": 42,
+  "y": 4,
+  "item": "ITEM_STAR_PIECE",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_108_STAR_PIECE",
+  "ext_flag_n": 1042,
+  "emerald_script": "Route108_EventScript_ItemStarPiece"
+ },
+ {
+  "map": "Route108",
+  "x": 23,
+  "y": 3,
+  "item": "ITEM_BLUE_SHARD",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_108_BLUE_SHARD",
+  "ext_flag_n": 1043,
+  "emerald_script": "Route108_EventScript_ItemBlueShard"
+ },
+ {
+  "map": "Route109",
+  "x": 27,
+  "y": 46,
+  "item": "ITEM_PP_UP",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_109_PP_UP",
+  "ext_flag_n": 1044,
+  "emerald_script": "Route109_EventScript_ItemPPUp"
+ },
+ {
+  "map": "Route109",
+  "x": 25,
+  "y": 6,
+  "item": "ITEM_POTION",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_109_POTION",
+  "ext_flag_n": 1045,
+  "emerald_script": "Route109_EventScript_ItemPotion"
+ },
+ {
+  "map": "Route110",
+  "x": 30,
+  "y": 69,
+  "item": "ITEM_DIRE_HIT",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_110_DIRE_HIT",
+  "ext_flag_n": 1046,
+  "emerald_script": "Route110_EventScript_ItemDireHit"
+ },
+ {
+  "map": "Route110",
+  "x": 26,
+  "y": 47,
+  "item": "ITEM_RARE_CANDY",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_110_RARE_CANDY",
+  "ext_flag_n": 1047,
+  "emerald_script": "Route110_EventScript_ItemRareCandy"
+ },
+ {
+  "map": "Route110",
+  "x": 6,
+  "y": 38,
+  "item": "ITEM_ELIXIR",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_110_ELIXIR",
+  "ext_flag_n": 1048,
+  "emerald_script": "Route110_EventScript_ItemElixir"
+ },
+ {
+  "map": "Route111",
+  "x": 33,
+  "y": 104,
+  "item": "ITEM_TM37_SANDSTORM",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_111_TM_SANDSTORM",
+  "ext_flag_n": 1049,
+  "emerald_script": "Route111_EventScript_ItemTMSandstorm"
+ },
+ {
+  "map": "Route111",
+  "x": 12,
+  "y": 54,
+  "item": "ITEM_STARDUST",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_111_STARDUST",
+  "ext_flag_n": 1050,
+  "emerald_script": "Route111_EventScript_ItemStardust"
+ },
+ {
+  "map": "Route111",
+  "x": 3,
+  "y": 114,
+  "item": "ITEM_HP_UP",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_111_HP_UP",
+  "ext_flag_n": 1051,
+  "emerald_script": "Route111_EventScript_ItemHPUp"
+ },
+ {
+  "map": "Route111",
+  "x": 19,
+  "y": 118,
+  "item": "ITEM_ELIXIR",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_111_ELIXIR",
+  "ext_flag_n": 1053,
+  "emerald_script": "Route111_EventScript_ItemElixir"
+ },
+ {
+  "map": "Route112",
+  "x": 14,
+  "y": 43,
+  "item": "ITEM_NUGGET",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_112_NUGGET",
+  "ext_flag_n": 1054,
+  "emerald_script": "Route112_EventScript_ItemNugget"
+ },
+ {
+  "map": "Route113",
+  "x": 53,
+  "y": 7,
+  "item": "ITEM_MAX_ETHER",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_113_MAX_ETHER",
+  "ext_flag_n": 1055,
+  "emerald_script": "Route113_EventScript_ItemMaxEther"
+ },
+ {
+  "map": "Route113",
+  "x": 79,
+  "y": 5,
+  "item": "ITEM_SUPER_REPEL",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_113_SUPER_REPEL",
+  "ext_flag_n": 1056,
+  "emerald_script": "Route113_EventScript_ItemSuperRepel"
+ },
+ {
+  "map": "Route113",
+  "x": 15,
+  "y": 15,
+  "item": "ITEM_HYPER_POTION",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_113_HYPER_POTION",
+  "ext_flag_n": 1057,
+  "emerald_script": "Route113_EventScript_ItemHyperPotion"
+ },
+ {
+  "map": "Route114",
+  "x": 7,
+  "y": 6,
+  "item": "ITEM_RARE_CANDY",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_114_RARE_CANDY",
+  "ext_flag_n": 1058,
+  "emerald_script": "Route114_EventScript_ItemRareCandy"
+ },
+ {
+  "map": "Route114",
+  "x": 11,
+  "y": 37,
+  "item": "ITEM_PROTEIN",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_114_PROTEIN",
+  "ext_flag_n": 1059,
+  "emerald_script": "Route114_EventScript_ItemProtein"
+ },
+ {
+  "map": "Route114",
+  "x": 31,
+  "y": 19,
+  "item": "ITEM_ENERGY_POWDER",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_114_ENERGY_POWDER",
+  "ext_flag_n": 1060,
+  "emerald_script": "Route114_EventScript_ItemEnergyPowder"
+ },
+ {
+  "map": "Route115",
+  "x": 20,
+  "y": 60,
+  "item": "ITEM_SUPER_POTION",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_115_SUPER_POTION",
+  "ext_flag_n": 1061,
+  "emerald_script": "Route115_EventScript_ItemSuperPotion"
+ },
+ {
+  "map": "Route115",
+  "x": 18,
+  "y": 7,
+  "item": "ITEM_TM01_FOCUS_PUNCH",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_115_TM_FOCUS_PUNCH",
+  "ext_flag_n": 1062,
+  "emerald_script": "Route115_EventScript_ItemTMFocusPunch"
+ },
+ {
+  "map": "Route115",
+  "x": 23,
+  "y": 29,
+  "item": "ITEM_IRON",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_115_IRON",
+  "ext_flag_n": 1063,
+  "emerald_script": "Route115_EventScript_ItemIron"
+ },
+ {
+  "map": "Route115",
+  "x": 31,
+  "y": 56,
+  "item": "ITEM_GREAT_BALL",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_115_GREAT_BALL",
+  "ext_flag_n": 1064,
+  "emerald_script": "Route115_EventScript_ItemGreatBall"
+ },
+ {
+  "map": "Route115",
+  "x": 26,
+  "y": 67,
+  "item": "ITEM_PP_UP",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_115_PP_UP",
+  "ext_flag_n": 1065,
+  "emerald_script": "Route115_EventScript_ItemPPUp"
+ },
+ {
+  "map": "Route115",
+  "x": 12,
+  "y": 14,
+  "item": "ITEM_HEAL_POWDER",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_115_HEAL_POWDER",
+  "ext_flag_n": 1066,
+  "emerald_script": "Route115_EventScript_ItemHealPowder"
+ },
+ {
+  "map": "Route116",
+  "x": 19,
+  "y": 6,
+  "item": "ITEM_ETHER",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_116_ETHER",
+  "ext_flag_n": 1069,
+  "emerald_script": "Route116_EventScript_ItemEther"
+ },
+ {
+  "map": "Route116",
+  "x": 10,
+  "y": 17,
+  "item": "ITEM_REPEL",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_116_REPEL",
+  "ext_flag_n": 1070,
+  "emerald_script": "Route116_EventScript_ItemRepel"
+ },
+ {
+  "map": "Route116",
+  "x": 80,
+  "y": 8,
+  "item": "ITEM_HP_UP",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_116_HP_UP",
+  "ext_flag_n": 1073,
+  "emerald_script": "Route116_EventScript_ItemHPUp"
+ },
+ {
+  "map": "Route116",
+  "x": 55,
+  "y": 12,
+  "item": "ITEM_X_SPECIAL",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_116_X_SPECIAL",
+  "ext_flag_n": 1074,
+  "emerald_script": "Route116_EventScript_ItemXSpecial"
+ },
+ {
+  "map": "Route116",
+  "x": 34,
+  "y": 7,
+  "item": "ITEM_POTION",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_116_POTION",
+  "ext_flag_n": 1075,
+  "emerald_script": "Route116_EventScript_ItemPotion"
+ },
+ {
+  "map": "Route117",
+  "x": 16,
+  "y": 18,
+  "item": "ITEM_GREAT_BALL",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_117_GREAT_BALL",
+  "ext_flag_n": 1077,
+  "emerald_script": "Route117_EventScript_ItemGreatBall"
+ },
+ {
+  "map": "Route117",
+  "x": 9,
+  "y": 1,
+  "item": "ITEM_REVIVE",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_117_REVIVE",
+  "ext_flag_n": 1079,
+  "emerald_script": "Route117_EventScript_ItemRevive"
+ },
+ {
+  "map": "Route118",
+  "x": 69,
+  "y": 7,
+  "item": "ITEM_HYPER_POTION",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_118_HYPER_POTION",
+  "ext_flag_n": 1081,
+  "emerald_script": "Route118_EventScript_ItemHyperPotion"
+ },
+ {
+  "map": "Route119",
+  "x": 12,
+  "y": 121,
+  "item": "ITEM_SUPER_REPEL",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_119_SUPER_REPEL",
+  "ext_flag_n": 1082,
+  "emerald_script": "Route119_EventScript_ItemSuperRepel"
+ },
+ {
+  "map": "Route119",
+  "x": 4,
+  "y": 96,
+  "item": "ITEM_ZINC",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_119_ZINC",
+  "ext_flag_n": 1083,
+  "emerald_script": "Route119_EventScript_ItemZinc"
+ },
+ {
+  "map": "Route119",
+  "x": 29,
+  "y": 53,
+  "item": "ITEM_ELIXIR",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_119_ELIXIR_1",
+  "ext_flag_n": 1084,
+  "emerald_script": "Route119_EventScript_ItemElixir"
+ },
+ {
+  "map": "Route119",
+  "x": 25,
+  "y": 76,
+  "item": "ITEM_LEAF_STONE",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_119_LEAF_STONE",
+  "ext_flag_n": 1085,
+  "emerald_script": "Route119_EventScript_ItemLeafStone"
+ },
+ {
+  "map": "Route119",
+  "x": 8,
+  "y": 18,
+  "item": "ITEM_RARE_CANDY",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_119_RARE_CANDY",
+  "ext_flag_n": 1086,
+  "emerald_script": "Route119_EventScript_ItemRareCandy"
+ },
+ {
+  "map": "Route119",
+  "x": 33,
+  "y": 117,
+  "item": "ITEM_HYPER_POTION",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_119_HYPER_POTION_1",
+  "ext_flag_n": 1087,
+  "emerald_script": "Route119_EventScript_ItemHyperPotion"
+ },
+ {
+  "map": "Route119",
+  "x": 3,
+  "y": 56,
+  "item": "ITEM_HYPER_POTION",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_119_HYPER_POTION_2",
+  "ext_flag_n": 1088,
+  "emerald_script": "Route119_EventScript_ItemHyperPotion2"
+ },
+ {
+  "map": "Route119",
+  "x": 19,
+  "y": 5,
+  "item": "ITEM_NUGGET",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_119_NUGGET",
+  "ext_flag_n": 1089,
+  "emerald_script": "Route119_EventScript_ItemNugget"
+ },
+ {
+  "map": "Route119",
+  "x": 24,
+  "y": 42,
+  "item": "ITEM_ELIXIR",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_119_ELIXIR_2",
+  "ext_flag_n": 1090,
+  "emerald_script": "Route119_EventScript_ItemElixir2"
+ },
+ {
+  "map": "Route120",
+  "x": 20,
+  "y": 55,
+  "item": "ITEM_NUGGET",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_120_NUGGET",
+  "ext_flag_n": 1091,
+  "emerald_script": "Route120_EventScript_ItemNugget"
+ },
+ {
+  "map": "Route120",
+  "x": 7,
+  "y": 89,
+  "item": "ITEM_FULL_HEAL",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_120_FULL_HEAL",
+  "ext_flag_n": 1093,
+  "emerald_script": "Route120_EventScript_ItemFullHeal"
+ },
+ {
+  "map": "Route120",
+  "x": 22,
+  "y": 13,
+  "item": "ITEM_NEST_BALL",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_120_NEST_BALL",
+  "ext_flag_n": 1094,
+  "emerald_script": "Route120_EventScript_ItemNestBall"
+ },
+ {
+  "map": "Route120",
+  "x": 23,
+  "y": 82,
+  "item": "ITEM_HYPER_POTION",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_120_HYPER_POTION",
+  "ext_flag_n": 1095,
+  "emerald_script": "Route120_EventScript_ItemHyperPotion"
+ },
+ {
+  "map": "Route120",
+  "x": 24,
+  "y": 33,
+  "item": "ITEM_REVIVE",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_120_REVIVE",
+  "ext_flag_n": 1098,
+  "emerald_script": "Route120_EventScript_ItemRevive"
+ },
+ {
+  "map": "Route121",
+  "x": 55,
+  "y": 10,
+  "item": "ITEM_CARBOS",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_121_CARBOS",
+  "ext_flag_n": 1101,
+  "emerald_script": "Route121_EventScript_ItemCarbos"
+ },
+ {
+  "map": "Route121",
+  "x": 60,
+  "y": 10,
+  "item": "ITEM_REVIVE",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_121_REVIVE",
+  "ext_flag_n": 1103,
+  "emerald_script": "Route121_EventScript_ItemRevive"
+ },
+ {
+  "map": "Route121",
+  "x": 38,
+  "y": 13,
+  "item": "ITEM_ZINC",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_121_ZINC",
+  "ext_flag_n": 1104,
+  "emerald_script": "Route121_EventScript_ItemZinc"
+ },
+ {
+  "map": "Route123",
+  "x": 31,
+  "y": 8,
+  "item": "ITEM_CALCIUM",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_123_CALCIUM",
+  "ext_flag_n": 1108,
+  "emerald_script": "Route123_EventScript_ItemCalcium"
+ },
+ {
+  "map": "Route123",
+  "x": 27,
+  "y": 18,
+  "item": "ITEM_ULTRA_BALL",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_123_ULTRA_BALL",
+  "ext_flag_n": 1109,
+  "emerald_script": "Route123_EventScript_ItemUltraBall"
+ },
+ {
+  "map": "Route123",
+  "x": 75,
+  "y": 9,
+  "item": "ITEM_ELIXIR",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_123_ELIXIR",
+  "ext_flag_n": 1110,
+  "emerald_script": "Route123_EventScript_ItemElixir"
+ },
+ {
+  "map": "Route123",
+  "x": 43,
+  "y": 15,
+  "item": "ITEM_PP_UP",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_123_PP_UP",
+  "ext_flag_n": 1111,
+  "emerald_script": "Route123_EventScript_ItemPPUp"
+ },
+ {
+  "map": "Route123",
+  "x": 57,
+  "y": 16,
+  "item": "ITEM_REVIVAL_HERB",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_123_REVIVAL_HERB",
+  "ext_flag_n": 1112,
+  "emerald_script": "Route123_EventScript_ItemRevivalHerb"
+ },
+ {
+  "map": "Route124",
+  "x": 28,
+  "y": 12,
+  "item": "ITEM_RED_SHARD",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_124_RED_SHARD",
+  "ext_flag_n": 1113,
+  "emerald_script": "Route124_EventScript_ItemRedShard"
+ },
+ {
+  "map": "Route124",
+  "x": 31,
+  "y": 53,
+  "item": "ITEM_BLUE_SHARD",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_124_BLUE_SHARD",
+  "ext_flag_n": 1114,
+  "emerald_script": "Route124_EventScript_ItemBlueShard"
+ },
+ {
+  "map": "Route124",
+  "x": 58,
+  "y": 11,
+  "item": "ITEM_YELLOW_SHARD",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_124_YELLOW_SHARD",
+  "ext_flag_n": 1115,
+  "emerald_script": "Route124_EventScript_ItemYellowShard"
+ },
+ {
+  "map": "Route124",
+  "x": 38,
+  "y": 64,
+  "item": "ITEM_RED_SHARD",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_134_RED_SHARD",
+  "ext_flag_n": 1116,
+  "emerald_script": "Route124_EventScript_ItemRedShard2"
+ },
+ {
+  "map": "Route125",
+  "x": 46,
+  "y": 17,
+  "item": "ITEM_BIG_PEARL",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_125_BIG_PEARL",
+  "ext_flag_n": 1117,
+  "emerald_script": "Route125_EventScript_ItemBigPearl"
+ },
+ {
+  "map": "Route125",
+  "x": 10,
+  "y": 22,
+  "item": "ITEM_YELLOW_SHARD",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_125_YELLOW_SHARD",
+  "ext_flag_n": 1118,
+  "emerald_script": "Route125_EventScript_ItemYellowShard"
+ },
+ {
+  "map": "Route126",
+  "x": 14,
+  "y": 1,
+  "item": "ITEM_GREEN_SHARD",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_126_GREEN_SHARD",
+  "ext_flag_n": 1119,
+  "emerald_script": "Route126_EventScript_ItemGreenShard"
+ },
+ {
+  "map": "Route127",
+  "x": 14,
+  "y": 6,
+  "item": "ITEM_ZINC",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_127_ZINC",
+  "ext_flag_n": 1120,
+  "emerald_script": "Route127_EventScript_ItemZinc"
+ },
+ {
+  "map": "Route127",
+  "x": 64,
+  "y": 39,
+  "item": "ITEM_CARBOS",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_127_CARBOS",
+  "ext_flag_n": 1121,
+  "emerald_script": "Route127_EventScript_ItemCarbos"
+ },
+ {
+  "map": "Route127",
+  "x": 13,
+  "y": 20,
+  "item": "ITEM_RARE_CANDY",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_127_RARE_CANDY",
+  "ext_flag_n": 1122,
+  "emerald_script": "Route127_EventScript_ItemRareCandy"
+ },
+ {
+  "map": "Route128",
+  "x": 71,
+  "y": 29,
+  "item": "ITEM_YELLOW_SHARD",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_128_YELLOW_SHARD",
+  "ext_flag_n": 1123,
+  "emerald_script": "Route128_EventScript_ItemYellowShard"
+ },
+ {
+  "map": "Route132",
+  "x": 10,
+  "y": 11,
+  "item": "ITEM_RARE_CANDY",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_132_RARE_CANDY",
+  "ext_flag_n": 1124,
+  "emerald_script": "Route132_EventScript_ItemRareCandy"
+ },
+ {
+  "map": "Route132",
+  "x": 20,
+  "y": 27,
+  "item": "ITEM_PROTEIN",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_132_PROTEIN",
+  "ext_flag_n": 1125,
+  "emerald_script": "Route132_EventScript_ItemProtein"
+ },
+ {
+  "map": "Route132",
+  "x": 52,
+  "y": 33,
+  "item": "ITEM_GREEN_SHARD",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_132_GREEN_SHARD",
+  "ext_flag_n": 1126,
+  "emerald_script": "Route132_EventScript_ItemGreenShard"
+ },
+ {
+  "map": "Route133",
+  "x": 53,
+  "y": 12,
+  "item": "ITEM_BIG_PEARL",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_133_BIG_PEARL",
+  "ext_flag_n": 1127,
+  "emerald_script": "Route133_EventScript_ItemBigPearl"
+ },
+ {
+  "map": "Route133",
+  "x": 8,
+  "y": 10,
+  "item": "ITEM_STAR_PIECE",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_133_STAR_PIECE",
+  "ext_flag_n": 1128,
+  "emerald_script": "Route133_EventScript_ItemStarPiece"
+ },
+ {
+  "map": "Route133",
+  "x": 48,
+  "y": 28,
+  "item": "ITEM_MAX_REVIVE",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_133_MAX_REVIVE",
+  "ext_flag_n": 1129,
+  "emerald_script": "Route133_EventScript_ItemMaxRevive"
+ },
+ {
+  "map": "Route134",
+  "x": 50,
+  "y": 17,
+  "item": "ITEM_CARBOS",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_134_CARBOS",
+  "ext_flag_n": 1130,
+  "emerald_script": "Route134_EventScript_ItemCarbos"
+ },
+ {
+  "map": "Route134",
+  "x": 22,
+  "y": 27,
+  "item": "ITEM_STAR_PIECE",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_134_STAR_PIECE",
+  "ext_flag_n": 1131,
+  "emerald_script": "Route134_EventScript_ItemStarPiece"
+ },
+ {
+  "map": "Route134",
+  "x": 24,
+  "y": 11,
+  "item": "ITEM_BLUE_SHARD",
+  "qty": "1",
+  "flag": "FLAG_ITEM_ROUTE_134_BLUE_SHARD",
+  "ext_flag_n": 1132,
+  "emerald_script": "Route134_EventScript_ItemBlueShard"
+ }
+]

@@ -1,0 +1,902 @@
+{
+ "connections": 112,
+ "bad": [],
+ "rows": [
+  {
+   "from": "LittlerootTown",
+   "dir": "up",
+   "to": "Route101",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "OldaleTown",
+   "dir": "up",
+   "to": "Route103",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "OldaleTown",
+   "dir": "down",
+   "to": "Route101",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "OldaleTown",
+   "dir": "left",
+   "to": "Route102",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "PetalburgCity",
+   "dir": "left",
+   "to": "Route104",
+   "offset": -50,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "PetalburgCity",
+   "dir": "right",
+   "to": "Route102",
+   "offset": 10,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "RustboroCity",
+   "dir": "up",
+   "to": "Route115",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "RustboroCity",
+   "dir": "down",
+   "to": "Route104",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "RustboroCity",
+   "dir": "right",
+   "to": "Route116",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "DewfordTown",
+   "dir": "up",
+   "to": "Route106",
+   "offset": -60,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "DewfordTown",
+   "dir": "right",
+   "to": "Route107",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "SlateportCity",
+   "dir": "up",
+   "to": "Route110",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "SlateportCity",
+   "dir": "down",
+   "to": "Route109",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "SlateportCity",
+   "dir": "right",
+   "to": "Route134",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "MauvilleCity",
+   "dir": "up",
+   "to": "Route111",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "MauvilleCity",
+   "dir": "down",
+   "to": "Route110",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "MauvilleCity",
+   "dir": "left",
+   "to": "Route117",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "MauvilleCity",
+   "dir": "right",
+   "to": "Route118",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "VerdanturfTown",
+   "dir": "up",
+   "to": "Route116",
+   "offset": -80,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "VerdanturfTown",
+   "dir": "right",
+   "to": "Route117",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "FallarborTown",
+   "dir": "left",
+   "to": "Route114",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "FallarborTown",
+   "dir": "right",
+   "to": "Route113",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "LavaridgeTown",
+   "dir": "right",
+   "to": "Route112",
+   "offset": -40,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "FortreeCity",
+   "dir": "left",
+   "to": "Route119",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "FortreeCity",
+   "dir": "right",
+   "to": "Route120",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "LilycoveCity",
+   "dir": "left",
+   "to": "Route121",
+   "offset": 10,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "LilycoveCity",
+   "dir": "right",
+   "to": "Route124",
+   "offset": -10,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "MossdeepCity",
+   "dir": "up",
+   "to": "Route125",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "MossdeepCity",
+   "dir": "down",
+   "to": "Route127",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "MossdeepCity",
+   "dir": "left",
+   "to": "Route124",
+   "offset": -40,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "PacifidlogTown",
+   "dir": "left",
+   "to": "Route132",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "PacifidlogTown",
+   "dir": "right",
+   "to": "Route131",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "EverGrandeCity",
+   "dir": "left",
+   "to": "Route128",
+   "offset": 40,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route101",
+   "dir": "up",
+   "to": "OldaleTown",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route101",
+   "dir": "down",
+   "to": "LittlerootTown",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route102",
+   "dir": "left",
+   "to": "PetalburgCity",
+   "offset": -10,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route102",
+   "dir": "right",
+   "to": "OldaleTown",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route103",
+   "dir": "down",
+   "to": "OldaleTown",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route103",
+   "dir": "right",
+   "to": "Route110",
+   "offset": -60,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route104",
+   "dir": "up",
+   "to": "RustboroCity",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route104",
+   "dir": "down",
+   "to": "Route105",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route104",
+   "dir": "right",
+   "to": "PetalburgCity",
+   "offset": 50,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route105",
+   "dir": "up",
+   "to": "Route104",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route105",
+   "dir": "down",
+   "to": "Route106",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route106",
+   "dir": "up",
+   "to": "Route105",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route106",
+   "dir": "down",
+   "to": "DewfordTown",
+   "offset": 60,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route107",
+   "dir": "left",
+   "to": "DewfordTown",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route107",
+   "dir": "right",
+   "to": "Route108",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route108",
+   "dir": "left",
+   "to": "Route107",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route108",
+   "dir": "right",
+   "to": "Route109",
+   "offset": -40,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route109",
+   "dir": "up",
+   "to": "SlateportCity",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route109",
+   "dir": "left",
+   "to": "Route108",
+   "offset": 40,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route110",
+   "dir": "up",
+   "to": "MauvilleCity",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route110",
+   "dir": "down",
+   "to": "SlateportCity",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route110",
+   "dir": "left",
+   "to": "Route103",
+   "offset": 60,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route111",
+   "dir": "down",
+   "to": "MauvilleCity",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route111",
+   "dir": "left",
+   "to": "Route113",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route111",
+   "dir": "left",
+   "to": "Route112",
+   "offset": 20,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route112",
+   "dir": "up",
+   "to": "Route113",
+   "offset": -60,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route112",
+   "dir": "left",
+   "to": "LavaridgeTown",
+   "offset": 40,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route112",
+   "dir": "right",
+   "to": "Route111",
+   "offset": -20,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route113",
+   "dir": "down",
+   "to": "Route112",
+   "offset": 60,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route113",
+   "dir": "left",
+   "to": "FallarborTown",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route113",
+   "dir": "right",
+   "to": "Route111",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route114",
+   "dir": "left",
+   "to": "Route115",
+   "offset": 40,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route114",
+   "dir": "right",
+   "to": "FallarborTown",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route115",
+   "dir": "down",
+   "to": "RustboroCity",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route115",
+   "dir": "right",
+   "to": "Route114",
+   "offset": -40,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route116",
+   "dir": "down",
+   "to": "VerdanturfTown",
+   "offset": 80,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route116",
+   "dir": "left",
+   "to": "RustboroCity",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route117",
+   "dir": "left",
+   "to": "VerdanturfTown",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route117",
+   "dir": "right",
+   "to": "MauvilleCity",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route118",
+   "dir": "up",
+   "to": "Route119",
+   "offset": 40,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route118",
+   "dir": "left",
+   "to": "MauvilleCity",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route118",
+   "dir": "right",
+   "to": "Route123",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route119",
+   "dir": "down",
+   "to": "Route118",
+   "offset": -40,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route119",
+   "dir": "right",
+   "to": "FortreeCity",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route120",
+   "dir": "left",
+   "to": "FortreeCity",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route120",
+   "dir": "right",
+   "to": "Route121",
+   "offset": 80,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route121",
+   "dir": "down",
+   "to": "Route122",
+   "offset": 20,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route121",
+   "dir": "left",
+   "to": "Route120",
+   "offset": -80,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route121",
+   "dir": "right",
+   "to": "LilycoveCity",
+   "offset": -10,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route122",
+   "dir": "up",
+   "to": "Route121",
+   "offset": -20,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route122",
+   "dir": "down",
+   "to": "Route123",
+   "offset": -100,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route123",
+   "dir": "up",
+   "to": "Route122",
+   "offset": 100,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route123",
+   "dir": "left",
+   "to": "Route118",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route124",
+   "dir": "down",
+   "to": "Route126",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route124",
+   "dir": "left",
+   "to": "LilycoveCity",
+   "offset": 10,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route124",
+   "dir": "right",
+   "to": "Route125",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route124",
+   "dir": "right",
+   "to": "MossdeepCity",
+   "offset": 40,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route125",
+   "dir": "down",
+   "to": "MossdeepCity",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route125",
+   "dir": "left",
+   "to": "Route124",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route126",
+   "dir": "up",
+   "to": "Route124",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route126",
+   "dir": "right",
+   "to": "Route127",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route127",
+   "dir": "up",
+   "to": "MossdeepCity",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route127",
+   "dir": "down",
+   "to": "Route128",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route127",
+   "dir": "left",
+   "to": "Route126",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route128",
+   "dir": "up",
+   "to": "Route127",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route128",
+   "dir": "down",
+   "to": "Route129",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route128",
+   "dir": "right",
+   "to": "EverGrandeCity",
+   "offset": -40,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route129",
+   "dir": "up",
+   "to": "Route128",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route129",
+   "dir": "left",
+   "to": "Route130",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route130",
+   "dir": "left",
+   "to": "Route131",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route130",
+   "dir": "right",
+   "to": "Route129",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route131",
+   "dir": "left",
+   "to": "PacifidlogTown",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route131",
+   "dir": "right",
+   "to": "Route130",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route132",
+   "dir": "left",
+   "to": "Route133",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route132",
+   "dir": "right",
+   "to": "PacifidlogTown",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route133",
+   "dir": "left",
+   "to": "Route134",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route133",
+   "dir": "right",
+   "to": "Route132",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route134",
+   "dir": "left",
+   "to": "SlateportCity",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  },
+  {
+   "from": "Route134",
+   "dir": "right",
+   "to": "Route133",
+   "offset": 0,
+   "ok": true,
+   "why": ""
+  }
+ ]
+}
