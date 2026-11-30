@@ -1991,6 +1991,7 @@
 #define FLAG_BEASTS_FOUGHT_RAIKOU       FLAG_EXT_GENERAL(854)
 #define FLAG_BEASTS_FOUGHT_ENTEI        FLAG_EXT_GENERAL(855)
 #define FLAG_BEASTS_HIDE_EUSINE         FLAG_EXT_GENERAL(856) // Eusine outside the Burned Tower (Ecruteak): appears once the beasts are released
+#define FLAG_BEASTS_SAW_SUICUNE_RUN     FLAG_EXT_GENERAL(857) // Suicune's lake-run scene has played once; later visits get the short shimmer
 // ---- v3-beast-story flags END ----
 // ---- v3-item-followups flags ----
 #define FLAG_JITEM_TRADED_RED_SCALE                  FLAG_EXT_GENERAL(832)  // Mr. POKeMON swapped the RED SCALE for a LUCKY EGG

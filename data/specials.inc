@@ -467,4 +467,5 @@ gSpecials::
 	def_special DrawSeagallopListMenu
 	def_special GetSelectedSeagallopListItem
 	def_special CreateRedGyarados
+	def_special SuicuneShimmerBlend
 gSpecialsEnd::

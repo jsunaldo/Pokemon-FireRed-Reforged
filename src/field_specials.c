@@ -2593,3 +2593,15 @@ bool8 IsNationalDexPostgame(void)
 {
     return IsNationalPokedexEnabled() && FlagGet(FLAG_SYS_GAME_CLEAR);
 }
+
+// v3 Suicune encounter scene (MtSilver_SuicuneGrotto). Starts a gradual palette blend task, no new buffers.
+// VAR_0x8004 = 0 whole screen toward white, 1 the lake water (BG palettes 4 and 6 of HnsJohtoNorthEast) toward silver-blue.
+// VAR_0x8005 = start coeff (0-16), VAR_0x8006 = target coeff, VAR_0x8007 = frames per step minus one.
+// Coeff 0 restores the true palette, so a fade back always ends exactly on the map's own colours.
+void SuicuneShimmerBlend(void)
+{
+    u32 mask = (gSpecialVar_0x8004 == 1) ? 0x50 : PALETTES_ALL;
+    u16 color = (gSpecialVar_0x8004 == 1) ? RGB(24, 29, 31) : RGB_WHITE;
+
+    BlendPalettesGradually(mask, gSpecialVar_0x8007, gSpecialVar_0x8005, gSpecialVar_0x8006, color, 0, 6);
+}
