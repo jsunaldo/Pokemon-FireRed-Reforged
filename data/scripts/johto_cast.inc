@@ -1,77 +1,79 @@
-@ v3 Johto cast (branch v3-johto-cast): optional post-arrival battles with Gold (Tin Tower 8F), Silver (Dragon's Den
+@ v3 Johto cast (branch v3-johto-cast): optional post-arrival battles with Gold (Azalea Town), Silver (Dragon's Den
 @ Cavern, at the west end of the shrine bridge) and Prof. Elm (New Bark Town lab). Rematch-style: the ace sits at the level cap (JohtoCastScaleLevel).
 @ A win sets a cooldown flag; each map's OnTransition clears it, so leaving and coming back re-opens the battle.
 @ Elm gives no starter.
 
-@ ---------------------------------------------------------------- Gold, Tin Tower 8F (corridor to the roof warp)
-@ Gold stands in the 1-tile corridor in front of the roof warp. A win hides him (FLAG_CAST_GOLD_COOLDOWN is also his
-@ hide flag) so the corridor opens; entering 8F from below shows him again. Arriving from the roof (player in the
-@ pocket west of the corridor, x < 7) keeps him hidden so nobody is walled in.
-TinTower_8F_OnTransition::
-	getplayerxy VAR_0x8004, VAR_0x8005
-	goto_if_lt VAR_0x8004, 7, TinTower_8F_GoldStayHidden
+@ ---------------------------------------------------------------- Gold, Azalea Town (by the Slowpoke Well)
+AzaleaTown_OnTransition::
 	clearflag FLAG_CAST_GOLD_COOLDOWN
 	end
 
-TinTower_8F_GoldStayHidden::
-	setflag FLAG_CAST_GOLD_COOLDOWN
-	end
-
-TinTower_8F_EventScript_Gold::
+AzaleaTown_EventScript_Gold::
 	lock
 	faceplayer
-	goto_if_set FLAG_CAST_GOLD_MET, TinTower_8F_EventScript_GoldAgain
-	msgbox TinTower_8F_Text_GoldIntro, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, NO, TinTower_8F_EventScript_GoldDecline
-	goto TinTower_8F_EventScript_GoldBattle
+	goto_if_set FLAG_CAST_GOLD_COOLDOWN, AzaleaTown_EventScript_GoldCooldown
+	goto_if_set FLAG_CAST_GOLD_MET, AzaleaTown_EventScript_GoldAgain
+	msgbox AzaleaTown_Text_GoldIntro, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, AzaleaTown_EventScript_GoldDecline
+	goto AzaleaTown_EventScript_GoldBattle
 
-TinTower_8F_EventScript_GoldAgain::
-	msgbox TinTower_8F_Text_GoldAgain, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, NO, TinTower_8F_EventScript_GoldDecline
-TinTower_8F_EventScript_GoldBattle::
-	trainerbattle_no_intro TRAINER_CAST_GOLD, TinTower_8F_Text_GoldDefeat
+AzaleaTown_EventScript_GoldAgain::
+	msgbox AzaleaTown_Text_GoldAgain, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, AzaleaTown_EventScript_GoldDecline
+AzaleaTown_EventScript_GoldBattle::
+	trainerbattle_no_intro TRAINER_CAST_GOLD, AzaleaTown_Text_GoldDefeat
 	setflag FLAG_CAST_GOLD_MET
-	msgbox TinTower_8F_Text_GoldAfter, MSGBOX_DEFAULT
-	closemessage
 	setflag FLAG_CAST_GOLD_COOLDOWN
-	removeobject LOCALID_CAST_GOLD
+	msgbox AzaleaTown_Text_GoldAfter, MSGBOX_DEFAULT
+	goto AzaleaTown_EventScript_GoldEnd
+
+AzaleaTown_EventScript_GoldDecline::
+	msgbox AzaleaTown_Text_GoldDecline, MSGBOX_DEFAULT
+	goto AzaleaTown_EventScript_GoldEnd
+
+AzaleaTown_EventScript_GoldCooldown::
+	msgbox AzaleaTown_Text_GoldCooldown, MSGBOX_DEFAULT
+AzaleaTown_EventScript_GoldEnd::
+	turnobject LOCALID_CAST_GOLD, DIR_WEST
 	release
 	end
 
-TinTower_8F_EventScript_GoldDecline::
-	msgbox TinTower_8F_Text_GoldDecline, MSGBOX_DEFAULT
-	release
-	end
-
-TinTower_8F_Text_GoldIntro:
+AzaleaTown_Text_GoldIntro:
 	.string "I'm GOLD, from NEW BARK TOWN.\p"
-	.string "HO-OH's roof is just up those\n"
-	.string "stairs. I can feel it up there.\p"
+	.string "I chased TEAM ROCKET out of the\n"
+	.string "SLOWPOKE WELL. They were chopping\l"
+	.string "off SLOWPOKE TAILs. Can you\l"
+	.string "believe it?\p"
 	.string "And you're the CHAMPION of KANTO!\n"
-	.string "I've heard all about you.\p"
-	.string "Before you climb to the roof, show\n"
-	.string "me what you've got. My team has all\l"
-	.string "three of PROF. ELM's starters.\p"
-	.string "Ready?$"
+	.string "I've been dying to battle you.\p"
+	.string "All three starters PROF. ELM gives\n"
+	.string "out are with me. Ready?$"
 
-TinTower_8F_Text_GoldAgain:
+AzaleaTown_Text_GoldAgain:
 	.string "GOLD: Hey, CHAMPION!\n"
-	.string "Back for another round before\l"
-	.string "the roof?$"
+	.string "My team's rested up. Ready for\l"
+	.string "another round?$"
 
-TinTower_8F_Text_GoldDefeat:
+AzaleaTown_Text_GoldDefeat:
 	.string "Whoa! You really are the CHAMP!$"
 
-TinTower_8F_Text_GoldAfter:
+AzaleaTown_Text_GoldAfter:
 	.string "GOLD: That was awesome!\p"
 	.string "My team still has plenty to learn.\n"
-	.string "Go on up. HO-OH is waiting.\p"
-	.string "I'll be back on this floor next\n"
-	.string "time you climb.$"
+	.string "Come find me after you've been\l"
+	.string "around JOHTO a while. I'll be\l"
+	.string "ready.$"
 
-TinTower_8F_Text_GoldDecline:
-	.string "GOLD: No problem. Whenever you're\n"
-	.string "ready, CHAMPION.$"
+AzaleaTown_Text_GoldDecline:
+	.string "GOLD: No problem. I'll be here\n"
+	.string "by the WELL whenever you want to\l"
+	.string "battle.$"
+
+AzaleaTown_Text_GoldCooldown:
+	.string "GOLD: My POKéMON need a breather\n"
+	.string "after that one!\p"
+	.string "Take a lap around town and come\n"
+	.string "back for another battle.$"
 
 @ ---------------------------------------------------------------- Silver, Dragon's Den Cavern (west end of the shrine bridge)
 DragonsDen_Cavern_OnTransition::

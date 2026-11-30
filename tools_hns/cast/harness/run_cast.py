@@ -93,7 +93,7 @@ def expected(party, cap):
     lv = data_levels(party); peak = max(lv)
     return [max(2, min(100, cap - (peak - l))) for l in lv]
 NPCS = [
-    ('GOLD',   'TinTower_8F',       (8, 11),  'LEFT',  'sParty_CastGold'),
+    ('GOLD',   'AzaleaTown',        (52, 9),  'RIGHT', 'sParty_CastGold'),
     ('SILVER', 'DragonsDen_Cavern', (24, 48), 'UP',    'sParty_CastSilver'),
     ('ELM',    'NewBarkTown_Lab',   (6, 4),   'UP',    'sParty_CastElm'),
 ]
@@ -128,6 +128,11 @@ def main():
               set_caps(8, 3, False); command(15, tid); cap3 = S()['res'][1]
               r = battle(n, mp, pos, face)
               check('%s_repeat_ace_uncapped%d' % (n, cap3), r is not None and r[0] == expected(party, cap3) and max(r[0]) == 100, 'got %s expected %s' % (r and r[0], expected(party, cap3)))
+        if not only or 'SILVER' in only:
+            # Silver sits on the west end of the shrine bridge: the bridge must still be enterable from the east end
+            goto('DragonsDen_Cavern', 38, 47)
+            poke(GKEYS, LEFT.to_bytes(2, 'little')); time.sleep(1.2); poke(GKEYS, (0).to_bytes(2, 'little')); time.sleep(0.5)
+            s = S(); check('silver_bridge_east_end_open', s['x'] < 38, 'east end (38,47) pressing LEFT -> (%d,%d)' % (s['x'], s['y']))
     finally:
         jt.stop()
     bad = [k for k, v in RES.items() if not v['ok']]
