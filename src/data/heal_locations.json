@@ -247,6 +247,134 @@
       "y": 15,
       "respawn_map": "MAP_MT_SILVER_POKEMON_CENTER",
       "respawn_npc": "LOCALID_JOHTO_MT_SILVER_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_HOENN_OLDALE",
+      "map": "MAP_OLDALE_TOWN",
+      "x": 6,
+      "y": 17,
+      "respawn_map": "MAP_OLDALE_TOWN_POKEMON_CENTER_1F",
+      "respawn_npc": "LOCALID_HOENN_OLDALE_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_HOENN_PETALBURG",
+      "map": "MAP_PETALBURG_CITY",
+      "x": 20,
+      "y": 17,
+      "respawn_map": "MAP_PETALBURG_CITY_POKEMON_CENTER_1F",
+      "respawn_npc": "LOCALID_HOENN_PETALBURG_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_HOENN_RUSTBORO",
+      "map": "MAP_RUSTBORO_CITY",
+      "x": 16,
+      "y": 39,
+      "respawn_map": "MAP_RUSTBORO_CITY_POKEMON_CENTER_1F",
+      "respawn_npc": "LOCALID_HOENN_RUSTBORO_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_HOENN_DEWFORD",
+      "map": "MAP_DEWFORD_TOWN",
+      "x": 2,
+      "y": 11,
+      "respawn_map": "MAP_DEWFORD_TOWN_POKEMON_CENTER_1F",
+      "respawn_npc": "LOCALID_HOENN_DEWFORD_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_HOENN_SLATEPORT",
+      "map": "MAP_SLATEPORT_CITY",
+      "x": 19,
+      "y": 20,
+      "respawn_map": "MAP_SLATEPORT_CITY_POKEMON_CENTER_1F",
+      "respawn_npc": "LOCALID_HOENN_SLATEPORT_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_HOENN_MAUVILLE",
+      "map": "MAP_MAUVILLE_CITY",
+      "x": 22,
+      "y": 6,
+      "respawn_map": "MAP_MAUVILLE_CITY_POKEMON_CENTER_1F",
+      "respawn_npc": "LOCALID_HOENN_MAUVILLE_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_HOENN_VERDANTURF",
+      "map": "MAP_VERDANTURF_TOWN",
+      "x": 16,
+      "y": 4,
+      "respawn_map": "MAP_VERDANTURF_TOWN_POKEMON_CENTER_1F",
+      "respawn_npc": "LOCALID_HOENN_VERDANTURF_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_HOENN_FALLARBOR",
+      "map": "MAP_FALLARBOR_TOWN",
+      "x": 14,
+      "y": 8,
+      "respawn_map": "MAP_FALLARBOR_TOWN_POKEMON_CENTER_1F",
+      "respawn_npc": "LOCALID_HOENN_FALLARBOR_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_HOENN_LAVARIDGE",
+      "map": "MAP_LAVARIDGE_TOWN",
+      "x": 9,
+      "y": 7,
+      "respawn_map": "MAP_LAVARIDGE_TOWN_POKEMON_CENTER_1F",
+      "respawn_npc": "LOCALID_HOENN_LAVARIDGE_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_HOENN_FORTREE",
+      "map": "MAP_FORTREE_CITY",
+      "x": 5,
+      "y": 7,
+      "respawn_map": "MAP_FORTREE_CITY_POKEMON_CENTER_1F",
+      "respawn_npc": "LOCALID_HOENN_FORTREE_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_HOENN_LILYCOVE",
+      "map": "MAP_LILYCOVE_CITY",
+      "x": 24,
+      "y": 15,
+      "respawn_map": "MAP_LILYCOVE_CITY_POKEMON_CENTER_1F",
+      "respawn_npc": "LOCALID_HOENN_LILYCOVE_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_HOENN_MOSSDEEP",
+      "map": "MAP_MOSSDEEP_CITY",
+      "x": 28,
+      "y": 17,
+      "respawn_map": "MAP_MOSSDEEP_CITY_POKEMON_CENTER_1F",
+      "respawn_npc": "LOCALID_HOENN_MOSSDEEP_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_HOENN_SOOTOPOLIS",
+      "map": "MAP_SOOTOPOLIS_CITY",
+      "x": 43,
+      "y": 32,
+      "respawn_map": "MAP_SOOTOPOLIS_CITY_POKEMON_CENTER_1F",
+      "respawn_npc": "LOCALID_HOENN_SOOTOPOLIS_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_HOENN_PACIFIDLOG",
+      "map": "MAP_PACIFIDLOG_TOWN",
+      "x": 8,
+      "y": 16,
+      "respawn_map": "MAP_PACIFIDLOG_TOWN_POKEMON_CENTER_1F",
+      "respawn_npc": "LOCALID_HOENN_PACIFIDLOG_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_HOENN_EVER_GRANDE",
+      "map": "MAP_EVER_GRANDE_CITY",
+      "x": 27,
+      "y": 49,
+      "respawn_map": "MAP_EVER_GRANDE_CITY_POKEMON_CENTER_1F",
+      "respawn_npc": "LOCALID_HOENN_EVER_GRANDE_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_HOENN_EVER_GRANDE_LEAGUE",
+      "map": "MAP_EVER_GRANDE_CITY_POKEMON_LEAGUE_1F",
+      "x": 9,
+      "y": 9,
+      "respawn_map": "MAP_EVER_GRANDE_CITY_POKEMON_LEAGUE_1F",
+      "respawn_npc": "LOCALID_HOENN_EVER_GRANDE_LEAGUE_NURSE"
     }
   ]
 }

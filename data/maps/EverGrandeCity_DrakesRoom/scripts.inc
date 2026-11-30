@@ -13,14 +13,14 @@ EverGrandeCity_DrakesRoom_EventScript_SetExitDoorOpen::
 	setmetatile 6, 1, 942, FALSE
 	setmetatile 6, 2, 943, FALSE
 	setmetatile 0, 2, 950, TRUE
-	setmetatile 2, 2, 950, TRUE
-	setmetatile 4, 2, 950, TRUE
-	setmetatile 9, 2, 949, TRUE
-	setmetatile 11, 2, 949, TRUE
 	setmetatile 1, 2, 949, TRUE
+	setmetatile 2, 2, 950, TRUE
 	setmetatile 3, 2, 949, TRUE
+	setmetatile 4, 2, 950, TRUE
 	setmetatile 8, 2, 949, TRUE
+	setmetatile 9, 2, 950, TRUE
 	setmetatile 10, 2, 949, TRUE
+	setmetatile 11, 2, 950, TRUE
 	setmetatile 12, 2, 949, TRUE
 	return
 
@@ -83,14 +83,14 @@ EverGrandeCity_DrakesRoom_EventScript_Defeated::
 	setmetatile 6, 1, 942, FALSE
 	setmetatile 6, 2, 943, FALSE
 	setmetatile 0, 2, 950, TRUE
-	setmetatile 2, 2, 950, TRUE
-	setmetatile 4, 2, 950, TRUE
-	setmetatile 9, 2, 949, TRUE
-	setmetatile 11, 2, 949, TRUE
 	setmetatile 1, 2, 949, TRUE
+	setmetatile 2, 2, 950, TRUE
 	setmetatile 3, 2, 949, TRUE
+	setmetatile 4, 2, 950, TRUE
 	setmetatile 8, 2, 949, TRUE
+	setmetatile 9, 2, 950, TRUE
 	setmetatile 10, 2, 949, TRUE
+	setmetatile 11, 2, 950, TRUE
 	setmetatile 12, 2, 949, TRUE
 	special DrawWholeMapView
 	msgbox EverGrandeCity_DrakesRoom_Text_PostBattleSpeech, MSGBOX_DEFAULT

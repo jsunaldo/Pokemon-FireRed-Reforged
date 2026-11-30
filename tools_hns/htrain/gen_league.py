@@ -51,10 +51,8 @@ def open_door_lines(ids, champion=False):
     f, o = ("OpenDoorChampion_Frame", "OpenDoorChampion_Opening") if champion else ("OpenDoor_Frame", "OpenDoor_Opening")
     s = setm(6, 1, ids, f, "FALSE") + setm(6, 2, ids, o, "FALSE")
     if not champion:
-        for x in (0, 2, 4, 9, 11):
-            s += setm(x, 2, ids, "RightSpotlightOff" if x % 2 == 0 else "LeftSpotlightOff", "TRUE")
-        for x in (1, 3, 8, 10, 12):
-            s += setm(x, 2, ids, "LeftSpotlightOff", "TRUE")
+        for x, side in ((0, "Right"), (1, "Left"), (2, "Right"), (3, "Left"), (4, "Right"), (8, "Left"), (9, "Right"), (10, "Left"), (11, "Right"), (12, "Left")):
+            s += setm(x, 2, ids, side + "SpotlightOff", "TRUE")
     return s
 
 def close_entry_lines(ids):

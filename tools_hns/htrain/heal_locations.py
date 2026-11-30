@@ -33,29 +33,20 @@ def edit(path, fn):
 def mapmacro(m):
     return "MAP_" + re.sub(r"(?<![_0-9])(?<!^)([A-Z])", r"_\1", m).upper()
 
-def enum_edit(s):
-    if "HEAL_LOCATION_HOENN_OLDALE" in s:
-        return s
-    add = "".join("    HEAL_LOCATION_HOENN_%s,\n" % k for k, *_ in CENTERS)
-    return s.replace("    NUM_HEAL_LOCATIONS", add + "    NUM_HEAL_LOCATIONS", 1)
+def json_edit():
+    """src/data/heal_locations.json is the source: include/constants/heal_locations.h and src/data/heal_locations.h are generated from it"""
+    p = ROOT + "/src/data/heal_locations.json"
+    d = json.load(open(p), object_pairs_hook=collections.OrderedDict)
+    have = {h["id"] for h in d["heal_locations"]}
+    for k, c, t, x, y in CENTERS:
+        hid = "HEAL_LOCATION_HOENN_" + k
+        if hid in have:
+            continue
+        d["heal_locations"].append(collections.OrderedDict([("id", hid), ("map", t), ("x", x), ("y", y), ("respawn_map", mapmacro(c)), ("respawn_npc", "LOCALID_HOENN_%s_NURSE" % k)]))
+    with open(p, "w") as f:
+        json.dump(d, f, indent=2); f.write("\n")
 
-def table_edit(s):
-    if "HEAL_LOCATION_HOENN_OLDALE" in s:
-        return s
-    def add_to(arrname, lines, s):
-        a = s.index(arrname)
-        end = s.index("\n};", a)
-        return s[:end] + "\n" + lines.rstrip("\n") + s[end:]
-    loc = "".join("    [HEAL_LOCATION_HOENN_%s - 1] = {\n        .mapGroup = MAP_GROUP(%s),\n        .mapNum = MAP_NUM(%s),\n        .x = %d,\n        .y = %d,\n    },\n" % (k, t, t, x, y) for k, c, t, x, y in CENTERS)
-    s = add_to("sHealLocations[", loc, s)
-    cen = "".join("    [HEAL_LOCATION_HOENN_%s - 1] = { MAP_GROUP(%s), MAP_NUM(%s)},\n" % (k, mapmacro(c).replace("_1F", "_1F"), mapmacro(c)) for k, c, t, x, y in CENTERS)
-    s = add_to("sWhiteoutRespawnHealCenterMapIdxs[", cen, s)
-    npc = "".join("    [HEAL_LOCATION_HOENN_%s - 1] = LOCALID_HOENN_%s_NURSE,\n" % (k, k) for k, *_ in CENTERS)
-    s = add_to("sWhiteoutRespawnHealerNpcIds[", npc, s)
-    return s
-
-edit("include/constants/heal_locations.h", enum_edit)
-edit("src/data/heal_locations.h", table_edit)
+json_edit()
 
 for k, c, t, x, y in CENTERS:
     mp = ROOT + "/data/maps/%s/map.json" % c
