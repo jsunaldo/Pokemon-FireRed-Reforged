@@ -1993,4 +1993,6 @@
 #define FLAG_JHID_MTMORTAR_ENTEICHAMBER_02           FLAG_EXT_GENERAL(988)  // hidden MAX ELIXIR (under the apron ledge)
 #include "constants/flags_hoenn_maps.h"
 
+#include "constants/flags_hoenn_interiors.h"
+
 #endif // GUARD_CONSTANTS_FLAGS_H

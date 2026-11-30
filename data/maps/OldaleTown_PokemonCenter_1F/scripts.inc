@@ -1,0 +1,33 @@
+OldaleTown_PokemonCenter_1F_MapScripts::
+	.byte 0
+
+OldaleTown_PokemonCenter_1F_EventScript_Nurse::
+	lock
+	faceplayer
+	call EventScript_PkmnCenterNurse
+	release
+	end
+
+OldaleTown_PokemonCenter_1F_EventScript_Gentleman::
+	msgbox OldaleTown_PokemonCenter_1F_Text_TrainersCanUsePC, MSGBOX_NPC
+	end
+
+OldaleTown_PokemonCenter_1F_EventScript_Boy::
+	msgbox OldaleTown_PokemonCenter_1F_Text_PokemonCentersAreGreat, MSGBOX_NPC
+	end
+
+OldaleTown_PokemonCenter_1F_EventScript_Girl::
+	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	end
+
+OldaleTown_PokemonCenter_1F_Text_TrainersCanUsePC:
+	.string "That PC in the corner there is\n"
+	.string "for any POKéMON TRAINER to use.\p"
+	.string "Naturally, that means you're welcome\n"
+	.string "to use it, too.$"
+
+OldaleTown_PokemonCenter_1F_Text_PokemonCentersAreGreat:
+	.string "POKéMON CENTERS are great!\p"
+	.string "You can use their services as much\n"
+	.string "as you like, and it's all for free.\l"
+	.string "You never have to worry!$"

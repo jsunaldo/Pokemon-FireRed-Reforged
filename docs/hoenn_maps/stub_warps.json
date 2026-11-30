@@ -8,10 +8,12 @@
    "emerald_dest_map": "MAP_LITTLEROOT_TOWN_MAYS_HOUSE_1F",
    "emerald_dest_name": "LittlerootTown_MaysHouse_1F",
    "emerald_dest_warp_id": "1",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 0
+   "fr_index": 0,
+   "fr_dest_map": "MAP_LITTLEROOT_TOWN_MAYS_HOUSE_1F",
+   "fr_dest_warp_id": "1"
   },
   {
    "index": 1,
@@ -21,10 +23,12 @@
    "emerald_dest_map": "MAP_LITTLEROOT_TOWN_BRENDANS_HOUSE_1F",
    "emerald_dest_name": "LittlerootTown_BrendansHouse_1F",
    "emerald_dest_warp_id": "1",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 1
+   "fr_index": 1,
+   "fr_dest_map": "MAP_LITTLEROOT_TOWN_BRENDANS_HOUSE_1F",
+   "fr_dest_warp_id": "1"
   },
   {
    "index": 2,
@@ -34,10 +38,12 @@
    "emerald_dest_map": "MAP_LITTLEROOT_TOWN_PROFESSOR_BIRCHS_LAB",
    "emerald_dest_name": "LittlerootTown_ProfessorBirchsLab",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 2
+   "fr_index": 2,
+   "fr_dest_map": "MAP_LITTLEROOT_TOWN_PROFESSOR_BIRCHS_LAB",
+   "fr_dest_warp_id": "0"
   }
  ],
  "OldaleTown": [
@@ -49,10 +55,12 @@
    "emerald_dest_map": "MAP_OLDALE_TOWN_HOUSE1",
    "emerald_dest_name": "OldaleTown_House1",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 0
+   "fr_index": 0,
+   "fr_dest_map": "MAP_OLDALE_TOWN_HOUSE1",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 1,
@@ -62,10 +70,12 @@
    "emerald_dest_map": "MAP_OLDALE_TOWN_HOUSE2",
    "emerald_dest_name": "OldaleTown_House2",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 1
+   "fr_index": 1,
+   "fr_dest_map": "MAP_OLDALE_TOWN_HOUSE2",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 2,
@@ -75,10 +85,12 @@
    "emerald_dest_map": "MAP_OLDALE_TOWN_POKEMON_CENTER_1F",
    "emerald_dest_name": "OldaleTown_PokemonCenter_1F",
    "emerald_dest_warp_id": "0",
-   "kind": "center",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_POKEMON_CENTER_1F",
-   "fr_index": 2
+   "fr_index": 2,
+   "fr_dest_map": "MAP_OLDALE_TOWN_POKEMON_CENTER_1F",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 3,
@@ -88,10 +100,12 @@
    "emerald_dest_map": "MAP_OLDALE_TOWN_MART",
    "emerald_dest_name": "OldaleTown_Mart",
    "emerald_dest_warp_id": "0",
-   "kind": "mart",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_MART",
-   "fr_index": 3
+   "fr_index": 3,
+   "fr_dest_map": "MAP_OLDALE_TOWN_MART",
+   "fr_dest_warp_id": "0"
   }
  ],
  "PetalburgCity": [
@@ -103,10 +117,12 @@
    "emerald_dest_map": "MAP_PETALBURG_CITY_HOUSE1",
    "emerald_dest_name": "PetalburgCity_House1",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 0
+   "fr_index": 0,
+   "fr_dest_map": "MAP_PETALBURG_CITY_HOUSE1",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 1,
@@ -116,10 +132,12 @@
    "emerald_dest_map": "MAP_PETALBURG_CITY_WALLYS_HOUSE",
    "emerald_dest_name": "PetalburgCity_WallysHouse",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 1
+   "fr_index": 1,
+   "fr_dest_map": "MAP_PETALBURG_CITY_WALLYS_HOUSE",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 2,
@@ -129,10 +147,12 @@
    "emerald_dest_map": "MAP_PETALBURG_CITY_GYM",
    "emerald_dest_name": "PetalburgCity_Gym",
    "emerald_dest_warp_id": "0",
-   "kind": "gym",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_GYM",
-   "fr_index": 2
+   "fr_index": 2,
+   "fr_dest_map": "MAP_PETALBURG_CITY_GYM",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 3,
@@ -142,10 +162,12 @@
    "emerald_dest_map": "MAP_PETALBURG_CITY_POKEMON_CENTER_1F",
    "emerald_dest_name": "PetalburgCity_PokemonCenter_1F",
    "emerald_dest_warp_id": "0",
-   "kind": "center",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_POKEMON_CENTER_1F",
-   "fr_index": 3
+   "fr_index": 3,
+   "fr_dest_map": "MAP_PETALBURG_CITY_POKEMON_CENTER_1F",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 4,
@@ -155,10 +177,12 @@
    "emerald_dest_map": "MAP_PETALBURG_CITY_HOUSE2",
    "emerald_dest_name": "PetalburgCity_House2",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 4
+   "fr_index": 4,
+   "fr_dest_map": "MAP_PETALBURG_CITY_HOUSE2",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 5,
@@ -168,10 +192,12 @@
    "emerald_dest_map": "MAP_PETALBURG_CITY_MART",
    "emerald_dest_name": "PetalburgCity_Mart",
    "emerald_dest_warp_id": "0",
-   "kind": "mart",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_MART",
-   "fr_index": 5
+   "fr_index": 5,
+   "fr_dest_map": "MAP_PETALBURG_CITY_MART",
+   "fr_dest_warp_id": "0"
   }
  ],
  "RustboroCity": [
@@ -183,10 +209,12 @@
    "emerald_dest_map": "MAP_RUSTBORO_CITY_GYM",
    "emerald_dest_name": "RustboroCity_Gym",
    "emerald_dest_warp_id": "0",
-   "kind": "gym",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_GYM",
-   "fr_index": 0
+   "fr_index": 0,
+   "fr_dest_map": "MAP_RUSTBORO_CITY_GYM",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 1,
@@ -196,10 +224,12 @@
    "emerald_dest_map": "MAP_RUSTBORO_CITY_FLAT1_1F",
    "emerald_dest_name": "RustboroCity_Flat1_1F",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 1
+   "fr_index": 1,
+   "fr_dest_map": "MAP_RUSTBORO_CITY_FLAT1_1F",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 2,
@@ -209,10 +239,12 @@
    "emerald_dest_map": "MAP_RUSTBORO_CITY_MART",
    "emerald_dest_name": "RustboroCity_Mart",
    "emerald_dest_warp_id": "0",
-   "kind": "mart",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_MART",
-   "fr_index": 2
+   "fr_index": 2,
+   "fr_dest_map": "MAP_RUSTBORO_CITY_MART",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 3,
@@ -222,10 +254,12 @@
    "emerald_dest_map": "MAP_RUSTBORO_CITY_POKEMON_CENTER_1F",
    "emerald_dest_name": "RustboroCity_PokemonCenter_1F",
    "emerald_dest_warp_id": "0",
-   "kind": "center",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_POKEMON_CENTER_1F",
-   "fr_index": 3
+   "fr_index": 3,
+   "fr_dest_map": "MAP_RUSTBORO_CITY_POKEMON_CENTER_1F",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 4,
@@ -235,10 +269,12 @@
    "emerald_dest_map": "MAP_RUSTBORO_CITY_POKEMON_SCHOOL",
    "emerald_dest_name": "RustboroCity_PokemonSchool",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 4
+   "fr_index": 4,
+   "fr_dest_map": "MAP_RUSTBORO_CITY_POKEMON_SCHOOL",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 5,
@@ -248,10 +284,12 @@
    "emerald_dest_map": "MAP_RUSTBORO_CITY_DEVON_CORP_1F",
    "emerald_dest_name": "RustboroCity_DevonCorp_1F",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 5
+   "fr_index": 5,
+   "fr_dest_map": "MAP_RUSTBORO_CITY_DEVON_CORP_1F",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 6,
@@ -261,10 +299,12 @@
    "emerald_dest_map": "MAP_RUSTBORO_CITY_DEVON_CORP_1F",
    "emerald_dest_name": "RustboroCity_DevonCorp_1F",
    "emerald_dest_warp_id": "1",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 6
+   "fr_index": 6,
+   "fr_dest_map": "MAP_RUSTBORO_CITY_DEVON_CORP_1F",
+   "fr_dest_warp_id": "1"
   },
   {
    "index": 7,
@@ -274,10 +314,12 @@
    "emerald_dest_map": "MAP_RUSTBORO_CITY_HOUSE1",
    "emerald_dest_name": "RustboroCity_House1",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 7
+   "fr_index": 7,
+   "fr_dest_map": "MAP_RUSTBORO_CITY_HOUSE1",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 8,
@@ -287,10 +329,12 @@
    "emerald_dest_map": "MAP_RUSTBORO_CITY_CUTTERS_HOUSE",
    "emerald_dest_name": "RustboroCity_CuttersHouse",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 8
+   "fr_index": 8,
+   "fr_dest_map": "MAP_RUSTBORO_CITY_CUTTERS_HOUSE",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 9,
@@ -300,10 +344,12 @@
    "emerald_dest_map": "MAP_RUSTBORO_CITY_HOUSE2",
    "emerald_dest_name": "RustboroCity_House2",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 9
+   "fr_index": 9,
+   "fr_dest_map": "MAP_RUSTBORO_CITY_HOUSE2",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 10,
@@ -313,10 +359,12 @@
    "emerald_dest_map": "MAP_RUSTBORO_CITY_FLAT2_1F",
    "emerald_dest_name": "RustboroCity_Flat2_1F",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 10
+   "fr_index": 10,
+   "fr_dest_map": "MAP_RUSTBORO_CITY_FLAT2_1F",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 11,
@@ -326,10 +374,12 @@
    "emerald_dest_map": "MAP_RUSTBORO_CITY_HOUSE3",
    "emerald_dest_name": "RustboroCity_House3",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 11
+   "fr_index": 11,
+   "fr_dest_map": "MAP_RUSTBORO_CITY_HOUSE3",
+   "fr_dest_warp_id": "0"
   }
  ],
  "DewfordTown": [
@@ -341,10 +391,12 @@
    "emerald_dest_map": "MAP_DEWFORD_TOWN_HALL",
    "emerald_dest_name": "DewfordTown_Hall",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 0
+   "fr_index": 0,
+   "fr_dest_map": "MAP_DEWFORD_TOWN_HALL",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 1,
@@ -354,10 +406,12 @@
    "emerald_dest_map": "MAP_DEWFORD_TOWN_POKEMON_CENTER_1F",
    "emerald_dest_name": "DewfordTown_PokemonCenter_1F",
    "emerald_dest_warp_id": "0",
-   "kind": "center",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_POKEMON_CENTER_1F",
-   "fr_index": 1
+   "fr_index": 1,
+   "fr_dest_map": "MAP_DEWFORD_TOWN_POKEMON_CENTER_1F",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 2,
@@ -367,10 +421,12 @@
    "emerald_dest_map": "MAP_DEWFORD_TOWN_GYM",
    "emerald_dest_name": "DewfordTown_Gym",
    "emerald_dest_warp_id": "0",
-   "kind": "gym",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_GYM",
-   "fr_index": 2
+   "fr_index": 2,
+   "fr_dest_map": "MAP_DEWFORD_TOWN_GYM",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 3,
@@ -380,10 +436,12 @@
    "emerald_dest_map": "MAP_DEWFORD_TOWN_HOUSE1",
    "emerald_dest_name": "DewfordTown_House1",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 3
+   "fr_index": 3,
+   "fr_dest_map": "MAP_DEWFORD_TOWN_HOUSE1",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 4,
@@ -393,10 +451,12 @@
    "emerald_dest_map": "MAP_DEWFORD_TOWN_HOUSE2",
    "emerald_dest_name": "DewfordTown_House2",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 4
+   "fr_index": 4,
+   "fr_dest_map": "MAP_DEWFORD_TOWN_HOUSE2",
+   "fr_dest_warp_id": "0"
   }
  ],
  "SlateportCity": [
@@ -408,10 +468,12 @@
    "emerald_dest_map": "MAP_SLATEPORT_CITY_POKEMON_CENTER_1F",
    "emerald_dest_name": "SlateportCity_PokemonCenter_1F",
    "emerald_dest_warp_id": "0",
-   "kind": "center",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_POKEMON_CENTER_1F",
-   "fr_index": 0
+   "fr_index": 0,
+   "fr_dest_map": "MAP_SLATEPORT_CITY_POKEMON_CENTER_1F",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 1,
@@ -421,10 +483,12 @@
    "emerald_dest_map": "MAP_SLATEPORT_CITY_MART",
    "emerald_dest_name": "SlateportCity_Mart",
    "emerald_dest_warp_id": "0",
-   "kind": "mart",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_MART",
-   "fr_index": 1
+   "fr_index": 1,
+   "fr_dest_map": "MAP_SLATEPORT_CITY_MART",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 2,
@@ -434,10 +498,12 @@
    "emerald_dest_map": "MAP_SLATEPORT_CITY_STERNS_SHIPYARD_1F",
    "emerald_dest_name": "SlateportCity_SternsShipyard_1F",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 2
+   "fr_index": 2,
+   "fr_dest_map": "MAP_SLATEPORT_CITY_STERNS_SHIPYARD_1F",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 3,
@@ -447,10 +513,12 @@
    "emerald_dest_map": "MAP_SLATEPORT_CITY_BATTLE_TENT_LOBBY",
    "emerald_dest_name": "SlateportCity_BattleTentLobby",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "out_of_scope_stub",
+   "status": "stub",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 3
+   "fr_index": 3,
+   "fr_dest_map": "MAP_HOENN_OUT_OF_REGION_STUB",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 4,
@@ -460,10 +528,12 @@
    "emerald_dest_map": "MAP_SLATEPORT_CITY_POKEMON_FAN_CLUB",
    "emerald_dest_name": "SlateportCity_PokemonFanClub",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 4
+   "fr_index": 4,
+   "fr_dest_map": "MAP_SLATEPORT_CITY_POKEMON_FAN_CLUB",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 5,
@@ -473,10 +543,12 @@
    "emerald_dest_map": "MAP_SLATEPORT_CITY_OCEANIC_MUSEUM_1F",
    "emerald_dest_name": "SlateportCity_OceanicMuseum_1F",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 5
+   "fr_index": 5,
+   "fr_dest_map": "MAP_SLATEPORT_CITY_OCEANIC_MUSEUM_1F",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 6,
@@ -486,10 +558,12 @@
    "emerald_dest_map": "MAP_SLATEPORT_CITY_NAME_RATERS_HOUSE",
    "emerald_dest_name": "SlateportCity_NameRatersHouse",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 6
+   "fr_index": 6,
+   "fr_dest_map": "MAP_SLATEPORT_CITY_NAME_RATERS_HOUSE",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 7,
@@ -499,10 +573,12 @@
    "emerald_dest_map": "MAP_SLATEPORT_CITY_OCEANIC_MUSEUM_1F",
    "emerald_dest_name": "SlateportCity_OceanicMuseum_1F",
    "emerald_dest_warp_id": "1",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 7
+   "fr_index": 7,
+   "fr_dest_map": "MAP_SLATEPORT_CITY_OCEANIC_MUSEUM_1F",
+   "fr_dest_warp_id": "1"
   },
   {
    "index": 8,
@@ -512,10 +588,12 @@
    "emerald_dest_map": "MAP_SLATEPORT_CITY_HARBOR",
    "emerald_dest_name": "SlateportCity_Harbor",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 8
+   "fr_index": 8,
+   "fr_dest_map": "MAP_SLATEPORT_CITY_HARBOR",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 9,
@@ -525,10 +603,12 @@
    "emerald_dest_map": "MAP_SLATEPORT_CITY_HARBOR",
    "emerald_dest_name": "SlateportCity_Harbor",
    "emerald_dest_warp_id": "2",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 9
+   "fr_index": 9,
+   "fr_dest_map": "MAP_SLATEPORT_CITY_HARBOR",
+   "fr_dest_warp_id": "2"
   },
   {
    "index": 10,
@@ -538,10 +618,12 @@
    "emerald_dest_map": "MAP_SLATEPORT_CITY_HOUSE",
    "emerald_dest_name": "SlateportCity_House",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 10
+   "fr_index": 10,
+   "fr_dest_map": "MAP_SLATEPORT_CITY_HOUSE",
+   "fr_dest_warp_id": "0"
   }
  ],
  "MauvilleCity": [
@@ -553,10 +635,12 @@
    "emerald_dest_map": "MAP_MAUVILLE_CITY_GYM",
    "emerald_dest_name": "MauvilleCity_Gym",
    "emerald_dest_warp_id": "0",
-   "kind": "gym",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_GYM",
-   "fr_index": 0
+   "fr_index": 0,
+   "fr_dest_map": "MAP_MAUVILLE_CITY_GYM",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 1,
@@ -566,10 +650,12 @@
    "emerald_dest_map": "MAP_MAUVILLE_CITY_POKEMON_CENTER_1F",
    "emerald_dest_name": "MauvilleCity_PokemonCenter_1F",
    "emerald_dest_warp_id": "0",
-   "kind": "center",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_POKEMON_CENTER_1F",
-   "fr_index": 1
+   "fr_index": 1,
+   "fr_dest_map": "MAP_MAUVILLE_CITY_POKEMON_CENTER_1F",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 2,
@@ -579,10 +665,12 @@
    "emerald_dest_map": "MAP_MAUVILLE_CITY_BIKE_SHOP",
    "emerald_dest_name": "MauvilleCity_BikeShop",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 2
+   "fr_index": 2,
+   "fr_dest_map": "MAP_MAUVILLE_CITY_BIKE_SHOP",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 3,
@@ -592,10 +680,12 @@
    "emerald_dest_map": "MAP_MAUVILLE_CITY_MART",
    "emerald_dest_name": "MauvilleCity_Mart",
    "emerald_dest_warp_id": "0",
-   "kind": "mart",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_MART",
-   "fr_index": 3
+   "fr_index": 3,
+   "fr_dest_map": "MAP_MAUVILLE_CITY_MART",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 4,
@@ -605,10 +695,12 @@
    "emerald_dest_map": "MAP_MAUVILLE_CITY_HOUSE1",
    "emerald_dest_name": "MauvilleCity_House1",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 4
+   "fr_index": 4,
+   "fr_dest_map": "MAP_MAUVILLE_CITY_HOUSE1",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 5,
@@ -618,10 +710,12 @@
    "emerald_dest_map": "MAP_MAUVILLE_CITY_GAME_CORNER",
    "emerald_dest_name": "MauvilleCity_GameCorner",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 5
+   "fr_index": 5,
+   "fr_dest_map": "MAP_MAUVILLE_CITY_GAME_CORNER",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 6,
@@ -631,10 +725,12 @@
    "emerald_dest_map": "MAP_MAUVILLE_CITY_HOUSE2",
    "emerald_dest_name": "MauvilleCity_House2",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 6
+   "fr_index": 6,
+   "fr_dest_map": "MAP_MAUVILLE_CITY_HOUSE2",
+   "fr_dest_warp_id": "0"
   }
  ],
  "VerdanturfTown": [
@@ -646,10 +742,12 @@
    "emerald_dest_map": "MAP_VERDANTURF_TOWN_BATTLE_TENT_LOBBY",
    "emerald_dest_name": "VerdanturfTown_BattleTentLobby",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "out_of_scope_stub",
+   "status": "stub",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 0
+   "fr_index": 0,
+   "fr_dest_map": "MAP_HOENN_OUT_OF_REGION_STUB",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 1,
@@ -659,10 +757,12 @@
    "emerald_dest_map": "MAP_VERDANTURF_TOWN_MART",
    "emerald_dest_name": "VerdanturfTown_Mart",
    "emerald_dest_warp_id": "0",
-   "kind": "mart",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_MART",
-   "fr_index": 1
+   "fr_index": 1,
+   "fr_dest_map": "MAP_VERDANTURF_TOWN_MART",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 2,
@@ -672,10 +772,12 @@
    "emerald_dest_map": "MAP_VERDANTURF_TOWN_POKEMON_CENTER_1F",
    "emerald_dest_name": "VerdanturfTown_PokemonCenter_1F",
    "emerald_dest_warp_id": "0",
-   "kind": "center",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_POKEMON_CENTER_1F",
-   "fr_index": 2
+   "fr_index": 2,
+   "fr_dest_map": "MAP_VERDANTURF_TOWN_POKEMON_CENTER_1F",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 3,
@@ -685,10 +787,12 @@
    "emerald_dest_map": "MAP_VERDANTURF_TOWN_WANDAS_HOUSE",
    "emerald_dest_name": "VerdanturfTown_WandasHouse",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 3
+   "fr_index": 3,
+   "fr_dest_map": "MAP_VERDANTURF_TOWN_WANDAS_HOUSE",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 4,
@@ -698,10 +802,12 @@
    "emerald_dest_map": "MAP_RUSTURF_TUNNEL",
    "emerald_dest_name": "RusturfTunnel",
    "emerald_dest_warp_id": "1",
-   "kind": "cave",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_MT_MOON_1F",
-   "fr_index": 4
+   "fr_index": 4,
+   "fr_dest_map": "MAP_RUSTURF_TUNNEL",
+   "fr_dest_warp_id": "1"
   },
   {
    "index": 5,
@@ -711,10 +817,12 @@
    "emerald_dest_map": "MAP_VERDANTURF_TOWN_FRIENDSHIP_RATERS_HOUSE",
    "emerald_dest_name": "VerdanturfTown_FriendshipRatersHouse",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 5
+   "fr_index": 5,
+   "fr_dest_map": "MAP_VERDANTURF_TOWN_FRIENDSHIP_RATERS_HOUSE",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 6,
@@ -724,10 +832,12 @@
    "emerald_dest_map": "MAP_VERDANTURF_TOWN_HOUSE",
    "emerald_dest_name": "VerdanturfTown_House",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 6
+   "fr_index": 6,
+   "fr_dest_map": "MAP_VERDANTURF_TOWN_HOUSE",
+   "fr_dest_warp_id": "0"
   }
  ],
  "FallarborTown": [
@@ -739,10 +849,12 @@
    "emerald_dest_map": "MAP_FALLARBOR_TOWN_MART",
    "emerald_dest_name": "FallarborTown_Mart",
    "emerald_dest_warp_id": "0",
-   "kind": "mart",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_MART",
-   "fr_index": 0
+   "fr_index": 0,
+   "fr_dest_map": "MAP_FALLARBOR_TOWN_MART",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 1,
@@ -752,10 +864,12 @@
    "emerald_dest_map": "MAP_FALLARBOR_TOWN_BATTLE_TENT_LOBBY",
    "emerald_dest_name": "FallarborTown_BattleTentLobby",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "out_of_scope_stub",
+   "status": "stub",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 1
+   "fr_index": 1,
+   "fr_dest_map": "MAP_HOENN_OUT_OF_REGION_STUB",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 2,
@@ -765,10 +879,12 @@
    "emerald_dest_map": "MAP_FALLARBOR_TOWN_POKEMON_CENTER_1F",
    "emerald_dest_name": "FallarborTown_PokemonCenter_1F",
    "emerald_dest_warp_id": "0",
-   "kind": "center",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_POKEMON_CENTER_1F",
-   "fr_index": 2
+   "fr_index": 2,
+   "fr_dest_map": "MAP_FALLARBOR_TOWN_POKEMON_CENTER_1F",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 3,
@@ -778,10 +894,12 @@
    "emerald_dest_map": "MAP_FALLARBOR_TOWN_COZMOS_HOUSE",
    "emerald_dest_name": "FallarborTown_CozmosHouse",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 3
+   "fr_index": 3,
+   "fr_dest_map": "MAP_FALLARBOR_TOWN_COZMOS_HOUSE",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 4,
@@ -791,10 +909,12 @@
    "emerald_dest_map": "MAP_FALLARBOR_TOWN_MOVE_RELEARNERS_HOUSE",
    "emerald_dest_name": "FallarborTown_MoveRelearnersHouse",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 4
+   "fr_index": 4,
+   "fr_dest_map": "MAP_FALLARBOR_TOWN_MOVE_RELEARNERS_HOUSE",
+   "fr_dest_warp_id": "0"
   }
  ],
  "LavaridgeTown": [
@@ -806,10 +926,12 @@
    "emerald_dest_map": "MAP_LAVARIDGE_TOWN_HERB_SHOP",
    "emerald_dest_name": "LavaridgeTown_HerbShop",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 0
+   "fr_index": 0,
+   "fr_dest_map": "MAP_LAVARIDGE_TOWN_HERB_SHOP",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 1,
@@ -819,10 +941,12 @@
    "emerald_dest_map": "MAP_LAVARIDGE_TOWN_GYM_1F",
    "emerald_dest_name": "LavaridgeTown_Gym_1F",
    "emerald_dest_warp_id": "0",
-   "kind": "gym",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_GYM",
-   "fr_index": 1
+   "fr_index": 1,
+   "fr_dest_map": "MAP_LAVARIDGE_TOWN_GYM_1F",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 2,
@@ -832,10 +956,12 @@
    "emerald_dest_map": "MAP_LAVARIDGE_TOWN_MART",
    "emerald_dest_name": "LavaridgeTown_Mart",
    "emerald_dest_warp_id": "0",
-   "kind": "mart",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_MART",
-   "fr_index": 2
+   "fr_index": 2,
+   "fr_dest_map": "MAP_LAVARIDGE_TOWN_MART",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 3,
@@ -845,10 +971,12 @@
    "emerald_dest_map": "MAP_LAVARIDGE_TOWN_POKEMON_CENTER_1F",
    "emerald_dest_name": "LavaridgeTown_PokemonCenter_1F",
    "emerald_dest_warp_id": "0",
-   "kind": "center",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_POKEMON_CENTER_1F",
-   "fr_index": 3
+   "fr_index": 3,
+   "fr_dest_map": "MAP_LAVARIDGE_TOWN_POKEMON_CENTER_1F",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 4,
@@ -858,10 +986,12 @@
    "emerald_dest_map": "MAP_LAVARIDGE_TOWN_HOUSE",
    "emerald_dest_name": "LavaridgeTown_House",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 4
+   "fr_index": 4,
+   "fr_dest_map": "MAP_LAVARIDGE_TOWN_HOUSE",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 5,
@@ -871,10 +1001,12 @@
    "emerald_dest_map": "MAP_LAVARIDGE_TOWN_POKEMON_CENTER_1F",
    "emerald_dest_name": "LavaridgeTown_PokemonCenter_1F",
    "emerald_dest_warp_id": "3",
-   "kind": "center",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_POKEMON_CENTER_1F",
-   "fr_index": 5
+   "fr_index": 5,
+   "fr_dest_map": "MAP_LAVARIDGE_TOWN_POKEMON_CENTER_1F",
+   "fr_dest_warp_id": "3"
   }
  ],
  "FortreeCity": [
@@ -886,10 +1018,12 @@
    "emerald_dest_map": "MAP_FORTREE_CITY_POKEMON_CENTER_1F",
    "emerald_dest_name": "FortreeCity_PokemonCenter_1F",
    "emerald_dest_warp_id": "0",
-   "kind": "center",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_POKEMON_CENTER_1F",
-   "fr_index": 0
+   "fr_index": 0,
+   "fr_dest_map": "MAP_FORTREE_CITY_POKEMON_CENTER_1F",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 1,
@@ -899,10 +1033,12 @@
    "emerald_dest_map": "MAP_FORTREE_CITY_HOUSE1",
    "emerald_dest_name": "FortreeCity_House1",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 1
+   "fr_index": 1,
+   "fr_dest_map": "MAP_FORTREE_CITY_HOUSE1",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 2,
@@ -912,10 +1048,12 @@
    "emerald_dest_map": "MAP_FORTREE_CITY_GYM",
    "emerald_dest_name": "FortreeCity_Gym",
    "emerald_dest_warp_id": "0",
-   "kind": "gym",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_GYM",
-   "fr_index": 2
+   "fr_index": 2,
+   "fr_dest_map": "MAP_FORTREE_CITY_GYM",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 3,
@@ -925,10 +1063,12 @@
    "emerald_dest_map": "MAP_FORTREE_CITY_MART",
    "emerald_dest_name": "FortreeCity_Mart",
    "emerald_dest_warp_id": "0",
-   "kind": "mart",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_MART",
-   "fr_index": 3
+   "fr_index": 3,
+   "fr_dest_map": "MAP_FORTREE_CITY_MART",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 4,
@@ -938,10 +1078,12 @@
    "emerald_dest_map": "MAP_FORTREE_CITY_HOUSE2",
    "emerald_dest_name": "FortreeCity_House2",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 4
+   "fr_index": 4,
+   "fr_dest_map": "MAP_FORTREE_CITY_HOUSE2",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 5,
@@ -951,10 +1093,12 @@
    "emerald_dest_map": "MAP_FORTREE_CITY_HOUSE3",
    "emerald_dest_name": "FortreeCity_House3",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 5
+   "fr_index": 5,
+   "fr_dest_map": "MAP_FORTREE_CITY_HOUSE3",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 6,
@@ -964,10 +1108,12 @@
    "emerald_dest_map": "MAP_FORTREE_CITY_HOUSE4",
    "emerald_dest_name": "FortreeCity_House4",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 6
+   "fr_index": 6,
+   "fr_dest_map": "MAP_FORTREE_CITY_HOUSE4",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 7,
@@ -977,10 +1123,12 @@
    "emerald_dest_map": "MAP_FORTREE_CITY_HOUSE5",
    "emerald_dest_name": "FortreeCity_House5",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 7
+   "fr_index": 7,
+   "fr_dest_map": "MAP_FORTREE_CITY_HOUSE5",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 8,
@@ -990,10 +1138,12 @@
    "emerald_dest_map": "MAP_FORTREE_CITY_DECORATION_SHOP",
    "emerald_dest_name": "FortreeCity_DecorationShop",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 8
+   "fr_index": 8,
+   "fr_dest_map": "MAP_FORTREE_CITY_DECORATION_SHOP",
+   "fr_dest_warp_id": "0"
   }
  ],
  "LilycoveCity": [
@@ -1005,10 +1155,12 @@
    "emerald_dest_map": "MAP_LILYCOVE_CITY_DEPARTMENT_STORE_1F",
    "emerald_dest_name": "LilycoveCity_DepartmentStore_1F",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 0
+   "fr_index": 0,
+   "fr_dest_map": "MAP_LILYCOVE_CITY_DEPARTMENT_STORE_1F",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 1,
@@ -1018,10 +1170,12 @@
    "emerald_dest_map": "MAP_LILYCOVE_CITY_COVE_LILY_MOTEL_1F",
    "emerald_dest_name": "LilycoveCity_CoveLilyMotel_1F",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 1
+   "fr_index": 1,
+   "fr_dest_map": "MAP_LILYCOVE_CITY_COVE_LILY_MOTEL_1F",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 2,
@@ -1031,10 +1185,12 @@
    "emerald_dest_map": "MAP_LILYCOVE_CITY_POKEMON_CENTER_1F",
    "emerald_dest_name": "LilycoveCity_PokemonCenter_1F",
    "emerald_dest_warp_id": "0",
-   "kind": "center",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_POKEMON_CENTER_1F",
-   "fr_index": 2
+   "fr_index": 2,
+   "fr_dest_map": "MAP_LILYCOVE_CITY_POKEMON_CENTER_1F",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 3,
@@ -1044,10 +1200,12 @@
    "emerald_dest_map": "MAP_LILYCOVE_CITY_LILYCOVE_MUSEUM_1F",
    "emerald_dest_name": "LilycoveCity_LilycoveMuseum_1F",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 3
+   "fr_index": 3,
+   "fr_dest_map": "MAP_LILYCOVE_CITY_LILYCOVE_MUSEUM_1F",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 4,
@@ -1057,10 +1215,12 @@
    "emerald_dest_map": "MAP_LILYCOVE_CITY_CONTEST_LOBBY",
    "emerald_dest_name": "LilycoveCity_ContestLobby",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 4
+   "fr_index": 4,
+   "fr_dest_map": "MAP_LILYCOVE_CITY_CONTEST_LOBBY",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 5,
@@ -1070,10 +1230,12 @@
    "emerald_dest_map": "MAP_LILYCOVE_CITY_POKEMON_TRAINER_FAN_CLUB",
    "emerald_dest_name": "LilycoveCity_PokemonTrainerFanClub",
    "emerald_dest_warp_id": "1",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 5
+   "fr_index": 5,
+   "fr_dest_map": "MAP_LILYCOVE_CITY_POKEMON_TRAINER_FAN_CLUB",
+   "fr_dest_warp_id": "1"
   },
   {
    "index": 6,
@@ -1083,10 +1245,12 @@
    "emerald_dest_map": "MAP_AQUA_HIDEOUT_1F",
    "emerald_dest_name": "AquaHideout_1F",
    "emerald_dest_warp_id": "0",
-   "kind": "cave",
-   "status": "placeholder",
+   "kind": "out_of_scope_stub",
+   "status": "stub",
    "placeholder_dest": "MAP_MT_MOON_1F",
-   "fr_index": 6
+   "fr_index": 6,
+   "fr_dest_map": "MAP_HOENN_OUT_OF_REGION_STUB",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 7,
@@ -1096,10 +1260,12 @@
    "emerald_dest_map": "MAP_LILYCOVE_CITY_MOVE_DELETERS_HOUSE",
    "emerald_dest_name": "LilycoveCity_MoveDeletersHouse",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 7
+   "fr_index": 7,
+   "fr_dest_map": "MAP_LILYCOVE_CITY_MOVE_DELETERS_HOUSE",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 8,
@@ -1109,10 +1275,12 @@
    "emerald_dest_map": "MAP_LILYCOVE_CITY_HOUSE1",
    "emerald_dest_name": "LilycoveCity_House1",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 8
+   "fr_index": 8,
+   "fr_dest_map": "MAP_LILYCOVE_CITY_HOUSE1",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 9,
@@ -1122,10 +1290,12 @@
    "emerald_dest_map": "MAP_LILYCOVE_CITY_HOUSE2",
    "emerald_dest_name": "LilycoveCity_House2",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 9
+   "fr_index": 9,
+   "fr_dest_map": "MAP_LILYCOVE_CITY_HOUSE2",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 10,
@@ -1135,10 +1305,12 @@
    "emerald_dest_map": "MAP_LILYCOVE_CITY_HOUSE3",
    "emerald_dest_name": "LilycoveCity_House3",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 10
+   "fr_index": 10,
+   "fr_dest_map": "MAP_LILYCOVE_CITY_HOUSE3",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 11,
@@ -1148,10 +1320,12 @@
    "emerald_dest_map": "MAP_LILYCOVE_CITY_HOUSE4",
    "emerald_dest_name": "LilycoveCity_House4",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 11
+   "fr_index": 11,
+   "fr_dest_map": "MAP_LILYCOVE_CITY_HOUSE4",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 12,
@@ -1161,10 +1335,12 @@
    "emerald_dest_map": "MAP_LILYCOVE_CITY_HARBOR",
    "emerald_dest_name": "LilycoveCity_Harbor",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 12
+   "fr_index": 12,
+   "fr_dest_map": "MAP_LILYCOVE_CITY_HARBOR",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 13,
@@ -1174,10 +1350,12 @@
    "emerald_dest_map": "MAP_LILYCOVE_CITY_LILYCOVE_MUSEUM_1F",
    "emerald_dest_name": "LilycoveCity_LilycoveMuseum_1F",
    "emerald_dest_warp_id": "1",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 13
+   "fr_index": 13,
+   "fr_dest_map": "MAP_LILYCOVE_CITY_LILYCOVE_MUSEUM_1F",
+   "fr_dest_warp_id": "1"
   }
  ],
  "MossdeepCity": [
@@ -1189,10 +1367,12 @@
    "emerald_dest_map": "MAP_MOSSDEEP_CITY_HOUSE1",
    "emerald_dest_name": "MossdeepCity_House1",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 0
+   "fr_index": 0,
+   "fr_dest_map": "MAP_MOSSDEEP_CITY_HOUSE1",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 1,
@@ -1202,10 +1382,12 @@
    "emerald_dest_map": "MAP_MOSSDEEP_CITY_GYM",
    "emerald_dest_name": "MossdeepCity_Gym",
    "emerald_dest_warp_id": "0",
-   "kind": "gym",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_GYM",
-   "fr_index": 1
+   "fr_index": 1,
+   "fr_dest_map": "MAP_MOSSDEEP_CITY_GYM",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 2,
@@ -1215,10 +1397,12 @@
    "emerald_dest_map": "MAP_MOSSDEEP_CITY_POKEMON_CENTER_1F",
    "emerald_dest_name": "MossdeepCity_PokemonCenter_1F",
    "emerald_dest_warp_id": "0",
-   "kind": "center",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_POKEMON_CENTER_1F",
-   "fr_index": 2
+   "fr_index": 2,
+   "fr_dest_map": "MAP_MOSSDEEP_CITY_POKEMON_CENTER_1F",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 3,
@@ -1228,10 +1412,12 @@
    "emerald_dest_map": "MAP_MOSSDEEP_CITY_HOUSE2",
    "emerald_dest_name": "MossdeepCity_House2",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 3
+   "fr_index": 3,
+   "fr_dest_map": "MAP_MOSSDEEP_CITY_HOUSE2",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 4,
@@ -1241,10 +1427,12 @@
    "emerald_dest_map": "MAP_MOSSDEEP_CITY_MART",
    "emerald_dest_name": "MossdeepCity_Mart",
    "emerald_dest_warp_id": "0",
-   "kind": "mart",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_MART",
-   "fr_index": 4
+   "fr_index": 4,
+   "fr_dest_map": "MAP_MOSSDEEP_CITY_MART",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 5,
@@ -1254,10 +1442,12 @@
    "emerald_dest_map": "MAP_MOSSDEEP_CITY_HOUSE3",
    "emerald_dest_name": "MossdeepCity_House3",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 5
+   "fr_index": 5,
+   "fr_dest_map": "MAP_MOSSDEEP_CITY_HOUSE3",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 6,
@@ -1267,10 +1457,12 @@
    "emerald_dest_map": "MAP_MOSSDEEP_CITY_STEVENS_HOUSE",
    "emerald_dest_name": "MossdeepCity_StevensHouse",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 6
+   "fr_index": 6,
+   "fr_dest_map": "MAP_MOSSDEEP_CITY_STEVENS_HOUSE",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 7,
@@ -1280,10 +1472,12 @@
    "emerald_dest_map": "MAP_MOSSDEEP_CITY_HOUSE4",
    "emerald_dest_name": "MossdeepCity_House4",
    "emerald_dest_warp_id": "1",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 7
+   "fr_index": 7,
+   "fr_dest_map": "MAP_MOSSDEEP_CITY_HOUSE4",
+   "fr_dest_warp_id": "1"
   },
   {
    "index": 8,
@@ -1293,10 +1487,12 @@
    "emerald_dest_map": "MAP_MOSSDEEP_CITY_SPACE_CENTER_1F",
    "emerald_dest_name": "MossdeepCity_SpaceCenter_1F",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 8
+   "fr_index": 8,
+   "fr_dest_map": "MAP_MOSSDEEP_CITY_SPACE_CENTER_1F",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 9,
@@ -1306,10 +1502,12 @@
    "emerald_dest_map": "MAP_MOSSDEEP_CITY_GAME_CORNER_1F",
    "emerald_dest_name": "MossdeepCity_GameCorner_1F",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 9
+   "fr_index": 9,
+   "fr_dest_map": "MAP_MOSSDEEP_CITY_GAME_CORNER_1F",
+   "fr_dest_warp_id": "0"
   }
  ],
  "SootopolisCity": [
@@ -1321,10 +1519,12 @@
    "emerald_dest_map": "MAP_SOOTOPOLIS_CITY_POKEMON_CENTER_1F",
    "emerald_dest_name": "SootopolisCity_PokemonCenter_1F",
    "emerald_dest_warp_id": "0",
-   "kind": "center",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_POKEMON_CENTER_1F",
-   "fr_index": 0
+   "fr_index": 0,
+   "fr_dest_map": "MAP_SOOTOPOLIS_CITY_POKEMON_CENTER_1F",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 1,
@@ -1334,10 +1534,12 @@
    "emerald_dest_map": "MAP_SOOTOPOLIS_CITY_MART",
    "emerald_dest_name": "SootopolisCity_Mart",
    "emerald_dest_warp_id": "0",
-   "kind": "mart",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_MART",
-   "fr_index": 1
+   "fr_index": 1,
+   "fr_dest_map": "MAP_SOOTOPOLIS_CITY_MART",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 2,
@@ -1347,10 +1549,12 @@
    "emerald_dest_map": "MAP_SOOTOPOLIS_CITY_GYM_1F",
    "emerald_dest_name": "SootopolisCity_Gym_1F",
    "emerald_dest_warp_id": "0",
-   "kind": "gym",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_GYM",
-   "fr_index": 2
+   "fr_index": 2,
+   "fr_dest_map": "MAP_SOOTOPOLIS_CITY_GYM_1F",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 3,
@@ -1360,10 +1564,12 @@
    "emerald_dest_map": "MAP_CAVE_OF_ORIGIN_ENTRANCE",
    "emerald_dest_name": "CaveOfOrigin_Entrance",
    "emerald_dest_warp_id": "0",
-   "kind": "cave",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_MT_MOON_1F",
-   "fr_index": 3
+   "fr_index": 3,
+   "fr_dest_map": "MAP_CAVE_OF_ORIGIN_ENTRANCE",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 4,
@@ -1373,10 +1579,12 @@
    "emerald_dest_map": "MAP_SOOTOPOLIS_CITY_HOUSE1",
    "emerald_dest_name": "SootopolisCity_House1",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 4
+   "fr_index": 4,
+   "fr_dest_map": "MAP_SOOTOPOLIS_CITY_HOUSE1",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 5,
@@ -1386,10 +1594,12 @@
    "emerald_dest_map": "MAP_SOOTOPOLIS_CITY_HOUSE2",
    "emerald_dest_name": "SootopolisCity_House2",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 5
+   "fr_index": 5,
+   "fr_dest_map": "MAP_SOOTOPOLIS_CITY_HOUSE2",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 6,
@@ -1399,10 +1609,12 @@
    "emerald_dest_map": "MAP_SOOTOPOLIS_CITY_HOUSE3",
    "emerald_dest_name": "SootopolisCity_House3",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 6
+   "fr_index": 6,
+   "fr_dest_map": "MAP_SOOTOPOLIS_CITY_HOUSE3",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 7,
@@ -1412,10 +1624,12 @@
    "emerald_dest_map": "MAP_SOOTOPOLIS_CITY_HOUSE4",
    "emerald_dest_name": "SootopolisCity_House4",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 7
+   "fr_index": 7,
+   "fr_dest_map": "MAP_SOOTOPOLIS_CITY_HOUSE4",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 8,
@@ -1425,10 +1639,12 @@
    "emerald_dest_map": "MAP_SOOTOPOLIS_CITY_HOUSE5",
    "emerald_dest_name": "SootopolisCity_House5",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 8
+   "fr_index": 8,
+   "fr_dest_map": "MAP_SOOTOPOLIS_CITY_HOUSE5",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 9,
@@ -1438,10 +1654,12 @@
    "emerald_dest_map": "MAP_SOOTOPOLIS_CITY_HOUSE6",
    "emerald_dest_name": "SootopolisCity_House6",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 9
+   "fr_index": 9,
+   "fr_dest_map": "MAP_SOOTOPOLIS_CITY_HOUSE6",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 10,
@@ -1451,10 +1669,12 @@
    "emerald_dest_map": "MAP_SOOTOPOLIS_CITY_HOUSE7",
    "emerald_dest_name": "SootopolisCity_House7",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 10
+   "fr_index": 10,
+   "fr_dest_map": "MAP_SOOTOPOLIS_CITY_HOUSE7",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 11,
@@ -1464,10 +1684,12 @@
    "emerald_dest_map": "MAP_SOOTOPOLIS_CITY_LOTAD_AND_SEEDOT_HOUSE",
    "emerald_dest_name": "SootopolisCity_LotadAndSeedotHouse",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 11
+   "fr_index": 11,
+   "fr_dest_map": "MAP_SOOTOPOLIS_CITY_LOTAD_AND_SEEDOT_HOUSE",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 12,
@@ -1477,10 +1699,12 @@
    "emerald_dest_map": "MAP_SOOTOPOLIS_CITY_MYSTERY_EVENTS_HOUSE_1F",
    "emerald_dest_name": "SootopolisCity_MysteryEventsHouse_1F",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 12
+   "fr_index": 12,
+   "fr_dest_map": "MAP_SOOTOPOLIS_CITY_MYSTERY_EVENTS_HOUSE_1F",
+   "fr_dest_warp_id": "0"
   }
  ],
  "PacifidlogTown": [
@@ -1492,10 +1716,12 @@
    "emerald_dest_map": "MAP_PACIFIDLOG_TOWN_POKEMON_CENTER_1F",
    "emerald_dest_name": "PacifidlogTown_PokemonCenter_1F",
    "emerald_dest_warp_id": "0",
-   "kind": "center",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_POKEMON_CENTER_1F",
-   "fr_index": 0
+   "fr_index": 0,
+   "fr_dest_map": "MAP_PACIFIDLOG_TOWN_POKEMON_CENTER_1F",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 1,
@@ -1505,10 +1731,12 @@
    "emerald_dest_map": "MAP_PACIFIDLOG_TOWN_HOUSE1",
    "emerald_dest_name": "PacifidlogTown_House1",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 1
+   "fr_index": 1,
+   "fr_dest_map": "MAP_PACIFIDLOG_TOWN_HOUSE1",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 2,
@@ -1518,10 +1746,12 @@
    "emerald_dest_map": "MAP_PACIFIDLOG_TOWN_HOUSE2",
    "emerald_dest_name": "PacifidlogTown_House2",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 2
+   "fr_index": 2,
+   "fr_dest_map": "MAP_PACIFIDLOG_TOWN_HOUSE2",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 3,
@@ -1531,10 +1761,12 @@
    "emerald_dest_map": "MAP_PACIFIDLOG_TOWN_HOUSE3",
    "emerald_dest_name": "PacifidlogTown_House3",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 3
+   "fr_index": 3,
+   "fr_dest_map": "MAP_PACIFIDLOG_TOWN_HOUSE3",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 4,
@@ -1544,10 +1776,12 @@
    "emerald_dest_map": "MAP_PACIFIDLOG_TOWN_HOUSE4",
    "emerald_dest_name": "PacifidlogTown_House4",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 4
+   "fr_index": 4,
+   "fr_dest_map": "MAP_PACIFIDLOG_TOWN_HOUSE4",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 5,
@@ -1557,10 +1791,12 @@
    "emerald_dest_map": "MAP_PACIFIDLOG_TOWN_HOUSE5",
    "emerald_dest_name": "PacifidlogTown_House5",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 5
+   "fr_index": 5,
+   "fr_dest_map": "MAP_PACIFIDLOG_TOWN_HOUSE5",
+   "fr_dest_warp_id": "0"
   }
  ],
  "EverGrandeCity": [
@@ -1572,10 +1808,12 @@
    "emerald_dest_map": "MAP_EVER_GRANDE_CITY_POKEMON_LEAGUE_1F",
    "emerald_dest_name": "EverGrandeCity_PokemonLeague_1F",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 0
+   "fr_index": 0,
+   "fr_dest_map": "MAP_EVER_GRANDE_CITY_POKEMON_LEAGUE_1F",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 1,
@@ -1585,10 +1823,12 @@
    "emerald_dest_map": "MAP_EVER_GRANDE_CITY_POKEMON_CENTER_1F",
    "emerald_dest_name": "EverGrandeCity_PokemonCenter_1F",
    "emerald_dest_warp_id": "0",
-   "kind": "center",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_POKEMON_CENTER_1F",
-   "fr_index": 1
+   "fr_index": 1,
+   "fr_dest_map": "MAP_EVER_GRANDE_CITY_POKEMON_CENTER_1F",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 2,
@@ -1598,10 +1838,12 @@
    "emerald_dest_map": "MAP_VICTORY_ROAD_1F",
    "emerald_dest_name": "VictoryRoad_1F",
    "emerald_dest_warp_id": "0",
-   "kind": "cave",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_MT_MOON_1F",
-   "fr_index": 2
+   "fr_index": 2,
+   "fr_dest_map": "MAP_HOENN_VICTORY_ROAD_1F",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 3,
@@ -1611,10 +1853,12 @@
    "emerald_dest_map": "MAP_VICTORY_ROAD_1F",
    "emerald_dest_name": "VictoryRoad_1F",
    "emerald_dest_warp_id": "1",
-   "kind": "cave",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_MT_MOON_1F",
-   "fr_index": 3
+   "fr_index": 3,
+   "fr_dest_map": "MAP_HOENN_VICTORY_ROAD_1F",
+   "fr_dest_warp_id": "1"
   }
  ],
  "Route101": [],
@@ -1628,10 +1872,12 @@
    "emerald_dest_map": "MAP_ALTERING_CAVE",
    "emerald_dest_name": "AlteringCave",
    "emerald_dest_warp_id": "0",
-   "kind": "cave",
-   "status": "placeholder",
+   "kind": "out_of_scope_stub",
+   "status": "stub",
    "placeholder_dest": "MAP_MT_MOON_1F",
-   "fr_index": 0
+   "fr_index": 0,
+   "fr_dest_map": "MAP_HOENN_OUT_OF_REGION_STUB",
+   "fr_dest_warp_id": "0"
   }
  ],
  "Route104": [
@@ -1643,10 +1889,12 @@
    "emerald_dest_map": "MAP_ROUTE104_MR_BRINEYS_HOUSE",
    "emerald_dest_name": "Route104_MrBrineysHouse",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 0
+   "fr_index": 0,
+   "fr_dest_map": "MAP_ROUTE104_MR_BRINEYS_HOUSE",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 1,
@@ -1656,10 +1904,12 @@
    "emerald_dest_map": "MAP_ROUTE104_PRETTY_PETAL_FLOWER_SHOP",
    "emerald_dest_name": "Route104_PrettyPetalFlowerShop",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 1
+   "fr_index": 1,
+   "fr_dest_map": "MAP_ROUTE104_PRETTY_PETAL_FLOWER_SHOP",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 2,
@@ -1669,10 +1919,12 @@
    "emerald_dest_map": "MAP_PETALBURG_WOODS",
    "emerald_dest_name": "PetalburgWoods",
    "emerald_dest_warp_id": "0",
-   "kind": "cave",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_MT_MOON_1F",
-   "fr_index": 2
+   "fr_index": 2,
+   "fr_dest_map": "MAP_PETALBURG_WOODS",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 3,
@@ -1682,10 +1934,12 @@
    "emerald_dest_map": "MAP_PETALBURG_WOODS",
    "emerald_dest_name": "PetalburgWoods",
    "emerald_dest_warp_id": "1",
-   "kind": "cave",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_MT_MOON_1F",
-   "fr_index": 3
+   "fr_index": 3,
+   "fr_dest_map": "MAP_PETALBURG_WOODS",
+   "fr_dest_warp_id": "1"
   },
   {
    "index": 4,
@@ -1695,10 +1949,12 @@
    "emerald_dest_map": "MAP_PETALBURG_WOODS",
    "emerald_dest_name": "PetalburgWoods",
    "emerald_dest_warp_id": "2",
-   "kind": "cave",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_MT_MOON_1F",
-   "fr_index": 4
+   "fr_index": 4,
+   "fr_dest_map": "MAP_PETALBURG_WOODS",
+   "fr_dest_warp_id": "2"
   },
   {
    "index": 5,
@@ -1708,10 +1964,12 @@
    "emerald_dest_map": "MAP_PETALBURG_WOODS",
    "emerald_dest_name": "PetalburgWoods",
    "emerald_dest_warp_id": "3",
-   "kind": "cave",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_MT_MOON_1F",
-   "fr_index": 5
+   "fr_index": 5,
+   "fr_dest_map": "MAP_PETALBURG_WOODS",
+   "fr_dest_warp_id": "3"
   },
   {
    "index": 6,
@@ -1721,10 +1979,12 @@
    "emerald_dest_map": "MAP_PETALBURG_WOODS",
    "emerald_dest_name": "PetalburgWoods",
    "emerald_dest_warp_id": "4",
-   "kind": "cave",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_MT_MOON_1F",
-   "fr_index": 6
+   "fr_index": 6,
+   "fr_dest_map": "MAP_PETALBURG_WOODS",
+   "fr_dest_warp_id": "4"
   },
   {
    "index": 7,
@@ -1734,10 +1994,12 @@
    "emerald_dest_map": "MAP_PETALBURG_WOODS",
    "emerald_dest_name": "PetalburgWoods",
    "emerald_dest_warp_id": "5",
-   "kind": "cave",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_MT_MOON_1F",
-   "fr_index": 7
+   "fr_index": 7,
+   "fr_dest_map": "MAP_PETALBURG_WOODS",
+   "fr_dest_warp_id": "5"
   }
  ],
  "Route105": [
@@ -1749,10 +2011,12 @@
    "emerald_dest_map": "MAP_ISLAND_CAVE",
    "emerald_dest_name": "IslandCave",
    "emerald_dest_warp_id": "0",
-   "kind": "cave",
-   "status": "placeholder",
+   "kind": "out_of_scope_stub",
+   "status": "stub",
    "placeholder_dest": "MAP_MT_MOON_1F",
-   "fr_index": 0
+   "fr_index": 0,
+   "fr_dest_map": "MAP_HOENN_OUT_OF_REGION_STUB",
+   "fr_dest_warp_id": "0"
   }
  ],
  "Route106": [
@@ -1764,10 +2028,12 @@
    "emerald_dest_map": "MAP_GRANITE_CAVE_1F",
    "emerald_dest_name": "GraniteCave_1F",
    "emerald_dest_warp_id": "0",
-   "kind": "cave",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_MT_MOON_1F",
-   "fr_index": 0
+   "fr_index": 0,
+   "fr_dest_map": "MAP_GRANITE_CAVE_1F",
+   "fr_dest_warp_id": "0"
   }
  ],
  "Route107": [],
@@ -1780,10 +2046,12 @@
    "emerald_dest_map": "MAP_ABANDONED_SHIP_DECK",
    "emerald_dest_name": "AbandonedShip_Deck",
    "emerald_dest_warp_id": "0",
-   "kind": "cave",
-   "status": "placeholder",
+   "kind": "out_of_scope_stub",
+   "status": "stub",
    "placeholder_dest": "MAP_MT_MOON_1F",
-   "fr_index": 0
+   "fr_index": 0,
+   "fr_dest_map": "MAP_HOENN_OUT_OF_REGION_STUB",
+   "fr_dest_warp_id": "0"
   }
  ],
  "Route109": [
@@ -1795,10 +2063,12 @@
    "emerald_dest_map": "MAP_ROUTE109_SEASHORE_HOUSE",
    "emerald_dest_name": "Route109_SeashoreHouse",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 0
+   "fr_index": 0,
+   "fr_dest_map": "MAP_ROUTE109_SEASHORE_HOUSE",
+   "fr_dest_warp_id": "0"
   }
  ],
  "Route110": [
@@ -1810,10 +2080,12 @@
    "emerald_dest_map": "MAP_NEW_MAUVILLE_ENTRANCE",
    "emerald_dest_name": "NewMauville_Entrance",
    "emerald_dest_warp_id": "0",
-   "kind": "cave",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_MT_MOON_1F",
-   "fr_index": 0
+   "fr_index": 0,
+   "fr_dest_map": "MAP_NEW_MAUVILLE_ENTRANCE",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 1,
@@ -1823,10 +2095,12 @@
    "emerald_dest_map": "MAP_ROUTE110_TRICK_HOUSE_ENTRANCE",
    "emerald_dest_name": "Route110_TrickHouseEntrance",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 1
+   "fr_index": 1,
+   "fr_dest_map": "MAP_ROUTE110_TRICK_HOUSE_ENTRANCE",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 2,
@@ -1836,10 +2110,12 @@
    "emerald_dest_map": "MAP_ROUTE110_SEASIDE_CYCLING_ROAD_SOUTH_ENTRANCE",
    "emerald_dest_name": "Route110_SeasideCyclingRoadSouthEntrance",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 2
+   "fr_index": 2,
+   "fr_dest_map": "MAP_ROUTE110_SEASIDE_CYCLING_ROAD_SOUTH_ENTRANCE",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 3,
@@ -1849,10 +2125,12 @@
    "emerald_dest_map": "MAP_ROUTE110_SEASIDE_CYCLING_ROAD_SOUTH_ENTRANCE",
    "emerald_dest_name": "Route110_SeasideCyclingRoadSouthEntrance",
    "emerald_dest_warp_id": "2",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 3
+   "fr_index": 3,
+   "fr_dest_map": "MAP_ROUTE110_SEASIDE_CYCLING_ROAD_SOUTH_ENTRANCE",
+   "fr_dest_warp_id": "2"
   },
   {
    "index": 4,
@@ -1862,10 +2140,12 @@
    "emerald_dest_map": "MAP_ROUTE110_SEASIDE_CYCLING_ROAD_NORTH_ENTRANCE",
    "emerald_dest_name": "Route110_SeasideCyclingRoadNorthEntrance",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 4
+   "fr_index": 4,
+   "fr_dest_map": "MAP_ROUTE110_SEASIDE_CYCLING_ROAD_NORTH_ENTRANCE",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 5,
@@ -1875,10 +2155,12 @@
    "emerald_dest_map": "MAP_ROUTE110_SEASIDE_CYCLING_ROAD_NORTH_ENTRANCE",
    "emerald_dest_name": "Route110_SeasideCyclingRoadNorthEntrance",
    "emerald_dest_warp_id": "2",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 5
+   "fr_index": 5,
+   "fr_dest_map": "MAP_ROUTE110_SEASIDE_CYCLING_ROAD_NORTH_ENTRANCE",
+   "fr_dest_warp_id": "2"
   }
  ],
  "Route111": [
@@ -1890,10 +2172,12 @@
    "emerald_dest_map": "MAP_ROUTE111_WINSTRATE_FAMILYS_HOUSE",
    "emerald_dest_name": "Route111_WinstrateFamilysHouse",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 0
+   "fr_index": 0,
+   "fr_dest_map": "MAP_ROUTE111_WINSTRATE_FAMILYS_HOUSE",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 1,
@@ -1903,10 +2187,12 @@
    "emerald_dest_map": "MAP_DESERT_RUINS",
    "emerald_dest_name": "DesertRuins",
    "emerald_dest_warp_id": "0",
-   "kind": "cave",
-   "status": "placeholder",
+   "kind": "out_of_scope_stub",
+   "status": "stub",
    "placeholder_dest": "MAP_MT_MOON_1F",
-   "fr_index": 1
+   "fr_index": 1,
+   "fr_dest_map": "MAP_HOENN_OUT_OF_REGION_STUB",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 2,
@@ -1916,10 +2202,12 @@
    "emerald_dest_map": "MAP_ROUTE111_OLD_LADYS_REST_STOP",
    "emerald_dest_name": "Route111_OldLadysRestStop",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 2
+   "fr_index": 2,
+   "fr_dest_map": "MAP_ROUTE111_OLD_LADYS_REST_STOP",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 3,
@@ -1929,10 +2217,12 @@
    "emerald_dest_map": "MAP_MIRAGE_TOWER_1F",
    "emerald_dest_name": "MirageTower_1F",
    "emerald_dest_warp_id": "0",
-   "kind": "cave",
-   "status": "placeholder",
+   "kind": "out_of_scope_stub",
+   "status": "stub",
    "placeholder_dest": "MAP_MT_MOON_1F",
-   "fr_index": 3
+   "fr_index": 3,
+   "fr_dest_map": "MAP_HOENN_OUT_OF_REGION_STUB",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 4,
@@ -1942,10 +2232,12 @@
    "emerald_dest_map": "MAP_TRAINER_HILL_ENTRANCE",
    "emerald_dest_name": "TrainerHill_Entrance",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "out_of_scope_stub",
+   "status": "stub",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 4
+   "fr_index": 4,
+   "fr_dest_map": "MAP_HOENN_OUT_OF_REGION_STUB",
+   "fr_dest_warp_id": "0"
   }
  ],
  "Route112": [
@@ -1957,10 +2249,12 @@
    "emerald_dest_map": "MAP_ROUTE112_CABLE_CAR_STATION",
    "emerald_dest_name": "Route112_CableCarStation",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 0
+   "fr_index": 0,
+   "fr_dest_map": "MAP_ROUTE112_CABLE_CAR_STATION",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 1,
@@ -1970,10 +2264,12 @@
    "emerald_dest_map": "MAP_ROUTE112_CABLE_CAR_STATION",
    "emerald_dest_name": "Route112_CableCarStation",
    "emerald_dest_warp_id": "1",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 1
+   "fr_index": 1,
+   "fr_dest_map": "MAP_ROUTE112_CABLE_CAR_STATION",
+   "fr_dest_warp_id": "1"
   },
   {
    "index": 2,
@@ -1983,10 +2279,12 @@
    "emerald_dest_map": "MAP_JAGGED_PASS",
    "emerald_dest_name": "JaggedPass",
    "emerald_dest_warp_id": "0",
-   "kind": "cave",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_MT_MOON_1F",
-   "fr_index": 2
+   "fr_index": 2,
+   "fr_dest_map": "MAP_JAGGED_PASS",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 3,
@@ -1996,10 +2294,12 @@
    "emerald_dest_map": "MAP_JAGGED_PASS",
    "emerald_dest_name": "JaggedPass",
    "emerald_dest_warp_id": "1",
-   "kind": "cave",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_MT_MOON_1F",
-   "fr_index": 3
+   "fr_index": 3,
+   "fr_dest_map": "MAP_JAGGED_PASS",
+   "fr_dest_warp_id": "1"
   },
   {
    "index": 4,
@@ -2009,10 +2309,12 @@
    "emerald_dest_map": "MAP_FIERY_PATH",
    "emerald_dest_name": "FieryPath",
    "emerald_dest_warp_id": "0",
-   "kind": "cave",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_MT_MOON_1F",
-   "fr_index": 4
+   "fr_index": 4,
+   "fr_dest_map": "MAP_FIERY_PATH",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 5,
@@ -2022,10 +2324,12 @@
    "emerald_dest_map": "MAP_FIERY_PATH",
    "emerald_dest_name": "FieryPath",
    "emerald_dest_warp_id": "1",
-   "kind": "cave",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_MT_MOON_1F",
-   "fr_index": 5
+   "fr_index": 5,
+   "fr_dest_map": "MAP_FIERY_PATH",
+   "fr_dest_warp_id": "1"
   }
  ],
  "Route113": [
@@ -2037,10 +2341,12 @@
    "emerald_dest_map": "MAP_ROUTE113_GLASS_WORKSHOP",
    "emerald_dest_name": "Route113_GlassWorkshop",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 0
+   "fr_index": 0,
+   "fr_dest_map": "MAP_ROUTE113_GLASS_WORKSHOP",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 1,
@@ -2050,10 +2356,12 @@
    "emerald_dest_map": "MAP_TERRA_CAVE_ENTRANCE",
    "emerald_dest_name": "TerraCave_Entrance",
    "emerald_dest_warp_id": "0",
-   "kind": "cave",
-   "status": "placeholder",
+   "kind": "out_of_scope_stub",
+   "status": "stub",
    "placeholder_dest": "MAP_MT_MOON_1F",
-   "fr_index": 1
+   "fr_index": 1,
+   "fr_dest_map": "MAP_HOENN_OUT_OF_REGION_STUB",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 2,
@@ -2063,10 +2371,12 @@
    "emerald_dest_map": "MAP_TERRA_CAVE_ENTRANCE",
    "emerald_dest_name": "TerraCave_Entrance",
    "emerald_dest_warp_id": "0",
-   "kind": "cave",
-   "status": "placeholder",
+   "kind": "out_of_scope_stub",
+   "status": "stub",
    "placeholder_dest": "MAP_MT_MOON_1F",
-   "fr_index": 2
+   "fr_index": 2,
+   "fr_dest_map": "MAP_HOENN_OUT_OF_REGION_STUB",
+   "fr_dest_warp_id": "0"
   }
  ],
  "Route114": [
@@ -2078,10 +2388,12 @@
    "emerald_dest_map": "MAP_METEOR_FALLS_1F_1R",
    "emerald_dest_name": "MeteorFalls_1F_1R",
    "emerald_dest_warp_id": "0",
-   "kind": "cave",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_MT_MOON_1F",
-   "fr_index": 0
+   "fr_index": 0,
+   "fr_dest_map": "MAP_METEOR_FALLS_1F_1R",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 1,
@@ -2091,10 +2403,12 @@
    "emerald_dest_map": "MAP_ROUTE114_FOSSIL_MANIACS_HOUSE",
    "emerald_dest_name": "Route114_FossilManiacsHouse",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 1
+   "fr_index": 1,
+   "fr_dest_map": "MAP_ROUTE114_FOSSIL_MANIACS_HOUSE",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 2,
@@ -2104,10 +2418,12 @@
    "emerald_dest_map": "MAP_ROUTE114_LANETTES_HOUSE",
    "emerald_dest_name": "Route114_LanettesHouse",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 2
+   "fr_index": 2,
+   "fr_dest_map": "MAP_ROUTE114_LANETTES_HOUSE",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 3,
@@ -2117,10 +2433,12 @@
    "emerald_dest_map": "MAP_TERRA_CAVE_ENTRANCE",
    "emerald_dest_name": "TerraCave_Entrance",
    "emerald_dest_warp_id": "0",
-   "kind": "cave",
-   "status": "placeholder",
+   "kind": "out_of_scope_stub",
+   "status": "stub",
    "placeholder_dest": "MAP_MT_MOON_1F",
-   "fr_index": 3
+   "fr_index": 3,
+   "fr_dest_map": "MAP_HOENN_OUT_OF_REGION_STUB",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 4,
@@ -2130,10 +2448,12 @@
    "emerald_dest_map": "MAP_TERRA_CAVE_ENTRANCE",
    "emerald_dest_name": "TerraCave_Entrance",
    "emerald_dest_warp_id": "0",
-   "kind": "cave",
-   "status": "placeholder",
+   "kind": "out_of_scope_stub",
+   "status": "stub",
    "placeholder_dest": "MAP_MT_MOON_1F",
-   "fr_index": 4
+   "fr_index": 4,
+   "fr_dest_map": "MAP_HOENN_OUT_OF_REGION_STUB",
+   "fr_dest_warp_id": "0"
   }
  ],
  "Route115": [
@@ -2145,10 +2465,12 @@
    "emerald_dest_map": "MAP_METEOR_FALLS_1F_1R",
    "emerald_dest_name": "MeteorFalls_1F_1R",
    "emerald_dest_warp_id": "1",
-   "kind": "cave",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_MT_MOON_1F",
-   "fr_index": 0
+   "fr_index": 0,
+   "fr_dest_map": "MAP_METEOR_FALLS_1F_1R",
+   "fr_dest_warp_id": "1"
   },
   {
    "index": 1,
@@ -2158,10 +2480,12 @@
    "emerald_dest_map": "MAP_TERRA_CAVE_ENTRANCE",
    "emerald_dest_name": "TerraCave_Entrance",
    "emerald_dest_warp_id": "0",
-   "kind": "cave",
-   "status": "placeholder",
+   "kind": "out_of_scope_stub",
+   "status": "stub",
    "placeholder_dest": "MAP_MT_MOON_1F",
-   "fr_index": 1
+   "fr_index": 1,
+   "fr_dest_map": "MAP_HOENN_OUT_OF_REGION_STUB",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 2,
@@ -2171,10 +2495,12 @@
    "emerald_dest_map": "MAP_TERRA_CAVE_ENTRANCE",
    "emerald_dest_name": "TerraCave_Entrance",
    "emerald_dest_warp_id": "0",
-   "kind": "cave",
-   "status": "placeholder",
+   "kind": "out_of_scope_stub",
+   "status": "stub",
    "placeholder_dest": "MAP_MT_MOON_1F",
-   "fr_index": 2
+   "fr_index": 2,
+   "fr_dest_map": "MAP_HOENN_OUT_OF_REGION_STUB",
+   "fr_dest_warp_id": "0"
   }
  ],
  "Route116": [
@@ -2186,10 +2512,12 @@
    "emerald_dest_map": "MAP_RUSTURF_TUNNEL",
    "emerald_dest_name": "RusturfTunnel",
    "emerald_dest_warp_id": "0",
-   "kind": "cave",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_MT_MOON_1F",
-   "fr_index": 0
+   "fr_index": 0,
+   "fr_dest_map": "MAP_RUSTURF_TUNNEL",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 1,
@@ -2199,10 +2527,12 @@
    "emerald_dest_map": "MAP_ROUTE116_TUNNELERS_REST_HOUSE",
    "emerald_dest_name": "Route116_TunnelersRestHouse",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 1
+   "fr_index": 1,
+   "fr_dest_map": "MAP_ROUTE116_TUNNELERS_REST_HOUSE",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 2,
@@ -2212,10 +2542,12 @@
    "emerald_dest_map": "MAP_RUSTURF_TUNNEL",
    "emerald_dest_name": "RusturfTunnel",
    "emerald_dest_warp_id": "2",
-   "kind": "cave",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_MT_MOON_1F",
-   "fr_index": 2
+   "fr_index": 2,
+   "fr_dest_map": "MAP_RUSTURF_TUNNEL",
+   "fr_dest_warp_id": "2"
   },
   {
    "index": 3,
@@ -2225,10 +2557,12 @@
    "emerald_dest_map": "MAP_TERRA_CAVE_ENTRANCE",
    "emerald_dest_name": "TerraCave_Entrance",
    "emerald_dest_warp_id": "0",
-   "kind": "cave",
-   "status": "placeholder",
+   "kind": "out_of_scope_stub",
+   "status": "stub",
    "placeholder_dest": "MAP_MT_MOON_1F",
-   "fr_index": 3
+   "fr_index": 3,
+   "fr_dest_map": "MAP_HOENN_OUT_OF_REGION_STUB",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 4,
@@ -2238,10 +2572,12 @@
    "emerald_dest_map": "MAP_TERRA_CAVE_ENTRANCE",
    "emerald_dest_name": "TerraCave_Entrance",
    "emerald_dest_warp_id": "0",
-   "kind": "cave",
-   "status": "placeholder",
+   "kind": "out_of_scope_stub",
+   "status": "stub",
    "placeholder_dest": "MAP_MT_MOON_1F",
-   "fr_index": 4
+   "fr_index": 4,
+   "fr_dest_map": "MAP_HOENN_OUT_OF_REGION_STUB",
+   "fr_dest_warp_id": "0"
   }
  ],
  "Route117": [
@@ -2253,10 +2589,12 @@
    "emerald_dest_map": "MAP_ROUTE117_POKEMON_DAY_CARE",
    "emerald_dest_name": "Route117_PokemonDayCare",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 0
+   "fr_index": 0,
+   "fr_dest_map": "MAP_ROUTE117_POKEMON_DAY_CARE",
+   "fr_dest_warp_id": "0"
   }
  ],
  "Route118": [
@@ -2268,10 +2606,12 @@
    "emerald_dest_map": "MAP_TERRA_CAVE_ENTRANCE",
    "emerald_dest_name": "TerraCave_Entrance",
    "emerald_dest_warp_id": "0",
-   "kind": "cave",
-   "status": "placeholder",
+   "kind": "out_of_scope_stub",
+   "status": "stub",
    "placeholder_dest": "MAP_MT_MOON_1F",
-   "fr_index": 0
+   "fr_index": 0,
+   "fr_dest_map": "MAP_HOENN_OUT_OF_REGION_STUB",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 1,
@@ -2281,10 +2621,12 @@
    "emerald_dest_map": "MAP_TERRA_CAVE_ENTRANCE",
    "emerald_dest_name": "TerraCave_Entrance",
    "emerald_dest_warp_id": "0",
-   "kind": "cave",
-   "status": "placeholder",
+   "kind": "out_of_scope_stub",
+   "status": "stub",
    "placeholder_dest": "MAP_MT_MOON_1F",
-   "fr_index": 1
+   "fr_index": 1,
+   "fr_dest_map": "MAP_HOENN_OUT_OF_REGION_STUB",
+   "fr_dest_warp_id": "0"
   }
  ],
  "Route119": [
@@ -2296,10 +2638,12 @@
    "emerald_dest_map": "MAP_ROUTE119_WEATHER_INSTITUTE_1F",
    "emerald_dest_name": "Route119_WeatherInstitute_1F",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 0
+   "fr_index": 0,
+   "fr_dest_map": "MAP_ROUTE119_WEATHER_INSTITUTE_1F",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 1,
@@ -2309,10 +2653,12 @@
    "emerald_dest_map": "MAP_ROUTE119_HOUSE",
    "emerald_dest_name": "Route119_House",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 1
+   "fr_index": 1,
+   "fr_dest_map": "MAP_ROUTE119_HOUSE",
+   "fr_dest_warp_id": "0"
   }
  ],
  "Route120": [
@@ -2324,10 +2670,12 @@
    "emerald_dest_map": "MAP_ANCIENT_TOMB",
    "emerald_dest_name": "AncientTomb",
    "emerald_dest_warp_id": "0",
-   "kind": "cave",
-   "status": "placeholder",
+   "kind": "out_of_scope_stub",
+   "status": "stub",
    "placeholder_dest": "MAP_MT_MOON_1F",
-   "fr_index": 0
+   "fr_index": 0,
+   "fr_dest_map": "MAP_HOENN_OUT_OF_REGION_STUB",
+   "fr_dest_warp_id": "0"
   },
   {
    "index": 1,
@@ -2337,10 +2685,12 @@
    "emerald_dest_map": "MAP_SCORCHED_SLAB",
    "emerald_dest_name": "ScorchedSlab",
    "emerald_dest_warp_id": "0",
-   "kind": "cave",
-   "status": "placeholder",
+   "kind": "out_of_scope_stub",
+   "status": "stub",
    "placeholder_dest": "MAP_MT_MOON_1F",
-   "fr_index": 1
+   "fr_index": 1,
+   "fr_dest_map": "MAP_HOENN_OUT_OF_REGION_STUB",
+   "fr_dest_warp_id": "0"
   }
  ],
  "Route121": [
@@ -2352,10 +2702,12 @@
    "emerald_dest_map": "MAP_ROUTE121_SAFARI_ZONE_ENTRANCE",
    "emerald_dest_name": "Route121_SafariZoneEntrance",
    "emerald_dest_warp_id": "2",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 0
+   "fr_index": 0,
+   "fr_dest_map": "MAP_ROUTE121_SAFARI_ZONE_ENTRANCE",
+   "fr_dest_warp_id": "2"
   }
  ],
  "Route122": [
@@ -2367,10 +2719,12 @@
    "emerald_dest_map": "MAP_MT_PYRE_1F",
    "emerald_dest_name": "MtPyre_1F",
    "emerald_dest_warp_id": "0",
-   "kind": "cave",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_MT_MOON_1F",
-   "fr_index": 0
+   "fr_index": 0,
+   "fr_dest_map": "MAP_MT_PYRE_1F",
+   "fr_dest_warp_id": "0"
   }
  ],
  "Route123": [
@@ -2382,10 +2736,12 @@
    "emerald_dest_map": "MAP_ROUTE123_BERRY_MASTERS_HOUSE",
    "emerald_dest_name": "Route123_BerryMastersHouse",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 0
+   "fr_index": 0,
+   "fr_dest_map": "MAP_ROUTE123_BERRY_MASTERS_HOUSE",
+   "fr_dest_warp_id": "0"
   }
  ],
  "Route124": [
@@ -2397,10 +2753,12 @@
    "emerald_dest_map": "MAP_ROUTE124_DIVING_TREASURE_HUNTERS_HOUSE",
    "emerald_dest_name": "Route124_DivingTreasureHuntersHouse",
    "emerald_dest_warp_id": "0",
-   "kind": "house",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_VIRIDIAN_CITY_HOUSE",
-   "fr_index": 0
+   "fr_index": 0,
+   "fr_dest_map": "MAP_ROUTE124_DIVING_TREASURE_HUNTERS_HOUSE",
+   "fr_dest_warp_id": "0"
   }
  ],
  "Route125": [
@@ -2412,10 +2770,12 @@
    "emerald_dest_map": "MAP_SHOAL_CAVE_LOW_TIDE_ENTRANCE_ROOM",
    "emerald_dest_name": "ShoalCave_LowTideEntranceRoom",
    "emerald_dest_warp_id": "0",
-   "kind": "cave",
-   "status": "placeholder",
+   "kind": "hoenn_interior",
+   "status": "real",
    "placeholder_dest": "MAP_MT_MOON_1F",
-   "fr_index": 0
+   "fr_index": 0,
+   "fr_dest_map": "MAP_SHOAL_CAVE_LOW_TIDE_ENTRANCE_ROOM",
+   "fr_dest_warp_id": "0"
   }
  ],
  "Route126": [],
@@ -2432,10 +2792,12 @@
    "emerald_dest_map": "MAP_SKY_PILLAR_ENTRANCE",
    "emerald_dest_name": "SkyPillar_Entrance",
    "emerald_dest_warp_id": "0",
-   "kind": "cave",
-   "status": "placeholder",
+   "kind": "out_of_scope_stub",
+   "status": "stub",
    "placeholder_dest": "MAP_MT_MOON_1F",
-   "fr_index": 0
+   "fr_index": 0,
+   "fr_dest_map": "MAP_HOENN_OUT_OF_REGION_STUB",
+   "fr_dest_warp_id": "0"
   }
  ],
  "Route132": [],

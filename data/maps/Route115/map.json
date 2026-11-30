@@ -295,6 +295,16 @@
       "elevation": 3,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Route115_EventScript_MeteorFallsSign"
+    },
+    {
+      "type": "hidden_item",
+      "x": 15,
+      "y": 49,
+      "elevation": 3,
+      "item": "ITEM_HEART_SCALE",
+      "flag": "FLAG_HHID_ROUTE_115_HEART_SCALE",
+      "quantity": 1,
+      "underfoot": false
     }
   ],
   "coord_events": [],
@@ -303,21 +313,21 @@
       "x": 27,
       "y": 37,
       "elevation": 0,
-      "dest_map": "MAP_MT_MOON_1F",
-      "dest_warp_id": "0"
+      "dest_map": "MAP_METEOR_FALLS_1F_1R",
+      "dest_warp_id": "1"
     },
     {
       "x": 21,
       "y": 6,
       "elevation": 0,
-      "dest_map": "MAP_MT_MOON_1F",
+      "dest_map": "MAP_HOENN_OUT_OF_REGION_STUB",
       "dest_warp_id": "0"
     },
     {
       "x": 36,
       "y": 10,
       "elevation": 0,
-      "dest_map": "MAP_MT_MOON_1F",
+      "dest_map": "MAP_HOENN_OUT_OF_REGION_STUB",
       "dest_warp_id": "0"
     }
   ]

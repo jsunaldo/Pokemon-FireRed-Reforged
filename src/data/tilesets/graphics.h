@@ -1410,3 +1410,5 @@ const u16 gTilesetPalettes_HallOfFame[][16] =
 
 #include "hoenn_graphics.h"
 #include "hns_graphics.h"
+
+#include "hoenn_int_graphics.h"

@@ -1,0 +1,32 @@
+{
+ "interiors": 226,
+ "stub": 1,
+ "groups": {
+  "gMapGroup_HoennInterior1": 100,
+  "gMapGroup_HoennInterior2": 100,
+  "gMapGroup_HoennInterior3": 27
+ },
+ "wild_tables": 40,
+ "item_balls": 46,
+ "hidden_items_added": 81,
+ "hidden_interiors": 20,
+ "trainer_placeholders": 127,
+ "npcs": {
+  "stub": 204,
+  "ported": 169,
+  "wired": 28
+ },
+ "warps": {
+  "real": 621,
+  "stub": 36,
+  "real (Emerald MAP_DYNAMIC -> fixed Dept Store 1F; floor choice is a later script)": 2
+ },
+ "outdoor_rewired": {
+  "real": 158,
+  "stub": 23
+ },
+ "oos_doors": 19,
+ "restored_connections": [],
+ "next_flag": 1440,
+ "problems": 9
+}

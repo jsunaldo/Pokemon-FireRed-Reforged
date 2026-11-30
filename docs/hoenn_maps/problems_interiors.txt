@@ -1,0 +1,9 @@
+DesertUnderpass mapsec MAPSEC_DESERT_UNDERPASS not in FR -> MAPSEC_ROUTE_114 (Desert Underpass has no Hoenn-page entry)
+FieryPath item ITEM_TM_TOXIC -> ITEM_TM06_TOXIC
+MeteorFalls_1F_1R item ITEM_TM_IRON_TAIL -> ITEM_TM23_IRON_TAIL
+MeteorFalls_B1F_2R item ITEM_TM_DRAGON_CLAW -> ITEM_TM02_DRAGON_CLAW
+MtPyre_6F item ITEM_TM_SHADOW_BALL -> ITEM_TM30_SHADOW_BALL
+MtPyre_Exterior item ITEM_TM_SKILL_SWAP -> ITEM_TM48_SKILL_SWAP
+SafariZone_Northwest item ITEM_TM_SOLAR_BEAM -> ITEM_TM22_SOLAR_BEAM
+ShoalCave_LowTideIceRoom item ITEM_TM_HAIL -> ITEM_TM07_HAIL
+VictoryRoad_B1F item ITEM_TM_PSYCHIC -> ITEM_TM29_PSYCHIC

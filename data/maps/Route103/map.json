@@ -253,7 +253,7 @@
       "x": 45,
       "y": 6,
       "elevation": 0,
-      "dest_map": "MAP_MT_MOON_1F",
+      "dest_map": "MAP_HOENN_OUT_OF_REGION_STUB",
       "dest_warp_id": "0"
     }
   ]

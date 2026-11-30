@@ -155,49 +155,49 @@
       "x": 3,
       "y": 7,
       "elevation": 0,
-      "dest_map": "MAP_VIRIDIAN_CITY_HOUSE",
+      "dest_map": "MAP_HOENN_OUT_OF_REGION_STUB",
       "dest_warp_id": "0"
     },
     {
       "x": 12,
       "y": 3,
       "elevation": 0,
-      "dest_map": "MAP_VIRIDIAN_CITY_MART",
+      "dest_map": "MAP_VERDANTURF_TOWN_MART",
       "dest_warp_id": "0"
     },
     {
       "x": 16,
       "y": 3,
       "elevation": 0,
-      "dest_map": "MAP_VIRIDIAN_CITY_POKEMON_CENTER_1F",
+      "dest_map": "MAP_VERDANTURF_TOWN_POKEMON_CENTER_1F",
       "dest_warp_id": "0"
     },
     {
       "x": 10,
       "y": 14,
       "elevation": 0,
-      "dest_map": "MAP_VIRIDIAN_CITY_HOUSE",
+      "dest_map": "MAP_VERDANTURF_TOWN_WANDAS_HOUSE",
       "dest_warp_id": "0"
     },
     {
       "x": 8,
       "y": 1,
       "elevation": 0,
-      "dest_map": "MAP_MT_MOON_1F",
-      "dest_warp_id": "0"
+      "dest_map": "MAP_RUSTURF_TUNNEL",
+      "dest_warp_id": "1"
     },
     {
       "x": 1,
       "y": 14,
       "elevation": 0,
-      "dest_map": "MAP_VIRIDIAN_CITY_HOUSE",
+      "dest_map": "MAP_VERDANTURF_TOWN_FRIENDSHIP_RATERS_HOUSE",
       "dest_warp_id": "0"
     },
     {
       "x": 17,
       "y": 15,
       "elevation": 0,
-      "dest_map": "MAP_VIRIDIAN_CITY_HOUSE",
+      "dest_map": "MAP_VERDANTURF_TOWN_HOUSE",
       "dest_warp_id": "0"
     }
   ]

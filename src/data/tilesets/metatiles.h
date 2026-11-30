@@ -204,3 +204,5 @@ const u32 gMetatileAttributes_HallOfFame[] = INCBIN_U32("data/tilesets/secondary
 
 #include "hoenn_metatiles.h"
 #include "hns_metatiles.h"
+
+#include "hoenn_int_metatiles.h"
