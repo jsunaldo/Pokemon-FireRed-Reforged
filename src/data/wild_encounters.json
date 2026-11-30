@@ -26919,7 +26919,7 @@
               {
                 "min_level": 5,
                 "max_level": 5,
-                "species": "SPECIES_CYNDAQUIL"
+                "species": "SPECIES_TOTODILE"
               }
             ]
           },
@@ -29206,9 +29206,9 @@
                 "species": "SPECIES_FLAAFFY"
               },
               {
-                "min_level": 24,
-                "max_level": 24,
-                "species": "SPECIES_SKARMORY"
+                "min_level": 23,
+                "max_level": 23,
+                "species": "SPECIES_ELEKID"
               }
             ]
           },
@@ -29574,9 +29574,9 @@
                 "species": "SPECIES_DONPHAN"
               },
               {
-                "min_level": 34,
-                "max_level": 34,
-                "species": "SPECIES_GRAVELER"
+                "min_level": 35,
+                "max_level": 35,
+                "species": "SPECIES_MURKROW"
               }
             ]
           },
@@ -29793,9 +29793,9 @@
                 "species": "SPECIES_PHANPY"
               },
               {
-                "min_level": 2,
+                "min_level": 3,
                 "max_level": 3,
-                "species": "SPECIES_RATTATA"
+                "species": "SPECIES_IGGLYBUFF"
               }
             ]
           },
@@ -30400,7 +30400,7 @@
               {
                 "min_level": 16,
                 "max_level": 16,
-                "species": "SPECIES_MISDREAVUS"
+                "species": "SPECIES_MAGBY"
               }
             ]
           }
@@ -30600,9 +30600,9 @@
                 "species": "SPECIES_URSARING"
               },
               {
-                "min_level": 33,
-                "max_level": 33,
-                "species": "SPECIES_GOLBAT"
+                "min_level": 30,
+                "max_level": 35,
+                "species": "SPECIES_WOBBUFFET"
               }
             ]
           },
@@ -30997,9 +30997,9 @@
                 "species": "SPECIES_ZUBAT"
               },
               {
-                "min_level": 22,
-                "max_level": 24,
-                "species": "SPECIES_GOLBAT"
+                "min_level": 21,
+                "max_level": 23,
+                "species": "SPECIES_DELIBIRD"
               }
             ]
           }
@@ -31066,9 +31066,9 @@
                 "species": "SPECIES_JYNX"
               },
               {
-                "min_level": 33,
-                "max_level": 33,
-                "species": "SPECIES_GOLBAT"
+                "min_level": 30,
+                "max_level": 30,
+                "species": "SPECIES_SMOOCHUM"
               }
             ]
           }
@@ -31526,9 +31526,9 @@
                 "species": "SPECIES_RHYHORN"
               },
               {
-                "min_level": 22,
-                "max_level": 22,
-                "species": "SPECIES_CUBONE"
+                "min_level": 20,
+                "max_level": 20,
+                "species": "SPECIES_TYROGUE"
               }
             ]
           },
@@ -31680,9 +31680,9 @@
                 "species": "SPECIES_RHYHORN"
               },
               {
-                "min_level": 22,
-                "max_level": 22,
-                "species": "SPECIES_CUBONE"
+                "min_level": 20,
+                "max_level": 20,
+                "species": "SPECIES_TYROGUE"
               }
             ]
           },
@@ -32604,9 +32604,9 @@
                 "species": "SPECIES_PARASECT"
               },
               {
-                "min_level": 65,
-                "max_level": 65,
-                "species": "SPECIES_GOLBAT"
+                "min_level": 62,
+                "max_level": 62,
+                "species": "SPECIES_CLEFFA"
               }
             ]
           },
@@ -33867,9 +33867,9 @@
                 "species": "SPECIES_UNOWN"
               },
               {
-                "min_level": 4,
-                "max_level": 6,
-                "species": "SPECIES_UNOWN"
+                "min_level": 5,
+                "max_level": 5,
+                "species": "SPECIES_TOGEPI"
               }
             ]
           },
