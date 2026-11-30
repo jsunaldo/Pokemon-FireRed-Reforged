@@ -12,4 +12,8 @@ u8 JohtoRouteScaleLevel(u16 trainerNum, u8 lvl);
 u8 GetKantoBadgeCount(void);
 u8 KantoRouteScaleLevel(u16 trainerNum, u8 lvl);
 
+// v3.0 Johto cast (Gold, Silver, Elm): rematch-style, the ace sits at GetLevelCap() (100 when uncapped).
+bool8 IsJohtoCastTrainer(u16 trainerNum);
+u8 JohtoCastScaleLevel(u16 trainerNum, u8 lvl);
+
 #endif // GUARD_JOHTO_CORE_H

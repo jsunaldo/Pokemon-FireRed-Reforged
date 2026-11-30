@@ -186,3 +186,23 @@ u8 KantoRouteScaleLevel(u16 trainerNum, u8 lvl)
     scaled = FinishRouteLevel(target, peak - (s32)lvl);
     return scaled < lvl ? lvl : scaled;
 }
+
+// ---------------------------------------------------------------------------------------------------------
+// v3.0 Johto cast (Gold, Silver, Prof. Elm). Rematch-style: the team's top mon is put at the player's current
+// level cap (GetLevelCap(): the Hard Mode ladder, or MAX_LEVEL when uncapped) and every other mon keeps its data
+// gap below that top mon.
+bool8 IsJohtoCastTrainer(u16 trainerNum)
+{
+    return trainerNum >= TRAINER_CAST_FIRST && trainerNum <= TRAINER_CAST_LAST;
+}
+
+u8 JohtoCastScaleLevel(u16 trainerNum, u8 lvl)
+{
+    s32 result = (s32)GetLevelCap() - ((s32)GetPartyPeakLevel(trainerNum) - (s32)lvl);
+
+    if (result < 2)
+        result = 2;
+    if (result > MAX_LEVEL)
+        result = MAX_LEVEL;
+    return result;
+}
