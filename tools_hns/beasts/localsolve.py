@@ -78,4 +78,6 @@ def solve(P, W, H, domains, border=(0x291,) * 4, bw=2, bh=2, pref=None, seed=0, 
                     else:
                         bad.discard((ax, ay))
     log(f"local: gave up with {len(bad)} bad windows")
-    raise RuntimeError(f"local solve failed, {len(bad)} bad windows left: {sorted(bad)[:8]}")
+    e = RuntimeError(f"local solve failed, {len(bad)} bad windows left: {sorted(bad)[:60]}")
+    e.cur, e.bad = dict(cur), sorted(bad)
+    raise e
