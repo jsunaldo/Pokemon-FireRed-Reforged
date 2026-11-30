@@ -1,0 +1,44 @@
+{
+  "id": "MAP_JOHTO_SAFARI_GATE_POKEMON_CENTER",
+  "name": "JohtoSafariGate_PokemonCenter",
+  "layout": "LAYOUT_JOHTO_SAFARI_GATE_POKEMON_CENTER",
+  "music": "MUS_POKE_CENTER",
+  "region_map_section": "MAPSEC_ROUTE_48",
+  "requires_flash": false,
+  "allow_cycling": false,
+  "allow_escaping": false,
+  "allow_running": true,
+  "map_type": "MAP_TYPE_INDOOR",
+  "show_map_name": false,
+  "weather": "WEATHER_NONE",
+  "floor_number": 0,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "object_events": [
+    {
+      "local_id": "LOCALID_JOHTO_SAFARI_NURSE",
+      "type": "object",
+      "graphics_id": "OBJ_EVENT_GFX_NURSE",
+      "x": 7,
+      "y": 2,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "JohtoSafariGate_PokemonCenter_EventScript_Nurse",
+      "flag": "0"
+    }
+  ],
+  "bg_events": [],
+  "coord_events": [],
+  "warp_events": [
+    {
+      "x": 7,
+      "y": 8,
+      "elevation": 0,
+      "dest_map": "MAP_JOHTO_SAFARI_GATE",
+      "dest_warp_id": "1"
+    }
+  ]
+}

@@ -870,6 +870,7 @@
 #include "constants/opponents_beast_story.h"
 #include "constants/opponents_johto_cast.h"
 #include "constants/opponents_storm_plateau.h"
+#include "constants/opponents_safari.h"
 
 #define NUM_TRAINERS                             TRAINER_JOHTO_CORE_COUNT_END
 #define MAX_TRAINERS_COUNT                       1600 // gTrainers is padded to this; flag room exists to 1792

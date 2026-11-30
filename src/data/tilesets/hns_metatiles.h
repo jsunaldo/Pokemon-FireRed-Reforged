@@ -188,3 +188,9 @@ const u32 gMetatileAttributes_HnsTrainerSchool[] = INCBIN_U32("data/tilesets/sec
 const u16 gMetatiles_HnsWhirlIslands[] = INCBIN_U16("data/tilesets/secondary/hns_whirl_islands/metatiles.bin");
 const u32 gMetatileAttributes_HnsWhirlIslands[] = INCBIN_U32("data/tilesets/secondary/hns_whirl_islands/metatile_attributes.bin");
 
+const u16 gMetatiles_HnsSafariZoneJohto[] = INCBIN_U16("data/tilesets/secondary/hns_safari_zone_johto/metatiles.bin");
+const u32 gMetatileAttributes_HnsSafariZoneJohto[] = INCBIN_U32("data/tilesets/secondary/hns_safari_zone_johto/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsSafariZoneEntrance[] = INCBIN_U16("data/tilesets/secondary/hns_safari_zone_entrance/metatiles.bin");
+const u32 gMetatileAttributes_HnsSafariZoneEntrance[] = INCBIN_U32("data/tilesets/secondary/hns_safari_zone_entrance/metatile_attributes.bin");
+

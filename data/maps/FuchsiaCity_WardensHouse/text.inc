@@ -63,3 +63,41 @@ FuchsiaCity_WardensHouse_Text_OldMonMerchandiseOnDisplay::
     .string "Old POKéMON merchandise is on\n"
     .string "display.$"
 
+FuchsiaCity_WardensHouse_Text_WardenOffer::
+    .string "WARDEN: Hohoho! The CHAMPION of\n"
+    .string "KANTO, in my humble house!\p"
+    .string "These teeth are working fine, and\n"
+    .string "so is my team. I raised them in\l"
+    .string "the SAFARI ZONE myself.\p"
+    .string "Would you battle an old WARDEN?$"
+
+FuchsiaCity_WardensHouse_Text_WardenStart::
+    .string "WARDEN: Hah! Let's see what a\n"
+    .string "CHAMPION is made of!$"
+
+FuchsiaCity_WardensHouse_Text_WardenDefeat::
+    .string "Hohoho! The CHAMPION has earned\n"
+    .string "the title!$"
+
+FuchsiaCity_WardensHouse_Text_WardenGivePass::
+    .string "WARDEN: A fine battle! You've earned\n"
+    .string "the KANTO stamp.\p"
+    .string "Here, take this RANGER PASS. It\n"
+    .string "is stamped for KANTO now.$"
+
+FuchsiaCity_WardensHouse_Text_WardenExplainPass::
+    .string "WARDEN: Show the stamp at the\n"
+    .string "SAFARI ZONE gate and you may\l"
+    .string "choose FREE ROAM: no balls, no step\l"
+    .string "limit, ordinary battles.\p"
+    .string "The WARDENS of other regions stamp\n"
+    .string "it too. Go meet them!$"
+
+FuchsiaCity_WardensHouse_Text_WardenDecline::
+    .string "WARDEN: Hohoho, no rush. The\n"
+    .string "SAFARI ZONE will keep.$"
+
+FuchsiaCity_WardensHouse_Text_WardenStamped::
+    .string "WARDEN: Your RANGER PASS carries\n"
+    .string "the KANTO stamp. Show it at the\l"
+    .string "SAFARI ZONE gate, and enjoy!$"

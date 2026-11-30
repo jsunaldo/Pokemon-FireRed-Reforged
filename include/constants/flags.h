@@ -1686,6 +1686,11 @@
 #define FLAG_HIDE_TOWER_AGATHA      FLAG_EXT_GENERAL(182) // Agatha at the Pokemon Tower summit (rematch): shown from E4 round 2 on
 #define FLAG_HIDE_SILVER_RED        FLAG_EXT_GENERAL(183) // Red at the Mt. Silver summit: shown once E4 round 2 is cleared
 
+// v3.0 Safari Zones + Ranger Pass (branch v3-johto-safari). Uses FLAG_EXT_GENERAL(912)..(975) only.
+#define FLAG_RANGER_STAMP_KANTO     FLAG_EXT_GENERAL(912) // Kanto Warden beaten: the RANGER PASS carries the Kanto stamp (Fuchsia gate offers FREE ROAM)
+#define FLAG_RANGER_STAMP_JOHTO     FLAG_EXT_GENERAL(913) // Baoba beaten: Johto stamp (Johto gate offers FREE ROAM)
+#define FLAG_RANGER_STAMP_HOENN     FLAG_EXT_GENERAL(914) // Hoenn stamp (flag only for now; the Hoenn safari comes later)
+
 // Region tickets. The region-link agent (branch v3-region-link) owns these; the placeholders below are used only if
 // that branch has not defined them yet. REMOVE the placeholders when region-link merges.
 #ifndef FLAG_GOT_JOHTO_TICKET

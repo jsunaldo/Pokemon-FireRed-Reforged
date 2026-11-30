@@ -49,7 +49,8 @@
     "gMapGroup_JohtoHnSInterior2",
     "gMapGroup_HoennInterior1",
     "gMapGroup_HoennInterior2",
-    "gMapGroup_HoennInterior3"
+    "gMapGroup_HoennInterior3",
+    "gMapGroup_JohtoSafari"
   ],
   "gMapGroup_Link": [
     "BattleColosseum_2P",
@@ -722,7 +723,17 @@
     "SafariZone_Northwest",
     "SafariZone_South",
     "SafariZone_Southeast",
-    "SafariZone_Southwest"
+    "SafariZone_Southwest",
+    "JohtoSafariGate",
+    "JohtoSafariGate_PokemonCenter",
+    "JohtoSafariGate_Lobby",
+    "JohtoSafari_Entrance",
+    "JohtoSafari_Low_Left",
+    "JohtoSafari_Low_Mid",
+    "JohtoSafari_Low_Right",
+    "JohtoSafari_Top_Left",
+    "JohtoSafari_Top_Mid",
+    "JohtoSafari_Top_Right"
   ],
   "gMapGroup_Hoenn": [
     "LittlerootTown",
@@ -1234,5 +1245,17 @@
     "VictoryRoad_B1F",
     "VictoryRoad_B2F",
     "HoennOutOfRegionStub"
+  ],
+  "gMapGroup_JohtoSafari": [
+    "JohtoSafariGate",
+    "JohtoSafariGate_PokemonCenter",
+    "JohtoSafariGate_Lobby",
+    "JohtoSafari_Entrance",
+    "JohtoSafari_Low_Left",
+    "JohtoSafari_Low_Mid",
+    "JohtoSafari_Low_Right",
+    "JohtoSafari_Top_Left",
+    "JohtoSafari_Top_Mid",
+    "JohtoSafari_Top_Right"
   ]
 }

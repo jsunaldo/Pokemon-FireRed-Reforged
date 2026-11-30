@@ -71,6 +71,7 @@
 #define MULTICHOICE_TRAINER_TOWER_MODE                         64
 #define MULTICHOICE_NUZLOCKE_ITEMS                             65 // FRLG Legacy
 #define MULTICHOICE_GOLDENROD_ELEVATOR                         66 // v3.0 Johto core: 6F..B1F + Exit
+#define MULTICHOICE_SAFARI_MODE                                67 // v3.0 Safari: SAFARI GAME / FREE ROAM
 
 #define MULTICHOICE_NONE                                      255
 

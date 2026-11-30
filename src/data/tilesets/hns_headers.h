@@ -692,3 +692,25 @@ const struct Tileset gTileset_HnsWhirlIslands =
     .callback = NULL,
 };
 
+const struct Tileset gTileset_HnsSafariZoneJohto =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_HnsSafariZoneJohto,
+    .palettes = gTilesetPalettes_HnsSafariZoneJohto,
+    .metatiles = gMetatiles_HnsSafariZoneJohto,
+    .metatileAttributes = gMetatileAttributes_HnsSafariZoneJohto,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_HnsSafariZoneEntrance =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_HnsSafariZoneEntrance,
+    .palettes = gTilesetPalettes_HnsSafariZoneEntrance,
+    .metatiles = gMetatiles_HnsSafariZoneEntrance,
+    .metatileAttributes = gMetatileAttributes_HnsSafariZoneEntrance,
+    .callback = NULL,
+};
+
