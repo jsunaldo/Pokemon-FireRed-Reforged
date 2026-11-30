@@ -1546,6 +1546,8 @@ static void SpriteCB_UnusedDebugSprite_Step(struct Sprite *sprite)
 // exactly those bosses; Giovanni's round-3 team lives in a reused slot.
 static u8 BossLevel(u16 trainerNum, u8 lvl)
 {
+    if (IsE4Round2Trainer(trainerNum) || IsCapScaledRematchTrainer(trainerNum))
+        return E4Round2ScaleLevel(trainerNum, lvl);
     if (IsJohtoCoreScaledTrainer(trainerNum))
         return JohtoCoreScaleLevel(trainerNum, lvl);
     if (IsJohtoRouteScaledTrainer(trainerNum))

@@ -3780,21 +3780,8 @@ u8 CalculateEnemyPartyCount(void)
     return gEnemyPartyCount;
 }
 
-// FireRed Legacy Hard Mode: the party level cap tracks the next boss ace's
-// level (Yellow Legacy's table). MAX_LEVEL when on Normal mode or post-game.
-// FRLG Legacy: TRUE once all 8 Kanto leaders have been re-beaten in the current
-// rematch stage (the 8 contiguous KANTO_REMATCH flags).
-static bool8 AllKantoGymsRematched(void)
-{
-    u16 flag;
-
-    for (flag = FLAG_KANTO_REMATCH_BROCK; flag <= FLAG_KANTO_REMATCH_GIOVANNI; flag++)
-    {
-        if (!FlagGet(flag))
-            return FALSE;
-    }
-    return TRUE;
-}
+// FireRed Legacy Hard Mode: the party level cap tracks the next boss ace's level. The ladder itself
+// (GetProgressLevelCap, below) is mode-independent so rematch aces can follow it on Normal mode too.
 
 // Kanto: the level cap with N badges is the ace level of the NEXT gym (or the Elite Four at 8). Route trainers
 // scale off the same numbers (see KantoRouteScaleLevel in johto_core.c).
@@ -3807,51 +3794,44 @@ u8 GetKantoNextGymAceLevel(u8 badges)
     return sBadgeLevelCaps[badges];
 }
 
-static u8 GetLevelCapBase(void)
+// v3.0 progress ladder, mode-independent: the ace level of the NEXT boss the player is working toward.
+//   before the Elite Four        Kanto gym ladder (sBadgeLevelCaps)
+//   after it, in Johto           65 + Johto badges + 1                    -> 66 ... 73
+//   8 Johto badges (E4 round 2)  78 (Will 74 / Koga 75 / Bruno 76 / Karen 77), 80 once the four are beaten (Lance)
+//   E4 round 2 cleared, Hoenn    80 + Hoenn badges + 1                    -> 81 ... 88, then 93 (Hoenn League)
+//   final League cleared         MAX_LEVEL (Gen 1-3 rematches at 100)
+// Every rematch ace and the Hard Mode level cap read this. TODO(Hoenn League job): 95 for Wallace/Steven once
+// the League flags exist, and set FLAG_E4_TIER3_CLEARED when the final League is beaten.
+u8 GetProgressLevelCap(void)
 {
-    u32 badges = 0;
-    u16 flag;
+    u8 johto;
 
-    if (!FlagGet(FLAG_HARD_MODE))
+    if (!FlagGet(FLAG_SYS_GAME_CLEAR))
+        return sBadgeLevelCaps[GetKantoBadgeCount()];
+    if (FlagGet(FLAG_E4_TIER3_CLEARED))
         return MAX_LEVEL;
-    if (FlagGet(FLAG_SYS_GAME_CLEAR))
+    if (FlagGet(FLAG_E4_ROUND2_CLEARED))
     {
-        // Postgame: the cap follows the gated rematch ladder so it always sits
-        // on the next boss's ace level - Kanto gym rematches (ace 70) -> Elite
-        // Four rematch (82) -> Johto Isles (88) -> Kanto Tier 3 (92) -> the
-        // final League, which is uncapped. The Kanto rematch flags are cleared
-        // when the Johto circuit is finished, so the same check re-gates Tier 3.
-        if (FlagGet(FLAG_E4_TIER3_CLEARED))
-            return MAX_LEVEL;
-        if (FlagGet(FLAG_JOHTO_CIRCUIT_CLEARED))
-            return AllKantoGymsRematched() ? MAX_LEVEL : 92;
-        if (FlagGet(FLAG_E4_REMATCH_CLEARED))
-            return 88;
-        return AllKantoGymsRematched() ? 82 : 70;
+        u8 hoenn = GetHoennBadgeCount();
+
+        return hoenn >= NUM_HOENN_BADGES ? 93 : 80 + hoenn + 1;
     }
-    for (flag = FLAG_BADGE01_GET; flag <= FLAG_BADGE08_GET; flag++)
-    {
-        if (FlagGet(flag))
-            badges++;
-    }
-    return sBadgeLevelCaps[badges];
+    johto = GetJohtoBadgeCount();
+    if (johto >= NUM_JOHTO_BADGES)
+        return E4Round2FourBeaten() ? 80 : 78;
+    return 65 + johto + 1;
 }
 
-// v3.0 Johto core: while the Johto circuit is under way (postgame, Hard Mode) the cap also follows the NEXT gym
-// ace, 65 + (Johto badges + 1), and 74 (the first Elite Four round 2 ace) once all 8 badges are held.
+static u8 GetLevelCapBase(void)
+{
+    if (!FlagGet(FLAG_HARD_MODE))
+        return MAX_LEVEL;
+    return GetProgressLevelCap();
+}
+
 u8 GetLevelCap(void)
 {
-    u8 cap = GetLevelCapBase();
-    u8 johto = GetJohtoBadgeCount();
-
-    if (cap != MAX_LEVEL && johto != 0)
-    {
-        u8 johtoCap = johto >= NUM_JOHTO_BADGES ? 74 : 65 + johto + 1;
-
-        if (johtoCap > cap)
-            cap = johtoCap;
-    }
-    return cap;
+    return GetLevelCapBase();
 }
 
 u8 GetMonsStateToDoubles(void)

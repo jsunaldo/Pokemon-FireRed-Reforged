@@ -1230,8 +1230,7 @@
 #define FLAG_FOUGHT_MANSION_MEW         0x4AB
 #define FLAG_HARD_MODE                  0x4AC
 #define FLAG_GOT_FOSSIL_MON_GIFT        0x4AD // FRLG Legacy: Fuchsia fossil-mon gift
-#define FLAG_JOHTO_CIRCUIT_CLEARED        0x4AE // was "Johto Isles all cleared". Nothing sets it since the Crown Isles were removed (v3);
-                                                // Kanto round-3 rematches and the level cap still read it: rework in the tier-team job
+// 0x4AE: formerly FLAG_JOHTO_CIRCUIT_CLEARED (Crown Isles, removed in v3). Unused; E4 round 2 uses FLAG_E4_ROUND2_CLEARED.
 #define FLAG_HIDE_SUPPLY_GENTLEMAN      0x4AF // Randomizer SUPPLY MAN = OFF
 
 // Boss clear flags, 1200
@@ -1666,6 +1665,12 @@
 #define FLAG_TIER_HOENN_6_G123      FLAG_EXT_GENERAL(117)
 #define FLAG_TIER_HOENN_7_G123      FLAG_EXT_GENERAL(118)
 #define FLAG_TIER_HOENN_8_G123      FLAG_EXT_GENERAL(119)
+
+// v3.0 E4 round 2 + rematch infrastructure (branch v3-e4-round2). Uses FLAG_EXT_GENERAL(180..189) of the region-link block.
+#define FLAG_E4_ROUND2_CLEARED      FLAG_EXT_GENERAL(180) // beat Lance at Indigo Plateau (E4 round 2). Gates the Gen 1-3 (round 3) rematches and the Hoenn level-cap branch; gives the Hoenn Ticket
+#define FLAG_HIDE_FUCHSIA_JANINE_TRIBUTE FLAG_EXT_GENERAL(181) // set while Janine is the Fuchsia Gym leader (game clear): hides the old tribute-trainer Janine
+#define FLAG_HIDE_TOWER_AGATHA      FLAG_EXT_GENERAL(182) // Agatha at the Pokemon Tower summit (rematch): shown from E4 round 2 on
+#define FLAG_HIDE_SILVER_RED        FLAG_EXT_GENERAL(183) // Red at the Mt. Silver summit: shown once E4 round 2 is cleared
 
 // Region tickets. The region-link agent (branch v3-region-link) owns these; the placeholders below are used only if
 // that branch has not defined them yet. REMOVE the placeholders when region-link merges.
