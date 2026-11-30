@@ -864,6 +864,7 @@
 #include "constants/opponents_johto_core.h"
 #include "constants/opponents_johto_route.h"
 #include "constants/opponents_babies.h"
+#include "constants/opponents_entei.h"
 #include "constants/opponents_johto_rocket.h"
 #include "constants/opponents_e4r2.h"
 #include "constants/opponents_johto_cast.h"

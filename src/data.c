@@ -302,6 +302,7 @@ const union AnimCmd *const gAnims_MonPic[] =
 #include "data/trainer_parties_johto_core.h"
 #include "data/trainer_parties_johto_route.h"
 #include "data/trainer_parties_babies.h"
+#include "data/trainer_parties_entei.h"
 #include "data/trainer_parties_johto_rocket.h"
 #include "data/trainer_parties_e4r2.h"
 #include "data/trainer_parties_johto_cast.h"
