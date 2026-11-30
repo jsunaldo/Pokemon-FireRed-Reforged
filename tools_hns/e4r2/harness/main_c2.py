@@ -6,9 +6,14 @@ ROOMS = [('PokemonLeague_LoreleisRoom', 'FLAG_DEFEATED_LORELEI', 'TRAINER_E4R2_W
          ('PokemonLeague_LancesRoom', 'FLAG_DEFEATED_LANCE', 'TRAINER_E4R2_KAREN', 77)]
 def summary(r): return None if r is None else '%s' % (r[1],)
 def post(n=12):
-    for _ in range(n): tap(B, 0.2)
-    try: wait_idle(timeout=30)
-    except Exception as e: log('not idle', e)
+    """Dismiss the post-battle dialogue: B until the overworld has been idle for 4 polls in a row (A only as a late fallback)."""
+    idle_n = 0
+    for k in range(80):
+        tap(B if k < 50 else A, 0.3)
+        s = S()
+        idle_n = idle_n + 1 if (s['idle'] and not s['battle']) else 0
+        if idle_n >= 4: return
+    log('post(): still not idle', S())
 def main():
     jt.start(); log('booting...'); boot()
     command(1)

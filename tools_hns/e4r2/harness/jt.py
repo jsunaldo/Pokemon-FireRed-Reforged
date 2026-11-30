@@ -107,7 +107,9 @@ def command(c, *args):
     poke(GJT + 16, bytes(b)); poke(GJT + 4, bytes([c]))
     t0 = time.time()
     while S()['ack'] == ack:
-        if time.time() - t0 > 60: raise RuntimeError('command %d not acked' % c)
+        if time.time() - t0 > 60:
+            s2 = S(); time.sleep(2); s3 = S()
+            raise RuntimeError('command %d not acked: map=%s pos=(%d,%d) idle=%s script=%s battle=%s tick %d->%d' % (c, mapname(s3['group'], s3['num']), s3['x'], s3['y'], s3['idle'], s3['script'], s3['battle'], s2['tick'], s3['tick']))
         time.sleep(0.25)
 def autopilot(on):
     poke(GKEYS, (0x8000 if on else 0).to_bytes(2, 'little'))

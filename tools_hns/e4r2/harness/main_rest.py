@@ -1,8 +1,13 @@
 exec(open('/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/wt-e4r2/tools_hns/e4r2/harness/run_e4r2.py').read())
 def post(n=12):
-    for _ in range(n): tap(B, 0.2)
-    try: wait_idle(timeout=30)
-    except Exception as e: log('not idle', e)
+    """Dismiss the post-battle dialogue: B until the overworld has been idle for 4 polls in a row (A only as a late fallback)."""
+    idle_n = 0
+    for k in range(80):
+        tap(B if k < 50 else A, 0.3)
+        s = S()
+        idle_n = idle_n + 1 if (s['idle'] and not s['battle']) else 0
+        if idle_n >= 4: return
+    log('post(): still not idle', S())
 def one(name, mp, x, y, trainer, expect, **kw):
     r = fight_npc(mp, x, y, 'UP', trainer=trainer)
     check(name, r is not None and peak(r) == expect, 'levels %s species %s expected ace %s' % (r[1] if r else None, r[0] if r else None, expect))
@@ -14,6 +19,7 @@ def main():
     try:
         # ---- Lorelei house / Agatha tower: ace == cap
         stage(johto=8)
+        for f in ('FLAG_HIDE_TOWER_ROCKET_1', 'FLAG_HIDE_TOWER_ROCKET_2', 'FLAG_HIDE_TOWER_ROCKET_3'): setf(f, True)   # test save: keep the Tower's Rocket sight triggers out of the way
         one('C2_lorelei_cap78', 'FourIsland_LoreleisHouse', 7, 5, 'TRAINER_LORELEI_HOUSE', 78)
         one('C3_agatha_cap78', 'PokemonTower_7F', 12, 10, 'TRAINER_AGATHA_TOWER', 78)
         stage(johto=8, four=True)

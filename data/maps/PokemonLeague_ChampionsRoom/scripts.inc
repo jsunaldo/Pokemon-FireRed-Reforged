@@ -273,6 +273,7 @@ PokemonLeague_ChampionsRoom_EventScript_Round2Enter::
 	clearflag FLAG_TEMP_5
 	setflag FLAG_DEFEATED_CHAMP
 	setflag FLAG_E4_ROUND2_CLEARED
+	playbgm MUS_SLOW_PALLET, 0
 	msgbox PokemonLeague_ChampionsRoom_Text_R2PostBattle
 	call EventScript_GiveHoennTicket
 	msgbox PokemonLeague_ChampionsRoom_Text_R2Farewell

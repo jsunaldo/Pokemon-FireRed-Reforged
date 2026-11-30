@@ -44,7 +44,11 @@ def goto(name, x, y, face=None):
         s = S()
         if s['magic'] == 0x4A545354 and s['group'] == g_ and s['num'] == n_ and s['idle'] and (s['x'], s['y']) == (x, y): break
         time.sleep(0.4)
-    s = wait_idle()
+    try: s = wait_idle()
+    except RuntimeError as e:
+        log('goto: not idle after arrival (%s) text=%r; mashing A/B' % (e, sv4()[:80]))
+        for _ in range(25): tap(A, 0.3)
+        s = wait_idle(timeout=30)
     if face: command(3, FACE[face])
     time.sleep(0.3); return s
 def objs(mapname):

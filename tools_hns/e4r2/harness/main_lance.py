@@ -16,7 +16,10 @@ def main():
             try: m = loc()
             except Exception as e: m = 'err %s' % e
             lv = live()
-            log('post', i, m, 'live[cleared,ticketflag,ticketbag,champflag]=', lv, repr(sv4()[:30]))
+            try:
+                cb2 = where_ptr(u(peek(sym('gMain') + 4, 4), 0, 4))
+            except Exception as e: cb2 = 'err'
+            log('post', i, cb2, m, 'live[cleared,ticketflag,ticketbag,champflag]=', lv, repr(sv4()[:30]))
             if m == 'PokemonLeague_HallOfFame': break
         lv = live()
         check('B4_cleared_flag', lv[0] == 1, 'FLAG_E4_ROUND2_CLEARED live=%s' % lv)
@@ -24,5 +27,5 @@ def main():
         check('B4_warp_to_hof', m == 'PokemonLeague_HallOfFame', str(m))
     finally:
         jt.stop()
-    log('DONE')
+    log('DONE 1')
 main()
