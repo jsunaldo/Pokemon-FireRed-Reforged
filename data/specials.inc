@@ -475,4 +475,7 @@ gSpecials::
 	def_special LegendTintPulse
 	def_special LegendSlideSprite
 	def_special HoennBadgeCountSpecial
+	def_special SetSootopolisGymCrackedIceMetatiles
+	def_special RotatingGate_InitPuzzle
+	def_special RotatingGate_InitPuzzleAndGraphics
 gSpecialsEnd::

@@ -49,11 +49,18 @@ WARP_BEH = {0x60, 0x61, 0x62, 0x63, 0x64, 0x65, 0x66, 0x67, 0x68, 0x69, 0x6A, 0x
 SURF_FLAT = False   # Hoenn: IsElevationMismatchAt() is false against map elevation 0/15, so a surfer walks onto flat bridge/shore tiles and stays surfing
 
 
+# MB_SLIDE_* (Sootopolis gym's closed ice stairs, the B1F currents): the player is forced along the slide, so a slide tile can only be crossed in its own
+# direction.  Hoenn only (v3-hoenn-puzzles); a puzzle patch (set) replaces the closed tile with open stairs.
+SLIDE = {0x44: (1, 0), 0x45: (-1, 0), 0x46: (0, -1), 0x47: (0, 1)}
+SLIDE_BLOCK = False
+
+
 def set_region(region):
-    global GROUPS, START, SURF_FLAT, STRICT_WARPS
+    global GROUPS, START, SURF_FLAT, STRICT_WARPS, SLIDE_BLOCK
     if region == "hoenn":
         GROUPS, START, SURF_FLAT = HOENN_GROUPS, HOENN_START, True
         STRICT_WARPS = True
+        SLIDE_BLOCK = True
 
 
 def johto_maps():
@@ -168,12 +175,16 @@ class World:
         hb = m.beh[y][x]
         if dn in kit._BLK.get(hb, ""):
             return []
+        if SLIDE_BLOCK and not surf and SLIDE.get(hb, dxy) != dxy:
+            return []
         r = self.resolve(m, x + dx, y + dy)
         if not r:
             return []
         m2, nx, ny = r
         tb = m2.beh[ny][nx]
         if kit.OPP[dn] in kit._BLK.get(tb, ""):
+            return []
+        if SLIDE_BLOCK and not surf and SLIDE.get(tb, dxy) != dxy:
             return []
         # Ascender: surfing north into a waterfall column
         if surf and dxy == (0, -1):

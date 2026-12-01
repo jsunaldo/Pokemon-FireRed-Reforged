@@ -247,6 +247,36 @@
   },
   {
    "region": "hoenn",
+   "name": "SootopolisIceFallA",
+   "src_map": "SootopolisCity_Gym_1F",
+   "src_x": 8,
+   "src_y": 18,
+   "dst_map": "SootopolisCity_Gym_B1F",
+   "dst_x": 8,
+   "dst_y": 18
+  },
+  {
+   "region": "hoenn",
+   "name": "SootopolisIceFallB",
+   "src_map": "SootopolisCity_Gym_1F",
+   "src_x": 8,
+   "src_y": 13,
+   "dst_map": "SootopolisCity_Gym_B1F",
+   "dst_x": 8,
+   "dst_y": 13
+  },
+  {
+   "region": "hoenn",
+   "name": "SootopolisIceFallC",
+   "src_map": "SootopolisCity_Gym_1F",
+   "src_x": 8,
+   "src_y": 8,
+   "dst_map": "SootopolisCity_Gym_B1F",
+   "dst_x": 8,
+   "dst_y": 8
+  },
+  {
+   "region": "hoenn",
    "name": "PetalburgGymDoor_1_105",
    "src_map": "PetalburgCity_Gym",
    "src_x": 1,

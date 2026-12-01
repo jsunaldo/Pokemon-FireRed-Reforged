@@ -13,6 +13,7 @@
 #include "task.h"
 #include "constants/field_tasks.h"
 #include "constants/metatile_labels.h"
+#include "hoenn_gym_metatiles.h"
 #include "constants/songs.h"
 
 /*  This file handles some persistent tasks that run in the overworld.
@@ -34,6 +35,7 @@ static void DummyPerStepCallback(u8 taskId);
 static void AshGrassPerStepCallback(u8 taskId);
 static void IcefallCaveIcePerStepCallback(u8 taskId);
 static void CrackedFloorPerStepCallback(u8 taskId);
+static void SootopolisGymIcePerStepCallback(u8 taskId);
 
 static const TaskFunc sPerStepCallbacks[] =
 {
@@ -44,7 +46,8 @@ static const TaskFunc sPerStepCallbacks[] =
     [STEP_CB_ICE]               = IcefallCaveIcePerStepCallback,
     [STEP_CB_TRUCK]             = DummyPerStepCallback,
     [STEP_CB_SECRET_BASE]       = DummyPerStepCallback,
-    [STEP_CB_CRACKED_FLOOR]     = CrackedFloorPerStepCallback
+    [STEP_CB_CRACKED_FLOOR]     = CrackedFloorPerStepCallback,
+    [STEP_CB_SOOTOPOLIS_ICE]    = SootopolisGymIcePerStepCallback // v3.0 Hoenn: ported from Emerald
 };
 
 // The positions of each map space with crackable ice in Icefall Cave.
@@ -241,6 +244,150 @@ static void IcefallCaveIcePerStepCallback(u8 taskId)
                 MapGridSetMetatileIdAt(x, y, METATILE_SeafoamIslands_IceHole);
                 CurrentMapDrawMetatileAt(x, y);
                 VarSet(VAR_TEMP_1, 1);
+                tState = 1;
+            }
+            break;
+    }
+}
+
+#undef tState
+#undef tPrevX
+#undef tPrevY
+#undef tIceX
+#undef tIceY
+#undef tDelay
+
+// ---- v3.0 Hoenn: Sootopolis Gym cracking ice (ported from Emerald Legacy's field_tasks.c) ----
+// Each row of the 1F ice puzzle has a temp var whose bits record which tiles were stepped on (cleared on every map load, so the ice resets
+// when the player re-enters from B1F).  The first step on thin ice cracks it and counts toward VAR_ICE_STEP_COUNT (the stairs open from it);
+// the second step breaks it into a hole (VAR_ICE_STEP_COUNT = 0), which the map's OnFrame table turns into a fall to B1F.
+static const u16 sSootopolisGymIceRowVars[] =
+{
+    0, 0, 0, 0, 0, 0,
+    VAR_TEMP_1, VAR_TEMP_2, VAR_TEMP_3, VAR_TEMP_4,
+    0, 0,
+    VAR_TEMP_5, VAR_TEMP_6, VAR_TEMP_7,
+    0, 0,
+    VAR_TEMP_8, VAR_TEMP_9, VAR_TEMP_A,
+    0, 0, 0, 0, 0, 0
+};
+
+#define SOOT_ICE_L 3
+#define SOOT_ICE_R 13
+#define SOOT_ICE_T 6
+#define SOOT_ICE_B 19
+#define SOOT_ICE_WIDTH  (SOOT_ICE_R - SOOT_ICE_L + 1)
+#define SOOT_ICE_HEIGHT (SOOT_ICE_B - SOOT_ICE_T + 1)
+
+static bool32 CoordInSootopolisIceRegion(s16 x, s16 y)
+{
+    if ((u16)(x - SOOT_ICE_L) < SOOT_ICE_WIDTH && (u16)(y - SOOT_ICE_T) < SOOT_ICE_HEIGHT && sSootopolisGymIceRowVars[y])
+        return TRUE;
+    return FALSE;
+}
+
+static void MarkSootopolisIceVisited(s16 x, s16 y)
+{
+    if (CoordInSootopolisIceRegion(x, y))
+        *GetVarPointer(sSootopolisGymIceRowVars[y]) |= (1 << (x - SOOT_ICE_L));
+}
+
+static bool32 IsSootopolisIceVisited(s16 x, s16 y)
+{
+    if (!CoordInSootopolisIceRegion(x, y))
+        return FALSE;
+    return (VarGet(sSootopolisGymIceRowVars[y]) & (1 << (x - SOOT_ICE_L))) != 0;
+}
+
+void SetSootopolisGymCrackedIceMetatiles(void)
+{
+    s32 x, y;
+    s32 width = gMapHeader.mapLayout->width;
+    s32 height = gMapHeader.mapLayout->height;
+    for (x = 0; x < width; x++)
+    {
+        for (y = 0; y < height; y++)
+        {
+            if (IsSootopolisIceVisited(x, y) == TRUE)
+                MapGridSetMetatileIdAt(x + MAP_OFFSET, y + MAP_OFFSET, METATILE_SootopolisGym_Ice_Cracked);
+        }
+    }
+}
+
+#define tState data[1]
+#define tPrevX data[2]
+#define tPrevY data[3]
+#define tIceX  data[4]
+#define tIceY  data[5]
+#define tDelay data[6]
+
+static void SootopolisGymIcePerStepCallback(u8 taskId)
+{
+    s16 x, y;
+    u8 tileBehavior;
+    u16 *iceStepCount;
+    s16 *data = gTasks[taskId].data;
+    switch (tState)
+    {
+        case 0:
+            PlayerGetDestCoords(&x, &y);
+            tPrevX = x;
+            tPrevY = y;
+            tState = 1;
+            break;
+        case 1:
+            PlayerGetDestCoords(&x, &y);
+            if (x == tPrevX && y == tPrevY)
+                return;
+            tPrevX = x;
+            tPrevY = y;
+            tileBehavior = MapGridGetMetatileBehaviorAt(x, y);
+            iceStepCount = GetVarPointer(VAR_ICE_STEP_COUNT);
+            if (MetatileBehavior_IsThinIce(tileBehavior) == TRUE)
+            {
+                (*iceStepCount)++;
+                tDelay = 4;
+                tState = 2;
+                tIceX = x;
+                tIceY = y;
+            }
+            else if (MetatileBehavior_IsCrackedIce(tileBehavior) == TRUE)
+            {
+                *iceStepCount = 0;
+                tDelay = 4;
+                tState = 3;
+                tIceX = x;
+                tIceY = y;
+            }
+            break;
+        case 2:
+            if (tDelay != 0)
+            {
+                tDelay--;
+            }
+            else
+            {
+                x = tIceX;
+                y = tIceY;
+                PlaySE(SE_ICE_CRACK);
+                MapGridSetMetatileIdAt(x, y, METATILE_SootopolisGym_Ice_Cracked);
+                CurrentMapDrawMetatileAt(x, y);
+                MarkSootopolisIceVisited(x - MAP_OFFSET, y - MAP_OFFSET);
+                tState = 1;
+            }
+            break;
+        case 3:
+            if (tDelay != 0)
+            {
+                tDelay--;
+            }
+            else
+            {
+                x = tIceX;
+                y = tIceY;
+                PlaySE(SE_ICE_BREAK);
+                MapGridSetMetatileIdAt(x, y, METATILE_SootopolisGym_Ice_Broken);
+                CurrentMapDrawMetatileAt(x, y);
                 tState = 1;
             }
             break;

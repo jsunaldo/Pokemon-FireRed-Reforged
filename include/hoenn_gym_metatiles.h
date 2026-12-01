@@ -39,5 +39,8 @@
 #define METATILE_MauvilleGym_RedBeamV2_On                710
 #define METATILE_PetalburgGym_RoomEntrance_Left          775
 #define METATILE_PetalburgGym_RoomEntrance_Right         776
+#define METATILE_SootopolisGym_Ice_Broken                723
+#define METATILE_SootopolisGym_Ice_Cracked               724
+#define METATILE_SootopolisGym_Stairs                    644
 
 #endif

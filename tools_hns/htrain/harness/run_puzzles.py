@@ -1,11 +1,11 @@
 """Live puzzle checks: Mauville barriers (switch toggling) and Petalburg doors, on the real game grid."""
 import sys, os, time, json
-H = '/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/htrain'
+H = '/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/hpuz'
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from ht import *
 import jt
 WHICH = sys.argv[1:] or ['mauville', 'petalburg']
-jt.start(2351); boot(); command(1); time.sleep(1); set_badges(0)
+jt.start(2348); boot(); command(1); time.sleep(1); set_badges(0)
 for f in ('FLAG_SYS_GAME_CLEAR', 'FLAG_E4_ROUND2_CLEARED'): setflag(f)
 keys_on()
 

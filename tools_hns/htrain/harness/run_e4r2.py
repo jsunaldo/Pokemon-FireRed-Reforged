@@ -1,7 +1,7 @@
 """E4 round 2 acceptance run. Evidence -> jt.log / results.json (scratch dir), copied to evidence.log by the caller."""
 import sys, time, json, os, re, struct
-H = '/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/htrain'
-WT = '/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/wt-htrain'
+H = '/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/hpuz'
+WT = '/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/wt-hpuz'
 sys.path.insert(0, H)
 import jt
 from jt import *

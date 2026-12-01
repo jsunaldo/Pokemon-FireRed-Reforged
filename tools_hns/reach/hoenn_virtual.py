@@ -53,6 +53,10 @@ def build():
         # Shoal Cave exit: coord trigger on the (20,30) tile (plain tile, its warp event cannot fire)
         v("ShoalCaveExit", "ShoalCave_LowTideEntranceRoom", 20, 30, "Route125", 22, 19, covers=["ShoalCave_LowTideEntranceRoom", 0], consume=True),
     ]
+    # Sootopolis gym 1F: stepping on a cracked ice tile again breaks it and drops the player to B1F at the same x,y (warphole in
+    # SootopolisCity_Gym_1F_EventScript_FallThroughIce).  One representative ice tile per ice room (A rows 17-19, B 12-14, C 6-9).
+    for nm, (x, y) in (("IceFallA", (8, 18)), ("IceFallB", (8, 13)), ("IceFallC", (8, 8))):
+        out.append(v("Sootopolis" + nm, "SootopolisCity_Gym_1F", x, y, "SootopolisCity_Gym_B1F", x, y))
     out += petalburg()
     return out
 
