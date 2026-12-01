@@ -142,6 +142,7 @@
 	.include "data/maps/Route110_TrickHouseEnd/scripts.inc"
 	.include "data/maps/Route110_TrickHouseEntrance/scripts.inc"
 	.include "data/maps/Route110_TrickHousePuzzle1/scripts.inc"
+	.include "data/maps/Route110_TrickHousePuzzle5/scripts.inc"
 	.include "data/maps/Route110_TrickHousePuzzle4/scripts.inc"
 	.include "data/maps/Route110_TrickHousePuzzle3/scripts.inc"
 	.include "data/maps/Route110_TrickHousePuzzle2/scripts.inc"
