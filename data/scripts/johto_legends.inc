@@ -98,6 +98,8 @@ Legends_Lugia::
 	special QuestLog_CutRecording
 	lock
 	faceplayer
+	call LegendScene_Lugia
+	faceplayer
 	setwildbattle SPECIES_LUGIA, LEGENDS_LUGIA_LEVEL
 	waitse
 	playmoncry SPECIES_LUGIA, CRY_MODE_ENCOUNTER

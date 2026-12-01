@@ -144,6 +144,44 @@ LegendScene_HoOh_Short::
 	return
 
 @ ---------------------------------------------------------------------------------------------------------------------
+@ Lugia: the sea goes dark, the water heaves in waves, and Lugia rises out of it.
+@ ---------------------------------------------------------------------------------------------------------------------
+
+LegendScene_Lugia::
+	goto_if_set FLAG_LSCENE_LUGIA, LegendScene_Lugia_Short
+	goto LegendScene_Lugia_Full
+
+LegendScene_Lugia_Full::
+	setflag FLAG_LSCENE_LUGIA
+	delay 15
+	legendtint 1, 4, 12, 0, 12, 3
+	delay 50
+	playse SE_M_SURF
+	legendshake 3, 0, 8, 7
+	delay 45
+	applymovement VAR_LAST_TALKED, LegendScene_Move_Hide
+	waitmovement 0
+	playse SE_M_WHIRLPOOL
+	legendshake 5, 0, 10, 6
+	delay 20
+	legendslide VAR_LAST_TALKED, 40, 2
+	applymovement VAR_LAST_TALKED, LegendScene_Move_Show
+	delay 50
+	legendtint 1, 4, 12, 12, 0, 3
+	delay 90
+	return
+
+LegendScene_Lugia_Short::
+	delay 15
+	legendtint 1, 4, 12, 0, 8, 3
+	playse SE_M_SURF
+	legendshake 3, 0, 8, 7
+	delay 45
+	legendtint 1, 4, 12, 8, 0, 3
+	delay 35
+	return
+
+@ ---------------------------------------------------------------------------------------------------------------------
 @ shared movements
 @ ---------------------------------------------------------------------------------------------------------------------
 
