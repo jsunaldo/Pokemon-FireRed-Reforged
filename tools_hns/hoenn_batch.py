@@ -665,8 +665,8 @@ def stage_maps(info, assign):
     (FR / "data/maps/hoenn_common_scripts.inc").write_text(
         "Hoenn_OnTransition_HideTrainerStubs::\n\tsetflag %s\n\tend\n\n"
         "Hoenn_EventScript_TrainerStub::\n\tmsgbox Hoenn_Text_NpcStub, MSGBOX_NPC\n\tend\n\n"
-        "Hoenn_Text_NpcStub:\n\t.string \"HOENN placeholder.\\n\"\n\t.string \"This person is not scripted yet.$\"\n\n"
-        "Hoenn_Text_SignStub:\n\t.string \"HOENN placeholder sign.$\"\n\n"
+        "Hoenn_Text_NpcStub:\n\t.string \"It's been peaceful around HOENN\\n\"\n\t.string \"lately. Nobody misses the trouble.$\"\n\n"
+        "Hoenn_Text_SignStub:\n\t.string \"There's nothing of interest here.$\"\n\n"
         "Hoenn_EventScript_PokemartSign::\n\tmsgbox Hoenn_Text_PokemartSign, MSGBOX_SIGN\n\tend\n\n"
         "Hoenn_EventScript_PokemonCenterSign::\n\tmsgbox Hoenn_Text_PokemonCenterSign, MSGBOX_SIGN\n\tend\n\n"
         "Hoenn_Text_PokemartSign:\n\t.string \"POKéMON MART$\"\n\n"

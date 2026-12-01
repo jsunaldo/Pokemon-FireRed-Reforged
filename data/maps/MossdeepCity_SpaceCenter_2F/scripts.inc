@@ -20,17 +20,16 @@ MossdeepCity_SpaceCenter_2F_EventScript_Courtney::
 
 MossdeepCity_SpaceCenter_2F_Text_CourtneyIntro:
 	.string "Ahahahaha!\p"
-	.string "You're going to meddle in TEAM MAGMA's\n"
-	.string "affairs?\p"
-	.string "You're either absolutely fearless,\n"
-	.string "simply ignorant, or both!\p"
+	.string "TEAM MAGMA may be gone, but I still\n"
+	.string "love a good fight.\p"
 	.string "You're so cute, you're disgusting!\n"
-	.string "I'll put you down, kiddy!$"
+	.string "Let's see what you've got, kiddy!$"
 
 MossdeepCity_SpaceCenter_2F_Text_CourtneyDefeated:
 	.string "Ahahahaha!\n"
 	.string "You're disgustingly strong!$"
 
 MossdeepCity_SpaceCenter_2F_Text_CourtneyPostBattle:
-	.string "Ahahahaha!\n"
-	.string "We got meddled with unexpectedly!$"
+	.string "Ahahahaha!\p"
+	.string "MAXIE disbanded us, so I landed\n"
+	.string "here. Not a bad retirement.$"

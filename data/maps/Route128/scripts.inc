@@ -67,16 +67,16 @@ Route128_Text_KatelynPostBattle:
 
 Route128_Text_WayneIntro:
 	.string "I want to visit EVER GRANDE, so I\n"
-	.string "caught myself a POKéMON that knows\l"
-	.string "the move WATERFALL to crest the falls.$"
+	.string "picked up an ASCENDER to climb the\l"
+	.string "falls.$"
 
 Route128_Text_WayneDefeat:
 	.string "I'm crestfallen!$"
 
 Route128_Text_WaynePostBattle:
 	.string "Awww, phooey!\p"
-	.string "My POKéMON knows WATERFALL, but\n"
-	.string "I don't have the SOOTOPOLIS GYM BADGE!$"
+	.string "I have the ASCENDER, but I don't\n"
+	.string "have the SOOTOPOLIS GYM BADGE!$"
 
 Route128_Text_RubenIntro:
 	.string "There is no stronger TRAINER than I!$"

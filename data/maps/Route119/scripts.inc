@@ -62,13 +62,12 @@ Route119_EventScript_TrainerTipsDecoration::
 	end
 
 Route119_Text_ThoughtFlyByCatchingBirdMons:
-	.string "I thought you FLY by catching a whole\n"
-	.string "flock of BIRD POKéMON, and then\l"
-	.string "hanging on to them somehow.\p"
-	.string "But it turns out there's an HM move\n"
-	.string "called FLY!\p"
-	.string "I wish I'd known about that a long\n"
-	.string "time ago…$"
+	.string "I thought you flew by catching a\n"
+	.string "whole flock of BIRD POKéMON, and\l"
+	.string "then hanging on somehow.\p"
+	.string "But it turns out there's a FLIGHT\n"
+	.string "WHISTLE! I wish I'd known about\l"
+	.string "that a long time ago.$"
 
 Route119_Text_TallGrassSnaresBikeTires:
 	.string "Tch…\n"
@@ -77,9 +76,9 @@ Route119_Text_TallGrassSnaresBikeTires:
 	.string "There's no way you can cycle here.$"
 
 Route119_Text_CanYourMonMakeSecretBase:
-	.string "Can your POKéMON use its SECRET POWER\n"
-	.string "on a big pile of grass and make a\l"
-	.string "SECRET BASE?$"
+	.string "This grass is so thick, it could\n"
+	.string "hide a whole camp.\p"
+	.string "Better not trample it, though.$"
 
 Route119_Text_WeatherInstitute:
 	.string "WEATHER INSTITUTE$"
@@ -341,19 +340,20 @@ Route119_Text_HideoPostBattle:
 	.string "to that.$"
 
 Route119_Text_ChrisIntro:
-	.string "You spoke to me...\n"
-	.string "So you want to challenge me!\p"
-	.string "Sure! I'll try out the POKéMON I caught\n"
-	.string "while SURFING!$"
+	.string "You spoke to me, so you want a\n"
+	.string "battle! Sure!\p"
+	.string "I'll try out the POKéMON I caught\n"
+	.string "from my RAFT!$"
 
 Route119_Text_ChrisDefeat:
 	.string "I don't have a clue about what it\n"
 	.string "takes to win.$"
 
 Route119_Text_ChrisPostBattle:
-	.string "Go for a SURF on my POKéMON...\p"
-	.string "Then fish off its back...\p"
-	.string "It's an indescribably luxuriant moment!$"
+	.string "Float out on my RAFT, then fish\n"
+	.string "over the side.\p"
+	.string "It's an indescribably luxuriant\n"
+	.string "moment!$"
 
 Route119_Text_RachelIntro:
 	.string "Wherever and whenever I may be,\n"

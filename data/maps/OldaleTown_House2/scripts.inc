@@ -14,6 +14,6 @@ OldaleTown_House2_Text_PokemonLevelUp:
 	.string "level up and become stronger.$"
 
 OldaleTown_House2_Text_YoullGoFurtherWithStrongPokemon:
-	.string "If the POKéMON with you become\n"
-	.string "stronger, you'll be able to go farther\l"
-	.string "away from here.$"
+	.string "Strong POKéMON can take you far.\n"
+	.string "I've never even left OLDALE.\p"
+	.string "You must have seen so many places!$"

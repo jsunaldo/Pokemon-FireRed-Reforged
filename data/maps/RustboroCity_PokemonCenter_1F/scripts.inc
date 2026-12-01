@@ -38,6 +38,7 @@ RustboroCity_PokemonCenter_1F_Text_MaleAndFemalePokemon:
 	.string "they're different.$"
 
 RustboroCity_PokemonCenter_1F_Text_HMCutNextDoor:
-	.string "The man next door gave me an HM!\p"
-	.string "I used it to teach my POKéMON how to\n"
-	.string "CUT down skinny trees.$"
+	.string "The man next door showed me his\n"
+	.string "MACHETE collection!\p"
+	.string "It cuts down skinny trees with no\n"
+	.string "POKéMON needed.$"

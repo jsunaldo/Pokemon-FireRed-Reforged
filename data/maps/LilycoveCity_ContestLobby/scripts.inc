@@ -99,12 +99,9 @@ LilycoveCity_ContestLobby_EventScript_SignStub11::
 	end
 
 LilycoveCity_ContestLobby_Text_MasterRankHereICome:
-	.string "Hoo, boy… Master Rank CONTESTS,\n"
-	.string "here I come.\p"
-	.string "The world will know that my dearest\n"
-	.string "POKéMON is the cutest being in all\l"
-	.string "existence. The time has come!\l"
-	.string "Uheheheh.$"
+	.string "Hoo, boy. Master Rank CONTESTS will\n"
+	.string "start again someday, and my dearest\l"
+	.string "POKéMON will be ready!$"
 
 LilycoveCity_ContestLobby_Text_WholeVarietyOfPokemonHere:
 	.string "You can see a whole variety of\n"
@@ -113,25 +110,22 @@ LilycoveCity_ContestLobby_Text_WholeVarietyOfPokemonHere:
 	.string "part of my daily stroll.$"
 
 LilycoveCity_ContestLobby_Text_ContestFeastForEyes:
-	.string "Wow, coming out to a CONTEST is\n"
-	.string "a feast for these eyes!\p"
+	.string "CONTESTS are on hiatus, but this\n"
+	.string "hall is still a feast for the eyes.\p"
 	.string "Would you look at all the POKéMON\n"
-	.string "that just scream to be painted?\p"
-	.string "I wonder if the LILYCOVE MUSEUM would\n"
-	.string "appreciate these astounding works of\l"
-	.string "art?$"
+	.string "that just scream to be painted?$"
 
 LilycoveCity_ContestLobby_Text_LavishedCareOnMon:
-	.string "Day in and day out, I lavished my care\n"
-	.string "on this POKéMON.\p"
-	.string "Its condition is peaking.\n"
-	.string "Today, victory is mine!$"
+	.string "I lavished my care on this POKéMON\n"
+	.string "day in and day out.\p"
+	.string "Its condition is peaking, and now\n"
+	.string "I'm waiting for CONTESTS to return.$"
 
 LilycoveCity_ContestLobby_Text_ToughContestIsExtreme:
-	.string "The TOUGHNESS CONTEST is like\n"
+	.string "The TOUGHNESS CONTEST was like\n"
 	.string "extreme, man!\p"
-	.string "Those muscular appeals…\n"
-	.string "Cascading sweat… I swoon!$"
+	.string "Those muscular appeals, cascading\n"
+	.string "sweat. I miss it already!$"
 
 LilycoveCity_ContestLobby_Text_MadePokeblocksWithFamily:
 	.string "I made {POKEBLOCK}S with Mom, Dad, and\n"

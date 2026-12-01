@@ -84,14 +84,13 @@ MossdeepCity_Text_NiceIfWorldCoveredByFlowers:
 	.string "plants and flowers like this island?$"
 
 MossdeepCity_Text_SootopolisNewGymLeader:
-	.string "Ahh… It feels great letting the waves\n"
-	.string "wash over my feet…\p"
-	.string "Speaking of the waves, you know that\n"
+	.string "Ahh, it feels great letting the\n"
+	.string "waves wash over my feet.\p"
+	.string "Speaking of waves, you know that\n"
 	.string "island city SOOTOPOLIS?\p"
-	.string "I think the GYM there is\n"
-	.string "quite strong.\p"
-	.string "People tell me he was mentored\n"
-	.string "by a trainer named JUAN.$"
+	.string "The GYM there is quite strong. I\n"
+	.string "hear WALLACE was mentored by a\l"
+	.string "trainer named JUAN.$"
 
 MossdeepCity_Text_CitySign:
 	.string "MOSSDEEP CITY\n"

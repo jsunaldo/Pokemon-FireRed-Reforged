@@ -42,46 +42,43 @@ MossdeepCity_SpaceCenter_1F_EventScript_Grunt2::
 	end
 
 MossdeepCity_SpaceCenter_1F_Text_Grunt3Intro:
-	.string "As promised, we've come to\n"
-	.string "access your satellites!$"
+	.string "I used to wear the MAGMA colors.\n"
+	.string "Now I mind the satellites here.\p"
+	.string "Care for a battle?$"
 
 MossdeepCity_SpaceCenter_1F_Text_Grunt3Defeat:
 	.string "Ran out of power...$"
 
 MossdeepCity_SpaceCenter_1F_Text_Grunt3PostBattle:
-	.string "Don't think you're on a roll just\n"
-	.string "because you've beaten me!$"
+	.string "MAXIE told us to make amends.\n"
+	.string "This SPACE CENTER gave me a job.$"
 
 MossdeepCity_SpaceCenter_1F_Text_Grunt1Intro:
-	.string "We gave you fair warning!\n"
-	.string "There's nothing sneaky about us!$"
+	.string "TEAM MAGMA is history. These days\n"
+	.string "I keep this SPACE CENTER safe!$"
 
 MossdeepCity_SpaceCenter_1F_Text_Grunt1Defeat:
-	.string "Grrr...\n"
-	.string "We should've used sneaky treachery...$"
+	.string "Grrr. Not good enough yet.$"
 
 MossdeepCity_SpaceCenter_1F_Text_Grunt1PostBattle:
-	.string "Okay, I get it already! The next time,\n"
-	.string "we'll come unannounced.$"
+	.string "Guard duty beats grunt work.\n"
+	.string "I won't complain.$"
 
 MossdeepCity_SpaceCenter_1F_Text_Grunt4Intro:
-	.string "The SPACE CENTER's satellites...\n"
-	.string "that's what we're after.\p"
-	.string "We'll use them, no matter what!$"
+	.string "I used to chase these satellites\n"
+	.string "for TEAM MAGMA.\p"
+	.string "Now I'm paid to protect them!$"
 
 MossdeepCity_SpaceCenter_1F_Text_Grunt4Defeat:
-	.string "Please, let us use them?\n"
-	.string "Even just for a moment!$"
+	.string "Okay, okay. I'm still learning.$"
 
 MossdeepCity_SpaceCenter_1F_Text_Grunt4PostBattle:
-	.string "What are we going to do with\n"
-	.string "the satellite systems?\p"
-	.string "How would I know?\n"
-	.string "Ask our leader upstairs!$"
+	.string "COURTNEY upstairs keeps our old\n"
+	.string "crew together. Go say hello.$"
 
 MossdeepCity_SpaceCenter_1F_Text_Grunt2Intro:
-	.string "Our leader said no one, but no one,\n"
-	.string "gets past me!$"
+	.string "The boss upstairs trusts me with\n"
+	.string "this door. I'll keep it safe!$"
 
 MossdeepCity_SpaceCenter_1F_Text_Grunt2Defeat:
 	.string "Ack! Ack! Aaack!$"

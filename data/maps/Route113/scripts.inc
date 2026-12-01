@@ -59,12 +59,11 @@ Route113_Text_RouteSignFallarbor:
 
 Route113_Text_TrainerTipsRegisterKeyItems:
 	.string "TRAINER TIPS\p"
-	.string "Abilities don't just change the course\n"
-	.string "of battle, some can have effects\l"
+	.string "Abilities don't just change the\n"
+	.string "course of battle. Some have effects\l"
 	.string "outside battle too.\p"
-	.string "A prepared trainer can use these\n"
-	.string "abilities to find rare POKéMON and\l"
-	.string "items, or even get more phone calls.$"
+	.string "A prepared trainer can use them to\n"
+	.string "find rare POKéMON and items.$"
 
 Route113_Text_GlassWorkshopSign:
 	.string "GLASS WORKSHOP\n"

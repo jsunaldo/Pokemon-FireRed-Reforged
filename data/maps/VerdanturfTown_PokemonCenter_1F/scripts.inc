@@ -34,9 +34,7 @@ VerdanturfTown_PokemonCenter_1F_Text_FaithInYourPokemon:
 	.string "through to the very end.$"
 
 VerdanturfTown_PokemonCenter_1F_Text_VisitForBattleTent:
-	.string "The reason why anyone would visit\n"
-	.string "VERDANTURF…\p"
-	.string "It's the BATTLE TENT. It goes without\n"
-	.string "saying.\p"
-	.string "Or is there somebody here that you\n"
-	.string "came to see?$"
+	.string "The reason anyone visits VERDANTURF\n"
+	.string "is the BATTLE TENT. It's closed for\l"
+	.string "renovation right now.\p"
+	.string "Or did you come to see somebody?$"

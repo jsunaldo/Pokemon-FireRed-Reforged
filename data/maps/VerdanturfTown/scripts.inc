@@ -41,10 +41,10 @@ VerdanturfTown_Text_AirCleanHere:
 	.string "frail and sickly people.$"
 
 VerdanturfTown_Text_MakeBattleTentDebut:
-	.string "My POKéMON and I, we've been riding\n"
-	.string "a hot winning streak.\p"
-	.string "So I decided to make my BATTLE TENT\n"
-	.string "debut in this town.$"
+	.string "My POKéMON and I were on a hot\n"
+	.string "winning streak, so I came to make\l"
+	.string "my BATTLE TENT debut here.\p"
+	.string "It's closed for renovation. Sigh.$"
 
 VerdanturfTown_Text_TownSign:
 	.string "VERDANTURF TOWN\p"

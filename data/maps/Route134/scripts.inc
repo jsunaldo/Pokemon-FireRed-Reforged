@@ -137,10 +137,10 @@ Route134_Text_KelvinDefeat:
 	.string "Please, stop! Please!$"
 
 Route134_Text_KelvinPostBattle:
-	.string "If we can't SURF, how are we supposed\n"
-	.string "to get home?\p"
-	.string "Actually, I know a fainted POKéMON\n"
-	.string "can still SURF, but it feels wrong.$"
+	.string "If we can't use the RAFT, how are\n"
+	.string "we supposed to get home?\p"
+	.string "It works even if my POKéMON has\n"
+	.string "fainted, but that feels wrong.$"
 
 Route134_Text_ReynaIntro:
 	.string "My POKéMON can't be taken down\n"

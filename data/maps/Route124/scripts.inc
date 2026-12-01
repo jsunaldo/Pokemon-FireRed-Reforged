@@ -78,9 +78,9 @@ Route124_Text_SpencerDefeat:
 	.string "I lost my bearings in battle!$"
 
 Route124_Text_SpencerPostBattle:
-	.string "Many people lose their bearings at sea.\p"
-	.string "If you're that sort, you should refer\n"
-	.string "to the POKéNAV's MAP.$"
+	.string "Many people lose their bearings\n"
+	.string "at sea.\p"
+	.string "If that's you, check your TOWN MAP.$"
 
 Route124_Text_RolandIntro:
 	.string "Hm! You're riding a POKéMON instead\n"
@@ -132,10 +132,9 @@ Route124_Text_ChadDefeat:
 	.string "I'm sinking...$"
 
 Route124_Text_ChadPostBattle:
-	.string "I have it on good authority that\n"
-	.string "there's a DIVE spot around here.\p"
-	.string "It gives me the urge to go deep\n"
-	.string "again...$"
+	.string "I hear something old and strange\n"
+	.string "sleeps deep around here.\p"
+	.string "It makes me want to go deep again.$"
 
 Route124_Text_LilaIntro:
 	.string "LILA: Sigh...\p"

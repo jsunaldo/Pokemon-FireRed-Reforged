@@ -98,13 +98,11 @@ LilycoveCity_EventScript_MoveDeletersHouseSign::
 	end
 
 LilycoveCity_Text_ContestHallInTown:
-	.string "There's a POKéMON CONTEST HALL\n"
-	.string "right in this here town. \p"
-	.string "That means well-raised POKéMON will\n"
-	.string "come from all over the country.\p"
-	.string "I even heard the MUSEUM curator was\n"
-	.string "interested in showcasing more of this\l"
-	.string "talent.\p"
+	.string "There's a POKéMON CONTEST HALL right\n"
+	.string "in this here town.\p"
+	.string "CONTESTS are on hiatus for now, but\n"
+	.string "well-raised POKéMON will come back\l"
+	.string "from all over when they restart.\p"
 	.string "My heart swells with excitement!$"
 
 LilycoveCity_Text_ImFromKanto:

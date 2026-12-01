@@ -32,29 +32,27 @@ Route119_WeatherInstitute_1F_EventScript_Grunt4::
 	end
 
 Route119_WeatherInstitute_1F_Text_Grunt1Intro:
-	.string "The BOSS got interested in\n"
-	.string "the research they have going here,\l"
-	.string "so he sent us out.\p"
-	.string "You quit meddling!$"
+	.string "I used to be TEAM AQUA. Now the\n"
+	.string "INSTITUTE gives me honest work.\p"
+	.string "Want to see what I learned?$"
 
 Route119_WeatherInstitute_1F_Text_Grunt1Defeat:
-	.string "Blast it...\n"
-	.string "Blasted by a kid...$"
+	.string "Blast it. Beaten by a CHAMPION.$"
 
 Route119_WeatherInstitute_1F_Text_Grunt1PostBattle:
-	.string "Our BOSS knows everything.\p"
-	.string "But I'm just a GRUNT. What would I know\n"
-	.string "about what he's thinking?$"
+	.string "Our old BOSS is retired. I'm just\n"
+	.string "trying to earn a decent living.$"
 
 Route119_WeatherInstitute_1F_Text_Grunt4Intro:
-	.string "Huh?\n"
-	.string "What's a kid doing here?$"
+	.string "Huh? A visitor?\n"
+	.string "I'm on a break from lab duty.\p"
+	.string "Fancy a battle?$"
 
 Route119_WeatherInstitute_1F_Text_Grunt4Defeat:
 	.string "Huh?\n"
 	.string "I lost?!$"
 
 Route119_WeatherInstitute_1F_Text_Grunt4PostBattle:
-	.string "Oh, no...\n"
-	.string "I'll catch an earful for losing to a kid...\p"
-	.string "I should just take a nap in the bed...$"
+	.string "Oh, no. I'll catch an earful for\n"
+	.string "losing to a visitor.\p"
+	.string "I should just take a nap in the bed.$"

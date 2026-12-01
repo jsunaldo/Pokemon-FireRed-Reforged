@@ -97,8 +97,8 @@ Route102_Text_TianaPostBattle:
 	.string "I have to catch more POKéMON.$"
 
 Route102_Text_AllenIntro:
-	.string "Did you just become a TRAINER?\n"
-	.string "We're both beginners!$"
+	.string "The KANTO CHAMPION on ROUTE 102?\n"
+	.string "I'm just a beginner. Go easy!$"
 
 Route102_Text_AllenDefeated:
 	.string "I called you because I thought\n"

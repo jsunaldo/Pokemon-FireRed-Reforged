@@ -21,35 +21,39 @@ MtPyre_Summit_EventScript_Grunt1::
 	end
 
 MtPyre_Summit_Text_Grunt2Intro:
-	.string "You're caught in the middle now!\p"
-	.string "TEAM MAGMA and TEAM AQUA both want\n"
-	.string "this place, and I won't give it up!$"
+	.string "I was TEAM AQUA once. I helped\n"
+	.string "wake KYOGRE, and I'm not proud.\p"
+	.string "I stay up here to make up for it.\n"
+	.string "Show me you'll treat the ORBS right!$"
 
 MtPyre_Summit_Text_Grunt2Defeat:
-	.string "I should’ve let TEAM MAGMA wear you\n"
-	.string "down first...$"
+	.string "I see. The ORBS are in good hands\n"
+	.string "with a TRAINER like you.$"
 
 MtPyre_Summit_Text_Grunt2PostBattle:
-	.string "You don't know anything!\n"
-	.string "So why are you messing with us?$"
+	.string "I'm sorry for all the trouble we\n"
+	.string "caused. I'll keep watch here as\l"
+	.string "long as it takes.$"
 
 MtPyre_Summit_Text_Grunt1Intro:
-	.string "TEAM AQUA?! They're up here, too!\p"
-	.string "I won't let them near the ORBS\n"
-	.string "again!$"
+	.string "TEAM MAGMA is gone. I know that.\n"
+	.string "But I still guard these ORBS out\l"
+	.string "of habit. Let me test you first!$"
 
 MtPyre_Summit_Text_Grunt1Defeat:
-	.string "Ugh... I thought you were just another\n"
-	.string "TEAM AQUA goon...$"
+	.string "You really are the KANTO CHAMPION.\n"
+	.string "I can't argue with that.$"
 
 MtPyre_Summit_Text_Grunt1PostBattle:
-	.string "Yeah, you’re tough...\n"
-	.string "But TEAM MAGMA won’t give up!$"
+	.string "I wore the MAGMA red for so long.\n"
+	.string "Standing guard here is all I have\l"
+	.string "left of it. The ORBS are safe.$"
 
 MtPyre_Summit_EventScript_BusyAquaGrunt::
 	msgbox MtPyre_Summit_Text_AquaGruntOnGuard, MSGBOX_NPC
 	end
 
 MtPyre_Summit_Text_AquaGruntOnGuard:
-	.string "I'm on guard duty. I can't talk now.\p"
-	.string "Please don't disturb the ORBS here.$"
+	.string "I used to be TEAM AQUA. Now I just\n"
+	.string "watch over the ORBS.\p"
+	.string "Please don't disturb them.$"

@@ -7,11 +7,11 @@ Hoenn_EventScript_TrainerStub::
 	end
 
 Hoenn_Text_NpcStub:
-	.string "HOENN placeholder.\n"
-	.string "This person is not scripted yet.$"
+	.string "It's been peaceful around HOENN\n"
+	.string "lately. Nobody misses the trouble.$"
 
 Hoenn_Text_SignStub:
-	.string "HOENN placeholder sign.$"
+	.string "There's nothing of interest here.$"
 
 Hoenn_EventScript_PokemartSign::
 	msgbox Hoenn_Text_PokemartSign, MSGBOX_SIGN

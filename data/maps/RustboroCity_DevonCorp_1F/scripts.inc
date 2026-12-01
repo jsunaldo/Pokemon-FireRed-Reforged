@@ -24,13 +24,13 @@ RustboroCity_DevonCorp_1F_EventScript_RocksMetalDisplay::
 RustboroCity_DevonCorp_1F_Text_ProductDisplay:
 	.string "Prototypes and test products fill\n"
 	.string "the glass display case.\p"
-	.string "There's a panel with a description…\p"
+	.string "There's a panel with a description.\p"
 	.string "“In addition to industrial products,\n"
 	.string "DEVON now markets sundries and\l"
-	.string "pharmaceuticals for better lifestyles.\p"
+	.string "medicines for better lifestyles.\p"
 	.string "“Recently, DEVON has begun marketing\n"
-	.string "tools for POKéMON TRAINERS, including\l"
-	.string "POKé BALLS and POKéNAV systems.”$"
+	.string "tools for POKéMON TRAINERS, such as\l"
+	.string "POKé BALLS and other gear.”$"
 
 RustboroCity_DevonCorp_1F_Text_RocksMetalDisplay:
 	.string "Samples of rocks and metal are\n"

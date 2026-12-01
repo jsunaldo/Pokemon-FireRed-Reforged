@@ -135,7 +135,8 @@ Route121_Text_VanessaDefeat:
 	.string "This isn't what I meant!$"
 
 Route121_Text_VanessaPostBattle:
-	.string "I'm going to a CONTEST in LILYCOVE.\p"
+	.string "I'm waiting for the LILYCOVE\n"
+	.string "CONTESTS to start up again.\p"
 	.string "My POKéMON should have no problem\n"
 	.string "sweeping the MASTER CLASS.$"
 
@@ -216,16 +217,16 @@ Route121_Text_PatPostBattle:
 	.string "love and care--I don't pick favorites.$"
 
 Route121_Text_MarcelIntro:
-	.string "My POKéMON have never tasted defeat!\n"
-	.string "On their next win, I'm entering them\l"
-	.string "in CONTESTS.$"
+	.string "My POKéMON have never tasted\n"
+	.string "defeat! When CONTESTS return,\l"
+	.string "I'm entering them!$"
 
 Route121_Text_MarcelDefeat:
 	.string "Oh, now what happened here?$"
 
 Route121_Text_MarcelPostBattle:
-	.string "I may have to train my gang some more\n"
-	.string "before entering any CONTEST.$"
+	.string "I may have to train my gang some\n"
+	.string "more before CONTESTS return.$"
 
 Route121_Text_CristinIntro:
 	.string "I have this routine.\n"

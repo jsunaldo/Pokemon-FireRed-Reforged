@@ -193,7 +193,7 @@ Route103_Text_PeteDefeated:
 	.string "Oh, that's good going!$"
 
 Route103_Text_PetePostBattle:
-	.string "Oh, I understand where you're coming\n"
-	.string "from now.\p"
-	.string "If I had a POKéMON that trusty,\n"
-	.string "I'd want to SURF on it, too!$"
+	.string "Oh, I understand where you're\n"
+	.string "coming from now.\p"
+	.string "If I had a POKéMON that trusty, I'd\n"
+	.string "cross the water with it, too!$"

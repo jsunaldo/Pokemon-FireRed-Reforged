@@ -49,10 +49,9 @@ VerdanturfTown_Mart_Text_XSpecialIsCrucial:
 	.string "even though it's only for one battle.$"
 
 VerdanturfTown_Mart_Text_NoStrategyGuidesForBattleTent:
-	.string "They don't seem to sell any winning\n"
-	.string "strategy guides for the BATTLE TENT…\p"
-	.string "It seems one must rely on one's\n"
-	.string "own wits after all…$"
+	.string "They don't sell any strategy guides\n"
+	.string "for the BATTLE TENT.\p"
+	.string "It's closed for renovation anyway.$"
 
 VerdanturfTown_Mart_Text_NestBallOnWeakenedPokemon:
 	.string "The NEST BALL works better on\n"

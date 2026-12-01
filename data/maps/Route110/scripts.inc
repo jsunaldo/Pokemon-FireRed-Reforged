@@ -133,11 +133,10 @@ Route110_Text_RideBikeAtFullSpeed:
 	.string "at full speed on CYCLING ROAD?$"
 
 Route110_Text_AquaWasHere:
-	.string "“TEAM AQUA was here!”\p"
-	.string "Someone painted that onto this sign,\n"
-	.string "but then someone else painted over it.\p"
-	.string "“TEAM MAGMA rules!” is what it\n"
-	.string "says now.$"
+	.string "Someone scrubbed old graffiti off\n"
+	.string "this sign. Faint letters still read\l"
+	.string "“TEAM AQUA” and “TEAM MAGMA”.\p"
+	.string "Both are long gone now.$"
 
 Route110_Text_SeasideParkingSign:
 	.string "SEASIDE PARKING$"

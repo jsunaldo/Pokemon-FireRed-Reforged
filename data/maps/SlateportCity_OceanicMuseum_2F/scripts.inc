@@ -65,8 +65,8 @@ SlateportCity_OceanicMuseum_2F_Text_SubmarineReplica:
 
 SlateportCity_OceanicMuseum_2F_Text_SSTidalReplica:
 	.string "“THE FERRY S.S. TIDAL\p"
-	.string "“A scale replica of the ship under\n"
-	.string "construction at STERN'S SHIPYARD.”$"
+	.string "“A scale replica of the ferry built\n"
+	.string "at STERN'S SHIPYARD.”$"
 
 SlateportCity_OceanicMuseum_2F_Text_SSAnneReplica:
 	.string "“S.S. ANNE\p"
