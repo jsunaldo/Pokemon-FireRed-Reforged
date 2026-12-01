@@ -480,4 +480,6 @@ gSpecials::
 	def_special SetSootopolisGymCrackedIceMetatiles
 	def_special RotatingGate_InitPuzzle
 	def_special RotatingGate_InitPuzzleAndGraphics
+	def_special ReviveFaintedPartyAfterLabBattle
+	def_special HideFollowerPokemon
 gSpecialsEnd::

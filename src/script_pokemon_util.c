@@ -18,6 +18,24 @@
 static void CB2_ReturnFromChooseHalfParty(void);
 static void CB2_ReturnFromChooseBattleTowerParty(void);
 
+// FRLG Legacy Hard Mode exemption (Jason 2026-12-01): the Oak's lab rival battle is
+// the one fight where losing must not kill your starter for good. Puts every
+// fainted party mon back on 1 HP so the HealPlayerParty that follows restores it.
+void ReviveFaintedPartyAfterLabBattle(void)
+{
+    u8 i;
+    u16 hp = 1;
+
+    for (i = 0; i < gPlayerPartyCount; i++)
+    {
+        if (GetMonData(&gPlayerParty[i], MON_DATA_SPECIES, NULL) == SPECIES_NONE
+         || GetMonData(&gPlayerParty[i], MON_DATA_IS_EGG, NULL))
+            continue;
+        if (GetMonData(&gPlayerParty[i], MON_DATA_HP, NULL) == 0)
+            SetMonData(&gPlayerParty[i], MON_DATA_HP, &hp);
+    }
+}
+
 void HealPlayerParty(void)
 {
     u8 i, j;
