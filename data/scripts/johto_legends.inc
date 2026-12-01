@@ -35,6 +35,8 @@ Legends_HoOh::
 	special QuestLog_CutRecording
 	lock
 	faceplayer
+	call LegendScene_HoOh
+	faceplayer
 	setwildbattle SPECIES_HO_OH, LEGENDS_HOOH_LEVEL
 	waitse
 	playmoncry SPECIES_HO_OH, CRY_MODE_ENCOUNTER

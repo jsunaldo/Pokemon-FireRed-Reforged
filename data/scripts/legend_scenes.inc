@@ -96,6 +96,54 @@ LegendScene_Entei_Movement_Rear:
 	step_end
 
 @ ---------------------------------------------------------------------------------------------------------------------
+@ Ho-Oh: the rainbow. The screen sweeps through the colours of the spectrum while Ho-Oh vanishes into the light, then it
+@ glides back down onto the roof.
+@ ---------------------------------------------------------------------------------------------------------------------
+
+LegendScene_HoOh::
+	goto_if_set FLAG_LSCENE_HOOH, LegendScene_HoOh_Short
+	goto LegendScene_HoOh_Full
+
+LegendScene_HoOh_Full::
+	setflag FLAG_LSCENE_HOOH
+	delay 20
+	legendtint 31, 6, 6, 0, 8, 1
+	playse SE_M_SACRED_FIRE
+	delay 18
+	legendtint 31, 18, 4, 8, 8, 0
+	delay 14
+	applymovement VAR_LAST_TALKED, LegendScene_Move_Hide
+	legendtint 31, 31, 6, 8, 8, 0
+	delay 14
+	legendtint 8, 31, 10, 8, 8, 0
+	delay 14
+	legendtint 6, 28, 31, 8, 8, 0
+	delay 14
+	legendslide VAR_LAST_TALKED, -56, 2
+	applymovement VAR_LAST_TALKED, LegendScene_Move_Show
+	legendtint 8, 10, 31, 8, 8, 0
+	delay 14
+	legendtint 24, 8, 31, 8, 8, 0
+	delay 14
+	legendtint 31, 31, 31, 8, 8, 0
+	delay 14
+	legendtint 31, 31, 31, 8, 0, 3
+	delay 90
+	return
+
+LegendScene_HoOh_Short::
+	delay 15
+	legendtint 31, 18, 4, 0, 8, 1
+	delay 16
+	legendtint 8, 31, 10, 8, 8, 0
+	delay 14
+	legendtint 8, 10, 31, 8, 8, 0
+	delay 14
+	legendtint 8, 10, 31, 8, 0, 2
+	delay 40
+	return
+
+@ ---------------------------------------------------------------------------------------------------------------------
 @ shared movements
 @ ---------------------------------------------------------------------------------------------------------------------
 
