@@ -1,0 +1,34 @@
+21:15:35 mGBA pid 55969 port 2346
+21:15:40 mGBA pid 55969
+21:15:51 booted; ticket in bag: [1, 1, 1, 0]
+21:15:56 PASS Brendan hidden before the lab scene []
+21:16:01 PASS Brendan visible once the lab scene is done [(9, 16)]
+21:16:01 Brendan intro: BRENDAN: AAAAA! You made it!?I came to the CAVE OF ORIGIN to?clear my head. GROUDON and?KY
+21:16:05 PASS Brendan battle: ['KECLEON', 'GRUMPIG', 'HERACROSS', 'TORKOAL', 'SCEPTILE'], ace at cap 81 [('KECLEON', 79), ('GRUMPIG', 80), ('HERACROSS', 79), ('TORKOAL', 79), ('SCEPTILE', 81)]
+21:16:26 Brendan same-visit: BRENDAN: My POKéMON need a?breather after that one!?Take a lap around town and come?back f
+21:16:26 PASS Brendan on cooldown right after the win BRENDAN: My POKéMON need a?breather after that one!?Take a lap around town and come?back f
+21:16:30 PASS May hidden before the lab scene [(5, 7), (8, 7), (9, 10), (18, 7), (22, 9), (23, 8), (24, 9)]
+21:16:34 PASS May visible once the lab scene is done [(5, 5), (8, 6), (9, 10), (14, 6), (18, 8), (22, 9), (23, 8), (24, 9)]
+21:16:35 May intro: MAY: There you are, AAAAA!?The CONTEST HALL is closed, so I?get the whole lobby to myself.
+21:16:39 PASS May battle: ['KECLEON', 'GRUMPIG', 'DONPHAN', 'WAILORD', 'BLAZIKEN'], ace at cap 81 [('KECLEON', 79), ('GRUMPIG', 80), ('DONPHAN', 79), ('WAILORD', 79), ('BLAZIKEN', 81)]
+21:16:59 May same-visit: MAY: My POKéMON need a rest after?that one!?Walk around LILYCOVE for a bit,?then come back
+21:16:59 PASS May on cooldown right after the win MAY: My POKéMON need a rest after?that one!?Walk around LILYCOVE for a bit,?then come back
+21:17:03 VR passable around Wally:  {(36, 3): True, (36, 4): True, (36, 5): True, (36, 6): False, (37, 3): True, (37, 4): True, (37, 5): True, (37, 6): False, (38, 3): True, (38, 4): True, (38, 5): True, (38, 6): False, (39, 3): True, (39, 4): True, (39, 5): True, (39, 6): False, (40, 3): False, (40, 4): True, (40, 5): True, (40, 6): False}
+21:17:03 live objs [(38, 4)]
+21:17:04 wally intro: WALLY: Um, is that you, AAAAA??The CHAMPION of KANTO! I’m?WALLY.?I was sick for so long th
+21:17:08 PASS Wally team Clefable..Meganium, ace at cap [('CLEFABLE', 80), ('SWELLOW', 80), ('AZUMARILL', 81), ('ALTARIA', 81), ('GARDEVOIR', 81), ('MEGANIUM', 81)]
+21:17:36 wally after done
+21:17:41 steven house objs [(5, 5)]
+21:17:41 steven 0 badges: STEVEN: Welcome to my home,?AAAAA. A CHAMPION from KANTO!?I’ve heard a great deal about?yo
+21:17:41 PASS Steven refuses with fewer than 7 badges STEVEN: Welcome to my home,?AAAAA. A CHAMPION from KANTO!?I’ve heard a great deal about?yo
+21:17:50 steven 7 badges: STEVEN: Welcome back, AAAAA.?You carry 7 HOENN BADGES now.?SOOTOPOLIS CITY is yours to vis
+21:17:54 PASS Steven flies the player to Sootopolis pos=('SootopolisCity', (43, 32))
+21:17:54 PASS Sootopolis fly bit set (Fly works after the visit) 0b111000000000010
+21:17:56 pyre objs [(20, 15), (22, 5), (22, 7), (23, 5), (23, 7), (24, 14)]
+21:17:57 pyre intro: MAXIE: AAAAA. The CHAMPION of?KANTO, I presume.?ARCHIE: So this is the trainer?everyone’s 
+21:18:04 FAIL Maxie & Archie double: Navel team, all at cap [('CAMERUPT', 88), ('SHARPEDO', 88), ('HOUNDOOM', 88), ('GYARADOS', 88), ('ARCANINE', 88), ('WAILORD', 88)]
+21:18:35 pyre same visit: MAXIE: Our POKéMON need rest?after that battle.?ARCHIE: Go down the mountain and?come back
+21:18:35 PASS Maxie & Archie cooldown after win MAXIE: Our POKéMON need rest?after that battle.?ARCHIE: Go down the mountain and?come back
+21:18:42 pyre again: MAXIE: You’ve returned,?AAAAA.?ARCHIE: We’ve kept our POKéMON?in shape. Care for another r
+21:18:42 PASS Maxie & Archie rematchable after re-entry MAXIE: You’ve returned,?AAAAA.?ARCHIE: We’ve kept our POKéMON?in shape. Care for another r
+21:18:45 PASS Maxie & Archie rematch battle starts 

@@ -176,7 +176,7 @@ def post_test(label, mapn, px, py, trainer_flag_pfx, hide_flag, expect_names, ex
     for _ in range(14):
         s = S()
         if s['idle'] and not s['battle']: break
-        tap(A, 0.3)
+        tap(B, 0.3)
     settle()
     command(3, FACE[face]); time.sleep(0.3)      # same visit: do NOT re-warp (a map load clears the cooldown)
     tap(A, 0.5); t2 = txt(); log(label, 'same-visit:', t2)
@@ -201,7 +201,7 @@ if 'wally' in WHICH:
     for _ in range(14):
         s = S()
         if s['idle'] and not s['battle']: break
-        tap(A, 0.3)
+        tap(B, 0.3)
     settle(); log('wally after done')
 
 if 'steven' in WHICH:
@@ -235,7 +235,7 @@ if 'pyre' in WHICH:
     for _ in range(14):
         s = S()
         if s['idle'] and not s['battle']: break
-        tap(A, 0.3)
+        tap(B, 0.3)
     settle()
     command(3, FACE['UP']); time.sleep(0.3); tap(A, 0.5); t = txt(); log('pyre same visit:', t)
     check('Maxie & Archie cooldown after win', 'rest' in t, t); settle()
