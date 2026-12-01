@@ -1,0 +1,11 @@
+18:57:51 mGBA pid 98995 port 2352
+18:58:01 caps progA {'kanto': 8, 'levelcap': 100, 'trainerflag': 0, 'progress': 66, 'johto': 0, 'hoenn': 0}
+18:58:01 PASS normal_mode_caps_progA {'kanto': 8, 'levelcap': 100, 'trainerflag': 0, 'progress': 66, 'johto': 0, 'hoenn': 0}
+18:58:36 PASS GOLD_ace_at_progress_progA_cap66 got [62, 63, 63, 65, 65, 66] expected [62, 63, 63, 65, 65, 66] species [207, 217, 181, 154, 160, 157]
+18:59:12 PASS SILVER_ace_at_progress_progA_cap66 got [66, 66, 66, 66, 66, 66] expected [66, 66, 66, 66, 66, 66] species [217, 169, 71, 229, 160, 248]
+18:59:46 PASS ELM_ace_at_progress_progA_cap66 got [62, 63, 63, 64, 65, 66] expected [62, 63, 63, 64, 65, 66] species [222, 185, 176, 169, 196, 233]
+18:59:50 caps progB {'kanto': 8, 'levelcap': 100, 'trainerflag': 0, 'progress': 71, 'johto': 5, 'hoenn': 0}
+18:59:50 PASS normal_mode_caps_progB {'kanto': 8, 'levelcap': 100, 'trainerflag': 0, 'progress': 71, 'johto': 5, 'hoenn': 0}
+19:00:26 PASS GOLD_ace_at_progress_progB_cap71 got [67, 68, 68, 70, 70, 71] expected [67, 68, 68, 70, 70, 71] species [207, 217, 181, 154, 160, 157]
+19:01:02 PASS SILVER_ace_at_progress_progB_cap71 got [71, 71, 71, 71, 71, 71] expected [71, 71, 71, 71, 71, 71] species [217, 169, 71, 229, 160, 248]
+19:01:37 PASS ELM_ace_at_progress_progB_cap71 got [67, 68, 68, 69, 70, 71] expected [67, 68, 68, 69, 70, 71] species [222, 185, 176, 169, 196, 233]

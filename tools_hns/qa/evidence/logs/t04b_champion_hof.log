@@ -1,0 +1,8 @@
+20:06:59 mGBA pid 7738 port 2352
+20:07:20 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa/shots/i_champ_enter.png
+20:07:24 PASS indigo_lance_battle_ace_80 levels [79, 78, 79, 78, 79, 80]
+20:07:48 hof-loop 0 PokemonLeague_ChampionsRoom CB2_OverworldBasic+0x31 [0, 0, 0, 0] 'LANCE: I am proud of you'
+20:07:51 hof-loop 6 PokemonLeague_ChampionsRoom CB2_OverworldBasic+0x31 [1, 1, 0, 0] 'LANCE: Go. And remember,'
+20:07:52 PASS indigo_hall_of_fame_plays map PokemonLeague_HallOfFame
+20:07:55 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa/shots/i_hof.png
+20:07:56 PASS indigo_e4r2_cleared_flag_and_ticket live [1, 1, 0, 0]

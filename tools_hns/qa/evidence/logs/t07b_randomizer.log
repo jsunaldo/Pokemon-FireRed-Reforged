@@ -1,0 +1,5 @@
+19:58:30 mGBA pid 4461 port 2352
+19:58:44 PASS rando_hooh_species_changed Ho-Oh (250) -> species 409 lv 60
+19:58:52 PASS rando_hooh_battle_completes fought flag 1, back in field 1
+19:58:57 PASS rando_hooh_removed_after_win pressing A facing the old spot (10,6) from (10,7): script/battle started = False
+19:59:03 PASS rando_raikou_species Raikou (243) -> species 408

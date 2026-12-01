@@ -1,0 +1,19 @@
+19:54:10 mGBA pid 2689 port 2352
+19:54:21 PASS hooh_battle_starts species 250 level 60
+19:54:24 menu visible True
+19:54:24 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa/shots/c_hooh_menu.png
+19:54:28 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa/shots/c_hooh_bag.png
+19:54:31 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa/shots/c_hooh_bag_balls.png
+19:54:33 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa/shots/c_hooh_bag_use.png
+19:54:40 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa/shots/c_hooh_throw.png
+19:54:50 PASS hooh_caught ho-oh party/pc (0, 0) -> (0, 1), FOUGHT flag 1
+19:54:56 PASS hooh_gone_after_catch pressing A facing (10,6) from (10,7): script/battle started = False
+19:55:01 PASS raikou_battle_starts species 243 level 60
+19:55:05 menu visible True
+19:55:05 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa/shots/c_raikou_menu.png
+19:55:09 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa/shots/c_raikou_bag.png
+19:55:12 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa/shots/c_raikou_bag_balls.png
+19:55:14 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa/shots/c_raikou_bag_use.png
+19:55:21 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa/shots/c_raikou_throw.png
+19:55:31 PASS raikou_caught raikou party/pc (0, 0) -> (0, 1), FOUGHT flag 1
+19:55:32 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa/shots/c_after_raikou.png

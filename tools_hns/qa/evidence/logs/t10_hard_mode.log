@@ -1,0 +1,8 @@
+19:01:44 mGBA pid 1114 port 2352
+19:01:55 A caps {'kanto': 0, 'levelcap': 12, 'trainerflag': 0, 'progress': 12, 'johto': 0, 'hoenn': 0}
+19:02:07 PASS hard_route_trainer_held_at_cap_12 levels [12] caps {'kanto': 0, 'levelcap': 12, 'trainerflag': 0, 'progress': 12, 'johto': 0, 'hoenn': 0}
+19:02:12 B caps {'kanto': 8, 'levelcap': 68, 'trainerflag': 0, 'progress': 68, 'johto': 2, 'hoenn': 0}
+19:02:25 PASS hard_route_trainer_below_cap_60 levels [60] caps {'kanto': 8, 'levelcap': 68, 'trainerflag': 0, 'progress': 68, 'johto': 2, 'hoenn': 0}
+19:03:08 PASS hard_leader_at_cap_66 Falkner levels [65, 64, 64, 65, 66] caps {'kanto': 8, 'levelcap': 66, 'trainerflag': 0, 'progress': 66, 'johto': 0, 'hoenn': 0}
+19:03:51 PASS hard_leader_at_cap_69 Falkner levels [68, 67, 67, 68, 69] caps {'kanto': 8, 'levelcap': 69, 'trainerflag': 1, 'progress': 69, 'johto': 3, 'hoenn': 0}
+19:04:34 PASS normal_leader_on_ladder_69 Falkner levels [68, 67, 67, 68, 69] caps {'kanto': 8, 'levelcap': 100, 'trainerflag': 0, 'progress': 69, 'johto': 3, 'hoenn': 0}

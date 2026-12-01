@@ -1,0 +1,7 @@
+18:57:01 mGBA pid 98559 port 2352
+18:57:07 flags kanto 1153 hoenn 3689 (0xe69)
+18:57:14 PASS hidden_kanto_route20_stardust stardust 0 -> 1, flag 1
+18:57:15 PASS hidden_kanto_not_repeatable stardust 1
+18:57:21 PASS hidden_hoenn_route104_super_potion super potion 0 -> 1, flag 1
+18:57:37 PASS hidden_kanto_renewable_still_renews Stardust flag cleared on entry 4 of 25
+18:57:43 PASS hidden_kanto_renewed_pickup stardust 1 -> 2

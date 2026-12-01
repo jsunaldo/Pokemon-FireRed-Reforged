@@ -1,0 +1,11 @@
+19:08:40 mGBA pid 39176 port 2352
+19:08:52 FAIL mahogany_scene_from_col_4 VAR_ROCKET_ARC=2 pos=('MahoganyTown_Shop', 4, 7)
+19:08:57 FAIL mahogany_scene_from_col_6 VAR_ROCKET_ARC=2 pos=('MahoganyTown_Shop', 6, 3)
+19:09:02 FAIL mahogany_scene_from_col_2 VAR_ROCKET_ARC=2 pos=('MahoganyTown_Shop', 2, 7)
+19:09:06 FAIL mahogany_scene_from_col_8 VAR_ROCKET_ARC=2 pos=('MahoganyTown_Shop', 8, 7)
+19:09:20 PASS mahogany_scene_from_col_5 VAR_ROCKET_ARC=3 pos=('MahoganyTown_Shop', 5, 9)
+19:13:25 PASS archer_battle_started species [115, 31, 53, 208, 34] levels [64, 65, 65, 64, 66]
+19:13:25 FAIL archer_loss_sends_player_away after loss at ('GoldenrodCity_RadioTower_5F', 25, 13), VAR=6
+19:13:27 FAIL archer_loss_keeps_state VAR_ROCKET_ARC=6 (4 = card key, Archer not beaten)
+19:15:00 FAIL archer_retry_battle_starts second attempt after re-entry
+19:15:02 PASS archer_retry_win_advances VAR_ROCKET_ARC=6

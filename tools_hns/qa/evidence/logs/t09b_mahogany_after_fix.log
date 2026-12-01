@@ -1,0 +1,9 @@
+19:27:57 mGBA pid 20248 port 2352
+19:28:19 PASS mahogany_scene_from_col_4 VAR_ROCKET_ARC=3 pos=('MahoganyTown_Shop', 5, 9) paddle=1
+19:28:34 PASS mahogany_scene_from_col_6 VAR_ROCKET_ARC=3 pos=('MahoganyTown_Shop', 5, 9) paddle=2
+19:28:49 PASS mahogany_scene_from_col_2 VAR_ROCKET_ARC=3 pos=('MahoganyTown_Shop', 5, 9) paddle=3
+19:29:03 PASS mahogany_scene_from_col_8 VAR_ROCKET_ARC=3 pos=('MahoganyTown_Shop', 5, 9) paddle=4
+19:29:58 PASS mahogany_scene_from_col_1 VAR_ROCKET_ARC=3 pos=('MahoganyTown_Shop', 5, 9) paddle=5
+19:30:13 PASS mahogany_scene_from_col_3 VAR_ROCKET_ARC=3 pos=('MahoganyTown_Shop', 5, 9) paddle=6
+19:30:28 PASS mahogany_scene_from_col_7 VAR_ROCKET_ARC=3 pos=('MahoganyTown_Shop', 5, 9) paddle=7
+19:30:43 PASS mahogany_scene_from_col_5 VAR_ROCKET_ARC=3 pos=('MahoganyTown_Shop', 5, 9) paddle=8

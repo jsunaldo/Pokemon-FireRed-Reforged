@@ -1,0 +1,41 @@
+18:48:45 mGBA pid 86017 port 2352
+18:48:56 begin Brock
+18:48:56 run PewterCity_Gym_EventScript_BrockRematch
+18:49:00   st 0 0 0 ('Std_MsgboxYesNo+0x9', 1) [0, 0, 0, 0] 
+18:49:29 PASS rematch_G12_Brock levels [65, 65, 65, 65, 65, 66] caps {'kanto': 8, 'levelcap': 100, 'trainerflag': 0, 'progress': 66, 'johto': 0, 'hoenn': 0}
+18:49:29 begin Misty
+18:49:30 run CeruleanCity_Gym_EventScript_MistyRematch
+18:50:00   st 0 1 0 ('0x0', 2) [1, 0, 0, 0] 
+18:50:01 PASS rematch_G12_Misty levels [65, 65, 65, 65, 65, 66] caps {'kanto': 8, 'levelcap': 100, 'trainerflag': 0, 'progress': 66, 'johto': 0, 'hoenn': 0}
+18:50:01 begin Surge
+18:50:02 run VermilionCity_Gym_EventScript_LtSurgeRematch
+18:50:35 PASS rematch_G12_Surge levels [65, 65, 65, 65, 65, 66] caps {'kanto': 8, 'levelcap': 100, 'trainerflag': 0, 'progress': 66, 'johto': 0, 'hoenn': 0}
+18:50:35 begin Erika
+18:50:35 run CeladonCity_Gym_EventScript_ErikaRematch
+18:50:40   st 0 0 1 ('EventScript_DoNoIntroTrainerBattle+0x1c', 1) [0, 0, 0, 0] 
+18:51:10   st 0 1 0 ('0x0', 2) [1, 0, 0, 0] 
+18:51:11 PASS rematch_G12_Erika levels [65, 65, 65, 65, 65, 66] caps {'kanto': 8, 'levelcap': 100, 'trainerflag': 0, 'progress': 66, 'johto': 0, 'hoenn': 0}
+18:51:11 begin Sabrina
+18:51:12 run SaffronCity_Gym_EventScript_SabrinaRematch
+18:51:40   st 0 1 0 ('0x0', 2) [1, 0, 0, 0] 
+18:51:42 PASS rematch_G12_Sabrina levels [65, 65, 65, 65, 65, 66] caps {'kanto': 8, 'levelcap': 100, 'trainerflag': 0, 'progress': 66, 'johto': 0, 'hoenn': 0}
+18:51:42 begin Blaine
+18:51:42 run CinnabarIsland_Gym_EventScript_BlaineRematch
+18:52:14 PASS rematch_G12_Blaine levels [65, 65, 65, 65, 65, 66] caps {'kanto': 8, 'levelcap': 100, 'trainerflag': 0, 'progress': 66, 'johto': 0, 'hoenn': 0}
+18:52:15 run PewterCity_Gym_EventScript_BrockRematch
+18:52:46 PASS rematch_G123_Brock levels [80, 80, 80, 80, 80, 81] caps {'kanto': 8, 'levelcap': 100, 'trainerflag': 0, 'progress': 81, 'johto': 0, 'hoenn': 0}
+18:52:46 run CeruleanCity_Gym_EventScript_MistyRematch
+18:52:50   st 0 0 0 ('Std_MsgboxYesNo+0x9', 1) [0, 0, 0, 0] 
+18:53:18 PASS rematch_G123_Misty levels [80, 80, 80, 80, 80, 81] caps {'kanto': 8, 'levelcap': 100, 'trainerflag': 0, 'progress': 81, 'johto': 0, 'hoenn': 0}
+18:53:18 run VermilionCity_Gym_EventScript_LtSurgeRematch
+18:53:20   st 0 0 1 ('Std_MsgboxYesNo+0x6', 0) [0, 0, 0, 0] 
+18:53:48 PASS rematch_G123_Surge levels [80, 80, 80, 80, 80, 81] caps {'kanto': 8, 'levelcap': 100, 'trainerflag': 0, 'progress': 81, 'johto': 0, 'hoenn': 0}
+18:53:48 run CeladonCity_Gym_EventScript_ErikaRematch
+18:54:20   st 0 1 0 ('0x0', 2) [1, 0, 0, 0] 
+18:54:21 PASS rematch_G123_Erika levels [80, 80, 80, 80, 80, 81] caps {'kanto': 8, 'levelcap': 100, 'trainerflag': 0, 'progress': 81, 'johto': 0, 'hoenn': 0}
+18:54:21 run SaffronCity_Gym_EventScript_SabrinaRematch
+18:54:50   st 0 1 0 ('0x0', 2) [1, 0, 0, 0] 
+18:54:51 PASS rematch_G123_Sabrina levels [80, 80, 80, 80, 80, 81] caps {'kanto': 8, 'levelcap': 100, 'trainerflag': 0, 'progress': 81, 'johto': 0, 'hoenn': 0}
+18:54:51 run CinnabarIsland_Gym_EventScript_BlaineRematch
+18:55:22 PASS rematch_G123_Blaine levels [80, 80, 80, 80, 80, 81] caps {'kanto': 8, 'levelcap': 100, 'trainerflag': 0, 'progress': 81, 'johto': 0, 'hoenn': 0}
+18:55:27 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa/shots/7_card_after_rematches.png

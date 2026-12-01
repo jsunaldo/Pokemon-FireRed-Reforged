@@ -1,0 +1,38 @@
+19:30:51 mGBA pid 56461 port 2352
+19:31:08 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa/shots/i_0_exterior.png
+19:31:11 PASS indigo_front_door_enters map changed to IndigoPlateau_PokemonCenter_1F after 3 keys -> IndigoPlateau_PokemonCenter_1F (11, 16)
+19:31:28 PASS indigo_lobby_to_first_room map changed to PokemonLeague_LoreleisRoom after 24 keys -> PokemonLeague_LoreleisRoom (6, 7)
+19:31:30 in PokemonLeague_LoreleisRoom at (6, 7)
+19:31:30 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa/shots/i_PokemonLeague_LoreleisRoom_enter.png
+19:31:31 walk to member True on goal tile after 1 keys
+19:31:37 PASS indigo_PokemonLeague_LoreleisRoom_battle levels [72, 73, 73, 73, 72, 74] expected ace 74
+19:32:06 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa/shots/i_PokemonLeague_LoreleisRoom_won.png
+19:32:13 PASS indigo_PokemonLeague_LoreleisRoom_door_opens_walk_through map changed to PokemonLeague_BrunosRoom after 10 keys -> PokemonLeague_BrunosRoom
+19:32:15 in PokemonLeague_BrunosRoom at (6, 7)
+19:32:15 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa/shots/i_PokemonLeague_BrunosRoom_enter.png
+19:32:17 walk to member True on goal tile after 1 keys
+19:32:23 PASS indigo_PokemonLeague_BrunosRoom_battle levels [74, 74, 74, 74, 74, 75] expected ace 75
+19:32:54 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa/shots/i_PokemonLeague_BrunosRoom_won.png
+19:33:00 PASS indigo_PokemonLeague_BrunosRoom_door_opens_walk_through map changed to PokemonLeague_AgathasRoom after 10 keys -> PokemonLeague_AgathasRoom
+19:33:03 in PokemonLeague_AgathasRoom at (6, 7)
+19:33:03 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa/shots/i_PokemonLeague_AgathasRoom_enter.png
+19:33:04 walk to member True on goal tile after 1 keys
+19:33:10 PASS indigo_PokemonLeague_AgathasRoom_battle levels [75, 76, 75, 76, 75, 76] expected ace 76
+19:33:37 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa/shots/i_PokemonLeague_AgathasRoom_won.png
+19:33:46 PASS indigo_PokemonLeague_AgathasRoom_door_opens_walk_through map changed to PokemonLeague_LancesRoom after 10 keys -> PokemonLeague_LancesRoom
+19:33:48 in PokemonLeague_LancesRoom at (6, 10)
+19:33:49 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa/shots/i_PokemonLeague_LancesRoom_enter.png
+19:33:50 walk to member True on goal tile after 1 keys
+19:33:56 PASS indigo_PokemonLeague_LancesRoom_battle levels [76, 75, 76, 76, 75, 77] expected ace 77
+19:34:23 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa/shots/i_PokemonLeague_LancesRoom_won.png
+19:37:00 PASS indigo_PokemonLeague_LancesRoom_door_opens_walk_through map changed to PokemonLeague_ChampionsRoom after 10 keys -> PokemonLeague_ChampionsRoom
+19:37:02 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa/shots/i_champ_enter.png
+19:37:07 PASS indigo_lance_battle_ace_80 levels [79, 78, 79, 78, 79, 80]
+Traceback (most recent call last):
+  File "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa/t4.py", line 80, in <module>
+    finish_battle()
+  File "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa/qa.py", line 66, in finish_battle
+    wait_idle(timeout=90)
+  File "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa/jt.py", line 110, in wait_idle
+    s = S(); raise RuntimeError('not idle: map=%s pos=(%d,%d) idle=%s script=%s battle=%s at=%s' % (mapname(s['group'], s['num']), s['x'], s['y'], s['idle'], s['script'], s['battle'], script_where()))
+RuntimeError: not idle: map=BattleColosseum_2P pos=(0,0) idle=0 script=0 battle=0 at=('0x0', 0)
