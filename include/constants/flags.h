@@ -2062,5 +2062,6 @@
 
 // ---- v3-legend-scenes flags (FLAG_EXT_GENERAL 2000..2047): "this legendary's full entrance scene has played once"; later tries get the short version ----
 #define FLAG_LSCENE_RAIKOU                           FLAG_EXT_GENERAL(2000)
+#define FLAG_LSCENE_ENTEI                            FLAG_EXT_GENERAL(2001)
 
 #endif // GUARD_CONSTANTS_FLAGS_H

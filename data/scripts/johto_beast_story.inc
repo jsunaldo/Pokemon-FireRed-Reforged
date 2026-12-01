@@ -161,6 +161,8 @@ BeastStory_Entei::
 	special QuestLog_CutRecording
 	lock
 	faceplayer
+	call LegendScene_Entei
+	faceplayer
 	setwildbattle SPECIES_ENTEI, BEAST_STORY_LEVEL
 	waitse
 	playmoncry SPECIES_ENTEI, CRY_MODE_ENCOUNTER

@@ -55,6 +55,47 @@ LegendScene_Raikou_Movement_LeapDown:
 	step_end
 
 @ ---------------------------------------------------------------------------------------------------------------------
+@ Entei: the chamber quakes, the air glows orange like heat, Entei rears up and roars.
+@ ---------------------------------------------------------------------------------------------------------------------
+
+LegendScene_Entei::
+	goto_if_set FLAG_LSCENE_ENTEI, LegendScene_Entei_Short
+	goto LegendScene_Entei_Full
+
+LegendScene_Entei_Full::
+	setflag FLAG_LSCENE_ENTEI
+	delay 20
+	legendshake 0, 4, 14, 3
+	delay 10
+	legendtint 31, 14, 0, 0, 10, 3
+	playse SE_M_FLAMETHROWER
+	delay 40
+	applymovement VAR_LAST_TALKED, LegendScene_Entei_Movement_Rear
+	legendshake 0, 6, 12, 2
+	waitmovement 0
+	legendtint 31, 22, 4, 10, 12, 3
+	delay 30
+	legendtint 31, 14, 0, 12, 0, 3
+	delay 55
+	return
+
+LegendScene_Entei_Short::
+	delay 15
+	legendshake 0, 4, 8, 3
+	legendtint 31, 14, 0, 0, 10, 2
+	delay 40
+	legendtint 31, 14, 0, 10, 0, 2
+	delay 40
+	return
+
+LegendScene_Entei_Movement_Rear:
+	jump_in_place_down
+	delay_8
+	jump_in_place_down
+	face_down
+	step_end
+
+@ ---------------------------------------------------------------------------------------------------------------------
 @ shared movements
 @ ---------------------------------------------------------------------------------------------------------------------
 
