@@ -1797,6 +1797,7 @@ static void DisplayCurrentMapName(void)
     FillWindowPixelBuffer(WIN_MAP_NAME, PIXEL_FILL(0));
     if (GetMapsecUnderCursor() == MAPSEC_NONE)
     {
+        CopyWindowToVram(WIN_MAP_NAME, COPYWIN_MAP);
         SetGpuWindowDims(0, &sMapsecNameWindowDims[CLEAR_NAME]);
     }
     else
@@ -1804,7 +1805,9 @@ static void DisplayCurrentMapName(void)
         GetMapName(sRegionMap->mapName, GetMapsecUnderCursor(), 0);
         AddTextPrinterParameterized3(WIN_MAP_NAME, FONT_NORMAL, 2, 2, sTextColor_White, 0, sRegionMap->mapName);
         PutWindowTilemap(WIN_MAP_NAME);
-        CopyWindowToVram(WIN_MAP_NAME, COPYWIN_GFX);
+        // FULL, not GFX: the tilemap entries must reach VRAM too, or the name stays invisible until some later
+        // call on this BG flushes the tilemap (first open / page switch showed no name until the cursor moved)
+        CopyWindowToVram(WIN_MAP_NAME, COPYWIN_FULL);
         SetGpuWindowDims(0, &sMapsecNameWindowDims[WIN_MAP_NAME]);
     }
 }
