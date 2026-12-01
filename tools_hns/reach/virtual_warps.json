@@ -246,6 +246,20 @@
   },
   {
    "region": "hoenn",
+   "name": "TrickHouseDoor3",
+   "src_map": "Route110_TrickHouseEntrance",
+   "src_x": 5,
+   "src_y": 2,
+   "dst_map": "Route110_TrickHousePuzzle3",
+   "dst_x": 0,
+   "dst_y": 21,
+   "covers": [
+    "Route110_TrickHouseEntrance",
+    2
+   ]
+  },
+  {
+   "region": "hoenn",
    "name": "ShoalCaveExit",
    "src_map": "ShoalCave_LowTideEntranceRoom",
    "src_x": 20,

@@ -102,6 +102,7 @@ Route110_TrickHouseEntrance_EventScript_EnterPuzzleRoom::
 	waitse
 	goto_if_eq VAR_TRICK_HOUSE_LEVEL, 0, Route110_TrickHouseEntrance_EventScript_EnterPuzzleRoom1
 	goto_if_eq VAR_TRICK_HOUSE_LEVEL, 1, Route110_TrickHouseEntrance_EventScript_EnterPuzzleRoom2
+	goto_if_eq VAR_TRICK_HOUSE_LEVEL, 2, Route110_TrickHouseEntrance_EventScript_EnterPuzzleRoom3
 	releaseall
 	end
 
@@ -113,6 +114,12 @@ Route110_TrickHouseEntrance_EventScript_EnterPuzzleRoom1::
 
 Route110_TrickHouseEntrance_EventScript_EnterPuzzleRoom2::
 	warp MAP_ROUTE110_TRICK_HOUSE_PUZZLE2, 0
+	waitstate
+	releaseall
+	end
+
+Route110_TrickHouseEntrance_EventScript_EnterPuzzleRoom3::
+	warp MAP_ROUTE110_TRICK_HOUSE_PUZZLE3, 0
 	waitstate
 	releaseall
 	end
