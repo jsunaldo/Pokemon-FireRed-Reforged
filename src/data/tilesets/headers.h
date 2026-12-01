@@ -763,3 +763,5 @@ const struct Tileset gTileset_HallOfFame =
 #include "hns_headers.h"
 
 #include "hoenn_int_headers.h"
+
+#include "hoenn_lg_headers.h"

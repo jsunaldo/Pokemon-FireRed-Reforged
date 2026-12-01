@@ -106,13 +106,6 @@ Hoenn_Closed_ContestHall::
 	goto Hoenn_Closed_PushBack
 	end
 
-Hoenn_Closed_CaveOfOrigin::
-	lockall
-	msgbox Hoenn_Closed_Text_CaveOfOrigin
-	closemessage
-	goto Hoenn_Closed_PushBack
-	end
-
 Hoenn_Closed_AlteringCave::
 	lockall
 	msgbox Hoenn_Closed_Text_AlteringCave
@@ -169,14 +162,6 @@ Hoenn_Closed_ScorchedSlab::
 	goto Hoenn_Closed_PushBack
 	end
 
-Hoenn_Closed_SkyPillar::
-	lockall
-	msgbox Hoenn_Closed_Text_SkyPillar
-	closemessage
-	goto Hoenn_Closed_PushBack
-	end
-
-@ Sign versions for door and cliff tiles the player cannot step on (A to read)
 Hoenn_Closed_BattleTent_Sign::
 	msgbox Hoenn_Closed_Text_BattleTent, MSGBOX_SIGN
 	end
@@ -224,11 +209,6 @@ Hoenn_Closed_Text_ContestHall::
 	.string "Contests are on hiatus until\l"
 	.string "further notice.$"
 
-Hoenn_Closed_Text_CaveOfOrigin::
-	.string "The inner cave is closed.\n"
-	.string "The tide of the sea is too strong\l"
-	.string "to go any further right now.$"
-
 Hoenn_Closed_Text_AlteringCave::
 	.string "A rockfall has buried the cave\n"
 	.string "mouth. Nothing but rubble.$"
@@ -263,11 +243,6 @@ Hoenn_Closed_Text_AncientTomb::
 Hoenn_Closed_Text_ScorchedSlab::
 	.string "The cave mouth is blocked by\n"
 	.string "heat-cracked boulders. No way in.$"
-
-Hoenn_Closed_Text_SkyPillar::
-	.string "A rope bars the door to the SKY\n"
-	.string "PILLAR. The DRACONID ELDERS allow\l"
-	.string "no one in.$"
 
 Hoenn_Closed_Text_UnionRoomNpc::
 	.string "Sorry! The LINK ROOM is closed\n"

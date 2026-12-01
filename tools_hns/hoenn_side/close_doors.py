@@ -32,7 +32,7 @@ add("Hoenn_Closed_TrainerHill", ("Route111", 31, 113))
 add("Hoenn_Closed_MagmaHideout", ("JaggedPass", 16, 18))
 add("Hoenn_Closed_AquaHideout", ("LilycoveCity", 70, 5))
 add("Hoenn_Closed_ContestHall", ("LilycoveCity_ContestLobby", 9, 1), ("LilycoveCity_ContestLobby", 21, 1))
-add("Hoenn_Closed_CaveOfOrigin", ("CaveOfOrigin_Entrance", 9, 5))
+# Cave of Origin: real warp now (v3-hoenn-legends)
 add("Hoenn_Closed_AlteringCave", ("Route103", 45, 6))
 add("Hoenn_Closed_IslandCave", ("Route105", 9, 20))
 # the hull tile (29,6) never runs a coord event (no step is registered on it), so the blocker sits on the water row in front of it
@@ -43,7 +43,7 @@ add("Hoenn_Closed_TerraCave", ("Route113", 41, 12), ("Route113", 88, 5), ("Route
     ("Route115", 36, 10), ("Route116", 59, 13), ("Route116", 79, 6), ("Route118", 42, 6), ("Route118", 9, 6))
 add("Hoenn_Closed_AncientTomb", ("Route120", 7, 55))
 add("Hoenn_Closed_ScorchedSlab", ("Route120", 19, 23))
-add("Hoenn_Closed_SkyPillar", ("Route131", 36, 6))
+# Sky Pillar: real warp now (v3-hoenn-legends)
 
 
 def pc2f_to_attendants(maps):
