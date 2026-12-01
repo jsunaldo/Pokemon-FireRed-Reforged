@@ -513,7 +513,8 @@ static const u8 gInitialMovementTypeFacingDirections[MOVEMENT_TYPES_COUNT] = {
 #define OBJ_EVENT_PAL_TAG_LEG_CELEBI 0x116A // own palette, ace hook (HnS art port)
 #define OBJ_EVENT_PAL_TAG_LEG_HO_OH 0x116B // own palette, ace hook (HnS art port)
 #define OBJ_EVENT_PAL_TAG_LEG_LUGIA 0x116C // own palette, ace hook (HnS art port)
-#define OBJ_EVENT_PAL_TAG_ACE_LAST OBJ_EVENT_PAL_TAG_LEG_LUGIA
+#define OBJ_EVENT_PAL_TAG_SPACE_ROCKET 0x116D // own palette, ace hook (Mossdeep rocket, Deoxys space trip)
+#define OBJ_EVENT_PAL_TAG_ACE_LAST OBJ_EVENT_PAL_TAG_SPACE_ROCKET
 #define OBJ_EVENT_PAL_TAG_GENGAR 0x1130
 #define OBJ_EVENT_PAL_TAG_MACHAMP 0x1131
 #define OBJ_EVENT_PAL_TAG_DRAGONITE 0x1132
@@ -610,6 +611,7 @@ static const struct SpritePalette sObjectEventSpritePalettes[] = {
     {gObjectEventPal_Celebi, OBJ_EVENT_PAL_TAG_LEG_CELEBI},
     {gObjectEventPal_HoOh, OBJ_EVENT_PAL_TAG_LEG_HO_OH},
     {gObjectEventPal_Lugia, OBJ_EVENT_PAL_TAG_LEG_LUGIA},
+    {gObjectEventPal_SpaceRocket, OBJ_EVENT_PAL_TAG_SPACE_ROCKET},
     {gObjectEventPal_Gengar, OBJ_EVENT_PAL_TAG_GENGAR},
     {gObjectEventPal_Machamp, OBJ_EVENT_PAL_TAG_MACHAMP},
     {gObjectEventPal_Dragonite, OBJ_EVENT_PAL_TAG_DRAGONITE},

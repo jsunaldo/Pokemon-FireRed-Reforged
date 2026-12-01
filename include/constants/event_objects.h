@@ -222,7 +222,12 @@
 #define OBJ_EVENT_GFX_EUSINE                            205
 #define OBJ_EVENT_GFX_KIMONO_GIRL                       206
 
-#define NUM_OBJ_EVENT_GFX     207
+// v3.0 Deoxys space trip (branch v3-deoxys): the landing craft is the Mossdeep Space Center rocket (Emerald art),
+// cut into a 64x64 body and a 32x32 nose placed 4 tiles above it.
+#define OBJ_EVENT_GFX_SPACE_ROCKET                      207
+#define OBJ_EVENT_GFX_SPACE_ROCKET_NOSE                 208
+
+#define NUM_OBJ_EVENT_GFX     209
 
 // These are dynamic object gfx ids.
 // They correspond with the values of the VAR_OBJ_GFX_ID_X vars.
