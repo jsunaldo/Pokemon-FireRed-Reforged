@@ -63,7 +63,8 @@ def render(io, pal, vram, oam):
         one_d = (dispcnt >> 6) & 1
         for i in range(127, -1, -1):
             a0, a1, a2 = struct.unpack_from('<HHH', oam, i * 8)
-            if a0 & 0x100 or a0 & 0x200: continue
+            aff = bool(a0 & 0x100)
+            if (not aff) and (a0 & 0x200): continue
             if (a0 >> 10) & 3 == 2: continue
             shape = a0 >> 14; size = a1 >> 14
             if shape == 3: continue
@@ -73,6 +74,29 @@ def render(io, pal, vram, oam):
             if y >= 160: y -= 256
             hf, vf = a1 >> 12 & 1, a1 >> 13 & 1
             bpp8 = a0 >> 13 & 1; tile = a2 & 0x3FF; pr = a2 >> 10 & 3; pb = a2 >> 12
+            if aff:
+                tex = np.zeros((h, w), np.uint8)
+                for ty in range(h // 8):
+                    for tx in range(w // 8):
+                        t = (tile + ty * (w // 8) + tx if one_d else tile + ty * 32 + tx) & 0x3FF
+                        d = np.frombuffer(vram[0x10000 + t * 32: 0x10000 + t * 32 + 32], dtype=np.uint8)
+                        if len(d) < 32: continue
+                        idx = np.empty(64, np.uint8); idx[0::2] = d & 15; idx[1::2] = d >> 4
+                        tex[ty * 8:ty * 8 + 8, tx * 8:tx * 8 + 8] = idx.reshape(8, 8)
+                g = (a1 >> 9) & 31
+                pa, pb_, pc, pd = struct.unpack_from('<hhhh', oam, g * 32 + 6) if False else (struct.unpack_from('<h', oam, g * 32 + 6)[0], struct.unpack_from('<h', oam, g * 32 + 14)[0], struct.unpack_from('<h', oam, g * 32 + 22)[0], struct.unpack_from('<h', oam, g * 32 + 30)[0])
+                dbl = bool(a0 & 0x200)
+                bw, bh = (w * 2, h * 2) if dbl else (w, h)
+                for dy in range(bh):
+                    for dx in range(bw):
+                        x0, y0 = dx - bw // 2, dy - bh // 2
+                        u = (pa * x0 + pb_ * y0) // 256 + w // 2
+                        v = (pc * x0 + pd * y0) // 256 + h // 2
+                        if 0 <= u < w and 0 <= v < h and tex[v, u]:
+                            X = x + dx; Y = y + dy
+                            if 0 <= X < W and 0 <= Y < H and (wm[Y, X] >> 4) & 1:
+                                spr_layers[pr][0][Y, X] = P[256 + pb * 16 + int(tex[v, u])]; spr_layers[pr][1][Y, X] = True
+                continue
             for ty in range(h // 8):
                 for tx in range(w // 8):
                     sx, sy = (w // 8 - 1 - tx) if hf else tx, (h // 8 - 1 - ty) if vf else ty
