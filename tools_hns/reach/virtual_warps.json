@@ -185,6 +185,233 @@
    "dst_x": 11,
    "dst_y": 23,
    "consume": true
+  },
+  {
+   "region": "hoenn",
+   "name": "StevenFlight",
+   "src_map": "MossdeepCity_StevensHouse",
+   "src_x": 5,
+   "src_y": 6,
+   "dst_map": "SootopolisCity",
+   "dst_x": 43,
+   "dst_y": 32
+  },
+  {
+   "region": "hoenn",
+   "name": "CableCarUp",
+   "src_map": "Route112_CableCarStation",
+   "src_x": 6,
+   "src_y": 7,
+   "dst_map": "MtChimney_CableCarStation",
+   "dst_x": 6,
+   "dst_y": 7
+  },
+  {
+   "region": "hoenn",
+   "name": "CableCarDown",
+   "src_map": "MtChimney_CableCarStation",
+   "src_x": 6,
+   "src_y": 7,
+   "dst_map": "Route112_CableCarStation",
+   "dst_x": 6,
+   "dst_y": 7
+  },
+  {
+   "region": "hoenn",
+   "name": "TrickHouseDoor",
+   "src_map": "Route110_TrickHouseEntrance",
+   "src_x": 5,
+   "src_y": 2,
+   "dst_map": "Route110_TrickHousePuzzle1",
+   "dst_x": 0,
+   "dst_y": 21,
+   "covers": [
+    "Route110_TrickHouseEntrance",
+    2
+   ]
+  },
+  {
+   "region": "hoenn",
+   "name": "ShoalCaveExit",
+   "src_map": "ShoalCave_LowTideEntranceRoom",
+   "src_x": 20,
+   "src_y": 30,
+   "dst_map": "Route125",
+   "dst_x": 22,
+   "dst_y": 19,
+   "covers": [
+    "ShoalCave_LowTideEntranceRoom",
+    0
+   ],
+   "consume": true
+  },
+  {
+   "region": "hoenn",
+   "name": "PetalburgGymDoor_1_105",
+   "src_map": "PetalburgCity_Gym",
+   "src_x": 1,
+   "src_y": 106,
+   "dst_map": "PetalburgCity_Gym",
+   "dst_x": 7,
+   "dst_y": 85,
+   "covers": [
+    "PetalburgCity_Gym",
+    2
+   ]
+  },
+  {
+   "region": "hoenn",
+   "name": "PetalburgGymDoor_7_105",
+   "src_map": "PetalburgCity_Gym",
+   "src_x": 7,
+   "src_y": 106,
+   "dst_map": "PetalburgCity_Gym",
+   "dst_x": 1,
+   "dst_y": 98,
+   "covers": [
+    "PetalburgCity_Gym",
+    5
+   ]
+  },
+  {
+   "region": "hoenn",
+   "name": "PetalburgGymDoor_1_79",
+   "src_map": "PetalburgCity_Gym",
+   "src_x": 1,
+   "src_y": 80,
+   "dst_map": "PetalburgCity_Gym",
+   "dst_x": 7,
+   "dst_y": 46,
+   "covers": [
+    "PetalburgCity_Gym",
+    8
+   ]
+  },
+  {
+   "region": "hoenn",
+   "name": "PetalburgGymDoor_7_79",
+   "src_map": "PetalburgCity_Gym",
+   "src_x": 7,
+   "src_y": 80,
+   "dst_map": "PetalburgCity_Gym",
+   "dst_x": 1,
+   "dst_y": 59,
+   "covers": [
+    "PetalburgCity_Gym",
+    9
+   ]
+  },
+  {
+   "region": "hoenn",
+   "name": "PetalburgGymDoor_1_92",
+   "src_map": "PetalburgCity_Gym",
+   "src_x": 1,
+   "src_y": 93,
+   "dst_map": "PetalburgCity_Gym",
+   "dst_x": 7,
+   "dst_y": 59,
+   "covers": [
+    "PetalburgCity_Gym",
+    14
+   ]
+  },
+  {
+   "region": "hoenn",
+   "name": "PetalburgGymDoor_7_92",
+   "src_map": "PetalburgCity_Gym",
+   "src_x": 7,
+   "src_y": 93,
+   "dst_map": "PetalburgCity_Gym",
+   "dst_x": 1,
+   "dst_y": 72,
+   "covers": [
+    "PetalburgCity_Gym",
+    15
+   ]
+  },
+  {
+   "region": "hoenn",
+   "name": "PetalburgGymDoor_7_40",
+   "src_map": "PetalburgCity_Gym",
+   "src_x": 7,
+   "src_y": 41,
+   "dst_map": "PetalburgCity_Gym",
+   "dst_x": 1,
+   "dst_y": 20,
+   "covers": [
+    "PetalburgCity_Gym",
+    20
+   ]
+  },
+  {
+   "region": "hoenn",
+   "name": "PetalburgGymDoor_1_53",
+   "src_map": "PetalburgCity_Gym",
+   "src_x": 1,
+   "src_y": 54,
+   "dst_map": "PetalburgCity_Gym",
+   "dst_x": 7,
+   "dst_y": 20,
+   "covers": [
+    "PetalburgCity_Gym",
+    21
+   ]
+  },
+  {
+   "region": "hoenn",
+   "name": "PetalburgGymDoor_7_53",
+   "src_map": "PetalburgCity_Gym",
+   "src_x": 7,
+   "src_y": 54,
+   "dst_map": "PetalburgCity_Gym",
+   "dst_x": 1,
+   "dst_y": 33,
+   "covers": [
+    "PetalburgCity_Gym",
+    22
+   ]
+  },
+  {
+   "region": "hoenn",
+   "name": "PetalburgGymDoor_1_66",
+   "src_map": "PetalburgCity_Gym",
+   "src_x": 1,
+   "src_y": 67,
+   "dst_map": "PetalburgCity_Gym",
+   "dst_x": 7,
+   "dst_y": 33,
+   "covers": [
+    "PetalburgCity_Gym",
+    23
+   ]
+  },
+  {
+   "region": "hoenn",
+   "name": "PetalburgGymDoor_7_14",
+   "src_map": "PetalburgCity_Gym",
+   "src_x": 7,
+   "src_y": 15,
+   "dst_map": "PetalburgCity_Gym",
+   "dst_x": 1,
+   "dst_y": 7,
+   "covers": [
+    "PetalburgCity_Gym",
+    32
+   ]
+  },
+  {
+   "region": "hoenn",
+   "name": "PetalburgGymDoor_1_27",
+   "src_map": "PetalburgCity_Gym",
+   "src_x": 1,
+   "src_y": 28,
+   "dst_map": "PetalburgCity_Gym",
+   "dst_x": 7,
+   "dst_y": 7,
+   "covers": [
+    "PetalburgCity_Gym",
+    33
+   ]
   }
  ]
 }

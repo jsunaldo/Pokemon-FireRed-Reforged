@@ -1,13 +1,47 @@
 Route110_TrickHousePuzzle1_MapScripts::
+	map_script MAP_SCRIPT_ON_LOAD, Route110_TrickHousePuzzle1_OnLoad
 	.byte 0
+
+@ v3-hoenn-reach: Emerald's scroll + door were dropped (the exit stairs stayed a wall). 670 = converted
+@ METATILE_TrickHousePuzzle_Stairs_Down (tools_hns/htrain/extend_tileset.py).
+Route110_TrickHousePuzzle1_OnLoad:
+	goto_if_set FLAG_HREACH_TRICK1_OPEN, Route110_TrickHousePuzzle1_EventScript_OpenDoor
+	end
+
+Route110_TrickHousePuzzle1_EventScript_OpenDoor::
+	setmetatile 13, 1, 670, FALSE
+	return
 
 Route110_TrickHousePuzzle1_EventScript_Item12::
 	finditem ITEM_ORANGE_MAIL
 	end
 
 Route110_TrickHousePuzzle1_EventScript_SignStub0::
-	msgbox Route110_TrickHousePuzzle1_Text_SignStub0, MSGBOX_SIGN
+	lockall
+	goto_if_set FLAG_HREACH_TRICK1_OPEN, Route110_TrickHousePuzzle1_EventScript_ReadScrollAgain
+	msgbox Route110_TrickHousePuzzle1_Text_WroteSecretCodeLockOpened, MSGBOX_DEFAULT
+	setflag FLAG_HREACH_TRICK1_OPEN
+	call Route110_TrickHousePuzzle1_EventScript_OpenDoor
+	special DrawWholeMapView
+	playse SE_UNLOCK
+	releaseall
 	end
+
+Route110_TrickHousePuzzle1_EventScript_ReadScrollAgain::
+	msgbox Route110_TrickHousePuzzle1_Text_ScrollAgain, MSGBOX_DEFAULT
+	releaseall
+	end
+
+Route110_TrickHousePuzzle1_Text_WroteSecretCodeLockOpened:
+	.string "{PLAYER} wrote down the secret code\n"
+	.string "on the door.\p"
+	.string "“TRICK MASTER is fabulous.”\n"
+	.string "… … … … … … … …\p"
+	.string "The lock clicked open!$"
+
+Route110_TrickHousePuzzle1_Text_ScrollAgain:
+	.string "The secret code is written on\n"
+	.string "the door. The lock is open.$"
 
 Route110_TrickHousePuzzle1_EventScript_Sally::
 	trainerbattle_single TRAINER_HR_SALLY, Route110_TrickHousePuzzle1_Text_SallyIntro, Route110_TrickHousePuzzle1_Text_SallyDefeat

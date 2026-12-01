@@ -1,5 +1,121 @@
 NewMauville_Inside_MapScripts::
+	map_script MAP_SCRIPT_ON_RESUME, NewMauville_Inside_OnResume
+	map_script MAP_SCRIPT_ON_TRANSITION, NewMauville_Inside_OnTransition
 	.byte 0
+
+@ v3-hoenn-reach: Emerald's floor buttons were dropped, so the two laser-barrier colours stayed shut and everything past the first
+@ room was sealed. Ported from pokeemerald (barrier / button metatile ids are the converted ones, tools_hns/htrain/extend_tileset.py).
+@ Blue buttons open the blue barriers and close the green ones, green buttons do the opposite. The generator / red button is not ported.
+NewMauville_Inside_OnResume:
+	call_if_eq VAR_TEMP_1, 1, NewMauville_Inside_EventScript_SetBarrierStateBlueButton
+	call_if_eq VAR_TEMP_2, 1, NewMauville_Inside_EventScript_SetBarrierStateGreenButton
+	end
+
+NewMauville_Inside_OnTransition:
+	setvar VAR_TEMP_1, 0
+	setvar VAR_TEMP_2, 0
+	end
+
+NewMauville_Inside_EventScript_BlueButton::
+	lockall
+	setvar VAR_TEMP_1, 1
+	setvar VAR_TEMP_2, 0
+	playse SE_PIN
+	call NewMauville_Inside_EventScript_SetBarrierStateBlueButton
+	special DrawWholeMapView
+	releaseall
+	end
+
+NewMauville_Inside_EventScript_GreenButton::
+	lockall
+	setvar VAR_TEMP_1, 0
+	setvar VAR_TEMP_2, 1
+	playse SE_PIN
+	call NewMauville_Inside_EventScript_SetBarrierStateGreenButton
+	special DrawWholeMapView
+	releaseall
+	end
+
+NewMauville_Inside_EventScript_SetBarrierStateBlueButton::
+	setmetatile 23, 34, 834, TRUE
+	setmetatile 23, 35, 835, TRUE
+	setmetatile 23, 36, 836, FALSE
+	setmetatile 23, 37, 837, FALSE
+	setmetatile 10, 16, 834, TRUE
+	setmetatile 10, 17, 835, TRUE
+	setmetatile 10, 18, 836, FALSE
+	setmetatile 10, 19, 837, FALSE
+	setmetatile 10, 0, 834, TRUE
+	setmetatile 10, 1, 835, TRUE
+	setmetatile 10, 2, 836, FALSE
+	setmetatile 10, 3, 837, FALSE
+	setmetatile 37, 33, 786, TRUE
+	setmetatile 37, 34, 794, TRUE
+	setmetatile 37, 35, 801, TRUE
+	setmetatile 37, 36, 804, TRUE
+	setmetatile 28, 22, 786, TRUE
+	setmetatile 28, 23, 794, TRUE
+	setmetatile 28, 24, 801, TRUE
+	setmetatile 28, 25, 804, TRUE
+	setmetatile 10, 24, 786, TRUE
+	setmetatile 10, 25, 794, TRUE
+	setmetatile 10, 26, 801, TRUE
+	setmetatile 10, 27, 804, TRUE
+	setmetatile 21, 2, 786, TRUE
+	setmetatile 21, 3, 794, TRUE
+	setmetatile 21, 4, 801, TRUE
+	setmetatile 21, 5, 804, TRUE
+	setmetatile 6, 11, 838, FALSE
+	setmetatile 13, 10, 838, FALSE
+	setmetatile 16, 22, 838, FALSE
+	setmetatile 4, 26, 838, FALSE
+	setmetatile 30, 38, 838, FALSE
+	setmetatile 2, 11, 684, FALSE
+	setmetatile 17, 10, 684, FALSE
+	setmetatile 25, 18, 684, FALSE
+	setmetatile 18, 36, 684, FALSE
+	return
+
+NewMauville_Inside_EventScript_SetBarrierStateGreenButton::
+	setmetatile 23, 34, 787, TRUE
+	setmetatile 23, 35, 795, TRUE
+	setmetatile 23, 36, 802, TRUE
+	setmetatile 23, 37, 805, TRUE
+	setmetatile 10, 16, 787, TRUE
+	setmetatile 10, 17, 795, TRUE
+	setmetatile 10, 18, 802, TRUE
+	setmetatile 10, 19, 805, TRUE
+	setmetatile 10, 0, 787, TRUE
+	setmetatile 10, 1, 795, TRUE
+	setmetatile 10, 2, 802, TRUE
+	setmetatile 10, 3, 805, TRUE
+	setmetatile 37, 33, 834, TRUE
+	setmetatile 37, 34, 835, TRUE
+	setmetatile 37, 35, 836, FALSE
+	setmetatile 37, 36, 837, FALSE
+	setmetatile 28, 22, 834, TRUE
+	setmetatile 28, 23, 835, TRUE
+	setmetatile 28, 24, 836, FALSE
+	setmetatile 28, 25, 837, FALSE
+	setmetatile 10, 24, 834, TRUE
+	setmetatile 10, 25, 835, TRUE
+	setmetatile 10, 26, 836, FALSE
+	setmetatile 10, 27, 837, FALSE
+	setmetatile 21, 2, 834, TRUE
+	setmetatile 21, 3, 835, TRUE
+	setmetatile 21, 4, 836, FALSE
+	setmetatile 21, 5, 837, FALSE
+	setmetatile 2, 11, 838, FALSE
+	setmetatile 17, 10, 838, FALSE
+	setmetatile 25, 18, 838, FALSE
+	setmetatile 18, 36, 838, FALSE
+	setmetatile 6, 11, 692, FALSE
+	setmetatile 13, 10, 692, FALSE
+	setmetatile 16, 22, 692, FALSE
+	setmetatile 4, 26, 692, FALSE
+	setmetatile 30, 38, 692, FALSE
+	return
+
 
 NewMauville_Inside_EventScript_Item0::
 	finditem ITEM_ULTRA_BALL

@@ -2051,4 +2051,7 @@
 #define FLAG_HCAST_STEVEN_MET          FLAG_EXT_GENERAL(1630) // Steven has flown the player to Sootopolis at least once
 #define VAR_HCAST_LAB_SCENE            VAR_EXT(186)           // 0 = Birch's lab tag-battle scene pending, 1 = done
 
+// v3.0 Hoenn reach (v3-hoenn-reach): FLAG_EXT_GENERAL(1760)..(1799) reserved
+#define FLAG_HREACH_TRICK1_OPEN        FLAG_EXT_GENERAL(1760) // Trick House puzzle 1: the scroll has been read, the exit stairs are open
+
 #endif // GUARD_CONSTANTS_FLAGS_H
