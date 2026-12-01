@@ -110,7 +110,7 @@ def main():
                 sc = S.get((name, w["x"], w["y"]))
                 if not sc:
                     sys.exit("no closed script for %s %d,%d" % (name, w["x"], w["y"]))
-                new.append({"type": "trigger", "x": w["x"], "y": w["y"], "elevation": 0, "var": "0", "var_value": "0", "script": sc})
+                new.append({"type": "trigger", "x": w["x"], "y": w["y"], "elevation": 0, "var": "VAR_TEMP_F", "var_value": "0", "script": sc})   # var 0 would run the script immediately (no lock)
             else:
                 mp[i] = len(keep)
                 keep.append(w)

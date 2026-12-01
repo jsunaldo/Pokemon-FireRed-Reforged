@@ -157,7 +157,7 @@
       "x": 29,
       "y": 6,
       "elevation": 0,
-      "var": "0",
+      "var": "VAR_TEMP_F",
       "var_value": "0",
       "script": "Hoenn_Closed_AbandonedShip"
     }

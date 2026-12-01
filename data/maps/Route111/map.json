@@ -518,7 +518,7 @@
       "x": 29,
       "y": 87,
       "elevation": 0,
-      "var": "0",
+      "var": "VAR_TEMP_F",
       "var_value": "0",
       "script": "Hoenn_Closed_DesertRuins"
     },
@@ -527,7 +527,7 @@
       "x": 19,
       "y": 58,
       "elevation": 0,
-      "var": "0",
+      "var": "VAR_TEMP_F",
       "var_value": "0",
       "script": "Hoenn_Closed_MirageTower"
     },
@@ -536,7 +536,7 @@
       "x": 31,
       "y": 113,
       "elevation": 0,
-      "var": "0",
+      "var": "VAR_TEMP_F",
       "var_value": "0",
       "script": "Hoenn_Closed_TrainerHill"
     }

@@ -127,7 +127,7 @@
       "x": 16,
       "y": 18,
       "elevation": 0,
-      "var": "0",
+      "var": "VAR_TEMP_F",
       "var_value": "0",
       "script": "Hoenn_Closed_MagmaHideout"
     }
