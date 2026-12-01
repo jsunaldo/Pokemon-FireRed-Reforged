@@ -77,8 +77,16 @@ def run_away():
     log('run_away finished after %.0fs: idle=%s battle=%s' % (time.time() - t0, S()['idle'], S()['battle']))
     return S()
 
-import subprocess
+import subprocess, re
 from jt import sym
+sys.path.insert(0, WT + '/tools_hns')
+import shot as SHOT
+SHOTS = H + '/shots'; os.makedirs(SHOTS, exist_ok=True)
+class _L: pass
+def snap(name):
+    SHOT.GPUBUF = int(re.search(r'^ \.bss\s+(0x[0-9a-f]+)\s+0x[0-9a-f]+ src/gpu_regs\.o$', jt.MAPTXT, re.M).group(1), 16)
+    l = _L(); l.g = jt.g; p = SHOTS + '/' + name + '.png'
+    SHOT.render(l, p); log('shot', p); return p
 
 def where():
     s = S(); return mapname(s['group'], s['num']), s['x'], s['y']
@@ -99,13 +107,16 @@ def body():
         if mapname(s['group'], s['num']) == 'SpaceAsteroid' and s['idle']: break
         tap(A, 0.25)
     m = where()
+    snap('asteroid_arrival')
     check('launch_reaches_asteroid', m == ('SpaceAsteroid', 27, 31), 'at %s' % (m,))
     check('intro_flag_set', flag('FLAG_SPACE_SEEN_LAUNCH_INTRO') == 1)
     time.sleep(1.0)
     # C. Deoxys: flee leaves it
+    goto('SpaceAsteroid', 12, 12, 'UP'); time.sleep(0.5); snap('summit_approach')
     goto('SpaceAsteroid', 12, 10, 'UP')
     tap(A, 0.2)
     s = to_battle()
+    time.sleep(2.0); snap('deoxys_battle')
     check('deoxys_species_level', s['eSp'][0] == val('SPECIES_DEOXYS') and s['eFirst'][0] == 80, 'species %d level %d' % (s['eSp'][0], s['eFirst'][0]))
     run_away()
     check('flee_leaves_deoxys', flag('FLAG_SPACE_FOUGHT_DEOXYS') == 0 and flag('FLAG_SPACE_HIDE_DEOXYS') == 0)
@@ -140,7 +151,9 @@ def body():
         check('ticket_refused_' + scr.split('_')[-1], var('VAR_RESULT') == 0, 'VAR_RESULT=%d' % var('VAR_RESULT'))
     # back on the asteroid for the screenshot
     setflag('FLAG_SPACE_HIDE_DEOXYS', False); setflag('FLAG_SPACE_FOUGHT_DEOXYS', False)
-    goto('SpaceAsteroid', 12, 13, 'UP')
+    goto('SpaceAsteroid', 12, 13, 'UP'); time.sleep(0.8); snap('deoxys_in_view')
+    goto('SpaceAsteroid', 18, 18, 'LEFT'); time.sleep(0.8); snap('top_band')
+    goto('SpaceAsteroid', 22, 31, 'RIGHT'); time.sleep(0.8); snap('capsule_dock')
 
 if __name__ == '__main__':
     jt.start(); log('booting...'); boot(); command(1)
