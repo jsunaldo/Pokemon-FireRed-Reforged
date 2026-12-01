@@ -2,14 +2,14 @@ Route110_TrickHousePuzzle1_MapScripts::
 	map_script MAP_SCRIPT_ON_LOAD, Route110_TrickHousePuzzle1_OnLoad
 	.byte 0
 
-@ v3-hoenn-reach: Emerald's scroll + door were dropped (the exit stairs stayed a wall). 670 = converted
-@ METATILE_TrickHousePuzzle_Stairs_Down (tools_hns/htrain/extend_tileset.py).
+@ v3-hoenn-reach: Emerald's scroll + door were dropped (the exit stairs stayed a wall). 651 = converted METATILE_TrickHousePuzzle_Stairs_Down
+@ (the tileset holds all of Emerald's metatiles in order since v3-trick-house: FR id = EL id + 128). VAR_TRICK_HOUSE_SCROLL replaces FLAG_HREACH_TRICK1_OPEN.
 Route110_TrickHousePuzzle1_OnLoad:
-	goto_if_set FLAG_HREACH_TRICK1_OPEN, Route110_TrickHousePuzzle1_EventScript_OpenDoor
+	goto_if_eq VAR_TRICK_HOUSE_SCROLL, 1, Route110_TrickHousePuzzle1_EventScript_OpenDoor
 	end
 
 Route110_TrickHousePuzzle1_EventScript_OpenDoor::
-	setmetatile 13, 1, 670, FALSE
+	setmetatile 13, 1, 651, FALSE
 	return
 
 Route110_TrickHousePuzzle1_EventScript_Item12::
@@ -18,9 +18,9 @@ Route110_TrickHousePuzzle1_EventScript_Item12::
 
 Route110_TrickHousePuzzle1_EventScript_SignStub0::
 	lockall
-	goto_if_set FLAG_HREACH_TRICK1_OPEN, Route110_TrickHousePuzzle1_EventScript_ReadScrollAgain
+	goto_if_eq VAR_TRICK_HOUSE_SCROLL, 1, Route110_TrickHousePuzzle1_EventScript_ReadScrollAgain
 	msgbox Route110_TrickHousePuzzle1_Text_WroteSecretCodeLockOpened, MSGBOX_DEFAULT
-	setflag FLAG_HREACH_TRICK1_OPEN
+	setvar VAR_TRICK_HOUSE_SCROLL, 1
 	call Route110_TrickHousePuzzle1_EventScript_OpenDoor
 	special DrawWholeMapView
 	playse SE_UNLOCK

@@ -4149,3 +4149,23 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_CastGold = {
     .images = sPicTable_CastGold,
     .affineAnims = gDummySpriteAffineAnimTable,
 };
+
+// v3 Trick House (puzzle 7): the statue that rides the arrow tiles (Emerald's art, inanimate)
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_TrickHouseStatue = {
+    .tileTag = TAG_NONE,
+    .paletteTag = OBJ_EVENT_PAL_TAG_NPC_WHITE,
+    .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
+    .size = 256,
+    .width = 16,
+    .height = 32,
+    .paletteSlot = PALSLOT_NPC_4,
+    .shadowSize = SHADOW_SIZE_M,
+    .inanimate = TRUE,
+    .disableReflectionPaletteLoad = FALSE,
+    .tracks = TRACKS_FOOT,
+    .oam = &gObjectEventBaseOam_16x32,
+    .subspriteTables = gObjectEventSpriteOamTables_16x32,
+    .anims = sAnimTable_Inanimate,
+    .images = sPicTable_TrickHouseStatue,
+    .affineAnims = gDummySpriteAffineAnimTable,
+};

@@ -73,6 +73,22 @@
 #define MULTICHOICE_GOLDENROD_ELEVATOR                         66 // v3.0 Johto core: 6F..B1F + Exit
 #define MULTICHOICE_SAFARI_MODE                                67 // v3.0 Safari: SAFARI GAME / FREE ROAM
 
+#define MULTICHOICE_TRICK_QUIZ1_1                            68 // v3.0 Trick House puzzle 5
+#define MULTICHOICE_TRICK_QUIZ1_2                            69 // v3.0 Trick House puzzle 5
+#define MULTICHOICE_TRICK_QUIZ1_3                            70 // v3.0 Trick House puzzle 5
+#define MULTICHOICE_TRICK_QUIZ2_1                            71 // v3.0 Trick House puzzle 5
+#define MULTICHOICE_TRICK_QUIZ2_2                            72 // v3.0 Trick House puzzle 5
+#define MULTICHOICE_TRICK_QUIZ2_3                            73 // v3.0 Trick House puzzle 5
+#define MULTICHOICE_TRICK_QUIZ3_1                            74 // v3.0 Trick House puzzle 5
+#define MULTICHOICE_TRICK_QUIZ3_2                            75 // v3.0 Trick House puzzle 5
+#define MULTICHOICE_TRICK_QUIZ3_3                            76 // v3.0 Trick House puzzle 5
+#define MULTICHOICE_TRICK_QUIZ4_1                            77 // v3.0 Trick House puzzle 5
+#define MULTICHOICE_TRICK_QUIZ4_2                            78 // v3.0 Trick House puzzle 5
+#define MULTICHOICE_TRICK_QUIZ4_3                            79 // v3.0 Trick House puzzle 5
+#define MULTICHOICE_TRICK_QUIZ5_1                            80 // v3.0 Trick House puzzle 5
+#define MULTICHOICE_TRICK_QUIZ5_2                            81 // v3.0 Trick House puzzle 5
+#define MULTICHOICE_TRICK_QUIZ5_3                            82 // v3.0 Trick House puzzle 5
+
 #define MULTICHOICE_NONE                                      255
 
 #define LISTMENU_BADGES                    0

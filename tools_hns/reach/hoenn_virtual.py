@@ -49,7 +49,9 @@ def build():
         v("CableCarUp", "Route112_CableCarStation", 6, 7, "MtChimney_CableCarStation", 6, 7),
         v("CableCarDown", "MtChimney_CableCarStation", 6, 7, "Route112_CableCarStation", 6, 7),
         # Trick House entrance door sign (5,1) read from (5,2) (data/maps/Route110_TrickHouseEntrance/scripts.inc)
-        v("TrickHouseDoor", "Route110_TrickHouseEntrance", 5, 2, "Route110_TrickHousePuzzle1", 0, 21, covers=["Route110_TrickHouseEntrance", 2]),
+        # (v3-trick-house: the sign warps to puzzle LEVEL+1 once the Hoenn badge count allows it; every puzzle is reachable in the full run)
+        *[v("TrickHouseDoor" if i == 1 else "TrickHouseDoor%d" % i, "Route110_TrickHouseEntrance", 5, 2, "Route110_TrickHousePuzzle%d" % i, 0, 21,
+            covers=["Route110_TrickHouseEntrance", 2]) for i in range(1, 9) if (ROOT / ("data/maps/Route110_TrickHousePuzzle%d/map.json" % i)).exists()],
         # Shoal Cave exit: coord trigger on the (20,30) tile (plain tile, its warp event cannot fire)
         v("ShoalCaveExit", "ShoalCave_LowTideEntranceRoom", 20, 30, "Route125", 22, 19, covers=["ShoalCave_LowTideEntranceRoom", 0], consume=True),
     ]

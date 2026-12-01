@@ -232,6 +232,104 @@
   },
   {
    "region": "hoenn",
+   "name": "TrickHouseDoor2",
+   "src_map": "Route110_TrickHouseEntrance",
+   "src_x": 5,
+   "src_y": 2,
+   "dst_map": "Route110_TrickHousePuzzle2",
+   "dst_x": 0,
+   "dst_y": 21,
+   "covers": [
+    "Route110_TrickHouseEntrance",
+    2
+   ]
+  },
+  {
+   "region": "hoenn",
+   "name": "TrickHouseDoor3",
+   "src_map": "Route110_TrickHouseEntrance",
+   "src_x": 5,
+   "src_y": 2,
+   "dst_map": "Route110_TrickHousePuzzle3",
+   "dst_x": 0,
+   "dst_y": 21,
+   "covers": [
+    "Route110_TrickHouseEntrance",
+    2
+   ]
+  },
+  {
+   "region": "hoenn",
+   "name": "TrickHouseDoor4",
+   "src_map": "Route110_TrickHouseEntrance",
+   "src_x": 5,
+   "src_y": 2,
+   "dst_map": "Route110_TrickHousePuzzle4",
+   "dst_x": 0,
+   "dst_y": 21,
+   "covers": [
+    "Route110_TrickHouseEntrance",
+    2
+   ]
+  },
+  {
+   "region": "hoenn",
+   "name": "TrickHouseDoor5",
+   "src_map": "Route110_TrickHouseEntrance",
+   "src_x": 5,
+   "src_y": 2,
+   "dst_map": "Route110_TrickHousePuzzle5",
+   "dst_x": 0,
+   "dst_y": 21,
+   "covers": [
+    "Route110_TrickHouseEntrance",
+    2
+   ]
+  },
+  {
+   "region": "hoenn",
+   "name": "TrickHouseDoor6",
+   "src_map": "Route110_TrickHouseEntrance",
+   "src_x": 5,
+   "src_y": 2,
+   "dst_map": "Route110_TrickHousePuzzle6",
+   "dst_x": 0,
+   "dst_y": 21,
+   "covers": [
+    "Route110_TrickHouseEntrance",
+    2
+   ]
+  },
+  {
+   "region": "hoenn",
+   "name": "TrickHouseDoor7",
+   "src_map": "Route110_TrickHouseEntrance",
+   "src_x": 5,
+   "src_y": 2,
+   "dst_map": "Route110_TrickHousePuzzle7",
+   "dst_x": 0,
+   "dst_y": 21,
+   "covers": [
+    "Route110_TrickHouseEntrance",
+    2
+   ]
+  },
+  {
+   "region": "hoenn",
+   "name": "TrickHouseDoor8",
+   "src_map": "Route110_TrickHouseEntrance",
+   "src_x": 5,
+   "src_y": 2,
+   "dst_map": "Route110_TrickHousePuzzle8",
+   "dst_x": 0,
+   "dst_y": 21,
+   "covers": [
+    "Route110_TrickHouseEntrance",
+    2
+   ]
+  },
+  {
+   "region": "hoenn",
    "name": "ShoalCaveExit",
    "src_map": "ShoalCave_LowTideEntranceRoom",
    "src_x": 20,
@@ -442,28 +540,6 @@
     "PetalburgCity_Gym",
     33
    ]
-  },
-  {
-   "name": "HLeg_LilycoveSailor_to_SouthernIsland",
-   "src_map": "LilycoveCity_Harbor",
-   "src_x": 4,
-   "src_y": 13,
-   "dst_map": "SouthernIsland_Exterior",
-   "dst_x": 13,
-   "dst_y": 22,
-   "covers": [],
-   "region": "hoenn"
-  },
-  {
-   "name": "HLeg_SouthernIslandSailor_to_Lilycove",
-   "src_map": "SouthernIsland_Exterior",
-   "src_x": 13,
-   "src_y": 22,
-   "dst_map": "LilycoveCity_Harbor",
-   "dst_x": 11,
-   "dst_y": 13,
-   "covers": [],
-   "region": "hoenn"
   }
  ]
 }

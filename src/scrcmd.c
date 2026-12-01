@@ -21,6 +21,7 @@
 #include "field_message_box.h"
 #include "new_menu_helpers.h"
 #include "script_menu.h"
+#include "rotating_tile_puzzle.h"
 #include "data.h"
 #include "field_specials.h"
 #include "constants/items.h"
@@ -2274,5 +2275,34 @@ bool8 ScrCmd_setmonmetlocation(struct ScriptContext * ctx)
 
     if (partyIndex < PARTY_SIZE)
         SetMonData(&gPlayerParty[partyIndex], MON_DATA_MET_LOCATION, &location);
+    return FALSE;
+}
+
+// v3.0 Trick House puzzle 7 (branch v3-trick-house): Emerald's rotating tile puzzle commands
+bool8 ScrCmd_moverotatingtileobjects(struct ScriptContext * ctx)
+{
+    u16 puzzleNumber = VarGet(ScriptReadHalfword(ctx));
+
+    sMovingNpcId = MoveRotatingTileObjects(puzzleNumber);
+    return FALSE;
+}
+
+bool8 ScrCmd_turnrotatingtileobjects(struct ScriptContext * ctx)
+{
+    TurnRotatingTileObjects();
+    return FALSE;
+}
+
+bool8 ScrCmd_initrotatingtilepuzzle(struct ScriptContext * ctx)
+{
+    u16 isTrickHouse = VarGet(ScriptReadHalfword(ctx));
+
+    InitRotatingTilePuzzle(isTrickHouse);
+    return FALSE;
+}
+
+bool8 ScrCmd_freerotatingtilepuzzle(struct ScriptContext * ctx)
+{
+    FreeRotatingTilePuzzle();
     return FALSE;
 }

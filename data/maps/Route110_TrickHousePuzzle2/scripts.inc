@@ -1,0 +1,178 @@
+Route110_TrickHousePuzzle2_MapScripts::
+	map_script MAP_SCRIPT_ON_RESUME, Route110_TrickHousePuzzle2_OnResume
+	map_script MAP_SCRIPT_ON_TRANSITION, Route110_TrickHousePuzzle2_OnTransition
+	map_script MAP_SCRIPT_ON_LOAD, Route110_TrickHousePuzzle2_OnLoadDoor
+	.byte 0
+
+@ v3 Trick House: the scroll sign opens the exit stairs (Emerald's locked door script is dropped; see tools_hns/htrick/port_puzzles.py)
+Route110_TrickHousePuzzle2_EventScript_OpenDoor::
+	setmetatile 13, 1, 651, FALSE
+	return
+
+Route110_TrickHousePuzzle2_OnLoadDoor:
+	goto_if_eq VAR_TRICK_HOUSE_SCROLL, 1, Route110_TrickHousePuzzle2_EventScript_OpenDoor
+	end
+
+Route110_TrickHousePuzzle2_EventScript_Scroll::
+	lockall
+	goto_if_eq VAR_TRICK_HOUSE_SCROLL, 1, Route110_TrickHousePuzzle2_EventScript_ReadScrollAgain
+	msgbox Route110_TrickHousePuzzle2_Text_WroteSecretCodeLockOpened, MSGBOX_DEFAULT
+	setvar VAR_TRICK_HOUSE_SCROLL, 1
+	call Route110_TrickHousePuzzle2_EventScript_OpenDoor
+	special DrawWholeMapView
+	playse SE_UNLOCK
+	releaseall
+	end
+
+Route110_TrickHousePuzzle2_EventScript_ReadScrollAgain::
+	msgbox Route110_TrickHousePuzzle2_Text_ScrollAgain, MSGBOX_DEFAULT
+	releaseall
+	end
+
+Route110_TrickHousePuzzle2_OnResume:
+	call_if_eq VAR_TEMP_1, 1, Route110_TrickHousePuzzle2_EventScript_PressButton1
+	call_if_eq VAR_TEMP_2, 1, Route110_TrickHousePuzzle2_EventScript_PressButton2
+	call_if_eq VAR_TEMP_3, 1, Route110_TrickHousePuzzle2_EventScript_PressButton3
+	call_if_eq VAR_TEMP_4, 1, Route110_TrickHousePuzzle2_EventScript_PressButton4
+	end
+
+
+Route110_TrickHousePuzzle2_OnTransition:
+	setvar VAR_TEMP_1, 0
+	setvar VAR_TEMP_2, 0
+	setvar VAR_TEMP_3, 0
+	setvar VAR_TEMP_4, 0
+	end
+
+
+Route110_TrickHousePuzzle2_EventScript_Button1::
+	lockall
+	setvar VAR_TEMP_1, 1
+	playse SE_PIN
+	call Route110_TrickHousePuzzle2_EventScript_PressButton1
+	special DrawWholeMapView
+	releaseall
+	end
+
+
+Route110_TrickHousePuzzle2_EventScript_Button2::
+	lockall
+	setvar VAR_TEMP_2, 1
+	playse SE_PIN
+	call Route110_TrickHousePuzzle2_EventScript_PressButton2
+	special DrawWholeMapView
+	releaseall
+	end
+
+
+Route110_TrickHousePuzzle2_EventScript_Button3::
+	lockall
+	setvar VAR_TEMP_3, 1
+	playse SE_PIN
+	call Route110_TrickHousePuzzle2_EventScript_PressButton3
+	special DrawWholeMapView
+	releaseall
+	end
+
+
+Route110_TrickHousePuzzle2_EventScript_Button4::
+	lockall
+	setvar VAR_TEMP_4, 1
+	playse SE_PIN
+	call Route110_TrickHousePuzzle2_EventScript_PressButton4
+	special DrawWholeMapView
+	releaseall
+	end
+
+
+Route110_TrickHousePuzzle2_EventScript_PressButton1::
+	setmetatile 11, 12, 729, FALSE
+	setmetatile 1, 13, 746, FALSE
+	return
+
+
+Route110_TrickHousePuzzle2_EventScript_PressButton2::
+	setmetatile 0, 4, 729, FALSE
+	setmetatile 5, 6, 746, FALSE
+	return
+
+
+Route110_TrickHousePuzzle2_EventScript_PressButton3::
+	setmetatile 14, 5, 729, FALSE
+	setmetatile 7, 15, 746, FALSE
+	return
+
+
+Route110_TrickHousePuzzle2_EventScript_PressButton4::
+	setmetatile 7, 11, 729, FALSE
+	setmetatile 14, 12, 746, FALSE
+	return
+
+
+Route110_TrickHousePuzzle2_EventScript_ItemWaveMail::
+	finditem ITEM_WAVE_MAIL
+	end
+
+Route110_TrickHousePuzzle2_EventScript_ItemHarborMail::
+	finditem ITEM_HARBOR_MAIL
+	end
+
+Route110_TrickHousePuzzle2_EventScript_Ted::
+	trainerbattle_single TRAINER_HTRICK_TED, Route110_TrickHousePuzzle2_Text_TedIntro, Route110_TrickHousePuzzle2_Text_TedDefeat
+	msgbox Route110_TrickHousePuzzle2_Text_TedPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route110_TrickHousePuzzle2_EventScript_Paul::
+	trainerbattle_single TRAINER_HTRICK_PAUL, Route110_TrickHousePuzzle2_Text_PaulIntro, Route110_TrickHousePuzzle2_Text_PaulDefeat
+	msgbox Route110_TrickHousePuzzle2_Text_PaulPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route110_TrickHousePuzzle2_EventScript_Georgia::
+	trainerbattle_single TRAINER_HTRICK_GEORGIA, Route110_TrickHousePuzzle2_Text_GeorgiaIntro, Route110_TrickHousePuzzle2_Text_GeorgiaDefeat
+	msgbox Route110_TrickHousePuzzle2_Text_GeorgiaPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route110_TrickHousePuzzle2_Text_WroteSecretCodeLockOpened:
+	.string "{PLAYER} wrote down the secret code\n"
+	.string "on the door.\p"
+	.string "“TRICK MASTER is smart.”\n"
+	.string "... ... ... ... ... ... ... ...\p"
+	.string "The lock clicked open!$"
+
+Route110_TrickHousePuzzle2_Text_TedIntro:
+	.string "Which switch closes which hole?$"
+
+Route110_TrickHousePuzzle2_Text_TedDefeat:
+	.string "After that battle, I'm even more\n"
+	.string "confused!$"
+
+Route110_TrickHousePuzzle2_Text_TedPostBattle:
+	.string "Can I get you to push all the\n"
+	.string "buttons for me?$"
+
+Route110_TrickHousePuzzle2_Text_PaulIntro:
+	.string "Oh! You're on your second TRICK\n"
+	.string "HOUSE challenge!$"
+
+Route110_TrickHousePuzzle2_Text_PaulDefeat:
+	.string "You're good at battling too?$"
+
+Route110_TrickHousePuzzle2_Text_PaulPostBattle:
+	.string "The TRICK MASTER rigged all the\n"
+	.string "tricks in this house all by\l"
+	.string "himself.$"
+
+Route110_TrickHousePuzzle2_Text_GeorgiaIntro:
+	.string "I want to make my own GYM one day.\n"
+	.string "So, I'm studying how to set traps.$"
+
+Route110_TrickHousePuzzle2_Text_GeorgiaDefeat:
+	.string "I didn't study battling enough!$"
+
+Route110_TrickHousePuzzle2_Text_GeorgiaPostBattle:
+	.string "You're strong, aren't you? Maybe\n"
+	.string "even enough to be a GYM LEADER!$"
+
+Route110_TrickHousePuzzle2_Text_ScrollAgain:
+	.string "The secret code is written on\n"
+	.string "the door. The lock is open.$"

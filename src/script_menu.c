@@ -547,6 +547,8 @@ static const struct MenuAction sMultichoiceList_NuzlockeItems[] = {
     { gText_Exit }
 };
 
+#include "data/script_menu_trick_house.h"
+
 static const struct MultichoiceListStruct sMultichoiceLists[] = {
     [MULTICHOICE_YES_NO]                                     = MULTICHOICE(sMultichoiceList_YesNo),
     [MULTICHOICE_EEVEELUTIONS]                               = MULTICHOICE(sMultichoiceList_Eeveelutions),
@@ -616,6 +618,7 @@ static const struct MultichoiceListStruct sMultichoiceLists[] = {
     [MULTICHOICE_NUZLOCKE_ITEMS]                             = MULTICHOICE(sMultichoiceList_NuzlockeItems),
     [MULTICHOICE_GOLDENROD_ELEVATOR]                         = MULTICHOICE(sMultichoiceList_GoldenrodElevator),
     [MULTICHOICE_SAFARI_MODE]                                = MULTICHOICE(sMultichoiceList_SafariMode),
+    TRICK_QUIZ_MULTICHOICE_ENTRIES
 };
 
 // From Cool to Berries goes unused

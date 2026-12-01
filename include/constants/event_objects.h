@@ -238,7 +238,10 @@
 #define OBJ_EVENT_GFX_CAST_SILVER                       216
 #define OBJ_EVENT_GFX_CAST_GOLD                         217 // Ethan (FR/LG-Style) by FourLeafSunny
 
-#define NUM_OBJ_EVENT_GFX     218
+// v3.0 Trick House: the puzzle 7 statue
+#define OBJ_EVENT_GFX_TRICK_HOUSE_STATUE                218
+
+#define NUM_OBJ_EVENT_GFX     219
 
 // These are dynamic object gfx ids.
 // They correspond with the values of the VAR_OBJ_GFX_ID_X vars.

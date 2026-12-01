@@ -200,7 +200,8 @@ def trick_house():
     goto('Route110_TrickHousePuzzle1', 3, 17, 'UP')                     # the scroll sign is at (3,16)
     tap(A, 0.6); mash(lambda s: s['idle'] and not s['script'], A, 40)
     settle()
-    check('trick_house_scroll_flag', flagset('FLAG_HREACH_TRICK1_OPEN'), 'scroll read: FLAG_HREACH_TRICK1_OPEN set')
+    command(11, 0, val('VAR_TRICK_HOUSE_SCROLL'))          # v3-trick-house: VAR_TRICK_HOUSE_SCROLL replaced FLAG_HREACH_TRICK1_OPEN
+    check('trick_house_scroll_flag', S()['res'][1] == 1, 'scroll read: VAR_TRICK_HOUSE_SCROLL = 1')
     goto('Route110_TrickHousePuzzle1', 13, 2, 'UP')                     # the maze itself is Cut-tree work: walk the last tile
     tap(UP, 0.5); time.sleep(1.0); settle(30)
     s = settle()
