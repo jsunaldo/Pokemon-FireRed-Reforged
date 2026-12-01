@@ -113,3 +113,12 @@ Port script: `tools_hns/art/port_hns_legends.py`; contact sheet: `tools_hns/art/
 
 Port script: `tools_hns/music/port_music.py` (lists every song, its source constant and its new `MUS_*` id in `tools_hns/music/port_result.json`).
 Heart & Soul credits its music as "HGSS Music" and names no individual composers or sequencers; none is claimed here.
+
+
+## v3 Prof. Elm battle sprite (branch v3-elm-pic)
+
+| Asset | Where it came from | Credit |
+|---|---|---|
+| `graphics/trainers/front_pics/prof_elm_front_pic.png` + `graphics/trainers/palettes/prof_elm.pal` (Elm's battle pic, trainer 1512) | Trainer-row sprite of the "Professor Elm Sprites" sheet, https://www.deviantart.com/necrolichmon/art/Professor-Elm-Sprites-193355660 , cropped, background made transparent, area-resampled to 40x64 and quantised to 15 colours | Prof. Elm battle sprite by necrolichmon (DeviantArt). Used with credit as the artist asks; not claimed as original work. |
+
+Script: `tools_hns/art/port_cast_art.py` (`elm_pic`); cropped source: `tools_hns/art/src/elm_necrolichmon_trainer_cut.png`.

@@ -220,7 +220,7 @@ HGSS_DIR = Path(os.environ.get("HGSS_DIR", "/private/tmp/claude-501/-Users-jsun-
 PICS2 = [  # (file base, sym, PIC suffix, id, note)
     ("gold_hgss", "GoldHgss", "GOLD_HGSS", 169, "official HGSS Ethan sprite"),
     ("silver_hgss", "SilverHgss", "SILVER_HGSS", 170, "official HGSS Silver sprite"),
-    ("prof_elm", "ProfElm", "PROF_ELM", 171, "Elm: recoloured/edited from the FR Oak pic"),
+    ("prof_elm", "ProfElm", "PROF_ELM", 171, "Elm: necrolichmon fan sprite"),
 ]
 
 
@@ -254,40 +254,27 @@ def hgss_pic(name):
 
 
 def elm_pic():
-    """Derivative edit of graphics/trainers/front_pics/professor_oak_front_pic.png (same 64x64 pose): brown hair (HnS Elm browns),
-    round glasses, light-blue shirt, dark trousers. Oak indices: hair=12/13/10/8 (head) , trousers=8/10/13 (body), shirt=6/7."""
-    o = Image.open(ROOT / "graphics/trainers/front_pics/professor_oak_front_pic.png").copy()
-    px = o.load()
+    """Prof. Elm battle sprite by necrolichmon (DeviantArt, "Professor Elm Sprites"): the Trainer-row sprite cropped from the sheet
+    (80x128, bg flood-filled transparent) in tools_hns/art/src/elm_necrolichmon_trainer_cut.png. Too tall for 64x64 unscaled, so it is
+    area-resampled (BOX) to 40x64 and quantised to 15 colours + transparent (idx0), feet on the bottom edge. Credit: CREDITS_HNS.md."""
+    src = Path(__file__).resolve().parent / "src/elm_necrolichmon_trainer_cut.png"
+    a = Image.open(src).convert("RGBA")
+    w, h = a.size
+    nw = round(w * 64 / h)
+    r = a.resize((nw, 64), Image.BOX)
+    al = r.getchannel("A")
+    rgb = Image.new("RGB", (nw, 64), (0, 0, 0))
+    rgb.paste(r.convert("RGB"), mask=al.point(lambda v: 255 if v >= 128 else 0))
+    q = rgb.quantize(15, method=Image.MEDIANCUT, dither=Image.NONE)
+    qp = q.getpalette()[:45]
+    out = Image.new("P", (64, 64), 0)
+    out.putpalette([115, 197, 164] + qp + [0] * (768 - 48))
+    ox = (64 - nw) // 2
     for y in range(64):
-        for x in range(64):
-            i = px[x, y]
-            if i == 11:
-                px[x, y] = 5          # merge the small grey into the coat-shadow grey, frees slot 11
-            elif y < 17 and i in (8, 10):
-                px[x, y] = 4          # head: dark hair/brows -> dark brown (slot 4)
-            elif y < 17 and i == 13:
-                px[x, y] = 11         # head: mid hair -> new mid brown (slot 11)
-    # glasses (slot 8 = dark navy): lower rims + sides around both eyes, bridge between; brows form the top
-    for x in list(range(31, 35)) + list(range(37, 41)):
-        px[x, 13] = 8
-    for y in (11, 12):
-        for x in (31, 34, 37, 40):
-            px[x, y] = 8
-    px[35, 11] = 8
-    px[36, 11] = 8
-    pal = o.getpalette()
-    def setc(i, c):
-        pal[i * 3:i * 3 + 3] = list(c)
-    setc(12, (172, 133, 82))   # hair light  (HnS Elm brown)
-    setc(11, (132, 98, 64))    # hair mid
-    setc(4, (86, 58, 46))      # hair dark / brows / shoes
-    setc(6, (196, 218, 242))   # shirt light blue
-    setc(7, (140, 172, 214))   # shirt shade
-    setc(8, (40, 44, 66))      # glasses + trousers dark
-    setc(10, (62, 70, 100))    # trousers
-    setc(13, (84, 96, 132))    # trousers light
-    o.putpalette(pal)
-    return o
+        for x in range(nw):
+            if al.getpixel((x, y)) >= 128:
+                out.putpixel((x + ox, y), q.getpixel((x, y)) + 1)
+    return out
 
 
 def pics2():
