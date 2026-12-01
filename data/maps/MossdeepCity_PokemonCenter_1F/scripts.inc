@@ -1,5 +1,10 @@
 MossdeepCity_PokemonCenter_1F_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, MossdeepCity_PokemonCenter_1F_OnTransition
 	.byte 0
+
+MossdeepCity_PokemonCenter_1F_OnTransition:
+	setrespawn HEAL_LOCATION_HOENN_MOSSDEEP
+	end
 
 MossdeepCity_PokemonCenter_1F_EventScript_Nurse::
 	lock

@@ -1,0 +1,30 @@
+19:08:03 mGBA pid 38840 port 2351
+19:08:08 mGBA pid 38840
+19:08:30 PASS league guards refuse with 7 badges (still in lobby, entered flag clear) pos=(9, 3)
+19:08:37 PASS league guards open with 8 badges 
+19:08:38 PASS lobby -> Hall5 left map -> EverGrandeCity_Hall5
+19:08:44 PASS EverGrandeCity_Hall5 -> EverGrandeCity_SidneysRoom left map -> EverGrandeCity_SidneysRoom
+19:09:23 PASS League SIDNEY ace=89 expect=89 defeated_flag=1 [87, 88, 88, 88, 87, 89]
+19:09:28 PASS EverGrandeCity_SidneysRoom exit door walkable left map -> EverGrandeCity_Hall1
+19:09:34 PASS EverGrandeCity_Hall1 -> EverGrandeCity_PhoebesRoom left map -> EverGrandeCity_PhoebesRoom
+19:10:06 PASS League PHOEBE ace=90 expect=90 defeated_flag=1 [88, 88, 89, 89, 90, 90]
+19:10:12 PASS EverGrandeCity_PhoebesRoom exit door walkable left map -> EverGrandeCity_Hall2
+19:10:18 PASS EverGrandeCity_Hall2 -> EverGrandeCity_GlaciasRoom left map -> EverGrandeCity_GlaciasRoom
+19:10:52 PASS League GLACIA ace=91 expect=91 defeated_flag=1 [91, 91, 90, 91, 90, 91]
+19:10:57 PASS EverGrandeCity_GlaciasRoom exit door walkable left map -> EverGrandeCity_Hall3
+19:11:03 PASS EverGrandeCity_Hall3 -> EverGrandeCity_DrakesRoom left map -> EverGrandeCity_DrakesRoom
+19:11:47 PASS League DRAKE ace=93 expect=93 defeated_flag=1 [90, 91, 90, 90, 91, 93]
+19:11:52 PASS EverGrandeCity_DrakesRoom exit door walkable left map -> EverGrandeCity_Hall4
+19:11:53 cap before Steven {'badges': 8, 'cap': 95, 'tflag': 0, 'tier3': 0}
+19:13:16 FAIL Hall4 -> Champion room left map -> EverGrandeCity_PokemonLeague_1F
+19:13:16 PASS cap ladder before Steven (8 badges, four beaten) = 95 {'badges': 8, 'cap': 95, 'tflag': 0, 'tier3': 0}
+19:13:16 PASS Champion Steven ace=95 expect=95 [93, 92, 94, 93, 93, 95]
+19:13:16 PASS Hall of Fame returns to the League lobby EverGrandeCity_PokemonLeague_1F
+19:13:16 PASS FLAG_HOENN_LEAGUE_CLEARED set 
+19:13:16 PASS FLAG_E4_TIER3_CLEARED set and cap = 100 {'badges': 8, 'cap': 100, 'tflag': 0, 'tier3': 1}
+Traceback (most recent call last):
+  File "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/wt-htrain/tools_hns/htrain/harness/run_tests.py", line 161, in <module>
+    command(6)                                          # wound the whole party to 1 HP
+  File "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/wt-htrain/tools_hns/htrain/harness/jt.py", line 112, in command
+    raise RuntimeError('command %d not acked: map=%s pos=(%d,%d) idle=%s script=%s battle=%s tick %d->%d' % (c, mapname(s3['group'], s3['num']), s3['x'], s3['y'], s3['idle'], s3['script'], s3['battle'], s2['tick'], s3['tick']))
+RuntimeError: command 6 not acked: map=Route102 pos=(33,17) idle=0 script=1 battle=0 tick 74483->74957

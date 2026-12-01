@@ -278,3 +278,87 @@ u8 E4Round2ScaleLevel(u16 trainerNum, u8 lvl)
         result = MAX_LEVEL;
     return result;
 }
+
+// ---------------------------------------------------------------------------------------------------------
+// v3.0 Hoenn trainers (ids TRAINER_HOENN_CORE_LEADER_FIRST .. TRAINER_HOENN_ROUTE_LAST, src/data/trainers_hoenn.h).
+//
+// Hoenn gym order is free, so level scales with the Hoenn badges held when the fight starts (the badge is set
+// AFTER the leader battle): leader ace = 80 + (badges + 1) -> 81 for the first gym ... 88 for the eighth.
+//   gym trainer peak   = leader ace - HOENN_GYM_TRAINER_GAP
+//   route/dungeon top  = leader ace - HOENN_ROUTE_TRAINER_GAP (same 8 as Johto): 73 with no badges ... 81 with 8
+//   Hoenn League       = fixed aces 89 / 90 / 91 / 93 (Sidney, Phoebe, Glacia, Drake), Champion Steven 95
+// Every other mon keeps its Emerald Legacy level gap below its own team's top mon. Hard Mode caps the route top mon
+// at the player's level cap (the whole team shifts down with it), exactly like the Johto route trainers.
+#define HOENN_ACE_BASE              80
+#define HOENN_GYM_TRAINER_GAP       7
+#define HOENN_ROUTE_TRAINER_GAP     8
+
+bool8 IsHoennScaledTrainer(u16 trainerNum)
+{
+    return trainerNum >= TRAINER_HOENN_CORE_LEADER_FIRST && trainerNum <= TRAINER_HOENN_ROUTE_LAST;
+}
+
+bool8 IsHoennLeagueTrainer(u16 trainerNum)
+{
+    return trainerNum >= TRAINER_HOENN_LEAGUE_FIRST && trainerNum <= TRAINER_HOENN_LEAGUE_LAST;
+}
+
+bool8 HoennLeagueFourBeaten(void)
+{
+    u16 id;
+
+    for (id = TRAINER_HOENN_LEAGUE_FIRST; id < TRAINER_HLEAGUE_STEVEN; id++)
+    {
+        if (!FlagGet(TRAINER_FLAG_ID(id)))
+            return FALSE;
+    }
+    return TRUE;
+}
+
+static u8 GetHoennLeagueAce(u16 trainerNum)
+{
+    switch (trainerNum)
+    {
+    case TRAINER_HLEAGUE_SIDNEY: return 89;
+    case TRAINER_HLEAGUE_PHOEBE: return 90;
+    case TRAINER_HLEAGUE_GLACIA: return 91;
+    case TRAINER_HLEAGUE_DRAKE:  return 93;
+    default:                     return 95; // Champion Steven
+    }
+}
+
+u8 HoennScaleLevel(u16 trainerNum, u8 lvl)
+{
+    s32 target = HOENN_ACE_BASE + GetHoennBadgeCount() + 1;
+    s32 gap = (s32)GetPartyPeakLevel(trainerNum) - (s32)lvl;
+    s32 result;
+
+    if (IsHoennLeagueTrainer(trainerNum))
+        target = GetHoennLeagueAce(trainerNum);
+    else if (trainerNum > TRAINER_HOENN_CORE_GYM_LAST)
+        return FinishRouteLevel(target - HOENN_ROUTE_TRAINER_GAP, gap);
+    else if (trainerNum > TRAINER_HOENN_CORE_LEADER_LAST)
+        target -= HOENN_GYM_TRAINER_GAP;
+    result = target - gap;
+    if (result < 2)
+        result = 2;
+    if (result > MAX_LEVEL)
+        result = MAX_LEVEL;
+    return result;
+}
+
+// Clears the Hoenn League run (rooms beaten, door state, the five League trainers' defeated flags). Called on a white-out,
+// after a Hoenn Hall of Fame entry and at the start of a new run (data/scripts/hoenn_league.inc).
+void ResetHoennLeagueProgress(void)
+{
+    u16 id;
+
+    for (id = TRAINER_HOENN_LEAGUE_FIRST; id <= TRAINER_HOENN_LEAGUE_LAST; id++)
+        FlagClear(TRAINER_FLAG_ID(id));
+    FlagClear(FLAG_HLEAGUE_SIDNEY);
+    FlagClear(FLAG_HLEAGUE_PHOEBE);
+    FlagClear(FLAG_HLEAGUE_GLACIA);
+    FlagClear(FLAG_HLEAGUE_DRAKE);
+    FlagClear(FLAG_HLEAGUE_STEVEN);
+    VarSet(VAR_HLEAGUE_STATE, 0);
+}

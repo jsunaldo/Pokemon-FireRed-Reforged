@@ -3799,10 +3799,10 @@ u8 GetKantoNextGymAceLevel(u8 badges)
 //   before the Elite Four        Kanto gym ladder (sBadgeLevelCaps)
 //   after it, in Johto           65 + Johto badges + 1                    -> 66 ... 73
 //   8 Johto badges (E4 round 2)  78 (Will 74 / Koga 75 / Bruno 76 / Karen 77), 80 once the four are beaten (Lance)
-//   E4 round 2 cleared, Hoenn    80 + Hoenn badges + 1                    -> 81 ... 88, then 93 (Hoenn League)
-//   final League cleared         MAX_LEVEL (Gen 1-3 rematches at 100)
-// Every rematch ace and the Hard Mode level cap read this. TODO(Hoenn League job): 95 for Wallace/Steven once
-// the League flags exist, and set FLAG_E4_TIER3_CLEARED when the final League is beaten.
+//   E4 round 2 cleared, Hoenn    80 + Hoenn badges + 1                    -> 81 ... 88
+//   8 Hoenn badges (League)      93 (Sidney 89, Phoebe 90, Glacia 91, Drake 93), 95 once the four are beaten (Steven)
+//   Hoenn League cleared         MAX_LEVEL (Gen 1-3 rematches at 100); beating Steven sets FLAG_E4_TIER3_CLEARED
+// Every rematch ace and the Hard Mode level cap read this.
 u8 GetProgressLevelCap(void)
 {
     u8 johto;
@@ -3815,7 +3815,9 @@ u8 GetProgressLevelCap(void)
     {
         u8 hoenn = GetHoennBadgeCount();
 
-        return hoenn >= NUM_HOENN_BADGES ? 93 : 80 + hoenn + 1;
+        if (hoenn >= NUM_HOENN_BADGES)
+            return HoennLeagueFourBeaten() ? 95 : 93;
+        return 80 + hoenn + 1;
     }
     johto = GetJohtoBadgeCount();
     if (johto >= NUM_JOHTO_BADGES)

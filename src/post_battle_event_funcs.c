@@ -30,7 +30,7 @@ bool8 EnterHallOfFame(void)
         SetGameStat(GAME_STAT_FIRST_HOF_PLAY_TIME, (gSaveBlock2Ptr->playTimeHours << 16) | (gSaveBlock2Ptr->playTimeMinutes << 8) | gSaveBlock2Ptr->playTimeSeconds);
     }
     SetContinueGameWarpStatus();
-    SetContinueGameWarpToHealLocation(HEAL_LOCATION_PALLET_TOWN);
+    SetContinueGameWarpToHealLocation(VarGet(VAR_HLEAGUE_STATE) == 6 ? HEAL_LOCATION_HOENN_EVER_GRANDE_LEAGUE : HEAL_LOCATION_PALLET_TOWN); // v3: the Hoenn League continues in the League lobby
     gaveAtLeastOneRibbon = FALSE;
     for (i = 0, r7 = &ribbonState; i < PARTY_SIZE; i++)
     {

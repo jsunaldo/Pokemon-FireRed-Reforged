@@ -330,7 +330,7 @@ struct SaveExtension
 {
     u8 flags[NUM_EXT_FLAG_BYTES];      // 384 bytes
     u16 vars[VARS_EXT_COUNT];          // 512 bytes
-    u8 reserved[0x400 - NUM_EXT_FLAG_BYTES - VARS_EXT_COUNT * sizeof(u16)]; // 128 bytes free
+    u8 trainerFlags2[TRAINER_FLAGS_EXT2_COUNT / 8]; // 128 bytes: Hoenn trainer-defeated flags 0x1500-0x18FF (was reserved)
 };
 
 struct SaveBlock2

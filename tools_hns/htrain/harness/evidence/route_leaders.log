@@ -1,0 +1,14 @@
+18:04:40 mGBA pid 99544 port 2351
+18:04:45 mGBA pid 99544
+18:07:22 PASS route Rick badges=2 top=75 expect=75 [75, 75]
+18:08:25 PASS route Rick badges=6 top=79 expect=79 [79, 79]
+18:09:13 PASS leader Roxanne ace=81 expect=81 badges_before=0 badge_set=1 [81, 81, 81, 81, 81, 81]
+18:09:56 PASS leader Brawly ace=82 expect=82 badges_before=1 badge_set=1 [82, 82, 82, 82, 82, 82]
+18:10:38 PASS leader Wattson ace=83 expect=83 badges_before=2 badge_set=1 [83, 83, 83, 83, 83, 83]
+18:11:25 PASS leader Flannery ace=84 expect=84 badges_before=3 badge_set=1 [84, 84, 84, 84, 84, 84]
+18:12:07 PASS leader Norman ace=85 expect=85 badges_before=4 badge_set=1 [85, 85, 85, 85, 85, 85]
+18:12:52 PASS leader Winona ace=86 expect=86 badges_before=5 badge_set=1 [86, 86, 86, 86, 86, 86]
+18:13:34 PASS leader Tate&Liza ace=87 expect=87 badges_before=6 badge_set=1 [87, 87, 87, 87, 87, 87]
+18:14:48 Juan levels [81, 81, 81, 81, 81, 81]
+18:14:48 PASS gym trainer Juan peak = ace-7 [81, 81, 81, 81, 81, 81]
+18:15:28 PASS leader Wallace ace=88 expect=88 badges_before=7 badge_set=1 [87, 85, 86, 86, 86, 88]

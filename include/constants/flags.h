@@ -1558,6 +1558,11 @@
 #define TRAINER_FLAGS_EXT_COUNT     1024
 #define FLAGS_EXT_END               (TRAINER_FLAGS_EXT_START + TRAINER_FLAGS_EXT_COUNT - 1) // 0x14FF
 #define NUM_EXT_FLAG_BYTES          ((FLAGS_EXT_END - FLAGS_EXT_START + 1) / 8)
+// v3.0 Hoenn trainers: trainer ids 1792-2815 continue the defeated-flag range at 0x1500. These 1024 flags live in the
+// formerly reserved tail of SaveExtension (ext.trainerFlags2, 128 bytes), so no save offset or size changes.
+#define TRAINER_FLAGS_EXT2_START    (FLAGS_EXT_END + 1)                   // 0x1500
+#define TRAINER_FLAGS_EXT2_COUNT    1024
+#define FLAGS_EXT2_END              (TRAINER_FLAGS_EXT2_START + TRAINER_FLAGS_EXT2_COUNT - 1) // 0x18FF
 
 
 // v3.0 Johto core (branch v3-johto-core). Reserved block: FLAG_EXT_GENERAL(0) .. FLAG_EXT_GENERAL(63).
@@ -1703,7 +1708,7 @@
 // Defeated-flag id for any trainer id (C only). Ids 0-767 keep the original range.
 #define TRAINER_FLAG_ID(trainerId)  ((trainerId) < TRAINER_FLAGS_LEGACY_COUNT ? \
                                      TRAINER_FLAGS_START + (trainerId) : \
-                                     TRAINER_FLAGS_EXT_START + (trainerId) - TRAINER_FLAGS_LEGACY_COUNT)
+                                     TRAINER_FLAGS_EXT_START + (trainerId) - TRAINER_FLAGS_LEGACY_COUNT) // ids 1792+ land at 0x1500+ (ext2)
 
 // v3.0 babies + canon gifts (branch v3-babies). Uses FLAG_EXT_GENERAL(40) .. FLAG_EXT_GENERAL(47) of the Johto core block.
 #define FLAG_JOHTO_GOT_TYROGUE      FLAG_EXT_GENERAL(40)  // Karate King Kiyo, Mt. Mortar B1F
@@ -2019,6 +2024,7 @@
 #define FLAG_JHID_MTSILVER_SUICUNEGROTTO_02          FLAG_EXT_GENERAL(977)  // Big Pearl, tip of the point
 
 #include "constants/flags_hoenn_interiors.h"
+#include "constants/flags_hoenn_trainers.h"
 // ---- v3-johto-gyms flags (FLAG_EXT_GENERAL 880-911 reserved) ----
 #define FLAG_BLACKTHORN_BRIDGE_1                     FLAG_EXT_GENERAL(880)  // Blackthorn Gym lava bridges built (persist: rebuilt on map load)
 #define FLAG_BLACKTHORN_BRIDGE_2                     FLAG_EXT_GENERAL(881)

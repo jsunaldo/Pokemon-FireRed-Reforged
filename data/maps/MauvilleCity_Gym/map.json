@@ -22,10 +22,10 @@
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 0,
       "movement_range_y": 0,
-      "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "0",
-      "script": "Hoenn_EventScript_TrainerStub",
-      "flag": "FLAG_HIDE_HOENN_TRAINER_STUBS",
+      "trainer_type": "TRAINER_TYPE_NORMAL",
+      "trainer_sight_or_berry_tree_id": "1",
+      "script": "MauvilleCity_Gym_EventScript_Shawn",
+      "flag": "0",
       "type": "object"
     },
     {
@@ -36,10 +36,10 @@
       "movement_type": "MOVEMENT_TYPE_FACE_UP",
       "movement_range_x": 0,
       "movement_range_y": 0,
-      "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "0",
-      "script": "Hoenn_EventScript_TrainerStub",
-      "flag": "FLAG_HIDE_HOENN_TRAINER_STUBS",
+      "trainer_type": "TRAINER_TYPE_NORMAL",
+      "trainer_sight_or_berry_tree_id": "2",
+      "script": "MauvilleCity_Gym_EventScript_Vivian",
+      "flag": "0",
       "type": "object"
     },
     {
@@ -50,10 +50,10 @@
       "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
       "movement_range_x": 0,
       "movement_range_y": 0,
-      "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "0",
-      "script": "Hoenn_EventScript_TrainerStub",
-      "flag": "FLAG_HIDE_HOENN_TRAINER_STUBS",
+      "trainer_type": "TRAINER_TYPE_NORMAL",
+      "trainer_sight_or_berry_tree_id": "2",
+      "script": "MauvilleCity_Gym_EventScript_Ben",
+      "flag": "0",
       "type": "object"
     },
     {
@@ -64,10 +64,10 @@
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 0,
       "movement_range_y": 0,
-      "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "0",
-      "script": "Hoenn_EventScript_TrainerStub",
-      "flag": "FLAG_HIDE_HOENN_TRAINER_STUBS",
+      "trainer_type": "TRAINER_TYPE_NORMAL",
+      "trainer_sight_or_berry_tree_id": "2",
+      "script": "MauvilleCity_Gym_EventScript_Kirk",
+      "flag": "0",
       "type": "object"
     },
     {
@@ -92,10 +92,24 @@
       "movement_type": "MOVEMENT_TYPE_FACE_UP",
       "movement_range_x": 1,
       "movement_range_y": 1,
+      "trainer_type": "TRAINER_TYPE_NORMAL",
+      "trainer_sight_or_berry_tree_id": "1",
+      "script": "MauvilleCity_Gym_EventScript_Angelo",
+      "flag": "0",
+      "type": "object"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_HOENN_WATTSON",
+      "x": 5,
+      "y": 2,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "Hoenn_EventScript_TrainerStub",
-      "flag": "FLAG_HIDE_HOENN_TRAINER_STUBS",
+      "script": "MauvilleCity_Gym_EventScript_Wattson",
+      "flag": "0",
       "type": "object"
     }
   ],
@@ -106,7 +120,7 @@
       "y": 18,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_NORTH",
-      "script": "MauvilleCity_Gym_EventScript_SignStub0"
+      "script": "MauvilleCity_Gym_EventScript_GymStatue"
     },
     {
       "type": "sign",
@@ -114,10 +128,47 @@
       "y": 18,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_NORTH",
-      "script": "MauvilleCity_Gym_EventScript_SignStub1"
+      "script": "MauvilleCity_Gym_EventScript_GymStatue"
     }
   ],
-  "coord_events": [],
+  "coord_events": [
+    {
+      "type": "trigger",
+      "x": 4,
+      "y": 12,
+      "elevation": 3,
+      "var": "VAR_TEMP_0",
+      "var_value": "0",
+      "script": "MauvilleCity_Gym_EventScript_Switch2"
+    },
+    {
+      "type": "trigger",
+      "x": 3,
+      "y": 9,
+      "elevation": 3,
+      "var": "VAR_TEMP_0",
+      "var_value": "0",
+      "script": "MauvilleCity_Gym_EventScript_Switch3"
+    },
+    {
+      "type": "trigger",
+      "x": 0,
+      "y": 15,
+      "elevation": 3,
+      "var": "VAR_TEMP_0",
+      "var_value": "0",
+      "script": "MauvilleCity_Gym_EventScript_Switch1"
+    },
+    {
+      "type": "trigger",
+      "x": 8,
+      "y": 9,
+      "elevation": 3,
+      "var": "VAR_TEMP_0",
+      "var_value": "0",
+      "script": "MauvilleCity_Gym_EventScript_Switch4"
+    }
+  ],
   "warp_events": [
     {
       "x": 4,

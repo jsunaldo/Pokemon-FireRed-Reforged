@@ -1,5 +1,4 @@
 PetalburgWoods_MapScripts::
-	map_script MAP_SCRIPT_ON_TRANSITION, Hoenn_OnTransition_HideTrainerStubs
 	.byte 0
 
 PetalburgWoods_EventScript_Item4::
@@ -63,3 +62,37 @@ PetalburgWoods_Text_TrainerTipsPP:
 	.string "In battle, you can quickly check your\n"
 	.string "moves' power and effects with the\l"
 	.string "START Button.$"
+
+PetalburgWoods_EventScript_Lyle::
+	trainerbattle_single TRAINER_HR_LYLE, PetalburgWoods_Text_GoBugPokemonTeam, PetalburgWoods_Text_ICouldntWin
+	msgbox PetalburgWoods_Text_ImOutOfPokeBalls, MSGBOX_AUTOCLOSE
+	end
+
+PetalburgWoods_EventScript_James::
+	trainerbattle_single TRAINER_HR_JAMES_1, PetalburgWoods_Text_InstantlyPopularWithBugPokemon, PetalburgWoods_Text_CantBePopularIfILose
+	msgbox PetalburgWoods_Text_PeopleRespectYou, MSGBOX_AUTOCLOSE
+	end
+
+PetalburgWoods_Text_GoBugPokemonTeam:
+	.string "I caught a whole bunch of POKéMON!\p"
+	.string "Go, go, go!\n"
+	.string "My BUG POKéMON team!$"
+
+PetalburgWoods_Text_ICouldntWin:
+	.string "I have all these POKéMON,\n"
+	.string "but I couldn't win...$"
+
+PetalburgWoods_Text_ImOutOfPokeBalls:
+	.string "I caught a bunch of POKéMON.\n"
+	.string "Now I'm out of POKé BALLS.$"
+
+PetalburgWoods_Text_InstantlyPopularWithBugPokemon:
+	.string "If you take BUG POKéMON to school,\n"
+	.string "you get to be instantly popular!$"
+
+PetalburgWoods_Text_CantBePopularIfILose:
+	.string "I can't be popular if I lose.$"
+
+PetalburgWoods_Text_PeopleRespectYou:
+	.string "If you have a big BUG POKéMON,\n"
+	.string "people respect you for it.$"

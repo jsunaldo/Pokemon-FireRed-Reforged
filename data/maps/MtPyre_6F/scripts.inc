@@ -1,8 +1,39 @@
 MtPyre_6F_MapScripts::
-	map_script MAP_SCRIPT_ON_TRANSITION, Hoenn_OnTransition_HideTrainerStubs
 	.byte 0
 
 MtPyre_6F_EventScript_Item1::
 	finditem ITEM_TM30_SHADOW_BALL
 	end
 
+MtPyre_6F_EventScript_Valerie::
+	trainerbattle_single TRAINER_HR_VALERIE_1, MtPyre_6F_Text_ValerieIntro, MtPyre_6F_Text_ValerieDefeat
+	msgbox MtPyre_6F_Text_ValeriePostBattle, MSGBOX_AUTOCLOSE
+	end
+
+MtPyre_6F_EventScript_Cedric::
+	trainerbattle_single TRAINER_HR_CEDRIC, MtPyre_6F_Text_CedricIntro, MtPyre_6F_Text_CedricDefeat
+	msgbox MtPyre_6F_Text_CedricPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+MtPyre_6F_Text_ValerieIntro:
+	.string "When I'm here...\n"
+	.string "A curious power flows into me...$"
+
+MtPyre_6F_Text_ValerieDefeat:
+	.string "The power is ebbing away...$"
+
+MtPyre_6F_Text_ValeriePostBattle:
+	.string "Perhaps the power is from the spirits\n"
+	.string "of POKéMON in fitful sleep here...$"
+
+MtPyre_6F_Text_CedricIntro:
+	.string "Have you lost your bearings?\n"
+	.string "Have no fear for I am here!$"
+
+MtPyre_6F_Text_CedricDefeat:
+	.string "Weren't you lost?$"
+
+MtPyre_6F_Text_CedricPostBattle:
+	.string "I had this feeling that a lost TRAINER\n"
+	.string "would be panicked and easy to beat.\p"
+	.string "It's dirty and I won't try it again...$"

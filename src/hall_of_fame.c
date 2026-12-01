@@ -1,4 +1,5 @@
 #include "global.h"
+#include "johto_core.h"
 #include "gflib.h"
 #include "decompress.h"
 #include "scanline_effect.h"
@@ -698,6 +699,15 @@ static void Task_Hof_HandleExit(u8 taskId)
 
 static void SetWarpsToRollCredits(void)
 {
+    // v3: a Hoenn League clear (VAR_HLEAGUE_STATE 6) returns to the League lobby; the credits only roll after the first (Kanto) clear.
+    if (VarGet(VAR_HLEAGUE_STATE) == 6)
+    {
+        ResetHoennLeagueProgress();
+        SetWarpDestination(MAP_GROUP(MAP_EVER_GRANDE_CITY_POKEMON_LEAGUE_1F), MAP_NUM(MAP_EVER_GRANDE_CITY_POKEMON_LEAGUE_1F), -1, 9, 9);
+        DoWarp();
+        ResetInitialPlayerAvatarState();
+        return;
+    }
     VarSet(VAR_MAP_SCENE_INDIGO_PLATEAU_EXTERIOR, 1);
     FlagSet(FLAG_DONT_SHOW_MAP_NAME_POPUP);
     gDisableMapMusicChangeOnMapLoad = 2;

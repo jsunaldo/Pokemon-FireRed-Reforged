@@ -1550,6 +1550,8 @@ static u8 BossLevel(u16 trainerNum, u8 lvl)
         return E4Round2ScaleLevel(trainerNum, lvl);
     if (IsJohtoCoreScaledTrainer(trainerNum))
         return JohtoCoreScaleLevel(trainerNum, lvl);
+    if (IsHoennScaledTrainer(trainerNum))
+        return HoennScaleLevel(trainerNum, lvl);
     if (IsJohtoRouteScaledTrainer(trainerNum))
         return JohtoRouteScaleLevel(trainerNum, lvl);
     if (FlagGet(FLAG_E4_TIER3_CLEARED)

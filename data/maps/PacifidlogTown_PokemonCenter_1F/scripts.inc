@@ -1,5 +1,10 @@
 PacifidlogTown_PokemonCenter_1F_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, PacifidlogTown_PokemonCenter_1F_OnTransition
 	.byte 0
+
+PacifidlogTown_PokemonCenter_1F_OnTransition:
+	setrespawn HEAL_LOCATION_HOENN_PACIFIDLOG
+	end
 
 PacifidlogTown_PokemonCenter_1F_EventScript_Nurse::
 	lock

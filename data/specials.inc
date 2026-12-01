@@ -467,5 +467,9 @@ gSpecials::
 	def_special DrawSeagallopListMenu
 	def_special GetSelectedSeagallopListItem
 	def_special CreateRedGyarados
+	def_special MauvilleGymPressSwitch
+	def_special MauvilleGymSetDefaultBarriers
+	def_special MauvilleGymDeactivatePuzzle
+	def_special ResetHoennLeagueProgress
 	def_special SuicuneShimmerBlend
 gSpecialsEnd::
