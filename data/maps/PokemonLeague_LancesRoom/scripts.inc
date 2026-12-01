@@ -195,7 +195,7 @@ PokemonLeague_LancesRoom_EventScript_Round2::
 	trainerbattle_no_intro TRAINER_E4R2_KAREN, PokemonLeague_LancesRoom_Text_R2Defeat
 	clearflag FLAG_TEMP_5
 	setflag FLAG_DEFEATED_LANCE
-	call PokemonLeague_EventScript_OpenDoor
+	call PokemonLeague_EventScript_OpenDoorLance
 	msgbox PokemonLeague_LancesRoom_Text_R2PostBattle
 	release
 	end
