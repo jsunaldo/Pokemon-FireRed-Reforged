@@ -3,12 +3,18 @@
 @ with the Goldenrod flower shop's SQUIRTBOTTLE (ITEM_WAILMER_PAIL stands in; no badge needed).
 @ Every gift goes through Randomizer_PreviewGift + givemon, the same pattern as the Dojo and the Celadon prize room.
 
-@ call JohtoGift_GiveMon with VAR_TEMP_1 = vanilla species, VAR_TEMP_2 = level.
+@ call JohtoGift_GiveMon with VAR_TEMP_1 = vanilla species, VAR_TEMP_2 = level (10 or 25 only; add a branch for any new level).
 @ Returns VAR_RESULT = TRUE when the mon was given (party or PC), FALSE when there was no room.
 JohtoGift_GiveMon::
 	copyvar VAR_0x8004, VAR_TEMP_1
 	special Randomizer_PreviewGift
-	givemon VAR_TEMP_1, VAR_TEMP_2
+	@ givemon's level is a literal byte (passing VAR_TEMP_2 gave every gift Lv 2), so branch per level.
+	goto_if_eq VAR_TEMP_2, 25, JohtoGift_GiveLv25
+	givemon VAR_TEMP_1, 10
+	goto JohtoGift_Given
+JohtoGift_GiveLv25::
+	givemon VAR_TEMP_1, 25
+JohtoGift_Given::
 	copyvar VAR_0x8005, VAR_RESULT
 	goto_if_eq VAR_0x8005, 2, JohtoGift_NoRoom
 	copyvar VAR_TEMP_1, VAR_0x8004
