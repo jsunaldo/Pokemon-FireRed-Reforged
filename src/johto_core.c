@@ -250,7 +250,7 @@ static u8 GetE4Round2Ace(u16 trainerNum)
 // (Gen 1-3) versions, and the Janine / Blue / Lorelei-house / Agatha-tower rematch trainers.
 bool8 IsCapScaledRematchTrainer(u16 trainerNum)
 {
-    if (trainerNum >= TRAINER_JANINE_G12 && trainerNum <= TRAINER_E4R2_LAST)
+    if (trainerNum >= TRAINER_BLUE_G12 && trainerNum <= TRAINER_E4R2_LAST)
         return TRUE;
     if (trainerNum >= TRAINER_LEADER_BROCK_R3 && trainerNum <= TRAINER_CHAMPION_R3)
         return TRUE;
