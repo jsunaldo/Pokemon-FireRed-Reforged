@@ -295,7 +295,26 @@
       "script": "LilycoveCity_ContestLobby_EventScript_SignStub11"
     }
   ],
-  "coord_events": [],
+  "coord_events": [
+    {
+      "type": "trigger",
+      "x": 9,
+      "y": 1,
+      "elevation": 0,
+      "var": "VAR_TEMP_F",
+      "var_value": "0",
+      "script": "Hoenn_Closed_ContestHall"
+    },
+    {
+      "type": "trigger",
+      "x": 21,
+      "y": 1,
+      "elevation": 0,
+      "var": "VAR_TEMP_F",
+      "var_value": "0",
+      "script": "Hoenn_Closed_ContestHall"
+    }
+  ],
   "warp_events": [
     {
       "x": 14,
@@ -310,20 +329,6 @@
       "elevation": 0,
       "dest_map": "MAP_LILYCOVE_CITY",
       "dest_warp_id": "4"
-    },
-    {
-      "x": 9,
-      "y": 1,
-      "elevation": 0,
-      "dest_map": "MAP_HOENN_OUT_OF_REGION_STUB",
-      "dest_warp_id": "0"
-    },
-    {
-      "x": 21,
-      "y": 1,
-      "elevation": 0,
-      "dest_map": "MAP_HOENN_OUT_OF_REGION_STUB",
-      "dest_warp_id": "0"
     }
   ]
 }

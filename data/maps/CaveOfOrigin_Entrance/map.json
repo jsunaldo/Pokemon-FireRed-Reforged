@@ -30,7 +30,17 @@
     }
   ],
   "bg_events": [],
-  "coord_events": [],
+  "coord_events": [
+    {
+      "type": "trigger",
+      "x": 9,
+      "y": 5,
+      "elevation": 0,
+      "var": "VAR_TEMP_F",
+      "var_value": "0",
+      "script": "Hoenn_Closed_CaveOfOrigin"
+    }
+  ],
   "warp_events": [
     {
       "x": 9,
@@ -38,13 +48,6 @@
       "elevation": 3,
       "dest_map": "MAP_SOOTOPOLIS_CITY",
       "dest_warp_id": "3"
-    },
-    {
-      "x": 9,
-      "y": 5,
-      "elevation": 3,
-      "dest_map": "MAP_HOENN_OUT_OF_REGION_STUB",
-      "dest_warp_id": "0"
     }
   ]
 }
