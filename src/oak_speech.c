@@ -1427,8 +1427,9 @@ static void Task_OakSpeechLegacy_ClearDifficultyWindows(u8 taskId)
 static const u8 sText_Legacy_AskRandomizer[] = _("One more thing!\pI can shuffle which POKéMON\nappear across the world!\pEvery journey becomes unique\nto its save file.\pCare to try the RANDOMIZER?");
 static const u8 sText_Legacy_RandoNo[] = _("NO");
 static const u8 sText_Legacy_RandoYes[] = _("YES");
-static const u8 sText_Legacy_RandoOn[] = _("ON");
-static const u8 sText_Legacy_RandoOff[] = _("OFF");
+static const u8 sText_Legacy_RandoRandom[] = _("RANDOM");
+static const u8 sText_Legacy_RandoNormal[] = _("NORMAL");
+static const u8 sText_Legacy_RandoOneToOne[] = _("1:1");
 
 enum
 {
@@ -1454,7 +1455,7 @@ static const u8 sText_Legacy_RandoBosses[] = _("BOSSES");
 static const u8 sText_Legacy_RandoGifts[] = _("GIFT PKMN");
 static const u8 sText_Legacy_RandoStatics[] = _("LEGENDS");
 static const u8 sText_Legacy_RandoItems[] = _("ITEMS");
-static const u8 sText_Legacy_RandoPerSlot[] = _("EVERY SLOT");
+static const u8 sText_Legacy_RandoPerSlot[] = _("SLOTS");
 static const u8 sText_Legacy_RandoSimilar[] = _("SIMILAR BST");
 static const u8 sText_Legacy_RandoLegendPool[] = _("WILD LEGENDS");
 static const u8 sText_Legacy_RandoGens[] = _("GENS");
@@ -1526,13 +1527,13 @@ static const struct WindowTemplate sLegacyRandomizerWinTemplate =
 #define RANDO_PAGE_MAX_ROWS  4
 #define RANDO_ROW_HEIGHT     14
 #define RANDO_FIRST_ROW_Y    18   // below the page title
-#define RANDO_VALUE_X        94
+#define RANDO_VALUE_X        84   // start of the cleared value area (values are right-aligned to x=126)
 #define RANDO_NONE           0xFF
 
 static const u8 sText_Legacy_RandoPagePokemon[] = _("POKéMON");
 static const u8 sText_Legacy_RandoPageTrainers[] = _("TRAINERS");
 static const u8 sText_Legacy_RandoPageItems[] = _("FIELD ITEMS");
-static const u8 sText_Legacy_RandoPageRules[] = _("RANDOM RULES");
+static const u8 sText_Legacy_RandoPageRules[] = _("OPTIONS");
 static const u8 sText_Legacy_RandoPageExtras[] = _("EXTRAS");
 static const u8 sText_Legacy_RandoNext[] = _("NEXT");
 static const u8 sText_Legacy_RandoPageNum1[] = _("1/5");
@@ -1574,16 +1575,39 @@ static void RandoSetTextColor(void)
 }
 
 // One switch row of the current page (slot = position on the page).
+// Jason 2026-12-01: what to shuffle reads RANDOM / NORMAL, SLOTS reads RANDOM / 1:1,
+// the yes-or-no extras read YES / NO (ON/OFF was unclear).
+static const u8 *RandoValueText(u8 row)
+{
+    bool8 on = sRandoToggles[row];
+    switch (row)
+    {
+    case RANDO_ROW_GENS:
+        return sRandoGenLabels[sRandoGens];
+    case RANDO_ROW_PER_SLOT:
+        return on ? sText_Legacy_RandoRandom : sText_Legacy_RandoOneToOne;
+    case RANDO_ROW_SIMILAR:
+    case RANDO_ROW_LEGENDS:
+    case RANDO_ROW_SUPPLY:
+    case RANDO_ROW_TMS:
+        return on ? sText_Legacy_RandoYes : sText_Legacy_RandoNo;
+    default:
+        return on ? sText_Legacy_RandoRandom : sText_Legacy_RandoNormal;
+    }
+}
+
 static void PrintRandomizerSlot(u8 windowId, u8 slot)
 {
     u8 row = sRandoPageRows[sRandoPage][slot];
     u8 y = RANDO_FIRST_ROW_Y + slot * RANDO_ROW_HEIGHT;
+    const u8 *value;
 
     RandoSetTextColor();
     FillWindowPixelRect(windowId, PIXEL_FILL(1), RANDO_VALUE_X, y, 128 - RANDO_VALUE_X, RANDO_ROW_HEIGHT);
-    AddTextPrinterParameterized3(windowId, FONT_NORMAL, RANDO_VALUE_X, y, sOakSpeechResources->textColor, 0,
-                                 row == RANDO_ROW_GENS ? sRandoGenLabels[sRandoGens]
-                                 : (sRandoToggles[row] ? sText_Legacy_RandoOn : sText_Legacy_RandoOff));
+    value = RandoValueText(row);
+    // right-aligned so RANDOM / NORMAL fit beside the longer labels
+    AddTextPrinterParameterized3(windowId, FONT_NORMAL, 126 - GetStringWidth(FONT_NORMAL, value, 0), y,
+                                 sOakSpeechResources->textColor, 0, value);
 }
 
 static void PrintRandomizerPage(u8 windowId)
