@@ -367,3 +367,5 @@ const u16 gObjectEventPic_CastElm[] = INCBIN_U16("graphics/object_events/pics/pe
 const u16 gObjectEventPal_CastElm[] = INCBIN_U16("graphics/object_events/palettes/cast_elm.gbapal");
 const u16 gObjectEventPic_CastSilver[] = INCBIN_U16("graphics/object_events/pics/people/cast_silver.4bpp");
 const u16 gObjectEventPal_CastSilver[] = INCBIN_U16("graphics/object_events/palettes/cast_silver.gbapal");
+const u16 gObjectEventPic_CastGold[] = INCBIN_U16("graphics/object_events/pics/people/cast_gold.4bpp");
+const u16 gObjectEventPal_CastGold[] = INCBIN_U16("graphics/object_events/palettes/cast_gold.gbapal");

@@ -236,8 +236,9 @@
 // v3.0 Johto cast art (branch v3-cast-art): Heart & Soul Elm + Silver
 #define OBJ_EVENT_GFX_CAST_ELM                          215
 #define OBJ_EVENT_GFX_CAST_SILVER                       216
+#define OBJ_EVENT_GFX_CAST_GOLD                         217 // Ethan (FR/LG-Style) by FourLeafSunny
 
-#define NUM_OBJ_EVENT_GFX     217
+#define NUM_OBJ_EVENT_GFX     218
 
 // These are dynamic object gfx ids.
 // They correspond with the values of the VAR_OBJ_GFX_ID_X vars.
