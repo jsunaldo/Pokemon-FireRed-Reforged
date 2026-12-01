@@ -870,7 +870,8 @@ static const u8 sTextColors[] = {TEXT_DYNAMIC_COLOR_6, TEXT_COLOR_WHITE, TEXT_CO
 //   VAR_UI_JOHTO_FLY      bit n = Johto town n (MAPSEC_NEW_BARK_TOWN + n) visited; Fly icons
 //   VAR_UI_JOHTO_DUNGEON  bit n = Johto dungeon n (MAPSEC_DARK_CAVE + n) visited
 //   VAR_UI_HOENN_FLY      bit n = sHoennFlyTowns[n] visited
-#define IS_JOHTO_MAPSEC(m)   ((m) >= JOHTO_MAPSEC_START && (m) <= JOHTO_MAPSEC_END)
+// MAPSEC_JOHTO_SAFARI_ZONE reuses a freed Crown Isle id, so it sits outside the contiguous Johto range
+#define IS_JOHTO_MAPSEC(m)   (((m) >= JOHTO_MAPSEC_START && (m) <= JOHTO_MAPSEC_END) || (m) == MAPSEC_JOHTO_SAFARI_ZONE)
 #define IS_JOHTO_TOWN(m)     ((m) >= MAPSEC_NEW_BARK_TOWN && (m) <= MAPSEC_BLACKTHORN_CITY)
 #define IS_JOHTO_DUNGEON(m)  ((m) >= MAPSEC_DARK_CAVE && (m) <= MAPSEC_RUINS_OF_ALPH)
 
@@ -1627,8 +1628,9 @@ static void Task_PageSwitch(u8 taskId)
                 PrintTopBarTextRight(gText_RegionMap_Space);
             DisplayCurrentMapName();
             PutWindowTilemap(WIN_MAP_NAME);
+            // DisplayCurrentDungeonName puts its own window only when the cursor is on a dungeon; putting it
+            // unconditionally brought back the previous page's dungeon name (ICEFALL CAVE) on every later page
             DisplayCurrentDungeonName();
-            PutWindowTilemap(WIN_DUNGEON_NAME);
             DrawDungeonNameBox();
             gTasks[taskId].func = sRegionMap->pageExitTask;
         }
