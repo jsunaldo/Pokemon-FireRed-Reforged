@@ -1,0 +1,14 @@
+18:56:22 mGBA pid 98160 port 2352
+18:56:31 BILL BUFFER: BILL: Well, if it isn’t AAAAA!\nLong way from CERULEAN, huh?\pI’m home in GOLDENROD visiting\nmy family. Thanks again for the\lhelp with that SEVII network job.\pOh, and I linked the PC STORAGE\nSYSTEM between KANTO and JOHTO.\pYour BOXES work in both regions\nnow. Pretty neat, huh?\pHere’s a tip, too. Wild EEVEE\nhave been seen around ROUTE 37,\lup near ECRUTEAK CITY.\pThat’s the KIMONO GIRLS’ town.\nKeep an eye on the tall grass!
+18:56:31 PASS bill_text_has_route37_eevee at, huh?\pHere’s a tip, too. Wild EEVEE\nhave been seen around ROUTE 37,\lup near ECRUTEAK CITY.\pThat’s the KIMONO GIRLS’ town.\nKeep an eye on the tall grass!
+18:56:45 PRIZE TEXT: We exchange your coins for prizes.
+18:56:45 PRIZE TEXT: Would you like the PORYGON\nfor 800 Coins?
+18:56:45 PRIZE TEXT: Do you want to give a nickname to\nthis PORYGON?
+18:56:45 PRIZE TEXT: PORYGON was transferred to\nSomeone’s PC.\pIt was placed in \nBOX “BOX1.”
+18:56:45 PRIZE TEXT:  200 COINS
+18:56:45 PRIZE TEXT: We exchange your coins for prizes.
+18:56:45 PRIZE TEXT: Would you like the PORYGON\nfor 800 Coins?
+18:56:45 PRIZE TEXT: You don’t have enough Coins.
+18:56:46 PASS porygon_prize_given porygon party/pc before (0, 0) after (0, 1); party before ([150, 149, 248, 131, 130, 65], 6) after ([150, 149, 248, 131, 130, 65], 6)
+18:56:46 PASS porygon_coins_deducted coins 1000 -> 200
+18:56:54 PASS porygon_not_enough_coins_no_give porygon (0, 1) coins 100

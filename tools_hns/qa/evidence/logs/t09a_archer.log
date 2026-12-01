@@ -1,0 +1,6 @@
+20:10:26 mGBA pid 44083 port 2352
+20:10:57 PASS archer_battle_started species [110, 128, 130, 229, 80] levels [65, 64, 65, 64, 66]
+20:10:57 PASS archer_loss_sends_player_away after loss at ('PalletTown_PlayersHouse_1F', 8, 5), VAR=4
+20:10:58 PASS archer_loss_keeps_state VAR_ROCKET_ARC=4 (4 = card key, Archer not beaten)
+20:11:04 PASS archer_retry_battle_starts second attempt after re-entry
+20:11:51 PASS archer_retry_win_advances VAR_ROCKET_ARC=6

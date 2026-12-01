@@ -1,0 +1,15 @@
+19:23:53 mGBA pid 82997 port 2352
+19:24:05 Den: surfing True ('DragonsDen_Cavern', 24, 23)
+19:24:06 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa/shots/w_den_before.png
+19:24:08 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa/shots/w_den_after.png
+19:24:08 PASS dragons_den_whirlpool_crossed pos ('DragonsDen_Cavern', 24, 20) (start 24,23 facing up, slides 3)
+19:24:11 Route41 start surfing True ('Route41', 0, 56)
+19:24:39 PASS whirl_walk_Route41_to_WhirlIslands_1F map changed to WhirlIslands_1F after 39 keys; now WhirlIslands_1F (8, 15)
+19:24:55 PASS whirl_walk_WhirlIslands_1F_to_WhirlIslands_B1F map changed to WhirlIslands_B1F after 24 keys; now WhirlIslands_B1F (16, 6)
+19:25:50 PASS whirl_walk_WhirlIslands_B1F_to_WhirlIslands_B1F_Inner map changed to WhirlIslands_B1F_Inner after 90 keys; now WhirlIslands_B1F_Inner (8, 24)
+19:26:03 PASS whirl_walk_WhirlIslands_B1F_Inner_to_WhirlIslands_B2F map changed to WhirlIslands_B2F after 18 keys; now WhirlIslands_B2F (60, 17)
+19:26:37 PASS whirl_walk_WhirlIslands_B2F_to_WhirlIslands_B3F map changed to WhirlIslands_B3F after 55 keys; now WhirlIslands_B3F (9, 17)
+19:27:24 PASS whirl_walk_WhirlIslands_B3F_to_WhirlIslands_Descent map changed to WhirlIslands_Descent after 66 keys; now WhirlIslands_Descent (57, 93)
+19:27:49 PASS whirl_walk_WhirlIslands_Descent_to_WhirlIslands_LugiaChamber map changed to WhirlIslands_LugiaChamber after 35 keys; now WhirlIslands_LugiaChamber (29, 35)
+19:27:50 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa/shots/w_lugia_chamber.png
+19:27:50 PASS whirl_islands_lugia_chamber_reached_by_walking arrived at (29, 35)

@@ -1,0 +1,28 @@
+19:04:41 mGBA pid 2426 port 2352
+19:05:00 visit bits johto 30 hoenn 3001
+19:05:04 PASS fly_visit_bits_set_by_loading_maps johto 30 (Goldenrod bit4, Ecruteak bit5) hoenn 3001 (Littleroot bit0, Lilycove bit12, Mossdeep bit13)
+19:05:14 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa/shots/f_goldenrod_page.png
+19:05:20 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa/shots/f_goldenrod_cursor.png
+19:05:20 cursor at (7, 8) mapsec 206 target MAPSEC_GOLDENROD_CITY True
+19:05:27 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa/shots/f_goldenrod_arrived.png
+19:05:27 PASS fly_to_goldenrod cursor (7, 8) on 206; arrived GoldenrodCity at (28,37)
+19:05:38 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa/shots/f_ecruteak_page.png
+19:05:45 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa/shots/f_ecruteak_cursor.png
+19:05:45 cursor at (9, 2) mapsec 207 target MAPSEC_ECRUTEAK_CITY True
+19:05:52 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa/shots/f_ecruteak_arrived.png
+19:05:52 PASS fly_to_ecruteak cursor (9, 2) on 207; arrived EcruteakCity at (39,48)
+19:06:06 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa/shots/f_littleroot_page.png
+19:06:06 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa/shots/f_littleroot_cursor.png
+19:06:06 cursor at (3, 11) mapsec 0 target MAPSEC_LITTLEROOT_TOWN True
+19:06:14 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa/shots/f_littleroot_arrived.png
+19:06:14 PASS fly_to_littleroot cursor (3, 11) on 0; arrived LittlerootTown at (5,9)
+19:06:27 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa/shots/f_lilycove_page.png
+19:06:35 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa/shots/f_lilycove_cursor.png
+19:06:35 cursor at (14, 3) mapsec 12 target MAPSEC_LILYCOVE_CITY True
+19:06:43 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa/shots/f_lilycove_arrived.png
+19:06:43 PASS fly_to_lilycove cursor (14, 3) on 12; arrived LilycoveCity at (24,15)
+19:06:56 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa/shots/f_mossdeep_page.png
+19:07:06 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa/shots/f_mossdeep_cursor.png
+19:07:06 cursor at (19, 5) mapsec 13 target MAPSEC_MOSSDEEP_CITY True
+19:07:13 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa/shots/f_mossdeep_arrived.png
+19:07:13 PASS fly_to_mossdeep cursor (19, 5) on 13; arrived MossdeepCity at (28,17)

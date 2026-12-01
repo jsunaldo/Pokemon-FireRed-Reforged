@@ -1,0 +1,11 @@
+19:07:21 mGBA pid 38437 port 2352
+19:07:55 PASS save_flags_set_before_save []
+19:07:58 TrySavingData result 1
+19:08:01 PASS save_succeeds TrySavingData(SAVE_NORMAL) -> 1, sav 131088 bytes
+19:08:08 mGBA pid 38857 port 2352
+19:08:14 reloaded into VioletCity 39 46
+19:08:14 PASS reload_position_violet VioletCity (39,46)
+19:08:31 PASS reload_flags_vars_trainers_persist mismatches: []
+19:08:33 PASS reload_items_persist paddle 1 card 1
+19:08:33 caps after reload {'kanto': 3, 'levelcap': 100, 'trainerflag': 0, 'progress': 83, 'johto': 3, 'hoenn': 2}
+19:08:33 PASS reload_badge_counts {'kanto': 3, 'levelcap': 100, 'trainerflag': 0, 'progress': 83, 'johto': 3, 'hoenn': 2}

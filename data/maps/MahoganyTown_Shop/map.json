@@ -75,7 +75,70 @@
   "coord_events": [
     {
       "type": "trigger",
+      "x": 1,
+      "y": 9,
+      "elevation": 0,
+      "var": "VAR_ROCKET_ARC",
+      "var_value": "2",
+      "script": "RA_MahoganyTown_Shop_EventScript_LanceScene"
+    },
+    {
+      "type": "trigger",
+      "x": 2,
+      "y": 9,
+      "elevation": 0,
+      "var": "VAR_ROCKET_ARC",
+      "var_value": "2",
+      "script": "RA_MahoganyTown_Shop_EventScript_LanceScene"
+    },
+    {
+      "type": "trigger",
+      "x": 3,
+      "y": 9,
+      "elevation": 0,
+      "var": "VAR_ROCKET_ARC",
+      "var_value": "2",
+      "script": "RA_MahoganyTown_Shop_EventScript_LanceScene"
+    },
+    {
+      "type": "trigger",
+      "x": 4,
+      "y": 9,
+      "elevation": 0,
+      "var": "VAR_ROCKET_ARC",
+      "var_value": "2",
+      "script": "RA_MahoganyTown_Shop_EventScript_LanceScene"
+    },
+    {
+      "type": "trigger",
       "x": 5,
+      "y": 9,
+      "elevation": 0,
+      "var": "VAR_ROCKET_ARC",
+      "var_value": "2",
+      "script": "RA_MahoganyTown_Shop_EventScript_LanceScene"
+    },
+    {
+      "type": "trigger",
+      "x": 6,
+      "y": 9,
+      "elevation": 0,
+      "var": "VAR_ROCKET_ARC",
+      "var_value": "2",
+      "script": "RA_MahoganyTown_Shop_EventScript_LanceScene"
+    },
+    {
+      "type": "trigger",
+      "x": 7,
+      "y": 9,
+      "elevation": 0,
+      "var": "VAR_ROCKET_ARC",
+      "var_value": "2",
+      "script": "RA_MahoganyTown_Shop_EventScript_LanceScene"
+    },
+    {
+      "type": "trigger",
+      "x": 8,
       "y": 9,
       "elevation": 0,
       "var": "VAR_ROCKET_ARC",
