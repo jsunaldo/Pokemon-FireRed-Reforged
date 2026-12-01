@@ -473,4 +473,6 @@ gSpecials::
 	def_special ResetHoennLeagueProgress
 	def_special SuicuneShimmerBlend
 	def_special HoennBadgeCountSpecial
+	def_special HLeg_CheckWailordRelicanth
+	def_special HLeg_RegiceStep
 gSpecialsEnd::

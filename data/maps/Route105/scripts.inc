@@ -1,4 +1,5 @@
 Route105_MapScripts::
+	map_script MAP_SCRIPT_ON_LOAD, Route105_OnLoad_HLeg
 	.byte 0
 
 Route105_EventScript_Item4::
@@ -130,3 +131,12 @@ Route105_Text_AndresPostBattle:
 	.string "I'm sure there are many secrets to\n"
 	.string "be discovered in the world's seas.\p"
 	.string "I mean to find them all!$"
+
+Route105_OnLoad_HLeg::
+	call_if_unset FLAG_HLEG_DOORS_OPENED, Route105_EventScript_HLegCloseRegiEntrance
+	end
+
+Route105_EventScript_HLegCloseRegiEntrance::
+	setmetatile 9, 19, METATILE_Hoenn_General_RockWall_RockBase, TRUE
+	setmetatile 9, 20, METATILE_Hoenn_General_RockWall_SandBase, TRUE
+	return

@@ -197,5 +197,13 @@
   ],
   "bg_events": [],
   "coord_events": [],
-  "warp_events": []
+  "warp_events": [
+    {
+      "x": 26,
+      "y": 27,
+      "elevation": 0,
+      "dest_map": "MAP_SEALED_CHAMBER_OUTER_ROOM",
+      "dest_warp_id": "1"
+    }
+  ]
 }

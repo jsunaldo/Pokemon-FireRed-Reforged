@@ -177,7 +177,8 @@ def metatile_labels():
     global _MT
     if _MT is None:
         _MT = {g.group(1): int(g.group(2), 16) for g in re.finditer(
-            r"#define (METATILE_\w+)\s+0x([0-9A-Fa-f]+)", (FR / "include/constants/metatile_labels.h").read_text())}
+            r"#define (METATILE_\w+)\s+0x([0-9A-Fa-f]+)", (FR / "include/constants/metatile_labels.h").read_text()
+            + (FR / "include/constants/metatile_labels_legends.h").read_text())}
     return _MT
 
 

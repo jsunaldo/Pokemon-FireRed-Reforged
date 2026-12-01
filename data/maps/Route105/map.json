@@ -161,16 +161,14 @@
       "underfoot": false
     }
   ],
-  "coord_events": [
+  "coord_events": [],
+  "warp_events": [
     {
-      "type": "trigger",
       "x": 9,
       "y": 20,
       "elevation": 0,
-      "var": "VAR_TEMP_F",
-      "var_value": "0",
-      "script": "Hoenn_Closed_IslandCave"
+      "dest_map": "MAP_ISLAND_CAVE",
+      "dest_warp_id": "0"
     }
-  ],
-  "warp_events": []
+  ]
 }

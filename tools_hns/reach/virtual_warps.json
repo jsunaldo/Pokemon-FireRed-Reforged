@@ -412,6 +412,28 @@
     "PetalburgCity_Gym",
     33
    ]
+  },
+  {
+   "name": "HLeg_LilycoveSailor_to_SouthernIsland",
+   "src_map": "LilycoveCity_Harbor",
+   "src_x": 4,
+   "src_y": 13,
+   "dst_map": "SouthernIsland_Exterior",
+   "dst_x": 13,
+   "dst_y": 22,
+   "covers": [],
+   "region": "hoenn"
+  },
+  {
+   "name": "HLeg_SouthernIslandSailor_to_Lilycove",
+   "src_map": "SouthernIsland_Exterior",
+   "src_x": 13,
+   "src_y": 22,
+   "dst_map": "LilycoveCity_Harbor",
+   "dst_x": 11,
+   "dst_y": 13,
+   "covers": [],
+   "region": "hoenn"
   }
  ]
 }

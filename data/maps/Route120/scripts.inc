@@ -1,4 +1,5 @@
 Route120_MapScripts::
+	map_script MAP_SCRIPT_ON_LOAD, Route120_OnLoad_HLeg
 	.byte 0
 
 Route120_EventScript_Item15::
@@ -303,3 +304,12 @@ Route120_Text_BerryBeautyDone:
 Route120_Text_BerryBeautyNoRoom:
 	.string "Oh, your BAG is full.\p"
 	.string "Come back when you have room.$"
+
+Route120_OnLoad_HLeg::
+	call_if_unset FLAG_HLEG_DOORS_OPENED, Route120_EventScript_HLegCloseRegiEntrance
+	end
+
+Route120_EventScript_HLegCloseRegiEntrance::
+	setmetatile 7, 54, METATILE_Hoenn_General_RockWall_RockBase, TRUE
+	setmetatile 7, 55, METATILE_Hoenn_General_RockWall_SandBase, TRUE
+	return

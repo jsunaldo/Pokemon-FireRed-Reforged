@@ -1,4 +1,6 @@
 Route130_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, Route130_OnTransition_HLeg
+	map_script MAP_SCRIPT_ON_RESUME, HLeg_OnResume
 	.byte 0
 
 Route130_EventScript_Rodney::
@@ -55,3 +57,13 @@ Route130_Text_SantiagoDefeat:
 Route130_Text_SantiagoPostBattle:
 	.string "Swimming and battling like this...\n"
 	.string "I'm one happy guy...$"
+
+@ Mirage Island is part of the layout (Emerald swaps it in at random); here it is only there after the Hoenn League.
+Route130_OnTransition_HLeg::
+	call_if_unset FLAG_HOENN_LEAGUE_CLEARED, Route130_EventScript_HLegNoIsland
+	call HLeg_Latios_OnTransition
+	end
+
+Route130_EventScript_HLegNoIsland::
+	setmaplayoutindex LAYOUT_ROUTE130
+	return

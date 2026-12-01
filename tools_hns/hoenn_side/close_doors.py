@@ -34,14 +34,14 @@ add("Hoenn_Closed_AquaHideout", ("LilycoveCity", 70, 5))
 add("Hoenn_Closed_ContestHall", ("LilycoveCity_ContestLobby", 9, 1), ("LilycoveCity_ContestLobby", 21, 1))
 # Cave of Origin: real warp now (v3-hoenn-legends)
 add("Hoenn_Closed_AlteringCave", ("Route103", 45, 6))
-add("Hoenn_Closed_IslandCave", ("Route105", 9, 20))
+# real warp now (v3-hoenn-legends)
 # the hull tile (29,6) never runs a coord event (no step is registered on it), so the blocker sits on the water row in front of it
 add("Hoenn_Closed_AbandonedShip", ("Route108", 28, 7), ("Route108", 29, 7), ("Route108", 30, 7))
-add("Hoenn_Closed_DesertRuins", ("Route111", 29, 87))
+# real warp now (v3-hoenn-legends)
 add("Hoenn_Closed_MirageTower", ("Route111", 19, 58))
 add("Hoenn_Closed_TerraCave", ("Route113", 41, 12), ("Route113", 88, 5), ("Route114", 6, 46), ("Route114", 7, 4), ("Route115", 21, 6),
     ("Route115", 36, 10), ("Route116", 59, 13), ("Route116", 79, 6), ("Route118", 42, 6), ("Route118", 9, 6))
-add("Hoenn_Closed_AncientTomb", ("Route120", 7, 55))
+# real warp now (v3-hoenn-legends)
 add("Hoenn_Closed_ScorchedSlab", ("Route120", 19, 23))
 # Sky Pillar: real warp now (v3-hoenn-legends)
 

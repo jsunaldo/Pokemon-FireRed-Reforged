@@ -113,23 +113,9 @@ Hoenn_Closed_AlteringCave::
 	goto Hoenn_Closed_PushBack
 	end
 
-Hoenn_Closed_IslandCave::
-	lockall
-	msgbox Hoenn_Closed_Text_IslandCave
-	closemessage
-	goto Hoenn_Closed_PushBack
-	end
-
 Hoenn_Closed_AbandonedShip::
 	lockall
 	msgbox Hoenn_Closed_Text_AbandonedShip
-	closemessage
-	goto Hoenn_Closed_PushBack
-	end
-
-Hoenn_Closed_DesertRuins::
-	lockall
-	msgbox Hoenn_Closed_Text_DesertRuins
 	closemessage
 	goto Hoenn_Closed_PushBack
 	end
@@ -144,13 +130,6 @@ Hoenn_Closed_MirageTower::
 Hoenn_Closed_TerraCave::
 	lockall
 	msgbox Hoenn_Closed_Text_TerraCave
-	closemessage
-	goto Hoenn_Closed_PushBack
-	end
-
-Hoenn_Closed_AncientTomb::
-	lockall
-	msgbox Hoenn_Closed_Text_AncientTomb
 	closemessage
 	goto Hoenn_Closed_PushBack
 	end
@@ -213,19 +192,10 @@ Hoenn_Closed_Text_AlteringCave::
 	.string "A rockfall has buried the cave\n"
 	.string "mouth. Nothing but rubble.$"
 
-Hoenn_Closed_Text_IslandCave::
-	.string "The chamber door is sealed with a\n"
-	.string "slab of stone. It will not budge.$"
-
 Hoenn_Closed_Text_AbandonedShip::
 	.string "The wreck's hatch is welded shut.\n"
 	.string "A sign reads: UNSAFE. The hull is\l"
 	.string "collapsing. Keep out.$"
-
-Hoenn_Closed_Text_DesertRuins::
-	.string "The ruin's door is sealed by a\n"
-	.string "stone slab. Sand piles against it\l"
-	.string "and it will not move.$"
 
 Hoenn_Closed_Text_MirageTower::
 	.string "Sand pours down the face of the\n"
@@ -235,10 +205,6 @@ Hoenn_Closed_Text_MirageTower::
 Hoenn_Closed_Text_TerraCave::
 	.string "This cave mouth is choked with\n"
 	.string "rubble. There is no way in.$"
-
-Hoenn_Closed_Text_AncientTomb::
-	.string "The tomb door is sealed with heavy\n"
-	.string "stone. It will not budge.$"
 
 Hoenn_Closed_Text_ScorchedSlab::
 	.string "The cave mouth is blocked by\n"

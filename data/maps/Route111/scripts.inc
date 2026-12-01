@@ -1,4 +1,5 @@
 Route111_MapScripts::
+	map_script MAP_SCRIPT_ON_LOAD, Route111_OnLoad_HLeg
 	.byte 0
 
 Route111_EventScript_Man1::
@@ -449,3 +450,12 @@ Route111_Text_Hiker:
 	.string "they say.\l"
 	.string "It comes and goes with the wind.\p"
 	.string "I call it the MIRAGE TOWER.$"
+
+Route111_OnLoad_HLeg::
+	call_if_unset FLAG_HLEG_DOORS_OPENED, Route111_EventScript_HLegCloseRegiEntrance
+	end
+
+Route111_EventScript_HLegCloseRegiEntrance::
+	setmetatile 29, 86, METATILE_Hoenn_General_RockWall_RockBase, TRUE
+	setmetatile 29, 87, METATILE_Hoenn_General_RockWall_SandBase, TRUE
+	return

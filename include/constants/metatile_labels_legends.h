@@ -7,3 +7,5 @@
 #define METATILE_Hoenn_Cave_SealedChamberEntrance_TopLeft 0x292
 #define METATILE_Hoenn_Cave_SealedChamberEntrance_TopMid 0x293
 #define METATILE_Hoenn_Cave_SealedChamberEntrance_TopRight 0x294
+#define METATILE_Hoenn_General_RockWall_RockBase 0x07C
+#define METATILE_Hoenn_General_RockWall_SandBase 0x091

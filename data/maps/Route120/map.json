@@ -396,15 +396,6 @@
   "coord_events": [
     {
       "type": "trigger",
-      "x": 7,
-      "y": 55,
-      "elevation": 0,
-      "var": "VAR_TEMP_F",
-      "var_value": "0",
-      "script": "Hoenn_Closed_AncientTomb"
-    },
-    {
-      "type": "trigger",
       "x": 19,
       "y": 23,
       "elevation": 0,
@@ -413,5 +404,13 @@
       "script": "Hoenn_Closed_ScorchedSlab"
     }
   ],
-  "warp_events": []
+  "warp_events": [
+    {
+      "x": 7,
+      "y": 55,
+      "elevation": 0,
+      "dest_map": "MAP_ANCIENT_TOMB",
+      "dest_warp_id": "0"
+    }
+  ]
 }
