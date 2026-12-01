@@ -8,6 +8,7 @@ PokemonLeague_BrunosRoom_MapScripts::
 
 PokemonLeague_BrunosRoom_OnTransition::
 	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_BRUNO
+	setvar VAR_OBJ_GFX_ID_1, OBJ_EVENT_GFX_MACHAMP   @ the leader's ace stands beside them
 	special CheckE4Round2Era
 	call_if_eq VAR_RESULT, TRUE, PokemonLeague_BrunosRoom_EventScript_SetR2Gfx
 	end
@@ -130,6 +131,7 @@ PokemonLeague_BrunosRoom_EventScript_BrunoLookAwayDown::
 @ ---- v3 Elite Four round 2: KOGA holds this room ----
 PokemonLeague_BrunosRoom_EventScript_SetR2Gfx::
 	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_KOGA
+	setvar VAR_OBJ_GFX_ID_1, OBJ_EVENT_GFX_INVISIBLE   @ round 2 Koga: none of his team has an overworld sprite, so no companion
 	return
 
 PokemonLeague_BrunosRoom_EventScript_Round2::

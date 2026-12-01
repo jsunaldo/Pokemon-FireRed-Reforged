@@ -27,6 +27,7 @@ PokemonLeague_LoreleisRoom_EventScript_SetDoorOpen::
 
 PokemonLeague_LoreleisRoom_OnTransition::
 	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_LORELEI
+	setvar VAR_OBJ_GFX_ID_1, OBJ_EVENT_GFX_LAPRAS   @ the leader's ace stands beside them
 	special CheckE4Round2Era
 	call_if_eq VAR_RESULT, TRUE, PokemonLeague_LoreleisRoom_EventScript_SetR2Gfx
 	setworldmapflag FLAG_WORLD_MAP_POKEMON_LEAGUE_LORELEIS_ROOM
@@ -127,6 +128,7 @@ PokemonLeague_LoreleisRoom_EventScript_DefeatedLorelei::
 @ ---- v3 Elite Four round 2: WILL holds this room ----
 PokemonLeague_LoreleisRoom_EventScript_SetR2Gfx::
 	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_E4_WILL
+	setvar VAR_OBJ_GFX_ID_1, OBJ_EVENT_GFX_SLOWBRO   @ round 2 Will: SLOWBRO (no XATU overworld sprite)
 	return
 
 PokemonLeague_LoreleisRoom_EventScript_Round2::

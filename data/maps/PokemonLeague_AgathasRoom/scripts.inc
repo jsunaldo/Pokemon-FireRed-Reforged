@@ -8,6 +8,7 @@ PokemonLeague_AgathasRoom_MapScripts::
 
 PokemonLeague_AgathasRoom_OnTransition::
 	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_AGATHA
+	setvar VAR_OBJ_GFX_ID_1, OBJ_EVENT_GFX_GENGAR   @ the leader's ace stands beside them
 	special CheckE4Round2Era
 	call_if_eq VAR_RESULT, TRUE, PokemonLeague_AgathasRoom_EventScript_SetR2Gfx
 	end
@@ -106,6 +107,7 @@ PokemonLeague_AgathasRoom_EventScript_DefeatedAgatha::
 @ ---- v3 Elite Four round 2: BRUNO holds this room ----
 PokemonLeague_AgathasRoom_EventScript_SetR2Gfx::
 	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_BRUNO
+	setvar VAR_OBJ_GFX_ID_1, OBJ_EVENT_GFX_MACHAMP   @ round 2 Bruno: his ace MACHAMP
 	return
 
 PokemonLeague_AgathasRoom_EventScript_Round2::
