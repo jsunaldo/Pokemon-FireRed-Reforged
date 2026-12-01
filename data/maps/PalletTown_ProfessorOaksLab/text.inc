@@ -377,15 +377,39 @@ PalletTown_ProfessorOaksLab_Text_OakMeetAtMansion::
 	.string "{PLAYER}! On CINNABAR ISLAND!$"
 
 PalletTown_ProfessorOaksLab_Text_OakGivesRivalEevee::
-	.string "OAK: Hold on, {RIVAL}.\n"
-	.string "Not that one.\p"
-	.string "Trade it here. I've been saving\n"
-	.string "something special for you.\p"
-	.string "A rare POKéMON I caught myself…\n"
-	.string "EEVEE!\p"
+	.string "OAK: You don't need one of those,\n"
+	.string "{RIVAL}.\p"
+	.string "I've been saving this one just\n"
+	.string "for you. A rare POKéMON I caught\l"
+	.string "myself… EEVEE!\p"
 	.string "Its potential is limitless. It can\n"
-	.string "evolve in many different ways.\p"
+	.string "evolve in many different ways.$"
+
+PalletTown_ProfessorOaksLab_Text_RivalEeveeSuitsMe::
 	.string "{RIVAL}: Heh, fine by me!\n"
 	.string "A rare POKéMON suits me anyway.\p"
-	.string "Smell that, {PLAYER}? That's the\n"
-	.string "scent of a future CHAMPION!$"
+	.string "Go on, {PLAYER}. Pick one of the\n"
+	.string "leftovers.$"
+
+PalletTown_ProfessorOaksLab_Text_RivalMyEeveeIsBetter::
+	.string "{RIVAL}: Heh. My EEVEE's still\n"
+	.string "way better than that.$"
+
+PalletTown_ProfessorOaksLab_Text_AideHundredsOfMons::
+	.string "PROF. OAK used to think there\n"
+	.string "were only 151 kinds of POKéMON.\p"
+	.string "Now reports come in from other\n"
+	.string "regions about hundreds more!\p"
+	.string "Filling the POKéDEX is a much\n"
+	.string "bigger job than we thought.$"
+
+PalletTown_ProfessorOaksLab_Text_AideOtherProfessors::
+	.string "PROF. OAK has colleagues in other\n"
+	.string "regions.\p"
+	.string "PROF. ELM in JOHTO writes about\n"
+	.string "POKéMON EGGS. He swears some\l"
+	.string "POKéMON only appear from EGGS!\p"
+	.string "PROF. BIRCH in HOENN hates sitting\n"
+	.string "in a lab. He studies POKéMON out\l"
+	.string "in the tall grass…\p"
+	.string "and he's always getting chased!$"
