@@ -7,7 +7,7 @@ const struct Tileset gTileset_HnsJohtoGeneral =
     .palettes = gTilesetPalettes_HnsJohtoGeneral,
     .metatiles = gMetatiles_HnsJohtoGeneral,
     .metatileAttributes = gMetatileAttributes_HnsJohtoGeneral,
-    .callback = NULL,
+    .callback = InitTilesetAnim_HnsJohtoGeneral,
 };
 
 const struct Tileset gTileset_HnsNewBarkTown =
@@ -95,7 +95,7 @@ const struct Tileset gTileset_HnsJohtoNorthEast =
     .palettes = gTilesetPalettes_HnsJohtoNorthEast,
     .metatiles = gMetatiles_HnsJohtoNorthEast,
     .metatileAttributes = gMetatileAttributes_HnsJohtoNorthEast,
-    .callback = NULL,
+    .callback = InitTilesetAnim_HnsJohtoNorthEast,
 };
 
 const struct Tileset gTileset_HnsJohtoNorthWest =
@@ -106,7 +106,7 @@ const struct Tileset gTileset_HnsJohtoNorthWest =
     .palettes = gTilesetPalettes_HnsJohtoNorthWest,
     .metatiles = gMetatiles_HnsJohtoNorthWest,
     .metatileAttributes = gMetatileAttributes_HnsJohtoNorthWest,
-    .callback = NULL,
+    .callback = InitTilesetAnim_HnsJohtoNorthWest,
 };
 
 const struct Tileset gTileset_HnsJohtoSouth =
@@ -117,7 +117,7 @@ const struct Tileset gTileset_HnsJohtoSouth =
     .palettes = gTilesetPalettes_HnsJohtoSouth,
     .metatiles = gMetatiles_HnsJohtoSouth,
     .metatileAttributes = gMetatileAttributes_HnsJohtoSouth,
-    .callback = NULL,
+    .callback = InitTilesetAnim_HnsJohtoSouth,
 };
 
 const struct Tileset gTileset_HnsMahoganyTown =
@@ -194,7 +194,7 @@ const struct Tileset gTileset_HnsAzaleaTownGym =
     .palettes = gTilesetPalettes_HnsAzaleaTownGym,
     .metatiles = gMetatiles_HnsAzaleaTownGym,
     .metatileAttributes = gMetatileAttributes_HnsAzaleaTownGym,
-    .callback = NULL,
+    .callback = InitTilesetAnim_HnsAzaleaTownGym,
 };
 
 const struct Tileset gTileset_HnsBarn =
@@ -227,7 +227,7 @@ const struct Tileset gTileset_HnsBikeShop =
     .palettes = gTilesetPalettes_HnsBikeShop,
     .metatiles = gMetatiles_HnsBikeShop,
     .metatileAttributes = gMetatileAttributes_HnsBikeShop,
-    .callback = NULL,
+    .callback = InitTilesetAnim_HnsBikeShop,
 };
 
 const struct Tileset gTileset_HnsBlackthornGym =
@@ -238,7 +238,7 @@ const struct Tileset gTileset_HnsBlackthornGym =
     .palettes = gTilesetPalettes_HnsBlackthornGym,
     .metatiles = gMetatiles_HnsBlackthornGym,
     .metatileAttributes = gMetatileAttributes_HnsBlackthornGym,
-    .callback = NULL,
+    .callback = InitTilesetAnim_HnsBlackthornGym,
 };
 
 const struct Tileset gTileset_HnsBurnedTower =
@@ -359,7 +359,7 @@ const struct Tileset gTileset_HnsEcruteakTheater =
     .palettes = gTilesetPalettes_HnsEcruteakTheater,
     .metatiles = gMetatiles_HnsEcruteakTheater,
     .metatileAttributes = gMetatileAttributes_HnsEcruteakTheater,
-    .callback = NULL,
+    .callback = InitTilesetAnim_HnsEcruteakTheater,
 };
 
 const struct Tileset gTileset_HnsGameCorner =
@@ -502,7 +502,7 @@ const struct Tileset gTileset_HnsKantoGeneral =
     .palettes = gTilesetPalettes_HnsKantoGeneral,
     .metatiles = gMetatiles_HnsKantoGeneral,
     .metatileAttributes = gMetatileAttributes_HnsKantoGeneral,
-    .callback = NULL,
+    .callback = InitTilesetAnim_HnsKantoGeneral,
 };
 
 const struct Tileset gTileset_HnsKantoPokemonCenter =
@@ -557,7 +557,7 @@ const struct Tileset gTileset_HnsNationalPark =
     .palettes = gTilesetPalettes_HnsNationalPark,
     .metatiles = gMetatiles_HnsNationalPark,
     .metatileAttributes = gMetatileAttributes_HnsNationalPark,
-    .callback = NULL,
+    .callback = InitTilesetAnim_HnsNationalPark,
 };
 
 const struct Tileset gTileset_HnsPlayersHouse =
@@ -667,7 +667,7 @@ const struct Tileset gTileset_HnsSootopolisGym =
     .palettes = gTilesetPalettes_HnsSootopolisGym,
     .metatiles = gMetatiles_HnsSootopolisGym,
     .metatileAttributes = gMetatileAttributes_HnsSootopolisGym,
-    .callback = NULL,
+    .callback = InitTilesetAnim_HnsSootopolisGym,
 };
 
 const struct Tileset gTileset_HnsTrainerSchool =

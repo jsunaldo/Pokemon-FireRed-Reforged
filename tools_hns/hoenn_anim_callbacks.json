@@ -1,0 +1,15 @@
+{
+ "ever_grande": "InitTilesetAnim_HoennEverGrande",
+ "general": "InitTilesetAnim_HoennGeneral",
+ "int_bike_shop": "InitTilesetAnim_HoennIntBikeShop",
+ "int_building": "InitTilesetAnim_HoennIntBuilding",
+ "int_elite_four_building": "InitTilesetAnim_HoennIntEliteFourBuilding",
+ "int_lavaridge": "InitTilesetAnim_HoennIntLavaridge",
+ "int_mauville_gym_building": "InitTilesetAnim_HoennIntMauvilleGymBuilding",
+ "int_sootopolis_gym_building": "InitTilesetAnim_HoennIntSootopolisGymBuilding",
+ "lavaridge": "InitTilesetAnim_HoennLavaridge",
+ "mauville_b": "InitTilesetAnim_HoennMauvilleB",
+ "pacifidlog": "InitTilesetAnim_HoennPacifidlog",
+ "rustboro": "InitTilesetAnim_HoennRustboro",
+ "slateport_a": "InitTilesetAnim_HoennSlateportA"
+}

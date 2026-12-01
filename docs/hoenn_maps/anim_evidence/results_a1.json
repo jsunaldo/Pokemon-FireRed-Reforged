@@ -1,0 +1,239 @@
+[
+ {
+  "label": "slateport",
+  "map": "SlateportCity",
+  "x": 31,
+  "y": 17,
+  "ok": true,
+  "pairs": [
+   {
+    "pair": 0,
+    "frames_apart": 42,
+    "differing_pixels": 10596,
+    "bbox": [
+     0,
+     0,
+     480,
+     320
+    ]
+   },
+   {
+    "pair": 1,
+    "frames_apart": 30,
+    "differing_pixels": 11556,
+    "bbox": [
+     0,
+     0,
+     480,
+     320
+    ]
+   },
+   {
+    "pair": 2,
+    "frames_apart": 38,
+    "differing_pixels": 10933,
+    "bbox": [
+     0,
+     0,
+     480,
+     320
+    ]
+   }
+  ]
+ },
+ {
+  "label": "route119_waterfall",
+  "map": "Route119",
+  "x": 12,
+  "y": 24,
+  "ok": true,
+  "pairs": [
+   {
+    "pair": 0,
+    "frames_apart": 31,
+    "differing_pixels": 5754,
+    "bbox": [
+     254,
+     0,
+     480,
+     320
+    ]
+   },
+   {
+    "pair": 1,
+    "frames_apart": 29,
+    "differing_pixels": 4938,
+    "bbox": [
+     254,
+     0,
+     480,
+     320
+    ]
+   },
+   {
+    "pair": 2,
+    "frames_apart": 29,
+    "differing_pixels": 5745,
+    "bbox": [
+     254,
+     0,
+     480,
+     320
+    ]
+   }
+  ]
+ },
+ {
+  "label": "lavaridge",
+  "map": "LavaridgeTown",
+  "x": 7,
+  "y": 7,
+  "ok": true,
+  "pairs": [
+   {
+    "pair": 0,
+    "frames_apart": 32,
+    "differing_pixels": 728,
+    "bbox": [
+     80,
+     22,
+     480,
+     170
+    ]
+   },
+   {
+    "pair": 1,
+    "frames_apart": 32,
+    "differing_pixels": 913,
+    "bbox": [
+     80,
+     22,
+     480,
+     170
+    ]
+   },
+   {
+    "pair": 2,
+    "frames_apart": 36,
+    "differing_pixels": 728,
+    "bbox": [
+     80,
+     22,
+     480,
+     170
+    ]
+   }
+  ]
+ },
+ {
+  "label": "lavaridge_steam",
+  "map": "LavaridgeTown",
+  "x": 3,
+  "y": 3,
+  "ok": true,
+  "pairs": [
+   {
+    "pair": 0,
+    "frames_apart": 33,
+    "differing_pixels": 246,
+    "bbox": [
+     208,
+     152,
+     352,
+     300
+    ]
+   },
+   {
+    "pair": 1,
+    "frames_apart": 25,
+    "differing_pixels": 419,
+    "bbox": [
+     208,
+     150,
+     352,
+     298
+    ]
+   },
+   {
+    "pair": 2,
+    "frames_apart": 32,
+    "differing_pixels": 234,
+    "bbox": [
+     208,
+     150,
+     352,
+     298
+    ]
+   }
+  ]
+ },
+ {
+  "label": "sootopolis",
+  "map": "SootopolisCity",
+  "x": 16,
+  "y": 0,
+  "ok": false,
+  "pairs": [
+   {
+    "pair": 0,
+    "frames_apart": 29,
+    "differing_pixels": 0,
+    "bbox": null
+   },
+   {
+    "pair": 1,
+    "frames_apart": 24,
+    "differing_pixels": 0,
+    "bbox": null
+   },
+   {
+    "pair": 2,
+    "frames_apart": 25,
+    "differing_pixels": 0,
+    "bbox": null
+   }
+  ]
+ },
+ {
+  "label": "johto_olivine",
+  "map": "OlivineCity",
+  "x": 39,
+  "y": 62,
+  "ok": true,
+  "pairs": [
+   {
+    "pair": 0,
+    "frames_apart": 26,
+    "differing_pixels": 28553,
+    "bbox": [
+     0,
+     0,
+     480,
+     320
+    ]
+   },
+   {
+    "pair": 1,
+    "frames_apart": 41,
+    "differing_pixels": 7477,
+    "bbox": [
+     0,
+     0,
+     480,
+     320
+    ]
+   },
+   {
+    "pair": 2,
+    "frames_apart": 22,
+    "differing_pixels": 26163,
+    "bbox": [
+     0,
+     0,
+     480,
+     320
+    ]
+   }
+  ]
+ }
+]

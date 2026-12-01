@@ -29,10 +29,12 @@ struct DoorGraphics
     u8 size;
     const u8 *tiles;
     const u8 *paletteNums;
+    const struct Tileset *tileset; // Hoenn/Heart & Soul table entries only: the tileset that owns metatileId (the FireRed table leaves it NULL)
+    u16 vramTile;                  // first VRAM tile the frame is copied to; 0 = DOOR_TILE_START
 };
 
 static void DrawClosedDoorTiles(const struct DoorGraphics *gfx, int x, int y);
-static void CopyDoorTilesToVram(const u8 *tiles);
+static void CopyDoorTilesToVram(const struct DoorGraphics *gfx, const u8 *tiles);
 static void DrawCurrentDoorAnimFrame(const struct DoorGraphics *gfx, int x, int y, const u8 *paletteNums);
 static void BuildDoorTiles(u16 *tiles, u16 tileNum, const u8 *paletteNums);
 static bool32 AnimateDoorFrame(const struct DoorGraphics *gfx, const struct DoorAnimFrame *frames, s16 *data);
@@ -293,7 +295,7 @@ static void DrawDoor(const struct DoorGraphics *gfx, const struct DoorAnimFrame 
         DrawClosedDoorTiles(gfx, x, y);
     else
     {
-        CopyDoorTilesToVram(&gfx->tiles[frames->tileOffset]);
+        CopyDoorTilesToVram(gfx, &gfx->tiles[frames->tileOffset]);
         DrawCurrentDoorAnimFrame(gfx, x, y, gfx->paletteNums);
     }
 }
@@ -315,22 +317,24 @@ static void DrawClosedDoorTiles(const struct DoorGraphics *gfx, int x, int y)
 //       animation is played, they will be overwritten.
 #define DOOR_TILE_START (NUM_TILES_TOTAL - 8)
 
-static void CopyDoorTilesToVram(const u8 *tiles)
+#define DoorTileStart(gfx) ((gfx)->vramTile != 0 ? (gfx)->vramTile : DOOR_TILE_START)
+
+static void CopyDoorTilesToVram(const struct DoorGraphics *gfx, const u8 *tiles)
 {
-    CpuFastCopy(tiles, (void *)(VRAM + TILE_OFFSET_4BPP(DOOR_TILE_START)), 8 * TILE_SIZE_4BPP);
+    CpuFastCopy(tiles, (void *)(VRAM + TILE_OFFSET_4BPP(DoorTileStart(gfx))), 8 * TILE_SIZE_4BPP);
 }
 
 static void DrawCurrentDoorAnimFrame(const struct DoorGraphics *gfx, int x, int y, const u8 *paletteNums)
 {
     u16 tiles[8];
     if (gfx->size == DOOR_SIZE_1x1)
-        BuildDoorTiles(tiles, DOOR_TILE_START, paletteNums);
+        BuildDoorTiles(tiles, DoorTileStart(gfx), paletteNums);
 
     else
     {
-        BuildDoorTiles(tiles, DOOR_TILE_START, paletteNums);
+        BuildDoorTiles(tiles, DoorTileStart(gfx), paletteNums);
         DrawDoorMetatileAt(x, y - 1, tiles);
-        BuildDoorTiles(tiles, DOOR_TILE_START + 4, &paletteNums[4]);
+        BuildDoorTiles(tiles, DoorTileStart(gfx) + 4, &paletteNums[4]);
     }
 
     DrawDoorMetatileAt(x, y, tiles);
@@ -393,8 +397,52 @@ static bool32 AnimateDoorFrame(const struct DoorGraphics *gfx, const struct Door
     return TRUE;
 }
 
+// Ported Hoenn (Emerald Legacy) and Johto (Heart & Soul) doors: generated tables, see tools_hns/hoenn_door_port.py and
+// tools_hns/hns_door_port.py.  They are keyed by (owning tileset, metatile id): a Hoenn/Johto metatile id may equal an unrelated
+// FireRed town's door id, so a metatile owned by a tileset that appears in a table never falls through to sDoorGraphics
+// (an entry without frames means "no animation").
+#include "data/tilesets/hoenn_doors.h"
+#include "data/tilesets/hns_doors.h"
+
+static const struct DoorGraphics *SearchPortedDoors(const struct DoorGraphics *g, const struct Tileset *owner, u16 id, bool8 *owned, bool8 *found)
+{
+    for (; g->tileset != NULL; g++)
+    {
+        if (g->tileset != owner)
+            continue;
+        *owned = TRUE;
+        if (g->metatileId == id)
+        {
+            *found = TRUE;
+            return g->tiles != NULL ? g : NULL;
+        }
+    }
+    return NULL;
+}
+
+static const struct DoorGraphics *GetPortedDoorGraphics(u16 id, bool8 *owned)
+{
+    const struct Tileset *owner = id < NUM_METATILES_IN_PRIMARY ? gMapHeader.mapLayout->primaryTileset : gMapHeader.mapLayout->secondaryTileset;
+    const struct DoorGraphics *g;
+    bool8 found = FALSE;
+
+    *owned = FALSE;
+    g = SearchPortedDoors(sHoennDoorGraphics, owner, id, owned, &found);
+    if (found)
+        return g;
+    g = SearchPortedDoors(sHnsDoorGraphics, owner, id, owned, &found);
+    return g;
+}
+
 static const struct DoorGraphics *GetDoorGraphics(const struct DoorGraphics *gfx, u16 id)
 {
+    bool8 owned;
+    const struct DoorGraphics *ported = GetPortedDoorGraphics(id, &owned);
+
+    if (ported != NULL)
+        return ported;
+    if (owned)
+        return NULL;
     while (gfx->tiles != NULL)
     {
         if (gfx->metatileId == id)

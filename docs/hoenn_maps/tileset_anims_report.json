@@ -1,0 +1,1108 @@
+{
+ "dewford": {
+  "channels": [],
+  "pruned": [
+   {
+    "anim": "secondary/dewford/anim/flag",
+    "dest": 682,
+    "tiles": [
+     170,
+     171,
+     172,
+     173,
+     174,
+     175
+    ]
+   }
+  ]
+ },
+ "ever_grande": {
+  "channels": [
+   {
+    "anim": "secondary/ever_grande/anim/flowers",
+    "runs": [
+     [
+      0,
+      698,
+      4
+     ]
+    ],
+    "tiles": 4
+   },
+   {
+    "anim": "secondary/ever_grande/anim/flowers",
+    "runs": [
+     [
+      0,
+      702,
+      4
+     ]
+    ],
+    "tiles": 4
+   },
+   {
+    "anim": "secondary/ever_grande/anim/flowers",
+    "runs": [
+     [
+      0,
+      706,
+      4
+     ]
+    ],
+    "tiles": 4
+   },
+   {
+    "anim": "secondary/ever_grande/anim/flowers",
+    "runs": [
+     [
+      0,
+      710,
+      4
+     ]
+    ],
+    "tiles": 4
+   },
+   {
+    "anim": "secondary/ever_grande/anim/flowers",
+    "runs": [
+     [
+      0,
+      714,
+      4
+     ]
+    ],
+    "tiles": 4
+   },
+   {
+    "anim": "secondary/ever_grande/anim/flowers",
+    "runs": [
+     [
+      0,
+      718,
+      4
+     ]
+    ],
+    "tiles": 4
+   },
+   {
+    "anim": "secondary/ever_grande/anim/flowers",
+    "runs": [
+     [
+      0,
+      722,
+      4
+     ]
+    ],
+    "tiles": 4
+   },
+   {
+    "anim": "secondary/ever_grande/anim/flowers",
+    "runs": [
+     [
+      0,
+      726,
+      4
+     ]
+    ],
+    "tiles": 4
+   }
+  ],
+  "max_dma_entries_in_one_tick": 1,
+  "pruned": []
+ },
+ "general": {
+  "channels": [
+   {
+    "anim": "primary/general/anim/flower",
+    "runs": [
+     [
+      0,
+      508,
+      4
+     ]
+    ],
+    "tiles": 4
+   },
+   {
+    "anim": "primary/general/anim/water",
+    "runs": [
+     [
+      0,
+      432,
+      30
+     ]
+    ],
+    "tiles": 30
+   },
+   {
+    "anim": "primary/general/anim/sand_water_edge",
+    "runs": [
+     [
+      0,
+      464,
+      10
+     ]
+    ],
+    "tiles": 10
+   },
+   {
+    "anim": "primary/general/anim/waterfall",
+    "runs": [
+     [
+      0,
+      496,
+      6
+     ]
+    ],
+    "tiles": 6
+   },
+   {
+    "anim": "primary/general/anim/land_water_edge",
+    "runs": [
+     [
+      0,
+      480,
+      10
+     ]
+    ],
+    "tiles": 10
+   }
+  ],
+  "max_dma_entries_in_one_tick": 1,
+  "pruned": []
+ },
+ "int_bike_shop": {
+  "channels": [
+   {
+    "anim": "secondary/bike_shop/anim/blinking_lights",
+    "runs": [
+     [
+      0,
+      850,
+      9
+     ]
+    ],
+    "tiles": 9
+   }
+  ],
+  "max_dma_entries_in_one_tick": 1,
+  "pruned": []
+ },
+ "int_building": {
+  "channels": [
+   {
+    "anim": "primary/building/anim/tv_turned_on",
+    "runs": [
+     [
+      0,
+      496,
+      4
+     ]
+    ],
+    "tiles": 4
+   }
+  ],
+  "max_dma_entries_in_one_tick": 1,
+  "pruned": []
+ },
+ "int_cave": {
+  "channels": [],
+  "pruned": [
+   {
+    "anim": "secondary/cave/anim/lava",
+    "dest": 928,
+    "tiles": [
+     416,
+     417,
+     418,
+     419
+    ]
+   }
+  ]
+ },
+ "int_elite_four_building": {
+  "channels": [
+   {
+    "anim": "secondary/elite_four/anim/floor_light",
+    "runs": [
+     [
+      0,
+      855,
+      4
+     ]
+    ],
+    "tiles": 4
+   },
+   {
+    "anim": "secondary/elite_four/anim/wall_lights",
+    "runs": [
+     [
+      0,
+      860,
+      1
+     ]
+    ],
+    "tiles": 1
+   }
+  ],
+  "max_dma_entries_in_one_tick": 2,
+  "pruned": []
+ },
+ "int_lavaridge": {
+  "channels": [
+   {
+    "anim": "secondary/lavaridge/anim/steam",
+    "runs": [
+     [
+      0,
+      736,
+      4
+     ]
+    ],
+    "tiles": 4
+   },
+   {
+    "anim": "secondary/lavaridge/anim/steam",
+    "runs": [
+     [
+      0,
+      740,
+      4
+     ]
+    ],
+    "tiles": 4
+   },
+   {
+    "anim": "secondary/cave/anim/lava",
+    "runs": [
+     [
+      0,
+      727,
+      4
+     ]
+    ],
+    "tiles": 4
+   }
+  ],
+  "max_dma_entries_in_one_tick": 2,
+  "pruned": []
+ },
+ "int_mauville_gym_building": {
+  "channels": [
+   {
+    "anim": "secondary/mauville_gym/anim/electric_gates",
+    "runs": [
+     [
+      0,
+      704,
+      7
+     ],
+     [
+      8,
+      711,
+      8
+     ]
+    ],
+    "tiles": 15
+   }
+  ],
+  "max_dma_entries_in_one_tick": 2,
+  "pruned": [
+   {
+    "anim": "secondary/mauville_gym/anim/electric_gates",
+    "dest": 656,
+    "tiles": [
+     151
+    ]
+   }
+  ]
+ },
+ "int_rustboro": {
+  "channels": [],
+  "pruned": [
+   {
+    "anim": "secondary/rustboro/anim/windy_water",
+    "dest": 640,
+    "tiles": [
+     128,
+     129,
+     130,
+     131
+    ]
+   },
+   {
+    "anim": "secondary/rustboro/anim/windy_water",
+    "dest": 644,
+    "tiles": [
+     132,
+     133,
+     134,
+     135
+    ]
+   },
+   {
+    "anim": "secondary/rustboro/anim/windy_water",
+    "dest": 648,
+    "tiles": [
+     136,
+     137,
+     138,
+     139
+    ]
+   },
+   {
+    "anim": "secondary/rustboro/anim/windy_water",
+    "dest": 652,
+    "tiles": [
+     140,
+     141,
+     142,
+     143
+    ]
+   },
+   {
+    "anim": "secondary/rustboro/anim/windy_water",
+    "dest": 656,
+    "tiles": [
+     144,
+     145,
+     146,
+     147
+    ]
+   },
+   {
+    "anim": "secondary/rustboro/anim/windy_water",
+    "dest": 660,
+    "tiles": [
+     148,
+     149,
+     150,
+     151
+    ]
+   },
+   {
+    "anim": "secondary/rustboro/anim/windy_water",
+    "dest": 664,
+    "tiles": [
+     152,
+     153,
+     154,
+     155
+    ]
+   },
+   {
+    "anim": "secondary/rustboro/anim/windy_water",
+    "dest": 668,
+    "tiles": [
+     156,
+     157,
+     158,
+     159
+    ]
+   },
+   {
+    "anim": "secondary/rustboro/anim/fountain",
+    "dest": 960,
+    "tiles": [
+     448,
+     449,
+     450,
+     451
+    ]
+   }
+  ]
+ },
+ "int_sootopolis_gym_building": {
+  "channels": [
+   {
+    "anim": "secondary/sootopolis_gym/anim/front_waterfall",
+    "runs": [
+     [
+      0,
+      783,
+      20
+     ]
+    ],
+    "tiles": 20
+   }
+  ],
+  "max_dma_entries_in_one_tick": 1,
+  "pruned": [
+   {
+    "anim": "secondary/sootopolis_gym/anim/side_waterfall",
+    "dest": 1008,
+    "tiles": [
+     496,
+     497,
+     498,
+     499,
+     500,
+     501,
+     502,
+     503,
+     504,
+     505,
+     506,
+     507
+    ]
+   }
+  ]
+ },
+ "lavaridge": {
+  "channels": [
+   {
+    "anim": "secondary/lavaridge/anim/steam",
+    "runs": [
+     [
+      0,
+      696,
+      4
+     ]
+    ],
+    "tiles": 4
+   },
+   {
+    "anim": "secondary/lavaridge/anim/steam",
+    "runs": [
+     [
+      0,
+      700,
+      4
+     ]
+    ],
+    "tiles": 4
+   }
+  ],
+  "max_dma_entries_in_one_tick": 2,
+  "pruned": [
+   {
+    "anim": "secondary/cave/anim/lava",
+    "dest": 672,
+    "tiles": [
+     160,
+     161,
+     162,
+     163
+    ]
+   }
+  ]
+ },
+ "mauville_a": {
+  "channels": [],
+  "pruned": [
+   {
+    "anim": "secondary/mauville/anim/flower_1",
+    "dest": 608,
+    "tiles": [
+     96,
+     97,
+     98,
+     99
+    ]
+   },
+   {
+    "anim": "secondary/mauville/anim/flower_1",
+    "dest": 612,
+    "tiles": [
+     100,
+     101,
+     102,
+     103
+    ]
+   },
+   {
+    "anim": "secondary/mauville/anim/flower_1",
+    "dest": 616,
+    "tiles": [
+     104,
+     105,
+     106,
+     107
+    ]
+   },
+   {
+    "anim": "secondary/mauville/anim/flower_1",
+    "dest": 620,
+    "tiles": [
+     108,
+     109,
+     110,
+     111
+    ]
+   },
+   {
+    "anim": "secondary/mauville/anim/flower_1",
+    "dest": 624,
+    "tiles": [
+     112,
+     113,
+     114,
+     115
+    ]
+   },
+   {
+    "anim": "secondary/mauville/anim/flower_1",
+    "dest": 628,
+    "tiles": [
+     116,
+     117,
+     118,
+     119
+    ]
+   },
+   {
+    "anim": "secondary/mauville/anim/flower_1",
+    "dest": 632,
+    "tiles": [
+     120,
+     121,
+     122,
+     123
+    ]
+   },
+   {
+    "anim": "secondary/mauville/anim/flower_1",
+    "dest": 636,
+    "tiles": [
+     124,
+     125,
+     126,
+     127
+    ]
+   },
+   {
+    "anim": "secondary/mauville/anim/flower_2",
+    "dest": 640,
+    "tiles": [
+     128,
+     129,
+     130,
+     131
+    ]
+   },
+   {
+    "anim": "secondary/mauville/anim/flower_2",
+    "dest": 644,
+    "tiles": [
+     132,
+     133,
+     134,
+     135
+    ]
+   },
+   {
+    "anim": "secondary/mauville/anim/flower_2",
+    "dest": 648,
+    "tiles": [
+     136,
+     137,
+     138,
+     139
+    ]
+   },
+   {
+    "anim": "secondary/mauville/anim/flower_2",
+    "dest": 652,
+    "tiles": [
+     140,
+     141,
+     142,
+     143
+    ]
+   },
+   {
+    "anim": "secondary/mauville/anim/flower_2",
+    "dest": 656,
+    "tiles": [
+     144,
+     145,
+     146,
+     147
+    ]
+   },
+   {
+    "anim": "secondary/mauville/anim/flower_2",
+    "dest": 660,
+    "tiles": [
+     148,
+     149,
+     150,
+     151
+    ]
+   },
+   {
+    "anim": "secondary/mauville/anim/flower_2",
+    "dest": 664,
+    "tiles": [
+     152,
+     153,
+     154,
+     155
+    ]
+   },
+   {
+    "anim": "secondary/mauville/anim/flower_2",
+    "dest": 668,
+    "tiles": [
+     156,
+     157,
+     158,
+     159
+    ]
+   }
+  ]
+ },
+ "mauville_b": {
+  "channels": [
+   {
+    "anim": "secondary/mauville/anim/flower_1",
+    "runs": [
+     [
+      0,
+      728,
+      4
+     ]
+    ],
+    "tiles": 4
+   },
+   {
+    "anim": "secondary/mauville/anim/flower_1",
+    "runs": [
+     [
+      0,
+      732,
+      4
+     ]
+    ],
+    "tiles": 4
+   },
+   {
+    "anim": "secondary/mauville/anim/flower_1",
+    "runs": [
+     [
+      0,
+      736,
+      4
+     ]
+    ],
+    "tiles": 4
+   },
+   {
+    "anim": "secondary/mauville/anim/flower_1",
+    "runs": [
+     [
+      0,
+      740,
+      4
+     ]
+    ],
+    "tiles": 4
+   },
+   {
+    "anim": "secondary/mauville/anim/flower_1",
+    "runs": [
+     [
+      0,
+      744,
+      4
+     ]
+    ],
+    "tiles": 4
+   },
+   {
+    "anim": "secondary/mauville/anim/flower_1",
+    "runs": [
+     [
+      0,
+      748,
+      4
+     ]
+    ],
+    "tiles": 4
+   },
+   {
+    "anim": "secondary/mauville/anim/flower_1",
+    "runs": [
+     [
+      0,
+      752,
+      4
+     ]
+    ],
+    "tiles": 4
+   },
+   {
+    "anim": "secondary/mauville/anim/flower_2",
+    "runs": [
+     [
+      0,
+      756,
+      4
+     ]
+    ],
+    "tiles": 4
+   },
+   {
+    "anim": "secondary/mauville/anim/flower_2",
+    "runs": [
+     [
+      0,
+      760,
+      4
+     ]
+    ],
+    "tiles": 4
+   },
+   {
+    "anim": "secondary/mauville/anim/flower_2",
+    "runs": [
+     [
+      0,
+      764,
+      4
+     ]
+    ],
+    "tiles": 4
+   },
+   {
+    "anim": "secondary/mauville/anim/flower_2",
+    "runs": [
+     [
+      0,
+      768,
+      4
+     ]
+    ],
+    "tiles": 4
+   },
+   {
+    "anim": "secondary/mauville/anim/flower_2",
+    "runs": [
+     [
+      0,
+      772,
+      4
+     ]
+    ],
+    "tiles": 4
+   },
+   {
+    "anim": "secondary/mauville/anim/flower_2",
+    "runs": [
+     [
+      0,
+      776,
+      4
+     ]
+    ],
+    "tiles": 4
+   },
+   {
+    "anim": "secondary/mauville/anim/flower_2",
+    "runs": [
+     [
+      0,
+      780,
+      4
+     ]
+    ],
+    "tiles": 4
+   }
+  ],
+  "max_dma_entries_in_one_tick": 2,
+  "pruned": [
+   {
+    "anim": "secondary/mauville/anim/flower_1",
+    "dest": 612,
+    "tiles": [
+     100,
+     101,
+     102,
+     103
+    ]
+   },
+   {
+    "anim": "secondary/mauville/anim/flower_2",
+    "dest": 640,
+    "tiles": [
+     128,
+     129,
+     130,
+     131
+    ]
+   }
+  ]
+ },
+ "pacifidlog": {
+  "channels": [
+   {
+    "anim": "secondary/pacifidlog/anim/log_bridges",
+    "runs": [
+     [
+      0,
+      676,
+      30
+     ]
+    ],
+    "tiles": 30
+   },
+   {
+    "anim": "secondary/pacifidlog/anim/water_currents",
+    "runs": [
+     [
+      0,
+      706,
+      8
+     ]
+    ],
+    "tiles": 8
+   }
+  ],
+  "max_dma_entries_in_one_tick": 1,
+  "pruned": []
+ },
+ "rustboro": {
+  "channels": [
+   {
+    "anim": "secondary/rustboro/anim/windy_water",
+    "runs": [
+     [
+      0,
+      715,
+      4
+     ]
+    ],
+    "tiles": 4
+   },
+   {
+    "anim": "secondary/rustboro/anim/windy_water",
+    "runs": [
+     [
+      0,
+      719,
+      4
+     ]
+    ],
+    "tiles": 4
+   },
+   {
+    "anim": "secondary/rustboro/anim/windy_water",
+    "runs": [
+     [
+      0,
+      723,
+      4
+     ]
+    ],
+    "tiles": 4
+   },
+   {
+    "anim": "secondary/rustboro/anim/windy_water",
+    "runs": [
+     [
+      0,
+      727,
+      4
+     ]
+    ],
+    "tiles": 4
+   },
+   {
+    "anim": "secondary/rustboro/anim/windy_water",
+    "runs": [
+     [
+      0,
+      731,
+      4
+     ]
+    ],
+    "tiles": 4
+   },
+   {
+    "anim": "secondary/rustboro/anim/windy_water",
+    "runs": [
+     [
+      0,
+      735,
+      4
+     ]
+    ],
+    "tiles": 4
+   },
+   {
+    "anim": "secondary/rustboro/anim/windy_water",
+    "runs": [
+     [
+      0,
+      739,
+      4
+     ]
+    ],
+    "tiles": 4
+   },
+   {
+    "anim": "secondary/rustboro/anim/windy_water",
+    "runs": [
+     [
+      0,
+      743,
+      4
+     ]
+    ],
+    "tiles": 4
+   },
+   {
+    "anim": "secondary/rustboro/anim/fountain",
+    "runs": [
+     [
+      0,
+      893,
+      4
+     ]
+    ],
+    "tiles": 4
+   }
+  ],
+  "max_dma_entries_in_one_tick": 2,
+  "pruned": []
+ },
+ "slateport_a": {
+  "channels": [
+   {
+    "anim": "secondary/slateport/anim/balloons",
+    "runs": [
+     [
+      0,
+      767,
+      4
+     ]
+    ],
+    "tiles": 4
+   }
+  ],
+  "max_dma_entries_in_one_tick": 1,
+  "pruned": []
+ },
+ "slateport_b": {
+  "channels": [],
+  "pruned": [
+   {
+    "anim": "secondary/slateport/anim/balloons",
+    "dest": 736,
+    "tiles": [
+     224,
+     225,
+     226,
+     227
+    ]
+   }
+  ]
+ },
+ "sootopolis": {
+  "channels": [],
+  "pruned": [
+   {
+    "anim": "secondary/sootopolis/anim/stormy_water",
+    "dest": 752,
+    "tiles": [
+     240,
+     241,
+     242,
+     243,
+     244,
+     245,
+     246,
+     247,
+     248,
+     249,
+     250,
+     251,
+     252,
+     253,
+     254,
+     255,
+     256,
+     257,
+     258,
+     259,
+     260,
+     261,
+     262,
+     263,
+     264,
+     265,
+     266,
+     267,
+     268,
+     269,
+     270,
+     271,
+     272,
+     273,
+     274,
+     275,
+     276,
+     277,
+     278,
+     279,
+     280,
+     281,
+     282,
+     283,
+     284,
+     285,
+     286,
+     287,
+     288,
+     289,
+     290,
+     291,
+     292,
+     293,
+     294,
+     295,
+     296,
+     297,
+     298,
+     299,
+     300,
+     301,
+     302,
+     303,
+     304,
+     305,
+     306,
+     307,
+     308,
+     309,
+     310,
+     311,
+     312,
+     313,
+     314,
+     315,
+     316,
+     317,
+     318,
+     319,
+     320,
+     321,
+     322,
+     323,
+     324,
+     325,
+     326,
+     327,
+     328,
+     329,
+     330,
+     331,
+     332,
+     333,
+     334,
+     335
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,292 @@
+{
+ "johto_building": [
+  [
+   455,
+   null
+  ]
+ ],
+ "johto_general": [
+  [
+   61,
+   "METATILE_Johto_General_Door"
+  ],
+  [
+   98,
+   "METATILE_Johto_General_Door_Sliding"
+  ],
+  [
+   347,
+   "METATILE_Johto_General_Door_Gym"
+  ]
+ ],
+ "johto_north_east": [
+  [
+   61,
+   "METATILE_Johto_General_Door"
+  ],
+  [
+   98,
+   "METATILE_Johto_General_Door_Sliding"
+  ],
+  [
+   347,
+   "METATILE_Johto_General_Door_Gym"
+  ]
+ ],
+ "johto_north_west": [
+  [
+   61,
+   "METATILE_Johto_General_Door"
+  ],
+  [
+   98,
+   "METATILE_Johto_General_Door_Sliding"
+  ],
+  [
+   347,
+   "METATILE_Johto_General_Door_Gym"
+  ]
+ ],
+ "johto_south": [
+  [
+   61,
+   "METATILE_Johto_General_Door"
+  ],
+  [
+   98,
+   "METATILE_Johto_General_Door_Sliding"
+  ],
+  [
+   347,
+   "METATILE_Johto_General_Door_Gym"
+  ]
+ ],
+ "kanto_general": [
+  [
+   61,
+   "METATILE_Johto_General_Door"
+  ],
+  [
+   98,
+   "METATILE_Johto_General_Door_Sliding"
+  ],
+  [
+   196,
+   null
+  ],
+  [
+   347,
+   "METATILE_Johto_General_Door_Gym"
+  ]
+ ],
+ "bellchime_trail": [
+  [
+   819,
+   "METATILE_Ecruteak_City_Door"
+  ]
+ ],
+ "blackthorn": [
+  [
+   657,
+   "METATILE_Blackthorn_Door"
+  ]
+ ],
+ "cave_dragons_den": [
+  [
+   767,
+   "METATILE_Cave5_Door"
+  ]
+ ],
+ "cherrygrove_city": [
+  [
+   747,
+   "METATILE_Cherrygrove_Door_Red"
+  ]
+ ],
+ "cianwood_city": [
+  [
+   666,
+   "METATILE_CianwoodSafariGate_Cianwood"
+  ]
+ ],
+ "department_store": [
+  [
+   653,
+   "METATILE_JohtoShop_Door"
+  ]
+ ],
+ "ecruteak_city": [
+  [
+   819,
+   "METATILE_Ecruteak_City_Door"
+  ]
+ ],
+ "goldenrod": [
+  [
+   644,
+   "METATILE_Goldenrod_Goldenrod"
+  ],
+  [
+   700,
+   null
+  ],
+  [
+   860,
+   "METATILE_route34_11_Saffron"
+  ],
+  [
+   963,
+   null
+  ]
+ ],
+ "goldenrod_station": [
+  [
+   707,
+   "METATILE_BattleTowerInner_Door"
+  ],
+  [
+   854,
+   null
+  ]
+ ],
+ "goldenrod_underground_rocket": [
+  [
+   683,
+   "METATILE_GreenHouses_Elevator"
+  ],
+  [
+   738,
+   null
+  ]
+ ],
+ "goldenrod_underground_storage": [
+  [
+   683,
+   "METATILE_GreenHouses_Elevator"
+  ],
+  [
+   738,
+   null
+  ]
+ ],
+ "goldenrod_underground_tunnel": [
+  [
+   733,
+   null
+  ]
+ ],
+ "house_2": [
+  [
+   695,
+   null
+  ],
+  [
+   696,
+   null
+  ]
+ ],
+ "kanto_pokemon_center": [
+  [
+   828,
+   null
+  ]
+ ],
+ "mahogany_town": [
+  [
+   674,
+   "METATILE_61_azalea_Azalea"
+  ]
+ ],
+ "new_bark_town": [
+  [
+   701,
+   "METATILE_NewBarkTown_Door_Red"
+  ],
+  [
+   715,
+   "METATILE_NewBarkTown_Door_Blue"
+  ],
+  [
+   777,
+   "METATILE_NewBarkTown_Door_Yellow"
+  ]
+ ],
+ "olivine_city": [
+  [
+   786,
+   "METATILE_Olivine_6_Door"
+  ]
+ ],
+ "pokemon_center_white": [
+  [
+   734,
+   null
+  ]
+ ],
+ "port_indoor": [
+  [
+   847,
+   null
+  ]
+ ],
+ "route_32": [
+  [
+   688,
+   null
+  ]
+ ],
+ "ruins_of_alph_outside": [
+  [
+   660,
+   null
+  ],
+  [
+   664,
+   "METATILE_CeruleanCity_Cerulean"
+  ],
+  [
+   803,
+   null
+  ]
+ ],
+ "safari_zone_johto": [
+  [
+   703,
+   "METATILE_Fuchsia_Fuchsia"
+  ],
+  [
+   722,
+   "METATILE_Fuchsia_Red_Door"
+  ]
+ ],
+ "shop_rooftop": [
+  [
+   653,
+   "METATILE_JohtoShop_Door"
+  ]
+ ],
+ "violet_city": [
+  [
+   688,
+   null
+  ],
+  [
+   811,
+   "METATILE_VioletCity_Dojo_Door"
+  ]
+ ],
+ "viridian_city": [
+  [
+   665,
+   null
+  ],
+  [
+   710,
+   null
+  ],
+  [
+   795,
+   "METATILE_ViridianCity_Viridian_Door"
+  ]
+ ]
+}
