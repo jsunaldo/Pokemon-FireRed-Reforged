@@ -35,13 +35,22 @@ GROUPS = ("gMapGroup_JohtoHnS", "gMapGroup_JohtoHnSInterior", "gMapGroup_JohtoHn
 START = ("OlivineCity_PortOutside", 15, 7)
 # --region hoenn (v3-hoenn-side): the Hoenn groups, starting outside the Littleroot player's house.
 HOENN_GROUPS = ("gMapGroup_Hoenn", "gMapGroup_HoennInterior1", "gMapGroup_HoennInterior2", "gMapGroup_HoennInterior3")
-HOENN_START = ("LittlerootTown", 8, 9)
+HOENN_START = ("SlateportCity_Harbor", 10, 13)   # the S.S. Tidal arrival (src/seagallop.c)
 
 DIRS = (((1, 0), "E"), ((-1, 0), "W"), ((0, -1), "N"), ((0, 1), "S"))
 PASSABLE_GFX = {"OBJ_EVENT_GFX_ITEM_BALL", "OBJ_EVENT_GFX_ROCK_SMASH_ROCK", "OBJ_EVENT_GFX_CUT_TREE", "OBJ_EVENT_GFX_WHIRLPOOL",
                 "OBJ_EVENT_GFX_INVISIBLE", "OBJ_EVENT_GFX_PUSHABLE_BOULDER", "OBJ_EVENT_GFX_FOSSIL", "OBJ_EVENT_GFX_OLD_AMBER"}
 LEGEND_GFX = {"OBJ_EVENT_GFX_HO_OH", "OBJ_EVENT_GFX_LUGIA", "OBJ_EVENT_GFX_CELEBI", "OBJ_EVENT_GFX_SUICUNE", "OBJ_EVENT_GFX_ENTEI", "OBJ_EVENT_GFX_RAIKOU"}
 ICE = {0x23}
+
+
+SURF_FLAT = False   # Hoenn: IsElevationMismatchAt() is false against map elevation 0/15, so a surfer walks onto flat bridge/shore tiles and stays surfing
+
+
+def set_region(region):
+    global GROUPS, START, SURF_FLAT
+    if region == "hoenn":
+        GROUPS, START, SURF_FLAT = HOENN_GROUPS, HOENN_START, True
 
 
 def johto_maps():
@@ -84,13 +93,17 @@ class M:
 PUZZLES = HERE / "puzzle_patches.json"
 
 
-def apply_puzzles(w):
+def apply_puzzles(w, scenario=None):
     """puzzle_patches.json: the OPEN state of every gym puzzle, the way virtual_warps.json models warp scripts.
       block: [x, y]          tile that is a fall / pit (stepping on it sends the player back, so it is never walked through)
       set:   [x, y, mid, imp] a setmetatile done by a script once the puzzle is solved (bridges)"""
     if not PUZZLES.exists():
         return
-    for name, p in json.loads(PUZZLES.read_text()).get("maps", {}).items():
+    data = json.loads(PUZZLES.read_text())
+    items = list(data.get("maps", {}).items())
+    if scenario:
+        items += [(scenario[0], data["scenarios"][scenario[0]][scenario[1]])]
+    for name, p in items:
         m = w.by_name.get(name)
         if m is None:
             continue
@@ -103,13 +116,13 @@ def apply_puzzles(w):
 
 
 class World:
-    def __init__(self, npcs="block", virtual=None, boulders_pass=True, puzzles=True):
+    def __init__(self, npcs="block", virtual=None, boulders_pass=True, puzzles=True, scenario=None):
         names = johto_maps()
         self.maps = [M(i, n) for i, n in enumerate(names)]
         self.by_name = {m.name: m for m in self.maps}
         self.by_id = {m.mj["id"]: m for m in self.maps}
         if puzzles:
-            apply_puzzles(self)
+            apply_puzzles(self, scenario)
         self.npcs = npcs
         self.boulders_pass = boulders_pass
         self.virtual = virtual or []
@@ -183,7 +196,7 @@ class World:
                 st = (m2, nx, ny, z, True)
             elif te == 3:
                 st = (m2, nx, ny, 3, False)
-            elif te == 1 or (te in (0, 15) and (nx, ny) in m2.warp_at):
+            elif te == 1 or (te in (0, 15) and ((nx, ny) in m2.warp_at or SURF_FLAT)):
                 st = (m2, nx, ny, z, True)     # water-level (elev 1) land/warp tiles: no elevation mismatch, so no CanStopSurfing; still surfing
             else:
                 return []
@@ -308,6 +321,7 @@ class World:
                     q.append((m2, nx, ny, nz, ns))
         res = Result(self, tiles, warp_tiles, warp_hit, arrivals)
         res.via = via
+        res.seen = seen
         res.par = par
         res.covered = {tuple(v["covers"]) for v in self.virtual if v["name"] in vfired and "covers" in v}
         return res
@@ -358,6 +372,25 @@ class Result:
     def warp_ok(self, m, wi):
         """strict: the warp tile was stepped onto (or entered through its door) from a reached tile"""
         return (m.i, wi) in self.warp_hit or (m.name, wi) in self.covered
+
+
+def scenarios():
+    if not PUZZLES.exists():
+        return []
+    return [(m, n) for m, d in json.loads(PUZZLES.read_text()).get("scenarios", {}).items() for n in d]
+
+
+class Union(Result):
+    """reach of the base world plus every puzzle scenario (switch-toggled states): a tile / warp counts as reached in any of them."""
+    def __init__(self, base, others):
+        from collections import defaultdict as dd
+        tiles = dd(set)
+        for r in [base] + others:
+            for k, v in r.tiles.items():
+                tiles[k] |= v
+        Result.__init__(self, base.w, tiles, base.warp_tiles, set().union(*[r.warp_hit for r in [base] + others]), base.arrivals)
+        self.covered = set().union(*[r.covered for r in [base] + others])
+        self.via, self.par, self.seen = base.via, base.par, base.seen
 
 
 def classify(o):
@@ -451,10 +484,12 @@ def elevator_virtual():
     return out
 
 
-def load_virtual():
+def load_virtual(hoenn=False):
     p = HERE / "virtual_warps.json"
     v = json.loads(p.read_text())["warps"] if p.exists() else []
-    return v + elevator_virtual()
+    if hoenn:
+        return [e for e in v if e.get("region") == "hoenn"]
+    return [e for e in v if e.get("region") != "hoenn"] + elevator_virtual()
 
 
 def summarize(out, label=""):
@@ -478,15 +513,17 @@ def main(argv=None):
     ap.add_argument("--start", help="MapName,x,y override of the start tile")
     ap.add_argument("-v", action="store_true")
     a = ap.parse_args(argv)
-    global GROUPS, START
-    if a.region == "hoenn":
-        GROUPS, START = HOENN_GROUPS, HOENN_START
+    set_region(a.region)
+    global START
     if a.start:
         n, x, y = a.start.split(",")
         START = (n, int(x), int(y))
-    virt = [] if (a.no_virtual or a.region == "hoenn") else load_virtual()
+    virt = [] if a.no_virtual else load_virtual(a.region == "hoenn")
     w = World(npcs=a.npcs, virtual=virt)
     res = w.run([START])
+    others = [World(npcs=a.npcs, virtual=virt, scenario=sc).run([START]) for sc in scenarios()] if a.region == "hoenn" else []
+    if others:
+        res = Union(res, others)
     out = report(w, res)
     out["npcs"] = a.npcs
     out["pockets"] = pockets(w, res)

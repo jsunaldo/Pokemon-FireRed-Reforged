@@ -1,0 +1,64 @@
+#!/usr/bin/env python3
+"""hoenn_virtual.py - writes the Hoenn entries (region: hoenn) of virtual_warps.json, the warp-driving scripts the BFS cannot read
+from map data (v3-hoenn-reach). Python 3.9.  Run: python3 tools_hns/reach/hoenn_virtual.py (idempotent)."""
+import json, re
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parents[1]
+VW = HERE / "virtual_warps.json"
+
+
+def mj(n):
+    return json.loads((ROOT / "data/maps" / n / "map.json").read_text())
+
+
+def v(name, sm, sx, sy, dm, dx, dy, covers=None, consume=False):
+    e = {"region": "hoenn", "name": name, "src_map": sm, "src_x": sx, "src_y": sy, "dst_map": dm, "dst_x": dx, "dst_y": dy}
+    if covers:
+        e["covers"] = covers
+    if consume:
+        e["consume"] = True
+    return e
+
+
+def petalburg():
+    """Gym door signs: PetalburgCity_Gym_EventScript_*RoomDoor = setvar VAR_0x8008 x / VAR_0x8009 y then warpdoor (the doors open once the
+    room's trainers are beaten; all eight are opened by the Set*RoomDoorMetatiles patch in puzzle_patches.json)."""
+    text = (ROOT / "data/maps/PetalburgCity_Gym/scripts.inc").read_text()
+    m = mj("PetalburgCity_Gym")
+    out = []
+    for b in m["bg_events"]:
+        s = b.get("script") or ""
+        if not s.endswith("RoomDoor"):
+            continue
+        mm = re.search(re.escape(s) + r"::\n((?:[ \t]+.*\n)*)", text)
+        x8 = int(re.search(r"VAR_0x8008, (\d+)", mm.group(1)).group(1))
+        y8 = int(re.search(r"VAR_0x8009, (\d+)", mm.group(1)).group(1))
+        wi = [i for i, w in enumerate(m["warp_events"]) if (w["x"], w["y"]) == (b["x"], b["y"])]
+        out.append(v("PetalburgGymDoor_%d_%d" % (b["x"], b["y"]), "PetalburgCity_Gym", b["x"], b["y"] + 1, "PetalburgCity_Gym", x8, y8,
+                     covers=["PetalburgCity_Gym", wi[0]] if wi else None))
+    return out
+
+
+def build():
+    out = [
+        # Mossdeep Steven's house: Steven flies the player to Sootopolis (data/scripts/hoenn_cast.inc, StevenFly)
+        v("StevenFlight", "MossdeepCity_StevensHouse", 5, 6, "SootopolisCity", 43, 32),
+        # cable car (data/scripts/hoenn_reach.inc): the attendant, both stations
+        v("CableCarUp", "Route112_CableCarStation", 6, 7, "MtChimney_CableCarStation", 6, 7),
+        v("CableCarDown", "MtChimney_CableCarStation", 6, 7, "Route112_CableCarStation", 6, 7),
+    ]
+    out += petalburg()
+    return out
+
+
+def main():
+    d = json.loads(VW.read_text())
+    keep = [e for e in d["warps"] if e.get("region") != "hoenn"]
+    d["warps"] = keep + build()
+    VW.write_text(json.dumps(d, indent=1) + "\n")
+    print("virtual warps (hoenn):", len(d["warps"]) - len(keep))
+
+
+main()

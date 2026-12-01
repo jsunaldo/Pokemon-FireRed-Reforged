@@ -4,8 +4,11 @@ import sys
 sys.path.insert(0, str(__import__('pathlib').Path(__file__).resolve().parent))
 import region_reach as R
 def main(a):
+    a = list(a)
+    if '--hoenn' in a:
+        a.remove('--hoenn'); R.set_region('hoenn'); R.START = ('SlateportCity_Harbor', 10, 13)
     name = a[0]
-    w = R.World(npcs='block', virtual=R.load_virtual())
+    w = R.World(npcs='block', virtual=R.load_virtual(R.GROUPS == R.HOENN_GROUPS))
     res = w.run([R.START])
     m = w.by_name[name]
     x0, y0, x1, y1 = (int(v) for v in a[1:5]) if len(a) >= 5 else (0, 0, m.W - 1, m.H - 1)

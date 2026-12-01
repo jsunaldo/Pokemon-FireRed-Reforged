@@ -1087,6 +1087,7 @@ EventScript_ResetAllMapFlags::
 	.include "data/scripts/johto_babies.inc"
 	.include "data/scripts/rocket_arc.inc"
 	.include "data/scripts/johto_reach.inc"
+	.include "data/scripts/hoenn_reach.inc"
 	.include "data/scripts/johto_legends.inc"
 	.include "data/scripts/johto_beast_story.inc"
 	.include "data/scripts/johto_cast.inc"
