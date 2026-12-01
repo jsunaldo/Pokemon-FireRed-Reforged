@@ -35,5 +35,8 @@
  "METATILE_MauvilleGym_RedBeamV1_On": 709,
  "METATILE_MauvilleGym_RedBeamV2_On": 710,
  "METATILE_PetalburgGym_RoomEntrance_Left": 775,
- "METATILE_PetalburgGym_RoomEntrance_Right": 776
+ "METATILE_PetalburgGym_RoomEntrance_Right": 776,
+ "METATILE_SootopolisGym_Ice_Broken": 723,
+ "METATILE_SootopolisGym_Ice_Cracked": 724,
+ "METATILE_SootopolisGym_Stairs": 644
 }

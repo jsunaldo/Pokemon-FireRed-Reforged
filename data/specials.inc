@@ -473,4 +473,5 @@ gSpecials::
 	def_special ResetHoennLeagueProgress
 	def_special SuicuneShimmerBlend
 	def_special HoennBadgeCountSpecial
+	def_special SetSootopolisGymCrackedIceMetatiles
 gSpecialsEnd::

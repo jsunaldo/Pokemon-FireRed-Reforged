@@ -23,6 +23,8 @@ SPEC = {
     "EverGrandeCity_ChampionsRoom": [r"\w+_EventScript_SetExitDoorOpen"],
     "MeteorFalls_1F_1R": [r"\w+_EventScript_OpenStevensCave"],
     "Route110_TrickHousePuzzle1": [r"\w+_EventScript_OpenDoor"],
+    # Sootopolis gym: all three ice-stair pairs open once every ice tile of the room below is cracked (ice-room solvability: hoenn_gates.py / icepath.py)
+    "SootopolisCity_Gym_1F": [r"SootopolisCity_Gym_1F_EventScript_(CheckSetStairMetatiles|OpenFirstAndSecondStairs|OpenFirstStairs)"],
 }
 SCENARIOS = {"MauvilleCity_Gym": {"alt": [r"MauvilleCity_Gym_EventScript_SetAltBarriers"]}}
 
