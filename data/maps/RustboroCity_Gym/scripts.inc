@@ -133,7 +133,7 @@ RustboroCity_Gym_Text_ReceivedStoneBadge:
 RustboroCity_Gym_Text_StoneBadgeInfoTakeThis:
 	.string "The STONE BADGE heightens the ATTACK\n"
 	.string "power of your POKéMON.\p"
-	.string "With the MACHETE in your pack, you can\n"
+	.string "With the MACHETE in hand, you can\n"
 	.string "cut down small trees outside battle.\p"
 	.string "Please take this with you, too.$"
 
