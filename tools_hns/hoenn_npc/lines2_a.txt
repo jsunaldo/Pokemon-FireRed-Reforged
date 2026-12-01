@@ -1,0 +1,113 @@
+# Pass 2 Hoenn NPC lines (batch A: Dewford .. Lilycove city). Grammar: see hnpc_lines2.py
+== DewfordTown:TrendyPhraseBoy
+T =I used to coin a new catchphrase every week and the whole island repeated it.|Now the island just repeats the tide tables. Tough crowd.
+== DewfordTown_Hall:Girl
+T =Everyone on DEWFORD ends up in this HALL sooner or later.|The best gossip comes in with the ferry.
+== DewfordTown_Hall:Woman
+T =I'm teaching my POKéMON to stay as calm as the tide.|So far it only stays calm when I'm holding a snack.
+== DewfordTown_Hall:Man
+T =I had a phrase everybody on the island said back to me.|These days I only say "nice day," and it still works.
+== DewfordTown_Hall:ExpertM
+T =The ferry brings visitors from far away now.|They all ask where to find the cave. I tell them to mind the tide.
+== DewfordTown_Hall:Twin
+T =Is the mainland as big as they say?|I want to ride the ferry all the way to the end of the sea!
+== DewfordTown_Hall:LittleBoy
+T =I collect shells from the beach.|I have a whole box!|You can look, but no touching!
+== DewfordTown_Hall:SchoolKidM
+T =These paintings are all of the sea.|I like the stormy one best. It makes the HALL feel cozy.
+== DewfordTown_Hall:PsychicM
+T =I sense a strong aura around you.|You've fought many tough battles, far from here.
+== FallarborTown_Mart:NpcStub4
+T =I came to FALLARBOR to learn from the old trainers.|A move only sticks after a hundred tries.
+== FallarborTown_MoveRelearnersHouse:MoveRelearner
+T =I ran a MOVE RELEARNER shop for years.|My eyes are tired now, so the shop is closed.|A nap beats a long line of customers.
+== FortreeCity_DecorationShop:ClerkDesks
+T =We used to sell desks, rugs and little dolls to decorate hideouts with.|The craze has faded. Now it's mostly collectors.
+== FortreeCity_DecorationShop:ClerkChairs
+T =Chairs, cushions and mats, all handmade in FORTREE.|Hideout building used to be the rage. Now I just sit on the stock.
+== FortreeCity_House1:Trader
+T =I used to swap POKéMON with every traveler who passed through.|These days I trade stories instead, and they last longer.
+== FortreeCity_House2:NpcStub1
+F tutor MOVETUTOR_DREAM_EATER
+intro=Zzz... Oh! Hello. I study dreams for a living.|I can teach one POKéMON DREAM EATER.|It only works on a sleeping foe, mind you.|Interested?
+which=Which POKéMON should learn it?
+declined=A dream deferred is a dream kept. Come back whenever you like.
+taught=DREAM EATER feeds on a sleeper's dreams.|Pair it with a move that puts foes to sleep.
+== FortreeCity_House4:Boy
+T =My favorite POKéMON are the birds.|WINONA's flyers glide over the treehouses every morning.|I time my breakfast to them.
+== LavaridgeTown:EggWoman
+T =I used to keep EGGS warm in the hot sand by the springs.|The sand did more than any blanket.|Now I just sit and soak.
+== LavaridgeTown_House:NpcStub2
+F tutor MOVETUTOR_MIMIC
+intro=Heehee! I copy everything I see.|I can teach one POKéMON to MIMIC too.|It copies the last move its foe used.|Want to try?
+which=Which POKéMON should learn it?
+declined=Aww. Okay! Come back and I'll copy that frown.
+taught=MIMIC works best when you're the second to move.|Watch the foe, then borrow its best trick.
+== LilycoveCity:SchoolKidM
+T =Lots of kids here mix BERRIES into treats for their POKéMON.|The machines sit idle while the CONTESTS are away, so I just snack.
+== LilycoveCity_ContestLobby:NpcStub2
+T =The CONTEST HALL is quiet these days.|I wait by the empty counter anyway, in case it reopens.
+== LilycoveCity_ContestLobby:Blender3Boy
+T =Everyone is waiting for the HALL to open again.|I practice my POKéMON's poses at home until then.
+== LilycoveCity_ContestLobby:NpcStub9
+T =I'm going to make my POKéMON the cutest ever.|Once the CONTESTS return, that is.
+== LilycoveCity_ContestLobby:NpcStub14
+T =Oh, my. You look like a seasoned TRAINER.|Have you ever watched a CONTEST?|They're a different kind of battle.
+== LilycoveCity_ContestLobby:Blender3Girl
+T =I wonder what the next show will be like.|I'll wear my best ribbon when it starts.
+== LilycoveCity_ContestLobby:LittleGirl
+T =The lady at the counter says the CONTESTS are on a break.|I asked how long.|She said "a while." That's no answer!
+== LilycoveCity_ContestLobby:SignStub0
+T =The treat machine here is switched off.|A note says CONTESTS are on hiatus.
+== LilycoveCity_ContestLobby:SignStub1
+T =The machine is quiet.|The note beside it is only a smiley face.
+== LilycoveCity_ContestLobby:SignStub2
+T =A framed spot on the wall is empty.|It was for the last winner. The HALL is on hiatus.
+== LilycoveCity_ContestLobby:SignStub3
+T =The frame here is empty.|A tag reads: Reserved for the next winner.
+== LilycoveCity_ContestLobby:SignStub4
+T =An empty frame hangs here.|It smells of fresh polish.
+== LilycoveCity_ContestLobby:SignStub5
+T =The record board is blank for now.|CONTESTS are on hiatus.
+== LilycoveCity_ContestLobby:SignStub6
+T =A blank frame hangs on the wall.|It's waiting for a winner.
+== LilycoveCity_ContestLobby:SignStub7
+T =This frame is empty.|The CONTESTS are on hiatus.
+== LilycoveCity_ContestLobby:SignStub8
+T =The wall here is bare.|Maybe a portrait will hang here someday.
+== LilycoveCity_ContestLobby:SignStub9
+T =The machine is switched off.|A note says it's resting.
+== LilycoveCity_ContestLobby:SignStub10
+T =The machine isn't in use right now.|A BERRY pit sits on top of it.
+== LilycoveCity_ContestLobby:SignStub11
+T =The results board is empty.|The CONTESTS are on hiatus.
+== LilycoveCity_DepartmentStoreRooftop:NpcStub3
+T =The rooftop is my favorite spot.|You can see the whole harbor from here.|The breeze helps me think.
+== LilycoveCity_DepartmentStoreRooftop:SignStub0
+T =It's a VENDING MACHINE.|Every slot is sold out.
+== LilycoveCity_DepartmentStoreRooftop:SignStub1
+T =It's a VENDING MACHINE.|An OUT OF ORDER sign is taped on.
+== LilycoveCity_DepartmentStore_1F:LotteryClerk
+T =Welcome to the LOTTERY CORNER!|Sorry, the drawing box is being repaired.|Please try again another time.
+== LilycoveCity_DepartmentStore_5F:ClerkFarLeft
+T =Welcome! The DOLL shelves are being restocked for the season.|Please check back another day.
+== LilycoveCity_DepartmentStore_5F:ClerkMidLeft
+T =Welcome! We're rearranging the CUSHION display right now.|Thank you for your patience.
+== LilycoveCity_DepartmentStore_5F:ClerkMidRight
+T =Welcome! Our POSTER rolls are all packed away for inventory.|Please come again.
+== LilycoveCity_DepartmentStore_5F:ClerkFarRight
+T =Welcome! The MAT corner is closed while we clean the floor.|Please come again soon.
+== LilycoveCity_House3:GameBoyKid4
+T =I'm saving my best ideas for the next big CONTEST.|They say it'll be back one day!
+== LilycoveCity_House3:PokefanF
+T =Oh, my! You're the KANTO CHAMPION!|I'm sure my kids could learn a thing from you.|I used to mix treats for my POKéMON, but my kids ate most of them.
+== LilycoveCity_House3:GameBoyKid2
+T =We swap stories about our POKéMON all day long.|My record for the longest story is one whole afternoon.
+== LilycoveCity_House3:GameBoyKid3
+T =I'm trying to remember which BERRY my POKéMON likes best.|I keep forgetting!
+== LilycoveCity_MoveDeletersHouse:MoveDeleter
+T =Hmm? I used to know a way to make POKéMON forget old moves.|My memory isn't what it was. Sorry!
+== LittlerootTown_BrendansHouse_2F:SignStub0
+T =A PC sits here, humming quietly.|The screen saver shows a drifting WINGULL.
+== LittlerootTown_MaysHouse_2F:SignStub3
+T =A PC sits here.|Its fan whirs softly in the quiet room.

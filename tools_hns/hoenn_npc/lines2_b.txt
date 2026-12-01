@@ -1,0 +1,167 @@
+# Pass 2 batch B: Mauville .. Route
+== MauvilleCity:SchoolKidM
+T =I like TV, but I'd rather watch a real POKéMON battle.|Especially one with a strong TRAINER in it.
+== MauvilleCity:NpcStub9
+T =I'm waiting for someone to practice with.|ROLLOUT looks easy, but it's all about timing.
+== MauvilleCity_GameCorner:CoinsClerk
+T =Welcome to MAUVILLE GAME CORNER.|We're closed for now. The coin machine needs a new part.
+== MauvilleCity_GameCorner:PrizeCornerDolls
+T =The prize counter is closed.|The DOLLS are boxed up and waiting.
+== MauvilleCity_GameCorner:Girl
+T =I won two of the same DOLL here once.|I kept both. They're on my bed now.
+== MauvilleCity_GameCorner:OldMan
+T =The tables are covered up for now.|I used to love the spin of the wheel.|Now I just love the quiet.
+== MauvilleCity_GameCorner:PrizeCornerTMs
+T =The prize counter is closed.|Come back when the CORNER reopens.
+== MauvilleCity_GameCorner:Man
+T =The machines are all switched off.|I'll just sit here a while and remember my lucky streak.
+== MauvilleCity_GameCorner:Maniac
+T =I miss the sound of the reels.|Hurry up and reopen, will you?
+== MauvilleCity_GameCorner:Woman
+T =I picked up a few tips here once.|Now the GAME CORNER is quiet, and so is my wallet.
+== MauvilleCity_GameCorner:SignStub0
+T =The machine is switched off.
+== MauvilleCity_GameCorner:SignStub1
+T =The GAME CORNER is quiet for now.
+== MauvilleCity_GameCorner:SignStub2
+T =The reels are not moving.
+== MauvilleCity_GameCorner:SignStub3
+T =A sign reads: Out of order.
+== MauvilleCity_GameCorner:SignStub4
+T =The machine is covered with a cloth.
+== MauvilleCity_GameCorner:SignStub5
+T =The lights on this machine are off.
+== MauvilleCity_GameCorner:SignStub6
+T =A note taped here reads: Closed for repairs.
+== MauvilleCity_GameCorner:SignStub7
+T =The GAME CORNER is quiet for now.|Nobody is playing today.
+== MauvilleCity_GameCorner:SignStub8
+T =This machine is switched off.
+== MauvilleCity_GameCorner:SignStub9
+T =The reels are still.|The machine is out of order.
+== MauvilleCity_GameCorner:SignStub10
+T =The lights are out on this machine.
+== MauvilleCity_GameCorner:SignStub11
+T =A sign reads: CLOSED FOR NOW.
+== MauvilleCity_GameCorner:SignStub12
+T =The roulette table is covered up.
+== MauvilleCity_GameCorner:SignStub13
+T =The ROULETTE table is closed.
+== MauvilleCity_GameCorner:SignStub14
+T =No one is at this table.
+== MauvilleCity_GameCorner:SignStub15
+T =The wheel is covered with a cloth.
+== MauvilleCity_GameCorner:SignStub16
+T =The table is closed for now.
+== MauvilleCity_GameCorner:SignStub17
+T =A cloth covers the roulette wheel.
+== MauvilleCity_GameCorner:SignStub18
+T =The ball sits still in the roulette wheel.
+== MauvilleCity_GameCorner:SignStub19
+T =The ROULETTE table is closed.|A velvet rope blocks it off.
+== MauvilleCity_GameCorner:SignStub20
+T =No dealer is at this table.
+== MauvilleCity_GameCorner:SignStub21
+T =The wheel is covered with a cloth.
+== MauvilleCity_GameCorner:SignStub22
+T =The table is closed for now.
+== MauvilleCity_GameCorner:SignStub23
+T =A cloth covers the roulette wheel.
+== MauvilleCity_PokemonCenter_1F:Woman1
+T =I love SNORUNT. They're so lively!|I keep one at home. It never sits still.
+== MossdeepCity:NpcStub14
+F tutor MOVETUTOR_MEGA_PUNCH
+intro=Hup! Hup! I train with my fists every day.|I can teach one POKéMON MEGA PUNCH.|It takes strong shoulders and a stronger heart.|Want a lesson?
+which=Which POKéMON will take the lesson?
+declined=No lesson, no gain! Come back when you're ready to hit hard.
+taught=MEGA PUNCH is simple.|Put your whole body behind it and don't flinch!
+== MossdeepCity_GameCorner_1F:OldMan
+T =The GAME CORNER here is closed for now.|Such a shame. I never won anything, but I loved the lights.
+== MossdeepCity_GameCorner_1F:InfoMan
+T =Welcome to the GAME CORNER!|We're not open right now, but do come back another time.
+== MossdeepCity_GameCorner_1F:SignStub1
+T =A board of records hangs here.|It's blank for now.
+== MossdeepCity_GameCorner_1F:SignStub2
+T =A board of records hangs here.|The chalk has all been wiped away.
+== MossdeepCity_House1:BlackBelt
+T =I've been training my POKéMON on the beach all morning.|Strong bonds make strong fighters!
+== MossdeepCity_House4:Woman
+T =My little brother used to build hideouts all over town.|Behind rocks, under bushes. He never came home on time!
+== MossdeepCity_House4:NinjaBoy
+T =I had hideout spots everywhere on the island.|Now I'm too big to fit in the best one.|I'll find a new one, though!
+== PacifidlogTown_House3:Trader
+T =Check out this sketch of a rare dragon!|I caught one once to celebrate my birthday.|It was priceless.
+== PacifidlogTown_House5:MirageIslandWatcher
+T =I scan the horizon every day for a glimpse of MIRAGE ISLAND.|Some days the sea gives nothing back.
+== PacifidlogTown_PokemonCenter_1F:NpcStub4
+T =I teach nothing here these days.|But I'll gladly talk about the old battles of this coast.
+== PetalburgCity_PokemonCenter_1F:NpcStub1
+T =I collect stories of TRAINERS from all over the world.|Yours must be a long one, I'd bet!
+== Route104_PrettyPetalFlowerShop:WailmerPailGirl
+T =I water the flowers every morning.|A little care makes them bloom.
+== Route110:SignStub11
+T =THE BEST RECORD TO DATE...|Nobody has set a record on the board yet.
+== Route111:Hiker
+T =There's a tower of sand out here, they say.|It comes and goes with the wind.|I call it the MIRAGE TOWER.
+== Route113_GlassWorkshop:GlassWorker
+T =Glass is made from ash and fire.|Hot work, but I love it.
+== Route119_WeatherInstitute_2F:WeatherScientist
+T =Thanks to you, we're safe!|We study how weather changes the world around us.
+== Route124_DivingTreasureHuntersHouse:TreasureHunter
+T =I'm the TREASURE HUNTER!|I gather treasures from the deep sea.|Some days I come home with nothing.
+== RustboroCity_DevonCorp_2F:PokenavScientist
+T =I'm an engineer at DEVON.|I used to work on a handheld navigation gadget.|It never left the drawing board.
+== RustboroCity_DevonCorp_2F:FossilScientist
+T =Our research on ancient POKéMON continues here.|It's a slow, careful business.
+== RustboroCity_Flat1_2F:WaldasDad
+T =Welcome to the PEPPER household.|I'm a new father, and raising a child is all new to me.
+== RustboroCity_House1:Trader
+T =My NUMEL is my little explorer.|We go everywhere together.
+== SlateportCity:DecorClerk
+T =Our shop is tidying its shelves.|Please check back another time.
+== SlateportCity:DollClerk
+T =We're out of dolls today.|Everyone wanted a WAILMER one!
+== SlateportCity:EffortRibbonWoman
+T =Oh, what a well-trained team!|You must have worked hard, every one of them.
+== SlateportCity:BerryPowderClerk
+T =BERRIES can be crushed into powder to make medicine.|I'm still working out the recipes.
+== SlateportCity:SignStub12
+T =BERRY CRUSH RANKINGS|The board is blank for now.
+== SlateportCity_NameRatersHouse:NameRater
+F namer
+intro=Hi, hi! I'm the NAME RATER!|A good nickname is a sign of love.|Want me to rate a POKéMON's nickname?
+== SlateportCity_PokemonFanClub:NpcStub2
+T =I used to interview people for TV.|Now I just enjoy a good chat about POKéMON.
+== SlateportCity_PokemonFanClub:Chairman
+T =I'm the CHAIRMAN of this FAN CLUB.|With CONTESTS on hiatus, we just swap POKéMON stories.
+== SlateportCity_PokemonFanClub:NpcStub8
+F tutor MOVETUTOR_METRONOME
+intro=I once taught a very showy move.|I can teach one POKéMON METRONOME.|It wags a finger and calls a random move.|Care to try?
+which=Which POKéMON should learn it?
+declined=Suit yourself! The show can wait.
+taught=METRONOME is all about showmanship.|You never know what move you'll get. That's the fun!
+== SootopolisCity_House6:Woman
+T =Hello! You're our first guest in a good while.|Please make yourself at home.
+== SootopolisCity_LotadAndSeedotHouse:LotadBrother
+T =I love, I mean love, big LOTAD!|My big brother says SEEDOT is bigger.|But everyone knows LOTAD is bigger.
+== SootopolisCity_LotadAndSeedotHouse:SeedotBrother
+T =I love big SEEDOT. The bigger the better.|My little brother says LOTAD is bigger.|That's silly! SEEDOT is bigger.
+== SootopolisCity_LotadAndSeedotHouse:SignStub0
+T =SEEDOT SIZE RECORD|The board is blank. Be the first!
+== SootopolisCity_LotadAndSeedotHouse:SignStub1
+T =LOTAD SIZE RECORD|The board is blank. Be the first!
+== SootopolisCity_PokemonCenter_1F:NpcStub3
+F tutor MOVETUTOR_COUNTER
+intro=I once taught a ferocious move.|I can teach one POKéMON COUNTER.|It takes a hit and returns it, doubled.|Want to learn it?
+which=Which POKéMON will learn it?
+declined=Strength and spirit go together. Come back when you have both.
+taught=COUNTER only works against physical hits.|Wait, endure it, then answer back.
+== VerdanturfTown_FriendshipRatersHouse:FriendshipRater
+F friend
+intro=I can tell how a POKéMON feels just by looking at it.|Let me see your first one.
+== VerdanturfTown_PokemonCenter_1F:NpcStub3
+F tutor MOVETUTOR_SWORDS_DANCE
+intro=I once taught a sharp, dancing move.|I can teach one POKéMON SWORDS DANCE.|It sharpens the body for a fierce attack.|Care to learn it?
+which=Which POKéMON should learn it?
+declined=The blade is patient. Come back anytime.
+taught=SWORDS DANCE raises ATTACK sharply.|Use it once, and every hit lands harder.
