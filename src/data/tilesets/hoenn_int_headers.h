@@ -76,6 +76,17 @@ const struct Tileset gTileset_HoennIntEliteFourBuilding =
     .callback = InitTilesetAnim_HoennIntEliteFourBuilding,
 };
 
+const struct Tileset gTileset_HoennIntEliteFourBuildingSteven =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_HoennIntEliteFourBuilding,
+    .palettes = gTilesetPalettes_HoennIntEliteFourBuildingSteven,
+    .metatiles = gMetatiles_HoennIntEliteFourBuilding,
+    .metatileAttributes = gMetatileAttributes_HoennIntEliteFourBuilding,
+    .callback = InitTilesetAnim_HoennIntEliteFourBuilding,
+};
+
 const struct Tileset gTileset_HoennIntFacilityBuilding =
 {
     .isCompressed = TRUE,

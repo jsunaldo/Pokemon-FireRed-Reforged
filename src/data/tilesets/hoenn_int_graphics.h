@@ -146,6 +146,26 @@ const u16 gTilesetPalettes_HoennIntEliteFourBuilding[][16] =
     INCBIN_U16("data/tilesets/secondary/hoenn_int_elite_four_building/palettes/15.gbapal"),
 };
 
+const u16 gTilesetPalettes_HoennIntEliteFourBuildingSteven[][16] =
+{
+    INCBIN_U16("data/tilesets/secondary/hoenn_int_elite_four_building_steven/palettes/00.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/hoenn_int_elite_four_building_steven/palettes/01.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/hoenn_int_elite_four_building_steven/palettes/02.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/hoenn_int_elite_four_building_steven/palettes/03.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/hoenn_int_elite_four_building_steven/palettes/04.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/hoenn_int_elite_four_building_steven/palettes/05.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/hoenn_int_elite_four_building_steven/palettes/06.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/hoenn_int_elite_four_building_steven/palettes/07.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/hoenn_int_elite_four_building_steven/palettes/08.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/hoenn_int_elite_four_building_steven/palettes/09.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/hoenn_int_elite_four_building_steven/palettes/10.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/hoenn_int_elite_four_building_steven/palettes/11.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/hoenn_int_elite_four_building_steven/palettes/12.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/hoenn_int_elite_four_building_steven/palettes/13.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/hoenn_int_elite_four_building_steven/palettes/14.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/hoenn_int_elite_four_building_steven/palettes/15.gbapal"),
+};
+
 const u32 gTilesetTiles_HoennIntFacilityBuilding[] = INCBIN_U32("data/tilesets/secondary/hoenn_int_facility_building/tiles.4bpp.lz");
 const u16 gTilesetPalettes_HoennIntFacilityBuilding[][16] =
 {
