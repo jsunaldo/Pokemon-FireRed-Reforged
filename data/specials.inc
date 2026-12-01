@@ -474,4 +474,6 @@ gSpecials::
 	def_special SuicuneShimmerBlend
 	def_special HoennBadgeCountSpecial
 	def_special SetSootopolisGymCrackedIceMetatiles
+	def_special RotatingGate_InitPuzzle
+	def_special RotatingGate_InitPuzzleAndGraphics
 gSpecialsEnd::

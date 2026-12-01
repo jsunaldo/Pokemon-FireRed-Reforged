@@ -47,6 +47,7 @@
 #include "start_menu.h"
 #include "tileset_anims.h"
 #include "trainer_pokemon_sprites.h"
+#include "rotating_gate.h"
 #include "vs_seeker.h"
 #include "wild_encounter.h"
 #include "constants/cable_club.h"
@@ -2166,6 +2167,7 @@ static void InitObjectEventsLocal(void)
 static void ReloadObjectsAndRunReturnToFieldMapScript(void)
 {
     SpawnObjectEventsOnReturnToField(0, 0);
+    RotatingGate_InitPuzzleAndGraphics();
     ResetFollowerPokemon();
     TryShowChampionAce();
     Randomizer_TryGrantNationalDex(); // after any Quest Log reload of the save

@@ -1,6 +1,6 @@
 """Resolve FLAG_/VAR_/ITEM_ constants from the worktree headers via the C preprocessor."""
 import re, subprocess, os
-WT = '/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/wt-htrain'
+WT = '/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/wt-hpuz'
 _cache = {}
 def val(*names):
     todo = [n for n in names if n not in _cache]

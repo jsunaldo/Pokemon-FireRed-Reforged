@@ -1,9 +1,9 @@
 #!/bin/zsh
 # Rebuild the E4-round-2 harness clone from the worktree (clean rebuild; rsync keeps stale mtimes).
 set -e
-H=/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/htrain
+H=/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/hpuz
 rm -rf $H/clone && mkdir $H/clone
-rsync -a --exclude .git --exclude build --exclude '/*.gba' --exclude '/*.elf' --exclude '/*.map' --exclude '*.o' "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/wt-htrain/" $H/clone/
+rsync -a --exclude .git --exclude build --exclude '/*.gba' --exclude '/*.elf' --exclude '/*.map' --exclude '*.o' "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/wt-hpuz/" $H/clone/
 cp $H/frl_jtest.c $H/clone/src/
 cd $H/clone
 python3 - <<'PY'
