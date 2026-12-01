@@ -37,9 +37,9 @@ RustboroCity_DevonCorp_2F_Text_BallScientist:
 
 RustboroCity_DevonCorp_2F_Text_PokenavScientist:
 	.string "I'm an engineer at DEVON.\p"
-	.string "I enjoy making gadgets that make\n"
-	.string "life\l"
-	.string "easier for TRAINERS.$"
+	.string "I used to work on a handheld\n"
+	.string "navigation gadget.\p"
+	.string "It never left the drawing board.$"
 
 RustboroCity_DevonCorp_2F_Text_PokemonDreamsScientist:
 	.string "I'm trying to develop a device that\n"

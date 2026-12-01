@@ -54,5 +54,7 @@ FallarborTown_Mart_Text_SellNuggetIFound:
 	.string "seeing as how it has no other use.$"
 
 FallarborTown_Mart_Text_NpcStub4:
-	.string "Moves are like a good routine.\p"
-	.string "You have to keep practicing them.$"
+	.string "I came to FALLARBOR to learn from\n"
+	.string "the old trainers.\p"
+	.string "A move only sticks after a hundred\n"
+	.string "tries.$"

@@ -447,7 +447,7 @@ Route111_Text_GirlNoRoom:
 
 Route111_Text_Hiker:
 	.string "There's a tower of sand out here,\n"
-	.string "they say.\l"
+	.string "they say.\p"
 	.string "It comes and goes with the wind.\p"
 	.string "I call it the MIRAGE TOWER.$"
 

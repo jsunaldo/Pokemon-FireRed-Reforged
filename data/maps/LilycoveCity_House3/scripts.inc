@@ -26,26 +26,25 @@ LilycoveCity_House3_EventScript_Man::
 	end
 
 LilycoveCity_House3_Text_GameBoyKid4:
-	.string "I'm saving up my best ideas for the\p"
-	.string "next big CONTEST. They say it'll be\p"
-	.string "back one day!$"
+	.string "I'm saving my best ideas for the\n"
+	.string "next big CONTEST.\p"
+	.string "They say it'll be back one day!$"
 
 LilycoveCity_House3_Text_PokefanF:
 	.string "Oh, my! You're the KANTO CHAMPION!\p"
-	.string "I'm sure my kids could learn a thing\p"
-	.string "or two from you!\p"
-	.string "I used to cook up all sorts of\n"
-	.string "treats,\p"
-	.string "but these days I just bake for my\n"
-	.string "kids.$"
+	.string "I'm sure my kids could learn a thing\n"
+	.string "from you.\p"
+	.string "I used to mix treats for my POKéMON,\n"
+	.string "but my kids ate most of them.$"
 
 LilycoveCity_House3_Text_GameBoyKid2:
-	.string "We swap stories about our POKéMON\p"
+	.string "We swap stories about our POKéMON\n"
 	.string "all day long.\p"
-	.string "It never gets old!$"
+	.string "My record for the longest story is\n"
+	.string "one whole afternoon.$"
 
 LilycoveCity_House3_Text_GameBoyKid3:
-	.string "I'm trying to remember which BERRY\p"
+	.string "I'm trying to remember which BERRY\n"
 	.string "my POKéMON likes best.\p"
 	.string "I keep forgetting!$"
 

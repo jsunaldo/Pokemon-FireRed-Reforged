@@ -21,14 +21,14 @@ SootopolisCity_LotadAndSeedotHouse_Text_LotadBrother:
 	.string "I love, I mean love, big LOTAD!\p"
 	.string "My big brother says SEEDOT is\n"
 	.string "bigger.\p"
-	.string "But everyone knows LOTAD is bigger!$"
+	.string "But everyone knows LOTAD is bigger.$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_SeedotBrother:
 	.string "I love big SEEDOT. The bigger the\n"
 	.string "better.\p"
 	.string "My little brother says LOTAD is\n"
 	.string "bigger.\p"
-	.string "That's silly! SEEDOT is bigger!$"
+	.string "That's silly! SEEDOT is bigger.$"
 
 SootopolisCity_LotadAndSeedotHouse_Text_SignStub0:
 	.string "SEEDOT SIZE RECORD\p"

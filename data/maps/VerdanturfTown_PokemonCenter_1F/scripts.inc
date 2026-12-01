@@ -22,7 +22,29 @@ VerdanturfTown_PokemonCenter_1F_EventScript_ExpertM::
 	end
 
 VerdanturfTown_PokemonCenter_1F_EventScript_NpcStub3::
-	msgbox VerdanturfTown_PokemonCenter_1F_Text_NpcStub3, MSGBOX_NPC
+	lock
+	faceplayer
+	goto_if_set FLAG_HNPC_VERDANTURFTOWN_POKEMONCENTER_1F_NPCSTUB3, VerdanturfTown_PokemonCenter_1F_EventScript_NpcStub3_Taught
+	msgbox VerdanturfTown_PokemonCenter_1F_Text_NpcStub3Intro, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, VerdanturfTown_PokemonCenter_1F_EventScript_NpcStub3_Declined
+	call EventScript_CanOnlyBeLearnedOnce
+	goto_if_eq VAR_RESULT, NO, VerdanturfTown_PokemonCenter_1F_EventScript_NpcStub3_Declined
+	msgbox VerdanturfTown_PokemonCenter_1F_Text_NpcStub3Which
+	setvar VAR_0x8005, MOVETUTOR_SWORDS_DANCE
+	call EventScript_ChooseMoveTutorMon
+	goto_if_eq VAR_RESULT, FALSE, VerdanturfTown_PokemonCenter_1F_EventScript_NpcStub3_Declined
+	setflag FLAG_HNPC_VERDANTURFTOWN_POKEMONCENTER_1F_NPCSTUB3
+	goto VerdanturfTown_PokemonCenter_1F_EventScript_NpcStub3_Taught
+	end
+
+VerdanturfTown_PokemonCenter_1F_EventScript_NpcStub3_Declined::
+	msgbox VerdanturfTown_PokemonCenter_1F_Text_NpcStub3Declined
+	release
+	end
+
+VerdanturfTown_PokemonCenter_1F_EventScript_NpcStub3_Taught::
+	msgbox VerdanturfTown_PokemonCenter_1F_Text_NpcStub3Taught
+	release
 	end
 
 VerdanturfTown_PokemonCenter_1F_Text_FaithInYourPokemon:
@@ -39,7 +61,22 @@ VerdanturfTown_PokemonCenter_1F_Text_VisitForBattleTent:
 	.string "renovation right now.\p"
 	.string "Or did you come to see somebody?$"
 
-VerdanturfTown_PokemonCenter_1F_Text_NpcStub3:
-	.string "I once taught a sharp, slicing move.\p"
-	.string "Keep at it and it only gets\n"
-	.string "stronger!$"
+VerdanturfTown_PokemonCenter_1F_Text_NpcStub3Intro:
+	.string "I once taught a sharp, dancing move.\p"
+	.string "I can teach one POKéMON SWORDS\n"
+	.string "DANCE.\p"
+	.string "It sharpens the body for a fierce\n"
+	.string "attack.\p"
+	.string "Care to learn it?$"
+
+VerdanturfTown_PokemonCenter_1F_Text_NpcStub3Which:
+	.string "Which POKéMON should learn it?$"
+
+VerdanturfTown_PokemonCenter_1F_Text_NpcStub3Declined:
+	.string "The blade is patient. Come back\n"
+	.string "anytime.$"
+
+VerdanturfTown_PokemonCenter_1F_Text_NpcStub3Taught:
+	.string "SWORDS DANCE raises ATTACK sharply.\p"
+	.string "Use it once, and every hit lands\n"
+	.string "harder.$"

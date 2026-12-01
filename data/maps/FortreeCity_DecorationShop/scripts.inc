@@ -30,10 +30,14 @@ FortreeCity_DecorationShop_Text_BuyingDeskForDolls:
 	.string "poked with splinters.$"
 
 FortreeCity_DecorationShop_Text_ClerkDesks:
-	.string "Sorry, we're between shipments.\p"
-	.string "The shelves are being restocked.$"
+	.string "We used to sell desks, rugs and\n"
+	.string "little dolls to decorate hideouts\l"
+	.string "with.\p"
+	.string "The craze has faded. Now it's mostly\n"
+	.string "collectors.$"
 
 FortreeCity_DecorationShop_Text_ClerkChairs:
-	.string "This shop is closed for the time\n"
-	.string "being.\p"
-	.string "Please look around the treehouses!$"
+	.string "Chairs, cushions and mats, all\n"
+	.string "handmade in FORTREE.\p"
+	.string "Hideout building used to be the\n"
+	.string "rage. Now I just sit on the stock.$"

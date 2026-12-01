@@ -6,6 +6,9 @@ FallarborTown_MoveRelearnersHouse_EventScript_MoveRelearner::
 	end
 
 FallarborTown_MoveRelearnersHouse_Text_MoveRelearner:
-	.string "I'm a retired MOVE TUTOR.\p"
-	.string "I know every move there is, but I'm\n"
-	.string "taking a long rest now.$"
+	.string "I ran a MOVE RELEARNER shop for\n"
+	.string "years.\p"
+	.string "My eyes are tired now, so the shop\n"
+	.string "is closed.\p"
+	.string "A nap beats a long line of\n"
+	.string "customers.$"

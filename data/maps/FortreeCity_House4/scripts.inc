@@ -16,6 +16,7 @@ FortreeCity_House4_Text_BringsWorldCloserTogether:
 	.string "together. I think it's wonderful!$"
 
 FortreeCity_House4_Text_Boy:
-	.string "Go, BIRD POKéMON!\p"
-	.string "I like to watch them glide over the\n"
-	.string "treetops.$"
+	.string "My favorite POKéMON are the birds.\p"
+	.string "WINONA's flyers glide over the\n"
+	.string "treehouses every morning.\p"
+	.string "I time my breakfast to them.$"

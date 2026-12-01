@@ -425,4 +425,5 @@ Route110_Text_ChallengeGuy:
 
 Route110_Text_SignStub11:
 	.string "THE BEST RECORD TO DATE...\p"
-	.string "No one has set a record yet.$"
+	.string "Nobody has set a record on the board\n"
+	.string "yet.$"

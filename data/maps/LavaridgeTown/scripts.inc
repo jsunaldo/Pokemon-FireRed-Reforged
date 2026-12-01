@@ -99,6 +99,7 @@ LavaridgeTown_Text_TownSign:
 	.string "An excellent place for relaxing!”$"
 
 LavaridgeTown_Text_EggWoman:
-	.string "I used to bury EGGS in the hot sand\n"
-	.string "by the springs.\p"
-	.string "Now I just enjoy a good soak.$"
+	.string "I used to keep EGGS warm in the hot\n"
+	.string "sand by the springs.\p"
+	.string "The sand did more than any blanket.\p"
+	.string "Now I just sit and soak.$"

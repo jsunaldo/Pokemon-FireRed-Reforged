@@ -42,42 +42,48 @@ DewfordTown_Hall_EventScript_SignStub1::
 	end
 
 DewfordTown_Hall_Text_Girl:
-	.string "The HALL is where everyone on the\n"
-	.string "island gathers to chat.\p"
-	.string "I come for the sea breeze.$"
+	.string "Everyone on DEWFORD ends up in this\n"
+	.string "HALL sooner or later.\p"
+	.string "The best gossip comes in with the\n"
+	.string "ferry.$"
 
 DewfordTown_Hall_Text_Woman:
-	.string "I'm teaching my POKéMON to be calm\n"
-	.string "like the tide.\p"
-	.string "It's not going well, but it's fun.$"
+	.string "I'm teaching my POKéMON to stay as\n"
+	.string "calm as the tide.\p"
+	.string "So far it only stays calm when I'm\n"
+	.string "holding a snack.$"
 
 DewfordTown_Hall_Text_Man:
-	.string "Island life is slow and easy.\p"
-	.string "It suits an older fellow like me\n"
-	.string "just fine.$"
+	.string "I had a phrase everybody on the\n"
+	.string "island said back to me.\p"
+	.string "These days I only say “nice day,”\n"
+	.string "and it still works.$"
 
 DewfordTown_Hall_Text_ExpertM:
-	.string "I hear the ferry now brings visitors\n"
-	.string "from all over the world.\p"
-	.string "DEWFORD sees a few of them.$"
+	.string "The ferry brings visitors from far\n"
+	.string "away now.\p"
+	.string "They all ask where to find the cave.\n"
+	.string "I tell them to mind the tide.$"
 
 DewfordTown_Hall_Text_Twin:
-	.string "Across the sea...\p"
-	.string "Is the mainland as big as they say?$"
+	.string "Is the mainland as big as they say?\p"
+	.string "I want to ride the ferry all the way\n"
+	.string "to the end of the sea!$"
 
 DewfordTown_Hall_Text_LittleBoy:
 	.string "I collect shells from the beach.\p"
 	.string "I have a whole box!\p"
-	.string "But I'm not sharing them with you!$"
+	.string "You can look, but no touching!$"
 
 DewfordTown_Hall_Text_SchoolKidM:
 	.string "These paintings are all of the sea.\p"
-	.string "I like the stormy one best.$"
+	.string "I like the stormy one best. It makes\n"
+	.string "the HALL feel cozy.$"
 
 DewfordTown_Hall_Text_PsychicM:
 	.string "I sense a strong aura around you.\p"
-	.string "You must have fought many tough\n"
-	.string "battles.$"
+	.string "You've fought many tough battles,\n"
+	.string "far from here.$"
 
 DewfordTown_Hall_Text_SignStub0:
 	.string "It's neatly jammed with books about\n"

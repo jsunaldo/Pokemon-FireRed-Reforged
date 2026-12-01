@@ -54,6 +54,7 @@ LilycoveCity_DepartmentStore_1F_Text_FloorNamesSign:
 @ Unused
 
 LilycoveCity_DepartmentStore_1F_Text_LotteryClerk:
-	.string "The LOTTERY CORNER is closed for\n"
-	.string "now.\p"
-	.string "Please come back another time.$"
+	.string "Welcome to the LOTTERY CORNER!\p"
+	.string "Sorry, the drawing box is being\n"
+	.string "repaired.\p"
+	.string "Please try again another time.$"

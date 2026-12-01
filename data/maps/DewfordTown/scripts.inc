@@ -51,6 +51,8 @@ DewfordTown_Text_OldRodFisherman:
 	.string "pulls.$"
 
 DewfordTown_Text_TrendyPhraseBoy:
-	.string "I like to keep up with what's hip.\p"
-	.string "But on a little island like this,\n"
-	.string "mostly I just watch the waves.$"
+	.string "I used to coin a new catchphrase\n"
+	.string "every week and the whole island\l"
+	.string "repeated it.\p"
+	.string "Now the island just repeats the tide\n"
+	.string "tables. Tough crowd.$"

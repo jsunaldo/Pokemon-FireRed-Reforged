@@ -14,6 +14,6 @@ MossdeepCity_House1_Text_HusbandCanTellPokeblockMonLikes:
 	.string "{POKEBLOCK}S a POKéMON likes at a glance.$"
 
 MossdeepCity_House1_Text_BlackBelt:
-	.string "I've been training my POKéMON on\n"
-	.string "the beach all morning.\p"
+	.string "I've been training my POKéMON on the\n"
+	.string "beach all morning.\p"
 	.string "Strong bonds make strong fighters!$"

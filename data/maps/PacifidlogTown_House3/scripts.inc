@@ -19,4 +19,5 @@ PacifidlogTown_House3_Text_Trader:
 	.string "Check out this sketch of a rare\n"
 	.string "dragon!\p"
 	.string "I caught one once to celebrate my\n"
-	.string "birthday. It was priceless!$"
+	.string "birthday.\p"
+	.string "It was priceless.$"

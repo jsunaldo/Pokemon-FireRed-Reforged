@@ -226,9 +226,10 @@ LilycoveCity_Text_BerryGentlemanNoRoom:
 	.string "Come back when you have room.$"
 
 LilycoveCity_Text_SchoolKidM:
-	.string "People here love making treats for\n"
-	.string "their POKéMON.\p"
-	.string "I'm still learning how.$"
+	.string "Lots of kids here mix BERRIES into\n"
+	.string "treats for their POKéMON.\p"
+	.string "The machines sit idle while the\n"
+	.string "CONTESTS are away, so I just snack.$"
 
 LilycoveCity_Text_Woman1:
 	.string "On our honeymoon, we vowed to see\n"

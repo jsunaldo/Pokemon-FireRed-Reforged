@@ -22,5 +22,5 @@ Route124_DivingTreasureHuntersHouse_Text_ShardTradeBoard:
 Route124_DivingTreasureHuntersHouse_Text_TreasureHunter:
 	.string "I'm the TREASURE HUNTER!\p"
 	.string "I gather treasures from the deep\n"
-	.string "sea.\l"
+	.string "sea.\p"
 	.string "Some days I come home with nothing.$"

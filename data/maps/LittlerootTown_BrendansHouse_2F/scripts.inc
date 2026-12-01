@@ -31,7 +31,9 @@ PlayersHouse_2F_Text_ItsAGameCube:
 	.string "serve as the Controller.$"
 
 LittlerootTown_BrendansHouse_2F_Text_SignStub0:
-	.string "It's a PC. It's switched off.$"
+	.string "A PC sits here, humming quietly.\p"
+	.string "The screen saver shows a drifting\n"
+	.string "WINGULL.$"
 
 LittlerootTown_BrendansHouse_2F_Text_SignStub2:
 	.string "It's a wall clock. It keeps good\n"

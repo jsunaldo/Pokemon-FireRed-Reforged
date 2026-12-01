@@ -22,7 +22,29 @@ SootopolisCity_PokemonCenter_1F_EventScript_Woman::
 	end
 
 SootopolisCity_PokemonCenter_1F_EventScript_NpcStub3::
-	msgbox SootopolisCity_PokemonCenter_1F_Text_NpcStub3, MSGBOX_NPC
+	lock
+	faceplayer
+	goto_if_set FLAG_HNPC_SOOTOPOLISCITY_POKEMONCENTER_1F_NPCSTUB3, SootopolisCity_PokemonCenter_1F_EventScript_NpcStub3_Taught
+	msgbox SootopolisCity_PokemonCenter_1F_Text_NpcStub3Intro, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, SootopolisCity_PokemonCenter_1F_EventScript_NpcStub3_Declined
+	call EventScript_CanOnlyBeLearnedOnce
+	goto_if_eq VAR_RESULT, NO, SootopolisCity_PokemonCenter_1F_EventScript_NpcStub3_Declined
+	msgbox SootopolisCity_PokemonCenter_1F_Text_NpcStub3Which
+	setvar VAR_0x8005, MOVETUTOR_COUNTER
+	call EventScript_ChooseMoveTutorMon
+	goto_if_eq VAR_RESULT, FALSE, SootopolisCity_PokemonCenter_1F_EventScript_NpcStub3_Declined
+	setflag FLAG_HNPC_SOOTOPOLISCITY_POKEMONCENTER_1F_NPCSTUB3
+	goto SootopolisCity_PokemonCenter_1F_EventScript_NpcStub3_Taught
+	end
+
+SootopolisCity_PokemonCenter_1F_EventScript_NpcStub3_Declined::
+	msgbox SootopolisCity_PokemonCenter_1F_Text_NpcStub3Declined
+	release
+	end
+
+SootopolisCity_PokemonCenter_1F_EventScript_NpcStub3_Taught::
+	msgbox SootopolisCity_PokemonCenter_1F_Text_NpcStub3Taught
+	release
 	end
 
 SootopolisCity_PokemonCenter_1F_Text_Gentleman:
@@ -37,6 +59,21 @@ SootopolisCity_PokemonCenter_1F_Text_Woman:
 	.string "Because it's fun to be with\n"
 	.string "POKéMON!$"
 
-SootopolisCity_PokemonCenter_1F_Text_NpcStub3:
+SootopolisCity_PokemonCenter_1F_Text_NpcStub3Intro:
 	.string "I once taught a ferocious move.\p"
-	.string "Strength and spirit go together!$"
+	.string "I can teach one POKéMON COUNTER.\p"
+	.string "It takes a hit and returns it,\n"
+	.string "doubled.\p"
+	.string "Want to learn it?$"
+
+SootopolisCity_PokemonCenter_1F_Text_NpcStub3Which:
+	.string "Which POKéMON will learn it?$"
+
+SootopolisCity_PokemonCenter_1F_Text_NpcStub3Declined:
+	.string "Strength and spirit go together.\n"
+	.string "Come back when you have both.$"
+
+SootopolisCity_PokemonCenter_1F_Text_NpcStub3Taught:
+	.string "COUNTER only works against physical\n"
+	.string "hits.\p"
+	.string "Wait, endure it, then answer back.$"

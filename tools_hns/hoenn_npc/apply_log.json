@@ -2032,5 +2032,43 @@
    "1",
    "FLAG_HNPC_SOOTOPOLISCITY_HOUSE1_BRICKBREAKBLACKBELT"
   ]
+ ],
+ "tutors": [
+  [
+   "FortreeCity_House2",
+   "NpcStub1",
+   "MOVETUTOR_DREAM_EATER",
+   "FLAG_HNPC_FORTREECITY_HOUSE2_NPCSTUB1"
+  ],
+  [
+   "LavaridgeTown_House",
+   "NpcStub2",
+   "MOVETUTOR_MIMIC",
+   "FLAG_HNPC_LAVARIDGETOWN_HOUSE_NPCSTUB2"
+  ],
+  [
+   "MossdeepCity",
+   "NpcStub14",
+   "MOVETUTOR_MEGA_PUNCH",
+   "FLAG_HNPC_MOSSDEEPCITY_NPCSTUB14"
+  ],
+  [
+   "SlateportCity_PokemonFanClub",
+   "NpcStub8",
+   "MOVETUTOR_METRONOME",
+   "FLAG_HNPC_SLATEPORTCITY_POKEMONFANCLUB_NPCSTUB8"
+  ],
+  [
+   "SootopolisCity_PokemonCenter_1F",
+   "NpcStub3",
+   "MOVETUTOR_COUNTER",
+   "FLAG_HNPC_SOOTOPOLISCITY_POKEMONCENTER_1F_NPCSTUB3"
+  ],
+  [
+   "VerdanturfTown_PokemonCenter_1F",
+   "NpcStub3",
+   "MOVETUTOR_SWORDS_DANCE",
+   "FLAG_HNPC_VERDANTURFTOWN_POKEMONCENTER_1F_NPCSTUB3"
+  ]
  ]
 }

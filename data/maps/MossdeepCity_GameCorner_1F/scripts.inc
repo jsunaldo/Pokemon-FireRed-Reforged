@@ -26,18 +26,19 @@ RS_MysteryEventsHouse_Text_DoorIsLocked:
 
 MossdeepCity_GameCorner_1F_Text_OldMan:
 	.string "The GAME CORNER here is closed for\n"
-	.string "now. Such a shame.$"
+	.string "now.\p"
+	.string "Such a shame. I never won anything,\n"
+	.string "but I loved the lights.$"
 
 MossdeepCity_GameCorner_1F_Text_InfoMan:
 	.string "Welcome to the GAME CORNER!\p"
 	.string "We're not open right now, but do\n"
-	.string "come\l"
-	.string "back another time.$"
+	.string "come back another time.$"
 
 MossdeepCity_GameCorner_1F_Text_SignStub1:
-	.string "A board of records hangs here. It's\n"
-	.string "blank for now.$"
+	.string "A board of records hangs here.\p"
+	.string "It's blank for now.$"
 
 MossdeepCity_GameCorner_1F_Text_SignStub2:
-	.string "A board of records hangs here. It's\n"
-	.string "blank for now.$"
+	.string "A board of records hangs here.\p"
+	.string "The chalk has all been wiped away.$"

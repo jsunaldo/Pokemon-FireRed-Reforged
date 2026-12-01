@@ -246,7 +246,7 @@ SlateportCity_Text_Maniac:
 	.string "His house is nearby.$"
 
 SlateportCity_Text_DecorClerk:
-	.string "The shop is tidying its shelves.\p"
+	.string "Our shop is tidying its shelves.\p"
 	.string "Please check back another time.$"
 
 SlateportCity_Text_DollClerk:
@@ -255,8 +255,8 @@ SlateportCity_Text_DollClerk:
 
 SlateportCity_Text_EffortRibbonWoman:
 	.string "Oh, what a well-trained team!\p"
-	.string "You must have gone for it, every\n"
-	.string "one.$"
+	.string "You must have worked hard, every one\n"
+	.string "of them.$"
 
 SlateportCity_Text_BerryPowderClerk:
 	.string "BERRIES can be crushed into powder\n"

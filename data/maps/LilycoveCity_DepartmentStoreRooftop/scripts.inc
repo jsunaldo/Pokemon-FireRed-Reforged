@@ -32,13 +32,15 @@ LilycoveCity_DepartmentStoreRooftop_Text_Man:
 	.string "that I am!$"
 
 LilycoveCity_DepartmentStoreRooftop_Text_NpcStub3:
-	.string "I like to relax on the rooftop.\p"
-	.string "The breeze here is great.$"
+	.string "The rooftop is my favorite spot.\p"
+	.string "You can see the whole harbor from\n"
+	.string "here.\p"
+	.string "The breeze helps me think.$"
 
 LilycoveCity_DepartmentStoreRooftop_Text_SignStub0:
 	.string "It's a VENDING MACHINE.\p"
-	.string "It's sold out of everything.$"
+	.string "Every slot is sold out.$"
 
 LilycoveCity_DepartmentStoreRooftop_Text_SignStub1:
 	.string "It's a VENDING MACHINE.\p"
-	.string "It's out of order right now.$"
+	.string "An OUT OF ORDER sign is taped on.$"

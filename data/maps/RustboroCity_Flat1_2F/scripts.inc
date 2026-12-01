@@ -21,5 +21,4 @@ RustboroCity_Flat1_2F_Text_ComingUpWithMealsIsHard:
 RustboroCity_Flat1_2F_Text_WaldasDad:
 	.string "Welcome to the PEPPER household.\p"
 	.string "I'm a new father, and raising a\n"
-	.string "child\l"
-	.string "is all new to me.$"
+	.string "child is all new to me.$"

@@ -40,7 +40,29 @@ SlateportCity_PokemonFanClub_EventScript_Chairman::
 	end
 
 SlateportCity_PokemonFanClub_EventScript_NpcStub8::
-	msgbox SlateportCity_PokemonFanClub_Text_NpcStub8, MSGBOX_NPC
+	lock
+	faceplayer
+	goto_if_set FLAG_HNPC_SLATEPORTCITY_POKEMONFANCLUB_NPCSTUB8, SlateportCity_PokemonFanClub_EventScript_NpcStub8_Taught
+	msgbox SlateportCity_PokemonFanClub_Text_NpcStub8Intro, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, SlateportCity_PokemonFanClub_EventScript_NpcStub8_Declined
+	call EventScript_CanOnlyBeLearnedOnce
+	goto_if_eq VAR_RESULT, NO, SlateportCity_PokemonFanClub_EventScript_NpcStub8_Declined
+	msgbox SlateportCity_PokemonFanClub_Text_NpcStub8Which
+	setvar VAR_0x8005, MOVETUTOR_METRONOME
+	call EventScript_ChooseMoveTutorMon
+	goto_if_eq VAR_RESULT, FALSE, SlateportCity_PokemonFanClub_EventScript_NpcStub8_Declined
+	setflag FLAG_HNPC_SLATEPORTCITY_POKEMONFANCLUB_NPCSTUB8
+	goto SlateportCity_PokemonFanClub_EventScript_NpcStub8_Taught
+	end
+
+SlateportCity_PokemonFanClub_EventScript_NpcStub8_Declined::
+	msgbox SlateportCity_PokemonFanClub_Text_NpcStub8Declined
+	release
+	end
+
+SlateportCity_PokemonFanClub_EventScript_NpcStub8_Taught::
+	msgbox SlateportCity_PokemonFanClub_Text_NpcStub8Taught
+	release
 	end
 
 SlateportCity_PokemonFanClub_Text_PokemonDontLikeFainting:
@@ -79,6 +101,20 @@ SlateportCity_PokemonFanClub_Text_Chairman:
 	.string "With CONTESTS on hiatus, we just\n"
 	.string "swap POKéMON stories.$"
 
-SlateportCity_PokemonFanClub_Text_NpcStub8:
+SlateportCity_PokemonFanClub_Text_NpcStub8Intro:
 	.string "I once taught a very showy move.\p"
-	.string "Strutting is good for the spirit!$"
+	.string "I can teach one POKéMON METRONOME.\p"
+	.string "It wags a finger and calls a random\n"
+	.string "move.\p"
+	.string "Care to try?$"
+
+SlateportCity_PokemonFanClub_Text_NpcStub8Which:
+	.string "Which POKéMON should learn it?$"
+
+SlateportCity_PokemonFanClub_Text_NpcStub8Declined:
+	.string "Suit yourself! The show can wait.$"
+
+SlateportCity_PokemonFanClub_Text_NpcStub8Taught:
+	.string "METRONOME is all about showmanship.\p"
+	.string "You never know what move you'll get.\n"
+	.string "That's the fun!$"

@@ -56,7 +56,29 @@ MossdeepCity_EventScript_KingsRockBoy_NoRoom::
 	end
 
 MossdeepCity_EventScript_NpcStub14::
-	msgbox MossdeepCity_Text_NpcStub14, MSGBOX_NPC
+	lock
+	faceplayer
+	goto_if_set FLAG_HNPC_MOSSDEEPCITY_NPCSTUB14, MossdeepCity_EventScript_NpcStub14_Taught
+	msgbox MossdeepCity_Text_NpcStub14Intro, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, MossdeepCity_EventScript_NpcStub14_Declined
+	call EventScript_CanOnlyBeLearnedOnce
+	goto_if_eq VAR_RESULT, NO, MossdeepCity_EventScript_NpcStub14_Declined
+	msgbox MossdeepCity_Text_NpcStub14Which
+	setvar VAR_0x8005, MOVETUTOR_MEGA_PUNCH
+	call EventScript_ChooseMoveTutorMon
+	goto_if_eq VAR_RESULT, FALSE, MossdeepCity_EventScript_NpcStub14_Declined
+	setflag FLAG_HNPC_MOSSDEEPCITY_NPCSTUB14
+	goto MossdeepCity_EventScript_NpcStub14_Taught
+	end
+
+MossdeepCity_EventScript_NpcStub14_Declined::
+	msgbox MossdeepCity_Text_NpcStub14Declined
+	release
+	end
+
+MossdeepCity_EventScript_NpcStub14_Taught::
+	msgbox MossdeepCity_Text_NpcStub14Taught
+	release
 	end
 
 MossdeepCity_EventScript_BlackBelt::
@@ -175,7 +197,22 @@ MossdeepCity_Text_KingsRockBoyNoRoom:
 	.string "Oh, your BAG is full.\p"
 	.string "Come back when you have room.$"
 
-MossdeepCity_Text_NpcStub14:
-	.string "I'm training hard with my fists.\p"
-	.string "One day I'll punch through a\n"
-	.string "boulder!$"
+MossdeepCity_Text_NpcStub14Intro:
+	.string "Hup! Hup! I train with my fists\n"
+	.string "every day.\p"
+	.string "I can teach one POKéMON MEGA PUNCH.\p"
+	.string "It takes strong shoulders and a\n"
+	.string "stronger heart.\p"
+	.string "Want a lesson?$"
+
+MossdeepCity_Text_NpcStub14Which:
+	.string "Which POKéMON will take the lesson?$"
+
+MossdeepCity_Text_NpcStub14Declined:
+	.string "No lesson, no gain! Come back when\n"
+	.string "you're ready to hit hard.$"
+
+MossdeepCity_Text_NpcStub14Taught:
+	.string "MEGA PUNCH is simple.\p"
+	.string "Put your whole body behind it and\n"
+	.string "don't flinch!$"

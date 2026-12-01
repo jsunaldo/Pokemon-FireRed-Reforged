@@ -40,5 +40,5 @@ MauvilleCity_PokemonCenter_1F_Text_RecordCornerSoundsFun:
 
 MauvilleCity_PokemonCenter_1F_Text_Woman1:
 	.string "I love SNORUNT. They're so lively!\p"
-	.string "I keep one at home. It never\n"
-	.string "sits still.$"
+	.string "I keep one at home. It never sits\n"
+	.string "still.$"

@@ -35,4 +35,6 @@ LittlerootTown_MaysHouse_2F_Text_SignStub2:
 	.string "time.$"
 
 LittlerootTown_MaysHouse_2F_Text_SignStub3:
-	.string "It's a PC. Nobody has left it on.$"
+	.string "A PC sits here.\p"
+	.string "Its fan whirs softly in the quiet\n"
+	.string "room.$"

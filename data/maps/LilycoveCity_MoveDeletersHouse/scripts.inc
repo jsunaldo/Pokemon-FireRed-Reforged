@@ -6,6 +6,6 @@ LilycoveCity_MoveDeletersHouse_EventScript_MoveDeleter::
 	end
 
 LilycoveCity_MoveDeletersHouse_Text_MoveDeleter:
-	.string "Hmm? I used to know a way to make\p"
+	.string "Hmm? I used to know a way to make\n"
 	.string "POKéMON forget old moves.\p"
 	.string "My memory isn't what it was. Sorry!$"

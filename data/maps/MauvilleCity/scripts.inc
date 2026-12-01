@@ -86,13 +86,13 @@ MauvilleCity_Text_GameCornerSign:
 	.string "MAUVILLE GAME CORNER$"
 
 MauvilleCity_Text_SchoolKidM:
-	.string "I like to watch TV, but I'd rather\p"
-	.string "watch a real POKéMON battle!\p"
-	.string "Especially if a strong TRAINER is in\n"
-	.string "it.$"
+	.string "I like TV, but I'd rather watch a\n"
+	.string "real POKéMON battle.\p"
+	.string "Especially one with a strong TRAINER\n"
+	.string "in it.$"
 
 MauvilleCity_Text_NpcStub9:
-	.string "I'm waiting for someone to practice\p"
+	.string "I'm waiting for someone to practice\n"
 	.string "with.\p"
-	.string "ROLLOUT looks easy, but it's all\p"
+	.string "ROLLOUT looks easy, but it's all\n"
 	.string "about timing.$"

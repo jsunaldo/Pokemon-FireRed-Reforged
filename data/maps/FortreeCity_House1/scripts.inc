@@ -15,7 +15,7 @@ FortreeCity_House1_Text_TradingMemoriesWithOthers:
 	.string "memories with other people.$"
 
 FortreeCity_House1_Text_Trader:
-	.string "I used to trade POKéMON with\n"
-	.string "everyone who came by.\p"
-	.string "Now I just enjoy the view from the\n"
-	.string "trees.$"
+	.string "I used to swap POKéMON with every\n"
+	.string "traveler who passed through.\p"
+	.string "These days I trade stories instead,\n"
+	.string "and they last longer.$"

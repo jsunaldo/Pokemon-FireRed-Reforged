@@ -134,53 +134,68 @@ LilycoveCity_ContestLobby_Text_MadePokeblocksWithFamily:
 	.string "{POKEBLOCK}S if you have more people.$"
 
 LilycoveCity_ContestLobby_Text_NpcStub2:
-	.string "The BLENDER hasn't run in a while.\p"
-	.string "I'm just waiting my turn.$"
+	.string "The CONTEST HALL is quiet these\n"
+	.string "days.\p"
+	.string "I wait by the empty counter anyway,\n"
+	.string "in case it reopens.$"
 
 LilycoveCity_ContestLobby_Text_Blender3Boy:
-	.string "Everyone's waiting for the HALL to\n"
+	.string "Everyone is waiting for the HALL to\n"
 	.string "open again.\p"
-	.string "I'll practice in the meantime.$"
+	.string "I practice my POKéMON's poses at\n"
+	.string "home until then.$"
 
 LilycoveCity_ContestLobby_Text_NpcStub9:
 	.string "I'm going to make my POKéMON the\n"
 	.string "cutest ever.\p"
-	.string "Once the contests return, that is.$"
+	.string "Once the CONTESTS return, that is.$"
 
 LilycoveCity_ContestLobby_Text_NpcStub14:
-	.string "Oh, dear!\p"
-	.string "You look like a seasoned TRAINER.\p"
-	.string "Have you seen many contests?$"
+	.string "Oh, my. You look like a seasoned\n"
+	.string "TRAINER.\p"
+	.string "Have you ever watched a CONTEST?\p"
+	.string "They're a different kind of battle.$"
 
 LilycoveCity_ContestLobby_Text_Blender3Girl:
 	.string "I wonder what the next show will be\n"
-	.string "like.$"
+	.string "like.\p"
+	.string "I'll wear my best ribbon when it\n"
+	.string "starts.$"
 
 LilycoveCity_ContestLobby_Text_LittleGirl:
 	.string "The lady at the counter says the\n"
-	.string "contests are on a break.\p"
-	.string "I'm sad about that.$"
+	.string "CONTESTS are on a break.\p"
+	.string "I asked how long.\p"
+	.string "She said “a while.” That's no\n"
+	.string "answer!$"
 
 LilycoveCity_ContestLobby_Text_SignStub0:
-	.string "The machine is switched off.$"
+	.string "The treat machine here is switched\n"
+	.string "off.\p"
+	.string "A note says CONTESTS are on hiatus.$"
 
 LilycoveCity_ContestLobby_Text_SignStub1:
 	.string "The machine is quiet.\p"
-	.string "Nobody is using it for now.$"
+	.string "The note beside it is only a smiley\n"
+	.string "face.$"
 
 LilycoveCity_ContestLobby_Text_SignStub2:
 	.string "A framed spot on the wall is empty.\p"
-	.string "The contest HALL is on hiatus.$"
+	.string "It was for the last winner. The HALL\n"
+	.string "is on hiatus.$"
 
 LilycoveCity_ContestLobby_Text_SignStub3:
 	.string "The frame here is empty.\p"
-	.string "It's waiting for a new winner.$"
+	.string "A tag reads: Reserved for the next\n"
+	.string "winner.$"
 
 LilycoveCity_ContestLobby_Text_SignStub4:
-	.string "An empty frame hangs here.$"
+	.string "An empty frame hangs here.\p"
+	.string "It smells of fresh polish.$"
 
 LilycoveCity_ContestLobby_Text_SignStub5:
-	.string "The record board is blank for now.$"
+	.string "The record board is blank for now.\p"
+	.string "CONTESTS are on hiatus.$"
 
 LilycoveCity_ContestLobby_Text_SignStub6:
 	.string "A blank frame hangs on the wall.\p"
@@ -188,7 +203,7 @@ LilycoveCity_ContestLobby_Text_SignStub6:
 
 LilycoveCity_ContestLobby_Text_SignStub7:
 	.string "This frame is empty.\p"
-	.string "The contests are on hiatus.$"
+	.string "The CONTESTS are on hiatus.$"
 
 LilycoveCity_ContestLobby_Text_SignStub8:
 	.string "The wall here is bare.\p"
@@ -200,8 +215,9 @@ LilycoveCity_ContestLobby_Text_SignStub9:
 	.string "A note says it's resting.$"
 
 LilycoveCity_ContestLobby_Text_SignStub10:
-	.string "The machine is not in use right now.$"
+	.string "The machine isn't in use right now.\p"
+	.string "A BERRY pit sits on top of it.$"
 
 LilycoveCity_ContestLobby_Text_SignStub11:
 	.string "The results board is empty.\p"
-	.string "The contests are on hiatus.$"
+	.string "The CONTESTS are on hiatus.$"

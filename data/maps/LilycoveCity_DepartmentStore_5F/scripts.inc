@@ -40,22 +40,22 @@ LilycoveCity_DepartmentStore_5F_Text_PlaceFullOfCuteDolls:
 	.string "just for my children.$"
 
 LilycoveCity_DepartmentStore_5F_Text_ClerkFarLeft:
-	.string "Welcome! The DOLL shelves are being\p"
+	.string "Welcome! The DOLL shelves are being\n"
 	.string "restocked for the season.\p"
 	.string "Please check back another day.$"
 
 LilycoveCity_DepartmentStore_5F_Text_ClerkMidLeft:
-	.string "Welcome! We're rearranging the\p"
+	.string "Welcome! We're rearranging the\n"
 	.string "CUSHION display right now.\p"
 	.string "Thank you for your patience.$"
 
 LilycoveCity_DepartmentStore_5F_Text_ClerkMidRight:
-	.string "Welcome! Our POSTER rolls are all\p"
+	.string "Welcome! Our POSTER rolls are all\n"
 	.string "packed away for inventory.\p"
 	.string "Please come again.$"
 
 LilycoveCity_DepartmentStore_5F_Text_ClerkFarRight:
-	.string "Welcome! The MAT corner is closed\p"
+	.string "Welcome! The MAT corner is closed\n"
 	.string "while we clean the floor.\p"
 	.string "Please come again soon.$"
 
