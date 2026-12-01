@@ -1,0 +1,587 @@
+{
+ "general": [
+  {
+   "fr_id": 33,
+   "em_id": 33,
+   "anim": "METATILE_General_Door",
+   "palettes": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "fr_id": 65,
+   "em_id": 65,
+   "anim": "METATILE_General_Door_PokeMart",
+   "palettes": [
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "fr_id": 97,
+   "em_id": 97,
+   "anim": "METATILE_General_Door_PokeCenter",
+   "palettes": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "fr_id": 461,
+   "em_id": 461,
+   "anim": "METATILE_General_Door_Gym",
+   "palettes": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+   ]
+  },
+  {
+   "fr_id": 475,
+   "em_id": 475,
+   "anim": "METATILE_General_Door_Contest",
+   "palettes": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  }
+ ],
+ "dewford": [
+  {
+   "fr_id": 672,
+   "em_id": 549,
+   "anim": "METATILE_Dewford_Door",
+   "palettes": [
+    0,
+    0,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+   ]
+  }
+ ],
+ "ever_grande": [
+  {
+   "fr_id": 669,
+   "em_id": 541,
+   "anim": "METATILE_EverGrande_Door_PokemonLeague",
+   "palettes": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7
+   ]
+  }
+ ],
+ "fallarbor": [
+  {
+   "fr_id": 756,
+   "em_id": 677,
+   "anim": "METATILE_Fallarbor_Door_LightRoof",
+   "palettes": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+   ]
+  },
+  {
+   "fr_id": 798,
+   "em_id": 759,
+   "anim": "METATILE_Fallarbor_Door_DarkRoof",
+   "palettes": [
+    11,
+    11,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+   ]
+  },
+  {
+   "fr_id": 881,
+   "em_id": 876,
+   "anim": "METATILE_Fallarbor_Door_BattleTent",
+   "palettes": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  }
+ ],
+ "int_lilycove": [
+  {
+   "fr_id": 677,
+   "em_id": 813,
+   "anim": "METATILE_Lilycove_Door_SafariZone",
+   "palettes": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+   ]
+  }
+ ],
+ "int_pokemon_center_building": [
+  {
+   "fr_id": 720,
+   "em_id": 612,
+   "anim": "METATILE_PokemonCenter_Door_CableClub",
+   "palettes": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7
+   ]
+  }
+ ],
+ "int_shop_building": [
+  {
+   "fr_id": 743,
+   "em_id": 645,
+   "anim": "METATILE_Shop_Door_Elevator",
+   "palettes": [
+    7,
+    7,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+   ]
+  }
+ ],
+ "lilycove": [
+  {
+   "fr_id": 706,
+   "em_id": 582,
+   "anim": "METATILE_Lilycove_Door",
+   "palettes": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+   ]
+  },
+  {
+   "fr_id": 757,
+   "em_id": 654,
+   "anim": "METATILE_Lilycove_Door_Wooden",
+   "palettes": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+   ]
+  },
+  {
+   "fr_id": 832,
+   "em_id": 780,
+   "anim": "METATILE_Lilycove_Door_DeptStore",
+   "palettes": [
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+   ]
+  },
+  {
+   "fr_id": 839,
+   "em_id": 813,
+   "anim": "METATILE_Lilycove_Door_SafariZone",
+   "palettes": [
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9
+   ]
+  }
+ ],
+ "mauville_a": [
+  {
+   "fr_id": 691,
+   "em_id": 649,
+   "anim": "METATILE_Mauville_Door_CyclingRoad",
+   "palettes": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+   ]
+  },
+  {
+   "fr_id": 726,
+   "em_id": 684,
+   "anim": "METATILE_Mauville_Door",
+   "palettes": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+   ]
+  }
+ ],
+ "mauville_b": [
+  {
+   "fr_id": 687,
+   "em_id": 649,
+   "anim": "METATILE_Mauville_Door_CyclingRoad",
+   "palettes": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+   ]
+  },
+  {
+   "fr_id": 709,
+   "em_id": 684,
+   "anim": "METATILE_Mauville_Door",
+   "palettes": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+   ]
+  },
+  {
+   "fr_id": 870,
+   "em_id": 929,
+   "anim": "METATILE_Mauville_Door_Verdanturf",
+   "palettes": [
+    7,
+    7,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5
+   ]
+  },
+  {
+   "fr_id": 893,
+   "em_id": 972,
+   "anim": null
+  },
+  {
+   "fr_id": 898,
+   "em_id": 980,
+   "anim": "METATILE_Mauville_Door_BattleTent",
+   "palettes": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  }
+ ],
+ "mossdeep": [
+  {
+   "fr_id": 753,
+   "em_id": 673,
+   "anim": "METATILE_Mossdeep_Door",
+   "palettes": [
+    9,
+    9,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "fr_id": 805,
+   "em_id": 749,
+   "anim": "METATILE_Mossdeep_Door_SpaceCenter",
+   "palettes": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+   ]
+  }
+ ],
+ "pacifidlog": [
+  {
+   "fr_id": 654,
+   "em_id": 538,
+   "anim": "METATILE_Pacifidlog_Door",
+   "palettes": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+   ]
+  }
+ ],
+ "petalburg": [
+  {
+   "fr_id": 693,
+   "em_id": 584,
+   "anim": "METATILE_Petalburg_Door_Littleroot",
+   "palettes": [
+    10,
+    10,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7
+   ]
+  },
+  {
+   "fr_id": 694,
+   "em_id": 585,
+   "anim": "METATILE_Petalburg_Door_BirchsLab",
+   "palettes": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+   ]
+  },
+  {
+   "fr_id": 732,
+   "em_id": 647,
+   "anim": "METATILE_Petalburg_Door_Oldale",
+   "palettes": [
+    10,
+    10,
+    9,
+    9,
+    9,
+    9,
+    9,
+    9
+   ]
+  }
+ ],
+ "rustboro": [
+  {
+   "fr_id": 660,
+   "em_id": 543,
+   "anim": "METATILE_Rustboro_Door_Gray",
+   "palettes": [
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10
+   ]
+  },
+  {
+   "fr_id": 676,
+   "em_id": 559,
+   "anim": "METATILE_Rustboro_Door_Tan",
+   "palettes": [
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11,
+    11
+   ]
+  }
+ ],
+ "slateport_a": [
+  {
+   "fr_id": 804,
+   "em_id": 732,
+   "anim": "METATILE_Slateport_Door",
+   "palettes": [
+    7,
+    7,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "fr_id": 907,
+   "em_id": 915,
+   "anim": "METATILE_Slateport_Door_BattleTent",
+   "palettes": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  }
+ ],
+ "sootopolis": [
+  {
+   "fr_id": 667,
+   "em_id": 540,
+   "anim": "METATILE_Sootopolis_Door_PeakedRoof",
+   "palettes": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7
+   ]
+  },
+  {
+   "fr_id": 669,
+   "em_id": 542,
+   "anim": "METATILE_Sootopolis_Door",
+   "palettes": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7
+   ]
+  }
+ ],
+ "_emerald_entries_not_present": [
+  "0x3B0",
+  "METATILE_BattleArena_Door",
+  "METATILE_BattleDome_Door_Corridor",
+  "METATILE_BattleDome_Door_Lobby",
+  "METATILE_BattleDome_Door_PreBattleRoom",
+  "METATILE_BattleFrontierOutsideEast_Door_BattleArena",
+  "METATILE_BattleFrontierOutsideEast_Door_BattleTower",
+  "METATILE_BattleFrontierOutsideWest_Door",
+  "METATILE_BattleFrontierOutsideWest_Door_BattleDome",
+  "METATILE_BattleFrontierOutsideWest_Door_BattleFactory",
+  "METATILE_BattleFrontierOutsideWest_Door_Sliding",
+  "METATILE_BattleFrontier_Door_Elevator",
+  "METATILE_BattleFrontier_Door_MultiCorridor",
+  "METATILE_BattlePalace_Door",
+  "METATILE_BattleTent_Door",
+  "METATILE_Dewford_Door_BattleTower",
+  "METATILE_InsideShip_IntactDoor_Bottom_Interior",
+  "METATILE_InsideShip_IntactDoor_Bottom_Unlocked",
+  "METATILE_PetalburgGym_Door",
+  "METATILE_TrainerHill_Door_Elevator_Lobby",
+  "METATILE_TrainerHill_Door_Elevator_Roof"
+ ]
+}

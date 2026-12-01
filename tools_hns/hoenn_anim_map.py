@@ -105,7 +105,7 @@ def build():
         for i, o in enumerate(tl):
             assert np.array_equal(dtiles[i], ts.tiles[o]), (name, i, o)
         out[name] = {"kind": "secondary", "em_dir": em_dir, "sym": fsym[name][1], "keep": keep, "tl": tl,
-                     "cmap": {e: c for c, e in enumerate(tl)}}
+                     "cmap": {e: c for c, e in enumerate(tl)}, "pal_to_fr": conv["info"]["pal_to_fr"]}
     return out
 
 

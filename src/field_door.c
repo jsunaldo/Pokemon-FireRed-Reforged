@@ -29,6 +29,7 @@ struct DoorGraphics
     u8 size;
     const u8 *tiles;
     const u8 *paletteNums;
+    const struct Tileset *tileset; // Hoenn/Heart & Soul table entries only: the tileset that owns metatileId (the FireRed table leaves it NULL)
 };
 
 static void DrawClosedDoorTiles(const struct DoorGraphics *gfx, int x, int y);
@@ -393,8 +394,37 @@ static bool32 AnimateDoorFrame(const struct DoorGraphics *gfx, const struct Door
     return TRUE;
 }
 
+// Ported Hoenn doors (generated table, see tools_hns/hoenn_door_port.py).  The table is keyed by (owning tileset, metatile id):
+// a Hoenn metatile id may equal an unrelated FireRed town's door id, so a metatile owned by a tileset that appears here never
+// falls through to sDoorGraphics (an entry without frames means "no animation").
+#include "data/tilesets/hoenn_doors.h"
+
+static const struct DoorGraphics *GetPortedDoorGraphics(u16 id, bool8 *owned)
+{
+    const struct Tileset *owner = id < NUM_METATILES_IN_PRIMARY ? gMapHeader.mapLayout->primaryTileset : gMapHeader.mapLayout->secondaryTileset;
+    const struct DoorGraphics *g;
+
+    *owned = FALSE;
+    for (g = sHoennDoorGraphics; g->tileset != NULL; g++)
+    {
+        if (g->tileset != owner)
+            continue;
+        *owned = TRUE;
+        if (g->metatileId == id)
+            return g->tiles != NULL ? g : NULL;
+    }
+    return NULL;
+}
+
 static const struct DoorGraphics *GetDoorGraphics(const struct DoorGraphics *gfx, u16 id)
 {
+    bool8 owned;
+    const struct DoorGraphics *ported = GetPortedDoorGraphics(id, &owned);
+
+    if (ported != NULL)
+        return ported;
+    if (owned)
+        return NULL;
     while (gfx->tiles != NULL)
     {
         if (gfx->metatileId == id)
