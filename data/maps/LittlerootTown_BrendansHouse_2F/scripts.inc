@@ -19,11 +19,10 @@ PlayersHouse_2F_EventScript_GameCube::
 
 PlayersHouse_2F_Text_Notebook:
 	.string "{PLAYER} flipped open the notebook.\p"
-	.string "ADVENTURE RULE NO. 1\n"
-	.string "Open the MENU with START.\p"
-	.string "ADVENTURE RULE NO. 2\n"
-	.string "Record your progress with SAVE.\p"
-	.string "The remaining pages are blank…$"
+	.string "A HOENN field journal.\p"
+	.string "Notes on local POKéMON habitats,\n"
+	.string "written in a neat hand.\p"
+	.string "The remaining pages are blank.$"
 
 PlayersHouse_2F_Text_ItsAGameCube:
 	.string "It's a Nintendo GameCube.\p"

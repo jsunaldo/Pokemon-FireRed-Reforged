@@ -286,7 +286,7 @@ MauvilleCity_Gym_Text_ReceivedDynamoBadge:
 
 MauvilleCity_Gym_Text_ExplainDynamoBadgeTakeThis:
 	.string "With the DYNAMO BADGE, POKéMON can\n"
-	.string "use ROCK SMASH out of battle.\p"
+	.string "smash rocks with the PICKAXE.\p"
 	.string "And, it will make your POKéMON a little\n"
 	.string "bit faster, too.\p"
 	.string "Hmm...\n"
@@ -299,8 +299,8 @@ MauvilleCity_Gym_Text_ExplainShockWave:
 	.string "... ... ... ... ... ...$"
 
 MauvilleCity_Gym_Text_GymGuideAdvice:
-	.string "Hey, how's it going, CHAMP-\n"
-	.string "in making?\p"
+	.string "Hey, how's it going, KANTO\n"
+	.string "CHAMPION?\p"
 	.string "WATTSON, the LEADER of MAUVILLE\n"
 	.string "GYM, uses ELECTRIC-type POKéMON.\p"
 	.string "GROUND-types are your best bet\n"

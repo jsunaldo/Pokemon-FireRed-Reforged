@@ -177,7 +177,7 @@ FortreeCity_Gym_Text_ExplainFeatherBadgeTakeThis:
 	.string "to LV 70, even those received through\l"
 	.string "trades, will obey your every command.\p"
 	.string "You will also be able to use\n"
-	.string "the HM move FLY outside of battle.\p"
+	.string "the FLIGHT WHISTLE to fly to towns.\p"
 	.string "And this...\n"
 	.string "This is a gift from me.$"
 
@@ -188,8 +188,8 @@ FortreeCity_Gym_Text_ExplainAerialAce:
 	.string "... ... ... ... ... ...$"
 
 FortreeCity_Gym_Text_GymGuideAdvice:
-	.string "Yo, how's it going, CHAMPION-\n"
-	.string "bound {PLAYER}?\p"
+	.string "Yo, how's it going, KANTO\n"
+	.string "CHAMPION {PLAYER}?\p"
 	.string "FORTREE GYM LEADER WINONA is\n"
 	.string "a master of FLYING-type POKéMON.\p"
 	.string "Every member of her team has a\n"

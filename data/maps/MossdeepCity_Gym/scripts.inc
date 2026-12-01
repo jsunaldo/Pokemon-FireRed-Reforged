@@ -267,8 +267,8 @@ MossdeepCity_Gym_Text_ReceivedMindBadge:
 MossdeepCity_Gym_Text_ExplainMindBadgeTakeThis:
 	.string "TATE: The MIND BADGE enhances the\n"
 	.string "SP. ATK and SP. DEF of POKéMON.\p"
-	.string "LIZA: It also lets you use the HM move\n"
-	.string "DIVE outside of battle.\p"
+	.string "LIZA: It also lets us see that you're\n"
+	.string "in harmony with your POKéMON.\p"
 	.string "TATE: You should also take this, too.$"
 
 MossdeepCity_Gym_Text_ExplainCalmMind:
@@ -282,7 +282,7 @@ MossdeepCity_Gym_Text_ExplainCalmMind:
 
 MossdeepCity_Gym_Text_GymGuideAdvice:
 	.string "Ready for lucky number seven,\n"
-	.string "{PLAYER}?\p"
+	.string "KANTO CHAMPION {PLAYER}?\p"
 	.string "The GYM LEADERS here use\n"
 	.string "PSYCHIC-type POKéMON.\p"
 	.string "You heard that right, you'll be\n"

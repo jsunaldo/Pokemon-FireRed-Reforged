@@ -457,8 +457,8 @@ PetalburgCity_Gym_Text_ReceivedBalanceBadge:
 PetalburgCity_Gym_Text_ExplainBalanceBadgeTakeThis:
 	.string "NORMAN: With that BADGE, the DEFENSE\n"
 	.string "of all your POKéMON will increase.\p"
-	.string "POKéMON that know the HM move SURF\n"
-	.string "will be able to travel over water.\p"
+	.string "With the RAFT in your pack, you can\n"
+	.string "travel over water.\p"
 	.string "This is my gift to you.\n"
 	.string "I'm sure you can use it correctly.$"
 
