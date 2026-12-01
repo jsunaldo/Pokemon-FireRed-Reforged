@@ -2053,7 +2053,20 @@
 #define VAR_HCAST_LAB_SCENE            VAR_EXT(186)           // 0 = Birch's lab tag-battle scene pending, 1 = done
 
 // v3.0 Hoenn reach (v3-hoenn-reach): FLAG_EXT_GENERAL(1760)..(1799) reserved
-#define FLAG_HREACH_TRICK1_OPEN        FLAG_EXT_GENERAL(1760) // Trick House puzzle 1: the scroll has been read, the exit stairs are open
+#define FLAG_HREACH_TRICK1_OPEN        FLAG_EXT_GENERAL(1760) // retired (v3 Trick House uses VAR_TRICK_HOUSE_SCROLL); kept so old tools still compile
+// v3.0 Trick House (v3-trick-house): FLAG_EXT_GENERAL(1761)..(1799) are ours, VAR_EXT(214)..(219)
+#define VAR_TRICK_HOUSE_LEVEL          VAR_EXT(214) // puzzles completed (0..8); the Trick Master's progression, prizes at the End room
+#define VAR_TRICK_HOUSE_SCROLL         VAR_EXT(215) // 1 once the current puzzle's scroll has been read (exit stairs open); reset when the prize is taken
+#define FLAG_TRICK_HOUSE_MASTER_GONE   FLAG_EXT_GENERAL(1761) // hides the Trick Master in the End room (set on his exit and after the last puzzle)
+#define FLAG_TRICK_HOUSE_PRIZE_EEVEE   FLAG_EXT_GENERAL(1762) // the EEVEE of puzzle 8 has been handed over
+#define FLAG_ITEM_TRICK_HOUSE_PUZZLE_2_WAVE_MAIL    FLAG_EXT_GENERAL(1763)
+#define FLAG_ITEM_TRICK_HOUSE_PUZZLE_2_HARBOR_MAIL  FLAG_EXT_GENERAL(1764)
+#define FLAG_ITEM_TRICK_HOUSE_PUZZLE_3_WOOD_MAIL    FLAG_EXT_GENERAL(1765)
+#define FLAG_ITEM_TRICK_HOUSE_PUZZLE_3_SHADOW_MAIL  FLAG_EXT_GENERAL(1766)
+#define FLAG_ITEM_TRICK_HOUSE_PUZZLE_4_MECH_MAIL    FLAG_EXT_GENERAL(1767)
+#define FLAG_ITEM_TRICK_HOUSE_PUZZLE_6_GLITTER_MAIL FLAG_EXT_GENERAL(1768)
+#define FLAG_ITEM_TRICK_HOUSE_PUZZLE_7_TROPIC_MAIL  FLAG_EXT_GENERAL(1769)
+#define FLAG_ITEM_TRICK_HOUSE_PUZZLE_8_BEAD_MAIL    FLAG_EXT_GENERAL(1770)
 // ---- v3-deoxys flags (FLAG_EXT_GENERAL 1800..1823 reserved): the Deoxys space trip (SpaceAsteroid) ----
 #define FLAG_SPACE_FOUGHT_DEOXYS                     FLAG_EXT_GENERAL(1800) // Deoxys defeated or caught (never returns); fleeing leaves it
 #define FLAG_SPACE_HIDE_DEOXYS                       FLAG_EXT_GENERAL(1801) // hides the Deoxys object; SpaceAsteroid's OnTransition sets it once fought

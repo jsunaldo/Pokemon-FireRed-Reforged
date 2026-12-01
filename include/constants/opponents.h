@@ -875,8 +875,9 @@
 #include "constants/opponents_hoenn_cast.h"
 #include "constants/opponents_hoenn_side.h"
 #include "constants/opponents_hoenn_jirachi.h"
+#include "constants/opponents_hoenn_trick.h"
 
 #define NUM_TRAINERS                             TRAINER_JOHTO_CORE_COUNT_END
-#define MAX_TRAINERS_COUNT                       TRAINER_HJIRACHI_COUNT_END // gTrainers is padded to this; flag room exists to 2816 (ids 1792+ use ext.trainerFlags2)
+#define MAX_TRAINERS_COUNT                       TRAINER_HTRICK_COUNT_END // gTrainers is padded to this; flag room exists to 2816 (ids 1792+ use ext.trainerFlags2)
 
 #endif  // GUARD_CONSTANTS_OPPONENTS_H

@@ -22,11 +22,18 @@ SPEC = {
     "EverGrandeCity_DrakesRoom": [r"\w+_EventScript_SetExitDoorOpen"],
     "EverGrandeCity_ChampionsRoom": [r"\w+_EventScript_SetExitDoorOpen"],
     "MeteorFalls_1F_1R": [r"\w+_EventScript_OpenStevensCave"],
-    "Route110_TrickHousePuzzle1": [r"\w+_EventScript_OpenDoor"],
+    # Trick House (v3-trick-house): every puzzle's scroll opens the exit stairs (13,1); the rooms' own mechanisms are proved solvable by
+    # tools_hns/htrick/model.py (state-space search with the engine rules), this patch is the "solved" exit state for the region BFS
+    **{"Route110_TrickHousePuzzle%d" % i: [r"\w+_EventScript_OpenDoor"] for i in range(1, 9) if (ROOT / ("data/maps/Route110_TrickHousePuzzle%d/scripts.inc" % i)).exists()},
+    # puzzle 2: the four buttons only OPEN doors (monotonic): all pressed; puzzle 3: door state 0 here, state 1 is the scenario "alt" below
+    **({"Route110_TrickHousePuzzle2": [r"\w+_EventScript_(OpenDoor|PressButton\d)"]} if (ROOT / "data/maps/Route110_TrickHousePuzzle2/scripts.inc").exists() else {}),
+    **({"Route110_TrickHousePuzzle3": [r"\w+_EventScript_(OpenDoor|SetDoorsState0)"]} if (ROOT / "data/maps/Route110_TrickHousePuzzle3/scripts.inc").exists() else {}),
     # Sootopolis gym: all three ice-stair pairs open once every ice tile of the room below is cracked (ice-room solvability: hoenn_gates.py / icepath.py)
     "SootopolisCity_Gym_1F": [r"SootopolisCity_Gym_1F_EventScript_(CheckSetStairMetatiles|OpenFirstAndSecondStairs|OpenFirstStairs)"],
 }
 SCENARIOS = {"MauvilleCity_Gym": {"alt": [r"MauvilleCity_Gym_EventScript_SetAltBarriers"]}}
+if (ROOT / "data/maps/Route110_TrickHousePuzzle3/scripts.inc").exists():
+    SCENARIOS["Route110_TrickHousePuzzle3"] = {"alt": [r"Route110_TrickHousePuzzle3_EventScript_SetDoorsState1"]}
 
 
 def blocks(mapname, pats):

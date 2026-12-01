@@ -307,6 +307,8 @@ u8 E4Round2ScaleLevel(u16 trainerNum, u8 lvl)
 
 bool8 IsHoennScaledTrainer(u16 trainerNum)
 {
+    if (trainerNum >= TRAINER_HTRICK_FIRST && trainerNum <= TRAINER_HTRICK_LAST) // v3 Trick House: scaled like Hoenn route trainers
+        return TRUE;
     return trainerNum >= TRAINER_HOENN_CORE_LEADER_FIRST && trainerNum <= TRAINER_HOENN_ROUTE_LAST;
 }
 
