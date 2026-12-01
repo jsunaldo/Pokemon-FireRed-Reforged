@@ -136,7 +136,7 @@ def body():
     m = where()
     check('capsule_returns', m == ('MossdeepCity_SpaceCenter_1F', 7, 3), 'at %s' % (m,))
     # F. blocker part of the hull also returns (talk from the side)
-    goto('SpaceAsteroid', 24, 30, 'RIGHT')
+    goto('SpaceAsteroid', 25, 30, 'RIGHT')
     tap(A, 0.3); t0 = time.time()
     while time.time() - t0 < 60:
         s = S()

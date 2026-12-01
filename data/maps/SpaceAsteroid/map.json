@@ -44,9 +44,22 @@
     },
     {
       "local_id": "LOCALID_SPACE_ASTEROID_CAPSULE",
-      "graphics_id": "OBJ_EVENT_GFX_SEAGALLOP",
+      "graphics_id": "OBJ_EVENT_GFX_SPACE_ROCKET",
       "x": 27,
       "y": 30,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "SpaceAsteroid_EventScript_Capsule",
+      "flag": "0"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_SPACE_ROCKET_NOSE",
+      "x": 27,
+      "y": 26,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 0,
@@ -71,19 +84,6 @@
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_INVISIBLE",
-      "x": 25,
-      "y": 30,
-      "elevation": 3,
-      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
-      "movement_range_x": 0,
-      "movement_range_y": 0,
-      "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "0",
-      "script": "SpaceAsteroid_EventScript_Capsule",
-      "flag": "0"
-    },
-    {
-      "graphics_id": "OBJ_EVENT_GFX_INVISIBLE",
       "x": 26,
       "y": 30,
       "elevation": 3,
@@ -98,19 +98,6 @@
     {
       "graphics_id": "OBJ_EVENT_GFX_INVISIBLE",
       "x": 28,
-      "y": 30,
-      "elevation": 3,
-      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
-      "movement_range_x": 0,
-      "movement_range_y": 0,
-      "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "0",
-      "script": "SpaceAsteroid_EventScript_Capsule",
-      "flag": "0"
-    },
-    {
-      "graphics_id": "OBJ_EVENT_GFX_INVISIBLE",
-      "x": 29,
       "y": 30,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",

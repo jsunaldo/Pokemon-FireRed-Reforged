@@ -11,7 +11,7 @@ SpaceAsteroid_Text_Stone:
 	.string "said to rest on BIRTH ISLAND.$"
 
 SpaceAsteroid_Text_CapsuleAsk:
-	.string "It's the SPACE CENTER's capsule.\n"
+	.string "It's the SPACE CENTER's rocket.\n"
 	.string "The engines are idling.\p"
 	.string "Fly back to MOSSDEEP?$"
 
