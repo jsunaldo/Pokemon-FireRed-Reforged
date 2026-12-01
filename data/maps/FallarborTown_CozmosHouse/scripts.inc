@@ -1,4 +1,5 @@
 FallarborTown_CozmosHouse_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, HoennJirachi_OnTransition_CozmosHouse
 	.byte 0
 
 FallarborTown_CozmosHouse_EventScript_CozmosWife::

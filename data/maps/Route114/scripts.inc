@@ -1,4 +1,5 @@
 Route114_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, HoennJirachi_OnTransition_Route114
 	.byte 0
 
 Route114_EventScript_Item8::

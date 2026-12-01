@@ -2026,6 +2026,7 @@
 #include "constants/flags_hoenn_interiors.h"
 #include "constants/flags_hoenn_trainers.h"
 #include "constants/flags_hoenn_npcs.h"
+#include "constants/flags_hoenn_jirachi.h"
 // ---- v3-johto-gyms flags (FLAG_EXT_GENERAL 880-911 reserved) ----
 #define FLAG_BLACKTHORN_BRIDGE_1                     FLAG_EXT_GENERAL(880)  // Blackthorn Gym lava bridges built (persist: rebuilt on map load)
 #define FLAG_BLACKTHORN_BRIDGE_2                     FLAG_EXT_GENERAL(881)

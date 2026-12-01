@@ -96,6 +96,3 @@ FiveIsland_MemorialPillar_Text_HereLiesTectonix::
     .string "up as a cairn.\p"
     .string "“Here lies TECTONIX” is engraved\n"
     .string "on a boulder.$"
-
-FiveIsland_MemorialPillar_Text_Legend_JIRACHI::
-	.string "Jirachi!$"

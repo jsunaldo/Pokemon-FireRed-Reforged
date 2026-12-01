@@ -266,6 +266,8 @@ bool8 IsCapScaledRematchTrainer(u16 trainerNum)
         return TRUE;
     if (trainerNum >= TRAINER_HOENN_SIDE_FIRST && trainerNum <= TRAINER_HOENN_SIDE_LAST)    // v3 Hoenn side: REED + the 8 leader rematches
         return TRUE;
+    if (trainerNum >= TRAINER_HJIRACHI_FIRST && trainerNum <= TRAINER_HJIRACHI_LAST)        // v3 Jirachi quest: BUTLER
+        return TRUE;
     return trainerNum == TRAINER_LEADER_GIOVANNI_REMATCH || trainerNum == TRAINER_LEADER_GIOVANNI_REMATCH2
         || trainerNum == TRAINER_LEADER_GIOVANNI_R3;
 }

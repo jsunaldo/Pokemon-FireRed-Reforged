@@ -1,4 +1,5 @@
 VerdanturfTown_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, HoennJirachi_OnTransition_Verdanturf
 	.byte 0
 
 VerdanturfTown_EventScript_Man::
