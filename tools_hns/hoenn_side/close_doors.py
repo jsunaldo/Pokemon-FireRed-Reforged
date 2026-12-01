@@ -66,6 +66,28 @@ def pc2f_to_attendants(maps):
             open(f, "w").write(json.dumps(m, indent=2, ensure_ascii=False) + "\n")
 
 
+# Door / cliff tiles the player can never stand on (collision 1): a coord event there never fires, so they get a sign (A to read) instead.
+WALL = {("SlateportCity", 10, 12), ("VerdanturfTown", 3, 7), ("FallarborTown", 8, 7), ("Route103", 45, 6),
+        ("Route113", 41, 12), ("Route113", 88, 5), ("Route114", 6, 46), ("Route114", 7, 4), ("Route115", 21, 6), ("Route115", 36, 10),
+        ("Route116", 59, 13), ("Route116", 79, 6), ("Route118", 42, 6), ("Route118", 9, 6)}
+
+
+def wall_doors_to_signs(maps):
+    for mid, (f, m) in maps.items():
+        keep, moved = [], False
+        for c in m.get("coord_events") or []:
+            if (m["name"], c["x"], c["y"]) in WALL and c["script"].startswith("Hoenn_Closed_") and not c["script"].endswith("_Npc"):
+                m.setdefault("bg_events", []).append({"type": "sign", "x": c["x"], "y": c["y"], "elevation": 0,
+                                                      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY", "script": c["script"] + "_Sign"})
+                moved = True
+            else:
+                keep.append(c)
+        if moved:
+            m["coord_events"] = keep
+            print("signs", m["name"])
+            open(f, "w").write(json.dumps(m, indent=2, ensure_ascii=False) + "\n")
+
+
 def main():
     inc_res = "--include-reserved" in sys.argv
     dry = "--dry-run" in sys.argv
@@ -115,6 +137,7 @@ def main():
             open(f, "w").write(json.dumps(m, indent=2, ensure_ascii=False) + "\n")
     if not dry:
         pc2f_to_attendants(maps)
+        wall_doors_to_signs(maps)
 
 
 main()

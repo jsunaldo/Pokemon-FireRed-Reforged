@@ -176,6 +176,19 @@ Hoenn_Closed_SkyPillar::
 	goto Hoenn_Closed_PushBack
 	end
 
+@ Sign versions for door and cliff tiles the player cannot step on (A to read)
+Hoenn_Closed_BattleTent_Sign::
+	msgbox Hoenn_Closed_Text_BattleTent, MSGBOX_SIGN
+	end
+
+Hoenn_Closed_AlteringCave_Sign::
+	msgbox Hoenn_Closed_Text_AlteringCave, MSGBOX_SIGN
+	end
+
+Hoenn_Closed_TerraCave_Sign::
+	msgbox Hoenn_Closed_Text_TerraCave, MSGBOX_SIGN
+	end
+
 Hoenn_Closed_Text_UnionRoom::
 	.string "The LINK ROOM door is locked.\n"
 	.string "Closed while the wireless gear is\l"
