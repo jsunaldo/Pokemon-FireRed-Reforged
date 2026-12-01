@@ -14,6 +14,22 @@ BAD = [r"\bTEACH(ES)? (CUT|FLASH|SURF|STRENGTH|FLY|WATERFALL|DIVE|ROCK SMASH)\b"
        r"\bMOM\b", r"\bGAME ?CUBE\b", r"CHAMPION-bound", r"\bTEAM (MAGMA|AQUA)\b", r"\bMAGMA (thugs|GRUNT)", r"BRENDAN", r"\bMAY\b"]
 BAD_OK = re.compile(r"disband|no longer|gone|used to|was |were |old |ex-|ended|finished|hiatus|closed|long ago|in the past|history|rival|past", re.I)
 
+def check_text(l, txt):
+    errs = []
+    if not txt.endswith("$"): errs.append("%s: missing $" % l)
+    for ch in "—–…":
+        if ch in txt: errs.append("%s: forbidden char %r" % (l, ch))
+    for seg in re.split(r"\\[nlp]", txt.rstrip("$")):
+        v = re.sub(r"\{[A-Z_0-9 ]+\}", "XXXXXXX", seg)
+        if len(v) > 36: errs.append("%s: line >36 (%d): %s" % (l, len(v), v))
+    up = txt.upper()
+    for w in GEN4:
+        if re.search(r"\b%s\b" % re.escape(w), up): errs.append("%s: Gen4+ species %s" % (l, w))
+    for rx in BAD:
+        if re.search(rx, txt, 0 if rx.startswith(("\\bTEAM", "\\{", "\\bMOM", "\\bMAY", "BRENDAN", "\\bHM", "\\bDIVE")) else re.I) and not BAD_OK.search(txt):
+            errs.append("%s: story word /%s/ in: %s" % (l, rx, txt[:90]))
+    return errs
+
 def main():
     ent = A.parse_decisions()
     errs, warns = [], []

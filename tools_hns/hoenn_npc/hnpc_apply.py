@@ -76,9 +76,10 @@ def el_text(allb, suffix, edits):
     s = s.rstrip("$")
     return fix_width(s + "$")
 
-def parse_decisions():
+def parse_decisions(only=None):
     ent, cur = {}, None
-    for p in sorted((HERE / "decisions").glob("*.txt")):
+    files = [Path(only)] if only else sorted((HERE / "decisions").glob("*.txt"))
+    for p in files:
         for ln in p.read_text().splitlines():
             if not ln.strip() or ln.lstrip().startswith("#"): continue
             if ln.startswith("== "):
@@ -97,7 +98,9 @@ def alloc_flags(names_needed, existing):
     return existing
 
 def main():
-    ent = parse_decisions()
+    dry = None
+    if "--dry" in sys.argv: dry = sys.argv[sys.argv.index("--dry") + 1]
+    ent = parse_decisions(dry)
     allstubs = {}
     for s in stubs():
         allstubs["%s:%s" % (s["map"], s["label"].split("_EventScript_")[-1])] = s
@@ -159,6 +162,16 @@ def main():
         else:
             raise SystemExit("bad command in %s: %s" % (key, cmd))
         newfiles.setdefault(fm, []).append((slab, s["mtype"], asm, texts))
+    if dry:
+        import hnpc_validate as V
+        errs = []
+        for fm, items in newfiles.items():
+            for slab, mt, asm, texts in items:
+                for lab, tx in texts: errs += V.check_text("%s" % lab, tx)
+        print("dry run: %d entries, %d errors" % (len(ent), len(errs)))
+        for e in errs: print("ERR", e)
+        for k in missing: pass
+        return
     # write files
     for fm, items in newfiles.items():
         p = WT / "data/maps" / fm / "scripts.inc"
