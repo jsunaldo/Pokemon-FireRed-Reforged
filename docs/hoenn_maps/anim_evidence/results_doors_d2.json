@@ -1,0 +1,125 @@
+[
+ {
+  "label": "littleroot_house",
+  "map": "LittlerootTown",
+  "door": [
+   5,
+   8
+  ],
+  "vram_changes_during_walk": 6,
+  "distinct": 4,
+  "hashes": [
+   "0x53e71c05",
+   "0xf9eb9e80",
+   "0xf5d891f2",
+   "0xf9eb9e80",
+   "0x53e71c05",
+   "0x0"
+  ],
+  "shots": [
+   "littleroot_house_door_0.png",
+   "littleroot_house_door_1.png",
+   "littleroot_house_door_2.png"
+  ],
+  "now_in": "LittlerootTown_BrendansHouse_1F"
+ },
+ {
+  "label": "oldale_pokecenter",
+  "map": "OldaleTown",
+  "door": [
+   6,
+   16
+  ],
+  "vram_changes_during_walk": 6,
+  "distinct": 4,
+  "hashes": [
+   "0x528ee9e0",
+   "0x72f75711",
+   "0x9aca6711",
+   "0x72f75711",
+   "0x528ee9e0",
+   "0x0"
+  ],
+  "shots": [
+   "oldale_pokecenter_door_0.png",
+   "oldale_pokecenter_door_1.png",
+   "oldale_pokecenter_door_2.png"
+  ],
+  "now_in": "OldaleTown_PokemonCenter_1F"
+ },
+ {
+  "label": "slateport_house",
+  "map": "SlateportCity",
+  "door": [
+   5,
+   19
+  ],
+  "vram_changes_during_walk": 6,
+  "distinct": 4,
+  "hashes": [
+   "0x82212024",
+   "0x9d5896f",
+   "0xce767f20",
+   "0x9d5896f",
+   "0x82212024",
+   "0x8872e7f6"
+  ],
+  "shots": [],
+  "now_in": "SlateportCity_NameRatersHouse"
+ },
+ {
+  "label": "johto_newbark_house",
+  "map": "NewBarkTown",
+  "door": [
+   10,
+   9
+  ],
+  "vram_changes_during_walk": 6,
+  "distinct": 4,
+  "hashes": [
+   "0x1ab1317c",
+   "0xd747a90a",
+   "0x17e65f6f",
+   "0xd747a90a",
+   "0x1ab1317c",
+   "0x2acd172e"
+  ],
+  "shots": [
+   "johto_newbark_house_door_0.png"
+  ],
+  "now_in": "NewBarkTown_Lab"
+ },
+ {
+  "label": "johto_olivine_house",
+  "map": "OlivineCity",
+  "door": [
+   2,
+   15
+  ],
+  "vram_changes_during_walk": 0,
+  "distinct": 0,
+  "hashes": [],
+  "shots": [],
+  "now_in": "OlivineCity"
+ },
+ {
+  "label": "johto_olivine_pokecenter",
+  "map": "OlivineCity",
+  "door": [
+   26,
+   40
+  ],
+  "vram_changes_during_walk": 6,
+  "distinct": 4,
+  "hashes": [
+   "0x5ca59c5b",
+   "0x899ca8a",
+   "0x421137ed",
+   "0x899ca8a",
+   "0x5ca59c5b",
+   "0x2acd172e"
+  ],
+  "shots": [],
+  "now_in": "OlivineCity_Mart"
+ }
+]
