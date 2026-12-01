@@ -227,6 +227,27 @@ LegendScene_Celebi_Movement_FloatIn:
 	step_end
 
 @ ---------------------------------------------------------------------------------------------------------------------
+@ Jirachi: a starlit twinkle (pale yellow / pale blue / white, flickering), called before and between the two white pulses.
+@ ---------------------------------------------------------------------------------------------------------------------
+
+LegendScene_Jirachi_Twinkle::
+	legendtint 31, 31, 22, 0, 5, 0
+	delay 8
+	legendtint 22, 28, 31, 5, 5, 0
+	delay 8
+	legendtint 31, 31, 31, 5, 5, 0
+	delay 6
+	legendtint 31, 31, 22, 5, 2, 1
+	delay 14
+	legendtint 22, 28, 31, 2, 6, 0
+	delay 8
+	legendtint 31, 31, 22, 6, 6, 0
+	delay 8
+	legendtint 22, 28, 31, 6, 0, 1
+	delay 16
+	return
+
+@ ---------------------------------------------------------------------------------------------------------------------
 @ shared movements
 @ ---------------------------------------------------------------------------------------------------------------------
 
