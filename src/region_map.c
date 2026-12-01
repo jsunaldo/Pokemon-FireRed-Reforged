@@ -563,15 +563,6 @@ static const u8 *const sTextColorTable[] = {
     [MAPSECTYPE_NOT_VISITED - 2] = sTextColor_Red
 };
 
-#define IS_CROWN_ISLE_MAPSEC(mapsec) ((mapsec) >= MAPSEC_SKYREACH_ISLE && (mapsec) <= MAPSEC_WYRMSPIRE_ISLE)
-
-// v3: the CROWN ISLES are removed. Their art is still baked into graphics/region_map/sevii_123.bin, so the
-// tiles are always covered with open sea and the isle mapsecs are never selectable. Tilemap tile
-// centers (mapsec grid x,y + 4). TODO: repaint sevii_123.bin without the isles and delete this.
-static const u8 sCrownIsleTileCenters[][2] = {
-    {9, 8}, {11, 5}, {13, 7}, {15, 4}, {19, 4}, {21, 7}, {23, 5}, {25, 8},
-};
-
 static const u8 sSeviiMapsecs[3][30] = {
     [REGIONMAP_SEVII123 - 1] =
     {
@@ -587,14 +578,6 @@ static const u8 sSeviiMapsecs[3][30] = {
         MAPSEC_BERRY_FOREST,
         MAPSEC_THREE_ISLE_PATH,
         MAPSEC_EMBER_SPA,
-        MAPSEC_SKYREACH_ISLE,
-        MAPSEC_CHITIN_ISLE,
-        MAPSEC_MEADOWMOO_ISLE,
-        MAPSEC_HOLLOW_ISLE,
-        MAPSEC_IRONFIST_ISLE,
-        MAPSEC_FOUNDRY_ISLE,
-        MAPSEC_GLACIER_ISLE,
-        MAPSEC_WYRMSPIRE_ISLE,
         MAPSEC_NONE
     }, 
     [REGIONMAP_SEVII45 - 1] =
@@ -1894,13 +1877,6 @@ static void BufferRegionMapBg(u8 bg, u16 *map)
         FillBgTilemapBufferRect_Palette0(0, 0x003, 13, 11, 3, 2);
     if (whichMap == REGIONMAP_SEVII67 && !FlagGet(FLAG_WORLD_MAP_BIRTH_ISLAND_EXTERIOR))
         FillBgTilemapBufferRect_Palette0(0, 0x003, 21, 16, 3, 3);
-    // v3: the CROWN ISLES (baked into sevii_123.bin) are always open sea. Centers in tilemap tiles; each isle art is <= 3x3.
-    if (whichMap == REGIONMAP_SEVII123)
-    {
-        u8 i;
-        for (i = 0; i < ARRAY_COUNT(sCrownIsleTileCenters); i++)
-            FillBgTilemapBufferRect_Palette0(0, 0x003, sCrownIsleTileCenters[i][0] - 1, sCrownIsleTileCenters[i][1] - 1, 3, 3);
-    }
 }
 
 static bool8 GetRegionMapPermission(u8 attr)
@@ -3318,8 +3294,6 @@ static u16 GetMapsecUnderCursor(void)
     mapsec = GetSelectedMapSection(GetSelectedRegionMap(), LAYER_MAP, sMapCursor->y, sMapCursor->x);
     if ((mapsec == MAPSEC_NAVEL_ROCK || mapsec == MAPSEC_BIRTH_ISLAND) && !FlagGet(FLAG_WORLD_MAP_NAVEL_ROCK_EXTERIOR))
         mapsec = MAPSEC_NONE;
-    if (IS_CROWN_ISLE_MAPSEC(mapsec))
-        mapsec = MAPSEC_NONE;
     return mapsec;
 }
 
@@ -3393,16 +3367,6 @@ static u8 GetMapsecType(u8 mapsec)
         return FlagGet(FLAG_WORLD_MAP_ROUTE4_POKEMON_CENTER_1F) ? MAPSECTYPE_VISITED : MAPSECTYPE_NOT_VISITED;
     case MAPSEC_ROUTE_10_POKECENTER:
         return FlagGet(FLAG_WORLD_MAP_ROUTE10_POKEMON_CENTER_1F) ? MAPSECTYPE_VISITED : MAPSECTYPE_NOT_VISITED;
-    case MAPSEC_SKYREACH_ISLE:
-    case MAPSEC_CHITIN_ISLE:
-    case MAPSEC_MEADOWMOO_ISLE:
-    case MAPSEC_HOLLOW_ISLE:
-    case MAPSEC_IRONFIST_ISLE:
-    case MAPSEC_FOUNDRY_ISLE:
-    case MAPSEC_GLACIER_ISLE:
-    case MAPSEC_WYRMSPIRE_ISLE:
-        // v3: the Crown Isles are removed
-        return MAPSECTYPE_NONE;
     case MAPSEC_NONE:
         return MAPSECTYPE_NONE;
     default:
