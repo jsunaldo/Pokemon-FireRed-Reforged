@@ -310,6 +310,7 @@ const union AnimCmd *const gAnims_MonPic[] =
 #include "data/trainer_parties_storm_plateau.h"
 #include "data/trainer_parties_hoenn.h"
 #include "data/trainer_parties_safari.h"
+#include "data/trainer_parties_hoenn_side.h"
 #include "data/text/trainer_class_names.h"
 #include "data/trainers.h"
 #include "data/text/species_names.h"

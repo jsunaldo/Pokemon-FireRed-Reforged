@@ -4,6 +4,7 @@ LavaridgeTown_Gym_1F_MapScripts::
 LavaridgeTown_Gym_1F_EventScript_Flannery::
 	trainerbattle_single TRAINER_HLEADER_FLANNERY, LavaridgeTown_Gym_1F_Text_FlanneryIntro, LavaridgeTown_Gym_1F_Text_FlanneryDefeat, LavaridgeTown_Gym_1F_EventScript_FlanneryDefeated, NO_MUSIC
 	goto_if_unset FLAG_HOENN_GOT_TM_HEAT, LavaridgeTown_Gym_1F_EventScript_GiveTM
+	goto_if_set FLAG_HOENN_LEAGUE_CLEARED, HoennRematch_EventScript_Flannery
 	msgbox LavaridgeTown_Gym_1F_Text_FlanneryPostBattle, MSGBOX_DEFAULT
 	release
 	end

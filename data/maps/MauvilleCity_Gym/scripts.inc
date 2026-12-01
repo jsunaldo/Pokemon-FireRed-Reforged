@@ -5,6 +5,7 @@ MauvilleCity_Gym_MapScripts::
 MauvilleCity_Gym_EventScript_Wattson::
 	trainerbattle_single TRAINER_HLEADER_WATTSON, MauvilleCity_Gym_Text_WattsonIntro, MauvilleCity_Gym_Text_WattsonDefeat, MauvilleCity_Gym_EventScript_WattsonDefeated, NO_MUSIC
 	goto_if_unset FLAG_HOENN_GOT_TM_DYNAMO, MauvilleCity_Gym_EventScript_GiveTM
+	goto_if_set FLAG_HOENN_LEAGUE_CLEARED, HoennRematch_EventScript_Wattson
 	msgbox MauvilleCity_Gym_Text_WattsonPostBattle, MSGBOX_DEFAULT
 	release
 	end

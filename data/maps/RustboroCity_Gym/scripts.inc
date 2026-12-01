@@ -4,6 +4,7 @@ RustboroCity_Gym_MapScripts::
 RustboroCity_Gym_EventScript_Roxanne::
 	trainerbattle_single TRAINER_HLEADER_ROXANNE, RustboroCity_Gym_Text_RoxanneIntro, RustboroCity_Gym_Text_RoxanneDefeat, RustboroCity_Gym_EventScript_RoxanneDefeated, NO_MUSIC
 	goto_if_unset FLAG_HOENN_GOT_TM_STONE, RustboroCity_Gym_EventScript_GiveTM
+	goto_if_set FLAG_HOENN_LEAGUE_CLEARED, HoennRematch_EventScript_Roxanne
 	msgbox RustboroCity_Gym_Text_RoxannePostBattle, MSGBOX_DEFAULT
 	release
 	end

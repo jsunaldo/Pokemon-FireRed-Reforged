@@ -4,6 +4,7 @@ SootopolisCity_Gym_1F_MapScripts::
 SootopolisCity_Gym_1F_EventScript_Wallace::
 	trainerbattle_single TRAINER_HLEADER_WALLACE, SootopolisCity_Gym_1F_Text_WallaceIntro, SootopolisCity_Gym_1F_Text_WallaceDefeat, SootopolisCity_Gym_1F_EventScript_WallaceDefeated, NO_MUSIC
 	goto_if_unset FLAG_HOENN_GOT_TM_RAIN, SootopolisCity_Gym_1F_EventScript_GiveTM
+	goto_if_set FLAG_HOENN_LEAGUE_CLEARED, HoennRematch_EventScript_Wallace
 	msgbox SootopolisCity_Gym_1F_Text_WallacePostBattle, MSGBOX_DEFAULT
 	release
 	end

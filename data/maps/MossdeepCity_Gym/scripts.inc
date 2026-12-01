@@ -4,6 +4,7 @@ MossdeepCity_Gym_MapScripts::
 MossdeepCity_Gym_EventScript_TateAndLiza::
 	trainerbattle_double TRAINER_HLEADER_TATE_LIZA, MossdeepCity_Gym_Text_TateAndLizaIntro, MossdeepCity_Gym_Text_TateAndLizaDefeat, MossdeepCity_Gym_Text_TateAndLizaNeedTwoMons, MossdeepCity_Gym_EventScript_TateAndLizaDefeated, NO_MUSIC
 	goto_if_unset FLAG_HOENN_GOT_TM_MIND, MossdeepCity_Gym_EventScript_GiveTM
+	goto_if_set FLAG_HOENN_LEAGUE_CLEARED, HoennRematch_EventScript_TateLiza
 	msgbox MossdeepCity_Gym_Text_TateAndLizaPostBattle, MSGBOX_DEFAULT
 	release
 	end

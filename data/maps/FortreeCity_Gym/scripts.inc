@@ -4,6 +4,7 @@ FortreeCity_Gym_MapScripts::
 FortreeCity_Gym_EventScript_Winona::
 	trainerbattle_single TRAINER_HLEADER_WINONA, FortreeCity_Gym_Text_WinonaIntro, FortreeCity_Gym_Text_WinonaDefeat, FortreeCity_Gym_EventScript_WinonaDefeated, NO_MUSIC
 	goto_if_unset FLAG_HOENN_GOT_TM_FEATHER, FortreeCity_Gym_EventScript_GiveTM
+	goto_if_set FLAG_HOENN_LEAGUE_CLEARED, HoennRematch_EventScript_Winona
 	msgbox FortreeCity_Gym_Text_WinonaPostBattle, MSGBOX_DEFAULT
 	release
 	end

@@ -4,6 +4,7 @@ DewfordTown_Gym_MapScripts::
 DewfordTown_Gym_EventScript_Brawly::
 	trainerbattle_single TRAINER_HLEADER_BRAWLY, DewfordTown_Gym_Text_BrawlyIntro, DewfordTown_Gym_Text_BrawlyDefeat, DewfordTown_Gym_EventScript_BrawlyDefeated, NO_MUSIC
 	goto_if_unset FLAG_HOENN_GOT_TM_KNUCKLE, DewfordTown_Gym_EventScript_GiveTM
+	goto_if_set FLAG_HOENN_LEAGUE_CLEARED, HoennRematch_EventScript_Brawly
 	msgbox DewfordTown_Gym_Text_BrawlyPostBattle, MSGBOX_DEFAULT
 	release
 	end
