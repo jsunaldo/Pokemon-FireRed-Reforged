@@ -28,7 +28,7 @@ SpaceCenter_EventScript_LaunchOffer::
 	fadescreenspeed FADE_TO_WHITE, 6
 	playse SE_M_TELEPORT
 	waitse
-	warpsilent MAP_SPACE_ASTEROID, 27, 31
+	warpsilent MAP_SPACE_ASTEROID, 28, 37
 	waitstate
 	release
 	end
