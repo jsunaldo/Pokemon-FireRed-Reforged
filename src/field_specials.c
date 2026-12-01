@@ -2605,3 +2605,52 @@ void SuicuneShimmerBlend(void)
 
     BlendPalettesGradually(mask, gSpecialVar_0x8007, gSpecialVar_0x8005, gSpecialVar_0x8006, color, 0, 6);
 }
+
+// v3 legendary encounter scenes: tint the whole screen (BG + sprites) toward any colour, then fade back with a second call.
+// VAR_0x8004/5/6 = red/green/blue (0-31), VAR_0x8007 = frames per step minus one, VAR_0x8008 = start coeff (0-16),
+// VAR_0x8009 = target coeff. Coeff 0 restores the true palette, so a tint pulse always ends on the map's own colours.
+void LegendTintPulse(void)
+{
+    BlendPalettesGradually(PALETTES_ALL, gSpecialVar_0x8007, gSpecialVar_0x8008, gSpecialVar_0x8009,
+                           RGB(gSpecialVar_0x8004 & 31, gSpecialVar_0x8005 & 31, gSpecialVar_0x8006 & 31), 0, 6);
+}
+
+// v3 legendary scenes: ease an object's sprite back to its tile from a pixel offset (a descent, a rise out of the water, a float-in).
+// VAR_0x8004 = local id, VAR_0x8005 = starting vertical offset in pixels (negative = above its tile, positive = below),
+// VAR_0x8006 = frames per pixel. The offset is set at once, so call it while the object is still invisible, then make it visible.
+static void Task_LegendSlideSprite(u8 taskId)
+{
+    s16 *data = gTasks[taskId].data;
+    struct Sprite *sprite = &gSprites[data[0]];
+
+    if (!sprite->inUse)
+    {
+        DestroyTask(taskId);
+        return;
+    }
+    if (++data[2] >= data[1])
+    {
+        data[2] = 0;
+        sprite->y2 += (sprite->y2 < 0) ? 1 : -1;
+        if (sprite->y2 == 0)
+            DestroyTask(taskId);
+    }
+}
+
+void LegendSlideSprite(void)
+{
+    u8 objectEventId;
+    u8 taskId;
+    struct Sprite *sprite;
+
+    if (TryGetObjectEventIdByLocalIdAndMap(gSpecialVar_0x8004, gSaveBlock1Ptr->location.mapNum, gSaveBlock1Ptr->location.mapGroup, &objectEventId))
+        return;
+    sprite = &gSprites[gObjectEvents[objectEventId].spriteId];
+    sprite->y2 = (s16)gSpecialVar_0x8005;
+    if (sprite->y2 == 0)
+        return;
+    taskId = CreateTask(Task_LegendSlideSprite, 8);
+    gTasks[taskId].data[0] = gObjectEvents[objectEventId].spriteId;
+    gTasks[taskId].data[1] = gSpecialVar_0x8006 == 0 ? 1 : gSpecialVar_0x8006;
+    gTasks[taskId].data[2] = 0;
+}

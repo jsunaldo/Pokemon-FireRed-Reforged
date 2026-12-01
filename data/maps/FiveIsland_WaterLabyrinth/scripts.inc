@@ -74,6 +74,7 @@ FiveIsland_WaterLabyrinth_EventScript_Legend_KYOGRE::
 	lock
 	faceplayer
 	goto_if_eq VAR_LEGEND_CAUGHT_07, 1, FiveIsland_WaterLabyrinth_EventScript_LegendGone_KYOGRE
+	call LegendScene_Touch_KYOGRE
 	waitse
 	playmoncry SPECIES_KYOGRE, CRY_MODE_ENCOUNTER
 	message FiveIsland_WaterLabyrinth_Text_Legend_KYOGRE

@@ -16,6 +16,7 @@ SevenIsland_SevaultCanyon_EventScript_Legend_RAYQUAZA::
 	lock
 	faceplayer
 	goto_if_eq VAR_LEGEND_CAUGHT_09, 1, SevenIsland_SevaultCanyon_EventScript_LegendGone_RAYQUAZA
+	call LegendScene_Touch_RAYQUAZA
 	waitse
 	playmoncry SPECIES_RAYQUAZA, CRY_MODE_ENCOUNTER
 	message SevenIsland_SevaultCanyon_Text_Legend_RAYQUAZA

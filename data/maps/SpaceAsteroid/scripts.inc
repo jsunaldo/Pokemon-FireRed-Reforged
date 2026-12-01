@@ -26,6 +26,8 @@ SpaceAsteroid_EventScript_Deoxys::
 	special QuestLog_CutRecording
 	lock
 	faceplayer
+	call LegendScene_Deoxys
+	faceplayer
 	setwildbattle SPECIES_DEOXYS, LEGENDS_DEOXYS_LEVEL
 	waitse
 	playmoncry SPECIES_DEOXYS, CRY_MODE_ENCOUNTER

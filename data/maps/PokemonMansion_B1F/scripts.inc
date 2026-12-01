@@ -35,6 +35,7 @@ PokemonMansion_B1F_EventScript_Mew::
 	special QuestLog_CutRecording
 	lock
 	faceplayer
+	call LegendScene_Touch_MEW
 	waitse
 	playmoncry SPECIES_MEW, CRY_MODE_ENCOUNTER
 	message PokemonMansion_B1F_Text_Mew

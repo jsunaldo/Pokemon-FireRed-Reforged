@@ -35,6 +35,8 @@ Legends_HoOh::
 	special QuestLog_CutRecording
 	lock
 	faceplayer
+	call LegendScene_HoOh
+	faceplayer
 	setwildbattle SPECIES_HO_OH, LEGENDS_HOOH_LEVEL
 	waitse
 	playmoncry SPECIES_HO_OH, CRY_MODE_ENCOUNTER
@@ -95,6 +97,8 @@ Legends_Lugia::
 	goto_if_questlog EventScript_ReleaseEnd
 	special QuestLog_CutRecording
 	lock
+	faceplayer
+	call LegendScene_Lugia
 	faceplayer
 	setwildbattle SPECIES_LUGIA, LEGENDS_LUGIA_LEVEL
 	waitse
@@ -263,6 +267,7 @@ Legends_IlexShrine::
 	closemessage
 	clearflag FLAG_LEGENDS_HIDE_CELEBI
 	addobject LOCALID_LEGENDS_CELEBI
+	call LegendScene_Celebi
 	playse SE_M_PETAL_DANCE
 	applymovement LOCALID_LEGENDS_CELEBI, Legends_Movement_CelebiFlutter
 	waitmovement 0
