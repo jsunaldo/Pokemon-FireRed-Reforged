@@ -52,7 +52,7 @@ OlivineCity_Gym_Text_JasmineGoodLuck:
 JohtoCore_Text_JasmineIntro:
 	.string "…Welcome to the OLIVINE GYM.\p"
 	.string "I am JASMINE, a GYM LEADER.\n"
-	.string "I use the STEEL type.\p"
+	.string "I mostly use the STEEL type.\p"
 	.string "…Do you know about the STEEL type?\p"
 	.string "It's a type that was only recently\n"
 	.string "discovered.\p"

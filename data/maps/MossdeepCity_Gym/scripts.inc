@@ -294,7 +294,7 @@ MossdeepCity_Gym_Text_ExplainCalmMind:
 MossdeepCity_Gym_Text_GymGuideAdvice:
 	.string "Ready for lucky number seven,\n"
 	.string "KANTO CHAMPION {PLAYER}?\p"
-	.string "The GYM LEADERS here use\n"
+	.string "The GYM LEADERS here mostly use\n"
 	.string "PSYCHIC-type POKéMON.\p"
 	.string "You heard that right, you'll be\n"
 	.string "facing two trainers in a\l"

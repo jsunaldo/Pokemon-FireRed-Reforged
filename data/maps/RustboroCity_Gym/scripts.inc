@@ -166,13 +166,13 @@ RustboroCity_Gym_Text_GymGuideAdvice:
 	.string "The ROCK type can't stand\n"
 	.string "WATER-type, FIGHTING-type and\l"
 	.string "GRASS-type moves.\p"
-	.string "ROXANNE uses a combo of dual-type\n"
-	.string "POKéMON that resist these types.\p"
+	.string "ROXANNE mixes in dual-type POKéMON\n"
+	.string "that shrug off some of these types.\p"
 	.string "You'll need multiple types if you\n"
 	.string "want to take advantage of her\l"
 	.string "weaknesses!\p"
 	.string "Defensively, you just need to\n"
-	.string "watch out for her ROCK TOMB!\p"
+	.string "watch out for her ROCK SLIDE!\p"
 	.string "Let's do it!$"
 
 RustboroCity_Gym_Text_GymGuidePostVictory:

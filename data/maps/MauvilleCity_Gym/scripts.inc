@@ -309,7 +309,7 @@ MauvilleCity_Gym_Text_GymGuideAdvice:
 	.string "this weakness.\p"
 	.string "It's rumored that he even bred a\n"
 	.string "POKéMON to learn a magic\l"
-	.string "GRASS-move.\p"
+	.string "WATER-move.\p"
 	.string "Come to think of it, GRASS-type\n"
 	.string "might be really useful for this\l"
 	.string "fight!\p"

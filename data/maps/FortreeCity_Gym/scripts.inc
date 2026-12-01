@@ -166,12 +166,12 @@ FortreeCity_Gym_Text_DariusPostBattle:
 FortreeCity_Gym_Text_WinonaIntro:
 	.string "I am WINONA. I am the LEADER of\n"
 	.string "the FORTREE POKéMON GYM.\p"
-	.string "I have become one with BIRD POKéMON\n"
+	.string "I am one with FLYING POKéMON\n"
 	.string "and have soared the skies...\p"
 	.string "However grueling the battle, we have\n"
 	.string "triumphed with grace...\p"
 	.string "Witness the elegant choreography\n"
-	.string "of BIRD POKéMON and I!$"
+	.string "of FLYING POKéMON and I!$"
 
 FortreeCity_Gym_Text_WinonaDefeat:
 	.string "Never before have I seen a TRAINER\n"
@@ -182,7 +182,7 @@ FortreeCity_Gym_Text_WinonaDefeat:
 
 FortreeCity_Gym_Text_WinonaPostBattle:
 	.string "Though I fell to you, I will remain\n"
-	.string "devoted to BIRD POKéMON.$"
+	.string "devoted to FLYING POKéMON.$"
 
 FortreeCity_Gym_Text_ReceivedFeatherBadge:
 	.string "{PLAYER} received the FEATHER\n"
@@ -209,11 +209,11 @@ FortreeCity_Gym_Text_GymGuideAdvice:
 	.string "CHAMPION {PLAYER}?\p"
 	.string "FORTREE GYM LEADER WINONA is\n"
 	.string "a master of FLYING-type POKéMON.\p"
-	.string "Every member of her team has a\n"
-	.string "different secondary type!\p"
-	.string "Her GRASS-type flier seems to\n"
-	.string "resist the cold and heat better\l"
-	.string "than you might expect.\p"
+	.string "Nearly all of her team has\n"
+	.string "a different partner type!\p"
+	.string "Her GRASS-type flier carries\n"
+	.string "EARTHQUAKE, so ELECTRIC and ROCK\l"
+	.string "types beware!\p"
 	.string "Watch out for her ace, too.\p"
 	.string "It might look cute, but when\n"
 	.string "that thing sets up...\p"
