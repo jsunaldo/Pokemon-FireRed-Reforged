@@ -1,0 +1,35 @@
+21:04:31 mGBA pid 82907 port 2346
+21:04:36 mGBA pid 82907
+21:04:47 booted; ticket in bag: [1, 1, 1, 0]
+21:04:55 PASS ship Vermilion->Slateport arrives in harbor pos=('SlateportCity_Harbor', (10, 13)) texts=['Ahoy, there!?Where do you want to sail?', 'Ticket checked!?All aboard the S.S. TIDAL!?Next stop, SLATEPORT CITY!']
+21:04:55 PASS ship arrival tile (10,13) (10, 13)
+21:04:56 slateport sailor says: Welcome aboard the S.S. TIDAL!?Shall I take you back to?VERMILION CITY in KANTO?
+21:04:59 PASS ship Slateport->Vermilion pos=('VermilionCity', (23, 32))
+21:05:03 PASS slateport sailor without ticket refuses Sorry, but you can’t board the?S.S. TIDAL without a HOENN TICKET.
+21:05:04 caps {'progress': 81, 'cap': 100, 'hoenn': 0}
+21:05:19 PASS lab scene reaches tag battle [('HERACROSS', 79), ('DONPHAN', 79), ('TORKOAL', 79), ('WAILORD', 79), ('SCEPTILE', 81), ('BLAZIKEN', 81)]
+21:05:19   lab text: PROF. BIRCH: Well, well! If it?isn’t AAAAA!?The CHAMPION of KANTO, right here?in my little
+21:05:19   lab text: PROF. BIRCH: Let me tell you what?you missed.?TEAM MAGMA wanted more land. TEAM?AQUA wante
+21:05:19   lab text: PROF. BIRCH: It was RAYQUAZA that?brought it all to an end.?It came down from the SKY PILL
+21:05:19   lab text: PROF. BIRCH: That’s all behind us?now. TEAM MAGMA and TEAM AQUA?have disbanded.?HOENN is q
+21:05:19   lab text: BRENDAN: Is it true? You really?beat the KANTO LEAGUE??MAY: BRENDAN, we have to battle?AAA
+21:05:19 tag battle enemy at start: [('HERACROSS', 79), ('DONPHAN', 79), ('TORKOAL', 79), ('WAILORD', 79), ('SCEPTILE', 81), ('BLAZIKEN', 81)]
+21:05:19 PASS tag battle: double, 6 mons, aces at cap, Birch lab [('HERACROSS', 79), ('DONPHAN', 79), ('TORKOAL', 79), ('WAILORD', 79), ('SCEPTILE', 81), ('BLAZIKEN', 81)]
+21:05:44   lab text 2: BRENDAN: That was incredible!?I want a one-on-one battle with?you, AAAAA. I’ll be waiting 
+21:05:45   lab text 2: MAY: And I want a rematch of my?own!?I’ll be at the CONTEST HALL in?LILYCOVE CITY. The con
+21:05:47   lab text 2: PROF. BIRCH: Ha ha! Those two?will be talking about this for?years.?Now that you’re here, 
+21:05:52 PASS Birch battle starts after the offer (YES) [('MIGHTYENA', 77), ('TROPIUS', 78), ('BRELOOM', 78), ('WAILORD', 79), ('AGGRON', 80), ('SWAMPERT', 81)]
+21:05:52 PASS Birch team Mightyena..Swampert, ace at cap [('MIGHTYENA', 77), ('TROPIUS', 78), ('BRELOOM', 78), ('WAILORD', 79), ('AGGRON', 80), ('SWAMPERT', 81)]
+21:06:17 PASS lab done flag set 
+21:06:18 PASS lab rivals hidden 
+21:06:18 PASS lab var scene = 1 [0, 1]
+21:06:18 PASS Birch cooldown flag set after win 
+21:06:18 birch tail texts: ['BRENDAN: That was incredible!?I want a one-on-one battle with?you, AAAAA. I’ll be waiting ', 'MAY: And I want a rematch of my?own!?I’ll be at the CONTEST HALL in?LILYCOVE CITY. The con', 'PROF. BIRCH: Ha ha! Those two?will be talking about this for?years.?Now that you’re here, ']
+21:06:25 PASS Birch cooldown cleared on re-entry 
+21:06:26 birch again text: PROF. BIRCH: Back for another go,?AAAAA? My team has been?training hard in the wild. Ready
+21:06:26 PASS Birch rematch offered again PROF. BIRCH: Back for another go,?AAAAA? My team has been?training hard in the wild. Ready
+21:06:28 PASS Birch rematch battle starts [(287, 77), (369, 78), (307, 78), (314, 79), (384, 80), (285, 81)]
+21:06:57 PASS Brendan hidden before the lab scene []
+21:07:01 PASS Brendan visible once the lab scene is done [(9, 16)]
+21:07:02 Brendan intro: BRENDAN: AAAAA! You made it!?I came to the CAVE OF ORIGIN to?clear my head. GROUDON and?KY
+21:07:06 PASS Brendan battle: ['KECLEON', 'GRUMPIG', 'HERACROSS', 'TORKOAL', 'SCEPTILE'], ace at cap 81 [('KECLEON', 79), ('GRUMPIG', 80), ('HERACROSS', 79), ('TORKOAL', 79), ('SCEPTILE', 81)]
