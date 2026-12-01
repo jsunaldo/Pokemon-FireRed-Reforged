@@ -9822,6 +9822,18 @@
       "secondary_tileset": "gTileset_HoennIntTrickHousePuzzleBuilding",
       "border_filepath": "data/layouts/Route110_TrickHousePuzzle7/border.bin",
       "blockdata_filepath": "data/layouts/Route110_TrickHousePuzzle7/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE110_TRICK_HOUSE_PUZZLE8",
+      "name": "Route110_TrickHousePuzzle8_Layout",
+      "width": 15,
+      "height": 22,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_HoennIntBuilding",
+      "secondary_tileset": "gTileset_HoennIntTrickHousePuzzleBuilding",
+      "border_filepath": "data/layouts/Route110_TrickHousePuzzle8/border.bin",
+      "blockdata_filepath": "data/layouts/Route110_TrickHousePuzzle8/map.bin"
     }
   ]
 }
