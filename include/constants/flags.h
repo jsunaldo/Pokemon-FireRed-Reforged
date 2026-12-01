@@ -2058,7 +2058,7 @@
 #define VAR_TRICK_HOUSE_LEVEL          VAR_EXT(214) // puzzles completed (0..8); the Trick Master's progression, prizes at the End room
 #define VAR_TRICK_HOUSE_SCROLL         VAR_EXT(215) // 1 once the current puzzle's scroll has been read (exit stairs open); reset when the prize is taken
 #define FLAG_TRICK_HOUSE_MASTER_GONE   FLAG_EXT_GENERAL(1761) // hides the Trick Master in the End room (set on his exit and after the last puzzle)
-#define FLAG_TRICK_HOUSE_PRIZE_EEVEE   FLAG_EXT_GENERAL(1762) // the EEVEE of puzzle 8 has been handed over
+#define FLAG_TRICK_HOUSE_PRIZE_MR_MIME FLAG_EXT_GENERAL(1762) // the MR. MIME of puzzle 8 has been handed over
 #define FLAG_ITEM_TRICK_HOUSE_PUZZLE_2_WAVE_MAIL    FLAG_EXT_GENERAL(1763)
 #define FLAG_ITEM_TRICK_HOUSE_PUZZLE_2_HARBOR_MAIL  FLAG_EXT_GENERAL(1764)
 #define FLAG_ITEM_TRICK_HOUSE_PUZZLE_3_WOOD_MAIL    FLAG_EXT_GENERAL(1765)

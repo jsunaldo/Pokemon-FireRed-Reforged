@@ -11,7 +11,7 @@ Progression (v3-trick-house):
  * every puzzle: its scroll sign writes the secret code and opens the exit stairs (13,1) (VAR_TRICK_HOUSE_SCROLL, kept until the prize is taken).
  * the End room's Trick Master gives the prize (bag full: he waits and the level does not advance), then leaves; VAR_TRICK_HOUSE_LEVEL increments.
  * prizes (Emerald Legacy's, all Gen 1-3): Rare Candy, Timer Ball, Hard Stone, Smoke Ball, TM12 Taunt (FR's TM12), Magnet, PP Max; after puzzle 8 an
-   Eevee (Lv 25) and a Star Piece (stands in for Emerald's RED/BLUE TENT decorations: FR has no Secret Bases).
+   (SUPERSEDED in data: Mr. Mime Lv 50 with TRICK, per Jason 2026-12-01) Eevee (Lv 25) and a Star Piece (stands in for Emerald's RED/BLUE TENT decorations: FR has no Secret Bases).
 
 Logged differences from Emerald (the simplest faithful approach; none can leave a puzzle unsolvable, see tools_hns/htrick/model.py):
  1. Hide-and-seek with the Trick Master in the Entrance (his hiding spots, "You're being watched", the sparkle) is dropped: FR's door warp on a plain tile

@@ -113,11 +113,11 @@ Route110_TrickHouseEnd_EventScript_CompletedPuzzle7::
 Route110_TrickHouseEnd_EventScript_CompletedPuzzle8::
 	msgbox Route110_TrickHouseEnd_Text_AllNightPolishingFloors, MSGBOX_DEFAULT
 	msgbox Route110_TrickHouseEnd_Text_FountainOfIdeasRunDry, MSGBOX_DEFAULT
-	msgbox Route110_TrickHouseEnd_Text_DefeatedMeEeveeReward, MSGBOX_DEFAULT
-	goto_if_set FLAG_TRICK_HOUSE_PRIZE_EEVEE, Route110_TrickHouseEnd_EventScript_GiveKeepsake
-	call Route110_TrickHouseEnd_EventScript_GiveEevee
-	goto_if_eq VAR_RESULT, FALSE, Route110_TrickHouseEnd_EventScript_NoRoomForEevee
-	setflag FLAG_TRICK_HOUSE_PRIZE_EEVEE
+	msgbox Route110_TrickHouseEnd_Text_DefeatedMeMrMimeReward, MSGBOX_DEFAULT
+	goto_if_set FLAG_TRICK_HOUSE_PRIZE_MR_MIME, Route110_TrickHouseEnd_EventScript_GiveKeepsake
+	call Route110_TrickHouseEnd_EventScript_GiveMrMime
+	goto_if_eq VAR_RESULT, FALSE, Route110_TrickHouseEnd_EventScript_NoRoomForMrMime
+	setflag FLAG_TRICK_HOUSE_PRIZE_MR_MIME
 Route110_TrickHouseEnd_EventScript_GiveKeepsake::
 	msgbox Route110_TrickHouseEnd_Text_OneMoreGift, MSGBOX_DEFAULT
 	giveitem ITEM_STAR_PIECE
@@ -131,13 +131,13 @@ Route110_TrickHouseEnd_EventScript_GiveKeepsake::
 
 @ same gift pattern as JohtoGift_GiveMon (randomizer preview, nickname, PC box), but with a literal level: givemon's level is a byte, so a var operand
 @ (VAR_TEMP_2) is truncated to its low byte
-Route110_TrickHouseEnd_EventScript_GiveEevee::
-	setvar VAR_TEMP_1, SPECIES_EEVEE
+Route110_TrickHouseEnd_EventScript_GiveMrMime::
+	setvar VAR_TEMP_1, SPECIES_MR_MIME
 	copyvar VAR_0x8004, VAR_TEMP_1
 	special Randomizer_PreviewGift
-	givemon VAR_TEMP_1, 25
+	givemon VAR_TEMP_1, 50
 	copyvar VAR_0x8005, VAR_RESULT
-	goto_if_eq VAR_0x8005, 2, Route110_TrickHouseEnd_EventScript_GiveEeveeNoRoom
+	goto_if_eq VAR_0x8005, 2, Route110_TrickHouseEnd_EventScript_GiveMrMimeNoRoom
 	copyvar VAR_TEMP_1, VAR_0x8004
 	bufferspeciesname STR_VAR_1, VAR_TEMP_1
 	playfanfare MUS_LEVEL_UP
@@ -145,32 +145,57 @@ Route110_TrickHouseEnd_EventScript_GiveEevee::
 	waitmessage
 	waitfanfare
 	msgbox Text_GiveNicknameToThisMon, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, NO, Route110_TrickHouseEnd_EventScript_GiveEeveeDone
-	goto_if_eq VAR_0x8005, 1, Route110_TrickHouseEnd_EventScript_GiveEeveeNamePC
+	goto_if_eq VAR_RESULT, NO, Route110_TrickHouseEnd_EventScript_GiveMrMimeDone
+	goto_if_eq VAR_0x8005, 1, Route110_TrickHouseEnd_EventScript_GiveMrMimeNamePC
 	call EventScript_GetGiftMonPartySlot
 	call EventScript_ChangePokemonNickname
-	goto Route110_TrickHouseEnd_EventScript_GiveEeveeDone
+	goto Route110_TrickHouseEnd_EventScript_GiveMrMimeDone
 
-Route110_TrickHouseEnd_EventScript_GiveEeveeNamePC::
+Route110_TrickHouseEnd_EventScript_GiveMrMimeNamePC::
 	call EventScript_NameReceivedBoxMon
-	goto Route110_TrickHouseEnd_EventScript_GiveEeveeDone
+	goto Route110_TrickHouseEnd_EventScript_GiveMrMimeDone
 
-Route110_TrickHouseEnd_EventScript_GiveEeveeDone::
-	goto_if_eq VAR_0x8005, 1, Route110_TrickHouseEnd_EventScript_GiveEeveeSentToPC
+Route110_TrickHouseEnd_EventScript_GiveMrMimeDone::
+	goto_if_eq VAR_0x8005, 1, Route110_TrickHouseEnd_EventScript_GiveMrMimeSentToPC
+	@ the Trick Master's Mr. Mime knows TRICK (move slot 1); setmonmove takes a literal party index
+	getpartysize
+	goto_if_eq VAR_RESULT, 2, Route110_TrickHouseEnd_EventScript_TeachTrick2
+	goto_if_eq VAR_RESULT, 3, Route110_TrickHouseEnd_EventScript_TeachTrick3
+	goto_if_eq VAR_RESULT, 4, Route110_TrickHouseEnd_EventScript_TeachTrick4
+	goto_if_eq VAR_RESULT, 5, Route110_TrickHouseEnd_EventScript_TeachTrick5
+	goto_if_eq VAR_RESULT, 6, Route110_TrickHouseEnd_EventScript_TeachTrick6
+	setmonmove 0, 0, MOVE_TRICK
+	goto Route110_TrickHouseEnd_EventScript_TrickTaught
+Route110_TrickHouseEnd_EventScript_TeachTrick2::
+	setmonmove 1, 0, MOVE_TRICK
+	goto Route110_TrickHouseEnd_EventScript_TrickTaught
+Route110_TrickHouseEnd_EventScript_TeachTrick3::
+	setmonmove 2, 0, MOVE_TRICK
+	goto Route110_TrickHouseEnd_EventScript_TrickTaught
+Route110_TrickHouseEnd_EventScript_TeachTrick4::
+	setmonmove 3, 0, MOVE_TRICK
+	goto Route110_TrickHouseEnd_EventScript_TrickTaught
+Route110_TrickHouseEnd_EventScript_TeachTrick5::
+	setmonmove 4, 0, MOVE_TRICK
+	goto Route110_TrickHouseEnd_EventScript_TrickTaught
+Route110_TrickHouseEnd_EventScript_TeachTrick6::
+	setmonmove 5, 0, MOVE_TRICK
+	goto Route110_TrickHouseEnd_EventScript_TrickTaught
+Route110_TrickHouseEnd_EventScript_TrickTaught::
 	setvar VAR_RESULT, TRUE
 	return
 
-Route110_TrickHouseEnd_EventScript_GiveEeveeSentToPC::
+Route110_TrickHouseEnd_EventScript_GiveMrMimeSentToPC::
 	call EventScript_TransferredToPC
 	setvar VAR_RESULT, TRUE
 	return
 
-Route110_TrickHouseEnd_EventScript_GiveEeveeNoRoom::
+Route110_TrickHouseEnd_EventScript_GiveMrMimeNoRoom::
 	msgbox Text_NoMoreRoomForPokemon, MSGBOX_DEFAULT
 	setvar VAR_RESULT, FALSE
 	return
 
-Route110_TrickHouseEnd_EventScript_NoRoomForEevee::
+Route110_TrickHouseEnd_EventScript_NoRoomForMrMime::
 	msgbox Route110_TrickHouseEnd_Text_NoRoomForThis, MSGBOX_DEFAULT
 	release
 	end
@@ -325,7 +350,7 @@ Route110_TrickHouseEnd_Text_FountainOfIdeasRunDry:
 	.string "country on a quest to devise new\l"
 	.string "tricks...$"
 
-Route110_TrickHouseEnd_Text_DefeatedMeEeveeReward:
+Route110_TrickHouseEnd_Text_DefeatedMeMrMimeReward:
 	.string "I hate to admit defeat, but you\n"
 	.string "have bested me!\p"
 	.string "Still, you must have been reeled\n"
