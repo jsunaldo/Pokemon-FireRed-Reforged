@@ -233,7 +233,11 @@
 #define OBJ_EVENT_GFX_SPACE_ROCKET                      213
 #define OBJ_EVENT_GFX_SPACE_ROCKET_NOSE                 214
 
-#define NUM_OBJ_EVENT_GFX     215
+// v3.0 Johto cast art (branch v3-cast-art): Heart & Soul Elm + Silver
+#define OBJ_EVENT_GFX_CAST_ELM                          215
+#define OBJ_EVENT_GFX_CAST_SILVER                       216
+
+#define NUM_OBJ_EVENT_GFX     217
 
 // These are dynamic object gfx ids.
 // They correspond with the values of the VAR_OBJ_GFX_ID_X vars.

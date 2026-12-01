@@ -542,8 +542,12 @@ static const u8 gInitialMovementTypeFacingDirections[MOVEMENT_TYPES_COUNT] = {
 #define OBJ_EVENT_PAL_TAG_HCAST_WALLY 0x1170 // own palette, loaded via the ace hook
 #define OBJ_EVENT_PAL_TAG_HCAST_BRENDAN 0x1171 // own palette, loaded via the ace hook
 #define OBJ_EVENT_PAL_TAG_HCAST_MAY 0x1172 // own palette, loaded via the ace hook
+#define OBJ_EVENT_PAL_TAG_CAST_ELM 0x1174 // own palette, ace hook (Johto cast, HnS art)
+#define OBJ_EVENT_PAL_TAG_CAST_SILVER 0x1175 // own palette, ace hook (Johto cast, HnS art)
+// REMINDER for future ports: any new own-palette tag must be added ABOVE this line and ACE_LAST moved to the highest tag,
+// or the object never gets its palette through the ace hook (see the two ACE_LAST range checks below).
 // Every own-palette tag above sits in [GENGAR, ACE_LAST]; keep ACE_LAST = the highest one.
-#define OBJ_EVENT_PAL_TAG_ACE_LAST OBJ_EVENT_PAL_TAG_SPACE_ROCKET
+#define OBJ_EVENT_PAL_TAG_ACE_LAST OBJ_EVENT_PAL_TAG_CAST_SILVER
 #define OBJ_EVENT_PAL_TAG_NONE                        0x11FF
 
 #include "data/object_events/object_event_graphics_info_pointers.h"
@@ -625,6 +629,8 @@ static const struct SpritePalette sObjectEventSpritePalettes[] = {
     {gObjectEventPal_HoOh, OBJ_EVENT_PAL_TAG_LEG_HO_OH},
     {gObjectEventPal_Lugia, OBJ_EVENT_PAL_TAG_LEG_LUGIA},
     {gObjectEventPal_SpaceRocket, OBJ_EVENT_PAL_TAG_SPACE_ROCKET},
+    {gObjectEventPal_CastElm, OBJ_EVENT_PAL_TAG_CAST_ELM},
+    {gObjectEventPal_CastSilver, OBJ_EVENT_PAL_TAG_CAST_SILVER},
     {gObjectEventPal_Gengar, OBJ_EVENT_PAL_TAG_GENGAR},
     {gObjectEventPal_Machamp, OBJ_EVENT_PAL_TAG_MACHAMP},
     {gObjectEventPal_Dragonite, OBJ_EVENT_PAL_TAG_DRAGONITE},

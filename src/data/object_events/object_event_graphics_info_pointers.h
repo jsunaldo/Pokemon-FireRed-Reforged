@@ -195,6 +195,8 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_HoennTate;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_HoennJuan;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SpaceRocket;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SpaceRocketNose;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_CastElm;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_CastSilver;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Invisible;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Gengar;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Machamp;
@@ -414,6 +416,8 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_HOENN_JUAN] = &gObjectEventGraphicsInfo_HoennJuan,
     [OBJ_EVENT_GFX_SPACE_ROCKET] = &gObjectEventGraphicsInfo_SpaceRocket,
     [OBJ_EVENT_GFX_SPACE_ROCKET_NOSE] = &gObjectEventGraphicsInfo_SpaceRocketNose,
+    [OBJ_EVENT_GFX_CAST_ELM] = &gObjectEventGraphicsInfo_CastElm,
+    [OBJ_EVENT_GFX_CAST_SILVER] = &gObjectEventGraphicsInfo_CastSilver,
     [OBJ_EVENT_GFX_INVISIBLE] = &gObjectEventGraphicsInfo_Invisible,
     [OBJ_EVENT_GFX_GENGAR] = &gObjectEventGraphicsInfo_Gengar,
     [OBJ_EVENT_GFX_MACHAMP] = &gObjectEventGraphicsInfo_Machamp,

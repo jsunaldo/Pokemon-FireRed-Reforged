@@ -185,6 +185,8 @@
 #define TRAINER_PIC_LEADER_JUAN                       164 // Emerald Legacy art (v3 Hoenn)
 #define TRAINER_PIC_MAY_EM                                   166 // Emerald Legacy art (v3 Hoenn cast)
 #define TRAINER_PIC_BRENDAN_EM                               165 // Emerald Legacy art (v3 Hoenn cast)
+#define TRAINER_PIC_GOLD_GBC                      167 // Crystal Legacy GBC art (OPTION, unused until chosen)
+#define TRAINER_PIC_SILVER_GBC                      168 // Crystal Legacy GBC art (OPTION, unused until chosen)
 
 // The player back pics are assumed to alternate according to the gender values (MALE/FEMALE)
 #define TRAINER_BACK_PIC_RED                    0

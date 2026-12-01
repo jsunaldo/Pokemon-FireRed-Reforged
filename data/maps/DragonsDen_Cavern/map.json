@@ -180,7 +180,7 @@
     },
     {
       "local_id": "LOCALID_CAST_SILVER",
-      "graphics_id": "OBJ_EVENT_GFX_COOLTRAINER_M",
+      "graphics_id": "OBJ_EVENT_GFX_CAST_SILVER",
       "x": 24,
       "y": 47,
       "elevation": 0,

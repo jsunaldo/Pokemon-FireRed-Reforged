@@ -494,5 +494,11 @@ const u32 gTrainerPalette_PokedudeBackPic[] = INCBIN_U32("graphics/trainers/pale
 const u32 gTrainerPalette_OldManBackPic[] = INCBIN_U32("graphics/trainers/palettes/old_man_back_pic.gbapal.lz");
 const u32 gTrainerFrontPic_BrendanEm[] = INCBIN_U32("graphics/trainers/front_pics/brendan_em_front_pic.4bpp.lz");
 const u32 gTrainerPalette_BrendanEm[] = INCBIN_U32("graphics/trainers/palettes/brendan_em.gbapal.lz");
+
+// Crystal Legacy GBC front pics (option), centred in 64x64
+const u32 gTrainerFrontPic_GoldGbc[] = INCBIN_U32("graphics/trainers/front_pics/gold_gbc_front_pic.4bpp.lz");
+const u32 gTrainerPalette_GoldGbc[] = INCBIN_U32("graphics/trainers/palettes/gold_gbc.gbapal.lz");
+const u32 gTrainerFrontPic_SilverGbc[] = INCBIN_U32("graphics/trainers/front_pics/silver_gbc_front_pic.4bpp.lz");
+const u32 gTrainerPalette_SilverGbc[] = INCBIN_U32("graphics/trainers/palettes/silver_gbc.gbapal.lz");
 const u32 gTrainerFrontPic_MayEm[] = INCBIN_U32("graphics/trainers/front_pics/may_em_front_pic.4bpp.lz");
 const u32 gTrainerPalette_MayEm[] = INCBIN_U32("graphics/trainers/palettes/may_em.gbapal.lz");
