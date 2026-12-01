@@ -46,10 +46,7 @@ EVENT = {
         "JIRACHI": "event", "DEOXYS": "event, Birth Island (not in v3)",
     },
     "Kanto/Sevii": {
-        "LAPRAS": "gift, Silph Co.",
-        "PORYGON": "prize, Celadon Game Corner",
-        "AERODACTYL": "fossil revival",
-        "SNORLAX": "static (two)",
+        # v3-sevii: Lapras, Porygon, Aerodactyl, Snorlax are now wild in the Sevii Islands (tools_hns/sevii).
         "ARTICUNO": "static, Seafoam", "ZAPDOS": "static, Power Plant", "MOLTRES": "static, Mt. Ember/Victory Road",
         "MEWTWO": "static, Cerulean Cave", "MEW": "postgame quest",
     },
