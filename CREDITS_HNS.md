@@ -122,3 +122,12 @@ Heart & Soul credits its music as "HGSS Music" and names no individual composers
 | `graphics/trainers/front_pics/prof_elm_front_pic.png` + `graphics/trainers/palettes/prof_elm.pal` (Elm's battle pic, trainer 1512) | Trainer-row sprite of the "Professor Elm Sprites" sheet, https://www.deviantart.com/necrolichmon/art/Professor-Elm-Sprites-193355660 , cropped, background made transparent, area-resampled to 40x64 and quantised to 15 colours | Prof. Elm battle sprite by necrolichmon (DeviantArt). Used with credit as the artist asks; not claimed as original work. |
 
 Script: `tools_hns/art/port_cast_art.py` (`elm_pic`); cropped source: `tools_hns/art/src/elm_necrolichmon_trainer_cut.png`.
+
+
+## v3 Gold overworld sprite (branch v3-gold-ow)
+
+| Asset | Where it came from | Credit |
+|---|---|---|
+| `graphics/object_events/pics/people/cast_gold.png` + `graphics/object_events/palettes/cast_gold.pal` (Gold's Azalea Town overworld sprite, `OBJ_EVENT_GFX_CAST_GOLD`) | Standard walking frames of "Ethan (FR/LG-Style)", https://www.spriters-resource.com/custom_edited/pokemongeneration2customs/asset/487434/ , repacked into FireRed's 9-frame layout, sheet palette kept | Gold overworld sprite: Ethan (FR/LG-Style) by FourLeafSunny (The Spriters Resource). Used with credit as the artist asks. |
+
+Script: `tools_hns/art/port_gold_ow.py`.
