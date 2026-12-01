@@ -570,5 +570,52 @@ MtPyre_Summit_Text_MaxieArchieCooldown:
 	.string "ARCHIE: Go down the mountain and come\\n"
 	.string "back. We'll be ready again.$"
 """
+import re
+src = open(os.path.join(ROOT, "src/text.c")).read()
+_W = [int(x) for x in re.findall(r"\d+", re.search(r"sFontNormalLatinGlyphWidths\[\] =\s*\{(.*?)\};", src, re.S).group(1))]
+_CM = {}
+for _l in open(os.path.join(ROOT, "charmap.txt"), encoding="utf-8"):
+    _m = re.match(r"'(.+?)'\s*=\s*([0-9A-Fa-f]{2})$", _l.strip())
+    if _m: _CM.setdefault(_m.group(1), int(_m.group(2), 16))
+LIMIT = 192   # vanilla's widest line is 197px; {PLAYER} is counted as 7 x 7px
+def width(s):
+    w = 0; i = 0
+    while i < len(s):
+        if s.startswith("{PLAYER}", i): w += 49; i += 8; continue
+        c = s[i]; i += 1
+        w += _W[_CM[c]] if c in _CM and _CM[c] < len(_W) else 8
+    return w
+def reflow(block_lines):
+    """block_lines: the .string payloads of one text label. Rewrap every box to LIMIT px, 2 lines (3 only if needed)."""
+    raw = "".join(block_lines)
+    boxes = raw.rstrip("$").split("\\p")
+    outl = []
+    for bi, bx in enumerate(boxes):
+        words = re.sub(r"\\[nl]", " ", bx).split()
+        lines = []; cur = ""
+        for wd in words:
+            if cur and width(cur + " " + wd) > LIMIT:
+                lines.append(cur); cur = wd
+            else:
+                cur = (cur + " " + wd) if cur else wd
+        lines.append(cur)
+        for li, l in enumerate(lines):
+            end = ""
+            if li < len(lines) - 1: end = "\\n" if li == 0 else "\\l"
+            elif bi < len(boxes) - 1: end = "\\p"
+            else: end = "$"
+            outl.append(l + end)
+    return outl
+res = []; run = []
+for line in out.split("\n"):
+    m = re.match(r'\t\.string "(.*)"$', line)
+    if m:
+        run.append(m.group(1))
+        if m.group(1).endswith("$"):
+            res += ['\t.string "%s"' % x for x in reflow(run)]; run = []
+    else:
+        assert not run, run
+        res.append(line)
+out = "\n".join(res)
 open(os.path.join(ROOT, "data/scripts/hoenn_cast.inc"), "w").write(out)
 print("ok", len(out))

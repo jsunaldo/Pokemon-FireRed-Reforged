@@ -99,18 +99,20 @@ LittlerootTown_ProfessorBirchsLab_EventScript_RivalStub::
 	end
 
 LittlerootTown_ProfessorBirchsLab_Text_NeedTwo:
-	.string "PROF. BIRCH: Ah, {PLAYER}! Welcome!\p"
+	.string "PROF. BIRCH: Ah, {PLAYER}!\n"
+	.string "Welcome!\p"
 	.string "Before we talk, you'll need two\n"
 	.string "healthy POKéMON with you.\p"
-	.string "There's a double battle waiting for\n"
-	.string "you in here. Come back when you're\l"
-	.string "ready.$"
+	.string "There's a double battle waiting\n"
+	.string "for you in here. Come back when\l"
+	.string "you're ready.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_Welcome:
-	.string "PROF. BIRCH: Well, well! If it isn't\n"
-	.string "{PLAYER}!\p"
-	.string "The CHAMPION of KANTO, right here in\n"
-	.string "my little lab in LITTLEROOT TOWN.\p"
+	.string "PROF. BIRCH: Well, well! If it\n"
+	.string "isn't {PLAYER}!\p"
+	.string "The CHAMPION of KANTO, right here\n"
+	.string "in my little lab in LITTLEROOT\l"
+	.string "TOWN.\p"
 	.string "What an honor! I'm PROF. BIRCH.\n"
 	.string "I study how POKéMON live in the\l"
 	.string "wild here in HOENN.$"
@@ -120,38 +122,41 @@ LittlerootTown_ProfessorBirchsLab_Text_RecapMagmaAqua:
 	.string "you missed.\p"
 	.string "TEAM MAGMA wanted more land. TEAM\n"
 	.string "AQUA wanted more sea.\p"
-	.string "Each team chased an ancient POKéMON,\n"
-	.string "GROUDON and KYOGRE, using the RED\l"
-	.string "ORB and the BLUE ORB.\p"
+	.string "Each team chased an ancient\n"
+	.string "POKéMON, GROUDON and KYOGRE,\l"
+	.string "using the RED ORB and the BLUE\l"
+	.string "ORB.\p"
 	.string "When the two giants awoke, the\n"
 	.string "weather itself went wild.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_RecapRayquaza:
 	.string "PROF. BIRCH: It was RAYQUAZA that\n"
 	.string "brought it all to an end.\p"
-	.string "It came down from the SKY PILLAR and\n"
-	.string "calmed GROUDON and KYOGRE.\p"
-	.string "And those two over there, BRENDAN and\n"
-	.string "MAY, were in the thick of it. I've\l"
-	.string "never been so proud and so scared!$"
+	.string "It came down from the SKY PILLAR\n"
+	.string "and calmed GROUDON and KYOGRE.\p"
+	.string "And those two over there, BRENDAN\n"
+	.string "and MAY, were in the thick of it.\l"
+	.string "I've never been so proud and so\l"
+	.string "scared!$"
 
 LittlerootTown_ProfessorBirchsLab_Text_RecapAfter:
-	.string "PROF. BIRCH: That's all behind us now.\n"
-	.string "TEAM MAGMA and TEAM AQUA have\l"
-	.string "disbanded.\p"
+	.string "PROF. BIRCH: That's all behind us\n"
+	.string "now. TEAM MAGMA and TEAM AQUA\l"
+	.string "have disbanded.\p"
 	.string "HOENN is quiet again, and trainers\n"
 	.string "from all over are welcome.\p"
 	.string "Even the CHAMPION of KANTO!$"
 
 LittlerootTown_ProfessorBirchsLab_Text_RivalsChallenge:
-	.string "BRENDAN: Is it true? You really beat\n"
-	.string "the KANTO LEAGUE?\p"
+	.string "BRENDAN: Is it true? You really\n"
+	.string "beat the KANTO LEAGUE?\p"
 	.string "MAY: BRENDAN, we have to battle\n"
 	.string "{PLAYER}! Both of us, together!\p"
 	.string "BRENDAN: Two against one! Show us\n"
 	.string "what a CHAMPION can do!\p"
-	.string "PROF. BIRCH: Go on, you two. This is\n"
-	.string "the best lesson you'll ever get.$"
+	.string "PROF. BIRCH: Go on, you two. This\n"
+	.string "is the best lesson you'll ever\l"
+	.string "get.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_TagDefeat:
 	.string "BRENDAN: Whoa! Two of us and we\n"
@@ -160,23 +165,28 @@ LittlerootTown_ProfessorBirchsLab_Text_TagDefeat:
 
 LittlerootTown_ProfessorBirchsLab_Text_BrendanAfter:
 	.string "BRENDAN: That was incredible!\p"
-	.string "I want a one-on-one battle with you,\n"
-	.string "{PLAYER}. I'll be waiting at the CAVE\l"
-	.string "OF ORIGIN in SOOTOPOLIS CITY.$"
+	.string "I want a one-on-one battle with\n"
+	.string "you, {PLAYER}. I'll be waiting at\l"
+	.string "the CAVE OF ORIGIN in SOOTOPOLIS\l"
+	.string "CITY.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_MayAfter:
-	.string "MAY: And I want a rematch of my own!\p"
+	.string "MAY: And I want a rematch of my\n"
+	.string "own!\p"
 	.string "I'll be at the CONTEST HALL in\n"
 	.string "LILYCOVE CITY. The contests are\l"
-	.string "closed now, so it's nice and quiet.\p"
+	.string "closed now, so it's nice and\l"
+	.string "quiet.\p"
 	.string "See you there, {PLAYER}!$"
 
 LittlerootTown_ProfessorBirchsLab_Text_BirchOffer:
-	.string "PROF. BIRCH: Ha ha! Those two will\n"
-	.string "be talking about this for years.\p"
-	.string "Now that you're here, {PLAYER}, I'd\n"
-	.string "love a battle myself. My POKéMON\l"
-	.string "have grown up a lot in the wild.\p"
+	.string "PROF. BIRCH: Ha ha! Those two\n"
+	.string "will be talking about this for\l"
+	.string "years.\p"
+	.string "Now that you're here, {PLAYER},\n"
+	.string "I'd love a battle myself. My\l"
+	.string "POKéMON have grown up a lot in\l"
+	.string "the wild.\p"
 	.string "Shall we?$"
 
 LittlerootTown_ProfessorBirchsLab_Text_BirchLater:
@@ -184,8 +194,8 @@ LittlerootTown_ProfessorBirchsLab_Text_BirchLater:
 	.string "you're ready, just talk to me.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_RivalStub:
-	.string "They're getting ready to challenge\n"
-	.string "the CHAMPION!$"
+	.string "They're getting ready to\n"
+	.string "challenge the CHAMPION!$"
 
 LittlerootTown_ProfessorBirchsLab_EventScript_Birch::
 	lock
@@ -218,36 +228,37 @@ LittlerootTown_ProfessorBirchsLab_EventScript_BirchEnd::
 	end
 
 LittlerootTown_ProfessorBirchsLab_Text_BirchIntro:
-	.string "PROF. BIRCH: {PLAYER}! My POKéMON\n"
-	.string "are ready, and so am I.\l"
+	.string "PROF. BIRCH: {PLAYER}! My\n"
+	.string "POKéMON are ready, and so am I.\l"
 	.string "Shall we have our battle?$"
 
 LittlerootTown_ProfessorBirchsLab_Text_BirchAgain:
 	.string "PROF. BIRCH: Back for another go,\n"
 	.string "{PLAYER}? My team has been\l"
-	.string "training hard in the wild.\l"
-	.string "Ready?$"
+	.string "training hard in the wild. Ready?$"
 
 LittlerootTown_ProfessorBirchsLab_Text_BirchDefeat:
 	.string "PROF. BIRCH: Wonderful! Just\n"
 	.string "wonderful!$"
 
 LittlerootTown_ProfessorBirchsLab_Text_BirchAfter:
-	.string "PROF. BIRCH: What a battle! Seeing a\n"
-	.string "true CHAMPION's POKéMON at work is\l"
-	.string "better than any field research.\p"
-	.string "The whole of HOENN is open to you.\n"
-	.string "Take your time exploring it.$"
+	.string "PROF. BIRCH: What a battle!\n"
+	.string "Seeing a true CHAMPION's POKéMON\l"
+	.string "at work is better than any field\l"
+	.string "research.\p"
+	.string "The whole of HOENN is open to\n"
+	.string "you. Take your time exploring it.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_BirchDecline:
-	.string "PROF. BIRCH: Of course. Talk to me\n"
-	.string "whenever you're ready.$"
+	.string "PROF. BIRCH: Of course. Talk to\n"
+	.string "me whenever you're ready.$"
 
 LittlerootTown_ProfessorBirchsLab_Text_BirchCooldown:
-	.string "PROF. BIRCH: My POKéMON are catching\n"
-	.string "their breath after that one.\p"
-	.string "Look around the lab a bit, then come\n"
-	.string "back for another battle.$"
+	.string "PROF. BIRCH: My POKéMON are\n"
+	.string "catching their breath after that\l"
+	.string "one.\p"
+	.string "Look around the lab a bit, then\n"
+	.string "come back for another battle.$"
 
 @ ---------------------------------------------------------------- Brendan, Cave of Origin entrance (Sootopolis)
 CaveOfOrigin_Entrance_OnTransition::
@@ -297,35 +308,37 @@ CaveOfOrigin_Entrance_EventScript_BrendanEnd::
 CaveOfOrigin_Entrance_Text_BrendanIntro:
 	.string "BRENDAN: {PLAYER}! You made it!\p"
 	.string "I came to the CAVE OF ORIGIN to\n"
-	.string "clear my head. GROUDON and KYOGRE\l"
-	.string "slept somewhere deep in here once.\p"
-	.string "No more tag team this time. Just you\n"
-	.string "and me. Let's battle!$"
+	.string "clear my head. GROUDON and\l"
+	.string "KYOGRE slept somewhere deep in\l"
+	.string "here once.\p"
+	.string "No more tag team this time. Just\n"
+	.string "you and me. Let's battle!$"
 
 CaveOfOrigin_Entrance_Text_BrendanAgain:
 	.string "BRENDAN: Back again, {PLAYER}?\n"
-	.string "My team's been training in this cave.\l"
-	.string "Ready for another battle?$"
+	.string "My team's been training in this\l"
+	.string "cave. Ready for another battle?$"
 
 CaveOfOrigin_Entrance_Text_BrendanDefeat:
 	.string "BRENDAN: Whoa! That was a lot\n"
 	.string "stronger than I expected!$"
 
 CaveOfOrigin_Entrance_Text_BrendanAfter:
-	.string "BRENDAN: I still can't catch you, but\n"
-	.string "I'm getting closer every time.\p"
+	.string "BRENDAN: I still can't catch you,\n"
+	.string "but I'm getting closer every time.\p"
 	.string "I'm going to keep training here.\n"
 	.string "Come back and battle me anytime!$"
 
 CaveOfOrigin_Entrance_Text_BrendanDecline:
-	.string "BRENDAN: No problem. I'll be right\n"
-	.string "here whenever you want to battle.$"
+	.string "BRENDAN: No problem. I'll be\n"
+	.string "right here whenever you want to\l"
+	.string "battle.$"
 
 CaveOfOrigin_Entrance_Text_BrendanCooldown:
-	.string "BRENDAN: My POKéMON need a breather\n"
-	.string "after that one!\p"
-	.string "Take a lap around town and come back\n"
-	.string "for another battle.$"
+	.string "BRENDAN: My POKéMON need a\n"
+	.string "breather after that one!\p"
+	.string "Take a lap around town and come\n"
+	.string "back for another battle.$"
 
 @ ---------------------------------------------------------------- May, Lilycove Contest Hall lobby
 LilycoveCity_ContestLobby_OnTransition::
@@ -374,15 +387,16 @@ LilycoveCity_ContestLobby_EventScript_MayEnd::
 
 LilycoveCity_ContestLobby_Text_MayIntro:
 	.string "MAY: There you are, {PLAYER}!\p"
-	.string "The CONTEST HALL is closed, so I get\n"
-	.string "the whole lobby to myself. It's the\l"
-	.string "perfect spot for a rematch.\p"
-	.string "No BRENDAN this time. Just you and\n"
-	.string "me! Ready?$"
+	.string "The CONTEST HALL is closed, so I\n"
+	.string "get the whole lobby to myself.\l"
+	.string "It's the perfect spot for a\l"
+	.string "rematch.\p"
+	.string "No BRENDAN this time. Just you\n"
+	.string "and me! Ready?$"
 
 LilycoveCity_ContestLobby_Text_MayAgain:
-	.string "MAY: Back for more, {PLAYER}?\n"
-	.string "My team's been practicing in the\l"
+	.string "MAY: Back for more, {PLAYER}? My\n"
+	.string "team's been practicing in the\l"
 	.string "empty lobby. Ready?$"
 
 LilycoveCity_ContestLobby_Text_MayDefeat:
@@ -390,20 +404,21 @@ LilycoveCity_ContestLobby_Text_MayDefeat:
 	.string "amazing!$"
 
 LilycoveCity_ContestLobby_Text_MayAfter:
-	.string "MAY: I'll keep training until I can\n"
-	.string "beat you someday!\p"
-	.string "Come back whenever you like. I'll be\n"
-	.string "right here in the lobby.$"
+	.string "MAY: I'll keep training until I\n"
+	.string "can beat you someday!\p"
+	.string "Come back whenever you like. I'll\n"
+	.string "be right here in the lobby.$"
 
 LilycoveCity_ContestLobby_Text_MayDecline:
-	.string "MAY: Sure! I'll be here in the lobby\n"
-	.string "whenever you want to battle.$"
+	.string "MAY: Sure! I'll be here in the\n"
+	.string "lobby whenever you want to\l"
+	.string "battle.$"
 
 LilycoveCity_ContestLobby_Text_MayCooldown:
 	.string "MAY: My POKéMON need a rest after\n"
 	.string "that one!\p"
-	.string "Walk around LILYCOVE for a bit, then\n"
-	.string "come back for another battle.$"
+	.string "Walk around LILYCOVE for a bit,\n"
+	.string "then come back for another battle.$"
 
 @ ---------------------------------------------------------------- Wally, end of Victory Road
 HoennVictoryRoad_1F_OnTransition::
@@ -448,32 +463,35 @@ HoennVictoryRoad_1F_EventScript_WallyNotEnoughMons::
 
 HoennVictoryRoad_1F_Text_WallyIntro:
 	.string "WALLY: Um, is that you, {PLAYER}?\p"
-	.string "The CHAMPION of KANTO! I'm WALLY.\p"
-	.string "I was sick for so long that I could\n"
-	.string "barely walk to the next town.\p"
-	.string "Now I've made it all the way through\n"
-	.string "VICTORY ROAD. I'd like to battle you,\l"
-	.string "if that's all right with you.$"
+	.string "The CHAMPION of KANTO! I'm\n"
+	.string "WALLY.\p"
+	.string "I was sick for so long that I\n"
+	.string "could barely walk to the next\l"
+	.string "town.\p"
+	.string "Now I've made it all the way\n"
+	.string "through VICTORY ROAD. I'd like to\l"
+	.string "battle you, if that's all right\l"
+	.string "with you.$"
 
 HoennVictoryRoad_1F_Text_WallyAgain:
-	.string "WALLY: {PLAYER}! My POKéMON and I\n"
-	.string "have been training in the dark of\l"
-	.string "VICTORY ROAD.\p"
+	.string "WALLY: {PLAYER}! My POKéMON and\n"
+	.string "I have been training in the dark\l"
+	.string "of VICTORY ROAD.\p"
 	.string "Will you battle us again?$"
 
 HoennVictoryRoad_1F_Text_WallyDefeat:
-	.string "WALLY: Wow! I knew you'd be strong,\n"
-	.string "but this is something else!$"
+	.string "WALLY: Wow! I knew you'd be\n"
+	.string "strong, but this is something else!$"
 
 HoennVictoryRoad_1F_Text_WallyAfter:
-	.string "WALLY: Thank you, {PLAYER}.\n"
-	.string "I won't forget this battle.\p"
-	.string "I'll keep getting stronger. One day\n"
-	.string "I'll beat you!$"
+	.string "WALLY: Thank you, {PLAYER}. I\n"
+	.string "won't forget this battle.\p"
+	.string "I'll keep getting stronger. One\n"
+	.string "day I'll beat you!$"
 
 HoennVictoryRoad_1F_Text_WallyDecline:
-	.string "WALLY: Oh. All right. I'll be here\n"
-	.string "if you change your mind.$"
+	.string "WALLY: Oh. All right. I'll be\n"
+	.string "here if you change your mind.$"
 
 HoennVictoryRoad_1F_Text_WallyCooldown:
 	.string "WALLY: My POKéMON need to rest.\p"
@@ -481,8 +499,8 @@ HoennVictoryRoad_1F_Text_WallyCooldown:
 	.string "walked around a little.$"
 
 HoennVictoryRoad_1F_Text_WallyNotEnough:
-	.string "WALLY: I'd love a battle, but this\n"
-	.string "one is a double battle.\p"
+	.string "WALLY: I'd love a battle, but\n"
+	.string "this one is a double battle.\p"
 	.string "Please come back with two healthy\n"
 	.string "POKéMON.$"
 
@@ -521,26 +539,29 @@ MossdeepCity_StevensHouse_EventScript_StevenNotYet::
 	end
 
 MossdeepCity_StevensHouse_Text_StevenNotYet:
-	.string "STEVEN: Welcome to my home, {PLAYER}.\n"
-	.string "A CHAMPION from KANTO! I've heard\l"
-	.string "a great deal about you.\p"
+	.string "STEVEN: Welcome to my home,\n"
+	.string "{PLAYER}. A CHAMPION from KANTO!\l"
+	.string "I've heard a great deal about\l"
+	.string "you.\p"
 	.string "I collect rare stones, and I'm\n"
 	.string "always looking for strong trainers.\p"
-	.string "SOOTOPOLIS CITY sits inside a crater\n"
-	.string "ringed by sheer cliffs. No road\l"
-	.string "leads in, and only trainers who\l"
-	.string "have earned 7 BADGES may go.\p"
-	.string "Come back when you have 7 of HOENN's\n"
-	.string "BADGES. My SKARMORY will carry you.$"
+	.string "SOOTOPOLIS CITY sits inside a\n"
+	.string "crater ringed by sheer cliffs. No\l"
+	.string "road leads in, and only trainers\l"
+	.string "who have earned 7 BADGES may go.\p"
+	.string "Come back when you have 7 of\n"
+	.string "HOENN's BADGES. My SKARMORY will\l"
+	.string "carry you.$"
 
 MossdeepCity_StevensHouse_Text_StevenOffer:
 	.string "STEVEN: Welcome back, {PLAYER}.\n"
 	.string "You carry 7 HOENN BADGES now.\p"
 	.string "SOOTOPOLIS CITY is yours to visit.\n"
-	.string "It sits in a crater with no road in,\l"
-	.string "but my SKARMORY can fly you over\l"
-	.string "the cliffs.\p"
-	.string "Would you like a ride to SOOTOPOLIS?$"
+	.string "It sits in a crater with no road\l"
+	.string "in, but my SKARMORY can fly you\l"
+	.string "over the cliffs.\p"
+	.string "Would you like a ride to\n"
+	.string "SOOTOPOLIS?$"
 
 MossdeepCity_StevensHouse_Text_StevenAgain:
 	.string "STEVEN: Back again, {PLAYER}?\n"
@@ -552,8 +573,8 @@ MossdeepCity_StevensHouse_Text_StevenFly:
 	.string "SKARMORY, to SOOTOPOLIS CITY!$"
 
 MossdeepCity_StevensHouse_Text_StevenDecline:
-	.string "STEVEN: Of course. Take your time.\n"
-	.string "My door is always open.$"
+	.string "STEVEN: Of course. Take your\n"
+	.string "time. My door is always open.$"
 
 @ ---------------------------------------------------------------- Maxie & Archie, Mt. Pyre summit
 MtPyre_Summit_OnTransition::
@@ -603,23 +624,26 @@ MtPyre_Summit_Text_MaxieArchieIntro:
 	.string "KANTO, I presume.\p"
 	.string "ARCHIE: So this is the trainer\n"
 	.string "everyone's talking about.\p"
-	.string "MAXIE: TEAM MAGMA is no more. I have\n"
-	.string "disbanded it.\p"
-	.string "ARCHIE: As has TEAM AQUA. We returned\n"
-	.string "the RED ORB and the BLUE ORB to this\l"
-	.string "summit, where they belong.\p"
-	.string "MAXIE: We chased the power of land\n"
-	.string "and sea, and nearly lost both.\p"
-	.string "ARCHIE: But we haven't forgotten how\n"
-	.string "to battle. Show us what a CHAMPION\l"
-	.string "can do!\p"
-	.string "MAXIE: Together, ARCHIE and I will\n"
-	.string "face you. Are you ready?$"
+	.string "MAXIE: TEAM MAGMA is no more. I\n"
+	.string "have disbanded it.\p"
+	.string "ARCHIE: As has TEAM AQUA. We\n"
+	.string "returned the RED ORB and the BLUE\l"
+	.string "ORB to this summit, where they\l"
+	.string "belong.\p"
+	.string "MAXIE: We chased the power of\n"
+	.string "land and sea, and nearly lost\l"
+	.string "both.\p"
+	.string "ARCHIE: But we haven't forgotten\n"
+	.string "how to battle. Show us what a\l"
+	.string "CHAMPION can do!\p"
+	.string "MAXIE: Together, ARCHIE and I\n"
+	.string "will face you. Are you ready?$"
 
 MtPyre_Summit_Text_MaxieArchieAgain:
-	.string "MAXIE: You've returned, {PLAYER}.\p"
-	.string "ARCHIE: We've kept our POKéMON in\n"
-	.string "shape. Care for another round?$"
+	.string "MAXIE: You've returned,\n"
+	.string "{PLAYER}.\p"
+	.string "ARCHIE: We've kept our POKéMON\n"
+	.string "in shape. Care for another round?$"
 
 MtPyre_Summit_Text_MaxieArchieGo:
 	.string "ARCHIE: Then come at us!\p"
@@ -627,29 +651,31 @@ MtPyre_Summit_Text_MaxieArchieGo:
 
 MtPyre_Summit_Text_MaxieArchieDefeat:
 	.string "MAXIE: Magnificent!\p"
-	.string "ARCHIE: Ha! That's a real CHAMPION!$"
+	.string "ARCHIE: Ha! That's a real\n"
+	.string "CHAMPION!$"
 
 MtPyre_Summit_Text_MaxieArchieAfter:
-	.string "MAXIE: Thank you, {PLAYER}. We needed\n"
-	.string "that.\p"
-	.string "ARCHIE: Our teams are gone, but the\n"
-	.string "ORBS are safe up here, and we'll\l"
-	.string "keep them that way.\p"
+	.string "MAXIE: Thank you, {PLAYER}. We\n"
+	.string "needed that.\p"
+	.string "ARCHIE: Our teams are gone, but\n"
+	.string "the ORBS are safe up here, and\l"
+	.string "we'll keep them that way.\p"
 	.string "MAXIE: Come back any time. We'll\n"
 	.string "be ready.$"
 
 MtPyre_Summit_Text_MaxieArchieDecline:
 	.string "MAXIE: Another time, then.\p"
-	.string "ARCHIE: We'll be here, guarding the\n"
-	.string "ORBS.$"
+	.string "ARCHIE: We'll be here, guarding\n"
+	.string "the ORBS.$"
 
 MtPyre_Summit_Text_MaxieArchieNotEnough:
-	.string "MAXIE: This will be a double battle.\n"
-	.string "Come back with two healthy POKéMON.\p"
+	.string "MAXIE: This will be a double\n"
+	.string "battle. Come back with two\l"
+	.string "healthy POKéMON.\p"
 	.string "ARCHIE: We'll wait.$"
 
 MtPyre_Summit_Text_MaxieArchieCooldown:
-	.string "MAXIE: Our POKéMON need rest after\n"
-	.string "that battle.\p"
-	.string "ARCHIE: Go down the mountain and come\n"
-	.string "back. We'll be ready again.$"
+	.string "MAXIE: Our POKéMON need rest\n"
+	.string "after that battle.\p"
+	.string "ARCHIE: Go down the mountain and\n"
+	.string "come back. We'll be ready again.$"
