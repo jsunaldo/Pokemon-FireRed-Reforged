@@ -31,7 +31,7 @@ static const u8 sRegicePathCoords[][2] =
 };
 
 // Returns 0 = nothing, 1 = lap completed (open the entrance), 2 = stepped off the path (puzzle failed).
-// Called every frame by Island Cave's frame script while VAR_HLEG_REGICE_ACTIVE is 1.
+// Called per step from TryStartStepCountScript (field_control_avatar.c) while VAR_HLEG_REGICE_ACTIVE is 1.
 u16 HLeg_RegiceStep(void)
 {
     u8 i;

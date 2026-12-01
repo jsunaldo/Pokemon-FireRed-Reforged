@@ -307,8 +307,6 @@ def regi_cave_scripts(n, legend_idx, flag, puzzle):
              "AncientTomb": "AncientTomb_Braille_ShineInTheMiddle"}[n]
     head = "%s_MapScripts::\n\tmap_script MAP_SCRIPT_ON_TRANSITION, %s_OnTransition\n\tmap_script MAP_SCRIPT_ON_RESUME, HLeg_OnResume\n" \
            "\tmap_script MAP_SCRIPT_ON_LOAD, %s_OnLoad\n" % (n, n, n)
-    if n == "IslandCave":
-        head += "\tmap_script MAP_SCRIPT_ON_FRAME_TABLE, IslandCave_OnFrame\n"
     head += "\t.byte 0\n\n"
     body = "%s_OnTransition::\n\tcall HLeg_%s_OnTransition\n" % (n, sp)
     if n == "IslandCave":
@@ -340,16 +338,6 @@ IslandCave_EventScript_CaveEntranceSide::
 	call IslandCave_EventScript_ClearSteps
 	setvar VAR_HLEG_REGICE_ACTIVE, 1
 	releaseall
-	end
-
-IslandCave_OnFrame:
-	map_script_2 VAR_HLEG_REGICE_ACTIVE, 1, IslandCave_EventScript_LapCheck
-	.2byte 0
-
-IslandCave_EventScript_LapCheck::
-	specialvar VAR_RESULT, HLeg_RegiceStep
-	goto_if_eq VAR_RESULT, 1, IslandCave_EventScript_LapDone
-	goto_if_eq VAR_RESULT, 2, IslandCave_EventScript_LapFailed
 	end
 
 IslandCave_EventScript_LapFailed::

@@ -657,6 +657,10 @@ static bool8 TryStartMiscWalkingScripts(u16 metatileBehavior)
     return FALSE;
 }
 
+extern const u8 IslandCave_EventScript_LapDone[];
+extern const u8 IslandCave_EventScript_LapFailed[];
+u16 HLeg_RegiceStep(void);
+
 static bool8 TryStartStepCountScript(u16 metatileBehavior)
 {
     if (InUnionRoom() == TRUE)
@@ -683,6 +687,21 @@ static bool8 TryStartStepCountScript(u16 metatileBehavior)
             IncrementGameStat(GAME_STAT_HATCHED_EGGS);
             ScriptContext_SetupScript(EventScript_EggHatch);
             return TRUE;
+        }
+        else if (VarGet(VAR_HLEG_REGICE_ACTIVE) == 1)
+        {
+            // Island Cave (Regice) lap puzzle, checked per step like Emerald's ShouldDoBrailleRegicePuzzle
+            u16 lap = HLeg_RegiceStep();
+            if (lap == 1)
+            {
+                ScriptContext_SetupScript(IslandCave_EventScript_LapDone);
+                return TRUE;
+            }
+            if (lap == 2)
+            {
+                ScriptContext_SetupScript(IslandCave_EventScript_LapFailed);
+                return TRUE;
+            }
         }
     }
     if (SafariZoneTakeStep() == TRUE)

@@ -2,7 +2,6 @@ IslandCave_MapScripts::
 	map_script MAP_SCRIPT_ON_TRANSITION, IslandCave_OnTransition
 	map_script MAP_SCRIPT_ON_RESUME, HLeg_OnResume
 	map_script MAP_SCRIPT_ON_LOAD, IslandCave_OnLoad
-	map_script MAP_SCRIPT_ON_FRAME_TABLE, IslandCave_OnFrame
 	.byte 0
 
 IslandCave_OnTransition::
@@ -46,16 +45,6 @@ IslandCave_EventScript_CaveEntranceSide::
 	call IslandCave_EventScript_ClearSteps
 	setvar VAR_HLEG_REGICE_ACTIVE, 1
 	releaseall
-	end
-
-IslandCave_OnFrame:
-	map_script_2 VAR_HLEG_REGICE_ACTIVE, 1, IslandCave_EventScript_LapCheck
-	.2byte 0
-
-IslandCave_EventScript_LapCheck::
-	specialvar VAR_RESULT, HLeg_RegiceStep
-	goto_if_eq VAR_RESULT, 1, IslandCave_EventScript_LapDone
-	goto_if_eq VAR_RESULT, 2, IslandCave_EventScript_LapFailed
 	end
 
 IslandCave_EventScript_LapFailed::
