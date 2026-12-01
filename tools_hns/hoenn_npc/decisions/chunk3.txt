@@ -1,0 +1,191 @@
+== PacifidlogTown_House5:MirageIslandWatcher
+S mirage | =I scan the horizon every day for a/glimpse of MIRAGE ISLAND.|Some days the sea gives nothing back.
+
+== PacifidlogTown_PokemonCenter_1F:NpcStub4
+S tutor | =I teach nothing here these days.|But I'll gladly talk about the old/battles of this coast.
+
+== PetalburgCity:Boy
+T @WaterReflection
+
+== PetalburgCity_PokemonCenter_1F:NpcStub1
+S trend | =I collect stories of TRAINERS from/all over the world.|Yours must be a long one, I'd bet!
+
+== PetalburgCity_PokemonCenter_1F:Woman
+T =There are many types of POKéMON.|All types have their strengths and weaknesses against other types.|A veteran like you knows that well, but it never stops mattering.
+
+== PetalburgCity_WallysHouse:WallysDad
+T =You're {PLAYER}, aren't you? Thank you for playing with WALLY long ago.|He was frail as a baby, but he's grown strong and healthy since.|He's out there with his POKéMON now, and I couldn't be prouder.
+
+== PetalburgCity_WallysHouse:WallysMom
+T @WallyWasReallyHappy
+
+== PetalburgWoods:Girl
+G ITEM_MIRACLE_SEED 1 | =Oh, you have the look of a seasoned TRAINER! Here, a MIRACLE SEED. It boosts GRASS moves. | =Is the MIRACLE SEED working out? GRASS POKéMON love it.
+
+== Route104:ExpertF
+G ITEM_CHESTO_BERRY 1 | =Plant BERRIES in soft soil and they will grow. Please take this one. | =TRAINERS often make a POKéMON hold a BERRY. It can turn a battle around.
+
+== Route104:Boy2
+G ITEM_TM_BULLET_SEED 1 | @LikeFillingMouthWithSeedsTakeThis | =I love spitting seeds out fast! Try BULLET SEED with a POKéMON that learns it.
+
+== Route104_PrettyPetalFlowerShop:ShopOwner
+T =Welcome to the PRETTY PETAL FLOWER SHOP.|BERRIES grow from soft soil, and POKéMON can hold them.|Flowers bring happiness to people. Please enjoy a look around.
+
+== Route104_PrettyPetalFlowerShop:WailmerPailGirl
+S plot | =I water the flowers every morning.|A little care makes them bloom.
+
+== Route104_PrettyPetalFlowerShop:RandomBerryGirl
+G ITEM_ORAN_BERRY 1 | =I'm growing flowers and BERRIES here. Please take this ORAN BERRY. | =My flowers are doing wonderfully. Thank you for stopping by!
+
+== Route109:SandCastleBoy
+T @SandCastleTakingLongTime
+
+== Route109:SoftSandGirl
+G ITEM_SOFT_SAND 1 | =You can have this! It's SOFT SAND. It powers up GROUND-type moves. | =We're going to make a huge castle! It'll take forever, though.
+
+== Route109_SeashoreHouse:Owner
+T =I'm the owner of the SEASHORE HOUSE.|But you can call me MR. SEA!|What I love above all is hot POKéMON battles.|You carry the fire of a true CHAMPION!
+
+== Route110:ChallengeGuy
+T =This is CYCLING ROAD.|Riders race from MAUVILLE toward SLATEPORT with the sea wind at their backs.|Hold on tight and aim higher!
+
+== Route110:SignStub11
+S record | =THE BEST RECORD TO DATE...|No one has set a record yet.
+
+== Route110_TrickHouseEntrance:SignStub0
+S engine | =A sign on the door reads:|"The master is away. Please come back/another time."
+
+== Route110_TrickHousePuzzle1:SignStub0
+S engine | =A scroll hangs on the wall.|The writing is too faded to read.
+
+== Route111:Girl
+G ITEM_RAZZ_BERRY 1 | =I water my plants every day. They grew so well! Please take this RAZZ BERRY. | =My BERRY plants keep growing. I hope they never stop.
+
+== Route111:Hiker
+S mirage | =There's a tower of sand out here, they say./It comes and goes with the wind.|I call it the MIRAGE TOWER.
+
+== Route111_OldLadysRestStop:OldLady
+T =Oh, dear, dear.|Aren't your POKéMON exhausted?|This is a fine place to rest, so take your time.
+
+== Route111_WinstrateFamilysHouse:Vivi
+T @StrongerFamilyMembers
+
+== Route111_WinstrateFamilysHouse:Victor
+T @MySonIsStrongerThanYou ;; You're the first TRAINER I've seen who\ndeploys POKéMON so masterfully. => You're a masterful TRAINER. ;; my son is\nstronger than you => my son is\nstronger than most
+
+== Route111_WinstrateFamilysHouse:Victoria
+G ITEM_MACHO_BRACE 1 | @LikeYouToHaveMachoBrace | =We hope the MACHO BRACE helps your POKéMON train hard.
+
+== Route111_WinstrateFamilysHouse:Vicky
+T =You're strong, there's no doubt.|But if you battled my grandson, you'd end up crying in frustration.|He's much stronger than anyone our family knows.
+
+== Route112_CableCarStation:Attendant
+S engine | =The CABLE CAR is closed for upkeep.|Please ride with us another time.
+
+== Route113_GlassWorkshop:GlassWorker
+S plot | =Glass is made from ash and fire.|Hot work, but I love it.
+
+== Route114:RoarGentleman
+G ITEM_TM_ROAR 1 | @AllMyMonDoesIsRoarTakeThis | @ExplainRoar
+
+== Route114:Man
+G ITEM_PERSIM_BERRY 1 | =I love sharing BERRIES with friends. Please take this PERSIM BERRY. | =Sharing BERRIES makes them taste even better.
+
+== Route114_FossilManiacsHouse:FossilManiacsBrother
+G ITEM_TM_DIG 1 | @HaveThisToDigLikeMyBrother | =My big brother dug that hole all by himself...
+
+== Route114_FossilManiacsTunnel:FossilManiac
+T @LookInDesertForFossils
+
+== Route114_LanettesHouse:SignStub0
+T =It's LANETTE's research notes.|Design BOXES to hold 30 POKéMON each.|When a BOX is examined, it is automatically chosen to receive POKéMON.
+
+== Route116_TunnelersRestHouse:Tunneler3
+T =The RUSTURF TUNNEL is open at last.|Now VERDANTURF is a short walk away, no sea voyage needed.
+
+== Route118:GoodRodFisherman
+T =Hmm! A GOOD ROD is really good!|Wherever there's water, try your luck at fishing.
+
+== Route119_WeatherInstitute_1F:LittleBoy
+T @WowYoureStrong
+
+== Route119_WeatherInstitute_1F:SignStub0
+T =A bed is tucked in the corner.|It looks very comfortable.
+
+== Route119_WeatherInstitute_1F:SignStub1
+T =A neatly made bed.|The sheets smell fresh.
+
+== Route119_WeatherInstitute_1F:SignStub2
+T =A bed for the researchers.|Someone left a pillow dented.
+
+== Route119_WeatherInstitute_1F:SignStub3
+T =A bed with a blanket folded on top.|It's quiet here.
+
+== Route119_WeatherInstitute_2F:WeatherScientist
+S plot | =Thanks to you, we're safe!|We study how weather changes the/world around us.
+
+== Route120:BerryBeauty
+G ITEM_WIKI_BERRY 1 | =BERRIES are an expression of love, aren't they? Please take this WIKI BERRY. | =A BERRY like that is rare. Raise it with care.
+
+== Route123:GigaDrainGirl
+G ITEM_TM_GIGA_DRAIN 1 | @YouLikeGrassMonsTooHaveThis | @CheckTreesWithMyGrassMon
+
+== Route123_BerryMastersHouse:BerryMaster
+G ITEM_LUM_BERRY 1 | =You deserve a BERRY, as a TRAINER. Take this LUM BERRY with my thanks. | =Raise BERRIES with care and they will repay you well.
+
+== Route123_BerryMastersHouse:BerryMastersWife
+G ITEM_SITRUS_BERRY 1 | =I heard a good saying lately: "Joy never goes out of my life." Take this SITRUS BERRY. | =Joy never goes out of my life. I hope it never leaves yours either.
+
+== Route124_DivingTreasureHuntersHouse:TreasureHunter
+S trade | =I'm the TREASURE HUNTER!|I gather treasures from the deep sea./Some days I come home with nothing.
+
+== RustboroCity:FatMan
+T @WeShortenItToDevon
+
+== RustboroCity:Boy2
+T @MrBrineyWalksInTheTunnel
+
+== RustboroCity:Man1
+T =The GYM LEADER here, ROXANNE, uses ROCK-type POKéMON.|Even a seasoned TRAINER like you should respect her.|A strong BADGE is worth the effort.
+
+== RustboroCity:LittleBoy
+T @PokemonCanChangeLookFromExp
+
+== RustboroCity:LittleGirl
+T @PokemonChangeShape
+
+== RustboroCity_CuttersHouse:Cutter
+T =That determined expression...|I can tell you're a skilled TRAINER.|With a MACHETE, thin trees fall right/away. It never wears out, either.
+
+== RustboroCity_DevonCorp_1F:Employee
+T =Those RUNNING SHOES! One of our products!|Thanks to you, our goods came home safe.
+
+== RustboroCity_DevonCorp_1F:StairGuard
+T =You're always welcome upstairs.|Thank you for all your help!
+
+== RustboroCity_DevonCorp_1F:Greeter
+T @WelcomeToDevonCorp
+
+== RustboroCity_DevonCorp_2F:TalkToPokemonScientist
+T @DeviceForTalkingToPokemon
+
+== RustboroCity_DevonCorp_2F:BallScientist
+T @DevelopingNewBalls
+
+== RustboroCity_DevonCorp_2F:PokenavScientist
+S pokenav | =I'm an engineer at DEVON.|I enjoy making gadgets that make life/easier for TRAINERS.
+
+== RustboroCity_DevonCorp_2F:PokemonDreamsScientist
+T @DeviceToVisualizePokemonDreams
+
+== RustboroCity_DevonCorp_2F:FossilScientist
+S plot | =Our research on ancient POKéMON/continues here.|It's a slow, careful business.
+
+== RustboroCity_DevonCorp_2F:MatchCallScientist
+T @WhatToWorkOnNext
+
+== RustboroCity_DevonCorp_3F:MrStone
+T =MR. STONE: Thank you for everything you've done for DEVON.|We'll never forget it.
+
+== RustboroCity_Flat1_2F:WaldasDad
+S trend | =Welcome to the PEPPER household.|I'm a new father, and raising a child/is all new to me.

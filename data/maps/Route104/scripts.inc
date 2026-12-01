@@ -22,7 +22,25 @@ Route104_EventScript_Girl2::
 	end
 
 Route104_EventScript_ExpertF::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	lock
+	faceplayer
+	goto_if_set FLAG_HNPC_ROUTE104_EXPERTF, Route104_EventScript_ExpertF_Done
+	msgbox Route104_Text_ExpertFIntro, MSGBOX_DEFAULT
+	checkitemspace ITEM_CHESTO_BERRY, 1
+	goto_if_eq VAR_RESULT, FALSE, Route104_EventScript_ExpertF_NoRoom
+	giveitem ITEM_CHESTO_BERRY, 1
+	setflag FLAG_HNPC_ROUTE104_EXPERTF
+	release
+	end
+
+Route104_EventScript_ExpertF_Done::
+	msgbox Route104_Text_ExpertFDone, MSGBOX_DEFAULT
+	release
+	end
+
+Route104_EventScript_ExpertF_NoRoom::
+	msgbox Route104_Text_ExpertFNoRoom, MSGBOX_DEFAULT
+	release
 	end
 
 Route104_EventScript_Item20::
@@ -42,7 +60,25 @@ Route104_EventScript_Item30::
 	end
 
 Route104_EventScript_Boy2::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	lock
+	faceplayer
+	goto_if_set FLAG_HNPC_ROUTE104_BOY2, Route104_EventScript_Boy2_Done
+	msgbox Route104_Text_Boy2Intro, MSGBOX_DEFAULT
+	checkitemspace ITEM_TM09_BULLET_SEED, 1
+	goto_if_eq VAR_RESULT, FALSE, Route104_EventScript_Boy2_NoRoom
+	giveitem ITEM_TM09_BULLET_SEED, 1
+	setflag FLAG_HNPC_ROUTE104_BOY2
+	release
+	end
+
+Route104_EventScript_Boy2_Done::
+	msgbox Route104_Text_Boy2Done, MSGBOX_DEFAULT
+	release
+	end
+
+Route104_EventScript_Boy2_NoRoom::
+	msgbox Route104_Text_Boy2NoRoom, MSGBOX_DEFAULT
+	release
 	end
 
 Route104_EventScript_BrineysCottageSign::
@@ -268,3 +304,33 @@ Route104_Text_DarianDefeat:
 Route104_Text_DarianPostBattle:
 	.string "Hey, MAGIKARP, you sure don't live up\n"
 	.string "to your name, do you?$"
+
+Route104_Text_ExpertFIntro:
+	.string "Plant BERRIES in soft soil and they\n"
+	.string "will grow. Please take this one.$"
+
+Route104_Text_ExpertFDone:
+	.string "TRAINERS often make a POKéMON hold a\n"
+	.string "BERRY. It can turn a battle around.$"
+
+Route104_Text_ExpertFNoRoom:
+	.string "Oh, your BAG is full.\p"
+	.string "Come back when you have room.$"
+
+Route104_Text_Boy2Intro:
+	.string "I like filling my mouth with seeds,\n"
+	.string "then spitting them out fast!\p"
+	.string "You can have this, so you try it\n"
+	.string "out!\p"
+	.string "Use it on a POKéMON, and it will\n"
+	.string "learn a move for firing seeds\l"
+	.string "rapidly.$"
+
+Route104_Text_Boy2Done:
+	.string "I love spitting seeds out fast! Try\n"
+	.string "BULLET SEED with a POKéMON that\l"
+	.string "learns it.$"
+
+Route104_Text_Boy2NoRoom:
+	.string "Oh, your BAG is full.\p"
+	.string "Come back when you have room.$"

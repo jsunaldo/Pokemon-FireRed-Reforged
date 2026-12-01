@@ -6,7 +6,7 @@ Route110_TrickHousePuzzle1_EventScript_Item12::
 	end
 
 Route110_TrickHousePuzzle1_EventScript_SignStub0::
-	msgbox Hoenn_Text_SignStub, MSGBOX_SIGN
+	msgbox Route110_TrickHousePuzzle1_Text_SignStub0, MSGBOX_SIGN
 	end
 
 Route110_TrickHousePuzzle1_EventScript_Sally::
@@ -56,3 +56,7 @@ Route110_TrickHousePuzzle1_Text_RobinDefeat:
 Route110_TrickHousePuzzle1_Text_RobinPostBattle:
 	.string "You're strong!\n"
 	.string "Just who are you?$"
+
+Route110_TrickHousePuzzle1_Text_SignStub0:
+	.string "A scroll hangs on the wall.\p"
+	.string "The writing is too faded to read.$"

@@ -2,7 +2,7 @@ MossdeepCity_MapScripts::
 	.byte 0
 
 MossdeepCity_EventScript_Sailor::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox MossdeepCity_Text_Sailor, MSGBOX_NPC
 	end
 
 MossdeepCity_EventScript_ExpertM::
@@ -10,7 +10,7 @@ MossdeepCity_EventScript_ExpertM::
 	end
 
 MossdeepCity_EventScript_PokefanF::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox MossdeepCity_Text_PokefanF, MSGBOX_NPC
 	end
 
 MossdeepCity_EventScript_NinjaBoy::
@@ -26,19 +26,37 @@ MossdeepCity_EventScript_Item5::
 	end
 
 MossdeepCity_EventScript_Man::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox MossdeepCity_Text_Man, MSGBOX_NPC
 	end
 
 MossdeepCity_EventScript_Woman::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox MossdeepCity_Text_Woman, MSGBOX_NPC
 	end
 
 MossdeepCity_EventScript_KingsRockBoy::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	lock
+	faceplayer
+	goto_if_set FLAG_HNPC_MOSSDEEPCITY_KINGSROCKBOY, MossdeepCity_EventScript_KingsRockBoy_Done
+	msgbox MossdeepCity_Text_KingsRockBoyIntro, MSGBOX_DEFAULT
+	checkitemspace ITEM_KINGS_ROCK, 1
+	goto_if_eq VAR_RESULT, FALSE, MossdeepCity_EventScript_KingsRockBoy_NoRoom
+	giveitem ITEM_KINGS_ROCK, 1
+	setflag FLAG_HNPC_MOSSDEEPCITY_KINGSROCKBOY
+	release
+	end
+
+MossdeepCity_EventScript_KingsRockBoy_Done::
+	msgbox MossdeepCity_Text_KingsRockBoyDone, MSGBOX_DEFAULT
+	release
+	end
+
+MossdeepCity_EventScript_KingsRockBoy_NoRoom::
+	msgbox MossdeepCity_Text_KingsRockBoyNoRoom, MSGBOX_DEFAULT
+	release
 	end
 
 MossdeepCity_EventScript_NpcStub14::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox MossdeepCity_Text_NpcStub14, MSGBOX_NPC
 	end
 
 MossdeepCity_EventScript_BlackBelt::
@@ -107,3 +125,56 @@ MossdeepCity_Text_SpaceCenterSign:
 
 MossdeepCity_Text_ItsAWhiteRock:
 	.string "It's a white rock.$"
+
+MossdeepCity_Text_Sailor:
+	.string "I heard from a SAILOR buddy that\n"
+	.string "TEAM AQUA once set up shop in\l"
+	.string "LILYCOVE.\p"
+	.string "Someone came along and wiped the\n"
+	.string "floor\l"
+	.string "with them, they say!\p"
+	.string "TEAM MAGMA is gone from MOSSDEEP\n"
+	.string "too.\l"
+	.string "The SPACE CENTER is back to normal.$"
+
+MossdeepCity_Text_PokefanF:
+	.string "The island's SPACE CENTER launches\n"
+	.string "huge rockets.\p"
+	.string "Folks used to be in an uproar over a\n"
+	.string "letter they received. All quiet now.$"
+
+MossdeepCity_Text_Man:
+	.string "A voyage on a ship is fine.\p"
+	.string "But crossing the sea on a RAFT...\p"
+	.string "Now that's an exhilarating trip!\n"
+	.string "Wouldn't you agree, CHAMPION?$"
+
+MossdeepCity_Text_Woman:
+	.string "This rock has a special meaning to\n"
+	.string "the people at the SPACE CENTER.\p"
+	.string "They put it here as their wish for\n"
+	.string "their rockets to fly safely.\p"
+	.string "When you make a wish, what do you\n"
+	.string "use? Do you wish upon a star?\p"
+	.string "I use a wish tag to make it happen.\n"
+	.string "That's what I do.$"
+
+MossdeepCity_Text_KingsRockBoyIntro:
+	.string "I got this from STEVEN, but I don't\n"
+	.string "know what it's good for.\p"
+	.string "I think it's called KING'S ROCK.\n"
+	.string "You can have it.$"
+
+MossdeepCity_Text_KingsRockBoyDone:
+	.string "STEVEN gave me that rock, so I'd\n"
+	.string "keep\l"
+	.string "it quiet. Hope it's useful!$"
+
+MossdeepCity_Text_KingsRockBoyNoRoom:
+	.string "Oh, your BAG is full.\p"
+	.string "Come back when you have room.$"
+
+MossdeepCity_Text_NpcStub14:
+	.string "I'm training hard with my fists.\p"
+	.string "One day I'll punch through a\n"
+	.string "boulder!$"

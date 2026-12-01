@@ -2,7 +2,7 @@ MauvilleCity_BikeShop_MapScripts::
 	.byte 0
 
 MauvilleCity_BikeShop_EventScript_Rydel::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox MauvilleCity_BikeShop_Text_Rydel, MSGBOX_NPC
 	end
 
 MauvilleCity_BikeShop_EventScript_Assistant::
@@ -10,11 +10,11 @@ MauvilleCity_BikeShop_EventScript_Assistant::
 	end
 
 MauvilleCity_BikeShop_EventScript_SignStub0::
-	msgbox Hoenn_Text_SignStub, MSGBOX_SIGN
+	msgbox MauvilleCity_BikeShop_Text_SignStub0, MSGBOX_SIGN
 	end
 
 MauvilleCity_BikeShop_EventScript_SignStub1::
-	msgbox Hoenn_Text_SignStub, MSGBOX_SIGN
+	msgbox MauvilleCity_BikeShop_Text_SignStub1, MSGBOX_SIGN
 	end
 
 MauvilleCity_BikeShop_Text_HandbooksAreInBack:
@@ -23,3 +23,27 @@ MauvilleCity_BikeShop_Text_HandbooksAreInBack:
 	.string "If you need advice on how to ride your\n"
 	.string "BIKE, there're a couple handbooks in\l"
 	.string "the back.$"
+
+MauvilleCity_BikeShop_Text_Rydel:
+	.string "RYDEL: Well, well! The KANTO\n"
+	.string "CHAMPION\p"
+	.string "in my shop! What an honor!\p"
+	.string "Speed or tricks, a RYDEL BIKE is the\p"
+	.string "choice of CHAMPIONS!\p"
+	.string "Go on, give it a try!\n"
+	.string "And remember, it's not just a BIKE,\p"
+	.string "it's a RYDEL!$"
+
+MauvilleCity_BikeShop_Text_SignStub0:
+	.string "It's a handbook on the MACH BIKE.\p"
+	.string "A MACH BIKE is speedy, but it can't\p"
+	.string "stop very quickly.\p"
+	.string "Release the + Control Pad a little\p"
+	.string "before a corner and slow down.$"
+
+MauvilleCity_BikeShop_Text_SignStub1:
+	.string "It's a handbook on the ACRO BIKE.\p"
+	.string "Press the B Button while riding, and\p"
+	.string "the front wheel lifts up.\p"
+	.string "Keep it pressed, and the BIKE can\p"
+	.string "hop on the spot.$"

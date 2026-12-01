@@ -2,7 +2,7 @@ MeteorFalls_1F_2R_MapScripts::
 	.byte 0
 
 MeteorFalls_1F_2R_EventScript_SignStub0::
-	msgbox Hoenn_Text_SignStub, MSGBOX_SIGN
+	msgbox MeteorFalls_1F_2R_Text_SignStub0, MSGBOX_SIGN
 	end
 
 MeteorFalls_1F_2R_EventScript_Nicolas::
@@ -75,3 +75,8 @@ MeteorFalls_1F_2R_Text_JayNotEnoughMons:
 	.string "TRAINER?\p"
 	.string "If you'd care to battle with us, you'll\n"
 	.string "have to come back with more POKéMON.$"
+
+MeteorFalls_1F_2R_Text_SignStub0:
+	.string "METEOR FALLS\p"
+	.string "The cave is slippery. Mind the\n"
+	.string "waterfall edges.$"

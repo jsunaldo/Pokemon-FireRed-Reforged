@@ -25,7 +25,7 @@ OldaleTown_Mart_Mart_Items0::
 	end
 
 OldaleTown_Mart_EventScript_Woman::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox OldaleTown_Mart_Text_Woman, MSGBOX_NPC
 	end
 
 OldaleTown_Mart_EventScript_Boy::
@@ -37,3 +37,8 @@ OldaleTown_Mart_Text_RestoreHPWithPotion:
 	.string "and faints, it won't be able to battle.\p"
 	.string "To prevent your POKéMON from fainting,\n"
 	.string "restore its HP with a POTION.$"
+
+OldaleTown_Mart_Text_Woman:
+	.string "POKé BALLS are my favorite thing to\n"
+	.string "stock up on.\p"
+	.string "You can never have too many!$"

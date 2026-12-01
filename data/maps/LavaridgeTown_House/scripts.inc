@@ -6,7 +6,7 @@ LavaridgeTown_House_EventScript_OldMan::
 	end
 
 LavaridgeTown_House_EventScript_NpcStub2::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox LavaridgeTown_House_Text_NpcStub2, MSGBOX_NPC
 	end
 
 LavaridgeTown_House_Text_WifeWarmingEggInHotSprings:
@@ -14,3 +14,8 @@ LavaridgeTown_House_Text_WifeWarmingEggInHotSprings:
 	.string "springs. This is what she told me.\p"
 	.string "She left two POKéMON with the DAY CARE.\n"
 	.string "And they discovered that EGG!$"
+
+LavaridgeTown_House_Text_NpcStub2:
+	.string "Copycats are fun to watch.\p"
+	.string "I like to mimic the sounds of the\n"
+	.string "springs.$"

@@ -2,23 +2,41 @@ MossdeepCity_SpaceCenter_1F_MapScripts::
 	.byte 0
 
 MossdeepCity_SpaceCenter_1F_EventScript_RocketLaunchCounter::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox MossdeepCity_SpaceCenter_1F_Text_RocketLaunchCounter, MSGBOX_NPC
 	end
 
 MossdeepCity_SpaceCenter_1F_EventScript_Scientist::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox MossdeepCity_SpaceCenter_1F_Text_Scientist, MSGBOX_NPC
 	end
 
 MossdeepCity_SpaceCenter_1F_EventScript_SunStoneMan::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	lock
+	faceplayer
+	goto_if_set FLAG_HNPC_MOSSDEEPCITY_SPACECENTER_1F_SUNSTONEMAN, MossdeepCity_SpaceCenter_1F_EventScript_SunStoneMan_Done
+	msgbox MossdeepCity_SpaceCenter_1F_Text_SunStoneManIntro, MSGBOX_DEFAULT
+	checkitemspace ITEM_SUN_STONE, 1
+	goto_if_eq VAR_RESULT, FALSE, MossdeepCity_SpaceCenter_1F_EventScript_SunStoneMan_NoRoom
+	giveitem ITEM_SUN_STONE, 1
+	setflag FLAG_HNPC_MOSSDEEPCITY_SPACECENTER_1F_SUNSTONEMAN
+	release
+	end
+
+MossdeepCity_SpaceCenter_1F_EventScript_SunStoneMan_Done::
+	msgbox MossdeepCity_SpaceCenter_1F_Text_SunStoneManDone, MSGBOX_DEFAULT
+	release
+	end
+
+MossdeepCity_SpaceCenter_1F_EventScript_SunStoneMan_NoRoom::
+	msgbox MossdeepCity_SpaceCenter_1F_Text_SunStoneManNoRoom, MSGBOX_DEFAULT
+	release
 	end
 
 MossdeepCity_SpaceCenter_1F_EventScript_OldMan::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox MossdeepCity_SpaceCenter_1F_Text_OldMan, MSGBOX_NPC
 	end
 
 MossdeepCity_SpaceCenter_1F_EventScript_Woman::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox MossdeepCity_SpaceCenter_1F_Text_Woman, MSGBOX_NPC
 	end
 
 MossdeepCity_SpaceCenter_1F_EventScript_Grunt3::
@@ -82,3 +100,46 @@ MossdeepCity_SpaceCenter_1F_Text_Grunt2Intro:
 
 MossdeepCity_SpaceCenter_1F_Text_Grunt2Defeat:
 	.string "Ack! Ack! Aaack!$"
+
+MossdeepCity_SpaceCenter_1F_Text_RocketLaunchCounter:
+	.string "Welcome to the MOSSDEEP SPACE\n"
+	.string "CENTER!\p"
+	.string "Our rocket launches have gone safely\n"
+	.string "ever since the trouble ended.\p"
+	.string "The next launch is being prepared!$"
+
+MossdeepCity_SpaceCenter_1F_Text_Scientist:
+	.string "A rocket launch demands perfection.\n"
+	.string "Not even a 1% margin of error is\l"
+	.string "allowed.\p"
+	.string "Even if it's 99% okay, the whole\n"
+	.string "thing is useless if 1% happens to be\l"
+	.string "no good.\p"
+	.string "Despite that, we never stop trying.\n"
+	.string "Why? It's a dream that never ends.$"
+
+MossdeepCity_SpaceCenter_1F_Text_SunStoneManIntro:
+	.string "I was taking a stroll down the beach\n"
+	.string "when I found this.\p"
+	.string "It's not anything I need, so you can\n"
+	.string "have it.$"
+
+MossdeepCity_SpaceCenter_1F_Text_SunStoneManDone:
+	.string "I took a stroll on the beach again\n"
+	.string "today.\l"
+	.string "It's lovely now that TEAM MAGMA is\l"
+	.string "gone.$"
+
+MossdeepCity_SpaceCenter_1F_Text_SunStoneManNoRoom:
+	.string "Oh, your BAG is full.\p"
+	.string "Come back when you have room.$"
+
+MossdeepCity_SpaceCenter_1F_Text_OldMan:
+	.string "A giant chunk of metal bursts\n"
+	.string "through the skies and flies into\l"
+	.string "space...\p"
+	.string "It boggles my mind!$"
+
+MossdeepCity_SpaceCenter_1F_Text_Woman:
+	.string "Some people claim that POKéMON came\n"
+	.string "from space. Could it be true?$"

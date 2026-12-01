@@ -6,7 +6,25 @@ Route111_EventScript_Man1::
 	end
 
 Route111_EventScript_Girl::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	lock
+	faceplayer
+	goto_if_set FLAG_HNPC_ROUTE111_GIRL, Route111_EventScript_Girl_Done
+	msgbox Route111_Text_GirlIntro, MSGBOX_DEFAULT
+	checkitemspace ITEM_RAZZ_BERRY, 1
+	goto_if_eq VAR_RESULT, FALSE, Route111_EventScript_Girl_NoRoom
+	giveitem ITEM_RAZZ_BERRY, 1
+	setflag FLAG_HNPC_ROUTE111_GIRL
+	release
+	end
+
+Route111_EventScript_Girl_Done::
+	msgbox Route111_Text_GirlDone, MSGBOX_DEFAULT
+	release
+	end
+
+Route111_EventScript_Girl_NoRoom::
+	msgbox Route111_Text_GirlNoRoom, MSGBOX_DEFAULT
+	release
 	end
 
 Route111_EventScript_Item17::
@@ -30,7 +48,7 @@ Route111_EventScript_Item41::
 	end
 
 Route111_EventScript_Hiker::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox Route111_Text_Hiker, MSGBOX_NPC
 	end
 
 Route111_EventScript_WinstrateHouseSign::
@@ -407,3 +425,22 @@ Route111_Text_BrandenDefeat:
 Route111_Text_BrandenPostBattle:
 	.string "My SANDSHREW loves eating\n"
 	.string "my sandwiches.$"
+
+Route111_Text_GirlIntro:
+	.string "I water my plants every day. They\n"
+	.string "grew so well! Please take this RAZZ\l"
+	.string "BERRY.$"
+
+Route111_Text_GirlDone:
+	.string "My BERRY plants keep growing. I hope\n"
+	.string "they never stop.$"
+
+Route111_Text_GirlNoRoom:
+	.string "Oh, your BAG is full.\p"
+	.string "Come back when you have room.$"
+
+Route111_Text_Hiker:
+	.string "There's a tower of sand out here,\n"
+	.string "they say.\l"
+	.string "It comes and goes with the wind.\p"
+	.string "I call it the MIRAGE TOWER.$"

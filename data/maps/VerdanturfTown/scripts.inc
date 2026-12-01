@@ -6,11 +6,11 @@ VerdanturfTown_EventScript_Man::
 	end
 
 VerdanturfTown_EventScript_Twin::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox VerdanturfTown_Text_Twin, MSGBOX_NPC
 	end
 
 VerdanturfTown_EventScript_Boy::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox VerdanturfTown_Text_Boy, MSGBOX_NPC
 	end
 
 VerdanturfTown_EventScript_Camper::
@@ -63,3 +63,14 @@ VerdanturfTown_Text_RusturfTunnelSign:
 	.string "“Linking RUSTBORO and VERDANTURF\p"
 	.string "“The tunnel project has been\n"
 	.string "canceled.”$"
+
+VerdanturfTown_Text_Twin:
+	.string "Papa says the tunnel is finally\n"
+	.string "open!\p"
+	.string "The timid POKéMON calmed down once\n"
+	.string "the digging got quiet.$"
+
+VerdanturfTown_Text_Boy:
+	.string "The tunnel by the POKéMON MART is\n"
+	.string "open!\p"
+	.string "Now it's easy to visit RUSTBORO.$"

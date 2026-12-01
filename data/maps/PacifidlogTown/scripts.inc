@@ -6,7 +6,7 @@ PacifidlogTown_EventScript_Girl::
 	end
 
 PacifidlogTown_EventScript_Fisherman::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox PacifidlogTown_Text_Fisherman, MSGBOX_NPC
 	end
 
 PacifidlogTown_EventScript_NinjaBoy::
@@ -32,3 +32,13 @@ PacifidlogTown_Text_TownSign:
 	.string "PACIFIDLOG TOWN\p"
 	.string "“Where the morning sun smiles upon\n"
 	.string "the waters.”$"
+
+PacifidlogTown_Text_Fisherman:
+	.string "The SKY PILLAR?\p"
+	.string "...Oh, you must mean that tall, tall\n"
+	.string "tower a little further out.\p"
+	.string "If you asked me, I wouldn't climb\n"
+	.string "it. It's too scary to get up that\l"
+	.string "high.\p"
+	.string "Life at sea level in PACIFIDLOG,\n"
+	.string "that suits me fine.$"

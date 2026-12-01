@@ -155,7 +155,7 @@ def main():
         elif cmd.startswith("A"):
             # raw asm block: lines until end; first line "A reason" ; labels given by author; stub label is replaced by block starting with it
             body_lines = lines[1:]
-            asm = "\n".join(l[1:] if l.startswith("\t") or l.startswith(" ") else l for l in body_lines) + "\n"
+            asm = "\n".join((l.strip() if re.match(r"^\s*\w+::?\s*$", l) else ("\t" + l.strip() if l.strip() else "")) for l in body_lines) + "\n"
             for l in lines[1:]: pass
             log["restored"].append((fm, who, s["kind"]))
             texts = []
@@ -196,7 +196,15 @@ def main():
     print("applied", sum(len(v) for v in newfiles.values()), "entries;", "not covered:", len(missing))
     for k in missing[:400]: print("  MISSING", k)
 
+def curl(tx):
+    out, open_ = "", True
+    for ch in tx:
+        if ch == '"': out += "\u201c" if open_ else "\u201d"; open_ = not open_
+        else: out += ch
+    return out
+
 def to_string_lines(tx):
+    tx = curl(tx)
     """split a text into .string lines at each \\n / \\l boundary like the rest of the repo"""
     parts = re.split(r"(?<=\\n)|(?<=\\l)|(?<=\\p)", tx)
     return [p for p in parts if p]

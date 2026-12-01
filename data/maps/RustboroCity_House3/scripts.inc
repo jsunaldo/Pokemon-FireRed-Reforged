@@ -10,7 +10,7 @@ RustboroCity_House3_EventScript_OldWoman::
 	end
 
 RustboroCity_House3_EventScript_Pekachu::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox RustboroCity_House3_Text_Pekachu, MSGBOX_NPC
 	end
 
 RustboroCity_House3_Text_IGivePerfectlySuitedNicknames:
@@ -24,3 +24,6 @@ RustboroCity_House3_Text_NamingPikachuPekachu:
 	.string "a PIKACHU? It seems pointless.\p"
 	.string "I suppose it is good to use a name\n"
 	.string "that's easy to understand, but…$"
+
+RustboroCity_House3_Text_Pekachu:
+	.string "PEKACHU: Peka!$"

@@ -22,7 +22,7 @@ VerdanturfTown_PokemonCenter_1F_EventScript_ExpertM::
 	end
 
 VerdanturfTown_PokemonCenter_1F_EventScript_NpcStub3::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox VerdanturfTown_PokemonCenter_1F_Text_NpcStub3, MSGBOX_NPC
 	end
 
 VerdanturfTown_PokemonCenter_1F_Text_FaithInYourPokemon:
@@ -38,3 +38,8 @@ VerdanturfTown_PokemonCenter_1F_Text_VisitForBattleTent:
 	.string "is the BATTLE TENT. It's closed for\l"
 	.string "renovation right now.\p"
 	.string "Or did you come to see somebody?$"
+
+VerdanturfTown_PokemonCenter_1F_Text_NpcStub3:
+	.string "I once taught a sharp, slicing move.\p"
+	.string "Keep at it and it only gets\n"
+	.string "stronger!$"

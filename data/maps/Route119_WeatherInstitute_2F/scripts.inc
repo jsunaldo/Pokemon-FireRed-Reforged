@@ -2,7 +2,7 @@ Route119_WeatherInstitute_2F_MapScripts::
 	.byte 0
 
 Route119_WeatherInstitute_2F_EventScript_WeatherScientist::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox Route119_WeatherInstitute_2F_Text_WeatherScientist, MSGBOX_NPC
 	end
 
 Route119_WeatherInstitute_2F_EventScript_Grunt2::
@@ -77,3 +77,8 @@ Route119_WeatherInstitute_2F_Text_Grunt5Defeat:
 Route119_WeatherInstitute_2F_Text_Grunt5PostBattle:
 	.string "What we really wanted was never\n"
 	.string "in here. I know that now.$"
+
+Route119_WeatherInstitute_2F_Text_WeatherScientist:
+	.string "Thanks to you, we're safe!\p"
+	.string "We study how weather changes the\n"
+	.string "world around us.$"

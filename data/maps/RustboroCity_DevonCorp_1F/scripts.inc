@@ -2,15 +2,15 @@ RustboroCity_DevonCorp_1F_MapScripts::
 	.byte 0
 
 RustboroCity_DevonCorp_1F_EventScript_Employee::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox RustboroCity_DevonCorp_1F_Text_Employee, MSGBOX_NPC
 	end
 
 RustboroCity_DevonCorp_1F_EventScript_StairGuard::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox RustboroCity_DevonCorp_1F_Text_StairGuard, MSGBOX_NPC
 	end
 
 RustboroCity_DevonCorp_1F_EventScript_Greeter::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox RustboroCity_DevonCorp_1F_Text_Greeter, MSGBOX_NPC
 	end
 
 RustboroCity_DevonCorp_1F_EventScript_ProductsDisplay::
@@ -45,3 +45,19 @@ RustboroCity_DevonCorp_1F_Text_RocksMetalDisplay:
 	.string "of raw materials, DEVON developed.\p"
 	.string "“DEVON is now a manufacturer of a wide\n"
 	.string "range of industrial products.”$"
+
+RustboroCity_DevonCorp_1F_Text_Employee:
+	.string "Those RUNNING SHOES! One of our\n"
+	.string "products!\p"
+	.string "Thanks to you, our goods came home\n"
+	.string "safe.$"
+
+RustboroCity_DevonCorp_1F_Text_StairGuard:
+	.string "You're always welcome upstairs.\p"
+	.string "Thank you for all your help!$"
+
+RustboroCity_DevonCorp_1F_Text_Greeter:
+	.string "Hello and welcome to the DEVON\n"
+	.string "CORPORATION.\p"
+	.string "We're proud producers of items and\n"
+	.string "medicine that enhance your life.$"

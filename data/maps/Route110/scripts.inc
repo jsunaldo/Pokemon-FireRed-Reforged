@@ -38,7 +38,7 @@ Route110_EventScript_Item19::
 	end
 
 Route110_EventScript_ChallengeGuy::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox Route110_Text_ChallengeGuy, MSGBOX_NPC
 	end
 
 Route110_EventScript_Item34::
@@ -82,7 +82,7 @@ Route110_EventScript_TrickHouseSign::
 	end
 
 Route110_EventScript_SignStub11::
-	msgbox Hoenn_Text_SignStub, MSGBOX_SIGN
+	msgbox Route110_Text_SignStub11, MSGBOX_SIGN
 	end
 
 Route110_Text_WhichShouldIChoose:
@@ -404,3 +404,14 @@ Route110_Text_JosephDefeated:
 Route110_Text_JosephPostBattle:
 	.string "This isn't going to bring me down!\n"
 	.string "Losing has made me a better man!$"
+
+Route110_Text_ChallengeGuy:
+	.string "This is CYCLING ROAD.\p"
+	.string "Riders race from MAUVILLE toward\n"
+	.string "SLATEPORT with the sea wind at their\l"
+	.string "backs.\p"
+	.string "Hold on tight and aim higher!$"
+
+Route110_Text_SignStub11:
+	.string "THE BEST RECORD TO DATE...\p"
+	.string "No one has set a record yet.$"

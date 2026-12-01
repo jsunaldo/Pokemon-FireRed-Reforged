@@ -6,11 +6,11 @@ OldaleTown_EventScript_Girl::
 	end
 
 OldaleTown_EventScript_MartEmployee::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox OldaleTown_Text_MartEmployee, MSGBOX_NPC
 	end
 
 OldaleTown_EventScript_FootprintsMan::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox OldaleTown_Text_FootprintsMan, MSGBOX_NPC
 	end
 
 OldaleTown_EventScript_TownSign::
@@ -24,3 +24,14 @@ OldaleTown_Text_SavingMyProgress:
 OldaleTown_Text_TownSign:
 	.string "OLDALE TOWN\n"
 	.string "“Where things start off scarce.”$"
+
+OldaleTown_Text_MartEmployee:
+	.string "Hi! I work at the POKéMON MART.\p"
+	.string "We stock all sorts of useful items.\n"
+	.string "Drop by anytime!$"
+
+OldaleTown_Text_FootprintsMan:
+	.string "I just discovered the footprints of\n"
+	.string "a rare POKéMON!\p"
+	.string "Wait until I finish sketching\n"
+	.string "them, okay?$"

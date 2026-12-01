@@ -35,7 +35,7 @@ FallarborTown_Mart_EventScript_PokefanM::
 	end
 
 FallarborTown_Mart_EventScript_NpcStub4::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox FallarborTown_Mart_Text_NpcStub4, MSGBOX_NPC
 	end
 
 FallarborTown_Mart_Text_DecidingSkittyEvolve:
@@ -51,3 +51,7 @@ FallarborTown_Mart_Text_SellNuggetIFound:
 	.string "This NUGGET I found here…\n"
 	.string "I suppose I'll have to sell it, seeing\l"
 	.string "as how it has no other use.$"
+
+FallarborTown_Mart_Text_NpcStub4:
+	.string "Moves are like a good routine.\p"
+	.string "You have to keep practicing them.$"

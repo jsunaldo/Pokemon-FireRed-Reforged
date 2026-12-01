@@ -18,6 +18,9 @@ MeteorFalls_1F_1R_EventScript_Item3::
 	end
 
 MeteorFalls_1F_1R_EventScript_SignStub0::
-	msgbox Hoenn_Text_SignStub, MSGBOX_SIGN
+	msgbox MeteorFalls_1F_1R_Text_SignStub0, MSGBOX_SIGN
 	end
 
+MeteorFalls_1F_1R_Text_SignStub0:
+	.string "METEOR FALLS\p"
+	.string "Watch your step on the wet rocks.$"

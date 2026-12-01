@@ -2,7 +2,7 @@ PacifidlogTown_House5_MapScripts::
 	.byte 0
 
 PacifidlogTown_House5_EventScript_MirageIslandWatcher::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox PacifidlogTown_House5_Text_MirageIslandWatcher, MSGBOX_NPC
 	end
 
 PacifidlogTown_House5_EventScript_Gentleman::
@@ -41,3 +41,9 @@ PacifidlogTown_House5_Text_OldMan:
 	.string "I've always thought MIRAGE ISLAND\n"
 	.string "appears when the day feels at\l"
 	.string "peace.$"
+
+PacifidlogTown_House5_Text_MirageIslandWatcher:
+	.string "I scan the horizon every day for a\n"
+	.string "glimpse of MIRAGE ISLAND.\p"
+	.string "Some days the sea gives nothing\n"
+	.string "back.$"

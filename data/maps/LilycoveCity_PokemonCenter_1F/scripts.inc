@@ -18,7 +18,7 @@ LilycoveCity_PokemonCenter_1F_EventScript_Boy::
 	end
 
 LilycoveCity_PokemonCenter_1F_EventScript_Maniac::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox LilycoveCity_PokemonCenter_1F_Text_Maniac, MSGBOX_NPC
 	end
 
 LilycoveCity_PokemonCenter_1F_Text_HowManyKindsOfPokemon:
@@ -26,3 +26,10 @@ LilycoveCity_PokemonCenter_1F_Text_HowManyKindsOfPokemon:
 	.string "there are in the world.\p"
 	.string "It'd be great to cross seas and\n"
 	.string "trade POKéMON with people far away.$"
+
+LilycoveCity_PokemonCenter_1F_Text_Maniac:
+	.string "I used to hear about rotten\n"
+	.string "scoundrels\p"
+	.string "who stole POKéMON and ripped off\p"
+	.string "METEORITES.\p"
+	.string "Good thing TEAM MAGMA has disbanded!$"

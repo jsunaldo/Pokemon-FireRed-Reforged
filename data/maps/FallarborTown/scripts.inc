@@ -6,7 +6,7 @@ FallarborTown_EventScript_Girl::
 	end
 
 FallarborTown_EventScript_ExpertM::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox FallarborTown_Text_ExpertM, MSGBOX_NPC
 	end
 
 FallarborTown_EventScript_Gentleman::
@@ -51,3 +51,9 @@ FallarborTown_Text_TownSign:
 FallarborTown_Text_MoveTutorSign:
 	.string "MOVE TUTOR'S HOUSE\n"
 	.string "“New moves taught to POKéMON.”$"
+
+FallarborTown_Text_ExpertM:
+	.string "This region's been known for meteors\n"
+	.string "since the olden days.\p"
+	.string "They say METEOR FALLS was gouged out\n"
+	.string "by a falling meteorite long ago.$"

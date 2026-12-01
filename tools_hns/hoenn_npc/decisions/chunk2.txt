@@ -1,0 +1,197 @@
+== MauvilleCity_GameCorner:SignStub6
+S slot | =The machine is switched off.
+
+== MauvilleCity_GameCorner:SignStub7
+S slot | =The GAME CORNER is quiet for now.|Nobody is playing today.
+
+== MauvilleCity_GameCorner:SignStub8
+S slot | =This machine is switched off.
+
+== MauvilleCity_GameCorner:SignStub9
+S slot | =The reels are still. The machine/is out of order.
+
+== MauvilleCity_GameCorner:SignStub10
+S slot | =The lights are out on this machine.
+
+== MauvilleCity_GameCorner:SignStub11
+S slot | =A sign reads: CLOSED FOR NOW.
+
+== MauvilleCity_GameCorner:SignStub12
+S slot | =The roulette table is covered up.
+
+== MauvilleCity_GameCorner:SignStub13
+S slot | =The ROULETTE table is closed.
+
+== MauvilleCity_GameCorner:SignStub14
+S slot | =No one is at this table.
+
+== MauvilleCity_GameCorner:SignStub15
+S slot | =The wheel is covered with a cloth.
+
+== MauvilleCity_GameCorner:SignStub16
+S slot | =The table is closed for now.
+
+== MauvilleCity_GameCorner:SignStub17
+S slot | =A cloth covers the roulette wheel.
+
+== MauvilleCity_GameCorner:SignStub18
+S slot | =The roulette table is covered up.
+
+== MauvilleCity_GameCorner:SignStub19
+S slot | =The ROULETTE table is closed.
+
+== MauvilleCity_GameCorner:SignStub20
+S slot | =No one is at this table.
+
+== MauvilleCity_GameCorner:SignStub21
+S slot | =The wheel is covered with a cloth.
+
+== MauvilleCity_GameCorner:SignStub22
+S slot | =The table is closed for now.
+
+== MauvilleCity_GameCorner:SignStub23
+S slot | =A cloth covers the roulette wheel.
+
+== MauvilleCity_House1:RockSmashDude
+T =Woohoo!|I hear people call me the ROCK SMASH/GUY, but I'd rather be the ROCK/SMASH DUDE.|Woohoo!|You look like you've seen it all.|If boulders block your path, use the/PICKAXE and smash them aside!|Yes, sir! Smash rocks aside, I say!/Woohoo!
+
+== MauvilleCity_House2:Woman
+T =If I had a BIKE, it'd be easy to cycle/to SLATEPORT for some shopping.|I'd be able to buy HARBOR MAIL at the/POKéMON MART in SLATEPORT...
+
+== MauvilleCity_PokemonCenter_1F:Woman1
+S trade | =I love SNORUNT. They're so lively!|I keep one at home. It never/sits still.
+
+== MeteorFalls_1F_1R:SignStub0
+T =METEOR FALLS|Watch your step on the wet rocks.
+
+== MeteorFalls_1F_2R:SignStub0
+T =METEOR FALLS|The cave is slippery. Mind the/waterfall edges.
+
+== MossdeepCity:Sailor
+T =I heard from a SAILOR buddy that/TEAM AQUA once set up shop in/LILYCOVE.|Someone came along and wiped the floor/with them, they say!|TEAM MAGMA is gone from MOSSDEEP too./The SPACE CENTER is back to normal.
+
+== MossdeepCity:PokefanF
+T =The island's SPACE CENTER launches/huge rockets.|Folks used to be in an uproar over a/letter they received. All quiet now.
+
+== MossdeepCity:Man
+T =A voyage on a ship is fine.|But crossing the sea on a RAFT...|Now that's an exhilarating trip!/Wouldn't you agree, CHAMPION?
+
+== MossdeepCity:Woman
+T @SpecialSpaceCenterRock
+
+== MossdeepCity:KingsRockBoy
+G ITEM_KINGS_ROCK 1 | @WantKingsRockStevenGaveMe ;; Do you want it? => You can have it. | =STEVEN gave me that rock, so I'd keep/it quiet. Hope it's useful!
+
+== MossdeepCity:NpcStub14
+S tutor | =I'm training hard with my fists.|One day I'll punch through a boulder!
+
+== MossdeepCity_GameCorner_1F:OldMan
+S slot | =The GAME CORNER here is closed for/now. Such a shame.
+
+== MossdeepCity_GameCorner_1F:InfoMan
+S slot | =Welcome to the GAME CORNER!|We're not open right now, but do come/back another time.
+
+== MossdeepCity_GameCorner_1F:SignStub1
+S record | =A board of records hangs here. It's/blank for now.
+
+== MossdeepCity_GameCorner_1F:SignStub2
+S record | =A board of records hangs here. It's/blank for now.
+
+== MossdeepCity_House1:BlackBelt
+S blender | =I've been training my POKéMON on/the beach all morning.|Strong bonds make strong fighters!
+
+== MossdeepCity_House3:SuperRodFisherman
+T =Hey there, CHAMPION!|A good ROD really is super! It can/catch POKéMON off the seafloor.|If there's any water, try dropping in/your ROD and see what bites!
+
+== MossdeepCity_House4:Woman
+S secretbase | =My little brother loves exploring/around town.|He never comes home on time!
+
+== MossdeepCity_House4:NinjaBoy
+S secretbase | =I'm going to be the best explorer in/MOSSDEEP!|I'll search every nook of the island!
+
+== MossdeepCity_SpaceCenter_1F:RocketLaunchCounter
+T =Welcome to the MOSSDEEP SPACE CENTER!|Our rocket launches have gone safely/ever since the trouble ended.|The next launch is being prepared!
+
+== MossdeepCity_SpaceCenter_1F:Scientist
+T @RocketLaunchDemandsPerfection
+
+== MossdeepCity_SpaceCenter_1F:SunStoneMan
+G ITEM_SUN_STONE 1 | @FoundThisYouCanHaveIt | =I took a stroll on the beach again today./It's lovely now that TEAM MAGMA is gone.
+
+== MossdeepCity_SpaceCenter_1F:OldMan
+T @RocketsBoggleMyMind
+
+== MossdeepCity_SpaceCenter_1F:Woman
+T @DidPokemonComeFromSpace
+
+== MossdeepCity_SpaceCenter_2F:RichBoy
+T @WishOrdinaryPeopleCouldGoIntoSpace
+
+== MossdeepCity_SpaceCenter_2F:Gentleman
+T @WouldveLikedToBeAstronaut
+
+== MossdeepCity_SpaceCenter_2F:Scientist
+T @MossdeepIdealForRockets
+
+== MtChimney:SignStub0
+T =A mysterious machine stands here. It/has gone quiet.|There is nothing left to fit into it.
+
+== MtChimney_CableCarStation:Attendant
+T =The CABLE CAR is ready to go down.|Please ride with us anytime.
+
+== MtPyre_1F:CleanseTagWoman
+G ITEM_CLEANSE_TAG 1 | @TakeThisForYourOwnGood | =Keep that charm close. MT. PYRE is/full of spirits.
+
+== MtPyre_Summit:OldMan
+T @HoennTrioTale
+
+== MtPyre_Summit:OldLady
+T @ThoseTwoMenReturnedOrbs
+
+== NewMauville_Inside:SignStub0
+T @GeneratorQuietedDown
+
+== NewMauville_Inside:SignStub1
+T =The generator quieted down.|It hums softly.
+
+== NewMauville_Inside:SignStub2
+T =The generator is off. It's cool to/the touch now.
+
+== NewMauville_Inside:SignStub3
+T @GeneratorQuietedDown
+
+== NewMauville_Inside:SignStub4
+T =The generator has stopped. Only a/faint hum remains.
+
+== NewMauville_Inside:SignStub5
+T =The generator quieted down.|The room feels calm.
+
+== NewMauville_Inside:SignStub6
+T @GeneratorQuietedDown
+
+== NewMauville_Inside:SignStub7
+T =The generator is idle now.
+
+== OldaleTown:MartEmployee
+T =Hi! I work at the POKéMON MART.|We stock all sorts of useful items./Drop by anytime!
+
+== OldaleTown:FootprintsMan
+T @DiscoveredFootprints
+
+== OldaleTown_Mart:Woman
+T =POKé BALLS are my favorite thing to/stock up on.|You can never have too many!
+
+== OldaleTown_PokemonCenter_1F:Girl
+T =The rooms upstairs are for friendly/battles and trades.|The staff keep them nice and tidy.
+
+== PacifidlogTown:Fisherman
+T @SkyPillarTooScary
+
+== PacifidlogTown_House2:FanClubYoungerBrother
+G ITEM_TM_RETURN 1 | @AdoringPokemonTakeThis | =If a POKéMON likes you a lot, RETURN's/power is enhanced.
+
+== PacifidlogTown_House3:Trader
+S trade | =Check out this sketch of a rare dragon!|I caught one once to celebrate my/birthday. It was priceless!
+
+== PacifidlogTown_House4:Boy
+T =Where did you come from?|You have to come from somewhere.|Don't tell me you were born at the/bottom of the sea!

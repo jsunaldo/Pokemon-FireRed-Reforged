@@ -2,7 +2,7 @@ SlateportCity_SternsShipyard_1F_MapScripts::
 	.byte 0
 
 SlateportCity_SternsShipyard_1F_EventScript_Dock::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox SlateportCity_SternsShipyard_1F_Text_Dock, MSGBOX_NPC
 	end
 
 SlateportCity_SternsShipyard_1F_EventScript_Scientist1::
@@ -24,3 +24,9 @@ SlateportCity_SternsShipyard_1F_Text_SeaIsLikeLivingThing:
 SlateportCity_SternsShipyard_1F_Text_GetSeasickEasily:
 	.string "I get seasick real easily.\n"
 	.string "So I get to help out here instead.$"
+
+SlateportCity_SternsShipyard_1F_Text_Dock:
+	.string "Hm? Hi, I'm DOCK.\p"
+	.string "CAPT. STERN and I designed the ferry\n"
+	.string "S.S. TIDAL together.\p"
+	.string "She sails smoothly now. I'm proud!$"

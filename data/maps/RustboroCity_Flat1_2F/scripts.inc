@@ -6,7 +6,7 @@ RustboroCity_Flat1_2F_EventScript_WaldasMom::
 	end
 
 RustboroCity_Flat1_2F_EventScript_WaldasDad::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox RustboroCity_Flat1_2F_Text_WaldasDad, MSGBOX_NPC
 	end
 
 RustboroCity_Flat1_2F_Text_ComingUpWithMealsIsHard:
@@ -17,3 +17,9 @@ RustboroCity_Flat1_2F_Text_ComingUpWithMealsIsHard:
 	.string "make for meals every day.\p"
 	.string "It really isn't easy coming up with\n"
 	.string "meals every day.$"
+
+RustboroCity_Flat1_2F_Text_WaldasDad:
+	.string "Welcome to the PEPPER household.\p"
+	.string "I'm a new father, and raising a\n"
+	.string "child\l"
+	.string "is all new to me.$"

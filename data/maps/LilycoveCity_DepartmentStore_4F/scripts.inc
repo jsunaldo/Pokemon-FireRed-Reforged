@@ -14,12 +14,46 @@ LilycoveCity_DepartmentStore_4F_EventScript_Youngster::
 	end
 
 LilycoveCity_DepartmentStore_4F_EventScript_ClerkLeft::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	goto_if_questlog EventScript_ReleaseEnd
+	lock
+	faceplayer
+	message Text_MayIHelpYou
+	waitmessage
+	pokemart LilycoveCity_DepartmentStore_4F_EventScript_ClerkLeftItems
+	msgbox Text_PleaseComeAgain, MSGBOX_DEFAULT
+	release
 	end
+	.align 2
+LilycoveCity_DepartmentStore_4F_EventScript_ClerkLeftItems:
+	.2byte ITEM_TM38
+	.2byte ITEM_TM25
+	.2byte ITEM_TM14
+	.2byte ITEM_TM22
+	.2byte ITEM_TM15
+	.2byte ITEM_TM44
+	.2byte ITEM_TM48
+	.2byte ITEM_TM45
+	.2byte ITEM_TM49
+	.2byte ITEM_TM05
+	.2byte ITEM_NONE
 
 LilycoveCity_DepartmentStore_4F_EventScript_ClerkRight::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	goto_if_questlog EventScript_ReleaseEnd
+	lock
+	faceplayer
+	message Text_MayIHelpYou
+	waitmessage
+	pokemart LilycoveCity_DepartmentStore_4F_EventScript_ClerkRightItems
+	msgbox Text_PleaseComeAgain, MSGBOX_DEFAULT
+	release
 	end
+	.align 2
+LilycoveCity_DepartmentStore_4F_EventScript_ClerkRightItems:
+	.2byte ITEM_TM17
+	.2byte ITEM_TM20
+	.2byte ITEM_TM33
+	.2byte ITEM_TM16
+	.2byte ITEM_NONE
 
 LilycoveCity_DepartmentStore_4F_Text_AttackOrDefenseTM:
 	.string "Hmm…\p"
@@ -37,3 +71,4 @@ LilycoveCity_DepartmentStore_4F_Text_FiftyDifferentTMs:
 LilycoveCity_DepartmentStore_4F_Text_PokemonOnlyHaveFourMoves:
 	.string "I'd like to get all the different TMs,\n"
 	.string "but a POKéMON learns only four moves.$"
+

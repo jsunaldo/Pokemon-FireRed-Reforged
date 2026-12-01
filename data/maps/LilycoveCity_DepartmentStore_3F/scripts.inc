@@ -14,12 +14,47 @@ LilycoveCity_DepartmentStore_3F_EventScript_Woman::
 	end
 
 LilycoveCity_DepartmentStore_3F_EventScript_ClerkLeft::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	goto_if_questlog EventScript_ReleaseEnd
+	lock
+	faceplayer
+	message Text_MayIHelpYou
+	waitmessage
+	pokemart LilycoveCity_DepartmentStore_3F_Pokemart_Vitamins
+	msgbox Text_PleaseComeAgain
+	release
+	end
+	.align 2
+LilycoveCity_DepartmentStore_3F_Pokemart_Vitamins::
+	.2byte ITEM_PROTEIN
+	.2byte ITEM_CALCIUM
+	.2byte ITEM_IRON
+	.2byte ITEM_ZINC
+	.2byte ITEM_CARBOS
+	.2byte ITEM_HP_UP
+	.2byte ITEM_NONE
+	release
 	end
 
 LilycoveCity_DepartmentStore_3F_EventScript_ClerkRight::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	goto_if_questlog EventScript_ReleaseEnd
+	lock
+	faceplayer
+	message Text_MayIHelpYou
+	waitmessage
+	pokemart LilycoveCity_DepartmentStore_3F_EventScript_ClerkRightItems
+	msgbox Text_PleaseComeAgain, MSGBOX_DEFAULT
+	release
 	end
+	.align 2
+LilycoveCity_DepartmentStore_3F_EventScript_ClerkRightItems:
+	.2byte ITEM_X_SPEED
+	.2byte ITEM_X_SPECIAL
+	.2byte ITEM_X_ATTACK
+	.2byte ITEM_X_DEFEND
+	.2byte ITEM_DIRE_HIT
+	.2byte ITEM_GUARD_SPEC
+	.2byte ITEM_X_ACCURACY
+	.2byte ITEM_NONE
 
 LilycoveCity_DepartmentStore_3F_Text_ItemsBestForTougheningPokemon:
 	.string "For quickly toughening up POKéMON,\n"
@@ -36,3 +71,4 @@ LilycoveCity_DepartmentStore_3F_Text_WantMoreEndurance:
 LilycoveCity_DepartmentStore_3F_Text_GaveCarbosToSpeedUpMon:
 	.string "I gave a CARBOS to my POKéMON,\n"
 	.string "and its SPEED went up.$"
+

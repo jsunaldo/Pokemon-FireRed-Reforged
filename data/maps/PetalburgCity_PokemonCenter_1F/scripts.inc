@@ -14,7 +14,7 @@ PetalburgCity_PokemonCenter_1F_EventScript_Nurse::
 	end
 
 PetalburgCity_PokemonCenter_1F_EventScript_NpcStub1::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox PetalburgCity_PokemonCenter_1F_Text_NpcStub1, MSGBOX_NPC
 	end
 
 PetalburgCity_PokemonCenter_1F_EventScript_FatMan::
@@ -26,7 +26,7 @@ PetalburgCity_PokemonCenter_1F_EventScript_Youngster::
 	end
 
 PetalburgCity_PokemonCenter_1F_EventScript_Woman::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox PetalburgCity_PokemonCenter_1F_Text_Woman, MSGBOX_NPC
 	end
 
 PetalburgCity_PokemonCenter_1F_Text_PCStorageSystem:
@@ -38,3 +38,15 @@ PetalburgCity_PokemonCenter_1F_Text_PCStorageSystem:
 PetalburgCity_PokemonCenter_1F_Text_OranBerryRegainedHP:
 	.string "When my POKéMON ate an\n"
 	.string "ORAN BERRY, it regained HP!$"
+
+PetalburgCity_PokemonCenter_1F_Text_NpcStub1:
+	.string "I collect stories of TRAINERS from\n"
+	.string "all over the world.\p"
+	.string "Yours must be a long one, I'd bet!$"
+
+PetalburgCity_PokemonCenter_1F_Text_Woman:
+	.string "There are many types of POKéMON.\p"
+	.string "All types have their strengths and\n"
+	.string "weaknesses against other types.\p"
+	.string "A veteran like you knows that well,\n"
+	.string "but it never stops mattering.$"

@@ -26,7 +26,25 @@ PetalburgWoods_EventScript_Item11::
 	end
 
 PetalburgWoods_EventScript_Girl::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	lock
+	faceplayer
+	goto_if_set FLAG_HNPC_PETALBURGWOODS_GIRL, PetalburgWoods_EventScript_Girl_Done
+	msgbox PetalburgWoods_Text_GirlIntro, MSGBOX_DEFAULT
+	checkitemspace ITEM_MIRACLE_SEED, 1
+	goto_if_eq VAR_RESULT, FALSE, PetalburgWoods_EventScript_Girl_NoRoom
+	giveitem ITEM_MIRACLE_SEED, 1
+	setflag FLAG_HNPC_PETALBURGWOODS_GIRL
+	release
+	end
+
+PetalburgWoods_EventScript_Girl_Done::
+	msgbox PetalburgWoods_Text_GirlDone, MSGBOX_DEFAULT
+	release
+	end
+
+PetalburgWoods_EventScript_Girl_NoRoom::
+	msgbox PetalburgWoods_Text_GirlNoRoom, MSGBOX_DEFAULT
+	release
 	end
 
 PetalburgWoods_EventScript_Sign1::
@@ -96,3 +114,16 @@ PetalburgWoods_Text_CantBePopularIfILose:
 PetalburgWoods_Text_PeopleRespectYou:
 	.string "If you have a big BUG POKéMON,\n"
 	.string "people respect you for it.$"
+
+PetalburgWoods_Text_GirlIntro:
+	.string "Oh, you have the look of a seasoned\n"
+	.string "TRAINER! Here, a MIRACLE SEED. It\l"
+	.string "boosts GRASS moves.$"
+
+PetalburgWoods_Text_GirlDone:
+	.string "Is the MIRACLE SEED working out?\n"
+	.string "GRASS POKéMON love it.$"
+
+PetalburgWoods_Text_GirlNoRoom:
+	.string "Oh, your BAG is full.\p"
+	.string "Come back when you have room.$"

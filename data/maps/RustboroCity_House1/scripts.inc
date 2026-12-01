@@ -2,7 +2,7 @@ RustboroCity_House1_MapScripts::
 	.byte 0
 
 RustboroCity_House1_EventScript_Trader::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox RustboroCity_House1_Text_Trader, MSGBOX_NPC
 	end
 
 RustboroCity_House1_EventScript_Hiker::
@@ -14,3 +14,7 @@ RustboroCity_House1_Text_AllSortsOfPlaces:
 	.string "sorts of POKéMON and people.\p"
 	.string "I find that fascinating, so I go to all\n"
 	.string "sorts of places.$"
+
+RustboroCity_House1_Text_Trader:
+	.string "My NUMEL is my little explorer.\p"
+	.string "We go everywhere together.$"

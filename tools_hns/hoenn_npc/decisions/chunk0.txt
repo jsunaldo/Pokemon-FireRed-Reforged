@@ -1,0 +1,231 @@
+== DewfordTown:OldRodFisherman
+T =This is a renowned fishing spot.|Face the water and use your ROD, then wait for a bite.|Bigger catches need well-timed pulls.
+== DewfordTown:TrendyPhraseBoy
+S trend | =I like to keep up with what's hip.|But on a little island like this, mostly I just watch the waves.
+== DewfordTown_Hall:Girl
+S trend | =The HALL is where everyone on the island gathers to chat.|I come for the sea breeze.
+== DewfordTown_Hall:Woman
+S trend | =I'm teaching my POKéMON to be calm like the tide.|It's not going well, but it's fun.
+== DewfordTown_Hall:Man
+S trend | =Island life is slow and easy.|It suits an older fellow like me just fine.
+== DewfordTown_Hall:ExpertM
+S trend | =I hear the ferry now brings visitors from all over the world.|DEWFORD sees a few of them.
+== DewfordTown_Hall:Twin
+S trend | =Across the sea...|Is the mainland as big as they say?
+== DewfordTown_Hall:LittleBoy
+S trend | =I collect shells from the beach.|I have a whole box!|But I'm not sharing them with you!
+== DewfordTown_Hall:SchoolKidM
+S trend | =These paintings are all of the sea.|I like the stormy one best.
+== DewfordTown_Hall:PsychicM
+S trend | =I sense a strong aura around you.|You must have fought many tough battles.
+== DewfordTown_Hall:SignStub0
+T =It's neatly jammed with books about seafaring and island life.
+== DewfordTown_Hall:SignStub1
+T =A painting of a stormy sea hangs here.|The frame is worn from the salty air.
+== DewfordTown_House2:Man
+G ITEM_SILK_SCARF 1 | @WantYouToHaveSilkScarf | @ExplainSilkScarf | @NoRoom
+== FallarborTown:ExpertM
+T @RegionKnownForMeteors
+== FallarborTown_CozmosHouse:CozmosWife
+T @CozmoIsSoHappy
+== FallarborTown_Mart:NpcStub4
+S tutor | =Moves are like a good routine.|You have to keep practicing them.
+== FallarborTown_MoveRelearnersHouse:MoveRelearner
+S tutor | =I'm a retired MOVE TUTOR.|I know every move there is, but I'm taking a long rest now.
+== FortreeCity:Woman
+T @ThisTimeIllBeatWinona
+== FortreeCity_DecorationShop:ClerkDesks
+S decor | =Sorry, we're between shipments.|The shelves are being restocked.
+== FortreeCity_DecorationShop:ClerkChairs
+S decor | =This shop is closed for the time being.|Please look around the treehouses!
+== FortreeCity_House1:Trader
+S trade | =I used to trade POKéMON with everyone who came by.|Now I just enjoy the view from the trees.
+== FortreeCity_House2:HiddenPowerGiver
+G ITEM_TM_HIDDEN_POWER 1 | @YourHiddenPowerHasAwoken | @ExplainHiddenPower
+== FortreeCity_House2:NpcStub1
+S tutor | =Sleep is important for POKéMON.|A good nap is the best medicine.
+== FortreeCity_House4:Boy
+S plot | =Go, BIRD POKéMON!|I like to watch them glide over the treetops.
+== GraniteCave_1F:Hiker
+T =Hey, you.|It gets awfully dark ahead.|STEVEN went through here once.|Use the LANTERN to light the way.|It'll show you even the inkiest dark.
+== LavaridgeTown:EggWoman
+S egg | =I used to bury EGGS in the hot sand by the springs.|Now I just enjoy a good soak.
+== LavaridgeTown_HerbShop:Clerk
+A pokemart
+	LavaridgeTown_HerbShop_EventScript_Clerk::
+	goto_if_questlog EventScript_ReleaseEnd
+	lock
+	faceplayer
+	message LavaridgeTown_HerbShop_Text_ClerkWelcome
+	waitmessage
+	pokemart LavaridgeTown_HerbShop_Pokemart_Items
+	msgbox Text_PleaseComeAgain
+	release
+	end
+
+	.align 2
+	LavaridgeTown_HerbShop_Pokemart_Items::
+	.2byte ITEM_ENERGY_POWDER
+	.2byte ITEM_ENERGY_ROOT
+	.2byte ITEM_HEAL_POWDER
+	.2byte ITEM_REVIVAL_HERB
+	.2byte ITEM_NONE
+	release
+	end
+
+	LavaridgeTown_HerbShop_Text_ClerkWelcome:
+	.string "Welcome to the HERB SHOP, home of\n"
+	.string "effective and inexpensive medicine!$"
+== LavaridgeTown_HerbShop:OldMan
+G ITEM_CHARCOAL 1 | @YouveComeToLookAtHerbalMedicine | @ExplainCharcoal
+== LavaridgeTown_House:NpcStub2
+S tutor | =Copycats are fun to watch.|I like to mimic the sounds of the springs.
+== LilycoveCity:Sailor2
+T =Ahoy, did you know?|The WAILMER that crowded the cove are gone now.|We SAILORS can get our boats out to sea again!
+== LilycoveCity:Girl
+T =The strange cave in the cove is quiet now.|It used to be a hideout, they say.
+== LilycoveCity:Woman2
+T @MissingPokemonCameBack
+== LilycoveCity:ExpertM2
+T =That cave in the cove...|I didn't notice it right away, but it's completely empty now.|Whoever lived there must have gone away for good.
+== LilycoveCity:BerryGentleman
+G ITEM_SITRUS_BERRY 1 | =A BERRY suits you, I think. Please, take this one! | =BERRIES are best grown with patience. I hope you enjoy it.
+== LilycoveCity:SchoolKidM
+S blender | =People here love making treats for their POKéMON.|I'm still learning how.
+== LilycoveCity:Woman1
+T @HoneymoonVowToSeeRarePokemon
+== LilycoveCity:Man1
+T @JustArrivedAndSawRarePokemon
+== LilycoveCity:SignStub0
+T @MuseumSign
+== LilycoveCity:SignStub7
+T @HarborSign
+== LilycoveCity_ContestLobby:NpcStub2
+S blender | =The BLENDER hasn't run in a while.|I'm just waiting my turn.
+== LilycoveCity_ContestLobby:Blender3Boy
+S blender | =Everyone's waiting for the HALL to open again.|I'll practice in the meantime.
+== LilycoveCity_ContestLobby:NpcStub9
+S blender | =I'm going to make my POKéMON the cutest ever.|Once the contests return, that is.
+== LilycoveCity_ContestLobby:NpcStub14
+S blender | =Oh, dear!|You look like a seasoned TRAINER.|Have you seen many contests?
+== LilycoveCity_ContestLobby:Blender3Girl
+S blender | =I wonder what the next show will be like.
+== LilycoveCity_ContestLobby:LittleGirl
+S contest | =The lady at the counter says the contests are on a break.|I'm sad about that.
+== LilycoveCity_ContestLobby:SignStub0
+S blender | =The machine is switched off.
+== LilycoveCity_ContestLobby:SignStub1
+S blender | =The machine is quiet.|Nobody is using it for now.
+== LilycoveCity_ContestLobby:SignStub2
+S contest | =A framed spot on the wall is empty.|The contest HALL is on hiatus.
+== LilycoveCity_ContestLobby:SignStub3
+S contest | =The frame here is empty.|It's waiting for a new winner.
+== LilycoveCity_ContestLobby:SignStub4
+S contest | =An empty frame hangs here.
+== LilycoveCity_ContestLobby:SignStub5
+S record | =The record board is blank for now.
+== LilycoveCity_ContestLobby:SignStub6
+S contest | =A blank frame hangs on the wall.|It's waiting for a winner.
+== LilycoveCity_ContestLobby:SignStub7
+S contest | =This frame is empty.|The contests are on hiatus.
+== LilycoveCity_ContestLobby:SignStub8
+S contest | =The wall here is bare.|Maybe a portrait will hang here someday.
+== LilycoveCity_ContestLobby:SignStub9
+S blender | =The machine is switched off.|A note says it's resting.
+== LilycoveCity_ContestLobby:SignStub10
+S blender | =The machine is not in use right now.
+== LilycoveCity_ContestLobby:SignStub11
+S contest | =The results board is empty.|The contests are on hiatus.
+== LilycoveCity_CoveLilyMotel_1F:MotelOwner
+T @HeardAquaHideoutBusted
+== LilycoveCity_DepartmentStoreRooftop:Man
+T @BeenWaitingForClearOutSale
+== LilycoveCity_DepartmentStoreRooftop:NpcStub3
+S tutor | =I like to relax on the rooftop.|The breeze here is great.
+== LilycoveCity_DepartmentStoreRooftop:SignStub0
+S engine | =It's a VENDING MACHINE.|It's sold out of everything.
+== LilycoveCity_DepartmentStoreRooftop:SignStub1
+S engine | =It's a VENDING MACHINE.|It's out of order right now.
+== LilycoveCity_DepartmentStore_1F:LotteryClerk
+S slot | =The LOTTERY CORNER is closed for now.|Please come back another time.
+== LilycoveCity_DepartmentStore_2F:ClerkRight
+A pokemart
+	LilycoveCity_DepartmentStore_2F_EventScript_ClerkRight::
+	goto_if_questlog EventScript_ReleaseEnd
+	lock
+	faceplayer
+	message Text_MayIHelpYou
+	waitmessage
+	pokemart LilycoveCity_DepartmentStore_2F_Pokemart2
+	msgbox Text_PleaseComeAgain
+	release
+	end
+
+	.align 2
+	LilycoveCity_DepartmentStore_2F_Pokemart2::
+	.2byte ITEM_POTION
+	.2byte ITEM_SUPER_POTION
+	.2byte ITEM_HYPER_POTION
+	.2byte ITEM_MAX_POTION
+	.2byte ITEM_REVIVE
+	.2byte ITEM_REPEL
+	.2byte ITEM_SUPER_REPEL
+	.2byte ITEM_MAX_REPEL
+	.2byte ITEM_WAVE_MAIL
+	.2byte ITEM_MECH_MAIL
+	.2byte ITEM_NONE
+	release
+	end
+== LilycoveCity_DepartmentStore_2F:ClerkLeft
+A pokemart
+	LilycoveCity_DepartmentStore_2F_EventScript_ClerkLeft::
+	goto_if_questlog EventScript_ReleaseEnd
+	lock
+	faceplayer
+	message Text_MayIHelpYou
+	waitmessage
+	pokemart LilycoveCity_DepartmentStore_2F_Pokemart1
+	msgbox Text_PleaseComeAgain
+	release
+	end
+
+	.align 2
+	LilycoveCity_DepartmentStore_2F_Pokemart1::
+	.2byte ITEM_POKE_BALL
+	.2byte ITEM_GREAT_BALL
+	.2byte ITEM_ULTRA_BALL
+	.2byte ITEM_ESCAPE_ROPE
+	.2byte ITEM_FULL_HEAL
+	.2byte ITEM_ANTIDOTE
+	.2byte ITEM_PARALYZE_HEAL
+	.2byte ITEM_BURN_HEAL
+	.2byte ITEM_ICE_HEAL
+	.2byte ITEM_AWAKENING
+	.2byte ITEM_FLUFFY_TAIL
+	.2byte ITEM_NONE
+	release
+	end
+== LilycoveCity_DepartmentStore_3F:ClerkLeft
+A pokemart
+	LilycoveCity_DepartmentStore_3F_EventScript_ClerkLeft::
+	goto_if_questlog EventScript_ReleaseEnd
+	lock
+	faceplayer
+	message Text_MayIHelpYou
+	waitmessage
+	pokemart LilycoveCity_DepartmentStore_3F_Pokemart_Vitamins
+	msgbox Text_PleaseComeAgain
+	release
+	end
+
+	.align 2
+	LilycoveCity_DepartmentStore_3F_Pokemart_Vitamins::
+	.2byte ITEM_PROTEIN
+	.2byte ITEM_CALCIUM
+	.2byte ITEM_IRON
+	.2byte ITEM_ZINC
+	.2byte ITEM_CARBOS
+	.2byte ITEM_HP_UP
+	.2byte ITEM_NONE
+	release
+	end

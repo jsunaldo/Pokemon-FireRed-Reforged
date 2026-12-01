@@ -2,7 +2,7 @@ MtChimney_MapScripts::
 	.byte 0
 
 MtChimney_EventScript_SignStub0::
-	msgbox Hoenn_Text_SignStub, MSGBOX_SIGN
+	msgbox MtChimney_Text_SignStub0, MSGBOX_SIGN
 	end
 
 MtChimney_EventScript_RouteSign::
@@ -161,3 +161,9 @@ MtChimney_Text_SawyerDefeat:
 MtChimney_Text_SawyerPostBattle:
 	.string "I think I need a dip in LAVARIDGE\n"
 	.string "HOT SPRING with the locals!$"
+
+MtChimney_Text_SignStub0:
+	.string "A mysterious machine stands here. It\n"
+	.string "has gone quiet.\p"
+	.string "There is nothing left to fit into\n"
+	.string "it.$"

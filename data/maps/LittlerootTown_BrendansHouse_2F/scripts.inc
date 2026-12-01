@@ -2,7 +2,7 @@ LittlerootTown_BrendansHouse_2F_MapScripts::
 	.byte 0
 
 LittlerootTown_BrendansHouse_2F_EventScript_SignStub0::
-	msgbox Hoenn_Text_SignStub, MSGBOX_SIGN
+	msgbox LittlerootTown_BrendansHouse_2F_Text_SignStub0, MSGBOX_SIGN
 	end
 
 PlayersHouse_2F_EventScript_Notebook::
@@ -10,7 +10,7 @@ PlayersHouse_2F_EventScript_Notebook::
 	end
 
 LittlerootTown_BrendansHouse_2F_EventScript_SignStub2::
-	msgbox Hoenn_Text_SignStub, MSGBOX_SIGN
+	msgbox LittlerootTown_BrendansHouse_2F_Text_SignStub2, MSGBOX_SIGN
 	end
 
 PlayersHouse_2F_EventScript_GameCube::
@@ -29,3 +29,10 @@ PlayersHouse_2F_Text_ItsAGameCube:
 	.string "It's a Nintendo GameCube.\p"
 	.string "A Game Boy Advance is connected to\n"
 	.string "serve as the Controller.$"
+
+LittlerootTown_BrendansHouse_2F_Text_SignStub0:
+	.string "It's a PC. It's switched off.$"
+
+LittlerootTown_BrendansHouse_2F_Text_SignStub2:
+	.string "It's a wall clock. It keeps good\n"
+	.string "time.$"

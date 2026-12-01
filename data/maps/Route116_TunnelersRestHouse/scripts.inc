@@ -6,7 +6,7 @@ Route116_TunnelersRestHouse_EventScript_Tunneler1::
 	end
 
 Route116_TunnelersRestHouse_EventScript_Tunneler3::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox Route116_TunnelersRestHouse_Text_Tunneler3, MSGBOX_NPC
 	end
 
 Route116_TunnelersRestHouse_EventScript_Tunneler2::
@@ -33,3 +33,8 @@ Route116_TunnelersRestHouse_Text_ManDiggingHisWayToVerdanturf:
 	.string "disturb POKéMON, and he'll avoid\l"
 	.string "harming the natural environment.\p"
 	.string "I wonder if he made it through yet.$"
+
+Route116_TunnelersRestHouse_Text_Tunneler3:
+	.string "The RUSTURF TUNNEL is open at last.\p"
+	.string "Now VERDANTURF is a short walk away,\n"
+	.string "no sea voyage needed.$"

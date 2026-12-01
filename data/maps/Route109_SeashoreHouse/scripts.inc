@@ -2,7 +2,7 @@ Route109_SeashoreHouse_MapScripts::
 	.byte 0
 
 Route109_SeashoreHouse_EventScript_Owner::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox Route109_SeashoreHouse_Text_Owner, MSGBOX_NPC
 	end
 
 Route109_SeashoreHouse_EventScript_Dwayne::
@@ -56,3 +56,11 @@ Route109_SeashoreHouse_Text_JohannaDefeated:
 Route109_SeashoreHouse_Text_JohannaPostBattle:
 	.string "Whew, I'm all thirsty.\n"
 	.string "Maybe I'll have a SODA POP.$"
+
+Route109_SeashoreHouse_Text_Owner:
+	.string "I'm the owner of the SEASHORE HOUSE.\p"
+	.string "But you can call me MR. SEA!\p"
+	.string "What I love above all is hot POKéMON\n"
+	.string "battles.\p"
+	.string "You carry the fire of a true\n"
+	.string "CHAMPION!$"

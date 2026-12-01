@@ -2,11 +2,11 @@ LilycoveCity_MapScripts::
 	.byte 0
 
 LilycoveCity_EventScript_Sailor2::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox LilycoveCity_Text_Sailor2, MSGBOX_NPC
 	end
 
 LilycoveCity_EventScript_Girl::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox LilycoveCity_Text_Girl, MSGBOX_NPC
 	end
 
 LilycoveCity_EventScript_Man3::
@@ -22,7 +22,7 @@ LilycoveCity_EventScript_Man2::
 	end
 
 LilycoveCity_EventScript_Woman2::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox LilycoveCity_Text_Woman2, MSGBOX_NPC
 	end
 
 LilycoveCity_EventScript_ExpertM1::
@@ -34,7 +34,7 @@ LilycoveCity_EventScript_ExpertF::
 	end
 
 LilycoveCity_EventScript_ExpertM2::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox LilycoveCity_Text_ExpertM2, MSGBOX_NPC
 	end
 
 LilycoveCity_EventScript_Item10::
@@ -42,19 +42,37 @@ LilycoveCity_EventScript_Item10::
 	end
 
 LilycoveCity_EventScript_BerryGentleman::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	lock
+	faceplayer
+	goto_if_set FLAG_HNPC_LILYCOVECITY_BERRYGENTLEMAN, LilycoveCity_EventScript_BerryGentleman_Done
+	msgbox LilycoveCity_Text_BerryGentlemanIntro, MSGBOX_DEFAULT
+	checkitemspace ITEM_SITRUS_BERRY, 1
+	goto_if_eq VAR_RESULT, FALSE, LilycoveCity_EventScript_BerryGentleman_NoRoom
+	giveitem ITEM_SITRUS_BERRY, 1
+	setflag FLAG_HNPC_LILYCOVECITY_BERRYGENTLEMAN
+	release
+	end
+
+LilycoveCity_EventScript_BerryGentleman_Done::
+	msgbox LilycoveCity_Text_BerryGentlemanDone, MSGBOX_DEFAULT
+	release
+	end
+
+LilycoveCity_EventScript_BerryGentleman_NoRoom::
+	msgbox LilycoveCity_Text_BerryGentlemanNoRoom, MSGBOX_DEFAULT
+	release
 	end
 
 LilycoveCity_EventScript_SchoolKidM::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox LilycoveCity_Text_SchoolKidM, MSGBOX_NPC
 	end
 
 LilycoveCity_EventScript_Woman1::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox LilycoveCity_Text_Woman1, MSGBOX_NPC
 	end
 
 LilycoveCity_EventScript_Man1::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox LilycoveCity_Text_Man1, MSGBOX_NPC
 	end
 
 LilycoveCity_EventScript_Sailor1::
@@ -66,7 +84,7 @@ LilycoveCity_EventScript_FatMan::
 	end
 
 LilycoveCity_EventScript_SignStub0::
-	msgbox Hoenn_Text_SignStub, MSGBOX_SIGN
+	msgbox LilycoveCity_Text_SignStub0, MSGBOX_SIGN
 	end
 
 LilycoveCity_EventScript_DepartmentStoreSign::
@@ -86,7 +104,7 @@ LilycoveCity_EventScript_MotelSign::
 	end
 
 LilycoveCity_EventScript_SignStub7::
-	msgbox Hoenn_Text_SignStub, MSGBOX_SIGN
+	msgbox LilycoveCity_Text_SignStub7, MSGBOX_SIGN
 	end
 
 LilycoveCity_EventScript_TrainerFanClubSign::
@@ -171,3 +189,68 @@ LilycoveCity_Text_TrainerFanClubSign:
 LilycoveCity_Text_MoveDeletersHouseSign:
 	.string "MOVE DELETER'S HOUSE\p"
 	.string "“Unwanted POKéMON moves deleted.”$"
+
+LilycoveCity_Text_Sailor2:
+	.string "Ahoy, did you know?\p"
+	.string "The WAILMER that crowded the cove\n"
+	.string "are gone now.\p"
+	.string "We SAILORS can get our boats out to\n"
+	.string "sea again!$"
+
+LilycoveCity_Text_Girl:
+	.string "The strange cave in the cove is\n"
+	.string "quiet now.\p"
+	.string "It used to be a hideout, they say.$"
+
+LilycoveCity_Text_Woman2:
+	.string "My missing POKéMON...\n"
+	.string "It came back without me noticing!$"
+
+LilycoveCity_Text_ExpertM2:
+	.string "That cave in the cove...\p"
+	.string "I didn't notice it right away, but\n"
+	.string "it's completely empty now.\p"
+	.string "Whoever lived there must have gone\n"
+	.string "away for good.$"
+
+LilycoveCity_Text_BerryGentlemanIntro:
+	.string "A BERRY suits you, I think. Please,\n"
+	.string "take this one!$"
+
+LilycoveCity_Text_BerryGentlemanDone:
+	.string "BERRIES are best grown with\n"
+	.string "patience. I hope you enjoy it.$"
+
+LilycoveCity_Text_BerryGentlemanNoRoom:
+	.string "Oh, your BAG is full.\p"
+	.string "Come back when you have room.$"
+
+LilycoveCity_Text_SchoolKidM:
+	.string "People here love making treats for\n"
+	.string "their POKéMON.\p"
+	.string "I'm still learning how.$"
+
+LilycoveCity_Text_Woman1:
+	.string "On our honeymoon, we vowed to see as\n"
+	.string "many rare POKéMON as we can.\p"
+	.string "So we were delighted to see a rare\n"
+	.string "POKéMON as soon as we arrived.\p"
+	.string "I mean, we are totally happy!$"
+
+LilycoveCity_Text_Man1:
+	.string "We just arrived here on our\n"
+	.string "honeymoon vacation.\p"
+	.string "We happened to see a DRAGON-type\n"
+	.string "POKéMON flying way up in the sky.\p"
+	.string "Do cool POKéMON like that live in\n"
+	.string "the HOENN region?$"
+
+LilycoveCity_Text_SignStub0:
+	.string "LILYCOVE MUSEUM\p"
+	.string "“POKéMON Masterpiece Collection\n"
+	.string "on exhibit!”$"
+
+LilycoveCity_Text_SignStub7:
+	.string "LILYCOVE CITY HARBOR\p"
+	.string "“Enjoy a delightful cruise on\n"
+	.string "the ferry S.S. TIDAL.”$"

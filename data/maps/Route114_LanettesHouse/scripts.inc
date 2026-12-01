@@ -2,7 +2,7 @@ Route114_LanettesHouse_MapScripts::
 	.byte 0
 
 Route114_LanettesHouse_EventScript_SignStub0::
-	msgbox Hoenn_Text_SignStub, MSGBOX_SIGN
+	msgbox Route114_LanettesHouse_Text_SignStub0, MSGBOX_SIGN
 	end
 
 Route114_LanettesHouse_EventScript_PC::
@@ -23,3 +23,11 @@ Route114_LanettesHouse_Text_EmailFromBill:
 	.string "research in Storage Systems.\p"
 	.string "“From BILL\n"
 	.string "… … … … … … … …”$"
+
+Route114_LanettesHouse_Text_SignStub0:
+	.string "It's LANETTE's research notes.\p"
+	.string "Design BOXES to hold 30 POKéMON\n"
+	.string "each.\p"
+	.string "When a BOX is examined, it is\n"
+	.string "automatically chosen to receive\l"
+	.string "POKéMON.$"

@@ -3,7 +3,7 @@ LilycoveCity_ContestLobby_MapScripts::
 	.byte 0
 
 LilycoveCity_ContestLobby_EventScript_NpcStub2::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox LilycoveCity_ContestLobby_Text_NpcStub2, MSGBOX_NPC
 	end
 
 LilycoveCity_ContestLobby_EventScript_BlackBelt::
@@ -19,11 +19,11 @@ LilycoveCity_ContestLobby_EventScript_Artist::
 	end
 
 LilycoveCity_ContestLobby_EventScript_Blender3Boy::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox LilycoveCity_ContestLobby_Text_Blender3Boy, MSGBOX_NPC
 	end
 
 LilycoveCity_ContestLobby_EventScript_NpcStub9::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox LilycoveCity_ContestLobby_Text_NpcStub9, MSGBOX_NPC
 	end
 
 LilycoveCity_ContestLobby_EventScript_Fisherman::
@@ -39,63 +39,63 @@ LilycoveCity_ContestLobby_EventScript_NinjaBoy::
 	end
 
 LilycoveCity_ContestLobby_EventScript_NpcStub14::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox LilycoveCity_ContestLobby_Text_NpcStub14, MSGBOX_NPC
 	end
 
 LilycoveCity_ContestLobby_EventScript_Blender3Girl::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox LilycoveCity_ContestLobby_Text_Blender3Girl, MSGBOX_NPC
 	end
 
 LilycoveCity_ContestLobby_EventScript_LittleGirl::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox LilycoveCity_ContestLobby_Text_LittleGirl, MSGBOX_NPC
 	end
 
 LilycoveCity_ContestLobby_EventScript_SignStub0::
-	msgbox Hoenn_Text_SignStub, MSGBOX_SIGN
+	msgbox LilycoveCity_ContestLobby_Text_SignStub0, MSGBOX_SIGN
 	end
 
 LilycoveCity_ContestLobby_EventScript_SignStub1::
-	msgbox Hoenn_Text_SignStub, MSGBOX_SIGN
+	msgbox LilycoveCity_ContestLobby_Text_SignStub1, MSGBOX_SIGN
 	end
 
 LilycoveCity_ContestLobby_EventScript_SignStub2::
-	msgbox Hoenn_Text_SignStub, MSGBOX_SIGN
+	msgbox LilycoveCity_ContestLobby_Text_SignStub2, MSGBOX_SIGN
 	end
 
 LilycoveCity_ContestLobby_EventScript_SignStub3::
-	msgbox Hoenn_Text_SignStub, MSGBOX_SIGN
+	msgbox LilycoveCity_ContestLobby_Text_SignStub3, MSGBOX_SIGN
 	end
 
 LilycoveCity_ContestLobby_EventScript_SignStub4::
-	msgbox Hoenn_Text_SignStub, MSGBOX_SIGN
+	msgbox LilycoveCity_ContestLobby_Text_SignStub4, MSGBOX_SIGN
 	end
 
 LilycoveCity_ContestLobby_EventScript_SignStub5::
-	msgbox Hoenn_Text_SignStub, MSGBOX_SIGN
+	msgbox LilycoveCity_ContestLobby_Text_SignStub5, MSGBOX_SIGN
 	end
 
 LilycoveCity_ContestLobby_EventScript_SignStub6::
-	msgbox Hoenn_Text_SignStub, MSGBOX_SIGN
+	msgbox LilycoveCity_ContestLobby_Text_SignStub6, MSGBOX_SIGN
 	end
 
 LilycoveCity_ContestLobby_EventScript_SignStub7::
-	msgbox Hoenn_Text_SignStub, MSGBOX_SIGN
+	msgbox LilycoveCity_ContestLobby_Text_SignStub7, MSGBOX_SIGN
 	end
 
 LilycoveCity_ContestLobby_EventScript_SignStub8::
-	msgbox Hoenn_Text_SignStub, MSGBOX_SIGN
+	msgbox LilycoveCity_ContestLobby_Text_SignStub8, MSGBOX_SIGN
 	end
 
 LilycoveCity_ContestLobby_EventScript_SignStub9::
-	msgbox Hoenn_Text_SignStub, MSGBOX_SIGN
+	msgbox LilycoveCity_ContestLobby_Text_SignStub9, MSGBOX_SIGN
 	end
 
 LilycoveCity_ContestLobby_EventScript_SignStub10::
-	msgbox Hoenn_Text_SignStub, MSGBOX_SIGN
+	msgbox LilycoveCity_ContestLobby_Text_SignStub10, MSGBOX_SIGN
 	end
 
 LilycoveCity_ContestLobby_EventScript_SignStub11::
-	msgbox Hoenn_Text_SignStub, MSGBOX_SIGN
+	msgbox LilycoveCity_ContestLobby_Text_SignStub11, MSGBOX_SIGN
 	end
 
 LilycoveCity_ContestLobby_Text_MasterRankHereICome:
@@ -132,3 +132,76 @@ LilycoveCity_ContestLobby_Text_MadePokeblocksWithFamily:
 	.string "Big Sister. They turned out great!\p"
 	.string "I bet you can make smoother, better\n"
 	.string "{POKEBLOCK}S if you have more people.$"
+
+LilycoveCity_ContestLobby_Text_NpcStub2:
+	.string "The BLENDER hasn't run in a while.\p"
+	.string "I'm just waiting my turn.$"
+
+LilycoveCity_ContestLobby_Text_Blender3Boy:
+	.string "Everyone's waiting for the HALL to\n"
+	.string "open again.\p"
+	.string "I'll practice in the meantime.$"
+
+LilycoveCity_ContestLobby_Text_NpcStub9:
+	.string "I'm going to make my POKéMON the\n"
+	.string "cutest ever.\p"
+	.string "Once the contests return, that is.$"
+
+LilycoveCity_ContestLobby_Text_NpcStub14:
+	.string "Oh, dear!\p"
+	.string "You look like a seasoned TRAINER.\p"
+	.string "Have you seen many contests?$"
+
+LilycoveCity_ContestLobby_Text_Blender3Girl:
+	.string "I wonder what the next show will be\n"
+	.string "like.$"
+
+LilycoveCity_ContestLobby_Text_LittleGirl:
+	.string "The lady at the counter says the\n"
+	.string "contests are on a break.\p"
+	.string "I'm sad about that.$"
+
+LilycoveCity_ContestLobby_Text_SignStub0:
+	.string "The machine is switched off.$"
+
+LilycoveCity_ContestLobby_Text_SignStub1:
+	.string "The machine is quiet.\p"
+	.string "Nobody is using it for now.$"
+
+LilycoveCity_ContestLobby_Text_SignStub2:
+	.string "A framed spot on the wall is empty.\p"
+	.string "The contest HALL is on hiatus.$"
+
+LilycoveCity_ContestLobby_Text_SignStub3:
+	.string "The frame here is empty.\p"
+	.string "It's waiting for a new winner.$"
+
+LilycoveCity_ContestLobby_Text_SignStub4:
+	.string "An empty frame hangs here.$"
+
+LilycoveCity_ContestLobby_Text_SignStub5:
+	.string "The record board is blank for now.$"
+
+LilycoveCity_ContestLobby_Text_SignStub6:
+	.string "A blank frame hangs on the wall.\p"
+	.string "It's waiting for a winner.$"
+
+LilycoveCity_ContestLobby_Text_SignStub7:
+	.string "This frame is empty.\p"
+	.string "The contests are on hiatus.$"
+
+LilycoveCity_ContestLobby_Text_SignStub8:
+	.string "The wall here is bare.\p"
+	.string "Maybe a portrait will hang here\n"
+	.string "someday.$"
+
+LilycoveCity_ContestLobby_Text_SignStub9:
+	.string "The machine is switched off.\p"
+	.string "A note says it's resting.$"
+
+LilycoveCity_ContestLobby_Text_SignStub10:
+	.string "The machine is not in use right now.$"
+
+LilycoveCity_ContestLobby_Text_SignStub11:
+	.string "The results board is empty.\p"
+	.string "The contests are on hiatus.$"

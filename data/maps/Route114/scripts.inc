@@ -10,11 +10,47 @@ Route114_EventScript_Item9::
 	end
 
 Route114_EventScript_RoarGentleman::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	lock
+	faceplayer
+	goto_if_set FLAG_HNPC_ROUTE114_ROARGENTLEMAN, Route114_EventScript_RoarGentleman_Done
+	msgbox Route114_Text_RoarGentlemanIntro, MSGBOX_DEFAULT
+	checkitemspace ITEM_TM05_ROAR, 1
+	goto_if_eq VAR_RESULT, FALSE, Route114_EventScript_RoarGentleman_NoRoom
+	giveitem ITEM_TM05_ROAR, 1
+	setflag FLAG_HNPC_ROUTE114_ROARGENTLEMAN
+	release
+	end
+
+Route114_EventScript_RoarGentleman_Done::
+	msgbox Route114_Text_RoarGentlemanDone, MSGBOX_DEFAULT
+	release
+	end
+
+Route114_EventScript_RoarGentleman_NoRoom::
+	msgbox Route114_Text_RoarGentlemanNoRoom, MSGBOX_DEFAULT
+	release
 	end
 
 Route114_EventScript_Man::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	lock
+	faceplayer
+	goto_if_set FLAG_HNPC_ROUTE114_MAN, Route114_EventScript_Man_Done
+	msgbox Route114_Text_ManIntro, MSGBOX_DEFAULT
+	checkitemspace ITEM_PERSIM_BERRY, 1
+	goto_if_eq VAR_RESULT, FALSE, Route114_EventScript_Man_NoRoom
+	giveitem ITEM_PERSIM_BERRY, 1
+	setflag FLAG_HNPC_ROUTE114_MAN
+	release
+	end
+
+Route114_EventScript_Man_Done::
+	msgbox Route114_Text_ManDone, MSGBOX_DEFAULT
+	release
+	end
+
+Route114_EventScript_Man_NoRoom::
+	msgbox Route114_Text_ManNoRoom, MSGBOX_DEFAULT
+	release
 	end
 
 Route114_EventScript_Item25::
@@ -282,3 +318,29 @@ Route114_Text_KaiDefeat:
 Route114_Text_KaiPostBattle:
 	.string "Okay!\n"
 	.string "I'll just fish me a bigger one!$"
+
+Route114_Text_RoarGentlemanIntro:
+	.string "All my POKéMON does is ROAR...\n"
+	.string "No one dares to come near me...\p"
+	.string "Sigh... If you would, please take\n"
+	.string "this TM away...$"
+
+Route114_Text_RoarGentlemanDone:
+	.string "TM05 contains ROAR.\n"
+	.string "A ROAR sends POKéMON scurrying.$"
+
+Route114_Text_RoarGentlemanNoRoom:
+	.string "Oh, your BAG is full.\p"
+	.string "Come back when you have room.$"
+
+Route114_Text_ManIntro:
+	.string "I love sharing BERRIES with friends.\n"
+	.string "Please take this PERSIM BERRY.$"
+
+Route114_Text_ManDone:
+	.string "Sharing BERRIES makes them taste\n"
+	.string "even better.$"
+
+Route114_Text_ManNoRoom:
+	.string "Oh, your BAG is full.\p"
+	.string "Come back when you have room.$"

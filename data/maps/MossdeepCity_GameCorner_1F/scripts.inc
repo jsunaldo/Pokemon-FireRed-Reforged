@@ -2,11 +2,11 @@ MossdeepCity_GameCorner_1F_MapScripts::
 	.byte 0
 
 MossdeepCity_GameCorner_1F_EventScript_OldMan::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox MossdeepCity_GameCorner_1F_Text_OldMan, MSGBOX_NPC
 	end
 
 MossdeepCity_GameCorner_1F_EventScript_InfoMan::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox MossdeepCity_GameCorner_1F_Text_InfoMan, MSGBOX_NPC
 	end
 
 RS_MysteryEventsHouse_EventScript_Door::
@@ -14,12 +14,30 @@ RS_MysteryEventsHouse_EventScript_Door::
 	end
 
 MossdeepCity_GameCorner_1F_EventScript_SignStub1::
-	msgbox Hoenn_Text_SignStub, MSGBOX_SIGN
+	msgbox MossdeepCity_GameCorner_1F_Text_SignStub1, MSGBOX_SIGN
 	end
 
 MossdeepCity_GameCorner_1F_EventScript_SignStub2::
-	msgbox Hoenn_Text_SignStub, MSGBOX_SIGN
+	msgbox MossdeepCity_GameCorner_1F_Text_SignStub2, MSGBOX_SIGN
 	end
 
 RS_MysteryEventsHouse_Text_DoorIsLocked:
 	.string "The door appears to be locked.$"
+
+MossdeepCity_GameCorner_1F_Text_OldMan:
+	.string "The GAME CORNER here is closed for\n"
+	.string "now. Such a shame.$"
+
+MossdeepCity_GameCorner_1F_Text_InfoMan:
+	.string "Welcome to the GAME CORNER!\p"
+	.string "We're not open right now, but do\n"
+	.string "come\l"
+	.string "back another time.$"
+
+MossdeepCity_GameCorner_1F_Text_SignStub1:
+	.string "A board of records hangs here. It's\n"
+	.string "blank for now.$"
+
+MossdeepCity_GameCorner_1F_Text_SignStub2:
+	.string "A board of records hangs here. It's\n"
+	.string "blank for now.$"

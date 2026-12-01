@@ -30,10 +30,20 @@ SootopolisCity_Mart_Mart_Items0::
 	end
 
 SootopolisCity_Mart_EventScript_FatMan::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox SootopolisCity_Mart_Text_FatMan, MSGBOX_NPC
 	end
 
 SootopolisCity_Mart_EventScript_Gentleman::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox SootopolisCity_Mart_Text_Gentleman, MSGBOX_NPC
 	end
 
+SootopolisCity_Mart_Text_FatMan:
+	.string "PP UP is great!\p"
+	.string "It raises the POWER POINTS, the PP,\n"
+	.string "of a POKéMON move.$"
+
+SootopolisCity_Mart_Text_Gentleman:
+	.string "Do you know FULL RESTORE?\p"
+	.string "Full restoration of HP!\n"
+	.string "Eradication of all status problems!\p"
+	.string "It's truly an item of your dreams!$"

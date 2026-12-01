@@ -6,11 +6,11 @@ DewfordTown_EventScript_Woman::
 	end
 
 DewfordTown_EventScript_OldRodFisherman::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox DewfordTown_Text_OldRodFisherman, MSGBOX_NPC
 	end
 
 DewfordTown_EventScript_TrendyPhraseBoy::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox DewfordTown_Text_TrendyPhraseBoy, MSGBOX_NPC
 	end
 
 DewfordTown_EventScript_TownSign::
@@ -42,3 +42,15 @@ DewfordTown_Text_GymSign:
 DewfordTown_Text_HallSign:
 	.string "DEWFORD HALL\n"
 	.string "“Everyone's information exchange!”$"
+
+DewfordTown_Text_OldRodFisherman:
+	.string "This is a renowned fishing spot.\p"
+	.string "Face the water and use your ROD,\n"
+	.string "then wait for a bite.\p"
+	.string "Bigger catches need well-timed\n"
+	.string "pulls.$"
+
+DewfordTown_Text_TrendyPhraseBoy:
+	.string "I like to keep up with what's hip.\p"
+	.string "But on a little island like this,\n"
+	.string "mostly I just watch the waves.$"

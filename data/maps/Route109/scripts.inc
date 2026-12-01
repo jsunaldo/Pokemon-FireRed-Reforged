@@ -10,11 +10,29 @@ Route109_EventScript_Item9::
 	end
 
 Route109_EventScript_SandCastleBoy::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox Route109_Text_SandCastleBoy, MSGBOX_NPC
 	end
 
 Route109_EventScript_SoftSandGirl::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	lock
+	faceplayer
+	goto_if_set FLAG_HNPC_ROUTE109_SOFTSANDGIRL, Route109_EventScript_SoftSandGirl_Done
+	msgbox Route109_Text_SoftSandGirlIntro, MSGBOX_DEFAULT
+	checkitemspace ITEM_SOFT_SAND, 1
+	goto_if_eq VAR_RESULT, FALSE, Route109_EventScript_SoftSandGirl_NoRoom
+	giveitem ITEM_SOFT_SAND, 1
+	setflag FLAG_HNPC_ROUTE109_SOFTSANDGIRL
+	release
+	end
+
+Route109_EventScript_SoftSandGirl_Done::
+	msgbox Route109_Text_SoftSandGirlDone, MSGBOX_DEFAULT
+	release
+	end
+
+Route109_EventScript_SoftSandGirl_NoRoom::
+	msgbox Route109_Text_SoftSandGirlNoRoom, MSGBOX_DEFAULT
+	release
 	end
 
 Route109_EventScript_Woman::
@@ -314,3 +332,19 @@ Route109_Text_ElijahPostBattle:
 	.string "For a guy as macho as me, a port\n"
 	.string "is the perfect setting!\p"
 	.string "I guess I'll head for SLATEPORT.$"
+
+Route109_Text_SandCastleBoy:
+	.string "Our sand castle's taking a long time\n"
+	.string "to make.$"
+
+Route109_Text_SoftSandGirlIntro:
+	.string "You can have this! It's SOFT SAND.\n"
+	.string "It powers up GROUND-type moves.$"
+
+Route109_Text_SoftSandGirlDone:
+	.string "We're going to make a huge castle!\n"
+	.string "It'll take forever, though.$"
+
+Route109_Text_SoftSandGirlNoRoom:
+	.string "Oh, your BAG is full.\p"
+	.string "Come back when you have room.$"

@@ -6,7 +6,25 @@ Route123_EventScript_Item20::
 	end
 
 Route123_EventScript_GigaDrainGirl::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	lock
+	faceplayer
+	goto_if_set FLAG_HNPC_ROUTE123_GIGADRAINGIRL, Route123_EventScript_GigaDrainGirl_Done
+	msgbox Route123_Text_GigaDrainGirlIntro, MSGBOX_DEFAULT
+	checkitemspace ITEM_TM19_GIGA_DRAIN, 1
+	goto_if_eq VAR_RESULT, FALSE, Route123_EventScript_GigaDrainGirl_NoRoom
+	giveitem ITEM_TM19_GIGA_DRAIN, 1
+	setflag FLAG_HNPC_ROUTE123_GIGADRAINGIRL
+	release
+	end
+
+Route123_EventScript_GigaDrainGirl_Done::
+	msgbox Route123_Text_GigaDrainGirlDone, MSGBOX_DEFAULT
+	release
+	end
+
+Route123_EventScript_GigaDrainGirl_NoRoom::
+	msgbox Route123_Text_GigaDrainGirlNoRoom, MSGBOX_DEFAULT
+	release
 	end
 
 Route123_EventScript_Item31::
@@ -331,3 +349,18 @@ Route123_Text_DavisDefeat:
 Route123_Text_DavisPostBattle:
 	.string "Don't tell my brother I lost.\n"
 	.string "You have to keep it a secret!$"
+
+Route123_Text_GigaDrainGirlIntro:
+	.string "Oh?\p"
+	.string "You like GRASS-type POKéMON, too,\n"
+	.string "don't you?\p"
+	.string "I'm so happy, you can have this!\n"
+	.string "It's a token of our friendship.$"
+
+Route123_Text_GigaDrainGirlDone:
+	.string "I check trees with my GRASS-type\n"
+	.string "POKéMON. I'm like a tree doctor.$"
+
+Route123_Text_GigaDrainGirlNoRoom:
+	.string "Oh, your BAG is full.\p"
+	.string "Come back when you have room.$"

@@ -22,7 +22,7 @@ OldaleTown_PokemonCenter_1F_EventScript_Boy::
 	end
 
 OldaleTown_PokemonCenter_1F_EventScript_Girl::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox OldaleTown_PokemonCenter_1F_Text_Girl, MSGBOX_NPC
 	end
 
 OldaleTown_PokemonCenter_1F_Text_TrainersCanUsePC:
@@ -36,3 +36,8 @@ OldaleTown_PokemonCenter_1F_Text_PokemonCentersAreGreat:
 	.string "You can use their services as much\n"
 	.string "as you like, and it's all for free.\l"
 	.string "You never have to worry!$"
+
+OldaleTown_PokemonCenter_1F_Text_Girl:
+	.string "The rooms upstairs are for friendly\n"
+	.string "battles and trades.\p"
+	.string "The staff keep them nice and tidy.$"

@@ -6,7 +6,7 @@ LilycoveCity_DepartmentStore_1F_EventScript_Greeter::
 	end
 
 LilycoveCity_DepartmentStore_1F_EventScript_LotteryClerk::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox LilycoveCity_DepartmentStore_1F_Text_LotteryClerk, MSGBOX_NPC
 	end
 
 LilycoveCity_DepartmentStore_1F_EventScript_PokefanF::
@@ -51,3 +51,8 @@ LilycoveCity_DepartmentStore_1F_Text_FloorNamesSign:
 	.string "ROOFTOP: ROOFTOP PLAZA$"
 
 @ Unused
+
+LilycoveCity_DepartmentStore_1F_Text_LotteryClerk:
+	.string "The LOTTERY CORNER is closed for\n"
+	.string "now.\p"
+	.string "Please come back another time.$"

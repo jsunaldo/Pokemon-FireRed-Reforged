@@ -6,7 +6,7 @@ PacifidlogTown_House3_EventScript_Girl::
 	end
 
 PacifidlogTown_House3_EventScript_Trader::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox PacifidlogTown_House3_Text_Trader, MSGBOX_NPC
 	end
 
 PacifidlogTown_House3_Text_IsThatAPokedex:
@@ -14,3 +14,9 @@ PacifidlogTown_House3_Text_IsThatAPokedex:
 	.string "Did you get to meet a lot of different\n"
 	.string "POKéMON?\p"
 	.string "I wish I was like you.$"
+
+PacifidlogTown_House3_Text_Trader:
+	.string "Check out this sketch of a rare\n"
+	.string "dragon!\p"
+	.string "I caught one once to celebrate my\n"
+	.string "birthday. It was priceless!$"

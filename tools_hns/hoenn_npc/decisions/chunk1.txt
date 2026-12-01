@@ -1,0 +1,257 @@
+== LilycoveCity_DepartmentStore_3F:ClerkRight
+A mart
+	LilycoveCity_DepartmentStore_3F_EventScript_ClerkRight::
+		goto_if_questlog EventScript_ReleaseEnd
+		lock
+		faceplayer
+		message Text_MayIHelpYou
+		waitmessage
+		pokemart LilycoveCity_DepartmentStore_3F_EventScript_ClerkRightItems
+		msgbox Text_PleaseComeAgain, MSGBOX_DEFAULT
+		release
+		end
+	
+		.align 2
+	LilycoveCity_DepartmentStore_3F_EventScript_ClerkRightItems:
+		.2byte ITEM_X_SPEED
+		.2byte ITEM_X_SPECIAL
+		.2byte ITEM_X_ATTACK
+		.2byte ITEM_X_DEFEND
+		.2byte ITEM_DIRE_HIT
+		.2byte ITEM_GUARD_SPEC
+		.2byte ITEM_X_ACCURACY
+		.2byte ITEM_NONE
+
+== LilycoveCity_DepartmentStore_4F:ClerkLeft
+A mart
+	LilycoveCity_DepartmentStore_4F_EventScript_ClerkLeft::
+		goto_if_questlog EventScript_ReleaseEnd
+		lock
+		faceplayer
+		message Text_MayIHelpYou
+		waitmessage
+		pokemart LilycoveCity_DepartmentStore_4F_EventScript_ClerkLeftItems
+		msgbox Text_PleaseComeAgain, MSGBOX_DEFAULT
+		release
+		end
+	
+		.align 2
+	LilycoveCity_DepartmentStore_4F_EventScript_ClerkLeftItems:
+		.2byte ITEM_TM38
+		.2byte ITEM_TM25
+		.2byte ITEM_TM14
+		.2byte ITEM_TM22
+		.2byte ITEM_TM15
+		.2byte ITEM_TM44
+		.2byte ITEM_TM48
+		.2byte ITEM_TM45
+		.2byte ITEM_TM49
+		.2byte ITEM_TM05
+		.2byte ITEM_NONE
+
+== LilycoveCity_DepartmentStore_4F:ClerkRight
+A mart
+	LilycoveCity_DepartmentStore_4F_EventScript_ClerkRight::
+		goto_if_questlog EventScript_ReleaseEnd
+		lock
+		faceplayer
+		message Text_MayIHelpYou
+		waitmessage
+		pokemart LilycoveCity_DepartmentStore_4F_EventScript_ClerkRightItems
+		msgbox Text_PleaseComeAgain, MSGBOX_DEFAULT
+		release
+		end
+	
+		.align 2
+	LilycoveCity_DepartmentStore_4F_EventScript_ClerkRightItems:
+		.2byte ITEM_TM17
+		.2byte ITEM_TM20
+		.2byte ITEM_TM33
+		.2byte ITEM_TM16
+		.2byte ITEM_NONE
+
+== LilycoveCity_DepartmentStore_5F:ClerkFarLeft
+S decor | =Welcome! The DOLL shelves are being|restocked for the season.|Please check back another day.
+
+== LilycoveCity_DepartmentStore_5F:ClerkMidLeft
+S decor | =Welcome! We're rearranging the|CUSHION display right now.|Thank you for your patience.
+
+== LilycoveCity_DepartmentStore_5F:ClerkMidRight
+S decor | =Welcome! Our POSTER rolls are all|packed away for inventory.|Please come again.
+
+== LilycoveCity_DepartmentStore_5F:ClerkFarRight
+S decor | =Welcome! The MAT corner is closed|while we clean the floor.|Please come again soon.
+
+== LilycoveCity_DepartmentStore_5F:Woman
+T =They sell all sorts of cute things|up here.|I wonder which one I should get?/Maybe I'll buy them all...
+
+== LilycoveCity_Harbor:Sailor
+T =The S.S. TIDAL is sailing again.|After all that waiting, my crew is|finally back to work. Smooth seas!
+
+== LilycoveCity_House2:FatMan
+G ITEM_TM_REST 1 | @NotAwakeYetHaveThis | @SleepIsEssential
+
+== LilycoveCity_House3:GameBoyKid4
+S contest | =I'm saving up my best ideas for the|next big CONTEST. They say it'll be|back one day!
+
+== LilycoveCity_House3:PokefanF
+S blender | =Oh, my! You're the KANTO CHAMPION!|I'm sure my kids could learn a thing|or two from you!|I used to cook up all sorts of treats,|but these days I just bake for my kids.
+
+== LilycoveCity_House3:GameBoyKid2
+S record | =We swap stories about our POKéMON|all day long.|It never gets old!
+
+== LilycoveCity_House3:GameBoyKid3
+S blender | =I'm trying to remember which BERRY|my POKéMON likes best.|I keep forgetting!
+
+== LilycoveCity_House3:GameBoyKid1
+T =We're going to win every double|battle we ever enter!|Teamwork is everything!
+
+== LilycoveCity_House3:Man
+T @HappyToHaveQuadruplets
+
+== LilycoveCity_LilycoveMuseum_2F:Curator
+T @HonorToHaveYouVisit ;; on your busy journeys => on your journeys
+
+== LilycoveCity_LilycoveMuseum_2F:SignStub0
+T @ItsPinkPictureFrame
+
+== LilycoveCity_LilycoveMuseum_2F:SignStub1
+T @ItsPinkPictureFrame
+
+== LilycoveCity_LilycoveMuseum_2F:SignStub2
+T @ItsYellowPictureFrame
+
+== LilycoveCity_LilycoveMuseum_2F:SignStub3
+T @ItsYellowPictureFrame
+
+== LilycoveCity_LilycoveMuseum_2F:SignStub4
+T @ItsRedPictureFrame
+
+== LilycoveCity_LilycoveMuseum_2F:SignStub5
+T @ItsRedPictureFrame
+
+== LilycoveCity_LilycoveMuseum_2F:SignStub6
+T @ItsBluePictureFrame
+
+== LilycoveCity_LilycoveMuseum_2F:SignStub7
+T @ItsBluePictureFrame
+
+== LilycoveCity_LilycoveMuseum_2F:SignStub8
+T @ItsGreenPictureFrame
+
+== LilycoveCity_LilycoveMuseum_2F:SignStub9
+T @ItsGreenPictureFrame
+
+== LilycoveCity_LilycoveMuseum_2F:SignStub10
+T =It's a replica of a famous sculpture.|It depicts an ancient BIRD POKéMON.
+
+== LilycoveCity_LilycoveMuseum_2F:SignStub11
+T =It's a replica of a famous sculpture.|It depicts an ancient BIRD POKéMON.
+
+== LilycoveCity_MoveDeletersHouse:MoveDeleter
+S tutor | =Hmm? I used to know a way to make|POKéMON forget old moves.|My memory isn't what it was. Sorry!
+
+== LilycoveCity_PokemonCenter_1F:Maniac
+T =I used to hear about rotten scoundrels|who stole POKéMON and ripped off|METEORITES.|Good thing TEAM MAGMA has disbanded!
+
+== LilycoveCity_PokemonTrainerFanClub:Lass
+T @MyFavoriteTrainerIsBrawly
+
+== LilycoveCity_PokemonTrainerFanClub:Man
+T @YoureOneWeWantToWin
+
+== LilycoveCity_PokemonTrainerFanClub:PokefanM
+T =Everyone here is a huge fan of POKéMON|battles.|We discuss who the strongest TRAINERS|are. The KANTO CHAMPION comes up a lot!
+
+== LilycoveCity_PokemonTrainerFanClub:LittleGirl
+T @OhWoweeItsPlayer
+
+== LittlerootTown:Twin
+T =Um, um, um!|If you go in the grass, wild POKéMON|will jump out!|But you must know that already,|you're a strong TRAINER!
+
+== LittlerootTown:SignStub2
+T =PROF. BIRCH'S HOUSE
+
+== LittlerootTown:SignStub3
+T =PROF. BIRCH'S HOUSE
+
+== LittlerootTown_BrendansHouse_2F:SignStub0
+S pokenav | =It's a PC. It's switched off.
+
+== LittlerootTown_BrendansHouse_2F:SignStub2
+T =It's a wall clock. It keeps good time.
+
+== LittlerootTown_MaysHouse_2F:SignStub0
+T =It's a game console.|A Game Boy Advance is connected to|serve as the Controller.
+
+== LittlerootTown_MaysHouse_2F:SignStub1
+T ={PLAYER} flipped open the notebook.|RESEARCH NOTE:|PROF. BIRCH's survey of POKéMON|habitats in HOENN is still going.|The remaining pages are blank...
+
+== LittlerootTown_MaysHouse_2F:SignStub2
+T =It's a wall clock. It keeps good time.
+
+== LittlerootTown_MaysHouse_2F:SignStub3
+S pokenav | =It's a PC. Nobody has left it on.
+
+== MauvilleCity:SchoolKidM
+S trend | =I like to watch TV, but I'd rather|watch a real POKéMON battle!|Especially if a strong TRAINER is in it.
+
+== MauvilleCity:NpcStub9
+S tutor | =I'm waiting for someone to practice|with.|ROLLOUT looks easy, but it's all|about timing.
+
+== MauvilleCity_BikeShop:Rydel
+T =RYDEL: Well, well! The KANTO CHAMPION|in my shop! What an honor!|Speed or tricks, a RYDEL BIKE is the|choice of CHAMPIONS!|Go on, give it a try!/And remember, it's not just a BIKE,|it's a RYDEL!
+
+== MauvilleCity_BikeShop:SignStub0
+T =It's a handbook on the MACH BIKE.|A MACH BIKE is speedy, but it can't|stop very quickly.|Release the + Control Pad a little|before a corner and slow down.
+
+== MauvilleCity_BikeShop:SignStub1
+T =It's a handbook on the ACRO BIKE.|Press the B Button while riding, and|the front wheel lifts up.|Keep it pressed, and the BIKE can|hop on the spot.
+
+== MauvilleCity_GameCorner:CoinsClerk
+S slot | =Welcome to MAUVILLE GAME CORNER.|We're closed for the time being.
+
+== MauvilleCity_GameCorner:PrizeCornerDolls
+S slot | =The prize counter is closed.|The shelves are being dusted.
+
+== MauvilleCity_GameCorner:Girl
+S slot | =I got two of the same DOLL by mistake,|but I think I'll keep both!
+
+== MauvilleCity_GameCorner:PokefanM
+T @MauvilleSomethingForEveryone
+
+== MauvilleCity_GameCorner:OldMan
+S slot | =The tables are covered up for now.|I used to love a spin of the wheel.
+
+== MauvilleCity_GameCorner:Cook
+T @EasyToLoseTrackOfTime ;; this is => 
+
+== MauvilleCity_GameCorner:PrizeCornerTMs
+S slot | =The prize counter is closed.|Come back when the CORNER reopens.
+
+== MauvilleCity_GameCorner:Man
+S slot | =The machines are all switched off.|I'll just wait here a while.
+
+== MauvilleCity_GameCorner:Maniac
+S slot | =I miss the sound of the reels.|Hurry up and reopen, will you?
+
+== MauvilleCity_GameCorner:Woman
+S slot | =I picked up a few tips here once.|Now the GAME CORNER is quiet.
+
+== MauvilleCity_GameCorner:SignStub0
+S slot | =The machine is switched off.
+
+== MauvilleCity_GameCorner:SignStub1
+S slot | =The GAME CORNER is quiet for now.
+
+== MauvilleCity_GameCorner:SignStub2
+S slot | =The reels are not moving.
+
+== MauvilleCity_GameCorner:SignStub3
+S slot | =A sign reads: Out of order.
+
+== MauvilleCity_GameCorner:SignStub4
+S slot | =The machine is covered with a cloth.
+
+== MauvilleCity_GameCorner:SignStub5
+S slot | =The lights on this machine are off.

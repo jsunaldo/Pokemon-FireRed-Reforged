@@ -6,7 +6,7 @@ RustboroCity_EventScript_Woman::
 	end
 
 RustboroCity_EventScript_FatMan::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox RustboroCity_Text_FatMan, MSGBOX_NPC
 	end
 
 RustboroCity_EventScript_NinjaBoy::
@@ -18,19 +18,19 @@ RustboroCity_EventScript_Twin::
 	end
 
 RustboroCity_EventScript_Boy2::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox RustboroCity_Text_Boy2, MSGBOX_NPC
 	end
 
 RustboroCity_EventScript_Man1::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox RustboroCity_Text_Man1, MSGBOX_NPC
 	end
 
 RustboroCity_EventScript_LittleBoy::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox RustboroCity_Text_LittleBoy, MSGBOX_NPC
 	end
 
 RustboroCity_EventScript_LittleGirl::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox RustboroCity_Text_LittleGirl, MSGBOX_NPC
 	end
 
 RustboroCity_EventScript_DevonEmployee2::
@@ -141,3 +141,31 @@ RustboroCity_Text_TunnelNearingCompletion:
 
 RustboroCity_Text_CuttersHouse:
 	.string "CUTTER'S HOUSE$"
+
+RustboroCity_Text_FatMan:
+	.string "The DEVON CORPORATION...\n"
+	.string "We all just shorten it to DEVON.\p"
+	.string "That company makes all sorts of\n"
+	.string "convenient products.$"
+
+RustboroCity_Text_Boy2:
+	.string "The old sailor MR. BRINEY lives in\n"
+	.string "a cottage by the sea.\p"
+	.string "He goes for walks in the tunnel\n"
+	.string "every so often.$"
+
+RustboroCity_Text_Man1:
+	.string "The GYM LEADER here, ROXANNE, uses\n"
+	.string "ROCK-type POKéMON.\p"
+	.string "Even a seasoned TRAINER like you\n"
+	.string "should respect her.\p"
+	.string "A strong BADGE is worth the effort.$"
+
+RustboroCity_Text_LittleBoy:
+	.string "If a POKéMON gains experience in\n"
+	.string "battles, it can sometimes change in\l"
+	.string "the way it looks.$"
+
+RustboroCity_Text_LittleGirl:
+	.string "A POKéMON changes shape?\n"
+	.string "If one did that, I would be shocked!$"

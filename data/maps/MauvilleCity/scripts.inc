@@ -18,7 +18,7 @@ MauvilleCity_EventScript_Woman::
 	end
 
 MauvilleCity_EventScript_SchoolKidM::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox MauvilleCity_Text_SchoolKidM, MSGBOX_NPC
 	end
 
 MauvilleCity_EventScript_Item8::
@@ -26,7 +26,7 @@ MauvilleCity_EventScript_Item8::
 	end
 
 MauvilleCity_EventScript_NpcStub9::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox MauvilleCity_Text_NpcStub9, MSGBOX_NPC
 	end
 
 MauvilleCity_EventScript_GymSign::
@@ -83,3 +83,15 @@ MauvilleCity_Text_BikeShopSign:
 MauvilleCity_Text_GameCornerSign:
 	.string "“The play spot for all!”\n"
 	.string "MAUVILLE GAME CORNER$"
+
+MauvilleCity_Text_SchoolKidM:
+	.string "I like to watch TV, but I'd rather\p"
+	.string "watch a real POKéMON battle!\p"
+	.string "Especially if a strong TRAINER is in\n"
+	.string "it.$"
+
+MauvilleCity_Text_NpcStub9:
+	.string "I'm waiting for someone to practice\p"
+	.string "with.\p"
+	.string "ROLLOUT looks easy, but it's all\p"
+	.string "about timing.$"

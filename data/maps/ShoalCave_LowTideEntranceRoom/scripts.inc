@@ -6,6 +6,12 @@ ShoalCave_LowTideEntranceRoom_EventScript_Item0::
 	end
 
 ShoalCave_LowTideEntranceRoom_EventScript_ShellBellExpert::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox ShoalCave_LowTideEntranceRoom_Text_ShellBellExpert, MSGBOX_NPC
 	end
 
+ShoalCave_LowTideEntranceRoom_Text_ShellBellExpert:
+	.string "The tide is out, so the cave is\n"
+	.string "open.\p"
+	.string "Deep inside, SHOAL SALT and SHOAL\n"
+	.string "SHELLS can be found.\p"
+	.string "Mind your footing on the wet rock.$"

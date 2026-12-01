@@ -26,7 +26,7 @@ PacifidlogTown_PokemonCenter_1F_EventScript_Woman::
 	end
 
 PacifidlogTown_PokemonCenter_1F_EventScript_NpcStub4::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox PacifidlogTown_PokemonCenter_1F_Text_NpcStub4, MSGBOX_NPC
 	end
 
 PacifidlogTown_PokemonCenter_1F_Text_AncestorsLivedOnBoats:
@@ -47,3 +47,8 @@ PacifidlogTown_PokemonCenter_1F_Text_OnColonyOfCorsola:
 	.string "a colony of CORSOLA.\p"
 	.string "If I told you that, would you believe\n"
 	.string "me?$"
+
+PacifidlogTown_PokemonCenter_1F_Text_NpcStub4:
+	.string "I teach nothing here these days.\p"
+	.string "But I'll gladly talk about the old\n"
+	.string "battles of this coast.$"

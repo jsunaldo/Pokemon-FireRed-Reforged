@@ -6,7 +6,7 @@ Route118_EventScript_Girl::
 	end
 
 Route118_EventScript_GoodRodFisherman::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox Route118_Text_GoodRodFisherman, MSGBOX_NPC
 	end
 
 Route118_EventScript_Item19::
@@ -156,3 +156,8 @@ Route118_Text_DeandrePostBattle:
 	.string "Isn't it cool that I have a POKéMON\n"
 	.string "battle team?\p"
 	.string "You can copy me--I don't mind!$"
+
+Route118_Text_GoodRodFisherman:
+	.string "Hmm! A GOOD ROD is really good!\p"
+	.string "Wherever there's water, try your\n"
+	.string "luck at fishing.$"

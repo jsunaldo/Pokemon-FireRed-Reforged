@@ -3,11 +3,11 @@ MtPyre_Summit_MapScripts::
 	.byte 0
 
 MtPyre_Summit_EventScript_OldMan::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox MtPyre_Summit_Text_OldMan, MSGBOX_NPC
 	end
 
 MtPyre_Summit_EventScript_OldLady::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox MtPyre_Summit_Text_OldLady, MSGBOX_NPC
 	end
 
 MtPyre_Summit_EventScript_Grunt2::
@@ -57,3 +57,29 @@ MtPyre_Summit_Text_AquaGruntOnGuard:
 	.string "I used to be TEAM AQUA. Now I just\n"
 	.string "watch over the ORBS.\p"
 	.string "Please don't disturb them.$"
+
+MtPyre_Summit_Text_OldMan:
+	.string "It happened long, long ago...\p"
+	.string "The world was wracked by a ferocious\n"
+	.string "clash between the POKéMON of the\l"
+	.string "land and the POKéMON of the sea...\p"
+	.string "The POKéMON of the land raised\n"
+	.string "mountains and created continents...\p"
+	.string "The POKéMON of the sea raised huge\n"
+	.string "waves and carved out oceans...\p"
+	.string "Their fierce duel raged without end.\p"
+	.string "The world was engulfed in massive\n"
+	.string "fires and vicious storms.\p"
+	.string "It was then that the POKéMON of\n"
+	.string "the sky descended from a storm.\p"
+	.string "The POKéMON, shining a vivid green,\n"
+	.string "becalmed the two enraged POKéMON.\p"
+	.string "Then, its duty done, the green\n"
+	.string "POKéMON flew off into the wild blue\l"
+	.string "yonder...$"
+
+MtPyre_Summit_Text_OldLady:
+	.string "The two men who took the ORBS came\n"
+	.string "back to return them on their own.\p"
+	.string "Those men... Perhaps they are not so\n"
+	.string "evil after all...$"

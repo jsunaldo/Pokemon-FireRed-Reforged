@@ -14,7 +14,7 @@ MauvilleCity_PokemonCenter_1F_EventScript_Nurse::
 	end
 
 MauvilleCity_PokemonCenter_1F_EventScript_Woman1::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox MauvilleCity_PokemonCenter_1F_Text_Woman1, MSGBOX_NPC
 	end
 
 MauvilleCity_PokemonCenter_1F_EventScript_Woman2::
@@ -37,3 +37,8 @@ MauvilleCity_PokemonCenter_1F_Text_RecordCornerSoundsFun:
 	.string "the POKéMON CENTER.\p"
 	.string "I don't know what it's about, but it\n"
 	.string "sounds fun. I'll go check it out!$"
+
+MauvilleCity_PokemonCenter_1F_Text_Woman1:
+	.string "I love SNORUNT. They're so lively!\p"
+	.string "I keep one at home. It never\n"
+	.string "sits still.$"

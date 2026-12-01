@@ -2,7 +2,7 @@ PetalburgCity_MapScripts::
 	.byte 0
 
 PetalburgCity_EventScript_Boy::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox PetalburgCity_Text_Boy, MSGBOX_NPC
 	end
 
 PetalburgCity_EventScript_Gentleman::
@@ -57,3 +57,11 @@ PetalburgCity_Text_CitySign:
 
 PetalburgCity_Text_WallyHouseSign:
 	.string "WALLY'S HOUSE$"
+
+PetalburgCity_Text_Boy:
+	.string "My face is reflected in the water.\p"
+	.string "It's a shining grin full of hope...\p"
+	.string "Or it could be a look of somber\n"
+	.string "silence struggling with fear...\p"
+	.string "What do you see reflected in your\n"
+	.string "face?$"

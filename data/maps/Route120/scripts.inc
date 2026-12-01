@@ -10,7 +10,25 @@ Route120_EventScript_Item21::
 	end
 
 Route120_EventScript_BerryBeauty::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	lock
+	faceplayer
+	goto_if_set FLAG_HNPC_ROUTE120_BERRYBEAUTY, Route120_EventScript_BerryBeauty_Done
+	msgbox Route120_Text_BerryBeautyIntro, MSGBOX_DEFAULT
+	checkitemspace ITEM_WIKI_BERRY, 1
+	goto_if_eq VAR_RESULT, FALSE, Route120_EventScript_BerryBeauty_NoRoom
+	giveitem ITEM_WIKI_BERRY, 1
+	setflag FLAG_HNPC_ROUTE120_BERRYBEAUTY
+	release
+	end
+
+Route120_EventScript_BerryBeauty_Done::
+	msgbox Route120_Text_BerryBeautyDone, MSGBOX_DEFAULT
+	release
+	end
+
+Route120_EventScript_BerryBeauty_NoRoom::
+	msgbox Route120_Text_BerryBeautyNoRoom, MSGBOX_DEFAULT
+	release
 	end
 
 Route120_EventScript_Item27::
@@ -267,3 +285,16 @@ Route120_Text_LeonelDefeat:
 Route120_Text_LeonelPostBattle:
 	.string "I think it's awesome you're so strong\n"
 	.string "battling with your favorite POKéMON.$"
+
+Route120_Text_BerryBeautyIntro:
+	.string "BERRIES are an expression of love,\n"
+	.string "aren't they? Please take this WIKI\l"
+	.string "BERRY.$"
+
+Route120_Text_BerryBeautyDone:
+	.string "A BERRY like that is rare. Raise it\n"
+	.string "with care.$"
+
+Route120_Text_BerryBeautyNoRoom:
+	.string "Oh, your BAG is full.\p"
+	.string "Come back when you have room.$"

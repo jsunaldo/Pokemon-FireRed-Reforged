@@ -10,7 +10,7 @@ FortreeCity_EventScript_Girl::
 	end
 
 FortreeCity_EventScript_Woman::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox FortreeCity_Text_Woman, MSGBOX_NPC
 	end
 
 FortreeCity_EventScript_Boy::
@@ -76,3 +76,8 @@ FortreeCity_Text_GymSign:
 	.string "LEADER: WINONA\p"
 	.string "“The bird user taking flight into\n"
 	.string "the world.”$"
+
+FortreeCity_Text_Woman:
+	.string "I've got my pride-and-joy POKéMON\n"
+	.string "with me. This time, I'll beat\l"
+	.string "WINONA.$"

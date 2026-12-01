@@ -1,0 +1,160 @@
+== RustboroCity_Flat2_2F:NinjaBoy
+G ITEM_PREMIER_BALL 1 | @MyDaddyMadeThisYouCanHaveIt | =My daddy made that PREMIER BALL!/I hope you catch something great.
+== RustboroCity_House1:Trader
+S trade | =My NUMEL is my little explorer.|We go everywhere together.
+== RustboroCity_House3:Pekachu
+T =PEKACHU: Peka!
+== RustboroCity_PokemonSchool:Lass
+T @ConfusedPokemonAttacksItself
+== RustboroCity_PokemonSchool:Teacher
+G ITEM_QUICK_CLAW 1 | =Class is in session. Pay attention!/Take this QUICK CLAW as a keepsake. | =Students who don't study get a little/taste of my QUICK CLAW.
+== RustboroCity_PokemonSchool:SignStub0
+T =POISON|A poisoned POKéMON loses HP as it/walks and in battle.|An ANTIDOTE cures it.
+== RustboroCity_PokemonSchool:SignStub1
+T =PARALYSIS|A paralyzed POKéMON may be unable to/move, and its SPEED drops.|A PARALYZ HEAL cures it.
+== RustboroCity_PokemonSchool:SignStub2
+T =SLEEP|A sleeping POKéMON can't act until it/wakes up.|An AWAKENING wakes it at once.
+== RustboroCity_PokemonSchool:SignStub3
+T =BURN AND FREEZE|A burned POKéMON loses HP and its/attack weakens.|A frozen one can't move until it thaws.
+== ShoalCave_LowTideEntranceRoom:ShellBellExpert
+T =The tide is out, so the cave is open.|Deep inside, SHOAL SALT and SHOAL/SHELLS can be found.|Mind your footing on the wet rock.
+== ShoalCave_LowTideInnerRoom:SignStub0
+G ITEM_SHOAL_SALT 1 | =A pile of white salt crystals is here./You scoop some up. | =Only a faint salt stain is left here.
+== ShoalCave_LowTideInnerRoom:SignStub1
+G ITEM_SHOAL_SALT 1 | =Salt crystals glitter in the dirt./You scoop some up. | =Nothing but bare dirt remains here.
+== ShoalCave_LowTideInnerRoom:SignStub2
+G ITEM_SHOAL_SHELL 1 | =A pale shell is wedged in the rock./You pry it loose. | =Only an empty hollow is left here.
+== ShoalCave_LowTideInnerRoom:SignStub3
+G ITEM_SHOAL_SHELL 1 | =A pale shell glints among the stones./You pry it loose. | =There is only a bare patch of stone.
+== ShoalCave_LowTideInnerRoom:SignStub4
+G ITEM_SHOAL_SHELL 1 | =A shell lies half buried in the rock./You pry it loose. | =An empty hollow is all that is left.
+== ShoalCave_LowTideInnerRoom:SignStub5
+G ITEM_SHOAL_SHELL 1 | =A small shell shines in a crack./You pry it loose. | =The crack is empty now.
+== ShoalCave_LowTideLowerRoom:BlackBelt
+G ITEM_FOCUS_BAND 1 | @CanOvercomeColdWithFocus | =The cold is still harsh here./But with focus, one can overcome!
+== ShoalCave_LowTideLowerRoom:SignStub0
+G ITEM_SHOAL_SALT 1 | =Salt crystals shimmer on the floor./You scoop some up. | =Only a faint salt stain remains.
+== ShoalCave_LowTideStairsRoom:SignStub0
+G ITEM_SHOAL_SALT 1 | =A pile of salt crystals sits here./You scoop some up. | =Only bare dirt is left here.
+== SlateportCity:FatMan
+T @BushedHikingFromMauville
+== SlateportCity:Man1
+T @EveryoneCallsHimCaptStern
+== SlateportCity:RichBoy
+T =I wanted to try the BATTLE TENT, but/it's closed now.|So I'm training my POKéMON the hard way!
+== SlateportCity:Woman1
+T =The harbor is busy again.|DEVON's goods ship out of here every/day. Those crates are heavy!
+== SlateportCity:Cook
+T @SeaweedFullOfLife
+== SlateportCity:OldWoman
+T @HowTownIsBornAndGrows
+== SlateportCity:Girl
+T @SlateportWonderfulPlace
+== SlateportCity:Maniac
+T =If you want to change a POKéMON's/nickname, visit the NAME RATER.|His house is nearby.
+== SlateportCity:DecorClerk
+S decor | =The shop is tidying its shelves.|Please check back another time.
+== SlateportCity:DollClerk
+S decor | =We're out of dolls today.|Everyone wanted a WAILMER one!
+== SlateportCity:EffortRibbonWoman
+S engine | =Oh, what a well-trained team!|You must have gone for it, every one.
+== SlateportCity:EnergyGuru
+A mart
+SlateportCity_EventScript_EnergyGuru::
+	lock
+	faceplayer
+	message SlateportCity_Text_EnergyGuruSell
+	waitmessage
+	pokemart SlateportCity_Pokemart_EnergyGuru
+	msgbox SlateportCity_Text_EnergyGuruBye
+	release
+	end
+
+	.align 2
+SlateportCity_Pokemart_EnergyGuru::
+	.2byte ITEM_PROTEIN
+	.2byte ITEM_IRON
+	.2byte ITEM_CARBOS
+	.2byte ITEM_ZINC
+	.2byte ITEM_CALCIUM
+	.2byte ITEM_HP_UP
+	.2byte ITEM_NONE
+
+SlateportCity_Text_EnergyGuruSell:
+	.string "I'm the ENERGY GURU! I'll go for it\n"
+	.string "and sell you what you need!$"
+
+SlateportCity_Text_EnergyGuruBye:
+	.string "Go for it, CHAMPION!$"
+== SlateportCity:BerryPowderClerk
+S engine | =BERRIES can be crushed into powder/to make medicine.|I'm still working out the recipes.
+== SlateportCity:SignStub4
+T =SLATEPORT HARBOR|"The ferry S.S. TIDAL is now in/service from the SHIPYARD."
+== SlateportCity:SignStub11
+T =STERN'S SHIPYARD|"Home of the ferry S.S. TIDAL."
+== SlateportCity:SignStub12
+S engine | =BERRY CRUSH RANKINGS|The board is blank for now.
+== SlateportCity_NameRatersHouse:NameRater
+S engine | =Hi, hi! I'm the NAME RATER!|A good nickname is a sign of love.|Treat your POKéMON well!
+== SlateportCity_PokemonFanClub:NpcStub2
+S trend | =I used to interview people for TV.|Now I just enjoy a good chat about/POKéMON.
+== SlateportCity_PokemonFanClub:SootheBellWoman
+G ITEM_SOOTHE_BELL 1 | =Your POKéMON really adores you./A gift from the FAN CLUB! | =Treat your POKéMON with love and/care, and they'll love you back.
+== SlateportCity_PokemonFanClub:Chairman
+S contest | =I'm the CHAIRMAN of this FAN CLUB.|With CONTESTS on hiatus, we just/swap POKéMON stories.
+== SlateportCity_PokemonFanClub:NpcStub8
+S tutor | =I once taught a very showy move.|Strutting is good for the spirit!
+== SlateportCity_SternsShipyard_1F:Dock
+T =Hm? Hi, I'm DOCK.|CAPT. STERN and I designed the ferry/S.S. TIDAL together.|She sails smoothly now. I'm proud!
+== SootopolisCity:CaveOfOriginExpert
+T @CaveOfOriginSleepsToo
+== SootopolisCity:Kiri
+G ITEM_FIGY_BERRY 1 | =My name's KIRI. I love BERRIES!/Here, have a FIGY BERRY. | =I hope you enjoy that BERRY.
+== SootopolisCity:NinjaBoy
+T @WonderWhatWorldIsLike
+== SootopolisCity:Boy1
+T @PhysicallyFitLivingHere ;; Diving in the sea => Swimming in the sea
+== SootopolisCity:Woman1
+T @NightSkyFavoriteScenery
+== SootopolisCity:SignStub0
+T @GymSign
+== SootopolisCity_House1:BrickBreakBlackBelt
+G ITEM_TM_BRICK_BREAK 1 | @DevelopedThisTM | @ExplainBrickBreak
+== SootopolisCity_House2:ExpertF
+T =MT. PYRE...|At its peak are two orbs placed side/by side.|The sight of them together is somehow/soothing.|Perhaps you ought to visit and see.
+== SootopolisCity_House3:Woman
+T =SOOTOPOLIS's JUAN has many fans.|Even more than his student WALLACE!|But a KANTO CHAMPION must have a/whole crowd of fans.
+== SootopolisCity_House6:Woman
+S decor | =Hello! You're our first guest in a/good while.|Please make yourself at home.
+== SootopolisCity_LotadAndSeedotHouse:LotadBrother
+S record | =I love, I mean love, big LOTAD!|My big brother says SEEDOT is bigger.|But everyone knows LOTAD is bigger!
+== SootopolisCity_LotadAndSeedotHouse:SeedotBrother
+S record | =I love big SEEDOT. The bigger the/better.|My little brother says LOTAD is bigger.|That's silly! SEEDOT is bigger!
+== SootopolisCity_LotadAndSeedotHouse:SignStub0
+S record | =SEEDOT SIZE RECORD|The board is blank. Be the first!
+== SootopolisCity_LotadAndSeedotHouse:SignStub1
+S record | =LOTAD SIZE RECORD|The board is blank. Be the first!
+== SootopolisCity_Mart:FatMan
+T @PPUpIsGreat
+== SootopolisCity_Mart:Gentleman
+T @FullRestoreItemOfDreams
+== SootopolisCity_MysteryEventsHouse_1F:OldMan
+T @OnlyAmusementWatchingBattles
+== SootopolisCity_PokemonCenter_1F:Gentleman
+T @WallaceToughestInHoenn
+== SootopolisCity_PokemonCenter_1F:Woman
+T @AlwaysBeFriendsWithPokemon
+== SootopolisCity_PokemonCenter_1F:NpcStub3
+S tutor | =I once taught a ferocious move.|Strength and spirit go together!
+== VerdanturfTown:Twin
+T =Papa says the tunnel is finally open!|The timid POKéMON calmed down once/the digging got quiet.
+== VerdanturfTown:Boy
+T =The tunnel by the POKéMON MART is open!|Now it's easy to visit RUSTBORO.
+== VerdanturfTown_FriendshipRatersHouse:FriendshipRater
+S engine | =I can tell how a POKéMON feels just/by looking at it.|Yours trusts you completely, CHAMPION.
+== VerdanturfTown_FriendshipRatersHouse:Pikachu
+T @Pikachu
+== VerdanturfTown_PokemonCenter_1F:NpcStub3
+S tutor | =I once taught a sharp, slicing move.|Keep at it and it only gets stronger!
+== VerdanturfTown_WandasHouse:WallysAunt
+T =My daughter's boyfriend dug the tunnel/all by himself.|Now my daughter sees him every day.|And WALLY is doing well, I hear!

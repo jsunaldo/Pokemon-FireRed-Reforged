@@ -10,11 +10,11 @@ FortreeCity_DecorationShop_EventScript_Girl::
 	end
 
 FortreeCity_DecorationShop_EventScript_ClerkDesks::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox FortreeCity_DecorationShop_Text_ClerkDesks, MSGBOX_NPC
 	end
 
 FortreeCity_DecorationShop_EventScript_ClerkChairs::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox FortreeCity_DecorationShop_Text_ClerkChairs, MSGBOX_NPC
 	end
 
 FortreeCity_DecorationShop_Text_MerchandiseSentToPC:
@@ -28,3 +28,12 @@ FortreeCity_DecorationShop_Text_BuyingDeskForDolls:
 	.string "putting my cute DOLLS on it.\p"
 	.string "If I don't, they'll get dirty or\n"
 	.string "poked with splinters.$"
+
+FortreeCity_DecorationShop_Text_ClerkDesks:
+	.string "Sorry, we're between shipments.\p"
+	.string "The shelves are being restocked.$"
+
+FortreeCity_DecorationShop_Text_ClerkChairs:
+	.string "This shop is closed for the time\n"
+	.string "being.\p"
+	.string "Please look around the treehouses!$"

@@ -2,23 +2,23 @@ Route119_WeatherInstitute_1F_MapScripts::
 	.byte 0
 
 Route119_WeatherInstitute_1F_EventScript_LittleBoy::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox Route119_WeatherInstitute_1F_Text_LittleBoy, MSGBOX_NPC
 	end
 
 Route119_WeatherInstitute_1F_EventScript_SignStub0::
-	msgbox Hoenn_Text_SignStub, MSGBOX_SIGN
+	msgbox Route119_WeatherInstitute_1F_Text_SignStub0, MSGBOX_SIGN
 	end
 
 Route119_WeatherInstitute_1F_EventScript_SignStub1::
-	msgbox Hoenn_Text_SignStub, MSGBOX_SIGN
+	msgbox Route119_WeatherInstitute_1F_Text_SignStub1, MSGBOX_SIGN
 	end
 
 Route119_WeatherInstitute_1F_EventScript_SignStub2::
-	msgbox Hoenn_Text_SignStub, MSGBOX_SIGN
+	msgbox Route119_WeatherInstitute_1F_Text_SignStub2, MSGBOX_SIGN
 	end
 
 Route119_WeatherInstitute_1F_EventScript_SignStub3::
-	msgbox Hoenn_Text_SignStub, MSGBOX_SIGN
+	msgbox Route119_WeatherInstitute_1F_Text_SignStub3, MSGBOX_SIGN
 	end
 
 Route119_WeatherInstitute_1F_EventScript_Grunt1::
@@ -56,3 +56,24 @@ Route119_WeatherInstitute_1F_Text_Grunt4PostBattle:
 	.string "Oh, no. I'll catch an earful for\n"
 	.string "losing to a visitor.\p"
 	.string "I should just take a nap in the bed.$"
+
+Route119_WeatherInstitute_1F_Text_LittleBoy:
+	.string "Wow, you're really strong!\p"
+	.string "I wish I could be a POKéMON TRAINER\n"
+	.string "like you!$"
+
+Route119_WeatherInstitute_1F_Text_SignStub0:
+	.string "A bed is tucked in the corner.\p"
+	.string "It looks very comfortable.$"
+
+Route119_WeatherInstitute_1F_Text_SignStub1:
+	.string "A neatly made bed.\p"
+	.string "The sheets smell fresh.$"
+
+Route119_WeatherInstitute_1F_Text_SignStub2:
+	.string "A bed for the researchers.\p"
+	.string "Someone left a pillow dented.$"
+
+Route119_WeatherInstitute_1F_Text_SignStub3:
+	.string "A bed with a blanket folded on top.\p"
+	.string "It's quiet here.$"

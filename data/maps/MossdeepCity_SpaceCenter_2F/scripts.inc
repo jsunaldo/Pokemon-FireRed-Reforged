@@ -2,15 +2,15 @@ MossdeepCity_SpaceCenter_2F_MapScripts::
 	.byte 0
 
 MossdeepCity_SpaceCenter_2F_EventScript_RichBoy::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox MossdeepCity_SpaceCenter_2F_Text_RichBoy, MSGBOX_NPC
 	end
 
 MossdeepCity_SpaceCenter_2F_EventScript_Gentleman::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox MossdeepCity_SpaceCenter_2F_Text_Gentleman, MSGBOX_NPC
 	end
 
 MossdeepCity_SpaceCenter_2F_EventScript_Scientist::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox MossdeepCity_SpaceCenter_2F_Text_Scientist, MSGBOX_NPC
 	end
 
 MossdeepCity_SpaceCenter_2F_EventScript_Courtney::
@@ -33,3 +33,20 @@ MossdeepCity_SpaceCenter_2F_Text_CourtneyPostBattle:
 	.string "Ahahahaha!\p"
 	.string "MAXIE disbanded us, so I landed\n"
 	.string "here. Not a bad retirement.$"
+
+MossdeepCity_SpaceCenter_2F_Text_RichBoy:
+	.string "I wish ordinary people could go into\n"
+	.string "space one day...$"
+
+MossdeepCity_SpaceCenter_2F_Text_Gentleman:
+	.string "If only I was a little younger, I\n"
+	.string "would have liked being an\l"
+	.string "astronaut...\p"
+	.string "No... It's not too late!\n"
+	.string "I can and will try!$"
+
+MossdeepCity_SpaceCenter_2F_Text_Scientist:
+	.string "MOSSDEEP has mainly sunny weather,\n"
+	.string "and its winds are stable.\p"
+	.string "It's an ideal location for launching\n"
+	.string "rockets.$"

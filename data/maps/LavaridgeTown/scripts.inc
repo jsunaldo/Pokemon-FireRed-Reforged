@@ -26,7 +26,7 @@ LavaridgeTown_EventScript_HotSpringsOldWoman2::
 	end
 
 LavaridgeTown_EventScript_EggWoman::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox LavaridgeTown_Text_EggWoman, MSGBOX_NPC
 	end
 
 LavaridgeTown_EventScript_HerbShopSign::
@@ -93,3 +93,8 @@ LavaridgeTown_Text_TownSign:
 	.string "LAVARIDGE TOWN\p"
 	.string "“POKéMON CENTER HOT SPRINGS\n"
 	.string "An excellent place for relaxing!”$"
+
+LavaridgeTown_Text_EggWoman:
+	.string "I used to bury EGGS in the hot sand\n"
+	.string "by the springs.\p"
+	.string "Now I just enjoy a good soak.$"
