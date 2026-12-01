@@ -108,12 +108,12 @@ def body():
         tap(A, 0.25)
     m = where()
     snap('asteroid_arrival')
-    check('launch_reaches_asteroid', m == ('SpaceAsteroid', 27, 31), 'at %s' % (m,))
+    check('launch_reaches_asteroid', m == ('SpaceAsteroid', 28, 37), 'at %s' % (m,))
     check('intro_flag_set', flag('FLAG_SPACE_SEEN_LAUNCH_INTRO') == 1)
     time.sleep(1.0)
     # C. Deoxys: flee leaves it
-    goto('SpaceAsteroid', 12, 12, 'UP'); time.sleep(0.5); snap('summit_approach')
-    goto('SpaceAsteroid', 12, 10, 'UP')
+    goto('SpaceAsteroid', 13, 12, 'UP'); time.sleep(0.5); snap('summit_approach')
+    goto('SpaceAsteroid', 13, 10, 'UP')
     tap(A, 0.2)
     s = to_battle()
     time.sleep(2.0); snap('deoxys_battle')
@@ -121,13 +121,13 @@ def body():
     run_away()
     check('flee_leaves_deoxys', flag('FLAG_SPACE_FOUGHT_DEOXYS') == 0 and flag('FLAG_SPACE_HIDE_DEOXYS') == 0)
     # D. win: gone for good
-    goto('SpaceAsteroid', 12, 10, 'UP')
+    goto('SpaceAsteroid', 13, 10, 'UP')
     tap(A, 0.2); s = to_battle(); win_battle()
     check('win_sets_fought', flag('FLAG_SPACE_FOUGHT_DEOXYS') == 1)
-    goto('MossdeepCity_SpaceCenter_1F', 7, 3); goto('SpaceAsteroid', 12, 10, 'UP')
+    goto('MossdeepCity_SpaceCenter_1F', 7, 3); goto('SpaceAsteroid', 13, 10, 'UP')
     check('gone_after_win', flag('FLAG_SPACE_HIDE_DEOXYS') == 1)
     # E. capsule returns
-    goto('SpaceAsteroid', 27, 31, 'UP')
+    goto('SpaceAsteroid', 28, 37, 'UP')
     tap(A, 0.3); t0 = time.time()
     while time.time() - t0 < 60:
         s = S()
@@ -136,7 +136,7 @@ def body():
     m = where()
     check('capsule_returns', m == ('MossdeepCity_SpaceCenter_1F', 7, 3), 'at %s' % (m,))
     # F. blocker part of the hull also returns (talk from the side)
-    goto('SpaceAsteroid', 25, 30, 'RIGHT')
+    goto('SpaceAsteroid', 26, 36, 'RIGHT')
     tap(A, 0.3); t0 = time.time()
     while time.time() - t0 < 60:
         s = S()
@@ -151,9 +151,9 @@ def body():
         check('ticket_refused_' + scr.split('_')[-1], var('VAR_RESULT') == 0, 'VAR_RESULT=%d' % var('VAR_RESULT'))
     # back on the asteroid for the screenshot
     setflag('FLAG_SPACE_HIDE_DEOXYS', False); setflag('FLAG_SPACE_FOUGHT_DEOXYS', False)
-    goto('SpaceAsteroid', 12, 13, 'UP'); time.sleep(0.8); snap('deoxys_in_view')
+    goto('SpaceAsteroid', 13, 13, 'UP'); time.sleep(0.8); snap('deoxys_in_view')
     goto('SpaceAsteroid', 18, 18, 'LEFT'); time.sleep(0.8); snap('top_band')
-    goto('SpaceAsteroid', 22, 31, 'RIGHT'); time.sleep(0.8); snap('capsule_dock')
+    goto('SpaceAsteroid', 30, 35, 'LEFT'); time.sleep(0.8); snap('capsule_dock')
 
 if __name__ == '__main__':
     jt.start(); log('booting...'); boot(); command(1)

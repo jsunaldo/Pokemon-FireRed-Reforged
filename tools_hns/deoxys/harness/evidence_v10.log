@@ -1,0 +1,22 @@
+21:06:23 mGBA pid 53808 port 2349
+21:06:26 booting...
+21:06:51 PASS gate_closed_no_launch after talk: ('MossdeepCity_SpaceCenter_1F', 7, 3)
+21:07:05 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/deoxys_h/shots/asteroid_arrival.png
+21:07:05 PASS launch_reaches_asteroid at ('SpaceAsteroid', 28, 37)
+21:07:05 PASS intro_flag_set 
+21:07:10 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/deoxys_h/shots/summit_approach.png
+21:07:21 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/deoxys_h/shots/deoxys_battle.png
+21:07:21 PASS deoxys_species_level species 410 level 80
+21:07:37 run_away finished after 16s: idle=1 battle=0
+21:07:38 PASS flee_leaves_deoxys 
+21:10:19 PASS win_sets_fought 
+21:10:27 PASS gone_after_win 
+21:10:37 PASS capsule_returns at ('MossdeepCity_SpaceCenter_1F', 7, 3)
+21:10:49 PASS capsule_hull_returns at ('MossdeepCity_SpaceCenter_1F', 7, 3)
+21:10:52 PASS ticket_refused_CheckHasAuroraTicket VAR_RESULT=0
+21:10:54 PASS ticket_refused_CheckHasMysticTicket VAR_RESULT=0
+21:11:00 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/deoxys_h/shots/deoxys_in_view.png
+21:11:04 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/deoxys_h/shots/top_band.png
+21:11:08 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/deoxys_h/shots/capsule_dock.png
+21:11:08 ready for screenshot
+21:11:08 DONE 11 checks, 0 failed []
