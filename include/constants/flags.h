@@ -2065,6 +2065,7 @@
 #define FLAG_LSCENE_ENTEI                            FLAG_EXT_GENERAL(2001)
 #define FLAG_LSCENE_HOOH                             FLAG_EXT_GENERAL(2002)
 #define FLAG_LSCENE_LUGIA                            FLAG_EXT_GENERAL(2003)
+#define FLAG_LSCENE_DEOXYS                           FLAG_EXT_GENERAL(2004)
 #define FLAG_LSCENE_CELEBI                           FLAG_EXT_GENERAL(2005)
 #define FLAG_LSCENE_JIRACHI                          FLAG_EXT_GENERAL(2006)
 

@@ -248,6 +248,66 @@ LegendScene_Jirachi_Twinkle::
 	return
 
 @ ---------------------------------------------------------------------------------------------------------------------
+@ Deoxys: a red pulse, then it teleports in short hops (hide, show at a new tile) and settles at a new spot.
+@ ---------------------------------------------------------------------------------------------------------------------
+
+LegendScene_Deoxys::
+	goto_if_set FLAG_LSCENE_DEOXYS, LegendScene_Deoxys_Short
+	goto LegendScene_Deoxys_Full
+
+LegendScene_Deoxys_Full::
+	setflag FLAG_LSCENE_DEOXYS
+	delay 20
+	legendtint 31, 2, 2, 0, 10, 2
+	playse SE_M_PSYBEAM
+	delay 36
+	call LegendScene_Deoxys_Hop1
+	call LegendScene_Deoxys_Hop2
+	call LegendScene_Deoxys_Hop3
+	legendtint 31, 2, 2, 10, 0, 3
+	delay 75
+	return
+
+LegendScene_Deoxys_Hop1::
+	applymovement VAR_LAST_TALKED, LegendScene_Move_Hide
+	waitmovement 0
+	playse SE_M_TELEPORT
+	setobjectxy VAR_LAST_TALKED, 10, 6
+	applymovement VAR_LAST_TALKED, LegendScene_Move_Show
+	waitmovement 0
+	delay 32
+	return
+
+LegendScene_Deoxys_Hop2::
+	applymovement VAR_LAST_TALKED, LegendScene_Move_Hide
+	waitmovement 0
+	playse SE_M_TELEPORT
+	setobjectxy VAR_LAST_TALKED, 16, 6
+	applymovement VAR_LAST_TALKED, LegendScene_Move_Show
+	waitmovement 0
+	delay 32
+	return
+
+LegendScene_Deoxys_Hop3::
+	applymovement VAR_LAST_TALKED, LegendScene_Move_Hide
+	waitmovement 0
+	playse SE_M_TELEPORT
+	setobjectxy VAR_LAST_TALKED, 11, 8
+	applymovement VAR_LAST_TALKED, LegendScene_Move_Show
+	waitmovement 0
+	delay 32
+	return
+
+LegendScene_Deoxys_Short::
+	delay 15
+	legendtint 31, 2, 2, 0, 8, 2
+	playse SE_M_TELEPORT
+	delay 30
+	legendtint 31, 2, 2, 8, 0, 2
+	delay 30
+	return
+
+@ ---------------------------------------------------------------------------------------------------------------------
 @ shared movements
 @ ---------------------------------------------------------------------------------------------------------------------
 
