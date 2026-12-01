@@ -137,20 +137,23 @@
       "underfoot": false
     }
   ],
-  "coord_events": [],
+  "coord_events": [
+    {
+      "type": "trigger",
+      "x": 8,
+      "y": 7,
+      "elevation": 0,
+      "var": "0",
+      "var_value": "0",
+      "script": "Hoenn_Closed_BattleTent"
+    }
+  ],
   "warp_events": [
     {
       "x": 15,
       "y": 15,
       "elevation": 0,
       "dest_map": "MAP_FALLARBOR_TOWN_MART",
-      "dest_warp_id": "0"
-    },
-    {
-      "x": 8,
-      "y": 7,
-      "elevation": 0,
-      "dest_map": "MAP_HOENN_OUT_OF_REGION_STUB",
       "dest_warp_id": "0"
     },
     {

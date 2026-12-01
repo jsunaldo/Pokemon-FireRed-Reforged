@@ -224,21 +224,25 @@
       "underfoot": false
     }
   ],
-  "coord_events": [],
-  "warp_events": [
+  "coord_events": [
     {
+      "type": "trigger",
       "x": 42,
       "y": 6,
       "elevation": 0,
-      "dest_map": "MAP_HOENN_OUT_OF_REGION_STUB",
-      "dest_warp_id": "0"
+      "var": "0",
+      "var_value": "0",
+      "script": "Hoenn_Closed_TerraCave"
     },
     {
+      "type": "trigger",
       "x": 9,
       "y": 6,
       "elevation": 0,
-      "dest_map": "MAP_HOENN_OUT_OF_REGION_STUB",
-      "dest_warp_id": "0"
+      "var": "0",
+      "var_value": "0",
+      "script": "Hoenn_Closed_TerraCave"
     }
-  ]
+  ],
+  "warp_events": []
 }

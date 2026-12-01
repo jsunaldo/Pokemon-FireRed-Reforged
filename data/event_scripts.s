@@ -1082,6 +1082,7 @@ EventScript_ResetAllMapFlags::
 	.include "data/scripts/pkmn_center_nurse.inc"
 	.include "data/scripts/johto_dept_elevator.inc"
 	.include "data/scripts/hoenn_league.inc"
+	.include "data/scripts/hoenn_closed.inc"
 	.include "data/scripts/johto_babies.inc"
 	.include "data/scripts/rocket_arc.inc"
 	.include "data/scripts/johto_reach.inc"

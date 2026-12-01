@@ -37,7 +37,14 @@ EVENT = {
         "SUDOWOODO": "static battle at the Route 36 tree (Squirtbottle flow)",
         "TOGEPI": "gift egg, Route 34 Day-Care Man",
     },
-    "Hoenn": {},
+    "Hoenn": {
+        # legendaries and event Pokemon (Jason 2026-11-29: gifts and events cover legendaries); not wild
+        "REGIROCK": "static, Desert Ruins (sealed for now)", "REGICE": "static, Island Cave (sealed for now)",
+        "REGISTEEL": "static, Ancient Tomb (sealed for now)",
+        "KYOGRE": "static, Cave of Origin / Marine Cave", "GROUDON": "static, Cave of Origin / Terra Cave",
+        "RAYQUAZA": "static, Sky Pillar (sealed for now)", "LATIAS": "roamer / event", "LATIOS": "roamer / event",
+        "JIRACHI": "event", "DEOXYS": "event, Birth Island (not in v3)",
+    },
     "Kanto/Sevii": {
         "LAPRAS": "gift, Silph Co.",
         "PORYGON": "prize, Celadon Game Corner",

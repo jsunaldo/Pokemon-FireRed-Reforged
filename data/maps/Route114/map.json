@@ -395,7 +395,26 @@
       "underfoot": false
     }
   ],
-  "coord_events": [],
+  "coord_events": [
+    {
+      "type": "trigger",
+      "x": 6,
+      "y": 46,
+      "elevation": 0,
+      "var": "0",
+      "var_value": "0",
+      "script": "Hoenn_Closed_TerraCave"
+    },
+    {
+      "type": "trigger",
+      "x": 7,
+      "y": 4,
+      "elevation": 0,
+      "var": "0",
+      "var_value": "0",
+      "script": "Hoenn_Closed_TerraCave"
+    }
+  ],
   "warp_events": [
     {
       "x": 8,
@@ -416,20 +435,6 @@
       "y": 36,
       "elevation": 0,
       "dest_map": "MAP_ROUTE114_LANETTES_HOUSE",
-      "dest_warp_id": "0"
-    },
-    {
-      "x": 6,
-      "y": 46,
-      "elevation": 0,
-      "dest_map": "MAP_HOENN_OUT_OF_REGION_STUB",
-      "dest_warp_id": "0"
-    },
-    {
-      "x": 7,
-      "y": 4,
-      "elevation": 0,
-      "dest_map": "MAP_HOENN_OUT_OF_REGION_STUB",
       "dest_warp_id": "0"
     }
   ]

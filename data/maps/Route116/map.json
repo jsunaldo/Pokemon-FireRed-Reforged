@@ -369,7 +369,26 @@
       "underfoot": false
     }
   ],
-  "coord_events": [],
+  "coord_events": [
+    {
+      "type": "trigger",
+      "x": 59,
+      "y": 13,
+      "elevation": 0,
+      "var": "0",
+      "var_value": "0",
+      "script": "Hoenn_Closed_TerraCave"
+    },
+    {
+      "type": "trigger",
+      "x": 79,
+      "y": 6,
+      "elevation": 0,
+      "var": "0",
+      "var_value": "0",
+      "script": "Hoenn_Closed_TerraCave"
+    }
+  ],
   "warp_events": [
     {
       "x": 47,
@@ -391,20 +410,6 @@
       "elevation": 0,
       "dest_map": "MAP_RUSTURF_TUNNEL",
       "dest_warp_id": "2"
-    },
-    {
-      "x": 59,
-      "y": 13,
-      "elevation": 0,
-      "dest_map": "MAP_HOENN_OUT_OF_REGION_STUB",
-      "dest_warp_id": "0"
-    },
-    {
-      "x": 79,
-      "y": 6,
-      "elevation": 0,
-      "dest_map": "MAP_HOENN_OUT_OF_REGION_STUB",
-      "dest_warp_id": "0"
     }
   ]
 }

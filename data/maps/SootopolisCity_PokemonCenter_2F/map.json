@@ -15,7 +15,26 @@
   "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
   "object_events": [],
   "bg_events": [],
-  "coord_events": [],
+  "coord_events": [
+    {
+      "type": "trigger",
+      "x": 5,
+      "y": 1,
+      "elevation": 0,
+      "var": "0",
+      "var_value": "0",
+      "script": "Hoenn_Closed_UnionRoom"
+    },
+    {
+      "type": "trigger",
+      "x": 9,
+      "y": 1,
+      "elevation": 0,
+      "var": "0",
+      "var_value": "0",
+      "script": "Hoenn_Closed_TradeRoom"
+    }
+  ],
   "warp_events": [
     {
       "x": 1,
@@ -23,20 +42,6 @@
       "elevation": 4,
       "dest_map": "MAP_SOOTOPOLIS_CITY_POKEMON_CENTER_1F",
       "dest_warp_id": "2"
-    },
-    {
-      "x": 5,
-      "y": 1,
-      "elevation": 3,
-      "dest_map": "MAP_HOENN_OUT_OF_REGION_STUB",
-      "dest_warp_id": "0"
-    },
-    {
-      "x": 9,
-      "y": 1,
-      "elevation": 3,
-      "dest_map": "MAP_HOENN_OUT_OF_REGION_STUB",
-      "dest_warp_id": "0"
     }
   ]
 }

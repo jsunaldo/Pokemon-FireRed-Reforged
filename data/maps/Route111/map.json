@@ -512,7 +512,35 @@
       "underfoot": false
     }
   ],
-  "coord_events": [],
+  "coord_events": [
+    {
+      "type": "trigger",
+      "x": 29,
+      "y": 87,
+      "elevation": 0,
+      "var": "0",
+      "var_value": "0",
+      "script": "Hoenn_Closed_DesertRuins"
+    },
+    {
+      "type": "trigger",
+      "x": 19,
+      "y": 58,
+      "elevation": 0,
+      "var": "0",
+      "var_value": "0",
+      "script": "Hoenn_Closed_MirageTower"
+    },
+    {
+      "type": "trigger",
+      "x": 31,
+      "y": 113,
+      "elevation": 0,
+      "var": "0",
+      "var_value": "0",
+      "script": "Hoenn_Closed_TrainerHill"
+    }
+  ],
   "warp_events": [
     {
       "x": 13,
@@ -522,31 +550,10 @@
       "dest_warp_id": "0"
     },
     {
-      "x": 29,
-      "y": 87,
-      "elevation": 0,
-      "dest_map": "MAP_HOENN_OUT_OF_REGION_STUB",
-      "dest_warp_id": "0"
-    },
-    {
       "x": 26,
       "y": 18,
       "elevation": 0,
       "dest_map": "MAP_ROUTE111_OLD_LADYS_REST_STOP",
-      "dest_warp_id": "0"
-    },
-    {
-      "x": 19,
-      "y": 58,
-      "elevation": 0,
-      "dest_map": "MAP_HOENN_OUT_OF_REGION_STUB",
-      "dest_warp_id": "0"
-    },
-    {
-      "x": 31,
-      "y": 113,
-      "elevation": 0,
-      "dest_map": "MAP_HOENN_OUT_OF_REGION_STUB",
       "dest_warp_id": "0"
     }
   ]
