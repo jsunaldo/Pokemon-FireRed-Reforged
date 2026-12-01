@@ -2052,6 +2052,16 @@
      1
     ]
    ]
+  },
+  "Route110_TrickHousePuzzle4": {
+   "set": [
+    [
+     13,
+     1,
+     651,
+     0
+    ]
+   ]
   }
  },
  "scenarios": {
