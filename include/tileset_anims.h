@@ -13,4 +13,19 @@ void InitTilesetAnim_CeladonGym(void);
 void InitTilesetAnim_SilphCo(void);
 void InitTilesetAnim_MtEmber(void);
 
+// Hoenn (Emerald Legacy) tileset animations - GENERATED list, see tools_hns/hoenn_anim_port.py
+void InitTilesetAnim_HoennEverGrande(void);
+void InitTilesetAnim_HoennGeneral(void);
+void InitTilesetAnim_HoennIntBikeShop(void);
+void InitTilesetAnim_HoennIntBuilding(void);
+void InitTilesetAnim_HoennIntEliteFourBuilding(void);
+void InitTilesetAnim_HoennIntLavaridge(void);
+void InitTilesetAnim_HoennIntMauvilleGymBuilding(void);
+void InitTilesetAnim_HoennIntSootopolisGymBuilding(void);
+void InitTilesetAnim_HoennLavaridge(void);
+void InitTilesetAnim_HoennMauvilleB(void);
+void InitTilesetAnim_HoennPacifidlog(void);
+void InitTilesetAnim_HoennRustboro(void);
+void InitTilesetAnim_HoennSlateportA(void);
+
 #endif // GUARD_TILESET_ANIMS_H

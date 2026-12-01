@@ -330,3 +330,6 @@ void InitTilesetAnim_CeladonGym(void)
     sSecondaryTilesetAnimCounterMax = 256;
     sSecondaryTilesetAnimCallback = TilesetAnim_CeladonGym;
 }
+
+// Hoenn tileset animations ported from Emerald Legacy (generated)
+#include "data/tilesets/hoenn_anims.h"

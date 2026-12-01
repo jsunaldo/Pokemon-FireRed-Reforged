@@ -7,7 +7,7 @@ const struct Tileset gTileset_HoennIntBuilding =
     .palettes = gTilesetPalettes_HoennIntBuilding,
     .metatiles = gMetatiles_HoennIntBuilding,
     .metatileAttributes = gMetatileAttributes_HoennIntBuilding,
-    .callback = NULL,
+    .callback = InitTilesetAnim_HoennIntBuilding,
 };
 
 const struct Tileset gTileset_HoennIntBattleFrontierBuilding =
@@ -73,7 +73,7 @@ const struct Tileset gTileset_HoennIntEliteFourBuilding =
     .palettes = gTilesetPalettes_HoennIntEliteFourBuilding,
     .metatiles = gMetatiles_HoennIntEliteFourBuilding,
     .metatileAttributes = gMetatileAttributes_HoennIntEliteFourBuilding,
-    .callback = NULL,
+    .callback = InitTilesetAnim_HoennIntEliteFourBuilding,
 };
 
 const struct Tileset gTileset_HoennIntFacilityBuilding =
@@ -172,7 +172,7 @@ const struct Tileset gTileset_HoennIntMauvilleGymBuilding =
     .palettes = gTilesetPalettes_HoennIntMauvilleGymBuilding,
     .metatiles = gMetatiles_HoennIntMauvilleGymBuilding,
     .metatileAttributes = gMetatileAttributes_HoennIntMauvilleGymBuilding,
-    .callback = NULL,
+    .callback = InitTilesetAnim_HoennIntMauvilleGymBuilding,
 };
 
 const struct Tileset gTileset_HoennIntMossdeepGameCornerBuilding =
@@ -326,7 +326,7 @@ const struct Tileset gTileset_HoennIntSootopolisGymBuilding =
     .palettes = gTilesetPalettes_HoennIntSootopolisGymBuilding,
     .metatiles = gMetatiles_HoennIntSootopolisGymBuilding,
     .metatileAttributes = gMetatileAttributes_HoennIntSootopolisGymBuilding,
-    .callback = NULL,
+    .callback = InitTilesetAnim_HoennIntSootopolisGymBuilding,
 };
 
 const struct Tileset gTileset_HoennIntTrickHousePuzzleBuilding =
@@ -348,7 +348,7 @@ const struct Tileset gTileset_HoennIntBikeShop =
     .palettes = gTilesetPalettes_HoennIntBikeShop,
     .metatiles = gMetatiles_HoennIntBikeShop,
     .metatileAttributes = gMetatileAttributes_HoennIntBikeShop,
-    .callback = NULL,
+    .callback = InitTilesetAnim_HoennIntBikeShop,
 };
 
 const struct Tileset gTileset_HoennIntCave =
@@ -392,7 +392,7 @@ const struct Tileset gTileset_HoennIntLavaridge =
     .palettes = gTilesetPalettes_HoennIntLavaridge,
     .metatiles = gMetatiles_HoennIntLavaridge,
     .metatileAttributes = gMetatileAttributes_HoennIntLavaridge,
-    .callback = NULL,
+    .callback = InitTilesetAnim_HoennIntLavaridge,
 };
 
 const struct Tileset gTileset_HoennIntLilycove =
