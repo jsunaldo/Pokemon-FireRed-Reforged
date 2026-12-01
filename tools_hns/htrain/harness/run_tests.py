@@ -1,6 +1,6 @@
 """Hoenn trainers acceptance: route-trainer scaling + sight, gym leaders (ace level + badge + TM), Mauville puzzle, Petalburg doors, League, white-out."""
 import sys, time, json, struct, os
-H = '/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/htrain'
+H = '/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/hpuz'
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from ht import *
 import jt, atexit
@@ -9,7 +9,7 @@ atexit.register(jt.stop)
 WHICH = sys.argv[1:] or ['route', 'leaders', 'mauville', 'petalburg', 'league', 'whiteout']
 
 def boot_and_setup():
-    pid = jt.start(2351)
+    pid = jt.start(2348)
     log('mGBA pid', pid)
     boot()
     command(1)            # Setup(): Lv100 party, money, options

@@ -1,8 +1,8 @@
 """Johto-core headless driver: mGBA GDB stub + gJT mailbox (see frl_jtest.c). Usage: import jt; jt.start(port)."""
 import socket, struct, time, re, json, subprocess, os, sys
-H = '/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/htrain'
+H = '/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/hpuz'
 CL = H + '/clone'
-WT = '/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/wt-htrain'
+WT = '/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/wt-hpuz'
 A, B, SELECT, START, RIGHT, LEFT, UP, DOWN = (1 << i for i in range(8))
 FACE = {'DOWN': 1, 'UP': 2, 'LEFT': 3, 'RIGHT': 4}   # DIR_SOUTH=1 NORTH=2 WEST=3 EAST=4
 LOGF = open(H + '/jt.log', 'a')
@@ -134,7 +134,7 @@ def mash(done, key=A, timeout=120, battle_ok=True):
 
 def port_free(port):
     return subprocess.run(['lsof', '-nP', '-iTCP:%d' % port, '-sTCP:LISTEN'], capture_output=True, text=True).stdout.strip() == ''
-def start(port=2351, wait=3600):
+def start(port=2348, wait=3600):
     """mGBA's -g stub always listens on 2345 (no CLI port option in 0.10.5); other agents use it too, so wait until it is free."""
     global g, proc
     t0 = time.time()
@@ -146,14 +146,14 @@ def start(port=2351, wait=3600):
     if os.path.exists(H + '/base.sav'): subprocess.run(['cp', H + '/base.sav', sav], check=True)
     rom = H + '/test_%d.gba' % port
     subprocess.run(['cp', CL + '/pokefirered_modern.gba', rom], check=True)
-    proc = subprocess.Popen(['/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/mgports/mgba_2351.app/Contents/MacOS/mGBA', '-C', 'gdb.port=%d' % port, '-C', 'fpsTarget=240', '-g', rom], stdout=open(H + '/mgba_%d.out' % port, 'w'), stderr=subprocess.STDOUT)
+    proc = subprocess.Popen(['/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/mgports/mgba_2348.app/Contents/MacOS/mGBA', '-C', 'gdb.port=%d' % port, '-C', 'fpsTarget=240', '-g', rom], stdout=open(H + '/mgba_%d.out' % port, 'w'), stderr=subprocess.STDOUT)
     log('mGBA pid', proc.pid, 'port', port)
     time.sleep(5)
     g = Gdb(port); g.go()
     return proc.pid
 def savebase():
     command(9); time.sleep(3)
-    subprocess.run(['cp', H + '/test_2351.sav', H + '/base.sav'], check=True)
+    subprocess.run(['cp', H + '/test_2348.sav', H + '/base.sav'], check=True)
 def boot():
     t0 = time.time(); i = 0
     while time.time() - t0 < 300:

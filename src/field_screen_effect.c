@@ -15,7 +15,8 @@
 #include "constants/heal_locations.h"
 #include "constants/maps.h"
 
-static const u16 sFlashLevelToRadius[] = { 200, 72, 56, 40, 24 };
+// v3: levels 1-7 as in Emerald (the Dewford gym uses all seven); level 7 (radius 24) is the darkest, same as the old FR max (Rock Tunnel)
+static const u16 sFlashLevelToRadius[] = { 200, 72, 64, 56, 48, 40, 32, 24 };
 const s32 gMaxFlashLevel = ARRAY_COUNT(sFlashLevelToRadius) - 1;
 
 static const struct WindowTemplate sWindowTemplate_WhiteoutText =

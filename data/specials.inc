@@ -477,4 +477,7 @@ gSpecials::
 	def_special HoennBadgeCountSpecial
 	def_special HLeg_CheckWailordRelicanth
 	def_special HLeg_RegiceStep
+	def_special SetSootopolisGymCrackedIceMetatiles
+	def_special RotatingGate_InitPuzzle
+	def_special RotatingGate_InitPuzzleAndGraphics
 gSpecialsEnd::

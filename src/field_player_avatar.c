@@ -18,6 +18,7 @@
 #include "quest_log.h"
 #include "quest_log_player.h"
 #include "random.h"
+#include "rotating_gate.h"
 #include "script.h"
 #include "strings.h"
 #include "wild_encounter.h"
@@ -582,6 +583,8 @@ u8 CheckForObjectEventCollision(struct ObjectEvent *objectEvent, s16 x, s16 y, u
 
     if (collision == COLLISION_NONE)
     {
+        if (CheckForRotatingGatePuzzleCollision(direction, x, y))
+            return COLLISION_ROTATING_GATE;
         CheckAcroBikeCollision(x, y, metatileBehavior, &collision);
     }
     return collision;

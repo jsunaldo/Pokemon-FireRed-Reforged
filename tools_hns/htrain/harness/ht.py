@@ -1,7 +1,7 @@
 """Hoenn-trainers emulator tests on top of jt.py (mGBA GDB stub, port 2351)."""
 import sys, time, json, struct, os, collections
-H = '/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/htrain'
-WT = '/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/wt-htrain'
+H = '/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/hpuz'
+WT = '/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/wt-hpuz'
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import jt
 from jt import *
@@ -145,3 +145,26 @@ def live_objs():
             x, y = struct.unpack_from('<hh', b, 0x10)
             out.add((x - 7, y - 7))
     return out
+
+# ---- screenshots rendered from live IO/PAL/VRAM/OAM (+ the scanline-effect WIN0H buffer for flash darkness)
+def shot(path):
+    import ppu2
+    from PIL import Image
+    g = jt.g; g.halt()
+    try:
+        io = g.read(0x04000000, 0x60); pal = g.read(0x05000000, 0x400); vram = g.read(0x06000000, 0x18000); oam = g.read(0x07000000, 0x400)
+        try:
+            se = sym('gScanlineEffect'); sb = sym('gScanlineEffectRegBuffers')
+            st = g.read(se, 24)    # struct ScanlineEffect: srcBuffers(8) dmaDest(4) dmaControl(4) setFirst(4) srcBuffer(1)
+            src = st[20]
+            buf = g.read(sb + src * 0x780, 160 * 2)
+            win0h = struct.unpack('<160H', buf)
+        except Exception:
+            win0h = None
+        wactive = struct.unpack_from('<H', io, 0)[0] >> 13 & 1
+    finally:
+        g.go()
+    img = ppu2.render(io, pal, vram, oam, win0h if (win0h and any(win0h) and flash_level() != 0) else None)
+    img = img.resize((720, 480), Image.NEAREST); img.save(path); return path
+def flash_level():
+    p = int.from_bytes(peek(sym('gSaveBlock1Ptr'), 4), 'little'); return peek(p + 0x30, 1)[0]
