@@ -49,6 +49,14 @@ Hoenn_Closed_Movement_Right::
 	walk_right
 	step_end
 
+Hoenn_Closed_UnionRoom_Npc::
+	msgbox Hoenn_Closed_Text_UnionRoomNpc, MSGBOX_NPC
+	end
+
+Hoenn_Closed_TradeRoom_Npc::
+	msgbox Hoenn_Closed_Text_TradeRoomNpc, MSGBOX_NPC
+	end
+
 Hoenn_Closed_UnionRoom::
 	lockall
 	msgbox Hoenn_Closed_Text_UnionRoom
@@ -248,3 +256,14 @@ Hoenn_Closed_Text_SkyPillar::
 	.string "PILLAR. The DRACONID ELDERS allow\l"
 	.string "no one in.$"
 
+Hoenn_Closed_Text_UnionRoomNpc::
+	.string "Sorry! The LINK ROOM is closed\n"
+	.string "while we rewire the wireless gear.\p"
+	.string "Please use a POKéMON CENTER in\n"
+	.string "KANTO in the meantime.$"
+
+Hoenn_Closed_Text_TradeRoomNpc::
+	.string "Sorry! The TRADE ROOM is closed\n"
+	.string "for rewiring.\p"
+	.string "Please use a POKéMON CENTER in\n"
+	.string "KANTO in the meantime.$"

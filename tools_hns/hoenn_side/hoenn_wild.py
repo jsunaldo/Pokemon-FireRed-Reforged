@@ -27,14 +27,14 @@ SAFARI = {
         "land_mons": L(("SURSKIT", 25), ("LOTAD", 25), ("SKITTY", 26), ("SURSKIT", 27), ("LOTAD", 27), ("SKITTY", 27),
                        ("WINGULL", 26), ("TAILLOW", 26), ("SPOINK", 27), ("SHUPPET", 27), ("CHIMECHO", 28), ("DUSKULL", 28)),
         "water_mons": [("LOTAD", 20, 30), ("LOTAD", 20, 30), ("LOMBRE", 30, 35), ("LOMBRE", 30, 35), ("LOMBRE", 30, 35)],
-        "fishing_mons": [("MAGIKARP", 5, 10), ("BARBOACH", 5, 10), ("MAGIKARP", 10, 30), ("BARBOACH", 10, 25), ("BARBOACH", 10, 30),
+        "fishing_mons": [("BARBOACH", 5, 10), ("BARBOACH", 5, 10), ("BARBOACH", 10, 30), ("CORPHISH", 10, 25), ("BARBOACH", 10, 30),
                          ("CORPHISH", 25, 30), ("CORPHISH", 30, 35), ("WHISCASH", 30, 35), ("WHISCASH", 35, 40), ("WHISCASH", 25, 30)],
     },
     "MAP_SAFARI_ZONE_NORTHWEST": {   # forest and lake
         "land_mons": L(("SEEDOT", 27), ("SHROOMISH", 27), ("TAILLOW", 28), ("ROSELIA", 29), ("SHROOMISH", 29), ("SEEDOT", 29),
                        ("NINCADA", 29), ("TROPIUS", 30), ("SLAKOTH", 29), ("KECLEON", 30), ("TROPIUS", 31), ("ABSOL", 31)),
         "water_mons": [("LOTAD", 20, 30), ("LOTAD", 20, 30), ("MUDKIP", 25, 30), ("MUDKIP", 25, 30), ("LOMBRE", 35, 40)],
-        "fishing_mons": [("MAGIKARP", 5, 10), ("BARBOACH", 5, 10), ("MAGIKARP", 10, 30), ("BARBOACH", 10, 25), ("BARBOACH", 10, 30),
+        "fishing_mons": [("BARBOACH", 5, 10), ("BARBOACH", 5, 10), ("BARBOACH", 10, 30), ("CORPHISH", 10, 25), ("BARBOACH", 10, 30),
                          ("CORPHISH", 25, 30), ("WHISCASH", 30, 35), ("FEEBAS", 25, 30), ("WHISCASH", 35, 40), ("FEEBAS", 30, 35)],
     },
     "MAP_HOENN_SAFARI_ZONE_NORTH": {   # rocky highland
@@ -51,7 +51,7 @@ SAFARI = {
         "land_mons": L(("SURSKIT", 33), ("SEEDOT", 33), ("NUZLEAF", 35), ("SHROOMISH", 34), ("LOMBRE", 35), ("ELECTRIKE", 34),
                        ("MANECTRIC", 36), ("ROSELIA", 35), ("VOLBEAT", 36), ("ILLUMISE", 36), ("MANECTRIC", 38), ("ROSELIA", 38)),
         "water_mons": [("LOMBRE", 25, 30), ("LOMBRE", 25, 30), ("SPHEAL", 25, 30), ("SPHEAL", 30, 35), ("SEALEO", 35, 40)],
-        "fishing_mons": [("MAGIKARP", 25, 30), ("BARBOACH", 25, 30), ("MAGIKARP", 25, 30), ("BARBOACH", 25, 30), ("BARBOACH", 25, 30),
+        "fishing_mons": [("BARBOACH", 25, 30), ("BARBOACH", 25, 30), ("CORPHISH", 25, 30), ("BARBOACH", 25, 30), ("BARBOACH", 25, 30),
                          ("CORPHISH", 25, 30), ("CORPHISH", 30, 35), ("WHISCASH", 30, 35), ("WHISCASH", 30, 35), ("WHISCASH", 35, 40)],
     },
 }

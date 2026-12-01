@@ -45,6 +45,27 @@ add("Hoenn_Closed_ScorchedSlab", ("Route120", 19, 23))
 add("Hoenn_Closed_SkyPillar", ("Route131", 36, 6))
 
 
+def pc2f_to_attendants(maps):
+    """The Pokemon Center 2F link doors (5,1) and (9,1) sit behind a full-width counter, so a player can never step on them. Stand a
+    cable-club attendant at the counter tiles (6,2) / (10,2) (the Kanto PC 2F positions) instead: she tells the player the room is closed."""
+    for mid, (f, m) in maps.items():
+        keep, moved = [], False
+        for c in m.get("coord_events") or []:
+            if c["script"] in ("Hoenn_Closed_UnionRoom", "Hoenn_Closed_TradeRoom"):
+                m.setdefault("object_events", []).append({
+                    "graphics_id": "OBJ_EVENT_GFX_CABLE_CLUB_RECEPTIONIST", "x": c["x"] + 1, "y": c["y"] + 1, "elevation": 3,
+                    "movement_type": "MOVEMENT_TYPE_FACE_DOWN", "movement_range_x": 0, "movement_range_y": 0,
+                    "trainer_type": "TRAINER_TYPE_NONE", "trainer_sight_or_berry_tree_id": "0",
+                    "script": c["script"] + "_Npc", "flag": "0", "type": "object"})
+                moved = True
+            else:
+                keep.append(c)
+        if moved:
+            m["coord_events"] = keep
+            print("attendants", m["name"])
+            open(f, "w").write(json.dumps(m, indent=2, ensure_ascii=False) + "\n")
+
+
 def main():
     inc_res = "--include-reserved" in sys.argv
     dry = "--dry-run" in sys.argv
@@ -92,6 +113,8 @@ def main():
         print("edit", m["name"])
         if not dry:
             open(f, "w").write(json.dumps(m, indent=2, ensure_ascii=False) + "\n")
+    if not dry:
+        pc2f_to_attendants(maps)
 
 
 main()
