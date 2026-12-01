@@ -9,3 +9,12 @@ ShoalCave_LowTideEntranceRoom_EventScript_ShellBellExpert::
 	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
 	end
 
+
+@ v3-hoenn-reach: the exit tile (20,30) had Emerald's MB_SHOAL_CAVE_ENTRANCE behaviour, which FR has no equivalent for (plain tile), so its
+@ warp event never fired and the cave had no way out. A coord trigger on the tile does the warp (Route 125 warp 0).
+ShoalCave_LowTideEntranceRoom_EventScript_Exit::
+	lockall
+	warp MAP_ROUTE125, 0
+	waitstate
+	releaseall
+	end

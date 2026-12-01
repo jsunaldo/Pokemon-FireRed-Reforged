@@ -218,6 +218,35 @@
   },
   {
    "region": "hoenn",
+   "name": "TrickHouseDoor",
+   "src_map": "Route110_TrickHouseEntrance",
+   "src_x": 5,
+   "src_y": 2,
+   "dst_map": "Route110_TrickHousePuzzle1",
+   "dst_x": 0,
+   "dst_y": 21,
+   "covers": [
+    "Route110_TrickHouseEntrance",
+    2
+   ]
+  },
+  {
+   "region": "hoenn",
+   "name": "ShoalCaveExit",
+   "src_map": "ShoalCave_LowTideEntranceRoom",
+   "src_x": 20,
+   "src_y": 30,
+   "dst_map": "Route125",
+   "dst_x": 22,
+   "dst_y": 19,
+   "covers": [
+    "ShoalCave_LowTideEntranceRoom",
+    0
+   ],
+   "consume": true
+  },
+  {
+   "region": "hoenn",
    "name": "PetalburgGymDoor_1_105",
    "src_map": "PetalburgCity_Gym",
    "src_x": 1,

@@ -48,6 +48,10 @@ def build():
         # cable car (data/scripts/hoenn_reach.inc): the attendant, both stations
         v("CableCarUp", "Route112_CableCarStation", 6, 7, "MtChimney_CableCarStation", 6, 7),
         v("CableCarDown", "MtChimney_CableCarStation", 6, 7, "Route112_CableCarStation", 6, 7),
+        # Trick House entrance door sign (5,1) read from (5,2) (data/maps/Route110_TrickHouseEntrance/scripts.inc)
+        v("TrickHouseDoor", "Route110_TrickHouseEntrance", 5, 2, "Route110_TrickHousePuzzle1", 0, 21, covers=["Route110_TrickHouseEntrance", 2]),
+        # Shoal Cave exit: coord trigger on the (20,30) tile (plain tile, its warp event cannot fire)
+        v("ShoalCaveExit", "ShoalCave_LowTideEntranceRoom", 20, 30, "Route125", 22, 19, covers=["ShoalCave_LowTideEntranceRoom", 0], consume=True),
     ]
     out += petalburg()
     return out

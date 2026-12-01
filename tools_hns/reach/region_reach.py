@@ -50,9 +50,10 @@ SURF_FLAT = False   # Hoenn: IsElevationMismatchAt() is false against map elevat
 
 
 def set_region(region):
-    global GROUPS, START, SURF_FLAT
+    global GROUPS, START, SURF_FLAT, STRICT_WARPS
     if region == "hoenn":
         GROUPS, START, SURF_FLAT = HOENN_GROUPS, HOENN_START, True
+        STRICT_WARPS = True
 
 
 def johto_maps():
@@ -303,9 +304,8 @@ class World:
                 for st in self.try_move(m, x, y, z, surf, dxy, dn):
                     m2, nx, ny, nz, ns = st
                     key = (m2.i, nx, ny, nz, ns)
-                    if (nx, ny) in m2.warp_at:
-                        if not STRICT_WARPS or m2.beh[ny][nx] in WARP_BEH:
-                            fire(m2, nx, ny, ns)
+                    if (nx, ny) in m2.warp_at and (not STRICT_WARPS or m2.beh[ny][nx] in WARP_BEH):
+                        fire(m2, nx, ny, ns)
                         continue
                     consume = False
                     for v in virt_by_src.get((m2.name, nx, ny), []):
@@ -427,6 +427,8 @@ def report(w, res):
                         why = "object on the warp tile"
                     elif m.col[y][x] and m.beh[y][x] != 0x69 and not any(v["src_map"] == m.name and (v["src_x"], v["src_y"]) in ((x, y), (x, y + 1)) for v in w.virtual):
                         why = "warp tile is a wall"
+                    elif STRICT_WARPS and m.beh[y][x] not in WARP_BEH and not m.col[y][x] and res.near(m, x, y):
+                        why = "plain tile: arrival only (FR fires warps on door/arrow/ladder/pad behaviours only)"
                 out["warps"].append({"map": m.name, "warp": wi, "x": x, "y": y, "dest": wp["dest_map"], "map_reached": res.map_reached(m), "why": why})
         for oi, o in enumerate(m.objs):
             if not res.near(m, o["x"], o["y"]):
@@ -541,7 +543,7 @@ def main(argv=None):
     a = ap.parse_args(argv)
     set_region(a.region)
     global START, STRICT_WARPS
-    STRICT_WARPS = a.strict_warps
+    STRICT_WARPS = STRICT_WARPS or a.strict_warps
     if a.start:
         n, x, y = a.start.split(",")
         START = (n, int(x), int(y))
