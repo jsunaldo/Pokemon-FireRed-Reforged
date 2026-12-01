@@ -35,7 +35,8 @@ add("Hoenn_Closed_ContestHall", ("LilycoveCity_ContestLobby", 9, 1), ("LilycoveC
 add("Hoenn_Closed_CaveOfOrigin", ("CaveOfOrigin_Entrance", 9, 5))
 add("Hoenn_Closed_AlteringCave", ("Route103", 45, 6))
 add("Hoenn_Closed_IslandCave", ("Route105", 9, 20))
-add("Hoenn_Closed_AbandonedShip", ("Route108", 29, 6))
+# the hull tile (29,6) never runs a coord event (no step is registered on it), so the blocker sits on the water row in front of it
+add("Hoenn_Closed_AbandonedShip", ("Route108", 28, 7), ("Route108", 29, 7), ("Route108", 30, 7))
 add("Hoenn_Closed_DesertRuins", ("Route111", 29, 87))
 add("Hoenn_Closed_MirageTower", ("Route111", 19, 58))
 add("Hoenn_Closed_TerraCave", ("Route113", 41, 12), ("Route113", 88, 5), ("Route114", 6, 46), ("Route114", 7, 4), ("Route115", 21, 6),
