@@ -26,6 +26,7 @@ CeruleanCave_B1F_EventScript_Mewtwo::
 	special QuestLog_CutRecording
 	lock
 	faceplayer
+	call LegendScene_Touch_MEWTWO
 	waitse
 	playmoncry SPECIES_MEWTWO, CRY_MODE_ENCOUNTER
 	message CeruleanCave_B1F_Text_Mew

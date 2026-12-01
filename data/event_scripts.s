@@ -1097,6 +1097,7 @@ EventScript_ResetAllMapFlags::
 	.include "data/scripts/hoenn_legends.inc"
 	.include "data/scripts/deoxys_space.inc"
 	.include "data/scripts/johto_beast_story.inc"
+	.include "data/scripts/legend_scenes.inc"
 	.include "data/scripts/johto_cast.inc"
 	.include "data/scripts/hoenn_cast.inc"
 	.include "data/scripts/obtain_item.inc"

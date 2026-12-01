@@ -1862,3 +1862,31 @@
 	setvar VAR_0x8006, \item
 	special CreateEnemyEventMon
 	.endm
+
+	@ v3 legendary scenes: legendtint r, g, b (0-31), from coeff (0-16), to coeff, frames per step minus one. Coeff 0 = real colours.
+	.macro legendtint r:req, g:req, b:req, from:req, to:req, speed:req
+	setvar VAR_0x8004, \r
+	setvar VAR_0x8005, \g
+	setvar VAR_0x8006, \b
+	setvar VAR_0x8007, \speed
+	setvar VAR_0x8008, \from
+	setvar VAR_0x8009, \to
+	special LegendTintPulse
+	.endm
+
+	@ legendshake y, x, iterations, frames per iteration (the screen shake special, plus a rumble SE already played by the special)
+	.macro legendshake y:req, x:req, count:req, frames:req
+	setvar VAR_0x8004, \y
+	setvar VAR_0x8005, \x
+	setvar VAR_0x8006, \count
+	setvar VAR_0x8007, \frames
+	special ShakeScreen
+	.endm
+
+	@ legendslide localId, start y offset in pixels (negative = above the tile), frames per pixel; the object eases back to its tile.
+	.macro legendslide localId:req, yoffset:req, speed:req
+	copyvar VAR_0x8004, \localId
+	setvar VAR_0x8005, \yoffset
+	setvar VAR_0x8006, \speed
+	special LegendSlideSprite
+	.endm

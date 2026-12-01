@@ -123,6 +123,7 @@ HLeg_{sp}::
 	lock
 	faceplayer
 	setwildbattle SPECIES_{N}, LEGENDS_{N}_LEVEL
+	call LegendScene_Touch_{N}
 	waitse
 	playmoncry SPECIES_{N}, CRY_MODE_ENCOUNTER
 	message HLeg_Text_{sp}Cry

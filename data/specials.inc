@@ -472,6 +472,8 @@ gSpecials::
 	def_special MauvilleGymDeactivatePuzzle
 	def_special ResetHoennLeagueProgress
 	def_special SuicuneShimmerBlend
+	def_special LegendTintPulse
+	def_special LegendSlideSprite
 	def_special HoennBadgeCountSpecial
 	def_special HLeg_CheckWailordRelicanth
 	def_special HLeg_RegiceStep

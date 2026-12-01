@@ -1,5 +1,5 @@
 // v3 Johto cast: included inside gTrainers[]. Battle art: Gold/Silver = official HeartGold/SoulSilver sprites (Game Freak / Nintendo), via Bulbagarden Archives;
-// Elm = PROF_ELM (derivative edit of the FR Oak pic, HnS Elm colours). GBC fallbacks remain registered (TRAINER_PIC_GOLD_GBC/SILVER_GBC).
+// Elm = PROF_ELM (fan sprite by necrolichmon, see CREDITS_HNS.md). GBC fallbacks remain registered (TRAINER_PIC_GOLD_GBC/SILVER_GBC).
     [TRAINER_CAST_GOLD] = {
         .trainerClass = TRAINER_CLASS_PKMN_TRAINER,
         .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_INTENSE,

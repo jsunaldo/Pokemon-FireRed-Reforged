@@ -52,6 +52,21 @@ HoennJirachi_EventScript_StarPulse::
 	delay 40
 	return
 
+@ ---------------------------------------------------------------- Jirachi's entrance: starlit twinkle + two white pulses (short after a flee)
+HoennJirachi_EventScript_ShineScene::
+	goto_if_set FLAG_LSCENE_JIRACHI, HoennJirachi_EventScript_ShineSceneShort
+	setflag FLAG_LSCENE_JIRACHI
+	call LegendScene_Jirachi_Twinkle
+	call HoennJirachi_EventScript_StarPulse
+	call LegendScene_Jirachi_Twinkle
+	call HoennJirachi_EventScript_StarPulse
+	return
+
+HoennJirachi_EventScript_ShineSceneShort::
+	call LegendScene_Jirachi_Twinkle
+	call HoennJirachi_EventScript_StarPulse
+	return
+
 @ ---------------------------------------------------------------- Stop 1: Prof. Cozmo, Fallarbor Town (his house)
 HoennJirachi_EventScript_Cozmo::
 	lock
@@ -125,8 +140,7 @@ HoennJirachi_EventScript_Jirachi::
 	special QuestLog_CutRecording
 	lock
 	faceplayer
-	call HoennJirachi_EventScript_StarPulse
-	call HoennJirachi_EventScript_StarPulse
+	call HoennJirachi_EventScript_ShineScene
 	waitse
 	playmoncry SPECIES_JIRACHI, CRY_MODE_ENCOUNTER
 	message HoennJirachi_Text_JirachiWakes

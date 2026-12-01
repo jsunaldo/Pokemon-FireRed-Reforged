@@ -25,6 +25,7 @@ HLeg_Kyogre::
 	lock
 	faceplayer
 	setwildbattle SPECIES_KYOGRE, LEGENDS_KYOGRE_LEVEL
+	call LegendScene_Touch_KYOGRE
 	waitse
 	playmoncry SPECIES_KYOGRE, CRY_MODE_ENCOUNTER
 	message HLeg_Text_KyogreCry
@@ -71,6 +72,7 @@ HLeg_Groudon::
 	lock
 	faceplayer
 	setwildbattle SPECIES_GROUDON, LEGENDS_GROUDON_LEVEL
+	call LegendScene_Touch_GROUDON
 	waitse
 	playmoncry SPECIES_GROUDON, CRY_MODE_ENCOUNTER
 	message HLeg_Text_GroudonCry
@@ -117,6 +119,7 @@ HLeg_Rayquaza::
 	lock
 	faceplayer
 	setwildbattle SPECIES_RAYQUAZA, LEGENDS_RAYQUAZA_LEVEL
+	call LegendScene_Touch_RAYQUAZA
 	waitse
 	playmoncry SPECIES_RAYQUAZA, CRY_MODE_ENCOUNTER
 	message HLeg_Text_RayquazaCry
@@ -163,6 +166,7 @@ HLeg_Regirock::
 	lock
 	faceplayer
 	setwildbattle SPECIES_REGIROCK, LEGENDS_REGIROCK_LEVEL
+	call LegendScene_Touch_REGIROCK
 	waitse
 	playmoncry SPECIES_REGIROCK, CRY_MODE_ENCOUNTER
 	message HLeg_Text_RegirockCry
@@ -209,6 +213,7 @@ HLeg_Regice::
 	lock
 	faceplayer
 	setwildbattle SPECIES_REGICE, LEGENDS_REGICE_LEVEL
+	call LegendScene_Touch_REGICE
 	waitse
 	playmoncry SPECIES_REGICE, CRY_MODE_ENCOUNTER
 	message HLeg_Text_RegiceCry
@@ -255,6 +260,7 @@ HLeg_Registeel::
 	lock
 	faceplayer
 	setwildbattle SPECIES_REGISTEEL, LEGENDS_REGISTEEL_LEVEL
+	call LegendScene_Touch_REGISTEEL
 	waitse
 	playmoncry SPECIES_REGISTEEL, CRY_MODE_ENCOUNTER
 	message HLeg_Text_RegisteelCry
@@ -301,6 +307,7 @@ HLeg_Latias::
 	lock
 	faceplayer
 	setwildbattle SPECIES_LATIAS, LEGENDS_LATIAS_LEVEL
+	call LegendScene_Touch_LATIAS
 	waitse
 	playmoncry SPECIES_LATIAS, CRY_MODE_ENCOUNTER
 	message HLeg_Text_LatiasCry
@@ -347,6 +354,7 @@ HLeg_Latios::
 	lock
 	faceplayer
 	setwildbattle SPECIES_LATIOS, LEGENDS_LATIOS_LEVEL
+	call LegendScene_Touch_LATIOS
 	waitse
 	playmoncry SPECIES_LATIOS, CRY_MODE_ENCOUNTER
 	message HLeg_Text_LatiosCry

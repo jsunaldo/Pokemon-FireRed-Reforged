@@ -2061,4 +2061,13 @@
 #define FLAG_JHID_SPACE_ASTEROID_01                  FLAG_EXT_GENERAL(1803) // hidden STARDUST, landing shelf
 #define FLAG_SPACE_SEEN_LAUNCH_INTRO                 FLAG_EXT_GENERAL(1804) // the Space Center scientist has explained the launch once
 
+// ---- v3-legend-scenes flags (FLAG_EXT_GENERAL 2000..2047): "this legendary's full entrance scene has played once"; later tries get the short version ----
+#define FLAG_LSCENE_RAIKOU                           FLAG_EXT_GENERAL(2000)
+#define FLAG_LSCENE_ENTEI                            FLAG_EXT_GENERAL(2001)
+#define FLAG_LSCENE_HOOH                             FLAG_EXT_GENERAL(2002)
+#define FLAG_LSCENE_LUGIA                            FLAG_EXT_GENERAL(2003)
+#define FLAG_LSCENE_DEOXYS                           FLAG_EXT_GENERAL(2004)
+#define FLAG_LSCENE_CELEBI                           FLAG_EXT_GENERAL(2005)
+#define FLAG_LSCENE_JIRACHI                          FLAG_EXT_GENERAL(2006)
+
 #endif // GUARD_CONSTANTS_FLAGS_H
