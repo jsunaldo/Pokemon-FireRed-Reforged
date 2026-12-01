@@ -1,0 +1,254 @@
+=== tq.py sky
+08:50:59 mGBA pid 52745 port 2350
+08:51:10 Route131 warps [(36, 6, 'MAP_SKY_PILLAR_ENTRANCE')]
+08:51:12 outside warps [(0, 17, 13, 'MAP_SKY_PILLAR_ENTRANCE', '1'), (1, 14, 5, 'MAP_SKY_PILLAR_1F', '0')]
+08:51:30 via SkyPillar_Entrance 1 True on goal ('SkyPillar_Outside', 17, 14)
+08:51:30 PASS sky_entrance_to_outside ('SkyPillar_Outside', 17, 14)
+08:51:42 via SkyPillar_Outside 1 True map changed to SkyPillar_1F ('SkyPillar_1F', 6, 13)
+08:51:42 PASS sky_outside_to_1F ('SkyPillar_1F', 6, 13)
+08:52:10 via SkyPillar_1F 2 True map changed to SkyPillar_2F ('SkyPillar_2F', 10, 2)
+08:52:10 PASS sky_1F_to_2F ('SkyPillar_2F', 10, 2)
+08:52:40 via SkyPillar_2F 1 True map changed to SkyPillar_3F ('SkyPillar_3F', 3, 2)
+08:52:40 PASS sky_2F_to_3F ('SkyPillar_3F', 3, 2)
+08:52:41 path with rock solid -> stairs ([(-1, 0), (0, 1), (0, 1), (0, 1), (-1, 0), (0, 1), (0, 1), (0, 1), (0, 1), (1, 0), (1, 0), (0, 1), (0, 1), (1, 0), (0, 1), (1, 0), (1, 0), (1, 0), (1, 0), (1, 0), (1, 0), (1, 0), (1, 0), (0, -1), (0, -1), (0, -1), (-1, 0), (0, -1), (0, -1), (0, -1), (0, -1), 
+08:52:41 PASS sky_rock_gates_middle_stairs with the rock solid: stairs (11,1) reachable=True, middle stairs (7,1) reachable=False
+08:52:42 blocked at (3, 2) facing 4 -> A
+08:52:50 via SkyPillar_3F 2 True map changed to SkyPillar_4F ('SkyPillar_4F', 7, 2)
+08:52:50 PASS sky_3F_to_4F_on_foot ('SkyPillar_4F', 7, 2)
+08:52:56 via SkyPillar_4F 2 True map changed to SkyPillar_5F ('SkyPillar_5F', 3, 2)
+08:52:56 PASS sky_4F_to_5F ('SkyPillar_5F', 3, 2)
+08:53:32 via SkyPillar_5F 1 True map changed to SkyPillar_Top ('SkyPillar_Top', 16, 15)
+08:53:32 PASS sky_5F_to_top ('SkyPillar_Top', 16, 15)
+08:53:43 to rayquaza True on goal ('SkyPillar_Top', 14, 7)
+08:53:45 PASS sky_rayquaza_battle species 406 lvl 90
+=== tq.py regice
+09:03:14 mGBA pid 1872 port 2350
+09:03:30 PASS regice_r105_to_island ('IslandCave', 8, 21)
+09:03:30 arrival ('IslandCave', 8, 21)
+09:03:30 to wall True on goal ('IslandCave', 8, 21)
+09:03:33 PASS regice_closed_before_lap ('IslandCave', 8, 21)
+09:03:37 PASS regice_braille_activates ACTIVE=1
+09:04:00 lap loop end None ('IslandCave', 8, 21)
+09:04:05 steps 0 0 0 0
+09:04:06 PASS regice_lap_walked walk problem None flag=1
+09:04:11 to regice True ('IslandCave', 8, 8)
+09:04:11 PASS regice_entrance_walkable ('IslandCave', 8, 8)
+09:04:15 PASS regice_battle species 402 lvl 75 (expected 402/75)
+=== tq.py tomb
+09:06:29 mGBA pid 10240 port 2350
+09:06:46 PASS tomb_r120_to_tomb ('AncientTomb', 8, 21)
+09:06:46 arrival ('AncientTomb', 8, 21)
+09:06:46 arrival tile (8, 21) script 0 idle 1
+09:06:50 PASS tomb_no_flash_no_prompt pos ('AncientTomb', 8, 25)
+09:06:54 prompt script 1 ('AncientTomb', 8, 25)
+09:06:58 PASS tomb_lantern_opens flag=1 pos ('AncientTomb', 8, 25)
+09:07:08 to registeel True ('AncientTomb', 8, 8)
+09:07:08 PASS tomb_entrance_walkable ('AncientTomb', 8, 8)
+09:07:11 PASS registeel_battle species 403 lvl 75 (expected 403/75)
+=== tq.py tomb2
+09:07:18 mGBA pid 12575 port 2350
+09:07:35 PASS tomb2_r120_to_tomb ('AncientTomb', 8, 25)
+09:07:35 script running 1 ('AncientTomb', 8, 25)
+09:07:35 PASS tomb2_prompt_appears script=1
+09:07:40 PASS tomb2_flash_move_opens flag=1 pos ('AncientTomb', 8, 25)
+=== tq.py sealed
+09:04:21 mGBA pid 5076 port 2350
+09:04:37 PASS sealed_pre_r111_entrance_closed ('Route111', 29, 88)
+09:04:43 PASS sealed_pre_r105_entrance_closed ('Route105', 9, 21)
+09:04:48 PASS sealed_pre_r120_entrance_closed ('Route120', 7, 56)
+09:04:54 PASS sealed_r134_to_outer ('SealedChamber_OuterRoom', 7, 16)
+09:04:59 PASS sealed_dig_needs_dig no Dig mon: pos ('SealedChamber_OuterRoom', 10, 3)
+09:05:00 wall before ('SealedChamber_OuterRoom', 10, 3)
+09:05:00 PASS sealed_wall_closed_before_dig ('SealedChamber_OuterRoom', 10, 3)
+09:05:08 prompt script 1
+09:05:12 PASS sealed_dig_step flag=1
+09:05:16 PASS sealed_hole_leads_to_inner map changed to SealedChamber_InnerRoom ('SealedChamber_InnerRoom', 10, 19)
+09:05:25 to back wall True on goal ('SealedChamber_InnerRoom', 10, 5)
+09:05:32 PASS sealed_wall_no_relicanth party ['WAILORD', 'ALAKAZAM', 'GOLEM'] -> DOORS_OPENED=0
+09:05:38 PASS sealed_wall_relicanth_first party ['RELICANTH', 'GOLEM', 'WAILORD'] -> DOORS_OPENED=0
+09:05:45 PASS sealed_wall_wailord_not_first party ['GOLEM', 'WAILORD', 'RELICANTH'] -> DOORS_OPENED=0
+09:05:52 PASS sealed_wall_both_but_wrong_order_middle party ['WAILORD', 'RELICANTH', 'GOLEM'] -> DOORS_OPENED=0
+09:06:02 PASS sealed_wall_wailord_first_relicanth_last party ['WAILORD', 'ALAKAZAM', 'GOLEM', 'RELICANTH'] -> DOORS_OPENED=1
+09:06:08 PASS sealed_post_r111_entrance_opens ('DesertRuins', 8, 23)
+09:06:14 PASS sealed_post_r105_entrance_opens ('IslandCave', 8, 23)
+09:06:19 PASS sealed_post_r120_entrance_opens ('AncientTomb', 8, 23)
+=== tq.py flashes
+09:07:46 mGBA pid 14009 port 2350
+09:09:00 PASS groudon_flash_before_battle palette deviation 29134 (noise 0, 108405 samples)
+09:09:04 PASS groudon_battle_level species 405 lvl 85 (expected 405/85)
+09:10:16 PASS registeel_flash_before_battle palette deviation 37803 (noise 0, 113678 samples)
+09:10:17 PASS registeel_battle_level species 403 lvl 75 (expected 403/75)
+=== tq.py johto
+09:50:30 mGBA pid 75002 port 2350
+09:50:41 LakeOfRage table rate 7 ['GYARADOS', 'MAGIKARP'] body 909 tiles; launch (13, 5, 'LEFT')
+09:50:49 PASS LakeOfRage_surfing avatar surfing=True pos=('LakeOfRage', 12, 5)
+09:50:49 shuttle run 13 tiles from (37, 9)
+09:51:02 ENC 1 129 11 at (26, 6)
+09:51:06 battle cleared in 4s
+09:51:11 ENC 2 129 12 at (30, 9)
+09:51:16 battle cleared in 4s
+09:51:26 to shuttle start True on goal ('LakeOfRage', 38, 9)
+09:51:28 ENC 3 129 11 at (40, 9)
+09:51:32 battle cleared in 4s
+09:51:46 ENC 4 129 12 at (39, 9)
+09:51:50 battle cleared in 4s
+09:52:01 ENC 5 129 12 at (43, 9)
+09:52:05 battle cleared in 4s
+09:52:17 ENC 6 129 11 at (42, 9)
+09:52:21 battle cleared in 4s
+09:52:21 shuttle steps 96 encounters 6 in 55s
+09:52:21 PASS LakeOfRage_encounters_valid 6 encounters {'MAGIKARP': 6}; invalid []
+09:52:21 PASS LakeOfRage_levels_in_table levels seen [11, 12] ; table ranges [(10, 11), (10, 13), (12, 12), (13, 13)] ; out of range []
+09:52:21 PASS LakeOfRage_no_crash still alive, tick 21613
+09:52:21 NewBarkTown table rate 7 ['TENTACOOL'] body 20 tiles; launch (24, 11, 'RIGHT')
+09:52:28 PASS NewBarkTown_surfing avatar surfing=True pos=('NewBarkTown', 25, 11)
+09:52:29 shuttle run 0 tiles from None
+Traceback (most recent call last):
+  File "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa3/harness/runs_hl/tq.py", line 467, in <module>
+    for t in sys.argv[1:]: globals()['t_' + t]()
+  File "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa3/harness/runs_hl/tq.py", line 444, in t_johto
+    surf_roam(mn, label)
+  File "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa3/harness/runs_hl/tq.py", line 425, in surf_roam
+    ok, d = walk(mn, (st[0] + 1, st[1]), maxsteps=400, interact=False, repel=False); log('to shuttle start', ok, d, pos())
+TypeError: 'NoneType' object is not subscriptable
+=== tq.py johto_nb
+10:26:43 mGBA pid 90689 port 2350
+10:26:55 NewBarkTown table rate 7 ['TENTACOOL'] body 20 tiles; launch (24, 11, 'RIGHT')
+10:27:02 PASS NewBarkTown_surfing avatar surfing=True pos=('NewBarkTown', 25, 11)
+10:27:03 shuttle run 5 tiles from (25, 11)
+10:27:03 to shuttle start True on goal ('NewBarkTown', 26, 11)
+10:27:12 ENC 1 72 27 at (27, 11)
+10:27:16 battle cleared in 4s
+10:27:21 ENC 2 72 26 at (27, 11)
+10:27:25 battle cleared in 4s
+10:27:30 ENC 3 72 26 at (28, 11)
+10:27:34 battle cleared in 4s
+10:27:40 ENC 4 72 29 at (28, 11)
+10:27:44 battle cleared in 4s
+10:27:53 ENC 5 72 28 at (28, 11)
+10:27:57 battle cleared in 4s
+10:28:02 ENC 6 72 26 at (28, 11)
+10:28:06 battle cleared in 4s
+10:28:15 ENC 7 72 26 at (27, 11)
+10:28:19 battle cleared in 4s
+10:28:24 ENC 8 72 28 at (26, 11)
+10:28:28 battle cleared in 4s
+10:28:28 shuttle steps 125 encounters 8 in 85s
+10:28:28 PASS NewBarkTown_encounters_valid 8 encounters {'TENTACOOL': 8}; invalid []
+10:28:28 PASS NewBarkTown_levels_in_table levels seen [26, 27, 28, 29] ; table ranges [(25, 29)] ; out of range []
+10:28:28 PASS NewBarkTown_no_crash still alive, tick 20662
+=== tq.py dewford
+10:23:56 mGBA pid 84192 port 2350
+10:24:08 flash level at entry 7
+10:24:08 shot2 /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa3/shots/dew_entry.png flash level 7
+10:24:12 shot2 /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa3/shots/dew_before_brawly.png flash level 7
+10:24:12 flash level before Brawly 7
+10:24:16 battle started 1 [237, 307, 282, 357, 214, 336] [81, 81, 81, 81, 81, 81]
+10:24:17 battle enemy [237, 307, 282] hp [342, 301] lvl [81, 81, 81] script ('EventScript_DoTrainerBattle+0x14', 1)
+10:24:38 battle over? 0 after 21s
+10:24:44 shot2 /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa3/shots/dew_after_brawly.png flash level 0
+10:24:45 flash level after 0 badge 1
+10:24:46 PASS dewford_brawly_lights_room flash level before 7 -> after 0; badge 1
+10:24:52 PASS dewford_bright_on_reentry flash level 0
+10:24:53 shot2 /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa3/shots/dew_reentry.png flash level 0
+=== tq.py dewford0
+10:25:20 mGBA pid 88494 port 2350
+10:25:30 flash level at entry 7
+10:25:30 shot2 /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa3/shots/dew_entry.png flash level 7
+10:25:34 shot2 /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa3/shots/dew_before_brawly.png flash level 7
+10:25:34 flash level before Brawly 7
+10:25:38 battle started 1 [237, 307, 282, 357, 214, 336] [81, 81, 81, 81, 81, 81]
+10:25:38 battle enemy [237, 307, 282] hp [348, 307] lvl [81, 81, 81] script ('EventScript_DoTrainerBattle+0x14', 1)
+10:25:59 battle over? 0 after 21s
+10:26:08 shot2 /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa3/shots/dew_after_brawly.png flash level 0
+10:26:09 flash level after 0 badge 1
+10:26:10 PASS dewford0_brawly_lights_room flash level before 7 -> after 0; badge 1
+10:26:16 PASS dewford0_bright_on_reentry flash level 0
+10:26:16 shot2 /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa3/shots/dew_reentry.png flash level 0
+=== tq.py raikou
+09:59:51 mGBA pid 1278 port 2350
+10:00:18 before ('Route43_StormPlateau', 16, 5)
+10:01:04 PASS raikou_scene_tint palette deviation 38022 (noise 0, 107477 samples)
+10:01:07 PASS raikou_battle species 243 lvl 60 (BEAST_STORY_LEVEL 60)
+10:01:27 PASS raikou_flag_after flag 1
+=== run_hpuz.py dewford
+10:01:28 mGBA pid 7166 port 2350
+10:01:45 dewford flash level on entry 7
+10:01:45 PASS Dewford: room dark on entry (flash level 7 with no trainers beaten) level 7
+10:02:10 PASS Dewford: walked door to Brawly in the dark with no trainer beaten (no Flash) on goal (4, 4)
+10:03:04 Laura flash level 7 -> 6
+10:04:01 Takao flash level 6 -> 5
+10:04:59 Brendan flash level 5 -> 4
+10:05:57 Kenji flash level 4 -> 4
+10:06:58 Cristian flash level 4 -> 3
+10:07:55 Lilith flash level 3 -> 2
+10:08:13 Jocelyn flash level 2 -> 1
+10:08:13 PASS Dewford: brightened 7,6,5,4,3,2,1 as the six counted trainers fell (Kenji uncounted) [1, 2, 3, 4, 5, 6, 7]
+10:14:56 settle settle timeout: map=DewfordTown_Gym pos=(4,4) idle=0 script=1 battle=1
+10:14:59 FAIL Dewford: beating Brawly lights the room (flash level 1) 
+=== run_hpuz.py sootopolis
+10:19:58 mGBA pid 34491 port 2350
+10:20:25 1F: ice step count var 1
+10:20:26 PASS Sootopolis: OnTransition set VAR_ICE_STEP_COUNT = 1 
+10:20:28 to (8,20) True on goal (8, 20)
+10:20:29 PASS Sootopolis: stepped on thin ice (8,19) 
+10:20:29 PASS Sootopolis: first step cracks the ice (metatile 724) metatile 724
+10:20:29 PASS Sootopolis: crack counted (VAR_ICE_STEP_COUNT = 2) 2
+10:20:30 step_to retry (8, 19) (7, 19) (8, 19)
+10:20:31 step_to retry (7, 19) (8, 19) (7, 19)
+10:20:40 PASS Sootopolis: second step breaks the ice and the player falls to B1F SootopolisCity_Gym_B1F
+10:20:43 B1F -> warp True left map -> SootopolisCity_Gym_1F
+10:20:44 PASS Sootopolis: B1F stairs lead back to 1F SootopolisCity_Gym_1F
+10:20:45 PASS Sootopolis: ice is reset on re-entry (var 1, tile (8,19) thin ice again) 1 648
+10:20:48 to (8,20) True on goal (8, 20)
+10:20:50 step_to retry (8, 19) (7, 19) (8, 19)
+10:20:51 step_to retry (7, 19) (7, 18) (7, 19)
+10:20:52 step_to retry (7, 18) (8, 18) (7, 18)
+10:20:53 step_to retry (9, 18) (9, 17) (9, 18)
+10:20:54 step_to retry (9, 17) (8, 17) (9, 17)
+10:20:56 PASS Sootopolis: room A: 7/7 ice tiles cracked, stairs open (metatile 644 at (8, 16)) var 9
+10:20:57 step_to retry (8, 17) (8, 16) (8, 17)
+10:20:59 step_to retry (8, 14) (7, 14) (8, 14)
+10:21:01 step_to retry (5, 14) (5, 13) (5, 14)
+10:21:03 step_to retry (5, 12) (6, 12) (5, 12)
+10:21:05 step_to retry (7, 12) (7, 13) (7, 12)
+10:21:06 step_to retry (7, 13) (8, 13) (7, 13)
+10:21:07 step_to retry (9, 13) (9, 14) (9, 13)
+10:21:08 step_to retry (9, 14) (10, 14) (9, 14)
+10:21:10 step_to retry (11, 14) (11, 13) (11, 14)
+10:21:11 step_to retry (11, 12) (10, 12) (11, 12)
+10:21:14 PASS Sootopolis: room B: 19/19 ice tiles cracked, stairs open (metatile 644 at (8, 11)) var 29
+10:21:15 step_to retry (8, 12) (8, 11) (8, 12)
+10:21:18 step_to retry (8, 9) (7, 9) (8, 9)
+10:21:19 step_to retry (6, 9) (6, 8) (6, 9)
+10:21:20 step_to retry (6, 8) (5, 8) (6, 8)
+10:21:21 step_to retry (5, 8) (5, 9) (5, 8)
+10:21:22 step_to retry (5, 9) (4, 9) (5, 9)
+10:21:24 step_to retry (3, 9) (3, 8) (3, 9)
+10:21:26 step_to retry (3, 6) (4, 6) (3, 6)
+10:21:27 step_to retry (4, 6) (4, 7) (4, 6)
+10:21:28 step_to retry (4, 7) (5, 7) (4, 7)
+10:21:30 step_to retry (6, 7) (6, 6) (6, 7)
+10:21:31 step_to retry (6, 6) (7, 6) (6, 6)
+10:21:32 step_to retry (7, 6) (7, 7) (7, 6)
+10:21:33 step_to retry (7, 7) (8, 7) (7, 7)
+10:21:34 step_to retry (8, 7) (8, 8) (8, 7)
+10:21:35 step_to retry (8, 8) (9, 8) (8, 8)
+10:21:36 step_to retry (9, 8) (9, 9) (9, 8)
+10:21:37 step_to retry (9, 9) (10, 9) (9, 9)
+10:21:38 step_to retry (10, 9) (10, 8) (10, 9)
+10:21:39 step_to retry (10, 7) (11, 7) (10, 7)
+10:21:41 step_to retry (11, 7) (11, 8) (11, 7)
+10:21:42 step_to retry (11, 8) (12, 8) (11, 8)
+10:21:43 step_to retry (12, 8) (12, 9) (12, 8)
+10:21:44 step_to retry (12, 9) (13, 9) (12, 9)
+10:21:45 step_to retry (13, 9) (13, 8) (13, 9)
+10:21:47 step_to retry (13, 6) (12, 6) (13, 6)
+10:21:51 PASS Sootopolis: room C: 38/38 ice tiles cracked, stairs open (metatile 644 at (8, 5)) var 68
+10:21:52 step_to retry (8, 6) (8, 5) (8, 6)
+10:22:23 PASS Sootopolis: stairs-3 climbed, player at (8,3) below Wallace on goal (8, 3) (8, 3)
+=== run_hpuz.py fortree
+10:15:15 mGBA pid 21035 port 2350
+10:15:35 initial gate orientations (VAR_TEMP_0..3 bytes) (1, 2, 1, 1, 0, 0, 0, 2)
+10:15:35 PASS Fortree: gate orientations seeded from the Emerald config (1, 2, 1, 1, 0, 0, 0, 2)
+10:19:47 PASS Fortree: walked door to Winona by pushing the rotating gates (128 steps, 14 gate turns) (14, 2) final orient (2, 3, 2, 1, 0, 3, 1, 3)
