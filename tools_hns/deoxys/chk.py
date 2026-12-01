@@ -1,6 +1,6 @@
 import sys; sys.path.insert(0,'.')
 import actx
-rows=[r.ljust(34).replace(' ','~') for r in open('asteroid_mask.txt').read().splitlines()]
+rows=[r.ljust(36).replace(' ','~') for r in open('asteroid_mask.txt').read().splitlines()]
 print('cw',actx.check2(rows))
 dom,bad=actx.domains(rows)
 B=set(bad)

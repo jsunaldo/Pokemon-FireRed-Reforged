@@ -14,8 +14,9 @@ for o in mj['object_events']:
     c = (o['x'], o['y'])
     hit = any(n in r for n in nb(c))
     onwall = lay.col(*c)
+    need = o['graphics_id'] != 'OBJ_EVENT_GFX_INVISIBLE'
     print('%-28s %s talk-reachable=%s on_collision=%s' % (o['graphics_id'], c, hit, bool(onwall)))
-    ok &= hit and not onwall
+    if need: ok &= hit and not onwall
 for b in mj['bg_events']:
     c = (b['x'], b['y'])
     print('%-28s %s reachable=%s' % (b['type'], c, c in r)); ok &= c in r

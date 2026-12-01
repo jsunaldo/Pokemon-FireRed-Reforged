@@ -19,7 +19,7 @@ import actx  # noqa: E402
 import tilesolve as T  # noqa: E402
 
 PAIR = actx.PAIR
-BORDER = (0x12B,) * 4
+BORDER = (0x276,) * 4
 WATER = set()
 for m in range(0x280):
     if actx.cls(m) == "~" and m not in actx.BAD_WATER:
