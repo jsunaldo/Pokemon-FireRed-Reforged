@@ -72,9 +72,10 @@ LilycoveCity_LilycoveMuseum_1F_Text_MustntForgetLoveForFineArts:
 LilycoveCity_LilycoveMuseum_1F_Text_ThisMuseumIsInspiration:
 	.string "This ART MUSEUM… Well, you could\n"
 	.string "see many fantastic paintings.\p"
-	.string "And the CURATOR is a wonderful person.\p"
-	.string "Among artists like myself, this MUSEUM\n"
-	.string "is an inspiration.$"
+	.string "And the CURATOR is a wonderful\n"
+	.string "person.\p"
+	.string "Among artists like myself, this\n"
+	.string "MUSEUM is an inspiration.$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_ThisLadyIsPretty:
 	.string "This lady is pretty!\n"
@@ -98,18 +99,20 @@ LilycoveCity_LilycoveMuseum_1F_Text_VeryOldPainting:
 	.string "The paint is peeling here and there.$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_PaintingOfBeautifulWoman:
-	.string "It's a painting of a beautiful, smiling\n"
-	.string "woman with a POKéMON on her lap.$"
+	.string "It's a painting of a beautiful,\n"
+	.string "smiling woman with a POKéMON on her\l"
+	.string "lap.$"
 
 LilycoveCity_LilycoveMuseum_Text_BirdPokemonSculptureReplica:
-	.string "It's a replica of a famous sculpture.\p"
+	.string "It's a replica of a famous\n"
+	.string "sculpture.\p"
 	.string "It depicts an ancient BIRD POKéMON.$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_PaintingOfGrassPokemon:
 	.string "It's a painting of GRASS POKéMON\n"
 	.string "swaying in a breeze.\p"
-	.string "They appear to be enjoying the wind's\n"
-	.string "gentle caress.$"
+	.string "They appear to be enjoying the\n"
+	.string "wind's gentle caress.$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_StoneTabletWithAncientText:
 	.string "It's a huge stone tablet inscribed\n"
@@ -118,8 +121,8 @@ LilycoveCity_LilycoveMuseum_1F_Text_StoneTabletWithAncientText:
 	.string "unreadable language.$"
 
 LilycoveCity_LilycoveMuseum_1F_Text_PaintingOfLegendaryPokemon:
-	.string "It's a painting of a legendary POKéMON\n"
-	.string "from long ago.\p"
+	.string "It's a painting of a legendary\n"
+	.string "POKéMON from long ago.\p"
 	.string "The artist painted this from\n"
 	.string "imagination.$"
 

@@ -32,10 +32,10 @@ PacifidlogTown_PokemonCenter_1F_EventScript_NpcStub4::
 PacifidlogTown_PokemonCenter_1F_Text_AncestorsLivedOnBoats:
 	.string "The ancestors of the people in\n"
 	.string "PACIFIDLOG were said to have been\l"
-	.string "born on boats and then lived and died \l"
-	.string "aboard them.\p"
-	.string "I understand that they lived that way\n"
-	.string "because they were searching for\l"
+	.string "born on boats and then lived and\l"
+	.string "died aboard them.\p"
+	.string "I understand that they lived that\n"
+	.string "way because they were searching for\l"
 	.string "something.$"
 
 PacifidlogTown_PokemonCenter_1F_Text_WhatColorTrainerCard:
@@ -45,8 +45,8 @@ PacifidlogTown_PokemonCenter_1F_Text_WhatColorTrainerCard:
 PacifidlogTown_PokemonCenter_1F_Text_OnColonyOfCorsola:
 	.string "PACIFIDLOG TOWN floats on top of\n"
 	.string "a colony of CORSOLA.\p"
-	.string "If I told you that, would you believe\n"
-	.string "me?$"
+	.string "If I told you that, would you\n"
+	.string "believe me?$"
 
 PacifidlogTown_PokemonCenter_1F_Text_NpcStub4:
 	.string "I teach nothing here these days.\p"

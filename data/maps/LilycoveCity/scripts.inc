@@ -116,8 +116,8 @@ LilycoveCity_EventScript_MoveDeletersHouseSign::
 	end
 
 LilycoveCity_Text_ContestHallInTown:
-	.string "There's a POKéMON CONTEST HALL right\n"
-	.string "in this here town.\p"
+	.string "There's a POKéMON CONTEST HALL\n"
+	.string "right in this here town.\p"
 	.string "CONTESTS are on hiatus for now, but\n"
 	.string "well-raised POKéMON will come back\l"
 	.string "from all over when they restart.\p"
@@ -128,8 +128,8 @@ LilycoveCity_Text_ImFromKanto:
 	.string "The HOENN region is beautiful with\n"
 	.string "all its water and verdant nature.\p"
 	.string "Hunh? Wait a second…\p"
-	.string "Could there be rare POKéMON that live\n"
-	.string "only in this area?$"
+	.string "Could there be rare POKéMON that\n"
+	.string "live only in this area?$"
 
 LilycoveCity_Text_ImArtDealer:
 	.string "I'm an ART DEALER.\p"
@@ -145,14 +145,14 @@ LilycoveCity_Text_SeaRemainsForeverYoung:
 	.string "Fwohoho fwohohohoho…$"
 
 LilycoveCity_Text_SixtyYearsAgoHusbandProposed:
-	.string "It was sixty years ago that my husband\n"
-	.string "proposed to me here.\l"
-	.string "The sea remains as beautiful as ever.\p"
+	.string "It was sixty years ago that my\n"
+	.string "husband proposed to me here. The\l"
+	.string "sea remains as beautiful as ever.\p"
 	.string "Mufufufu mufufufufufu…$"
 
 LilycoveCity_Text_HeardTowerCalledSkyPillar:
-	.string "I heard there's a tower somewhere out\n"
-	.string "on the sea routes.\p"
+	.string "I heard there's a tower somewhere\n"
+	.string "out on the sea routes.\p"
 	.string "It's called the SKY PILLAR, I hear.$"
 
 LilycoveCity_Text_SawTallTowerOnRoute131:
@@ -164,8 +164,8 @@ LilycoveCity_Text_DepartmentStoreSign:
 	.string "LILYCOVE DEPARTMENT STORE\p"
 	.string "“Overflowing with great merchandise\n"
 	.string "and excitement!\p"
-	.string "“A great place to find that something\n"
-	.string "you need!”$"
+	.string "“A great place to find that\n"
+	.string "something you need!”$"
 
 LilycoveCity_Text_CitySign:
 	.string "LILYCOVE CITY\p"
@@ -231,8 +231,8 @@ LilycoveCity_Text_SchoolKidM:
 	.string "I'm still learning how.$"
 
 LilycoveCity_Text_Woman1:
-	.string "On our honeymoon, we vowed to see as\n"
-	.string "many rare POKéMON as we can.\p"
+	.string "On our honeymoon, we vowed to see\n"
+	.string "as many rare POKéMON as we can.\p"
 	.string "So we were delighted to see a rare\n"
 	.string "POKéMON as soon as we arrived.\p"
 	.string "I mean, we are totally happy!$"

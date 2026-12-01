@@ -27,14 +27,15 @@ LittlerootTown_EventScript_SignStub3::
 
 LittlerootTown_Text_BirchSpendsDaysInLab:
 	.string "PROF. BIRCH spends days in his LAB\n"
-	.string "studying, then he'll suddenly go out in\l"
-	.string "the wild to do more research…\p"
+	.string "studying, then he'll suddenly go\l"
+	.string "out in the wild to do more\l"
+	.string "research…\p"
 	.string "When does PROF. BIRCH spend time\n"
 	.string "at home?$"
 
 LittlerootTown_Text_TownSign:
-	.string "LITTLEROOT TOWN\n"
-	.string "“A town that can't be shaded any hue.”$"
+	.string "LITTLEROOT TOWN “A town that can't\n"
+	.string "be shaded any hue.”$"
 
 LittlerootTown_Text_ProfBirchsLab:
 	.string "PROF. BIRCH'S POKéMON LAB$"

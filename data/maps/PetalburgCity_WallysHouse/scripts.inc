@@ -10,8 +10,9 @@ PetalburgCity_WallysHouse_EventScript_WallysMom::
 	end
 
 PetalburgCity_WallysHouse_Text_WallysDad:
-	.string "You're {PLAYER}, aren't you? Thank\n"
-	.string "you for playing with WALLY long ago.\p"
+	.string "You're {PLAYER}, aren't you?\n"
+	.string "Thank you for playing with WALLY\l"
+	.string "long ago.\p"
 	.string "He was frail as a baby, but he's\n"
 	.string "grown strong and healthy since.\p"
 	.string "He's out there with his POKéMON now,\n"

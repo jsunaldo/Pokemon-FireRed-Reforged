@@ -360,8 +360,9 @@ PetalburgCity_Gym_Text_ParkerIntro:
 	.string "Let me see how well bonded you are\n"
 	.string "with your POKéMON!$"
 PetalburgCity_Gym_Text_ParkerDefeat:
-	.string "I couldn't confuse your team enough...\n"
-	.string "You share a strong bond together.$"
+	.string "I couldn't confuse your team\n"
+	.string "enough... You share a strong bond\l"
+	.string "together.$"
 PetalburgCity_Gym_Text_ParkerPostBattle:
 	.string "The next room is the STRENGTH ROOM.\n"
 	.string "Can you withstand brute force?$"
@@ -398,8 +399,8 @@ PetalburgCity_Gym_Text_GeorgePostBattle:
 	.string "weren't enough.\p"
 	.string "Go on! The ONE-HIT KO ROOM is next.$"
 PetalburgCity_Gym_Text_JodyIntro:
-	.string "Our GYM LEADER told us to go all out\n"
-	.string "and beat you.\p"
+	.string "Our GYM LEADER told us to go all\n"
+	.string "out and beat you.\p"
 	.string "Even if you happen to be the\n"
 	.string "LEADER's kid!$"
 PetalburgCity_Gym_Text_JodyDefeat:
@@ -426,15 +427,15 @@ PetalburgCity_Gym_Text_BerkePostBattle:
 	.string "battle with him!$"
 
 PetalburgCity_Gym_Text_NormanIntro:
-	.string "NORMAN: Hm...\n"
-	.string "So you made it all the way here, {PLAYER}.\p"
+	.string "NORMAN: Hm... So you made it all\n"
+	.string "the way here, {PLAYER}.\p"
 	.string "I've heard about the CHAMPION who\n"
 	.string "crossed the sea to challenge HOENN.\p"
 	.string "But a battle is a battle!\n"
 	.string "I will do everything in my power as\l"
 	.string "a GYM LEADER to win.\p"
-	.string "{PLAYER}, you'd better give it your\n"
-	.string "best shot!$"
+	.string "{PLAYER}, you'd better give it\n"
+	.string "your best shot!$"
 
 PetalburgCity_Gym_Text_NormanDefeat:
 	.string "...\p"
@@ -445,18 +446,20 @@ PetalburgCity_Gym_Text_NormanDefeat:
 	.string "Here, take this.$"
 
 PetalburgCity_Gym_Text_NormanPostBattle:
-	.string "NORMAN: {PLAYER}, how are things going?\p"
+	.string "NORMAN: {PLAYER}, how are things\n"
+	.string "going?\p"
 	.string "The world of POKéMON is deep.\p"
 	.string "I honestly think that no amount of\n"
 	.string "training would ever be enough.$"
 
 PetalburgCity_Gym_Text_ReceivedBalanceBadge:
-	.string "{PLAYER} received the BALANCE BADGE\n"
-	.string "from NORMAN!$"
+	.string "{PLAYER} received the BALANCE\n"
+	.string "BADGE from NORMAN!$"
 
 PetalburgCity_Gym_Text_ExplainBalanceBadgeTakeThis:
-	.string "NORMAN: With that BADGE, the DEFENSE\n"
-	.string "of all your POKéMON will increase.\p"
+	.string "NORMAN: With that BADGE, the\n"
+	.string "DEFENSE of all your POKéMON will\l"
+	.string "increase.\p"
 	.string "With the RAFT in your pack, you can\n"
 	.string "travel over water.\p"
 	.string "This is my gift to you.\n"

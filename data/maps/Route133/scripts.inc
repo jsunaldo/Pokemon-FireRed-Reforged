@@ -49,8 +49,8 @@ Route133_EventScript_Conor::
 	end
 
 Route133_Text_FranklinIntro:
-	.string "Did the currents carry you here, too?\n"
-	.string "This must have been fated.\l"
+	.string "Did the currents carry you here,\n"
+	.string "too? This must have been fated.\l"
 	.string "Let's battle!$"
 
 Route133_Text_FranklinDefeat:
@@ -58,9 +58,9 @@ Route133_Text_FranklinDefeat:
 	.string "Too much so!$"
 
 Route133_Text_FranklinPostBattle:
-	.string "It's just my luck that a tough TRAINER\n"
-	.string "like you would drift here...\l"
-	.string "I must be cursed...$"
+	.string "It's just my luck that a tough\n"
+	.string "TRAINER like you would drift\l"
+	.string "here... I must be cursed...$"
 
 Route133_Text_LindaIntro:
 	.string "Welcome!\n"
@@ -74,9 +74,9 @@ Route133_Text_LindaPostBattle:
 	.string "That's so annoying!$"
 
 Route133_Text_DebraIntro:
-	.string "I've led a life of woe and misery...\n"
-	.string "I've been cast away, and this is where\l"
-	.string "I've drifted...$"
+	.string "I've led a life of woe and\n"
+	.string "misery... I've been cast away, and\l"
+	.string "this is where I've drifted...$"
 
 Route133_Text_DebraDefeat:
 	.string "Another loss...$"
@@ -95,20 +95,23 @@ Route133_Text_BeckDefeat:
 
 Route133_Text_BeckPostBattle:
 	.string "I'd like to go back to FORTREE,\n"
-	.string "but I've grown to like this place, too.$"
+	.string "but I've grown to like this place,\l"
+	.string "too.$"
 
 Route133_Text_WarrenIntro:
-	.string "I want to win like everyone else, but I\n"
-	.string "won't raise POKéMON like everyone else.$"
+	.string "I want to win like everyone else,\n"
+	.string "but I won't raise POKéMON like\l"
+	.string "everyone else.$"
 
 Route133_Text_WarrenDefeat:
 	.string "Darn it!\n"
 	.string "My way is still too slack!$"
 
 Route133_Text_WarrenPostBattle:
-	.string "It's way more fun to do things the way\n"
-	.string "I want than to be like everybody else.\l"
-	.string "I mean, that's obvious!$"
+	.string "It's way more fun to do things the\n"
+	.string "way I want than to be like\l"
+	.string "everybody else. I mean, that's\l"
+	.string "obvious!$"
 
 Route133_Text_MollieIntro:
 	.string "I must have battled thousands\n"
@@ -123,12 +126,14 @@ Route133_Text_MolliePostBattle:
 	.string "become like my husband and me.$"
 
 Route133_Text_ConorIntro:
-	.string "Young people are too happy to go with\n"
-	.string "the flow. They're without direction.$"
+	.string "Young people are too happy to go\n"
+	.string "with the flow. They're without\l"
+	.string "direction.$"
 
 Route133_Text_ConorDefeat:
 	.string "You have a firm sense of purpose.$"
 
 Route133_Text_ConorPostBattle:
 	.string "Don't let others lead you astray.\n"
-	.string "Don't lose direction as you grow older.$"
+	.string "Don't lose direction as you grow\l"
+	.string "older.$"

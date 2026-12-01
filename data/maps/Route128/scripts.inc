@@ -41,8 +41,8 @@ Route128_EventScript_Harrison::
 	end
 
 Route128_Text_IsaiahIntro:
-	.string "EVER GRANDE CITY is still a long ways\n"
-	.string "away...$"
+	.string "EVER GRANDE CITY is still a long\n"
+	.string "ways away...$"
 
 Route128_Text_IsaiahDefeat:
 	.string "My first victory seems to be far\n"
@@ -53,8 +53,8 @@ Route128_Text_IsaiahPostBattle:
 	.string "but I will never give up!$"
 
 Route128_Text_KatelynIntro:
-	.string "You have to swim, cycle, and then run\n"
-	.string "a marathon in a triathlon.\p"
+	.string "You have to swim, cycle, and then\n"
+	.string "run a marathon in a triathlon.\p"
 	.string "It's a grueling race that consists\n"
 	.string "of three events.$"
 
@@ -85,8 +85,8 @@ Route128_Text_RubenDefeat:
 	.string "This can't be!$"
 
 Route128_Text_RubenPostBattle:
-	.string "There probably is no stronger TRAINER\n"
-	.string "than you!$"
+	.string "There probably is no stronger\n"
+	.string "TRAINER than you!$"
 
 Route128_Text_AlexaIntro:
 	.string "We've been working so hard to mount\n"

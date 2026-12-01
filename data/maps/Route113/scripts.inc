@@ -38,8 +38,9 @@ Route113_EventScript_GlassWorkshopSign::
 	end
 
 Route113_Text_FunWalkingThroughAsh:
-	.string "It's fun walking through the volcano's\n"
-	.string "ashes on the ground and grass.\p"
+	.string "It's fun walking through the\n"
+	.string "volcano's ashes on the ground and\l"
+	.string "grass.\p"
 	.string "You can see where you walked--it's\n"
 	.string "really neat!$"
 
@@ -66,8 +67,8 @@ Route113_Text_TrainerTipsRegisterKeyItems:
 	.string "find rare POKéMON and items.$"
 
 Route113_Text_GlassWorkshopSign:
-	.string "GLASS WORKSHOP\n"
-	.string "“Turning Volcanic Ash into Glass Items”$"
+	.string "GLASS WORKSHOP “Turning Volcanic\n"
+	.string "Ash into Glass Items”$"
 
 Route113_EventScript_Jaylen::
 	trainerbattle_single TRAINER_HR_JAYLEN, Route113_Text_JaylenIntro, Route113_Text_JaylenDefeat
@@ -135,7 +136,8 @@ Route113_Text_JaylenDefeat:
 Route113_Text_JaylenPostBattle:
 	.string "The volcanic ash blocks the sun,\n"
 	.string "so it doesn't get very warm.\p"
-	.string "That's good for me--I can't stand heat!$"
+	.string "That's good for me--I can't stand\n"
+	.string "heat!$"
 
 Route113_Text_DillonIntro:
 	.string "The volcano's eruption is proof that\n"
@@ -164,8 +166,8 @@ Route113_Text_MadelinePostBattle:
 	.string "I must say I'm impressed!$"
 
 Route113_Text_LaoIntro:
-	.string "From out of the ashes I leap! Hiyah!\n"
-	.string "I challenge thee!$"
+	.string "From out of the ashes I leap!\n"
+	.string "Hiyah! I challenge thee!$"
 
 Route113_Text_LaoDefeat:
 	.string "With honor I admit defeat!$"
@@ -185,16 +187,17 @@ Route113_Text_LungDefeat:
 	.string "It's already over?$"
 
 Route113_Text_LungPostBattle:
-	.string "You know what's crummy about hiding?\n"
-	.string "It's lonely if no one comes along.$"
+	.string "You know what's crummy about\n"
+	.string "hiding? It's lonely if no one comes\l"
+	.string "along.$"
 
 Route113_Text_ToriIntro:
 	.string "TORI: Both of us, we collect ashes.\n"
 	.string "We battle POKéMON, too.$"
 
 Route113_Text_ToriDefeat:
-	.string "TORI: We lost... It's boring, so I'm going\n"
-	.string "to get some more ashes.$"
+	.string "TORI: We lost... It's boring, so\n"
+	.string "I'm going to get some more ashes.$"
 
 Route113_Text_ToriPostBattle:
 	.string "TORI: How much ash do we have?\n"
@@ -221,16 +224,16 @@ Route113_Text_TiaNotEnoughMons:
 	.string "If we don't, we won't win!$"
 
 Route113_Text_WyattIntro:
-	.string "Y-you want to battle with me?\n"
-	.string "Even though I just caught my POKéMON?$"
+	.string "Y-you want to battle with me? Even\n"
+	.string "though I just caught my POKéMON?$"
 
 Route113_Text_WyattDefeat:
 	.string "Y-you're all happy to win?\n"
 	.string "Even though it's only me?$"
 
 Route113_Text_WyattPostBattle:
-	.string "Oh, so now you want to say a word to\n"
-	.string "the loser?\p"
+	.string "Oh, so now you want to say a word\n"
+	.string "to the loser?\p"
 	.string "Aren't you just the coolest?\n"
 	.string "Humph!$"
 
@@ -243,7 +246,8 @@ Route113_Text_LawrenceDefeat:
 	.string "We got beaten cleanly.$"
 
 Route113_Text_LawrencePostBattle:
-	.string "I ought to hide under the ashes, too.$"
+	.string "I ought to hide under the ashes,\n"
+	.string "too.$"
 
 Route113_Text_SophieIntro:
 	.string "The warmth here is making me drowsy.\n"

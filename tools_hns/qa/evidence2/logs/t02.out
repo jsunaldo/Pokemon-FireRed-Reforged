@@ -1,0 +1,17 @@
+23:10:11 mGBA pid 4351 port 2352
+23:10:35 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa2/shots/t02_a_offdock.png
+23:10:35 ('SlateportCity_Harbor', 10, 14)
+23:10:35 FAIL t01_walk_off_dock ('SlateportCity_Harbor', 10, 14)
+23:10:35 hp [1, 1, 1, 1, 1, 1] [337, 319, 340, 399, 326, 236]
+23:10:40 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa2/shots/t02_b_door_mid.png
+23:10:46 ('SlateportCity_PokemonCenter_1F', 7, 7)
+23:10:46 PASS t02_enter_center ('SlateportCity_PokemonCenter_1F', 7, 7)
+23:10:47 heal loc ('SlateportCity', 255)
+23:10:47 PASS t02_respawn_set ('SlateportCity', 255) (heal loc map; Slateport PC is the Slateport heal point)
+23:10:49 before heal [1, 1, 1] [337, 319, 340]
+23:11:05 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa2/shots/t02_c_healed.png
+23:11:05 after heal [337, 319, 340, 399, 326, 236] [337, 319, 340, 399, 326, 236]
+23:11:05 PASS t02_center_heals [337, 319, 340, 399, 326, 236] / [337, 319, 340, 399, 326, 236]
+23:11:13 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa2/shots/t02_d_mart1.png
+23:11:24 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa2/shots/t02_d_mart2.png
+23:11:24 script 0 ('SlateportCity_Mart_EventScript_Clerk0+0x1b', 1)

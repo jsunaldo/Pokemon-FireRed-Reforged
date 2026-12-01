@@ -84,7 +84,8 @@ Route103_Text_DaisyIntro:
 	.string "soul-soothing fragrance?$"
 
 Route103_Text_DaisyDefeated:
-	.string "You weren't led astray by our aroma...$"
+	.string "You weren't led astray by our\n"
+	.string "aroma...$"
 
 Route103_Text_DaisyPostBattle:
 	.string "Aromatherapy is a form of mental\n"
@@ -126,9 +127,9 @@ Route103_Text_AmyNotEnoughPokemon:
 	.string "You can't battle us like that.$"
 
 Route103_Text_AndrewIntro:
-	.string "Gah! My fishing line's all snarled up!\n"
-	.string "I'm getting frustrated and mean!\l"
-	.string "That's it! Battle me!$"
+	.string "Gah! My fishing line's all snarled\n"
+	.string "up! I'm getting frustrated and\l"
+	.string "mean! That's it! Battle me!$"
 
 Route103_Text_AndrewDefeated:
 	.string "Gah! Lost it!\n"
@@ -151,8 +152,8 @@ Route103_Text_MiguelPostBattle:
 	.string "even when it's fainted!$"
 
 Route103_Text_RhettIntro:
-	.string "Whoa!\n"
-	.string "How'd you get into a space this small?$"
+	.string "Whoa! How'd you get into a space\n"
+	.string "this small?$"
 
 Route103_Text_RhettDefeated:
 	.string "Whoa!\n"
@@ -170,8 +171,8 @@ Route103_Text_MarcosDefeated:
 
 Route103_Text_MarcosPostBattle:
 	.string "I was playing my guitar where few\n"
-	.string "people were around, but a lot of fans\l"
-	.string "have gathered.\p"
+	.string "people were around, but a lot of\l"
+	.string "fans have gathered.\p"
 	.string "Heh, maybe I should turn pro.$"
 
 Route103_Text_IsabelleIntro:
@@ -182,8 +183,9 @@ Route103_Text_IsabelleDefeated:
 	.string "Groan...$"
 
 Route103_Text_IsabellePostBattle:
-	.string "I'm a poor swimmer so I was practicing...\n"
-	.string "Sorry for almost crashing into you.$"
+	.string "I'm a poor swimmer so I was\n"
+	.string "practicing... Sorry for almost\l"
+	.string "crashing into you.$"
 
 Route103_Text_PeteIntro:
 	.string "This sort of distance...\n"

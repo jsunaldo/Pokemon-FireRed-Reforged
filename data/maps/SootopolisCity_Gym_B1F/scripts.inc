@@ -63,8 +63,8 @@ SootopolisCity_Gym_B1F_Text_AndreaPostBattle:
 	.string "the floor tiles.$"
 
 SootopolisCity_Gym_B1F_Text_ConnieIntro:
-	.string "I should teach you how harsh battles\n"
-	.string "can be.$"
+	.string "I should teach you how harsh\n"
+	.string "battles can be.$"
 
 SootopolisCity_Gym_B1F_Text_ConnieDefeat:
 	.string "Oh.\n"
@@ -73,7 +73,8 @@ SootopolisCity_Gym_B1F_Text_ConnieDefeat:
 SootopolisCity_Gym_B1F_Text_ConniePostBattle:
 	.string "I'll tell you something good.\p"
 	.string "If you want to reach WALALCE, you\n"
-	.string "need to walk on each floor tile once.$"
+	.string "need to walk on each floor tile\l"
+	.string "once.$"
 
 SootopolisCity_Gym_B1F_Text_BriannaIntro:
 	.string "Giggle...\n"
@@ -88,8 +89,8 @@ SootopolisCity_Gym_B1F_Text_BriannaPostBattle:
 	.string "WALLACE, I'm sure. Giggle...$"
 
 SootopolisCity_Gym_B1F_Text_BridgetIntro:
-	.string "The POKéMON GYM of the highest level\n"
-	.string "in the HOENN region...\p"
+	.string "The POKéMON GYM of the highest\n"
+	.string "level in the HOENN region...\p"
 	.string "That's the SOOTOPOLIS GYM.$"
 
 SootopolisCity_Gym_B1F_Text_BridgetDefeat:
@@ -102,18 +103,20 @@ SootopolisCity_Gym_B1F_Text_BridgetPostBattle:
 	.string "But above all, it looks more fun.$"
 
 SootopolisCity_Gym_B1F_Text_TiffanyIntro:
-	.string "A graceful glide across the ice while\n"
-	.string "crossing no lines...\p"
-	.string "A TRAINER putting on that performance\n"
-	.string "would be elegantly beautiful!$"
+	.string "A graceful glide across the ice\n"
+	.string "while crossing no lines...\p"
+	.string "A TRAINER putting on that\n"
+	.string "performance would be elegantly\l"
+	.string "beautiful!$"
 
 SootopolisCity_Gym_B1F_Text_TiffanyDefeat:
 	.string "Well, excuse me?!$"
 
 SootopolisCity_Gym_B1F_Text_TiffanyPostBattle:
-	.string "This is really obvious, but how strong\n"
-	.string "you are as a TRAINER has nothing to do\l"
-	.string "with how young or old you are.$"
+	.string "This is really obvious, but how\n"
+	.string "strong you are as a TRAINER has\l"
+	.string "nothing to do with how young or old\l"
+	.string "you are.$"
 
 SootopolisCity_Gym_B1F_Text_BethanyIntro:
 	.string "When I'm with my POKéMON, the time\n"
@@ -123,12 +126,13 @@ SootopolisCity_Gym_B1F_Text_BethanyDefeat:
 	.string "Oops!$"
 
 SootopolisCity_Gym_B1F_Text_BethanyPostBattle:
-	.string "I wish I could forget about lost causes\n"
-	.string "before I can manage an “Oops!”$"
+	.string "I wish I could forget about lost\n"
+	.string "causes before I can manage an\l"
+	.string "“Oops!”$"
 
 SootopolisCity_Gym_B1F_Text_CrissyIntro:
-	.string "You came all the way here, but you won't\n"
-	.string "get to see WALLACE.\p"
+	.string "You came all the way here, but you\n"
+	.string "won't get to see WALLACE.\p"
 	.string "Not if you lose to me, you won't!$"
 
 SootopolisCity_Gym_B1F_Text_CrissyDefeat:
@@ -154,8 +158,8 @@ SootopolisCity_Gym_B1F_Text_OliviaPostBattle:
 SootopolisCity_Gym_B1F_Text_DaphneIntro:
 	.string "The sight of WALLACE conducting\n"
 	.string "a battle...\p"
-	.string "The very beauty of it compelled me to\n"
-	.string "become a TRAINER.$"
+	.string "The very beauty of it compelled me\n"
+	.string "to become a TRAINER.$"
 
 SootopolisCity_Gym_B1F_Text_DaphneDefeat:
 	.string "You battled with more beauty than\n"
@@ -168,12 +172,12 @@ SootopolisCity_Gym_B1F_Text_DaphnePostBattle:
 	.string "POKéMON.$"
 
 SootopolisCity_Gym_B1F_Text_AnnikaIntro:
-	.string "I can battle with really rare POKéMON\n"
-	.string "if you'd like.$"
+	.string "I can battle with really rare\n"
+	.string "POKéMON if you'd like.$"
 
 SootopolisCity_Gym_B1F_Text_AnnikaDefeat:
-	.string "Oh, there now! Did you have a good look\n"
-	.string "at my POKéMON?$"
+	.string "Oh, there now! Did you have a good\n"
+	.string "look at my POKéMON?$"
 
 SootopolisCity_Gym_B1F_Text_AnnikaPostBattle:
 	.string "I came to this GYM because JUAN\n"

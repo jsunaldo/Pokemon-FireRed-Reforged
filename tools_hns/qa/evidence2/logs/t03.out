@@ -1,0 +1,16 @@
+23:14:33 mGBA pid 7767 port 2352
+23:14:52 on mat ('SlateportCity_Harbor', 11, 14)
+23:14:57 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa2/shots/t03_a_offdock.png
+23:14:57 ('SlateportCity', 28, 13)
+23:14:57 PASS t01_walk_off_dock ('SlateportCity', 28, 13)
+23:15:03 ('LittlerootTown_ProfessorBirchsLab', 6, 12)
+23:15:03 PASS t03_lab_door ('LittlerootTown_ProfessorBirchsLab', 6, 12)
+23:15:07 scene should have started ('LittlerootTown_ProfessorBirchsLab', 6, 6) 1
+23:15:07 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa2/shots/t03_b_scene_start.png
+23:16:12 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa2/shots/t03_c_battle_1.png
+23:18:07 battle samples [('battle', (214, 232), (79, 79)), ('battle', (214, 232), (79, 79)), ('battle', (214, 232), (79, 79))] n 106
+23:18:07 pos ('LittlerootTown_ProfessorBirchsLab', 6, 6) caps {'kanto': 8, 'levelcap': 100, 'trainerflag': 0, 'progress': 81, 'johto': 8, 'hoenn': 0}
+23:18:09 trainer flags BM 1 BIRCH 1 lab done 1 birch met 1 scene var 1
+23:18:10 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa2/shots/t03_d_after.png
+23:18:11 PASS t03_recap_and_tag_battle BM flag 1
+23:18:11 PASS t03_birch_battle birch flag 1

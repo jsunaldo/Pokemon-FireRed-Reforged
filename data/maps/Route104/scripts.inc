@@ -103,20 +103,23 @@ Route104_EventScript_TrainerTipsDoubleBattles::
 
 Route104_Text_WhatsItLikeAtBottomOfSea:
 	.string "The sea, huh?\p"
-	.string "I wonder what it's like at the bottom\n"
-	.string "of the sea?$"
+	.string "I wonder what it's like at the\n"
+	.string "bottom of the sea?$"
 
 Route104_Text_BrineyLivesInSeasideCottage:
 	.string "That seaside cottage is where\n"
 	.string "MR. BRINEY lives.\p"
-	.string "He was once a mighty sailor who never\n"
-	.string "feared the sea, however stormy.$"
+	.string "He was once a mighty sailor who\n"
+	.string "never feared the sea, however\l"
+	.string "stormy.$"
 
 Route104_Text_ThrowBallAtWeakenedPokemon:
-	.string "If you're going to throw a POKé BALL,\n"
-	.string "weaken the wild POKéMON first.\p"
-	.string "It will be easier to catch if it's been\n"
-	.string "poisoned, burned, or lulled to sleep.$"
+	.string "If you're going to throw a POKé\n"
+	.string "BALL, weaken the wild POKéMON\l"
+	.string "first.\p"
+	.string "It will be easier to catch if it's\n"
+	.string "been poisoned, burned, or lulled to\l"
+	.string "sleep.$"
 
 Route104_Text_OnlyThrowBallAtWildPokemon:
 	.string "You're a thief if you try to steal\n"
@@ -126,10 +129,10 @@ Route104_Text_OnlyThrowBallAtWildPokemon:
 
 Route104_Text_ImNotATrainer:
 	.string "Oh, no, I'm not a TRAINER.\p"
-	.string "But that's right, if TRAINERS lock eyes,\n"
-	.string "it's a challenge to battle.\p"
-	.string "If you don't want to battle, stay out\n"
-	.string "of their sight.$"
+	.string "But that's right, if TRAINERS lock\n"
+	.string "eyes, it's a challenge to battle.\p"
+	.string "If you don't want to battle, stay\n"
+	.string "out of their sight.$"
 
 Route104_Text_MrBrineysCottage:
 	.string "MR. BRINEY'S COTTAGE$"
@@ -147,13 +150,13 @@ Route104_Text_PrettyPetalFlowShop:
 
 Route104_Text_TrainerTipsDoubleBattles:
 	.string "TRAINER TIPS\p"
-	.string "In a DOUBLE BATTLE, some attacks can\n"
-	.string "hit both opponents at a time.\p"
+	.string "In a DOUBLE BATTLE, some attacks\n"
+	.string "can hit both opponents at a time.\p"
 	.string "These multi-target attacks have their\n"
 	.string "damaged reduced by half.\p"
-	.string "Be careful, though! If a move hits all\n"
-	.string "three other POKéMON, it deals full\l"
-	.string "damage.$"
+	.string "Be careful, though! If a move hits\n"
+	.string "all three other POKéMON, it deals\l"
+	.string "full damage.$"
 
 Route104_EventScript_Haley::
 	trainerbattle_single TRAINER_HR_HALEY_1, Route104_Text_HaleyIntro, Route104_Text_HaleyDefeat
@@ -216,12 +219,13 @@ Route104_Text_IvanIntro:
 	.string "You don't know me?$"
 
 Route104_Text_IvanDefeat:
-	.string "I thought I wasn't too bad, if I may\n"
-	.string "say so, but I guess not... Bleah...$"
+	.string "I thought I wasn't too bad, if I\n"
+	.string "may say so, but I guess not...\l"
+	.string "Bleah...$"
 
 Route104_Text_IvanPostBattle:
-	.string "I got too into fishing.\n"
-	.string "I forgot I had to raise my POKéMON...$"
+	.string "I got too into fishing. I forgot I\n"
+	.string "had to raise my POKéMON...$"
 
 Route104_Text_GinaIntro:
 	.string "GINA: Okay, let's battle with our\n"
@@ -254,20 +258,20 @@ Route104_Text_MiaPostBattle:
 
 Route104_Text_MiaNotEnoughMons:
 	.string "MIA: You want to battle with us?\p"
-	.string "It's a big no-no if you don't have two\n"
-	.string "POKéMON with you.\l"
-	.string "We're too strong for you!$"
+	.string "It's a big no-no if you don't have\n"
+	.string "two POKéMON with you. We're too\l"
+	.string "strong for you!$"
 
 Route104_Text_WinstonIntro:
-	.string "Oh, sure, I'll accept your challenge.\n"
-	.string "I have a lot of money.$"
+	.string "Oh, sure, I'll accept your\n"
+	.string "challenge. I have a lot of money.$"
 
 Route104_Text_WinstonDefeat:
 	.string "Why couldn't I win?$"
 
 Route104_Text_WinstonPostBattle:
-	.string "There are some things money can't buy.\n"
-	.string "That's POKéMON...$"
+	.string "There are some things money can't\n"
+	.string "buy. That's POKéMON...$"
 
 Route104_Text_CindyIntro:
 	.string "We must have been fated to meet.\n"
@@ -277,8 +281,8 @@ Route104_Text_CindyDefeat:
 	.string "Oh, my!$"
 
 Route104_Text_CindyPostBattle:
-	.string "“Hello” is the beginning of “good-bye.”\n"
-	.string "I hope we meet again.$"
+	.string "“Hello” is the beginning of\n"
+	.string "“good-bye.” I hope we meet again.$"
 
 Route104_Text_BillyIntro:
 	.string "Leaving footprints in the sand is\n"
@@ -302,16 +306,17 @@ Route104_Text_DarianDefeat:
 	.string "What the...$"
 
 Route104_Text_DarianPostBattle:
-	.string "Hey, MAGIKARP, you sure don't live up\n"
-	.string "to your name, do you?$"
+	.string "Hey, MAGIKARP, you sure don't live\n"
+	.string "up to your name, do you?$"
 
 Route104_Text_ExpertFIntro:
 	.string "Plant BERRIES in soft soil and they\n"
 	.string "will grow. Please take this one.$"
 
 Route104_Text_ExpertFDone:
-	.string "TRAINERS often make a POKéMON hold a\n"
-	.string "BERRY. It can turn a battle around.$"
+	.string "TRAINERS often make a POKéMON hold\n"
+	.string "a BERRY. It can turn a battle\l"
+	.string "around.$"
 
 Route104_Text_ExpertFNoRoom:
 	.string "Oh, your BAG is full.\p"

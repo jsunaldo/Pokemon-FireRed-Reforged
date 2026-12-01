@@ -22,9 +22,10 @@ Route112_EventScript_RouteSignLavaridge::
 	end
 
 Route112_Text_NotEasyToGetBackToLavaridge:
-	.string "Eh, I'd like to get to MAUVILLE, but if\n"
-	.string "I went down these ledges, it'd be no\l"
-	.string "easy matter to get back to LAVARIDGE.$"
+	.string "Eh, I'd like to get to MAUVILLE,\n"
+	.string "but if I went down these ledges,\l"
+	.string "it'd be no easy matter to get back\l"
+	.string "to LAVARIDGE.$"
 
 Route112_Text_MtChimneySign:
 	.string "MT. CHIMNEY\p"
@@ -80,8 +81,8 @@ Route112_Text_BriceDefeat:
 	.string "Hahahaha!$"
 
 Route112_Text_BricePostBattle:
-	.string "Hahahahaha! Something flew up my nose!\n"
-	.string "Hahahaha-hatchoo!$"
+	.string "Hahahahaha! Something flew up my\n"
+	.string "nose! Hahahaha-hatchoo!$"
 
 Route112_Text_LarryIntro:
 	.string "I'm strong.\n"
@@ -91,8 +92,8 @@ Route112_Text_LarryDefeat:
 	.string "Waaaah!$"
 
 Route112_Text_LarryPostBattle:
-	.string "I'm not crying because I miss my mommy!\n"
-	.string "Snivel...$"
+	.string "I'm not crying because I miss my\n"
+	.string "mommy! Snivel...$"
 
 Route112_Text_CarolIntro:
 	.string "When you're out on a picnic, why,\n"
@@ -103,8 +104,8 @@ Route112_Text_CarolDefeat:
 	.string "Oh, you're so strong!$"
 
 Route112_Text_CarolPostBattle:
-	.string "It doesn't matter if you're good or bad\n"
-	.string "at singing or POKéMON.\p"
+	.string "It doesn't matter if you're good\n"
+	.string "or bad at singing or POKéMON.\p"
 	.string "If you have the most fun, you win!$"
 
 Route112_Text_TrentIntro:
@@ -145,7 +146,7 @@ Route112_Text_ShaylaDefeat:
 	.string "You've given me quite a shock!$"
 
 Route112_Text_ShaylaPostBattle:
-	.string "Are you busy right now?\n"
-	.string "I was thinking that maybe we can have\l"
-	.string "a rematch right now...\l"
-	.string "But it's all right if you're busy.$"
+	.string "Are you busy right now? I was\n"
+	.string "thinking that maybe we can have a\l"
+	.string "rematch right now... But it's all\l"
+	.string "right if you're busy.$"

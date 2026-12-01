@@ -1,0 +1,13 @@
+23:38:23 mGBA pid 21169 port 2352
+23:38:43 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa2/shots/t10_LilycoveCity.png
+23:38:43 PASS t10_LilycoveCity ran: 328 frames, still in LilycoveCity at (24,15)
+23:38:47 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa2/shots/t10_MauvilleCity.png
+23:38:47 PASS t10_MauvilleCity ran: 316 frames, still in MauvilleCity at (22,6)
+23:38:52 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa2/shots/t10_FortreeCity.png
+23:38:52 PASS t10_FortreeCity ran: 339 frames, still in FortreeCity at (5,7)
+23:38:57 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa2/shots/t10_MossdeepCity.png
+23:38:57 PASS t10_MossdeepCity ran: 331 frames, still in MossdeepCity at (28,17)
+23:39:00 house ('MossdeepCity_StevensHouse', 5, 6)
+23:39:13 after steven ('SootopolisCity', 43, 32)
+23:39:13 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa2/shots/t10_Sootopolis_flight.png
+23:39:15 PASS t10_SootopolisCity_via_Steven arrived SootopolisCity (43,32); 324 frames

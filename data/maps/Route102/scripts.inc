@@ -74,8 +74,8 @@ Route102_Text_CalvinPostBattle:
 	.string "you should have told me before!$"
 
 Route102_Text_RickIntro:
-	.string "Hahah! Our eyes met!\n"
-	.string "I'll take you on with my BUG POKéMON!$"
+	.string "Hahah! Our eyes met! I'll take you\n"
+	.string "on with my BUG POKéMON!$"
 
 Route102_Text_RickDefeated:
 	.string "Ow! Down and out!$"
@@ -93,8 +93,8 @@ Route102_Text_TianaDefeated:
 	.string "I ended up furthering your career...$"
 
 Route102_Text_TianaPostBattle:
-	.string "To keep winning my way up, I see that\n"
-	.string "I have to catch more POKéMON.$"
+	.string "To keep winning my way up, I see\n"
+	.string "that I have to catch more POKéMON.$"
 
 Route102_Text_AllenIntro:
 	.string "The KANTO CHAMPION on ROUTE 102?\n"

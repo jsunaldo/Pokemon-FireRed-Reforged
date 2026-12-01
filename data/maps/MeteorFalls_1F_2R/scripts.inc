@@ -23,15 +23,16 @@ MeteorFalls_1F_2R_EventScript_Jay::
 MeteorFalls_1F_2R_Text_NicolasIntro:
 	.string "This is where we DRAGON users do our\n"
 	.string "training.\p"
-	.string "The CHAMPION even visits.\n"
-	.string "Now do you see how special it is here?$"
+	.string "The CHAMPION even visits. Now do\n"
+	.string "you see how special it is here?$"
 
 MeteorFalls_1F_2R_Text_NicolasDefeat:
-	.string "Urgh!\n"
-	.string "I didn't expect you to be so strong!$"
+	.string "Urgh! I didn't expect you to be so\n"
+	.string "strong!$"
 
 MeteorFalls_1F_2R_Text_NicolasPostBattle:
-	.string "The road ahead remains long and harsh.\p"
+	.string "The road ahead remains long and\n"
+	.string "harsh.\p"
 	.string "When will my POKéMON and I become\n"
 	.string "the best?$"
 
@@ -47,13 +48,15 @@ MeteorFalls_1F_2R_Text_JohnDefeat:
 MeteorFalls_1F_2R_Text_JohnPostBattle:
 	.string "JOHN: We've been married for\n"
 	.string "fifty years.\p"
-	.string "Come to think of it, I've yet to beat\n"
-	.string "my dear wife in a battle.$"
+	.string "Come to think of it, I've yet to\n"
+	.string "beat my dear wife in a battle.$"
 
 MeteorFalls_1F_2R_Text_JohnNotEnoughMons:
-	.string "JOHN: Well, well, what a young TRAINER!\p"
-	.string "Will you battle with us? If so, you'll\n"
-	.string "have to return with more POKéMON.$"
+	.string "JOHN: Well, well, what a young\n"
+	.string "TRAINER!\p"
+	.string "Will you battle with us? If so,\n"
+	.string "you'll have to return with more\l"
+	.string "POKéMON.$"
 
 MeteorFalls_1F_2R_Text_JayIntro:
 	.string "JAY: We've been married for\n"
@@ -73,8 +76,9 @@ MeteorFalls_1F_2R_Text_JayPostBattle:
 MeteorFalls_1F_2R_Text_JayNotEnoughMons:
 	.string "JAY: Well, well, aren't you a young\n"
 	.string "TRAINER?\p"
-	.string "If you'd care to battle with us, you'll\n"
-	.string "have to come back with more POKéMON.$"
+	.string "If you'd care to battle with us,\n"
+	.string "you'll have to come back with more\l"
+	.string "POKéMON.$"
 
 MeteorFalls_1F_2R_Text_SignStub0:
 	.string "METEOR FALLS\p"

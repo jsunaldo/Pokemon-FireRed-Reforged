@@ -113,10 +113,10 @@ DewfordTown_Gym_Text_LauraDefeat:
 	.string "Waaaaaaah!\n"
 	.string "I lost!$"
 DewfordTown_Gym_Text_LauraPostBattle:
-	.string "I battle in the dark to make my heart\n"
-	.string "stronger.\p"
-	.string "But because it's so dark, I can never\n"
-	.string "see BRAWLY's face...$"
+	.string "I battle in the dark to make my\n"
+	.string "heart stronger.\p"
+	.string "But because it's so dark, I can\n"
+	.string "never see BRAWLY's face...$"
 DewfordTown_Gym_Text_CristianIntro:
 	.string "If you mean to pass, it has to be\n"
 	.string "through me!$"
@@ -127,8 +127,8 @@ DewfordTown_Gym_Text_CristianPostBattle:
 	.string "You win!\n"
 	.string "Go after that BADGE!$"
 DewfordTown_Gym_Text_LilithIntro:
-	.string "Ufufu...\n"
-	.string "Are you stumbling around in the dark?$"
+	.string "Ufufu... Are you stumbling around in\n"
+	.string "the dark?$"
 DewfordTown_Gym_Text_LilithDefeat:
 	.string "Oh, you...\n"
 	.string "I don't want to know you!$"
@@ -146,20 +146,23 @@ DewfordTown_Gym_Text_BrendanPostBattle:
 	.string "our GYM LEADER.$"
 DewfordTown_Gym_Text_KenjiIntro:
 	.string "You dare challenge me in the dark?\n"
-	.string "Let's see if your spirit shines bright!$"
+	.string "Let's see if your spirit shines\l"
+	.string "bright!$"
 DewfordTown_Gym_Text_KenjiDefeat:
 	.string "Argh... My training\n"
 	.string "wasn't enough...$"
 DewfordTown_Gym_Text_KenjiPostBattle:
-	.string "Even in the dark, I sense your power.\n"
-	.string "You’ve earned the path forward.$"
+	.string "Even in the dark, I sense your\n"
+	.string "power. You’ve earned the path\l"
+	.string "forward.$"
 
 DewfordTown_Gym_Text_BrawlyIntro:
 	.string "I'm BRAWLY!\n"
 	.string "DEWFORD's GYM LEADER!\p"
-	.string "I've been churned in the rough waves\n"
-	.string "of these parts, and I've grown tough\l"
-	.string "in the pitch-black cave!\p"
+	.string "I've been churned in the rough\n"
+	.string "waves of these parts, and I've\l"
+	.string "grown tough in the pitch-black\l"
+	.string "cave!\p"
 	.string "So you wanted to challenge me?\n"
 	.string "Let me see what you're made of!$"
 
@@ -171,18 +174,20 @@ DewfordTown_Gym_Text_BrawlyDefeat:
 	.string "Take this GYM BADGE!$"
 
 DewfordTown_Gym_Text_BrawlyPostBattle:
-	.string "I can see your talent becoming a giant\n"
-	.string "wave to cause a storm of astonishment\l"
-	.string "among TRAINERS one day!$"
+	.string "I can see your talent becoming a\n"
+	.string "giant wave to cause a storm of\l"
+	.string "astonishment among TRAINERS one\l"
+	.string "day!$"
 
 DewfordTown_Gym_Text_ReceivedKnuckleBadge:
-	.string "{PLAYER} received the KNUCKLE BADGE\n"
-	.string "from BRAWLY.$"
+	.string "{PLAYER} received the KNUCKLE\n"
+	.string "BADGE from BRAWLY.$"
 
 DewfordTown_Gym_Text_KnuckleBadgeInfoTakeThis:
-	.string "The KNUCKLE BADGE makes all POKéMON\n"
-	.string "up to Level 33, even those you get in\l"
-	.string "trades, obey without question.\p"
+	.string "The KNUCKLE BADGE makes all\n"
+	.string "POKéMON up to Level 33, even those\l"
+	.string "you get in trades, obey without\l"
+	.string "question.\p"
 	.string "And, with the LANTERN in your pack,\n"
 	.string "you can light up dark caves.\p"
 	.string "If you'd like, use this TECHNICAL\n"
@@ -197,22 +202,24 @@ DewfordTown_Gym_Text_ExplainBulkUp:
 DewfordTown_Gym_Text_GymGuideAdvice:
 	.string "Hey, how's it going, KANTO\n"
 	.string "CHAMPION {PLAYER}?\p"
-	.string "DEWFORD's GYM LEADER BRAWLY commands\n"
-	.string "FIGHTING-type POKéMON.\p"
+	.string "DEWFORD's GYM LEADER BRAWLY\n"
+	.string "commands FIGHTING-type POKéMON.\p"
 	.string "Going against him with NORMAL-type\n"
 	.string "POKéMON is asking for trouble.\p"
-	.string "FLYING-type and PSYCHIC-type will do\n"
-	.string "well, but they should still watch out!\p"
+	.string "FLYING-type and PSYCHIC-type will\n"
+	.string "do well, but they should still\l"
+	.string "watch out!\p"
 	.string "His lead loves to go for the faint!\p"
-	.string "And while his ace might have short arms,\n"
-	.string "that doesn't mean it's weak!\p"
+	.string "And while his ace might have short\n"
+	.string "arms, that doesn't mean it's weak!\p"
 	.string "It's got to be one of the hardest\n"
 	.string "hitting POKéMON in the league!\p"
 	.string "Defeat trainers to light the gym up!\n"
 	.string "You got this!$"
 
 DewfordTown_Gym_Text_GymGuidePostVictory:
-	.string "Whoah! It's turned so bright in here!\p"
+	.string "Whoah! It's turned so bright in\n"
+	.string "here!\p"
 	.string "Your future is bright, too!$"
 
 DewfordTown_Gym_Text_GymStatue:

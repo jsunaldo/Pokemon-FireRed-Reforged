@@ -21,8 +21,8 @@ Route109_SeashoreHouse_EventScript_Johanna::
 	end
 
 Route109_SeashoreHouse_Text_DwayneIntro:
-	.string "If you're looking for a battle in the\n"
-	.string "SEASHORE HOUSE, you'll find no\l"
+	.string "If you're looking for a battle in\n"
+	.string "the SEASHORE HOUSE, you'll find no\l"
 	.string "hotter TRAINER than me, matey!$"
 
 Route109_SeashoreHouse_Text_DwayneDefeated:
@@ -43,12 +43,14 @@ Route109_SeashoreHouse_Text_SimonDefeated:
 Route109_SeashoreHouse_Text_SimonPostBattle:
 	.string "If one of my POKéMON knew the move\n"
 	.string "for carrying me across water on its\l"
-	.string "back, I could get rid of this inner tube.$"
+	.string "back, I could get rid of this inner\l"
+	.string "tube.$"
 
 Route109_SeashoreHouse_Text_JohannaIntro:
-	.string "Boring battles aren't worth the effort.\p"
-	.string "Fiery hot battles are what toughen up\n"
-	.string "TRAINERS and POKéMON!$"
+	.string "Boring battles aren't worth the\n"
+	.string "effort.\p"
+	.string "Fiery hot battles are what toughen\n"
+	.string "up TRAINERS and POKéMON!$"
 
 Route109_SeashoreHouse_Text_JohannaDefeated:
 	.string "That's hot!$"
@@ -58,9 +60,10 @@ Route109_SeashoreHouse_Text_JohannaPostBattle:
 	.string "Maybe I'll have a SODA POP.$"
 
 Route109_SeashoreHouse_Text_Owner:
-	.string "I'm the owner of the SEASHORE HOUSE.\p"
+	.string "I'm the owner of the SEASHORE\n"
+	.string "HOUSE.\p"
 	.string "But you can call me MR. SEA!\p"
-	.string "What I love above all is hot POKéMON\n"
-	.string "battles.\p"
+	.string "What I love above all is hot\n"
+	.string "POKéMON battles.\p"
 	.string "You carry the fire of a true\n"
 	.string "CHAMPION!$"

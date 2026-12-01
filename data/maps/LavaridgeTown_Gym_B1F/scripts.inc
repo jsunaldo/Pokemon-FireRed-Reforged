@@ -48,8 +48,8 @@ LavaridgeTown_Gym_B1F_Text_KeeganDefeat:
 LavaridgeTown_Gym_B1F_Text_KeeganPostBattle:
 	.string "Your skill is real...\n"
 	.string "But our LEADER FLANNERY is strong.\p"
-	.string "If you don't watch yourself, you'll be\n"
-	.string "burned seriously.$"
+	.string "If you don't watch yourself,\n"
+	.string "you'll be burned seriously.$"
 
 LavaridgeTown_Gym_B1F_Text_JeffIntro:
 	.string "See how the flames blaze wildly?\n"

@@ -75,11 +75,11 @@ RustboroCity_Gym_Text_JoshIntro:
 RustboroCity_Gym_Text_JoshDefeat:
 	.string "You were too good for me...$"
 RustboroCity_Gym_Text_JoshPostBattle:
-	.string "You haven't seen anything of the ROCK\n"
-	.string "type's terrifying power!$"
+	.string "You haven't seen anything of the\n"
+	.string "ROCK type's terrifying power!$"
 RustboroCity_Gym_Text_TommyIntro:
-	.string "If you can't beat me, you won't stand\n"
-	.string "a chance against ROXANNE!$"
+	.string "If you can't beat me, you won't\n"
+	.string "stand a chance against ROXANNE!$"
 RustboroCity_Gym_Text_TommyDefeat:
 	.string "Wow! You've got some potential!$"
 RustboroCity_Gym_Text_TommyPostBattle:
@@ -92,19 +92,21 @@ RustboroCity_Gym_Text_MarcIntro:
 	.string "My ROCK POKéMON need room to\n"
 	.string "rampage!$"
 RustboroCity_Gym_Text_MarcDefeat:
-	.string "Oh, man oh man!\n"
-	.string "Our challenger is one feisty customer!$"
+	.string "Oh, man oh man! Our challenger is\n"
+	.string "one feisty customer!$"
 RustboroCity_Gym_Text_MarcPostBattle:
 	.string "I have to hand it to our LEADER.\p"
 	.string "It took smarts and sense for her to\n"
-	.string "pick the ROCK type at her young age.$"
+	.string "pick the ROCK type at her young\l"
+	.string "age.$"
 
 RustboroCity_Gym_Text_RoxanneIntro:
 	.string "Hello, I am ROXANNE, the RUSTBORO\n"
 	.string "POKéMON GYM LEADER.\p"
-	.string "I became a GYM LEADER so that I might\n"
-	.string "apply what I learned at the POKéMON\l"
-	.string "TRAINER'S SCHOOL in battle.\p"
+	.string "I became a GYM LEADER so that I\n"
+	.string "might apply what I learned at the\l"
+	.string "POKéMON TRAINER'S SCHOOL in\l"
+	.string "battle.\p"
 	.string "Would you kindly demonstrate how you\n"
 	.string "battle, and with which POKéMON?$"
 
@@ -123,16 +125,16 @@ RustboroCity_Gym_Text_RoxanneDefeat:
 RustboroCity_Gym_Text_RoxannePostBattle:
 	.string "Since you are so strong, you should\n"
 	.string "challenge other GYM LEADERS.\p"
-	.string "By battling many TRAINERS, you should\n"
-	.string "learn many things.$"
+	.string "By battling many TRAINERS, you\n"
+	.string "should learn many things.$"
 
 RustboroCity_Gym_Text_ReceivedStoneBadge:
 	.string "{PLAYER} received the STONE BADGE\n"
 	.string "from ROXANNE.$"
 
 RustboroCity_Gym_Text_StoneBadgeInfoTakeThis:
-	.string "The STONE BADGE heightens the ATTACK\n"
-	.string "power of your POKéMON.\p"
+	.string "The STONE BADGE heightens the\n"
+	.string "ATTACK power of your POKéMON.\p"
 	.string "With the MACHETE in hand, you can\n"
 	.string "cut down small trees outside battle.\p"
 	.string "Please take this with you, too.$"
@@ -140,12 +142,13 @@ RustboroCity_Gym_Text_StoneBadgeInfoTakeThis:
 RustboroCity_Gym_Text_ExplainRockTomb:
 	.string "That TECHNICAL MACHINE, TM39,\n"
 	.string "contains ROCK TOMB.\p"
-	.string "It not only inflicts damage by dropping\n"
-	.string "rocks, it also lowers SPEED.\p"
+	.string "It not only inflicts damage by\n"
+	.string "dropping rocks, it also lowers\l"
+	.string "SPEED.\p"
 	.string "If you use a TM, it instantly teaches\n"
 	.string "the move to a POKéMON.\p"
-	.string "Remember, a TM can be used only once,\n"
-	.string "so think before you use it.$"
+	.string "Remember, a TM can be used only\n"
+	.string "once, so think before you use it.$"
 
 RustboroCity_Gym_Text_GymGuideAdvice:
 	.string "Hey! What's up, KANTO CHAMPION?\p"
@@ -153,19 +156,21 @@ RustboroCity_Gym_Text_GymGuideAdvice:
 	.string "sure give you winning advice.\p"
 	.string "Let's see how HOENN's GYMS measure\n"
 	.string "up to the ones back home!\p"
-	.string "It's your job as a TRAINER to collect\n"
-	.string "GYM BADGES, am I right?\p"
+	.string "It's your job as a TRAINER to\n"
+	.string "collect GYM BADGES, am I right?\p"
 	.string "But GYM LEADERS aren't pushovers!\p"
 	.string "And that's where I come in!\n"
 	.string "I'm here to provide expert advice!\p"
 	.string "ROXANNE, the GYM LEADER, is a user\n"
 	.string "of ROCK-type POKéMON.\p"
-	.string "The ROCK type can't stand WATER-type,\n"
-	.string "FIGHTING-type and GRASS-type moves.\p"
+	.string "The ROCK type can't stand\n"
+	.string "WATER-type, FIGHTING-type and\l"
+	.string "GRASS-type moves.\p"
 	.string "ROXANNE uses a combo of dual-type\n"
 	.string "POKéMON that resist these types.\p"
-	.string "You'll need multiple types if you want\n"
-	.string "to take advantage of her weaknesses!\p"
+	.string "You'll need multiple types if you\n"
+	.string "want to take advantage of her\l"
+	.string "weaknesses!\p"
 	.string "Defensively, you just need to\n"
 	.string "watch out for her ROCK TOMB!\p"
 	.string "Let's do it!$"

@@ -11,8 +11,8 @@ PacifidlogTown_House3_EventScript_Trader::
 
 PacifidlogTown_House3_Text_IsThatAPokedex:
 	.string "Is that a POKéDEX?\p"
-	.string "Did you get to meet a lot of different\n"
-	.string "POKéMON?\p"
+	.string "Did you get to meet a lot of\n"
+	.string "different POKéMON?\p"
 	.string "I wish I was like you.$"
 
 PacifidlogTown_House3_Text_Trader:

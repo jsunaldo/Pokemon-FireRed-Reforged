@@ -12,8 +12,8 @@ SootopolisCity_House3_EventScript_Girl::
 SootopolisCity_House3_Text_TrainerFanClubWasWild:
 	.string "Dedicated fans come over from even\n"
 	.string "outside of HOENN.\p"
-	.string "It was really wild when I went to the\n"
-	.string "TRAINER FAN CLUB in LILYCOVE.$"
+	.string "It was really wild when I went to\n"
+	.string "the TRAINER FAN CLUB in LILYCOVE.$"
 
 SootopolisCity_House3_Text_Woman:
 	.string "SOOTOPOLIS's JUAN has many fans.\p"

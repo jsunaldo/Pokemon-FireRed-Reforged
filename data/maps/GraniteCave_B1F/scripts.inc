@@ -22,4 +22,5 @@ GraniteCaveB1F_Text_DanielDefeated:
 GraniteCaveB1F_Text_DanielPostBattle:
 	.string "You’ve got the spirit of a true\n"
 	.string "adventurer!\p"
-	.string "Keep climbing, and you’ll reach the peak!$"
+	.string "Keep climbing, and you’ll reach the\n"
+	.string "peak!$"

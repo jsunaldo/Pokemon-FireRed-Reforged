@@ -38,8 +38,8 @@ Route107_EventScript_Camron::
 
 Route107_Text_DarrinIntro:
 	.string "Yawn...\p"
-	.string "I must have drifted off to sleep while\n"
-	.string "I was drifting in the waves.$"
+	.string "I must have drifted off to sleep\n"
+	.string "while I was drifting in the waves.$"
 
 Route107_Text_DarrinDefeated:
 	.string "Ahaha, I lost...\n"
@@ -91,8 +91,8 @@ Route107_Text_LisaIntro:
 	.string "and brother!$"
 
 Route107_Text_LisaDefeated:
-	.string "LISA: Awesome.\n"
-	.string "You're in a different class of tough.$"
+	.string "LISA: Awesome. You're in a\n"
+	.string "different class of tough.$"
 
 Route107_Text_LisaPostBattle:
 	.string "LISA: Do you have any friends who\n"
@@ -109,13 +109,13 @@ Route107_Text_RayIntro:
 	.string "2-on-2!$"
 
 Route107_Text_RayDefeated:
-	.string "RAY: Wowee, you're at a higher level\n"
-	.string "than us!$"
+	.string "RAY: Wowee, you're at a higher\n"
+	.string "level than us!$"
 
 Route107_Text_RayPostBattle:
 	.string "RAY: My sister gave me my POKéMON.\n"
-	.string "I raised it, and now it's my important\l"
-	.string "partner!$"
+	.string "I raised it, and now it's my\l"
+	.string "important partner!$"
 
 Route107_Text_RayNotEnoughPokemon:
 	.string "RAY: If you want to battle us,\n"

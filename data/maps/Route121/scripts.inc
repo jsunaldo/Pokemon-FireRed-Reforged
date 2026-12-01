@@ -27,8 +27,8 @@ Route121_EventScript_SafariZoneSign::
 
 Route121_Text_AheadLoomsMtPyre:
 	.string "Ahead looms MT. PYRE…\p"
-	.string "It is a natural monument to the spirits \n"
-	.string "of departed POKéMON…$"
+	.string "It is a natural monument to the\n"
+	.string "spirits of departed POKéMON…$"
 
 Route121_Text_MtPyrePierSign:
 	.string "MT. PYRE PIER\p"
@@ -108,8 +108,8 @@ Route121_Text_KatePostBattle:
 	.string "of them...$"
 
 Route121_Text_KateNotEnoughMons:
-	.string "KATE: If you've only got one POKéMON,\n"
-	.string "we can't battle with you.\p"
+	.string "KATE: If you've only got one\n"
+	.string "POKéMON, we can't battle with you.\p"
 	.string "That would be bullying.$"
 
 Route121_Text_JoyIntro:
@@ -120,8 +120,9 @@ Route121_Text_JoyDefeat:
 	.string "JOY: Please forgive me, KATE!$"
 
 Route121_Text_JoyPostBattle:
-	.string "JOY: Ehehe, I'll have to train with KATE,\n"
-	.string "my senior student partner, again.$"
+	.string "JOY: Ehehe, I'll have to train with\n"
+	.string "KATE, my senior student partner,\l"
+	.string "again.$"
 
 Route121_Text_JoyNotEnoughMons:
 	.string "JOY: You need at least two POKéMON\n"
@@ -150,8 +151,8 @@ Route121_Text_WalterDefeat:
 	.string "Ah, well played.$"
 
 Route121_Text_WalterPostBattle:
-	.string "I would like to circle the globe once\n"
-	.string "again with my POKéMON.$"
+	.string "I would like to circle the globe\n"
+	.string "once again with my POKéMON.$"
 
 Route121_Text_TammyIntro:
 	.string "There are powers beyond our\n"
@@ -166,16 +167,16 @@ Route121_Text_TammyPostBattle:
 	.string "at work there...$"
 
 Route121_Text_JessicaIntro:
-	.string "Stop! Have a good look at my precious\n"
-	.string "POKéMON!$"
+	.string "Stop! Have a good look at my\n"
+	.string "precious POKéMON!$"
 
 Route121_Text_JessicaDefeat:
 	.string "Oh, how dare you!\n"
 	.string "Don't take it so seriously!$"
 
 Route121_Text_JessicaPostBattle:
-	.string "Maybe I'll go catch more POKéMON at\n"
-	.string "the SAFARI.$"
+	.string "Maybe I'll go catch more POKéMON\n"
+	.string "at the SAFARI.$"
 
 Route121_Text_CaleIntro:
 	.string "Can't you see that I have all this\n"
@@ -195,7 +196,8 @@ Route121_Text_CalePostBattle:
 
 Route121_Text_MylesIntro:
 	.string "There's nothing I love more than\n"
-	.string "checking out other people's POKéMON!$"
+	.string "checking out other people's\l"
+	.string "POKéMON!$"
 
 Route121_Text_MylesDefeat:
 	.string "Super awesome!$"
@@ -214,7 +216,8 @@ Route121_Text_PatDefeat:
 
 Route121_Text_PatPostBattle:
 	.string "I raise every POKéMON with the same\n"
-	.string "love and care--I don't pick favorites.$"
+	.string "love and care--I don't pick\l"
+	.string "favorites.$"
 
 Route121_Text_MarcelIntro:
 	.string "My POKéMON have never tasted\n"
@@ -238,5 +241,5 @@ Route121_Text_CristinDefeat:
 	.string "You're horrid!$"
 
 Route121_Text_CristinPostBattle:
-	.string "I didn't expect to lose this easily...\n"
-	.string "I'll win next time!$"
+	.string "I didn't expect to lose this\n"
+	.string "easily... I'll win next time!$"

@@ -28,8 +28,8 @@ RustboroCity_Flat2_2F_EventScript_NinjaBoy_NoRoom::
 	end
 
 RustboroCity_Flat2_2F_Text_DevonWasTinyInOldDays:
-	.string "Way back in the old days, DEVON was just\n"
-	.string "a teeny, tiny company.$"
+	.string "Way back in the old days, DEVON\n"
+	.string "was just a teeny, tiny company.$"
 
 RustboroCity_Flat2_2F_Text_NinjaBoyIntro:
 	.string "My daddy's working at the\n"

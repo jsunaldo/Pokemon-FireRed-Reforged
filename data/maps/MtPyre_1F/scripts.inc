@@ -34,7 +34,8 @@ MtPyre_1F_EventScript_Man::
 MtPyre_1F_Text_ComeToPayRespects:
 	.string "Did you come to pay your respect\n"
 	.string "to the spirits of departed POKéMON?\p"
-	.string "You must care for your POKéMON a lot.$"
+	.string "You must care for your POKéMON a\n"
+	.string "lot.$"
 
 MtPyre_1F_Text_RestingPlaceOfZigzagoon:
 	.string "This is the final resting place of my\n"

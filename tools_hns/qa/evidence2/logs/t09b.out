@@ -1,0 +1,10 @@
+23:41:13 mGBA pid 95921 port 2352
+23:41:33 ('EverGrandeCity_PokemonLeague_1F', 9, 3)
+23:41:37 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa2/shots/t09_a_guard_text.png
+23:41:37 script 1
+23:41:56 after ('EverGrandeCity_PokemonLeague_1F', 9, 3)
+23:41:57 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa2/shots/t09_b_after.png
+23:42:02 after2 ('EverGrandeCity_PokemonLeague_1F', 9, 3)
+23:42:02 PASS t09_guards_refuse_7_badges badges 7, position ('EverGrandeCity_PokemonLeague_1F', 9, 3)
+23:42:41 with 8 ('EverGrandeCity_Hall5', 5, 10) 1
+23:42:42 PASS t09_control_8_badges_admitted position ('EverGrandeCity_Hall5', 5, 10)

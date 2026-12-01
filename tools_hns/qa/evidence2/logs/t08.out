@@ -1,0 +1,20 @@
+23:34:36 mGBA pid 19114 port 2352
+23:35:04 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa2/shots/f_lilycove_page.png
+23:35:21 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa2/shots/f_lilycove_cursor.png
+23:35:21 cursor at (14, 3) mapsec 12 target MAPSEC_LILYCOVE_CITY True
+23:35:31 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa2/shots/f_lilycove_arrived.png
+23:35:31 PASS fly_to_lilycove cursor (14, 3) on 12; arrived LilycoveCity at (24,15)
+23:35:31 PASS t07_fly_hoenn_town ('LilycoveCity', 24, 15)
+23:35:40 PASS t08_save_in_hoenn TrySavingData=1
+23:35:47 mGBA pid 19726 port 2352
+23:35:54 PASS t08_reload_in_hoenn SlateportCity_Harbor (10,13); tickets 1/1; badges {'kanto': 8, 'levelcap': 100, 'trainerflag': 0, 'progress': 81, 'johto': 8, 'hoenn': 0}
+23:36:00 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa2/shots/t08_ship1.png
+23:36:05 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa2/shots/t08_vermilion.png
+23:36:05 ('VermilionCity', 23, 32)
+23:36:05 PASS t08_ship_back_vermilion ('VermilionCity', 23, 32)
+23:36:16 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa2/shots/f_goldenrod_page.png
+23:36:32 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa2/shots/f_goldenrod_cursor.png
+23:36:32 cursor at (7, 8) mapsec 206 target MAPSEC_GOLDENROD_CITY True
+23:36:41 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa2/shots/f_goldenrod_arrived.png
+23:36:41 PASS fly_to_goldenrod cursor (7, 8) on 206; arrived GoldenrodCity at (28,37)
+23:36:41 PASS t08_fly_johto_after_reload ('GoldenrodCity', 28, 37)

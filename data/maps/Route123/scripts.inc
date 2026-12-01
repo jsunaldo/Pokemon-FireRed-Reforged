@@ -147,8 +147,8 @@ Route123_EventScript_Davis::
 	end
 
 Route123_Text_WendyIntro:
-	.string "Want to determine how strong you are?\n"
-	.string "I'll be the test!$"
+	.string "Want to determine how strong you\n"
+	.string "are? I'll be the test!$"
 
 Route123_Text_WendyDefeat:
 	.string "You passed with flying colors!$"
@@ -160,8 +160,8 @@ Route123_Text_WendyPostBattle:
 Route123_Text_BraxtonIntro:
 	.string "You seem to have a big collection\n"
 	.string "of GYM BADGES.\p"
-	.string "Let me see if you're actually worthy of\n"
-	.string "those BADGES!$"
+	.string "Let me see if you're actually\n"
+	.string "worthy of those BADGES!$"
 
 Route123_Text_BraxtonDefeat:
 	.string "Oh, you're worthy, all right!$"
@@ -183,8 +183,8 @@ Route123_Text_VioletPostBattle:
 	.string "with uplifting fragrances.$"
 
 Route123_Text_YukiIntro:
-	.string "YUKI: Okay!\n"
-	.string "We're beating the TRAINER's POKéMON!$"
+	.string "YUKI: Okay! We're beating the\n"
+	.string "TRAINER's POKéMON!$"
 
 Route123_Text_YukiDefeat:
 	.string "YUKI: Uh-oh, we lost.$"
@@ -234,8 +234,8 @@ Route123_Text_JackiDefeat:
 	.string "Overwhelmed!$"
 
 Route123_Text_JackiPostBattle:
-	.string "We all have psychic powers.\n"
-	.string "We've just forgotten how to use them.$"
+	.string "We all have psychic powers. We've\n"
+	.string "just forgotten how to use them.$"
 
 Route123_Text_KindraIntro:
 	.string "MT. PYRE...\n"
@@ -256,8 +256,8 @@ Route123_Text_JonasIntro:
 	.string "landed in my trap!$"
 
 Route123_Text_JonasDefeat:
-	.string "If you don't lose, how am I supposed\n"
-	.string "to have fun playing ninja?$"
+	.string "If you don't lose, how am I\n"
+	.string "supposed to have fun playing ninja?$"
 
 Route123_Text_JonasPostBattle:
 	.string "I'm going to ambush a weaker-looking\n"
@@ -284,8 +284,9 @@ Route123_Text_EdDefeat:
 	.string "I kind of like your POKéMON.$"
 
 Route123_Text_EdPostBattle:
-	.string "Hehe, I'm swiping your battling ideas!\n"
-	.string "I think they'll make me better.$"
+	.string "Hehe, I'm swiping your battling\n"
+	.string "ideas! I think they'll make me\l"
+	.string "better.$"
 
 Route123_Text_FernandoIntro:
 	.string "I'll turn your lights out while\n"
@@ -306,7 +307,8 @@ Route123_Text_AlbertoIntro:
 	.string "They're the best!$"
 
 Route123_Text_AlbertoDefeat:
-	.string "Even in defeat, BIRD POKéMON are cool!$"
+	.string "Even in defeat, BIRD POKéMON are\n"
+	.string "cool!$"
 
 Route123_Text_AlbertoPostBattle:
 	.string "I gather BIRD POKéMON feathers that\n"
@@ -334,8 +336,8 @@ Route123_Text_JazmynDefeat:
 	.string "There goes my confidence...$"
 
 Route123_Text_JazmynPostBattle:
-	.string "They say that you can't judge a person\n"
-	.string "by their appearance.\p"
+	.string "They say that you can't judge a\n"
+	.string "person by their appearance.\p"
 	.string "But often, their looks don't lie...$"
 
 Route123_Text_DavisIntro:

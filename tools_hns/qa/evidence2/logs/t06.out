@@ -1,0 +1,5 @@
+23:30:48 mGBA pid 17195 port 2352
+23:31:25 PASS t06_door_LittlerootTown door animation task seen in 8 polls, entered LittlerootTown_ProfessorBirchsLab
+23:31:38 PASS t06_door_RustboroCity door animation task seen in 6 polls, entered RustboroCity_PokemonCenter_1F
+23:31:50 PASS t06_door_MauvilleCity door animation task seen in 10 polls, entered MauvilleCity_PokemonCenter_1F
+23:32:02 PASS t06_door_LilycoveCity door animation task seen in 10 polls, entered LilycoveCity_DepartmentStore_1F

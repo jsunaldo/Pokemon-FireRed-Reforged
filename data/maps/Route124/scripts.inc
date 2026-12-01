@@ -94,7 +94,8 @@ Route124_Text_RolandDefeat:
 Route124_Text_RolandPostBattle:
 	.string "I'm getting chilled...\n"
 	.string "I've been in the water too long...\p"
-	.string "I wish I could ride a POKéMON like you...$"
+	.string "I wish I could ride a POKéMON like\n"
+	.string "you...$"
 
 Route124_Text_JennyIntro:
 	.string "If you just float in the sea like\n"
@@ -124,8 +125,8 @@ Route124_Text_GracePostBattle:
 
 Route124_Text_ChadIntro:
 	.string "Fufufufu... I dive deep underwater\n"
-	.string "to go deep under cover.\l"
-	.string "Plumbing the depths is where I excel!$"
+	.string "to go deep under cover. Plumbing\l"
+	.string "the depths is where I excel!$"
 
 Route124_Text_ChadDefeat:
 	.string "Glub, glub, glub...\n"
@@ -138,10 +139,10 @@ Route124_Text_ChadPostBattle:
 
 Route124_Text_LilaIntro:
 	.string "LILA: Sigh...\p"
-	.string "Here I am in the sea, but who's with me?\n"
-	.string "My little brother!\p"
-	.string "Let's battle so I won't have to dwell\n"
-	.string "on that!$"
+	.string "Here I am in the sea, but who's\n"
+	.string "with me? My little brother!\p"
+	.string "Let's battle so I won't have to\n"
+	.string "dwell on that!$"
 
 Route124_Text_LilaDefeat:
 	.string "LILA: ROY! It's your fault we lost!\n"
@@ -157,7 +158,8 @@ Route124_Text_LilaNotEnoughMons:
 	.string "Not unless you have two POKéMON.$"
 
 Route124_Text_RoyIntro:
-	.string "ROY: My big sister is tough at POKéMON!\p"
+	.string "ROY: My big sister is tough at\n"
+	.string "POKéMON!\p"
 	.string "Don't cry when you lose!$"
 
 Route124_Text_RoyDefeat:

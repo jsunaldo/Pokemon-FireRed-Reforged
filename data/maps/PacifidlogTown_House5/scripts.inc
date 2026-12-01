@@ -26,16 +26,17 @@ PacifidlogTown_House5_Text_MirageIslandAppearDependingOnWeather:
 	.string "disappearing?$"
 
 PacifidlogTown_House5_Text_OldWoman:
-	.string "I heard some people talking about how\n"
-	.string "time doesn't flow the same everywhere.\p"
-	.string "They say clocks can do funny things. I\n"
-	.string "tried staring at my clock once, but\l"
-	.string "nothing happened.$"
+	.string "I heard some people talking about\n"
+	.string "how time doesn't flow the same\l"
+	.string "everywhere.\p"
+	.string "They say clocks can do funny\n"
+	.string "things. I tried staring at my clock\l"
+	.string "once, but nothing happened.$"
 
 PacifidlogTown_House5_Text_OldMan:
 	.string "The waves are quietest at sunrise…\n"
-	.string "calm at the turn of day… and still again\l"
-	.string "at night fall.\p"
+	.string "calm at the turn of day… and still\l"
+	.string "again at night fall.\p"
 	.string "It all feels like a peaceful dance,\n"
 	.string "doesn't it?\p"
 	.string "I've always thought MIRAGE ISLAND\n"

@@ -40,8 +40,8 @@ Route115_EventScript_MeteorFallsSign::
 Route115_Text_NeverKnowWhenCavePokemonWillAppear:
 	.string "Exploring a cave isn't like walking\n"
 	.string "on a road.\p"
-	.string "You never know when wild POKéMON will\n"
-	.string "appear. It's full of suspense.$"
+	.string "You never know when wild POKéMON\n"
+	.string "will appear. It's full of suspense.$"
 
 Route115_Text_RouteSignRustboro:
 	.string "ROUTE 115\n"
@@ -111,8 +111,8 @@ Route115_Text_TimothyDefeat:
 	.string "I'd imagined!$"
 
 Route115_Text_TimothyPostBattle:
-	.string "There is no such thing as a born genius.\n"
-	.string "It all depends on effort!\l"
+	.string "There is no such thing as a born\n"
+	.string "genius. It all depends on effort!\l"
 	.string "That is what I believe...$"
 
 Route115_Text_NobIntro:
@@ -124,13 +124,15 @@ Route115_Text_NobDefeat:
 	.string "My head is busted!$"
 
 Route115_Text_NobPostBattle:
-	.string "I've been teaching my POKéMON karate.\p"
-	.string "It looks like they'll get a lot better\n"
-	.string "than me. I'm excited about that.$"
+	.string "I've been teaching my POKéMON\n"
+	.string "karate.\p"
+	.string "It looks like they'll get a lot\n"
+	.string "better than me. I'm excited about\l"
+	.string "that.$"
 
 Route115_Text_CyndyIntro:
-	.string "This beach is my secret training spot!\n"
-	.string "Don't come butting in!$"
+	.string "This beach is my secret training\n"
+	.string "spot! Don't come butting in!$"
 
 Route115_Text_CyndyDefeat:
 	.string "I haven't trained enough!$"
@@ -173,8 +175,8 @@ Route115_Text_KyraDefeat:
 	.string "Gasp, gasp...$"
 
 Route115_Text_KyraPostBattle:
-	.string "I made the mistake of trying to battle\n"
-	.string "while running!\p"
+	.string "I made the mistake of trying to\n"
+	.string "battle while running!\p"
 	.string "I should take a run to calm down...$"
 
 Route115_Text_JaidenIntro:
@@ -223,4 +225,5 @@ Route115_Text_MarleneDefeat:
 
 Route115_Text_MarlenePostBattle:
 	.string "I was meditating with my POKéMON.\n"
-	.string "But this place isn't very peaceful...$"
+	.string "But this place isn't very\l"
+	.string "peaceful...$"

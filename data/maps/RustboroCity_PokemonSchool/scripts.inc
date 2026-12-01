@@ -64,9 +64,9 @@ RustboroCity_PokemonSchool_EventScript_StudentNotebook::
 	end
 
 RustboroCity_PokemonSchool_Text_TradingRightNow:
-	.string "Wild SPOINK make me too dizzy to go to\n"
-	.string "ROUTE 116, so I'm trading POKéMON with\l"
-	.string "my friend right now.$"
+	.string "Wild SPOINK make me too dizzy to\n"
+	.string "go to ROUTE 116, so I'm trading\l"
+	.string "POKéMON with my friend right now.$"
 
 RustboroCity_PokemonSchool_Text_AlwaysWantedSeedot:
 	.string "I always wanted SEEDOT, but I\n"
@@ -75,9 +75,9 @@ RustboroCity_PokemonSchool_Text_AlwaysWantedSeedot:
 
 RustboroCity_PokemonSchool_Text_PokemontCantUseManMadeItems:
 	.string "I hear some trainers used to trade\n"
-	.string "POKéMON to evolve them, but nowadays\l"
-	.string "using an item or leveling them up is all\l"
-	.string "they need.$"
+	.string "POKéMON to evolve them, but\l"
+	.string "nowadays using an item or leveling\l"
+	.string "them up is all they need.$"
 
 RustboroCity_PokemonSchool_Text_PokemonHealItselfWithBerry:
 	.string "POKéMON moves deal damage based\n"
@@ -137,8 +137,8 @@ RustboroCity_PokemonSchool_Text_SignStub0:
 
 RustboroCity_PokemonSchool_Text_SignStub1:
 	.string "PARALYSIS\p"
-	.string "A paralyzed POKéMON may be unable to\n"
-	.string "move, and its SPEED drops.\p"
+	.string "A paralyzed POKéMON may be unable\n"
+	.string "to move, and its SPEED drops.\p"
 	.string "A PARALYZ HEAL cures it.$"
 
 RustboroCity_PokemonSchool_Text_SignStub2:

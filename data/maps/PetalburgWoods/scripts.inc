@@ -58,28 +58,30 @@ PetalburgWoods_EventScript_Sign2::
 PetalburgWoods_Text_StayOutOfTallGrass:
 	.string "Yo, there!\n"
 	.string "Your POKéMON doing okay?\p"
-	.string "If your POKéMON are weak and you want\n"
-	.string "to avoid battles, you should stay out\l"
-	.string "of tall grass.$"
+	.string "If your POKéMON are weak and you\n"
+	.string "want to avoid battles, you should\l"
+	.string "stay out of tall grass.$"
 
 PetalburgWoods_Text_HiddenItemsExplanation:
 	.string "Sometimes, there are things on the\n"
 	.string "ground even if you can't see them.\p"
-	.string "That's why I always check where I'm\n"
-	.string "walking.$"
+	.string "That's why I always check where\n"
+	.string "I'm walking.$"
 
 PetalburgWoods_Text_TrainerTipsExperience:
 	.string "TRAINER TIPS\p"
 	.string "Any POKéMON that appears even once\n"
-	.string "in a battle is awarded EXP Points and EVs.\p"
-	.string "If a POKéMON is too high level to earn\n"
-	.string "EXP Points, it can't earn EVs either.$"
+	.string "in a battle is awarded EXP Points\l"
+	.string "and EVs.\p"
+	.string "If a POKéMON is too high level to\n"
+	.string "earn EXP Points, it can't earn EVs\l"
+	.string "either.$"
 
 PetalburgWoods_Text_TrainerTipsPP:
 	.string "TRAINER TIPS\p"
-	.string "In battle, you can quickly check your\n"
-	.string "moves' power and effects with the\l"
-	.string "START Button.$"
+	.string "In battle, you can quickly check\n"
+	.string "your moves' power and effects with\l"
+	.string "the START Button.$"
 
 PetalburgWoods_EventScript_Lyle::
 	trainerbattle_single TRAINER_HR_LYLE, PetalburgWoods_Text_GoBugPokemonTeam, PetalburgWoods_Text_ICouldntWin

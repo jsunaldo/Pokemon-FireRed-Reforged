@@ -36,8 +36,8 @@ PetalburgCity_EventScript_WallyHouseSign::
 PetalburgCity_Text_FullPartyExplanation:
 	.string "Let's say you have six POKéMON.\n"
 	.string "If you catch another one…\p"
-	.string "It is automatically sent to a STORAGE\n"
-	.string "BOX over a PC connection.$"
+	.string "It is automatically sent to a\n"
+	.string "STORAGE BOX over a PC connection.$"
 
 PetalburgCity_Text_AreYouRookieTrainer:
 	.string "Hiya! Are you a TRAINER?\p"

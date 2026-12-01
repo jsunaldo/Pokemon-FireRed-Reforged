@@ -157,13 +157,13 @@ Route114_Text_LennyDefeat:
 	.string "Yodelayhihoo!$"
 
 Route114_Text_LennyPostBattle:
-	.string "When I was a wee tyke, I believed there\n"
-	.string "was someone copying me and shouting\l"
-	.string "back, “Yodelayhihoo.”$"
+	.string "When I was a wee tyke, I believed\n"
+	.string "there was someone copying me and\l"
+	.string "shouting back, “Yodelayhihoo.”$"
 
 Route114_Text_LucasIntro:
-	.string "If you're not prepared, you shouldn't\n"
-	.string "be up in the mountains!$"
+	.string "If you're not prepared, you\n"
+	.string "shouldn't be up in the mountains!$"
 
 Route114_Text_LucasDefeat:
 	.string "The mountains are unforgiving...$"
@@ -174,7 +174,8 @@ Route114_Text_LucasPostBattle:
 
 Route114_Text_ShaneIntro:
 	.string "Camping's fun! You can fish, roast\n"
-	.string "marshmallows, and tell spooky stories!\p"
+	.string "marshmallows, and tell spooky\l"
+	.string "stories!\p"
 	.string "But the best of all are the POKéMON\n"
 	.string "battles!$"
 
@@ -204,8 +205,9 @@ Route114_Text_SteveDefeat:
 	.string "M-My POKéMON...$"
 
 Route114_Text_StevePostBattle:
-	.string "A big body that's all lumpy and hard,\n"
-	.string "enormous horns, and vicious fangs...\p"
+	.string "A big body that's all lumpy and\n"
+	.string "hard, enormous horns, and vicious\l"
+	.string "fangs...\p"
 	.string "Ufufufufu...\n"
 	.string "I wish I had a POKéMON like that...$"
 
@@ -225,12 +227,13 @@ Route114_Text_NolanPostBattle:
 	.string "away from fishing or POKéMON.$"
 
 Route114_Text_ClaudeIntro:
-	.string "If we were fishing, you wouldn't stand\n"
-	.string "a chance against me.\l"
-	.string "So, bring on your POKéMON!$"
+	.string "If we were fishing, you wouldn't\n"
+	.string "stand a chance against me. So,\l"
+	.string "bring on your POKéMON!$"
 
 Route114_Text_ClaudeDefeat:
-	.string "If we were fishing, I would've won...$"
+	.string "If we were fishing, I would've\n"
+	.string "won...$"
 
 Route114_Text_ClaudePostBattle:
 	.string "I think I'll try my luck at landing\n"
@@ -246,8 +249,8 @@ Route114_Text_BernieDefeat:
 	.string "Thanks for dousing my fire!$"
 
 Route114_Text_BerniePostBattle:
-	.string "You really do have to be careful with\n"
-	.string "any sort of fire in a forest.\p"
+	.string "You really do have to be careful\n"
+	.string "with any sort of fire in a forest.\p"
 	.string "Don't ever underestimate the power\n"
 	.string "of fire.$"
 
@@ -267,9 +270,9 @@ Route114_Text_IvyNotEnoughMons:
 	.string "I think it must feel lonesome.$"
 
 Route114_Text_TyraIntro:
-	.string "TYRA: Well, sure.\n"
-	.string "I'm in the mood for it.\l"
-	.string "I'll teach you a little about POKéMON.$"
+	.string "TYRA: Well, sure. I'm in the mood\n"
+	.string "for it. I'll teach you a little\l"
+	.string "about POKéMON.$"
 
 Route114_Text_TyraDefeat:
 	.string "TYRA: What an amazing battle style!$"
@@ -279,9 +282,9 @@ Route114_Text_TyraPostBattle:
 	.string "about POKéMON.$"
 
 Route114_Text_TyraNotEnoughMons:
-	.string "TYRA: Giggle...\n"
-	.string "If you want to battle with us, just one\l"
-	.string "POKéMON isn't enough!$"
+	.string "TYRA: Giggle... If you want to\n"
+	.string "battle with us, just one POKéMON\l"
+	.string "isn't enough!$"
 
 Route114_Text_CharlotteIntro:
 	.string "Me!\n"

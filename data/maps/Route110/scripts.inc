@@ -95,14 +95,16 @@ Route110_Text_BikeTechniques:
 	.string "Learning techniques will make BIKE\n"
 	.string "riding even more fun.\p"
 	.string "There are some places that you can\n"
-	.string "reach only by using a BIKE technique.$"
+	.string "reach only by using a BIKE\l"
+	.string "technique.$"
 
 Route110_Text_WalkOnTheLowRoad:
 	.string "I don't have a BIKE, so I'll take\n"
 	.string "a leisurely walk on the low road.$"
 
 Route110_Text_YouGotBikeFromRydel:
-	.string "Oh, hey, you got that BIKE from RYDEL!\p"
+	.string "Oh, hey, you got that BIKE from\n"
+	.string "RYDEL!\p"
 	.string "Oh, it's glaringly obvious.\n"
 	.string "It says right on your bike…\p"
 	.string "RYDEL, RYDEL, RYDEL, RYDEL, RYDEL,\n"
@@ -119,7 +121,8 @@ Route110_Text_YouGotBikeFromRydel:
 	.string "the place--it's good advertising!$"
 
 Route110_Text_TwoRoads:
-	.string "The two roads, one above, one below…\p"
+	.string "The two roads, one above, one\n"
+	.string "below…\p"
 	.string "A road each for people and POKéMON.\n"
 	.string "Perhaps that is right and fair.$"
 
@@ -164,9 +167,9 @@ Route110_Text_TrainerTipsPrlzSleep:
 
 Route110_Text_TrainerTipsRegisterItems:
 	.string "TRAINER TIPS\p"
-	.string "The items in the BAG can be reorganized\n"
-	.string "by pressing SELECT, or sorted by\l"
-	.string "pressing START.$"
+	.string "The items in the BAG can be\n"
+	.string "reorganized by pressing SELECT, or\l"
+	.string "sorted by pressing START.$"
 
 Route110_Text_TrickHouseSign:
 	.string "“Three steps {RIGHT_ARROW} and two steps {UP_ARROW}\n"
@@ -261,13 +264,15 @@ Route110_Text_AnthonyDefeated:
 	.string "Crash and burn!$"
 
 Route110_Text_AnthonyPostBattle:
-	.string "Speed alone won't let me win at POKéMON.\n"
-	.string "I need to reconsider this...$"
+	.string "Speed alone won't let me win at\n"
+	.string "POKéMON. I need to reconsider\l"
+	.string "this...$"
 
 Route110_Text_AbigailIntro:
 	.string "The triathlon is hard in the extreme.\p"
-	.string "You have to complete the three events\n"
-	.string "of swimming, cycling, and running.$"
+	.string "You have to complete the three\n"
+	.string "events of swimming, cycling, and\l"
+	.string "running.$"
 
 Route110_Text_AbigailDefeated:
 	.string "POKéMON battles are hard, too!$"
@@ -277,7 +282,8 @@ Route110_Text_AbigailPostBattle:
 	.string "It's important to get proper rest.$"
 
 Route110_Text_BenjaminIntro:
-	.string "Don't panic if your BIKE's going fast!$"
+	.string "Don't panic if your BIKE's going\n"
+	.string "fast!$"
 
 Route110_Text_BenjaminDefeated:
 	.string "I shouldn't panic during POKéMON\n"
@@ -285,14 +291,16 @@ Route110_Text_BenjaminDefeated:
 
 Route110_Text_BenjaminPostBattle:
 	.string "There's no need to panic or stress.\n"
-	.string "Take it easy. There's plenty of time.$"
+	.string "Take it easy. There's plenty of\l"
+	.string "time.$"
 
 Route110_Text_EdwardIntro:
 	.string "I have foreseen your intentions!\n"
 	.string "I cannot possibly lose!$"
 
 Route110_Text_EdwardDefeated:
-	.string "I failed to prophesize my own demise!$"
+	.string "I failed to prophesize my own\n"
+	.string "demise!$"
 
 Route110_Text_EdwardPostBattle:
 	.string "I see your future...\p"
@@ -307,9 +315,9 @@ Route110_Text_JaclynDefeated:
 	.string "I wondrously lost!$"
 
 Route110_Text_JaclynPostBattle:
-	.string "You managed to win only because it was\n"
-	.string "a wonder! Yes, a wonder!\l"
-	.string "Don't think you can win all the time!$"
+	.string "You managed to win only because it\n"
+	.string "was a wonder! Yes, a wonder! Don't\l"
+	.string "think you can win all the time!$"
 
 Route110_Text_EdwinIntro:
 	.string "Could I see your POKéMON?\n"
@@ -320,8 +328,9 @@ Route110_Text_EdwinDefeated:
 	.string "my collection...$"
 
 Route110_Text_EdwinPostBattle:
-	.string "When I see a POKéMON that I don't know,\n"
-	.string "my passion as a collector is ignited!$"
+	.string "When I see a POKéMON that I don't\n"
+	.string "know, my passion as a collector is\l"
+	.string "ignited!$"
 
 Route110_Text_DaleIntro:
 	.string "Hey!\n"
@@ -336,8 +345,8 @@ Route110_Text_DalePostBattle:
 	.string "You have to focus on the floater.$"
 
 Route110_Text_JacobIntro:
-	.string "Whoa! Watch it!\n"
-	.string "I guess you're not used to BIKE racing.$"
+	.string "Whoa! Watch it! I guess you're not\n"
+	.string "used to BIKE racing.$"
 
 Route110_Text_JacobDefeated:
 	.string "Whoa!\n"
@@ -349,37 +358,39 @@ Route110_Text_JacobPostBattle:
 	.string "Inspect your BIKE for problems!$"
 
 Route110_Text_TimmyIntro:
-	.string "I found some cool POKéMON in the grass\n"
-	.string "around here!$"
+	.string "I found some cool POKéMON in the\n"
+	.string "grass around here!$"
 
 Route110_Text_TimmyDefeated:
 	.string "Being cool isn't enough to win...$"
 
 Route110_Text_TimmyPostBattle:
-	.string "It's hard to battle with POKéMON you\n"
-	.string "just caught.$"
+	.string "It's hard to battle with POKéMON\n"
+	.string "you just caught.$"
 
 Route110_Text_IsabelIntro:
-	.string "Ahahaha! I would go anywhere to show\n"
-	.string "off my delightful POKéMON.$"
+	.string "Ahahaha! I would go anywhere to\n"
+	.string "show off my delightful POKéMON.$"
 
 Route110_Text_IsabelDefeated:
 	.string "Oh, dear, this won't do.$"
 
 Route110_Text_IsabelPostBattle:
-	.string "Rather than battling, perhaps I should\n"
-	.string "show off my POKéMON at the FAN CLUB.$"
+	.string "Rather than battling, perhaps I\n"
+	.string "should show off my POKéMON at the\l"
+	.string "FAN CLUB.$"
 
 Route110_Text_KalebIntro:
-	.string "When cute POKéMON help each other...\n"
-	.string "You won't see a more adorable sight!$"
+	.string "When cute POKéMON help each\n"
+	.string "other... You won't see a more\l"
+	.string "adorable sight!$"
 
 Route110_Text_KalebDefeated:
 	.string "Have you no compassion or pity?$"
 
 Route110_Text_KalebPostBattle:
-	.string "Okay, okay, you've done the best you\n"
-	.string "could, my pretties.$"
+	.string "Okay, okay, you've done the best\n"
+	.string "you could, my pretties.$"
 
 Route110_Text_AlyssaIntro:
 	.string "I fell off CYCLING ROAD...\p"
@@ -395,8 +406,8 @@ Route110_Text_AlyssaPostBattle:
 	.string "This is so humiliating for me!$"
 
 Route110_Text_JosephIntro:
-	.string "Okay! Full-throttle time! If you can't\n"
-	.string "groove, you get left behind!$"
+	.string "Okay! Full-throttle time! If you\n"
+	.string "can't groove, you get left behind!$"
 
 Route110_Text_JosephDefeated:
 	.string "You got into the groove all right...$"

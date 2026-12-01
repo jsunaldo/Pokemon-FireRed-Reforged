@@ -61,8 +61,8 @@ Route127_Text_CamdenDefeat:
 	.string "Awawawawawa...$"
 
 Route127_Text_CamdenPostBattle:
-	.string "A well-played match leaves me feeling\n"
-	.string "refreshed and serene.$"
+	.string "A well-played match leaves me\n"
+	.string "feeling refreshed and serene.$"
 
 Route127_Text_DonnyIntro:
 	.string "Do you have a rival whom you just\n"
@@ -73,9 +73,9 @@ Route127_Text_DonnyDefeat:
 	.string "I hate losing!$"
 
 Route127_Text_DonnyPostBattle:
-	.string "If you have a rival, don't you get the\n"
-	.string "feeling that you have to keep getting\l"
-	.string "better?$"
+	.string "If you have a rival, don't you get\n"
+	.string "the feeling that you have to keep\l"
+	.string "getting better?$"
 
 Route127_Text_JonahIntro:
 	.string "Through fishing, I have attained a\n"
@@ -123,8 +123,8 @@ Route127_Text_AidanDefeat:
 Route127_Text_AidanPostBattle:
 	.string "There're lots of diving spots in\n"
 	.string "the sea around here.\p"
-	.string "You can spot them easily from the sky\n"
-	.string "because of their darker color.$"
+	.string "You can spot them easily from the\n"
+	.string "sky because of their darker color.$"
 
 Route127_Text_KojiIntro:
 	.string "Run in your bare feet.\n"
@@ -135,17 +135,18 @@ Route127_Text_KojiDefeat:
 	.string "I got a pebble under a toenail!$"
 
 Route127_Text_KojiPostBattle:
-	.string "Going barefoot feels great.\n"
-	.string "But your RUNNING SHOES are cool, too.$"
+	.string "Going barefoot feels great. But\n"
+	.string "your RUNNING SHOES are cool, too.$"
 
 Route127_Text_AthenaIntro:
-	.string "We should have a slow and methodical\n"
-	.string "match.$"
+	.string "We should have a slow and\n"
+	.string "methodical match.$"
 
 Route127_Text_AthenaDefeat:
 	.string "You didn't give me the chance to\n"
 	.string "do any strategizing.$"
 
 Route127_Text_AthenaPostBattle:
-	.string "When I'm surrounded by the blue sea\n"
-	.string "and sky, it feels as if time slows down.$"
+	.string "When I'm surrounded by the blue\n"
+	.string "sea and sky, it feels as if time\l"
+	.string "slows down.$"

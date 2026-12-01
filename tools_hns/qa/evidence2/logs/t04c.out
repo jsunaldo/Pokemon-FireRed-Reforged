@@ -1,0 +1,12 @@
+23:24:35 mGBA pid 13826 port 2352
+23:24:51 grass tiles 143 [(8, 2), (9, 2), (10, 2), (36, 2), (37, 2)]
+23:24:51 pair (8, 2)
+23:25:11 wild? 1 [286, 0] [3, 0]
+23:25:11 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa2/shots/t04_c_wild.png
+23:25:11 wild music [424] [['MUS_HOENN_VS_WILD']]
+23:25:11 PASS t07_hoenn_wild_music wild species [286] music [['MUS_HOENN_VS_WILD']]
+23:25:39 Roxanne [248, 334, 142, 389, 391, 320] [81, 81, 81, 81, 81, 81] ([426], [['MUS_HOENN_VS_GYM_LEADER']])
+23:25:40 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa2/shots/t05_a_roxanne.png
+23:26:35 badge 1 {'kanto': 8, 'levelcap': 100, 'trainerflag': 0, 'progress': 82, 'johto': 8, 'hoenn': 1}
+23:26:35 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa2/shots/t05_b_after.png
+23:26:36 PASS t05_roxanne_badge Roxanne ace [81, 81, 81, 81, 81, 81], leader music True, badge flag 1, hoenn badges 1

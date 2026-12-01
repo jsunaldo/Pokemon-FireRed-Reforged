@@ -30,8 +30,9 @@ LilycoveCity_DepartmentStore_5F_EventScript_Woman::
 	end
 
 LilycoveCity_DepartmentStore_5F_Text_GettingDollInsteadOfPokemon:
-	.string "I'm not big enough to raise POKéMON,\n"
-	.string "so I'm getting a cute DOLL instead.$"
+	.string "I'm not big enough to raise\n"
+	.string "POKéMON, so I'm getting a cute\l"
+	.string "DOLL instead.$"
 
 LilycoveCity_DepartmentStore_5F_Text_PlaceFullOfCuteDolls:
 	.string "This place is full of cute DOLLS.\p"

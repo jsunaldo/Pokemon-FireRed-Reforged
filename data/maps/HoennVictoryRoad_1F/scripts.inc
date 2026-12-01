@@ -36,8 +36,9 @@ VictoryRoad_1F_EventScript_Quincy::
 	end
 
 VictoryRoad_1F_Text_EdgarIntro:
-	.string "I've made it this far a couple times,\n"
-	.string "but the last stretch is so long...$"
+	.string "I've made it this far a couple\n"
+	.string "times, but the last stretch is so\l"
+	.string "long...$"
 
 VictoryRoad_1F_Text_EdgarDefeat:
 	.string "My dream ends here again...$"
@@ -59,8 +60,8 @@ VictoryRoad_1F_Text_HopePostBattle:
 	.string "becoming the CHAMPION.$"
 
 VictoryRoad_1F_Text_AlbertIntro:
-	.string "I didn't come all this way to lose now.\n"
-	.string "That possibility doesn't exist!$"
+	.string "I didn't come all this way to lose\n"
+	.string "now. That possibility doesn't exist!$"
 
 VictoryRoad_1F_Text_AlbertDefeat:
 	.string "Impossible...\n"

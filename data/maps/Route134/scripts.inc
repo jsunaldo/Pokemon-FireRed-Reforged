@@ -66,8 +66,9 @@ Route134_Text_JackDefeat:
 	.string "Aiyeeeeh!$"
 
 Route134_Text_JackPostBattle:
-	.string "I think POKéMON enjoy the fast-running\n"
-	.string "currents around these parts.$"
+	.string "I think POKéMON enjoy the\n"
+	.string "fast-running currents around these\l"
+	.string "parts.$"
 
 Route134_Text_LaurelIntro:
 	.string "My LUVDISC are looking for a fun\n"
@@ -81,8 +82,8 @@ Route134_Text_LaurelPostBattle:
 	.string "the SCALES of LUVDISC.$"
 
 Route134_Text_AaronIntro:
-	.string "The savage tide in this area serves to\n"
-	.string "make us stronger than ever.$"
+	.string "The savage tide in this area serves\n"
+	.string "to make us stronger than ever.$"
 
 Route134_Text_AaronDefeat:
 	.string "I willingly concede defeat.$"
@@ -94,15 +95,15 @@ Route134_Text_AaronPostBattle:
 	.string "It will definitely toughen you up!$"
 
 Route134_Text_AlexIntro:
-	.string "Okeydokey! That's enough rest, gang!\n"
-	.string "It's time for a match!$"
+	.string "Okeydokey! That's enough rest,\n"
+	.string "gang! It's time for a match!$"
 
 Route134_Text_AlexDefeat:
 	.string "Tuckered out again...$"
 
 Route134_Text_AlexPostBattle:
-	.string "My BIRD POKéMON get tired quickly after\n"
-	.string "a long flight...$"
+	.string "My BIRD POKéMON get tired quickly\n"
+	.string "after a long flight...$"
 
 Route134_Text_HitoshiIntro:
 	.string "You're a POKéMON TRAINER.\n"
@@ -113,16 +114,17 @@ Route134_Text_HitoshiDefeat:
 	.string "... ... ... ... ... ...$"
 
 Route134_Text_HitoshiPostBattle:
-	.string "It was I who challenged you, and yet\n"
-	.string "I lost. I am deeply shamed...$"
+	.string "It was I who challenged you, and\n"
+	.string "yet I lost. I am deeply shamed...$"
 
 Route134_Text_MarleyIntro:
 	.string "Can your POKéMON dodge our\n"
 	.string "lightning-quick attacks?$"
 
 Route134_Text_MarleyDefeat:
-	.string "I never knew such a technique existed!\n"
-	.string "You've defeated us thoroughly.$"
+	.string "I never knew such a technique\n"
+	.string "existed! You've defeated us\l"
+	.string "thoroughly.$"
 
 Route134_Text_MarleyPostBattle:
 	.string "I haven't lost my passion for speed.\n"
@@ -153,8 +155,8 @@ Route134_Text_ReynaDefeat:
 Route134_Text_ReynaPostBattle:
 	.string "Haha!\n"
 	.string "You won, all right!\p"
-	.string "I'll work my way back up by taking on\n"
-	.string "TRAINERS I happen to meet!$"
+	.string "I'll work my way back up by taking\n"
+	.string "on TRAINERS I happen to meet!$"
 
 Route134_Text_HudsonIntro:
 	.string "Listen, have you seen another SAILOR\n"

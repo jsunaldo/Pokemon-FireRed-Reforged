@@ -70,10 +70,11 @@ MtChimney_Text_TabithaPostBattle:
 	.string "isn't finished yet!$"
 
 MtChimney_Text_Grunt2Intro:
-	.string "We of TEAM MAGMA are working hard for\n"
-	.string "everyone's sake.\p"
-	.string "Like, if that thing's power made more\n"
-	.string "land, there'd be more places to live.\p"
+	.string "We of TEAM MAGMA are working hard\n"
+	.string "for everyone's sake.\p"
+	.string "Like, if that thing's power made\n"
+	.string "more land, there'd be more places\l"
+	.string "to live.\p"
 	.string "Everyone'd be happy!$"
 
 MtChimney_Text_Grunt2Defeat:
@@ -81,8 +82,8 @@ MtChimney_Text_Grunt2Defeat:
 	.string "What do you mean I lost?$"
 
 MtChimney_Text_Grunt2PostBattle:
-	.string "Our BOSS says, “It will make everyone\n"
-	.string "happy.”\p"
+	.string "Our BOSS says, “It will make\n"
+	.string "everyone happy.”\p"
 	.string "But why does everyone keep getting\n"
 	.string "in our way?$"
 
@@ -122,8 +123,8 @@ MtChimney_Text_SheilaPostBattle:
 	.string "Like I said, I've finally made it to\n"
 	.string "MT. CHIMNEY. It would be a shame if\l"
 	.string "I only do a little sightseeing...\p"
-	.string "I want to get in some battles and buy\n"
-	.string "COOKIES as souvenirs.$"
+	.string "I want to get in some battles and\n"
+	.string "buy COOKIES as souvenirs.$"
 
 MtChimney_Text_ShirleyIntro:
 	.string "Since I bathed in the hot springs,\n"
@@ -131,8 +132,8 @@ MtChimney_Text_ShirleyIntro:
 	.string "I'm sure I'm going to win!$"
 
 MtChimney_Text_ShirleyDefeat:
-	.string "Yowch!\n"
-	.string "I'm getting a chill out of the water.$"
+	.string "Yowch! I'm getting a chill out of\n"
+	.string "the water.$"
 
 MtChimney_Text_ShirleyPostBattle:
 	.string "I'll have to take another dip in the\n"
@@ -140,9 +141,10 @@ MtChimney_Text_ShirleyPostBattle:
 	.string "Just joking!$"
 
 MtChimney_Text_Grunt1Intro:
-	.string "If there were more land, I'd be able\n"
-	.string "to get a big house of my own!\p"
-	.string "I'm going to build it on hardened lava!$"
+	.string "If there were more land, I'd be\n"
+	.string "able to get a big house of my own!\p"
+	.string "I'm going to build it on hardened\n"
+	.string "lava!$"
 
 MtChimney_Text_Grunt1Defeat:
 	.string "My dream of a big house...$"

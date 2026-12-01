@@ -125,8 +125,8 @@ Route120_EventScript_Leonel::
 	end
 
 Route120_Text_ColinIntro:
-	.string "Do you have any moves that can strike\n"
-	.string "a flying POKéMON?$"
+	.string "Do you have any moves that can\n"
+	.string "strike a flying POKéMON?$"
 
 Route120_Text_ColinDefeat:
 	.string "You soared above me!$"
@@ -157,9 +157,9 @@ Route120_Text_LorenzoDefeat:
 	.string "no danger of needing rescue!$"
 
 Route120_Text_LorenzoPostBattle:
-	.string "To travel wherever your heart desires\n"
-	.string "with POKéMON...\l"
-	.string "That's the joy of being a TRAINER.$"
+	.string "To travel wherever your heart\n"
+	.string "desires with POKéMON... That's the\l"
+	.string "joy of being a TRAINER.$"
 
 Route120_Text_JennaIntro:
 	.string "How's your physical fitness?\n"
@@ -200,9 +200,9 @@ Route120_Text_JenniferPostBattle:
 
 Route120_Text_ChipIntro:
 	.string "Who might you be?\p"
-	.string "Are you perhaps searching for ancient\n"
-	.string "ruins that are rumored to possibly\l"
-	.string "exist according to legend?$"
+	.string "Are you perhaps searching for\n"
+	.string "ancient ruins that are rumored to\l"
+	.string "possibly exist according to legend?$"
 
 Route120_Text_ChipDefeat:
 	.string "What a disgraceful setback...$"
@@ -214,7 +214,8 @@ Route120_Text_ChipPostBattle:
 
 Route120_Text_ClarissaIntro:
 	.string "Why am I carrying this parasol?\p"
-	.string "I'll tell you if you can win against me.$"
+	.string "I'll tell you if you can win\n"
+	.string "against me.$"
 
 Route120_Text_ClarissaDefeat:
 	.string "A parasol can't ward off POKéMON\n"
@@ -231,7 +232,8 @@ Route120_Text_AngelicaIntro:
 	.string "the picture of beauty will be ruined.$"
 
 Route120_Text_AngelicaDefeat:
-	.string "You've completely ruined my beauty...$"
+	.string "You've completely ruined my\n"
+	.string "beauty...$"
 
 Route120_Text_AngelicaPostBattle:
 	.string "A parasol wouldn't suit you at all.\p"
@@ -239,8 +241,9 @@ Route120_Text_AngelicaPostBattle:
 	.string "get in your way.$"
 
 Route120_Text_KeigoIntro:
-	.string "I will adopt the movements of POKéMON\n"
-	.string "and create new ninja techniques.$"
+	.string "I will adopt the movements of\n"
+	.string "POKéMON and create new ninja\l"
+	.string "techniques.$"
 
 Route120_Text_KeigoDefeat:
 	.string "The creation of new ninja techniques\n"
@@ -272,8 +275,9 @@ Route120_Text_CallieDefeat:
 	.string "I was the one to get hurt.$"
 
 Route120_Text_CalliePostBattle:
-	.string "I wonder... Should I evolve my POKéMON?\n"
-	.string "They're cute the way they are, though.$"
+	.string "I wonder... Should I evolve my\n"
+	.string "POKéMON? They're cute the way\l"
+	.string "they are, though.$"
 
 Route120_Text_LeonelIntro:
 	.string "Your party POKéMON...\n"
@@ -283,8 +287,9 @@ Route120_Text_LeonelDefeat:
 	.string "I've seen your policy in action!$"
 
 Route120_Text_LeonelPostBattle:
-	.string "I think it's awesome you're so strong\n"
-	.string "battling with your favorite POKéMON.$"
+	.string "I think it's awesome you're so\n"
+	.string "strong battling with your favorite\l"
+	.string "POKéMON.$"
 
 Route120_Text_BerryBeautyIntro:
 	.string "BERRIES are an expression of love,\n"

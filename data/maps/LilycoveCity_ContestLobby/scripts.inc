@@ -106,8 +106,8 @@ LilycoveCity_ContestLobby_Text_MasterRankHereICome:
 LilycoveCity_ContestLobby_Text_WholeVarietyOfPokemonHere:
 	.string "You can see a whole variety of\n"
 	.string "POKéMON here.\p"
-	.string "That's why I make this place a regular\n"
-	.string "part of my daily stroll.$"
+	.string "That's why I make this place a\n"
+	.string "regular part of my daily stroll.$"
 
 LilycoveCity_ContestLobby_Text_ContestFeastForEyes:
 	.string "CONTESTS are on hiatus, but this\n"

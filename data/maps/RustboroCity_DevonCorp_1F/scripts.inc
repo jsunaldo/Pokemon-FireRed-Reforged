@@ -41,10 +41,11 @@ RustboroCity_DevonCorp_1F_Text_RocksMetalDisplay:
 	.string "a producer of stones from quarries.\p"
 	.string "“The company also produced iron from\n"
 	.string "filings in the sand.\p"
-	.string "“From that humble start as a producer\n"
-	.string "of raw materials, DEVON developed.\p"
-	.string "“DEVON is now a manufacturer of a wide\n"
-	.string "range of industrial products.”$"
+	.string "“From that humble start as a\n"
+	.string "producer of raw materials, DEVON\l"
+	.string "developed.\p"
+	.string "“DEVON is now a manufacturer of a\n"
+	.string "wide range of industrial products.”$"
 
 RustboroCity_DevonCorp_1F_Text_Employee:
 	.string "Those RUNNING SHOES! One of our\n"

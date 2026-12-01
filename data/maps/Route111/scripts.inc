@@ -80,9 +80,9 @@ Route111_EventScript_TrainerHillSign::
 	end
 
 Route111_Text_ToughToKeepWinningUpTheRanks:
-	.string "If you don't raise your POKéMON some\n"
-	.string "more, it could be tough to keep winning\l"
-	.string "up through the ranks.\p"
+	.string "If you don't raise your POKéMON\n"
+	.string "some more, it could be tough to\l"
+	.string "keep winning up through the ranks.\p"
 	.string "I've heard the POKéMON LEAGUE's\n"
 	.string "ELITE FOUR are far stronger than\l"
 	.string "any GYM LEADER.$"
@@ -114,11 +114,12 @@ Route111_Text_OldLadysRestStopSign:
 
 Route111_Text_TrainerTipsSpAtkSpDef:
 	.string "TRAINER TIPS\p"
-	.string "In addition to EXP Points, POKéMON also\n"
-	.string "gain Effort Points (EVs) in battle.\p"
+	.string "In addition to EXP Points, POKéMON\n"
+	.string "also gain Effort Points (EVs) in\l"
+	.string "battle.\p"
 	.string "Stat-boosting items like CALCIUM\n"
-	.string "increase EVs 10 at a time, but can't go\l"
-	.string "above 100.$"
+	.string "increase EVs 10 at a time, but\l"
+	.string "can't go above 100.$"
 
 Route111_Text_TrainerHillSign:
 	.string "{RIGHT_ARROW} TRAINER HILL ENTRANCE\p"
@@ -227,12 +228,13 @@ Route111_Text_HeidiPostBattle:
 Route111_Text_DrewIntro:
 	.string "Oh, hey! Those GO-GOGGLES suit you.\n"
 	.string "But I think they look better on me.\p"
-	.string "Let's decide who they look better on\n"
-	.string "with a battle!$"
+	.string "Let's decide who they look better\n"
+	.string "on with a battle!$"
 
 Route111_Text_DrewDefeat:
-	.string "I couldn't see what was happening at\n"
-	.string "my sides because of the GO-GOGGLES.$"
+	.string "I couldn't see what was happening\n"
+	.string "at my sides because of the\l"
+	.string "GO-GOGGLES.$"
 
 Route111_Text_DrewPostBattle:
 	.string "The GO-GOGGLES make it possible to\n"
@@ -246,7 +248,8 @@ Route111_Text_DustyIntro:
 
 Route111_Text_DustyDefeat:
 	.string "While I have searched for ruins,\n"
-	.string "I've not searched for strong POKéMON.$"
+	.string "I've not searched for strong\l"
+	.string "POKéMON.$"
 
 Route111_Text_DustyPostBattle:
 	.string "For thirty years I have searched for\n"
@@ -263,20 +266,22 @@ Route111_Text_BeauDefeat:
 	.string "I can't win on spirit alone...$"
 
 Route111_Text_BeauPostBattle:
-	.string "I'm going to be a real hero one day.\n"
-	.string "I'm going to work harder to make me\l"
-	.string "and my POKéMON stronger.$"
+	.string "I'm going to be a real hero one\n"
+	.string "day. I'm going to work harder to\l"
+	.string "make me and my POKéMON stronger.$"
 
 Route111_Text_BeckyIntro:
-	.string "I heard there are fossils to be found\n"
-	.string "in the desert. Where could they be?$"
+	.string "I heard there are fossils to be\n"
+	.string "found in the desert. Where could\l"
+	.string "they be?$"
 
 Route111_Text_BeckyDefeat:
 	.string "I came up short...$"
 
 Route111_Text_BeckyPostBattle:
-	.string "If they can find fossils in the desert,\n"
-	.string "it must have been a sea before.$"
+	.string "If they can find fossils in the\n"
+	.string "desert, it must have been a sea\l"
+	.string "before.$"
 
 Route111_Text_IreneIntro:
 	.string "I don't know where you're going,\n"
@@ -298,8 +303,8 @@ Route111_Text_TravisDefeat:
 	.string "My POKéMON lost its pep...$"
 
 Route111_Text_TravisPostBattle:
-	.string "When I see a TRAINER with a lot of pep,\n"
-	.string "I can't help looking.$"
+	.string "When I see a TRAINER with a lot of\n"
+	.string "pep, I can't help looking.$"
 
 Route111_Text_DaisukeIntro:
 	.string "To train myself, I challenge all\n"
@@ -345,18 +350,18 @@ Route111_Text_TyronIntro:
 	.string "This is my favorite kind of POKéMON!$"
 
 Route111_Text_TyronDefeat:
-	.string "Wait!\n"
-	.string "Did you get a good look at my POKéMON?$"
+	.string "Wait! Did you get a good look at\n"
+	.string "my POKéMON?$"
 
 Route111_Text_TyronPostBattle:
-	.string "When having a battle, I get a kick out\n"
-	.string "of showing off my POKéMON.\p"
+	.string "When having a battle, I get a kick\n"
+	.string "out of showing off my POKéMON.\p"
 	.string "I bet everyone feels that way when\n"
 	.string "they enter a battle!$"
 
 Route111_Text_CelinaIntro:
-	.string "Show me how to put a little excitement\n"
-	.string "into my life.$"
+	.string "Show me how to put a little\n"
+	.string "excitement into my life.$"
 
 Route111_Text_CelinaDefeat:
 	.string "Oh... My...\n"
@@ -402,8 +407,8 @@ Route111_Text_BryanPostBattle:
 	.string "its shifting sands!$"
 
 Route111_Text_CeliaIntro:
-	.string "I shouldn't have come to a place like\n"
-	.string "this for a picnic!$"
+	.string "I shouldn't have come to a place\n"
+	.string "like this for a picnic!$"
 
 Route111_Text_CeliaDefeat:
 	.string "Aww!\n"

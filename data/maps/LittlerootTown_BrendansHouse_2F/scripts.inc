@@ -18,7 +18,8 @@ PlayersHouse_2F_EventScript_GameCube::
 	end
 
 PlayersHouse_2F_Text_Notebook:
-	.string "{PLAYER} flipped open the notebook.\p"
+	.string "{PLAYER} flipped open the\n"
+	.string "notebook.\p"
 	.string "A HOENN field journal.\p"
 	.string "Notes on local POKéMON habitats,\n"
 	.string "written in a neat hand.\p"

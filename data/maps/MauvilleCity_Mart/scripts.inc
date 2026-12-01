@@ -49,5 +49,5 @@ MauvilleCity_Mart_Text_ItemsToTemporarilyElevateStats:
 MauvilleCity_Mart_Text_DecisionsDetermineBattle:
 	.string "Use a certain move, or use an item\n"
 	.string "instead…\p"
-	.string "The TRAINER's decisions determine how\n"
-	.string "battles turn out, I think.$"
+	.string "The TRAINER's decisions determine\n"
+	.string "how battles turn out, I think.$"

@@ -20,9 +20,9 @@ MauvilleCity_BikeShop_EventScript_SignStub1::
 MauvilleCity_BikeShop_Text_HandbooksAreInBack:
 	.string "I'm learning about BIKES while\n"
 	.string "I work here.\p"
-	.string "If you need advice on how to ride your\n"
-	.string "BIKE, there're a couple handbooks in\l"
-	.string "the back.$"
+	.string "If you need advice on how to ride\n"
+	.string "your BIKE, there're a couple\l"
+	.string "handbooks in the back.$"
 
 MauvilleCity_BikeShop_Text_Rydel:
 	.string "RYDEL: Well, well! The KANTO\n"

@@ -98,15 +98,17 @@ Route118_Text_RosePostBattle:
 
 Route118_Text_WadeIntro:
 	.string "For FISHERMEN, equipment is the key.\p"
-	.string "But for TRAINERS, the key ingredients\n"
-	.string "are POKéMON and heart, of course!$"
+	.string "But for TRAINERS, the key\n"
+	.string "ingredients are POKéMON and heart,\l"
+	.string "of course!$"
 
 Route118_Text_WadeDefeat:
 	.string "I was beaten in heart?$"
 
 Route118_Text_WadePostBattle:
-	.string "Come to think of it, fishing is a battle\n"
-	.string "between a FISHERMAN and a POKéMON.$"
+	.string "Come to think of it, fishing is a\n"
+	.string "battle between a FISHERMAN and a\l"
+	.string "POKéMON.$"
 
 Route118_Text_ChesterIntro:
 	.string "Take flight!\n"
@@ -116,12 +118,13 @@ Route118_Text_ChesterDefeat:
 	.string "They did take flight...$"
 
 Route118_Text_ChesterPostBattle:
-	.string "If they'd get stronger, they'd be able\n"
-	.string "to fly more freely...$"
+	.string "If they'd get stronger, they'd be\n"
+	.string "able to fly more freely...$"
 
 Route118_Text_BarnyIntro:
-	.string "I'm a FISHERMAN, but also a TRAINER.\n"
-	.string "I'm raising the POKéMON I caught.$"
+	.string "I'm a FISHERMAN, but also a\n"
+	.string "TRAINER. I'm raising the POKéMON I\l"
+	.string "caught.$"
 
 Route118_Text_BarnyDefeat:
 	.string "I thought I was doing okay in my\n"

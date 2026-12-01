@@ -355,8 +355,8 @@ Route121_SafariZoneEntrance_Text_ReedDefeat::
 Route121_SafariZoneEntrance_Text_ReedStamp::
 	.string "REED: A fine battle. Hold out your\n"
 	.string "RANGER PASS.\p"
-	.string "{PLAYER}'s RANGER PASS now carries\n"
-	.string "the HOENN stamp!$"
+	.string "{PLAYER}'s RANGER PASS now\n"
+	.string "carries the HOENN stamp!$"
 
 Route121_SafariZoneEntrance_Text_ReedNoPass::
 	.string "REED: What, you don't have a PASS\n"

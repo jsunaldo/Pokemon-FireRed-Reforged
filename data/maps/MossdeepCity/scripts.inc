@@ -81,7 +81,8 @@ MossdeepCity_EventScript_WhiteRock::
 
 MossdeepCity_Text_LifeNeedsSeaToLive:
 	.string "All life needs the sea to live, even\n"
-	.string "though it makes its home on the land.\p"
+	.string "though it makes its home on the\l"
+	.string "land.\p"
 	.string "Life, having run its course, becomes\n"
 	.string "soil and returns to the land.\p"
 	.string "And the sea is always connected to\n"

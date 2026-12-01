@@ -24,7 +24,8 @@ MtPyre_Summit_Text_Grunt2Intro:
 	.string "I was TEAM AQUA once. I helped\n"
 	.string "wake KYOGRE, and I'm not proud.\p"
 	.string "I stay up here to make up for it.\n"
-	.string "Show me you'll treat the ORBS right!$"
+	.string "Show me you'll treat the ORBS\l"
+	.string "right!$"
 
 MtPyre_Summit_Text_Grunt2Defeat:
 	.string "I see. The ORBS are in good hands\n"

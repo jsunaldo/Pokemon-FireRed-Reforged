@@ -91,8 +91,8 @@ LavaridgeTown_Gym_1F_Text_GeraldDefeat:
 LavaridgeTown_Gym_1F_Text_GeraldPostBattle:
 	.string "The temperature of magma is\n"
 	.string "392 degrees.\p"
-	.string "Your POKéMON beat me, so they should\n"
-	.string "easily survive in magma.$"
+	.string "Your POKéMON beat me, so they\n"
+	.string "should easily survive in magma.$"
 LavaridgeTown_Gym_1F_Text_AxleIntro:
 	.string "I'm trying to relieve my stress.\n"
 	.string "Don't come along and stress me out!$"
@@ -113,18 +113,19 @@ LavaridgeTown_Gym_1F_Text_DaniellePostBattle:
 
 LavaridgeTown_Gym_1F_Text_FlanneryIntro:
 	.string "Welcome... No, wait.\p"
-	.string "Puny TRAINER, how good to see you've\n"
-	.string "made it here!\p"
+	.string "Puny TRAINER, how good to see\n"
+	.string "you've made it here!\p"
 	.string "I have been entrusted with the...\n"
 	.string "No, wait.\p"
 	.string "I am FLANNERY, and I'm the GYM\n"
 	.string "LEADER here!\p"
-	.string "Uh...\n"
-	.string "Dare not underestimate me, though\l"
-	.string "I have been LEADER only a short time!\p"
+	.string "Uh... Dare not underestimate me,\n"
+	.string "though I have been LEADER only a\l"
+	.string "short time!\p"
 	.string "With skills inherited from my grand-\n"
-	.string "father, I shall, uh...demonstrate the\l"
-	.string "hot moves we have honed on this land!$"
+	.string "father, I shall, uh...demonstrate\l"
+	.string "the hot moves we have honed on\l"
+	.string "this land!$"
 
 LavaridgeTown_Gym_1F_Text_FlanneryDefeat:
 	.string "Oh...\n"
@@ -133,8 +134,9 @@ LavaridgeTown_Gym_1F_Text_FlanneryDefeat:
 	.string "a GYM LEADER.\p"
 	.string "I tried too hard to be someone\n"
 	.string "I'm not.\p"
-	.string "I have to do things my natural way. If\n"
-	.string "I don't, my POKéMON will be confused.\p"
+	.string "I have to do things my natural way.\n"
+	.string "If I don't, my POKéMON will be\l"
+	.string "confused.\p"
 	.string "Thanks for teaching me that.\n"
 	.string "For that, you deserve this.$"
 
@@ -148,10 +150,10 @@ LavaridgeTown_Gym_1F_Text_ReceivedHeatBadge:
 	.string "from FLANNERY.$"
 
 LavaridgeTown_Gym_1F_Text_ExplainHeatBadgeTakeThis:
-	.string "If you have a HEAT BADGE, all POKéMON\n"
-	.string "up to Level 50, even those you get in\l"
-	.string "trades from other people, will obey\l"
-	.string "you completely.\p"
+	.string "If you have a HEAT BADGE, all\n"
+	.string "POKéMON up to Level 50, even those\l"
+	.string "you get in trades from other\l"
+	.string "people, will obey you completely.\p"
 	.string "And, with the PUSH BRACE, you can\n"
 	.string "STRENGTH boulders out of your way.\p"
 	.string "This is a token of my appreciation.\n"

@@ -54,8 +54,8 @@ JaggedPass_Text_EthanDefeat:
 	.string "trying to find a good footing...$"
 
 JaggedPass_Text_EthanPostBattle:
-	.string "If I had an ACRO BIKE, I'd be able to\n"
-	.string "jump ledges.$"
+	.string "If I had an ACRO BIKE, I'd be\n"
+	.string "able to jump ledges.$"
 
 JaggedPass_Text_DianaIntro:
 	.string "This place isn't your casual hike.\n"

@@ -51,9 +51,10 @@ LavaridgeTown_HerbShop_EventScript_ExpertM::
 	end
 
 LavaridgeTown_HerbShop_Text_HerbalMedicineWorksButMonWillDislike:
-	.string "Herbal medicine works impressively well.\n"
-	.string "But your POKéMON will dislike you for it.\l"
-	.string "It must be horribly bitter!$"
+	.string "Herbal medicine works impressively\n"
+	.string "well. But your POKéMON will dislike\l"
+	.string "you for it. It must be horribly\l"
+	.string "bitter!$"
 
 LavaridgeTown_HerbShop_Text_OldManIntro:
 	.string "You've come to look at herbal\n"

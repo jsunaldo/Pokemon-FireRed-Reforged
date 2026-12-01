@@ -54,8 +54,9 @@ Route126_Text_BarryDefeat:
 	.string "You win!$"
 
 Route126_Text_BarryPostBattle:
-	.string "Thanks to my daily swimming routine...\n"
-	.string "Look! Feast your eyes on this physique!$"
+	.string "Thanks to my daily swimming\n"
+	.string "routine... Look! Feast your eyes on\l"
+	.string "this physique!$"
 
 Route126_Text_DeanIntro:
 	.string "This towering white mountain of rock\n"
@@ -73,8 +74,8 @@ Route126_Text_NikkiIntro:
 	.string "I'm a mermaid!$"
 
 Route126_Text_NikkiDefeat:
-	.string "My fantasy burst as if it were a bubble!\n"
-	.string "Blub, blub, blub...$"
+	.string "My fantasy burst as if it were a\n"
+	.string "bubble! Blub, blub, blub...$"
 
 Route126_Text_NikkiPostBattle:
 	.string "You thrashed me... I want to\n"
@@ -112,7 +113,8 @@ Route126_Text_PabloDefeat:
 
 Route126_Text_PabloPostBattle:
 	.string "Losing to you stimulated my senses!\n"
-	.string "I'll train myself and POKéMON harder!$"
+	.string "I'll train myself and POKéMON\l"
+	.string "harder!$"
 
 Route126_Text_IsobelIntro:
 	.string "If seawater gets up your nose,\n"

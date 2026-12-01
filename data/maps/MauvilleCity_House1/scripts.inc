@@ -7,9 +7,9 @@ MauvilleCity_House1_EventScript_RockSmashDude::
 
 MauvilleCity_House1_Text_RockSmashDude:
 	.string "Woohoo!\p"
-	.string "I hear people call me the ROCK SMASH\n"
-	.string "GUY, but I'd rather be the ROCK\l"
-	.string "SMASH DUDE.\p"
+	.string "I hear people call me the ROCK\n"
+	.string "SMASH GUY, but I'd rather be the\l"
+	.string "ROCK SMASH DUDE.\p"
 	.string "Woohoo!\p"
 	.string "You look like you've seen it all.\p"
 	.string "If boulders block your path, use the\n"

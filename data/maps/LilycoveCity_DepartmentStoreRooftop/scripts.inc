@@ -28,8 +28,8 @@ LilycoveCity_DepartmentStoreRooftop_Text_Man:
 	.string "Yes! I've been waiting a long time\n"
 	.string "for this clear-out sale.\p"
 	.string "They have items that you can only\n"
-	.string "get here. I'm going to load up, that\l"
-	.string "I am!$"
+	.string "get here. I'm going to load up,\l"
+	.string "that I am!$"
 
 LilycoveCity_DepartmentStoreRooftop_Text_NpcStub3:
 	.string "I like to relax on the rooftop.\p"

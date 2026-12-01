@@ -18,8 +18,8 @@ OldaleTown_EventScript_TownSign::
 	end
 
 OldaleTown_Text_SavingMyProgress:
-	.string "I want to take a rest, so I'm saving my\n"
-	.string "progress.$"
+	.string "I want to take a rest, so I'm\n"
+	.string "saving my progress.$"
 
 OldaleTown_Text_TownSign:
 	.string "OLDALE TOWN\n"

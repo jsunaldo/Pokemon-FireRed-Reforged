@@ -23,7 +23,8 @@ LittlerootTown_MaysHouse_2F_Text_SignStub0:
 	.string "serve as the Controller.$"
 
 LittlerootTown_MaysHouse_2F_Text_SignStub1:
-	.string "{PLAYER} flipped open the notebook.\p"
+	.string "{PLAYER} flipped open the\n"
+	.string "notebook.\p"
 	.string "RESEARCH NOTE:\p"
 	.string "PROF. BIRCH's survey of POKéMON\p"
 	.string "habitats in HOENN is still going.\p"

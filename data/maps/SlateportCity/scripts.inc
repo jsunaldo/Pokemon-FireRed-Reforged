@@ -140,7 +140,8 @@ SlateportCity_Text_SeaIsSoWet:
 
 SlateportCity_Text_SinkOldBoats:
 	.string "Do you know what they do with old\n"
-	.string "ships that become too creaky to sail?\p"
+	.string "ships that become too creaky to\l"
+	.string "sail?\p"
 	.string "They sink them in the sea so they\n"
 	.string "become habitats for POKéMON.$"
 
@@ -163,8 +164,8 @@ SlateportCity_Text_CantChangeTradeMonName:
 SlateportCity_Text_WonderIfLighthouseStartlesPokemon:
 	.string "The light of the lighthouse reaches\n"
 	.string "dozens of miles away.\p"
-	.string "I wonder if it doesn't startle POKéMON\n"
-	.string "in the sea.$"
+	.string "I wonder if it doesn't startle\n"
+	.string "POKéMON in the sea.$"
 
 SlateportCity_Text_NameRatersHouseSign:
 	.string "NAME RATER'S HOUSE\n"
@@ -207,20 +208,21 @@ SlateportCity_Text_Man1:
 	.string "So, everyone calls him CAPT. STERN.$"
 
 SlateportCity_Text_RichBoy:
-	.string "I wanted to try the BATTLE TENT, but\n"
-	.string "it's closed now.\p"
+	.string "I wanted to try the BATTLE TENT,\n"
+	.string "but it's closed now.\p"
 	.string "So I'm training my POKéMON the hard\n"
 	.string "way!$"
 
 SlateportCity_Text_Woman1:
 	.string "The harbor is busy again.\p"
-	.string "DEVON's goods ship out of here every\n"
-	.string "day. Those crates are heavy!$"
+	.string "DEVON's goods ship out of here\n"
+	.string "every day. Those crates are heavy!$"
 
 SlateportCity_Text_Cook:
 	.string "Ooh, look at this!\p"
-	.string "The seaweed you can get around these\n"
-	.string "parts is fresh and full of life.\p"
+	.string "The seaweed you can get around\n"
+	.string "these parts is fresh and full of\l"
+	.string "life.\p"
 	.string "Why, it looks like it can even rear\n"
 	.string "up and attack!$"
 
@@ -235,7 +237,8 @@ SlateportCity_Text_OldWoman:
 SlateportCity_Text_Girl:
 	.string "Shopping where you can breathe the\n"
 	.string "scent of the ocean...\p"
-	.string "SLATEPORT is such a wonderful place!$"
+	.string "SLATEPORT is such a wonderful\n"
+	.string "place!$"
 
 SlateportCity_Text_Maniac:
 	.string "If you want to change a POKéMON's\n"

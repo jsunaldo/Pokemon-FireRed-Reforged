@@ -62,18 +62,21 @@ Route109_Text_ChillAtMyPapasSpot:
 	.string "chill at my papa's spot!$"
 
 Route109_Text_LittleKidsDartAround:
-	.string "Little kids can dart around so quickly…\p"
-	.string "You don't dare take your eyes off them\n"
-	.string "for an instant. It's very taxing.\p"
+	.string "Little kids can dart around so\n"
+	.string "quickly…\p"
+	.string "You don't dare take your eyes off\n"
+	.string "them for an instant. It's very\l"
+	.string "taxing.\p"
 	.string "Mine are with my POKéMON, so they\n"
 	.string "should be okay, but…$"
 
 Route109_Text_ZigzagoonPicksUpLitter:
-	.string "The water around these parts is clean.\p"
+	.string "The water around these parts is\n"
+	.string "clean.\p"
 	.string "But, I get my ZIGZAGOON to pick up\n"
 	.string "litter from the shoreline at times.\p"
-	.string "Dirty water becomes rain and joins our\n"
-	.string "rivers, which we drink from…\p"
+	.string "Dirty water becomes rain and joins\n"
+	.string "our rivers, which we drink from…\p"
 	.string "If we pollute the sea, it all comes\n"
 	.string "back to haunt us eventually.$"
 
@@ -86,9 +89,9 @@ Route109_Text_TrainerTipsSign:
 	.string "TRAINER TIPS\p"
 	.string "POKéMON at the same level can have\n"
 	.string "very different stats.\p"
-	.string "You can see the IVs and EVs that cause\n"
-	.string "this difference by pressing A from the\l"
-	.string "SUMMARY screen.$"
+	.string "You can see the IVs and EVs that\n"
+	.string "cause this difference by pressing A\l"
+	.string "from the SUMMARY screen.$"
 
 Route109_EventScript_David::
 	trainerbattle_single TRAINER_HR_DAVID, Route109_Text_DavidIntro, Route109_Text_DavidDefeated
@@ -181,11 +184,13 @@ Route109_Text_AliceDefeated:
 	.string "Ouch, ouch, ouch!$"
 
 Route109_Text_AlicePostBattle:
-	.string "Cheeks are the most prone to burning!$"
+	.string "Cheeks are the most prone to\n"
+	.string "burning!$"
 
 Route109_Text_HueyIntro:
 	.string "I've laid anchor in ports around\n"
-	.string "the world, but SLATEPORT's the best.$"
+	.string "the world, but SLATEPORT's the\l"
+	.string "best.$"
 
 Route109_Text_HueyDefeated:
 	.string "You're the best!$"
@@ -208,8 +213,8 @@ Route109_Text_EdmondPostBattle:
 	.string "I'm a SAILOR, but...$"
 
 Route109_Text_RickyIntro:
-	.string "I'm thirsty... I could go for a SODA POP\n"
-	.string "at the SEASHORE HOUSE...$"
+	.string "I'm thirsty... I could go for a\n"
+	.string "SODA POP at the SEASHORE HOUSE...$"
 
 Route109_Text_RickyDefeated:
 	.string "Groan...$"
@@ -226,8 +231,9 @@ Route109_Text_LolaDefeated:
 	.string "Mommy!$"
 
 Route109_Text_LolaPostBattle:
-	.string "If you look at the beach from the sky,\n"
-	.string "it looks like a big flower garden!$"
+	.string "If you look at the beach from the\n"
+	.string "sky, it looks like a big flower\l"
+	.string "garden!$"
 
 Route109_Text_GwenIntro:
 	.string "Hi, big TRAINER.\n"
@@ -264,20 +270,21 @@ Route109_Text_CarterPostBattle:
 
 Route109_Text_MelIntro:
 	.string "MEL: We're, like, totally in love.\n"
-	.string "Our romance is heating up all of HOENN!$"
+	.string "Our romance is heating up all of\l"
+	.string "HOENN!$"
 
 Route109_Text_MelDefeated:
 	.string "MEL: We lost, and it's my fault!\n"
 	.string "PAUL will hate me!$"
 
 Route109_Text_MelPostBattle:
-	.string "MEL: Um, PAUL, are you angry with me?\n"
-	.string "Please don't be angry.$"
+	.string "MEL: Um, PAUL, are you angry with\n"
+	.string "me? Please don't be angry.$"
 
 Route109_Text_MelNotEnoughPokemon:
-	.string "MEL: We're, like, deeply and truly in love.\n"
-	.string "That's why we make our POKéMON\l"
-	.string "battle together.$"
+	.string "MEL: We're, like, deeply and truly\n"
+	.string "in love. That's why we make our\l"
+	.string "POKéMON battle together.$"
 
 Route109_Text_PaulIntro:
 	.string "PAUL: Well, this is a mood-breaker.\p"
@@ -289,13 +296,13 @@ Route109_Text_PaulDefeated:
 
 Route109_Text_PaulPostBattle:
 	.string "PAUL: Well, don't tell anyone that\n"
-	.string "we're here.\l"
-	.string "This is just our private world of two!$"
+	.string "we're here. This is just our\l"
+	.string "private world of two!$"
 
 Route109_Text_PaulNotEnoughPokemon:
-	.string "PAUL: We're totally, deeply in love.\n"
-	.string "That's why we make our POKéMON battle\l"
-	.string "together.$"
+	.string "PAUL: We're totally, deeply in\n"
+	.string "love. That's why we make our\l"
+	.string "POKéMON battle together.$"
 
 Route109_Text_HaileyIntro:
 	.string "I can't swim, so I'm pretending\n"

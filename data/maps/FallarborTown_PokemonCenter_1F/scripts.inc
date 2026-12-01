@@ -24,8 +24,8 @@ FallarborTown_PokemonCenter_1F_EventScript_ExpertM::
 FallarborTown_PokemonCenter_1F_Text_FossilManiacEdgeOfTown:
 	.string "I wonder what POKéMON looked like\n"
 	.string "long, long ago?\p"
-	.string "Maybe the FOSSIL MANIAC at the edge\n"
-	.string "of town will know.$"
+	.string "Maybe the FOSSIL MANIAC at the\n"
+	.string "edge of town will know.$"
 
 FallarborTown_PokemonCenter_1F_Text_PlantHardyTrees:
 	.string "In the fields of FALLARBOR, we plant\n"

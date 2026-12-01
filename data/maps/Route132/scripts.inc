@@ -54,9 +54,9 @@ Route132_EventScript_Jonathan::
 	end
 
 Route132_Text_GilbertIntro:
-	.string "I used to catch colds all the time as\n"
-	.string "a kid, but I became totally fit after\l"
-	.string "I started swimming.$"
+	.string "I used to catch colds all the time\n"
+	.string "as a kid, but I became totally fit\l"
+	.string "after I started swimming.$"
 
 Route132_Text_GilbertDefeat:
 	.string "I crave more power...$"
@@ -73,22 +73,23 @@ Route132_Text_DanaDefeat:
 	.string "Oh, please, no!$"
 
 Route132_Text_DanaPostBattle:
-	.string "If I get swept away, I'll lose all my\n"
-	.string "sense of place...$"
+	.string "If I get swept away, I'll lose all\n"
+	.string "my sense of place...$"
 
 Route132_Text_KiyoIntro:
-	.string "I contemplate POKéMON 24 hours a day.\n"
-	.string "How could you possibly beat me?$"
+	.string "I contemplate POKéMON 24 hours a\n"
+	.string "day. How could you possibly beat\l"
+	.string "me?$"
 
 Route132_Text_KiyoDefeat:
 	.string "I lose.\n"
 	.string "I will concede defeat.$"
 
 Route132_Text_KiyoPostBattle:
-	.string "Urggh...\n"
-	.string "You're a POKéMON fanatic, aren't you?\p"
-	.string "You must contemplate POKéMON 24 hours\n"
-	.string "a day, don't you?$"
+	.string "Urggh... You're a POKéMON fanatic,\n"
+	.string "aren't you?\p"
+	.string "You must contemplate POKéMON 24\n"
+	.string "hours a day, don't you?$"
 
 Route132_Text_RonaldIntro:
 	.string "Win or lose, you'll never know until\n"
@@ -99,9 +100,10 @@ Route132_Text_RonaldDefeat:
 	.string "I sank in defeat!$"
 
 Route132_Text_RonaldPostBattle:
-	.string "I never battle when I know I'll win.\n"
-	.string "I like to battle at the razor's edge of\l"
-	.string "victory and defeat!$"
+	.string "I never battle when I know I'll\n"
+	.string "win. I like to battle at the\l"
+	.string "razor's edge of victory and\l"
+	.string "defeat!$"
 
 Route132_Text_PaxtonIntro:
 	.string "Now where could my wife have gone?\n"
@@ -118,15 +120,17 @@ Route132_Text_PaxtonPostBattle:
 
 Route132_Text_DarcyIntro:
 	.string "I liked training here by myself.\n"
-	.string "It's awful that all these people came!$"
+	.string "It's awful that all these people\l"
+	.string "came!$"
 
 Route132_Text_DarcyDefeat:
 	.string "Okay! I won't complain about other\n"
 	.string "people being here.$"
 
 Route132_Text_DarcyPostBattle:
-	.string "I suppose I can partner up with that\n"
-	.string "old man and challenge that other team.$"
+	.string "I suppose I can partner up with\n"
+	.string "that old man and challenge that\l"
+	.string "other team.$"
 
 Route132_Text_MakaylaIntro:
 	.string "I'm always with my husband,\n"

@@ -20,8 +20,8 @@ MtPyre_2F_Text_MemoriesOfSkitty:
 MtPyre_2F_Text_TumbledFromFloorAbove:
 	.string "Ooch, ouch… There are holes in the\n"
 	.string "ground here and there.\p"
-	.string "I didn't notice and took a tumble from\n"
-	.string "the floor above.$"
+	.string "I didn't notice and took a tumble\n"
+	.string "from the floor above.$"
 
 MtPyre_2F_EventScript_Mark::
 	trainerbattle_single TRAINER_HR_MARK, MtPyre_2F_Text_MarkIntro, MtPyre_2F_Text_MarkDefeat
@@ -49,8 +49,9 @@ MtPyre_2F_EventScript_Leah::
 	end
 
 MtPyre_2F_Text_MarkIntro:
-	.string "Hey! Are you searching for POKéMON?\n"
-	.string "You came along after me! You're rude!$"
+	.string "Hey! Are you searching for\n"
+	.string "POKéMON? You came along after me!\l"
+	.string "You're rude!$"
 
 MtPyre_2F_Text_MarkDefeat:
 	.string "Ayieeeeh!\n"
@@ -65,19 +66,20 @@ MtPyre_2F_Text_DezIntro:
 	.string "boyfriend.\p"
 	.string "It's really scary, but I'm with my\n"
 	.string "boyfriend. It's okay.\p"
-	.string "I know! I'll get my boyfriend to look\n"
-	.string "cool by beating you!$"
+	.string "I know! I'll get my boyfriend to\n"
+	.string "look cool by beating you!$"
 
 MtPyre_2F_Text_DezDefeat:
 	.string "DEZ: Waaaah! I'm scared!$"
 
 MtPyre_2F_Text_DezPostBattle:
-	.string "DEZ: We're lovey-dovey, so we don't\n"
-	.string "care if we lose!$"
+	.string "DEZ: We're lovey-dovey, so we\n"
+	.string "don't care if we lose!$"
 
 MtPyre_2F_Text_DezNotEnoughMons:
-	.string "DEZ: If you want to challenge us, you\n"
-	.string "should bring at least two POKéMON.\p"
+	.string "DEZ: If you want to challenge us,\n"
+	.string "you should bring at least two\l"
+	.string "POKéMON.\p"
 	.string "My boyfriend's strong.\n"
 	.string "Just one POKéMON won't do at all.$"
 
@@ -99,8 +101,8 @@ MtPyre_2F_Text_LukePostBattle:
 MtPyre_2F_Text_LukeNotEnoughMons:
 	.string "LUKE: If you want to take me on,\n"
 	.string "bring some more POKéMON.\p"
-	.string "If you don't, I won't be able to show\n"
-	.string "off to my girl how cool I am!$"
+	.string "If you don't, I won't be able to\n"
+	.string "show off to my girl how cool I am!$"
 
 MtPyre_2F_Text_ZanderIntro:
 	.string "Kiyaaaaah!\n"
@@ -113,7 +115,8 @@ MtPyre_2F_Text_ZanderDefeat:
 MtPyre_2F_Text_ZanderPostBattle:
 	.string "I get freaked out every time I see\n"
 	.string "anything move...\p"
-	.string "I shouldn't have come here to train...$"
+	.string "I shouldn't have come here to\n"
+	.string "train...$"
 
 MtPyre_2F_Text_LeahIntro:
 	.string "You are an unfamiliar sight...\n"

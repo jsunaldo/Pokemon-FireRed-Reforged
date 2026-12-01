@@ -37,8 +37,8 @@ DewfordTown_House2_Text_BrawlySoCool:
 
 DewfordTown_House2_Text_ManIntro:
 	.string "Gorge your eyes on this!\p"
-	.string "It's a SILK SCARF. It's right at the\n"
-	.string "cutting edge of fashion, yeah!\p"
+	.string "It's a SILK SCARF. It's right at\n"
+	.string "the cutting edge of fashion, yeah!\p"
 	.string "Oh, I can see your eyes twinkling!\n"
 	.string "You appreciate my dazzling style!\p"
 	.string "Oh, you're a delight!\n"
@@ -53,5 +53,5 @@ DewfordTown_House2_Text_ManDone:
 DewfordTown_House2_Text_ManNoRoom:
 	.string "Oh, you don't have room?\p"
 	.string "Now, listen tight, this SCARF is a\n"
-	.string "must- have! Why, I would sell all my\l"
-	.string "items in order to get it!$"
+	.string "must- have! Why, I would sell all\l"
+	.string "my items in order to get it!$"

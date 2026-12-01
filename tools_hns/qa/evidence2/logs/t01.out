@@ -1,0 +1,8 @@
+23:08:35 mGBA pid 3458 port 2352
+23:08:50 ('VermilionCity', 23, 35)
+23:08:54 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa2/shots/t01_a_after_step.png
+23:08:54 ('VermilionCity', 23, 33) 0
+23:08:55 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa2/shots/t01_b_menu_slateport.png
+23:09:12 arrived ('SlateportCity_Harbor', 10, 13)
+23:09:12 shot /private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/qa2/shots/t01_c_arrive.png
+23:09:12 PASS t01_ship_arrive ('SlateportCity_Harbor', 10, 13)

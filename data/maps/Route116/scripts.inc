@@ -56,18 +56,19 @@ Route116_Text_TunnelersRestHouse:
 
 Route116_Text_TrainerTipsBToStopEvolution:
 	.string "TRAINER TIPS\p"
-	.string "POKéMON can learn new moves in several\n"
-	.string "ways. Use your POKéDEX to see your\l"
-	.string "POKéMON's potential!$"
+	.string "POKéMON can learn new moves in\n"
+	.string "several ways. Use your POKéDEX to\l"
+	.string "see your POKéMON's potential!$"
 
 Route116_Text_TrainerTipsBagHasPockets:
 	.string "TRAINER TIPS\p"
-	.string "Each POKéMON NATURE increases one of\n"
-	.string "their stats by 10% and lowers another\l"
-	.string "by the same amount.\p"
-	.string "When looking at their SUMMARY screen,\n"
-	.string "the raised stat is shown in RED, while\l"
-	.string "the lowered stat will be BLUE.$"
+	.string "Each POKéMON NATURE increases one\n"
+	.string "of their stats by 10% and lowers\l"
+	.string "another by the same amount.\p"
+	.string "When looking at their SUMMARY\n"
+	.string "screen, the raised stat is shown in\l"
+	.string "RED, while the lowered stat will be\l"
+	.string "BLUE.$"
 
 Route116_EventScript_Joey::
 	trainerbattle_single TRAINER_HR_JOEY, Route116_Text_JoeyIntro, Route116_Text_JoeyDefeat
@@ -144,16 +145,17 @@ Route116_Text_JosePostBattle:
 	.string "So they get strong quickly, too.$"
 
 Route116_Text_ClarkIntro:
-	.string "If the tunnel doesn't go through, then\n"
-	.string "I'll just go over the top.$"
+	.string "If the tunnel doesn't go through,\n"
+	.string "then I'll just go over the top.$"
 
 Route116_Text_ClarkDefeat:
 	.string "Gasp... Gasp...\n"
 	.string "Losing made me tired...$"
 
 Route116_Text_ClarkPostBattle:
-	.string "It's no big deal if there's no tunnel.\n"
-	.string "To a HIKER, mountains are roads!$"
+	.string "It's no big deal if there's no\n"
+	.string "tunnel. To a HIKER, mountains are\l"
+	.string "roads!$"
 
 Route116_Text_JaniceIntro:
 	.string "Let me teach you how strong my\n"
@@ -188,27 +190,27 @@ Route116_Text_JerryDefeat:
 
 Route116_Text_JerryPostBattle:
 	.string "I'll have to redo some courses at\n"
-	.string "the TRAINER'S SCHOOL.\l"
-	.string "If I don't, ROXANNE will be steamed.$"
+	.string "the TRAINER'S SCHOOL. If I don't,\l"
+	.string "ROXANNE will be steamed.$"
 
 Route116_Text_SarahIntro:
-	.string "Just so you know, I've never once been\n"
-	.string "bested by anyone at anything.$"
+	.string "Just so you know, I've never once\n"
+	.string "been bested by anyone at anything.$"
 
 Route116_Text_SarahDefeat:
 	.string "Oh, my goodness.\n"
 	.string "This is a new experience for me.$"
 
 Route116_Text_SarahPostBattle:
-	.string "My life of luxury affords me all that\n"
-	.string "I could possibly desire.\p"
+	.string "My life of luxury affords me all\n"
+	.string "that I could possibly desire.\p"
 	.string "However, when it comes to POKéMON,\n"
 	.string "my wealth has no meaning.$"
 
 Route116_Text_DawsonIntro:
-	.string "When you lay your eyes on my POKéMON's\n"
-	.string "gorgeous fur, their beauty will render\l"
-	.string "you helpless!$"
+	.string "When you lay your eyes on my\n"
+	.string "POKéMON's gorgeous fur, their\l"
+	.string "beauty will render you helpless!$"
 
 Route116_Text_DawsonDefeat:
 	.string "Oh, baby, say it isn't so!$"

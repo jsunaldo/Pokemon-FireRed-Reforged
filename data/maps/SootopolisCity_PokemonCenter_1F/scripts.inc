@@ -34,7 +34,8 @@ SootopolisCity_PokemonCenter_1F_Text_Woman:
 	.string "Whenever, wherever, and whatever\n"
 	.string "happens, I will always be friends\l"
 	.string "with POKéMON.\p"
-	.string "Because it's fun to be with POKéMON!$"
+	.string "Because it's fun to be with\n"
+	.string "POKéMON!$"
 
 SootopolisCity_PokemonCenter_1F_Text_NpcStub3:
 	.string "I once taught a ferocious move.\p"

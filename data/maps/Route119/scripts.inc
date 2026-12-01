@@ -91,10 +91,10 @@ Route119_Text_TrainerTipsDecoration:
 	.string "TRAINER TIPS\p"
 	.string "Some POKéMON find better cover in\n"
 	.string "certain weather.\p"
-	.string "A SANDSTORM increases the SP. DEF of a\n"
-	.string "ROCK type POKéMON and those with SAND\l"
-	.string "VEIL, while HAIL gives extra DEFENSE to\l"
-	.string "ICE types.$"
+	.string "A SANDSTORM increases the SP. DEF\n"
+	.string "of a ROCK type POKéMON and those\l"
+	.string "with SAND VEIL, while HAIL gives\l"
+	.string "extra DEFENSE to ICE types.$"
 
 Route119_EventScript_Greg::
 	trainerbattle_single TRAINER_HR_GREG, Route119_Text_GregIntro, Route119_Text_GregDefeat
@@ -194,7 +194,8 @@ Route119_Text_GregPostBattle:
 	.string "keep on mimicking your every move.$"
 
 Route119_Text_TaylorIntro:
-	.string "If you step forward, we step forward.\p"
+	.string "If you step forward, we step\n"
+	.string "forward.\p"
 	.string "If you turn right, we turn, too...$"
 
 Route119_Text_TaylorDefeat:
@@ -206,8 +207,8 @@ Route119_Text_TaylorPostBattle:
 	.string "It's burning me up...$"
 
 Route119_Text_DonaldIntro:
-	.string "So, we finally meet!\n"
-	.string "My BUG POKéMON will keep you company!$"
+	.string "So, we finally meet! My BUG\n"
+	.string "POKéMON will keep you company!$"
 
 Route119_Text_DonaldDefeat:
 	.string "I wish we'd never met...$"
@@ -270,8 +271,8 @@ Route119_Text_DougPostBattle:
 	.string "I hope you enjoyed our performance.$"
 
 Route119_Text_KentIntro:
-	.string "The MIMIC CIRCLE was formed by people\n"
-	.string "who like to MIMIC.\p"
+	.string "The MIMIC CIRCLE was formed by\n"
+	.string "people who like to MIMIC.\p"
 	.string "A battle starts the instant we meet!$"
 
 Route119_Text_KentDefeat:
@@ -317,15 +318,15 @@ Route119_Text_HughPostBattle:
 	.string "flying come true!$"
 
 Route119_Text_PhilIntro:
-	.string "I'll show you the true potential of me\n"
-	.string "and my BIRD POKéMON!$"
+	.string "I'll show you the true potential of\n"
+	.string "me and my BIRD POKéMON!$"
 
 Route119_Text_PhilDefeat:
 	.string "We lacked potential...$"
 
 Route119_Text_PhilPostBattle:
-	.string "Ever since I was a little kid, I always\n"
-	.string "admired BIRD POKéMON...$"
+	.string "Ever since I was a little kid, I\n"
+	.string "always admired BIRD POKéMON...$"
 
 Route119_Text_HideoIntro:
 	.string "To hide a tree, use a forest!$"
@@ -364,9 +365,9 @@ Route119_Text_RachelDefeat:
 	.string "That's not fair.$"
 
 Route119_Text_RachelPostBattle:
-	.string "You're asking if my parasol is heavy?\n"
-	.string "Your BAG is filled with more junk than\l"
-	.string "I ever carry around.$"
+	.string "You're asking if my parasol is\n"
+	.string "heavy? Your BAG is filled with more\l"
+	.string "junk than I ever carry around.$"
 
 Route119_Text_DaytonIntro:
 	.string "Hohoho!\n"

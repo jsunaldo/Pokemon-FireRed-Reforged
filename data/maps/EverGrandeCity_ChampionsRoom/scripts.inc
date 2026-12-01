@@ -90,12 +90,12 @@ EverGrandeCity_ChampionsRoom_Text_StevenPostBattleSpeech:
 	.string "POKéMON...\p"
 	.string "And the POKéMON that responded to\n"
 	.string "those feelings with all their might...\p"
-	.string "They came together as one, and created\n"
-	.string "an even greater power.\p"
+	.string "They came together as one, and\n"
+	.string "created an even greater power.\p"
 	.string "And thus, you were able to grasp\n"
 	.string "victory today!\p"
-	.string "You are rightfully the HOENN region's\n"
-	.string "new...$"
+	.string "You are rightfully the HOENN\n"
+	.string "region's new...$"
 
 EverGrandeCity_ChampionsRoom_Text_StevenComeWithMe:
 	.string "STEVEN: {PLAYER}...\p"

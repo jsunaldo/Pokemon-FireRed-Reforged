@@ -33,10 +33,12 @@ OldaleTown_Mart_EventScript_Boy::
 	end
 
 OldaleTown_Mart_Text_RestoreHPWithPotion:
-	.string "If a POKéMON gets hurt and loses its HP\n"
-	.string "and faints, it won't be able to battle.\p"
-	.string "To prevent your POKéMON from fainting,\n"
-	.string "restore its HP with a POTION.$"
+	.string "If a POKéMON gets hurt and loses\n"
+	.string "its HP and faints, it won't be able\l"
+	.string "to battle.\p"
+	.string "To prevent your POKéMON from\n"
+	.string "fainting, restore its HP with a\l"
+	.string "POTION.$"
 
 OldaleTown_Mart_Text_Woman:
 	.string "POKé BALLS are my favorite thing to\n"

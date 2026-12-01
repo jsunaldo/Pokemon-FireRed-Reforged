@@ -125,17 +125,18 @@ FortreeCity_Gym_Text_EdwardoPostBattle:
 	.string "I'm going to keep training and make\n"
 	.string "myself even stronger.$"
 FortreeCity_Gym_Text_HumbertoIntro:
-	.string "When WINONA takes to battle, her face\n"
-	.string "shines with beautiful determination...\p"
+	.string "When WINONA takes to battle, her\n"
+	.string "face shines with beautiful\l"
+	.string "determination...\p"
 	.string "I'm not letting you witness that\n"
 	.string "lovely sight!$"
 FortreeCity_Gym_Text_HumbertoDefeat:
 	.string "Urk!\n"
 	.string "I couldn't stop you.$"
 FortreeCity_Gym_Text_HumbertoPostBattle:
-	.string "You'd better watch it!\n"
-	.string "Don't get distracted staring at WINONA\l"
-	.string "or you'll go crashing down in a heap!$"
+	.string "You'd better watch it! Don't get\n"
+	.string "distracted staring at WINONA or\l"
+	.string "you'll go crashing down in a heap!$"
 FortreeCity_Gym_Text_DariusIntro:
 	.string "You'd better know that there are all\n"
 	.string "sorts of FLYING-type POKéMON.\p"
@@ -143,8 +144,8 @@ FortreeCity_Gym_Text_DariusIntro:
 FortreeCity_Gym_Text_DariusDefeat:
 	.string "You seem to know your stuff!$"
 FortreeCity_Gym_Text_DariusPostBattle:
-	.string "Sure, you beat me all right.\n"
-	.string "But you'd better watch it! Our LEADER\l"
+	.string "Sure, you beat me all right. But\n"
+	.string "you'd better watch it! Our LEADER\l"
 	.string "WINONA's POKéMON are all business.$"
 
 FortreeCity_Gym_Text_WinonaIntro:
@@ -169,13 +170,14 @@ FortreeCity_Gym_Text_WinonaPostBattle:
 	.string "devoted to BIRD POKéMON.$"
 
 FortreeCity_Gym_Text_ReceivedFeatherBadge:
-	.string "{PLAYER} received the FEATHER BADGE\n"
-	.string "from WINONA.$"
+	.string "{PLAYER} received the FEATHER\n"
+	.string "BADGE from WINONA.$"
 
 FortreeCity_Gym_Text_ExplainFeatherBadgeTakeThis:
-	.string "With the FEATHER BADGE, all POKéMON up\n"
-	.string "to LV 70, even those received through\l"
-	.string "trades, will obey your every command.\p"
+	.string "With the FEATHER BADGE, all\n"
+	.string "POKéMON up to LV 70, even those\l"
+	.string "received through trades, will obey\l"
+	.string "your every command.\p"
 	.string "You will also be able to use\n"
 	.string "the FLIGHT WHISTLE to fly to towns.\p"
 	.string "And this...\n"
@@ -183,8 +185,8 @@ FortreeCity_Gym_Text_ExplainFeatherBadgeTakeThis:
 
 FortreeCity_Gym_Text_ExplainAerialAce:
 	.string "TM40 contains AERIAL ACE.\p"
-	.string "Its speed...\n"
-	.string "No POKéMON should be able to avoid it.\p"
+	.string "Its speed... No POKéMON should be\n"
+	.string "able to avoid it.\p"
 	.string "... ... ... ... ... ...$"
 
 FortreeCity_Gym_Text_GymGuideAdvice:

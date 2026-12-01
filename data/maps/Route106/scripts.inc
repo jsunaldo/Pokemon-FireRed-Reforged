@@ -11,9 +11,9 @@ Route106_EventScript_TrainerTipsSign::
 
 Route106_Text_TrainerTips:
 	.string "TRAINER TIPS\p"
-	.string "Advice on catching POKéMON with a ROD:\n"
-	.string "Slow down, and press the A Button if\l"
-	.string "you get a bite!\p"
+	.string "Advice on catching POKéMON with a\n"
+	.string "ROD: Slow down, and press the A\l"
+	.string "Button if you get a bite!\p"
 	.string "You'll only need to press it once to\n"
 	.string "know if it got away.$"
 
@@ -53,16 +53,18 @@ Route106_Text_DouglasPostBattle:
 	.string "I wouldn't lose in a swim race...$"
 
 Route106_Text_KylaIntro:
-	.string "The sea is my backyard. I'm not going\n"
-	.string "to take it easy because you're a kid!$"
+	.string "The sea is my backyard. I'm not\n"
+	.string "going to take it easy because\l"
+	.string "you're a kid!$"
 
 Route106_Text_KylaDefeated:
 	.string "Did you take it easy on me by any\n"
 	.string "chance?$"
 
 Route106_Text_KylaPostBattle:
-	.string "Drifting along with the waves...\n"
-	.string "I love it! Why don't you give it a try?$"
+	.string "Drifting along with the waves... I\n"
+	.string "love it! Why don't you give it a\l"
+	.string "try?$"
 
 Route106_Text_ElliotIntro:
 	.string "Which do you prefer, fishing in the\n"
@@ -78,18 +80,19 @@ Route106_Text_ElliotPostBattle:
 	.string "You agree with me, right?$"
 
 Route106_Text_NedIntro:
-	.string "What do people do if they need to go\n"
-	.string "to a washroom?\p"
-	.string "What if my ROD hooks a big one while\n"
-	.string "I'm in the washroom? I just can't go...$"
+	.string "What do people do if they need to\n"
+	.string "go to a washroom?\p"
+	.string "What if my ROD hooks a big one\n"
+	.string "while I'm in the washroom? I just\l"
+	.string "can't go...$"
 
 Route106_Text_NedDefeated:
 	.string "I lost because I'm trying to not go\n"
 	.string "to the washroom...$"
 
 Route106_Text_NedPostBattle:
-	.string "Oh, no! I've got this feeling I'll hook\n"
-	.string "a big one!$"
+	.string "Oh, no! I've got this feeling I'll\n"
+	.string "hook a big one!$"
 
 Route106_Text_TullyIntro:
 	.string "The sea is full of mysteries...\n"
@@ -100,5 +103,6 @@ Route106_Text_TullyDefeated:
 	.string "Hook, line, and sinker!$"
 
 Route106_Text_TullyPostBattle:
-	.string "Even the best fishermen lose a catch now\n"
-	.string "and then. You’re a real challenge!$"
+	.string "Even the best fishermen lose a\n"
+	.string "catch now and then. You’re a real\l"
+	.string "challenge!$"

@@ -63,8 +63,8 @@ Route105_Text_DominikDefeated:
 
 Route105_Text_DominikPostBattle:
 	.string "Why is the sea blue?\p"
-	.string "I learned about that at the MUSEUM in\n"
-	.string "SLATEPORT, but I forgot.$"
+	.string "I learned about that at the MUSEUM\n"
+	.string "in SLATEPORT, but I forgot.$"
 
 Route105_Text_BeverlyIntro:
 	.string "My body feels lighter in the water.\n"
@@ -76,8 +76,8 @@ Route105_Text_BeverlyDefeated:
 Route105_Text_PostBattle:
 	.string "Your body weight is reduced to just\n"
 	.string "one tenth in the water.\p"
-	.string "That would make me...\n"
-	.string "Whoops! I'm not telling you my weight!$"
+	.string "That would make me... Whoops! I'm\n"
+	.string "not telling you my weight!$"
 
 Route105_Text_ImaniIntro:
 	.string "The blue, blue sky...\n"
@@ -88,8 +88,8 @@ Route105_Text_ImaniDefeated:
 	.string "I lost while I was lounging!$"
 
 Route105_Text_ImaniPostBattle:
-	.string "I want to be told I'm relaxing to be\n"
-	.string "with. Giggle.$"
+	.string "I want to be told I'm relaxing to\n"
+	.string "be with. Giggle.$"
 
 Route105_Text_FosterIntro:
 	.string "There's supposed to be a mystical\n"
@@ -98,7 +98,8 @@ Route105_Text_FosterIntro:
 
 Route105_Text_FosterDefeated:
 	.string "I was thinking too much about that\n"
-	.string "rock, while my POKéMON remained weak...$"
+	.string "rock, while my POKéMON remained\l"
+	.string "weak...$"
 
 Route105_Text_FosterPostBattle:
 	.string "I can spend hours and hours staring\n"
@@ -107,14 +108,15 @@ Route105_Text_FosterPostBattle:
 Route105_Text_JosueIntro:
 	.string "I'm exhausted from swimming.\n"
 	.string "I'm just not used to it.\p"
-	.string "I need a battle for a change of pace!$"
+	.string "I need a battle for a change of\n"
+	.string "pace!$"
 
 Route105_Text_JosueDefeated:
 	.string "I lost because I battled at sea.$"
 
 Route105_Text_JosuePostBattle:
-	.string "Yeah, for me, the sky is a much better\n"
-	.string "match than the sea.$"
+	.string "Yeah, for me, the sky is a much\n"
+	.string "better match than the sea.$"
 
 Route105_Text_AndresIntro:
 	.string "I'm convinced that the sea keeps\n"
@@ -125,6 +127,6 @@ Route105_Text_AndresDefeated:
 	.string "I am no good at battling...$"
 
 Route105_Text_AndresPostBattle:
-	.string "I'm sure there are many secrets to be\n"
-	.string "discovered in the world's seas.\p"
+	.string "I'm sure there are many secrets to\n"
+	.string "be discovered in the world's seas.\p"
 	.string "I mean to find them all!$"

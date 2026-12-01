@@ -109,8 +109,9 @@ Route125_Text_ErnestDefeat:
 Route125_Text_ErnestPostBattle:
 	.string "The tide ebbs and flows inside the\n"
 	.string "SHOAL CAVE.\p"
-	.string "By the way, it's about six hours from\n"
-	.string "high tide to low tide. Did you know?$"
+	.string "By the way, it's about six hours\n"
+	.string "from high tide to low tide. Did you\l"
+	.string "know?$"
 
 Route125_Text_KimIntro:
 	.string "KIM: A funny old man lives in the\n"
@@ -126,12 +127,12 @@ Route125_Text_KimPostBattle:
 	.string "Let's go see him, IRIS!$"
 
 Route125_Text_KimNotEnoughMons:
-	.string "KIM: No, no, no! You need two POKéMON,\n"
-	.string "or it's just no good!$"
+	.string "KIM: No, no, no! You need two\n"
+	.string "POKéMON, or it's just no good!$"
 
 Route125_Text_IrisIntro:
-	.string "IRIS: KIM, can you tell me what we're\n"
-	.string "looking for out here?$"
+	.string "IRIS: KIM, can you tell me what\n"
+	.string "we're looking for out here?$"
 
 Route125_Text_IrisDefeat:
 	.string "IRIS: Oh, we came sort of close.$"

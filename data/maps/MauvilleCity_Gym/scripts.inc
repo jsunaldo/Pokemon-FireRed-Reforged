@@ -221,13 +221,13 @@ MauvilleCity_Gym_Text_ShawnPostBattle:
 	.string "He was battling even before you were\n"
 	.string "born, that tough coot.$"
 MauvilleCity_Gym_Text_VivianIntro:
-	.string "With my charm and my POKéMON's moves,\n"
-	.string "you'll be shocked!$"
+	.string "With my charm and my POKéMON's\n"
+	.string "moves, you'll be shocked!$"
 MauvilleCity_Gym_Text_VivianDefeat:
 	.string "I'm shocked by your power!$"
 MauvilleCity_Gym_Text_VivianPostBattle:
-	.string "I've heard that MAUVILLE was founded\n"
-	.string "by WATTSON.\p"
+	.string "I've heard that MAUVILLE was\n"
+	.string "founded by WATTSON.\p"
 	.string "He was a TRAINER long before we\n"
 	.string "became TRAINERS.\l"
 	.string "He must know all sorts of things!$"
@@ -246,8 +246,8 @@ MauvilleCity_Gym_Text_KirkDefeat:
 	.string "That was plugged in, amped up,\n"
 	.string "over-driven electric, man!$"
 MauvilleCity_Gym_Text_KirkPostBattle:
-	.string "POKéMON and rock, it's all about heart,\n"
-	.string "whoa-yeah!$"
+	.string "POKéMON and rock, it's all about\n"
+	.string "heart, whoa-yeah!$"
 MauvilleCity_Gym_Text_AngeloIntro:
 	.string "I love shiny things!$"
 MauvilleCity_Gym_Text_AngeloDefeat:
@@ -258,8 +258,8 @@ MauvilleCity_Gym_Text_AngeloPostBattle:
 	.string "forehead. It makes me happy!$"
 
 MauvilleCity_Gym_Text_WattsonIntro:
-	.string "I've given up on my plans to convert\n"
-	.string "the city, I have.\p"
+	.string "I've given up on my plans to\n"
+	.string "convert the city, I have.\p"
 	.string "And so, I put my time into making\n"
 	.string "door traps in my GYM.\p"
 	.string "Oh? Now, what are you doing here?\p"
@@ -277,18 +277,18 @@ MauvilleCity_Gym_Text_WattsonDefeat:
 	.string "Take this BADGE!$"
 
 MauvilleCity_Gym_Text_WattsonPostBattle:
-	.string "I swell with optimism, seeing a promising\n"
-	.string "young TRAINER like you!$"
+	.string "I swell with optimism, seeing a\n"
+	.string "promising young TRAINER like you!$"
 
 MauvilleCity_Gym_Text_ReceivedDynamoBadge:
-	.string "{PLAYER} received the DYNAMO BADGE\n"
-	.string "from WATTSON.$"
+	.string "{PLAYER} received the DYNAMO\n"
+	.string "BADGE from WATTSON.$"
 
 MauvilleCity_Gym_Text_ExplainDynamoBadgeTakeThis:
 	.string "With the DYNAMO BADGE, POKéMON can\n"
 	.string "smash rocks with the PICKAXE.\p"
-	.string "And, it will make your POKéMON a little\n"
-	.string "bit faster, too.\p"
+	.string "And, it will make your POKéMON a\n"
+	.string "little bit faster, too.\p"
 	.string "Hmm...\n"
 	.string "You should take this, too!$"
 
@@ -308,9 +308,11 @@ MauvilleCity_Gym_Text_GymGuideAdvice:
 	.string "WATTSON is very mindful of\n"
 	.string "this weakness.\p"
 	.string "It's rumored that he even bred a\n"
-	.string "POKéMON to learn a magic GRASS-move.\p"
-	.string "Come to think of it, GRASS-type might be\n"
-	.string "really useful for this fight!\p"
+	.string "POKéMON to learn a magic\l"
+	.string "GRASS-move.\p"
+	.string "Come to think of it, GRASS-type\n"
+	.string "might be really useful for this\l"
+	.string "fight!\p"
 	.string "Listen! You can do this!$"
 
 MauvilleCity_Gym_Text_GymGuidePostVictory:

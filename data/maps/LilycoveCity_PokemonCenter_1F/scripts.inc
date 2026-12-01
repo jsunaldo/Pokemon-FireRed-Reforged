@@ -32,4 +32,5 @@ LilycoveCity_PokemonCenter_1F_Text_Maniac:
 	.string "scoundrels\p"
 	.string "who stole POKéMON and ripped off\p"
 	.string "METEORITES.\p"
-	.string "Good thing TEAM MAGMA has disbanded!$"
+	.string "Good thing TEAM MAGMA has\n"
+	.string "disbanded!$"

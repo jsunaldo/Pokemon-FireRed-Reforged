@@ -12,8 +12,8 @@ RustboroCity_House1_EventScript_Hiker::
 RustboroCity_House1_Text_AllSortsOfPlaces:
 	.string "In all sorts of places, there are all\n"
 	.string "sorts of POKéMON and people.\p"
-	.string "I find that fascinating, so I go to all\n"
-	.string "sorts of places.$"
+	.string "I find that fascinating, so I go to\n"
+	.string "all sorts of places.$"
 
 RustboroCity_House1_Text_Trader:
 	.string "My NUMEL is my little explorer.\p"

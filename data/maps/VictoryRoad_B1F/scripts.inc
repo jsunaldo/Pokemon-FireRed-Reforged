@@ -35,8 +35,8 @@ VictoryRoad_B1F_EventScript_Halle::
 	end
 
 VictoryRoad_B1F_Text_SamuelIntro:
-	.string "The thought that I'm getting closer to\n"
-	.string "the POKéMON LEAGUE...\p"
+	.string "The thought that I'm getting closer\n"
+	.string "to the POKéMON LEAGUE...\p"
 	.string "I'm getting stage fright...$"
 
 VictoryRoad_B1F_Text_SamuelDefeat:
@@ -60,8 +60,9 @@ VictoryRoad_B1F_Text_ShannonPostBattle:
 	.string "grows between POKéMON and TRAINERS.$"
 
 VictoryRoad_B1F_Text_MichelleIntro:
-	.string "This isn't the goal. It's only a place\n"
-	.string "on the way to the POKéMON LEAGUE.$"
+	.string "This isn't the goal. It's only a\n"
+	.string "place on the way to the POKéMON\l"
+	.string "LEAGUE.$"
 
 VictoryRoad_B1F_Text_MichelleDefeat:
 	.string "That's the way!$"
@@ -75,7 +76,8 @@ VictoryRoad_B1F_Text_MitchellIntro:
 	.string "awe inspiring!$"
 
 VictoryRoad_B1F_Text_MitchellDefeat:
-	.string "I've never met anyone like you before.$"
+	.string "I've never met anyone like you\n"
+	.string "before.$"
 
 VictoryRoad_B1F_Text_MitchellPostBattle:
 	.string "Even outside of battle, I sense\n"

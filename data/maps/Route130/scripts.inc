@@ -49,7 +49,8 @@ Route130_Text_SantiagoIntro:
 	.string "It's peaceful.$"
 
 Route130_Text_SantiagoDefeat:
-	.string "I needed to be a little less peaceful!$"
+	.string "I needed to be a little less\n"
+	.string "peaceful!$"
 
 Route130_Text_SantiagoPostBattle:
 	.string "Swimming and battling like this...\n"

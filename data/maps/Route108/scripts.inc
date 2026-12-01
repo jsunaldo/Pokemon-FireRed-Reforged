@@ -40,12 +40,12 @@ Route108_EventScript_Cory::
 	end
 
 Route108_Text_JeromeIntro:
-	.string "My dream is to swim the world's seven\n"
-	.string "seas!$"
+	.string "My dream is to swim the world's\n"
+	.string "seven seas!$"
 
 Route108_Text_JeromeDefeated:
-	.string "I won't be able to swim the seven seas\n"
-	.string "like this...$"
+	.string "I won't be able to swim the seven\n"
+	.string "seas like this...$"
 
 Route108_Text_JeromePostBattle:
 	.string "Playing with marine POKéMON is one of\n"
@@ -95,8 +95,9 @@ Route108_Text_CarolinaDefeated:
 	.string "That wasn't cute at all.$"
 
 Route108_Text_CarolinaPostBattle:
-	.string "Since I'm at sea like this, I wouldn't\n"
-	.string "mind putting on a pink, frilly swimsuit...$"
+	.string "Since I'm at sea like this, I\n"
+	.string "wouldn't mind putting on a pink,\l"
+	.string "frilly swimsuit...$"
 
 Route108_Text_CoryIntro:
 	.string "I love WATER-type POKéMON.\n"
