@@ -1,0 +1,19 @@
+20:15:09 mGBA pid 17855 port 2351
+20:15:27 round 0 at (4, 19) path_to_leader (no switch stepped) no
+20:15:58 stepped switch (0, 15) True on goal (0, 15)
+20:16:00 round 1 at (0, 15) path_to_leader (no switch stepped) YES 17
+20:16:19 walk False no path from (3, 10)
+20:16:19 round 2 at (3, 10) path_to_leader (no switch stepped) no
+20:16:19 route crosses a switch; walking it (walk_to re-plans every step)
+20:16:20 walk False no path from (3, 9)
+20:16:20 round 3 at (3, 9) path_to_leader (no switch stepped) no
+20:16:25 stepped switch (4, 12) True on goal (4, 12)
+20:16:27 round 4 at (4, 12) path_to_leader (no switch stepped) no
+20:16:27 route crosses a switch; walking it (walk_to re-plans every step)
+20:16:36 walk False no path from (3, 9)
+20:16:36 round 5 at (3, 9) path_to_leader (no switch stepped) no
+20:16:44 stepped switch (8, 9) True on goal (8, 9)
+20:16:45 round 6 at (8, 9) path_to_leader (no switch stepped) YES 9
+20:17:15 walk True on goal (5, 3)
+20:17:15 PASS Mauville: leader reachable (switches pressed: [(0, 15), (4, 12), (8, 9)]) 
+20:17:15 Mauville objects [(4, 10), (5, 2), (5, 4), (7, 8), (7, 10)]

@@ -44,7 +44,7 @@ def extend(frmap, labels):
         if l["secondary_tileset"] == ssym and fid in el_l:
             union |= sec_used(el.EL, el_l[fid])
     old_keep = sorted(i - 512 for i in union) or [0]
-    prior = ext.get(ssym, [])
+    prior = list(ext.get(ssym, []))   # a copy: the loop below appends to ext[ssym] and the rebuild test compares lengths
     paths = IR.fr_tileset_paths(ssym)
     mdir = paths[2]
     nm_old = os.path.getsize(paths[2] / "metatiles.bin") // 16
