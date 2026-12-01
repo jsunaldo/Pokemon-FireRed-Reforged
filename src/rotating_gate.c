@@ -198,7 +198,23 @@ static const struct RotatingGatePuzzle sRotatingGate_FortreePuzzleConfig[] =
     { 6,  3, GATE_SHAPE_L4, GATE_ORIENTATION_180},
 };
 
-#define MAX_GATES ARRAY_COUNT(sRotatingGate_FortreePuzzleConfig)
+// Trick House puzzle 6 (v3-trick-house): Emerald Legacy's config. Same engine, so the gate orientations live in VAR_TEMP_0..5.
+static const struct RotatingGatePuzzle sRotatingGate_TrickHousePuzzleConfig[] =
+{
+    {14,  5, GATE_SHAPE_T1, GATE_ORIENTATION_90},
+    {10,  6, GATE_SHAPE_L2, GATE_ORIENTATION_180},
+    { 6,  6, GATE_SHAPE_L4, GATE_ORIENTATION_90},
+    {14,  8, GATE_SHAPE_T1, GATE_ORIENTATION_90},
+    { 3, 10, GATE_SHAPE_L3, GATE_ORIENTATION_270},
+    { 9, 14, GATE_SHAPE_L1, GATE_ORIENTATION_90},
+    { 3, 15, GATE_SHAPE_T3, GATE_ORIENTATION_0},
+    { 2, 17, GATE_SHAPE_L2, GATE_ORIENTATION_180},
+    {12, 18, GATE_SHAPE_T3, GATE_ORIENTATION_270},
+    { 5, 18, GATE_SHAPE_L4, GATE_ORIENTATION_90},
+    {10, 19, GATE_SHAPE_L3, GATE_ORIENTATION_180},
+};
+
+#define MAX_GATES (ARRAY_COUNT(sRotatingGate_FortreePuzzleConfig) > ARRAY_COUNT(sRotatingGate_TrickHousePuzzleConfig) ? ARRAY_COUNT(sRotatingGate_FortreePuzzleConfig) : ARRAY_COUNT(sRotatingGate_TrickHousePuzzleConfig))
 
 // Rotating gate puzzles use the temp vars as a byte array to track the orientation of each gate.
 // The assert below makes sure the existing puzzles don't have too many gates, and aren't quietly
@@ -602,14 +618,30 @@ static const u8 sRotatingGate_ArmLayout[][4 * 2] =
     },
 };
 
+// EWRAM, not plain statics: initialized non-const statics are linked into ROM in this build, so assigning them would silently do nothing.
+// IsRotatingGateMap() selects the table on every call, before any other function reads these.
+static EWRAM_DATA const struct RotatingGatePuzzle *sRotatingGate_PuzzleConfig = NULL;
+static EWRAM_DATA u8 sRotatingGate_PuzzleCount = 0;
+
+// TRUE on a rotating gate map, which also selects that map's gate table (Fortree Gym or Trick House puzzle 6)
 static bool32 IsRotatingGateMap(void)
 {
-    return gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_FORTREE_CITY_GYM)
-        && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_FORTREE_CITY_GYM);
+    if (gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_FORTREE_CITY_GYM)
+     && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_FORTREE_CITY_GYM))
+    {
+        sRotatingGate_PuzzleConfig = sRotatingGate_FortreePuzzleConfig;
+        sRotatingGate_PuzzleCount = ARRAY_COUNT(sRotatingGate_FortreePuzzleConfig);
+        return TRUE;
+    }
+    if (gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_ROUTE110_TRICK_HOUSE_PUZZLE6)
+     && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_ROUTE110_TRICK_HOUSE_PUZZLE6))
+    {
+        sRotatingGate_PuzzleConfig = sRotatingGate_TrickHousePuzzleConfig;
+        sRotatingGate_PuzzleCount = ARRAY_COUNT(sRotatingGate_TrickHousePuzzleConfig);
+        return TRUE;
+    }
+    return FALSE;
 }
-
-#define sRotatingGate_PuzzleConfig sRotatingGate_FortreePuzzleConfig
-#define sRotatingGate_PuzzleCount ARRAY_COUNT(sRotatingGate_FortreePuzzleConfig)
 
 // The live sprite of a gate (MAX_SPRITES if it is outside the viewport and has no sprite)
 static u8 RotatingGate_FindSprite(u8 gateId)
