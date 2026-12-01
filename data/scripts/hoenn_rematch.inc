@@ -6,7 +6,12 @@ HoennRematch_EventScript_Roxanne::
 	msgbox HoennRematch_Text_RoxanneAsk, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, HoennRematch_EventScript_RoxanneNo
 	cleartrainerflag TRAINER_HREMATCH_ROXANNE
-	trainerbattle_single TRAINER_HREMATCH_ROXANNE, HoennRematch_Text_RoxanneIntro, HoennRematch_Text_RoxanneDefeat
+	trainerbattle_single TRAINER_HREMATCH_ROXANNE, HoennRematch_Text_RoxanneIntro, HoennRematch_Text_RoxanneDefeat, HoennRematch_EventScript_RoxanneWon
+	release
+	end
+
+@ the battle ends the script; this continuation runs after the win
+HoennRematch_EventScript_RoxanneWon::
 	setflag FLAG_TIER_HOENN_1_G123
 	msgbox HoennRematch_Text_RoxannePost, MSGBOX_DEFAULT
 	release
@@ -21,7 +26,12 @@ HoennRematch_EventScript_Brawly::
 	msgbox HoennRematch_Text_BrawlyAsk, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, HoennRematch_EventScript_BrawlyNo
 	cleartrainerflag TRAINER_HREMATCH_BRAWLY
-	trainerbattle_single TRAINER_HREMATCH_BRAWLY, HoennRematch_Text_BrawlyIntro, HoennRematch_Text_BrawlyDefeat
+	trainerbattle_single TRAINER_HREMATCH_BRAWLY, HoennRematch_Text_BrawlyIntro, HoennRematch_Text_BrawlyDefeat, HoennRematch_EventScript_BrawlyWon
+	release
+	end
+
+@ the battle ends the script; this continuation runs after the win
+HoennRematch_EventScript_BrawlyWon::
 	setflag FLAG_TIER_HOENN_2_G123
 	msgbox HoennRematch_Text_BrawlyPost, MSGBOX_DEFAULT
 	release
@@ -36,7 +46,12 @@ HoennRematch_EventScript_Wattson::
 	msgbox HoennRematch_Text_WattsonAsk, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, HoennRematch_EventScript_WattsonNo
 	cleartrainerflag TRAINER_HREMATCH_WATTSON
-	trainerbattle_single TRAINER_HREMATCH_WATTSON, HoennRematch_Text_WattsonIntro, HoennRematch_Text_WattsonDefeat
+	trainerbattle_single TRAINER_HREMATCH_WATTSON, HoennRematch_Text_WattsonIntro, HoennRematch_Text_WattsonDefeat, HoennRematch_EventScript_WattsonWon
+	release
+	end
+
+@ the battle ends the script; this continuation runs after the win
+HoennRematch_EventScript_WattsonWon::
 	setflag FLAG_TIER_HOENN_3_G123
 	msgbox HoennRematch_Text_WattsonPost, MSGBOX_DEFAULT
 	release
@@ -51,7 +66,12 @@ HoennRematch_EventScript_Flannery::
 	msgbox HoennRematch_Text_FlanneryAsk, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, HoennRematch_EventScript_FlanneryNo
 	cleartrainerflag TRAINER_HREMATCH_FLANNERY
-	trainerbattle_single TRAINER_HREMATCH_FLANNERY, HoennRematch_Text_FlanneryIntro, HoennRematch_Text_FlanneryDefeat
+	trainerbattle_single TRAINER_HREMATCH_FLANNERY, HoennRematch_Text_FlanneryIntro, HoennRematch_Text_FlanneryDefeat, HoennRematch_EventScript_FlanneryWon
+	release
+	end
+
+@ the battle ends the script; this continuation runs after the win
+HoennRematch_EventScript_FlanneryWon::
 	setflag FLAG_TIER_HOENN_4_G123
 	msgbox HoennRematch_Text_FlanneryPost, MSGBOX_DEFAULT
 	release
@@ -66,7 +86,12 @@ HoennRematch_EventScript_Norman::
 	msgbox HoennRematch_Text_NormanAsk, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, HoennRematch_EventScript_NormanNo
 	cleartrainerflag TRAINER_HREMATCH_NORMAN
-	trainerbattle_single TRAINER_HREMATCH_NORMAN, HoennRematch_Text_NormanIntro, HoennRematch_Text_NormanDefeat
+	trainerbattle_single TRAINER_HREMATCH_NORMAN, HoennRematch_Text_NormanIntro, HoennRematch_Text_NormanDefeat, HoennRematch_EventScript_NormanWon
+	release
+	end
+
+@ the battle ends the script; this continuation runs after the win
+HoennRematch_EventScript_NormanWon::
 	setflag FLAG_TIER_HOENN_5_G123
 	msgbox HoennRematch_Text_NormanPost, MSGBOX_DEFAULT
 	release
@@ -81,7 +106,12 @@ HoennRematch_EventScript_Winona::
 	msgbox HoennRematch_Text_WinonaAsk, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, HoennRematch_EventScript_WinonaNo
 	cleartrainerflag TRAINER_HREMATCH_WINONA
-	trainerbattle_single TRAINER_HREMATCH_WINONA, HoennRematch_Text_WinonaIntro, HoennRematch_Text_WinonaDefeat
+	trainerbattle_single TRAINER_HREMATCH_WINONA, HoennRematch_Text_WinonaIntro, HoennRematch_Text_WinonaDefeat, HoennRematch_EventScript_WinonaWon
+	release
+	end
+
+@ the battle ends the script; this continuation runs after the win
+HoennRematch_EventScript_WinonaWon::
 	setflag FLAG_TIER_HOENN_6_G123
 	msgbox HoennRematch_Text_WinonaPost, MSGBOX_DEFAULT
 	release
@@ -96,7 +126,12 @@ HoennRematch_EventScript_TateLiza::
 	msgbox HoennRematch_Text_TateLizaAsk, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, HoennRematch_EventScript_TateLizaNo
 	cleartrainerflag TRAINER_HREMATCH_TATE_LIZA
-	trainerbattle_double TRAINER_HREMATCH_TATE_LIZA, HoennRematch_Text_TateLizaIntro, HoennRematch_Text_TateLizaDefeat, HoennRematch_Text_TateLizaNeedTwoMons
+	trainerbattle_double TRAINER_HREMATCH_TATE_LIZA, HoennRematch_Text_TateLizaIntro, HoennRematch_Text_TateLizaDefeat, HoennRematch_Text_TateLizaNeedTwoMons, HoennRematch_EventScript_TateLizaWon
+	release
+	end
+
+@ the battle ends the script; this continuation runs after the win
+HoennRematch_EventScript_TateLizaWon::
 	setflag FLAG_TIER_HOENN_7_G123
 	msgbox HoennRematch_Text_TateLizaPost, MSGBOX_DEFAULT
 	release
@@ -111,7 +146,12 @@ HoennRematch_EventScript_Wallace::
 	msgbox HoennRematch_Text_WallaceAsk, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, HoennRematch_EventScript_WallaceNo
 	cleartrainerflag TRAINER_HREMATCH_WALLACE
-	trainerbattle_single TRAINER_HREMATCH_WALLACE, HoennRematch_Text_WallaceIntro, HoennRematch_Text_WallaceDefeat
+	trainerbattle_single TRAINER_HREMATCH_WALLACE, HoennRematch_Text_WallaceIntro, HoennRematch_Text_WallaceDefeat, HoennRematch_EventScript_WallaceWon
+	release
+	end
+
+@ the battle ends the script; this continuation runs after the win
+HoennRematch_EventScript_WallaceWon::
 	setflag FLAG_TIER_HOENN_8_G123
 	msgbox HoennRematch_Text_WallacePost, MSGBOX_DEFAULT
 	release

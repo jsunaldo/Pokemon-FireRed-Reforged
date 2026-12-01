@@ -32,6 +32,13 @@ def mash_idle(timeout=90, key=A):
         if s['idle'] and not s['battle'] and not s['script']: return True
         tap(key, 0.15)
     return False
+def wait_flag(f, timeout=60):
+    """the post-battle script resumes a few frames after the field first reports idle: poll (A advances the defeat text)"""
+    t0 = time.time()
+    while time.time() - t0 < timeout:
+        if flag(f): return True
+        tap(A, 0.3)
+    return False
 def where(): s = S(); return mname(s), (s['x'], s['y'])
 def league_flags(on):
     for f in ('FLAG_SYS_GAME_CLEAR', 'FLAG_E4_ROUND2_CLEARED', 'FLAG_HOENN_LEAGUE_CLEARED', 'FLAG_E4_TIER3_CLEARED'):
@@ -52,7 +59,7 @@ if 'reed' in WHICH:
     park(); goto('Route121_SafariZoneEntrance', 16, 6, 'UP'); tap(A, 0.3)
     lv = run_battle()
     check('REED battle: team of 6, ace at the cap (100), gaps kept', lv == [95, 96, 96, 97, 98, 100], str(lv))
-    check('REED win sets FLAG_RANGER_STAMP_HOENN', flag('FLAG_RANGER_STAMP_HOENN'), '')
+    check('REED win sets FLAG_RANGER_STAMP_HOENN', wait_flag('FLAG_RANGER_STAMP_HOENN'), '')
     mash_idle(60)
 
 if 'gate' in WHICH:
@@ -90,13 +97,13 @@ if 'gate' in WHICH:
     check('Safari Game early exit: back at the gate, safari mode off', where()[0] == 'Route121_SafariZoneEntrance' and not flag('FLAG_SYS_SAFARI_MODE') and var('VAR_SAFARI_WHICH') == 0, str(where()))
 
 if 'blockers' in WHICH:
-    for mp, tile, key, label in (('Route108', (29, 7), UP, 'Abandoned Ship hatch (coord trigger)'), ('Route105', (9, 21), UP, 'Island Cave (coord trigger)'),
+    for mp, tile, key, label in (('Route111', (29, 88), UP, 'Desert Ruins (coord trigger)'), ('Route105', (9, 21), UP, 'Island Cave (coord trigger)'),
                                  ('Route120', (7, 56), UP, 'Ancient Tomb (coord trigger)')):
         park(); goto(mp, tile[0], tile[1], 'UP'); tap(key, 0.4)
         t0 = time.time(); seen = None
         while time.time() - t0 < 12:
             t = sv4()
-            if t and ('sealed' in t or 'hatch' in t or 'slab' in t or 'stone' in t): seen = t
+            if t and ('sealed' in t or 'hatch' in t or 'slab' in t or 'stone' in t or 'Sand' in t): seen = t
             if S()['script'] == 0 and seen: break
             tap(A, 0.3)
         mash_idle(30); mp2, pos = where()
@@ -119,11 +126,11 @@ if 'rematch' in WHICH:
     park(); command(1); goto('SootopolisCity_Gym_1F', 8, 3, 'UP'); tap(A, 0.3)
     lv = run_battle()
     check('Wallace rematch tier: ace at cap 100, EL gaps kept (99 97 98 98 98 100)', lv == [99, 97, 98, 98, 98, 100], str(lv))
-    mash_idle(60)
-    check('Wallace rematch win sets FLAG_TIER_HOENN_8_G123 (2 pips)', flag('FLAG_TIER_HOENN_8_G123'), '')
+    check('Wallace rematch win sets FLAG_TIER_HOENN_8_G123 (2 pips)', wait_flag('FLAG_TIER_HOENN_8_G123'), '')
+    mash_idle(40)
     command(14, val('TRAINER_HREMATCH_ROXANNE')); park(); command(1); goto('RustboroCity_Gym', 5, 3, 'UP'); tap(A, 0.3)
-    lv = run_battle(); mash_idle(60)
-    check('Roxanne rematch tier: all six at 100', lv == [100] * 6 and flag('FLAG_TIER_HOENN_1_G123'), str(lv))
+    lv = run_battle(); ok = wait_flag('FLAG_TIER_HOENN_1_G123'); mash_idle(40)
+    check('Roxanne rematch tier: all six at 100, win sets the pip flag', lv == [100] * 6 and ok, str(lv))
 
 if 'league' in WHICH:
     for f in ('FLAG_SYS_GAME_CLEAR', 'FLAG_E4_ROUND2_CLEARED', 'FLAG_HOENN_LEAGUE_CLEARED', 'FLAG_E4_TIER3_CLEARED'): setflag(f)
