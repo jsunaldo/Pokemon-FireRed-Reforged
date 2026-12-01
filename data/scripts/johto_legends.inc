@@ -267,6 +267,7 @@ Legends_IlexShrine::
 	closemessage
 	clearflag FLAG_LEGENDS_HIDE_CELEBI
 	addobject LOCALID_LEGENDS_CELEBI
+	call LegendScene_Celebi
 	playse SE_M_PETAL_DANCE
 	applymovement LOCALID_LEGENDS_CELEBI, Legends_Movement_CelebiFlutter
 	waitmovement 0

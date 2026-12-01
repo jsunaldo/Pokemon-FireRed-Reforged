@@ -182,6 +182,51 @@ LegendScene_Lugia_Short::
 	return
 
 @ ---------------------------------------------------------------------------------------------------------------------
+@ Celebi: a green shimmer, and it floats in from above the shrine. First scene each time the shrine is used (a fled Celebi
+@ shows only the shimmer next time).
+@ ---------------------------------------------------------------------------------------------------------------------
+
+LegendScene_Celebi::
+	goto_if_set FLAG_LSCENE_CELEBI, LegendScene_Celebi_Short
+	goto LegendScene_Celebi_Full
+
+LegendScene_Celebi_Full::
+	setflag FLAG_LSCENE_CELEBI
+	applymovement LOCALID_LEGENDS_CELEBI, LegendScene_Move_Hide
+	waitmovement 0
+	setobjectxy LOCALID_LEGENDS_CELEBI, 32, 34
+	delay 10
+	legendtint 12, 31, 14, 0, 9, 3
+	playse SE_M_MORNING_SUN
+	delay 36
+	applymovement LOCALID_LEGENDS_CELEBI, LegendScene_Move_Show
+	waitmovement 0
+	applymovement LOCALID_LEGENDS_CELEBI, LegendScene_Celebi_Movement_FloatIn
+	delay 20
+	legendtint 12, 31, 14, 9, 5, 4
+	waitmovement LOCALID_LEGENDS_CELEBI
+	legendtint 12, 31, 14, 5, 0, 3
+	delay 32
+	return
+
+LegendScene_Celebi_Short::
+	delay 10
+	legendtint 12, 31, 14, 0, 8, 2
+	playse SE_M_MORNING_SUN
+	delay 30
+	legendtint 12, 31, 14, 8, 0, 2
+	delay 30
+	return
+
+LegendScene_Celebi_Movement_FloatIn:
+	walk_slow_left
+	walk_slow_down
+	walk_slow_down
+	walk_slow_down
+	face_right
+	step_end
+
+@ ---------------------------------------------------------------------------------------------------------------------
 @ shared movements
 @ ---------------------------------------------------------------------------------------------------------------------
 
