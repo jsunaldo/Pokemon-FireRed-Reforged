@@ -72,6 +72,8 @@ VermilionCity_EventScript_CheckSeagallopPresent::
 	setvar VAR_0x8004, SEAGALLOP_VERMILION_CITY
 	checkitem ITEM_JOHTO_TICKET
 	goto_if_eq VAR_RESULT, TRUE, VermilionCity_EventScript_ChooseSeagallopDestJohto
+	checkitem ITEM_HOENN_TICKET
+	goto_if_eq VAR_RESULT, TRUE, VermilionCity_EventScript_ChooseSeagallopDestJohto
 	goto_if_ge VAR_MAP_SCENE_ONE_ISLAND_POKEMON_CENTER_1F, 5, VermilionCity_EventScript_ChooseSeagallopDestRainbowPass
 	goto_if_ge VAR_MAP_SCENE_ONE_ISLAND_POKEMON_CENTER_1F, 1, VermilionCity_EventScript_ChooseSeagallopDestTriPass
 	msgbox Text_SSAquaNeedTicketVermilion
@@ -211,6 +213,8 @@ VermilionCity_EventScript_DontHaveSSTicket::
 VermilionCity_EventScript_CheckSeagallopPresentTrigger::
 	setvar VAR_0x8004, SEAGALLOP_VERMILION_CITY
 	checkitem ITEM_JOHTO_TICKET
+	goto_if_eq VAR_RESULT, TRUE, VermilionCity_EventScript_ChooseSeagallopDestJohto
+	checkitem ITEM_HOENN_TICKET
 	goto_if_eq VAR_RESULT, TRUE, VermilionCity_EventScript_ChooseSeagallopDestJohto
 	goto_if_ge VAR_MAP_SCENE_ONE_ISLAND_POKEMON_CENTER_1F, 5, VermilionCity_EventScript_ChooseSeagallopDestRainbowPass
 	goto_if_ge VAR_MAP_SCENE_ONE_ISLAND_POKEMON_CENTER_1F, 1, VermilionCity_EventScript_ChooseSeagallopDestTriPass

@@ -76,6 +76,8 @@ static const s8 sSeag[][4] = {
     [SEAGALLOP_BIRTH_ISLAND]    = {MAP(MAP_BIRTH_ISLAND_HARBOR), 0x08, 0x05},
     // v3.0: S.S. AQUA arrives on the Olivine port pier
     [SEAGALLOP_OLIVINE_CITY]    = {MAP(MAP_OLIVINE_CITY_PORT_OUTSIDE), 15, 7},
+    // v3.0: the Hoenn ship arrives on the Slateport harbor dock
+    [SEAGALLOP_SLATEPORT_CITY]  = {MAP(MAP_SLATEPORT_CITY_HARBOR), 10, 13},
 };
 
 // Bitpacked array.  In the commented section, right-most bit is the
@@ -88,7 +90,7 @@ enum TravelDirections
     DIRN_EASTBOUND = 1
 };
 
-// v3.0: u32 rows (12 ports). Olivine is west of Vermilion: Vermilion -> Olivine is westbound (bit 11 clear),
+// v3.0: u32 rows (13 ports). Olivine is west of Vermilion: Vermilion -> Olivine is westbound (bit 11 clear),
 // Olivine -> Vermilion is eastbound (bit 0 set). Every other port treats Olivine as westbound.
 static const u32 sTravelDirectionMatrix[] = {
     [SEAGALLOP_VERMILION_CITY]  = 0x6fe, // 011011111110
@@ -103,6 +105,8 @@ static const u32 sTravelDirectionMatrix[] = {
     [SEAGALLOP_NAVEL_ROCK]      = 0x6e0, // 11011100000
     [SEAGALLOP_BIRTH_ISLAND]    = 0x000, // 00000000000
     [SEAGALLOP_OLIVINE_CITY]    = 0x7ff, // 011111111111
+    // Slateport is west of Vermilion too: Vermilion -> Slateport is westbound (bit 12 clear), Slateport -> every other port is eastbound.
+    [SEAGALLOP_SLATEPORT_CITY]  = 0xfff, // 0111111111111
 };
 
 static const union AnimCmd sSpriteAnims_Ferry_WB[] = {

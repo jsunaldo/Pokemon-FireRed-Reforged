@@ -538,6 +538,10 @@ static const u8 gInitialMovementTypeFacingDirections[MOVEMENT_TYPES_COUNT] = {
 #define OBJ_EVENT_PAL_TAG_RS_SUBMARINE_SHADOW         0x111B
 #define OBJ_EVENT_PAL_TAG_HOENN_JUAN 0x116D // own palette, loaded via the ace hook
 #define OBJ_EVENT_PAL_TAG_HOENN_TATE 0x116E // own palette, loaded via the ace hook
+#define OBJ_EVENT_PAL_TAG_HCAST_BIRCH 0x116F // own palette, loaded via the ace hook
+#define OBJ_EVENT_PAL_TAG_HCAST_WALLY 0x1170 // own palette, loaded via the ace hook
+#define OBJ_EVENT_PAL_TAG_HCAST_BRENDAN 0x1171 // own palette, loaded via the ace hook
+#define OBJ_EVENT_PAL_TAG_HCAST_MAY 0x1172 // own palette, loaded via the ace hook
 #define OBJ_EVENT_PAL_TAG_NONE                        0x11FF
 
 #include "data/object_events/object_event_graphics_info_pointers.h"
@@ -606,6 +610,10 @@ static const struct SpritePalette sObjectEventSpritePalettes[] = {
     {gObjectEventPal_E4Karen, OBJ_EVENT_PAL_TAG_E4_KAREN},
     {gObjectEventPal_Eusine, OBJ_EVENT_PAL_TAG_EUSINE},
     {gObjectEventPal_KimonoGirl, OBJ_EVENT_PAL_TAG_KIMONO_GIRL},
+    {gObjectEventPal_HcastMay, OBJ_EVENT_PAL_TAG_HCAST_MAY},
+    {gObjectEventPal_HcastBrendan, OBJ_EVENT_PAL_TAG_HCAST_BRENDAN},
+    {gObjectEventPal_HcastWally, OBJ_EVENT_PAL_TAG_HCAST_WALLY},
+    {gObjectEventPal_HcastBirch, OBJ_EVENT_PAL_TAG_HCAST_BIRCH},
     {gObjectEventPal_HoennTate, OBJ_EVENT_PAL_TAG_HOENN_TATE},
     {gObjectEventPal_HoennJuan, OBJ_EVENT_PAL_TAG_HOENN_JUAN},
     {gObjectEventPal_Suicune, OBJ_EVENT_PAL_TAG_LEG_SUICUNE},

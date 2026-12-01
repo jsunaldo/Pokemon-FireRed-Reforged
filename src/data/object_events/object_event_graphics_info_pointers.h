@@ -187,6 +187,10 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_E4Will;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_E4Karen;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Eusine;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_KimonoGirl;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_HcastMay;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_HcastBrendan;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_HcastWally;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_HcastBirch;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_HoennTate;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_HoennJuan;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Invisible;
@@ -400,6 +404,10 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_E4_KAREN] = &gObjectEventGraphicsInfo_E4Karen,
     [OBJ_EVENT_GFX_EUSINE] = &gObjectEventGraphicsInfo_Eusine,
     [OBJ_EVENT_GFX_KIMONO_GIRL] = &gObjectEventGraphicsInfo_KimonoGirl,
+    [OBJ_EVENT_GFX_HCAST_MAY] = &gObjectEventGraphicsInfo_HcastMay,
+    [OBJ_EVENT_GFX_HCAST_BRENDAN] = &gObjectEventGraphicsInfo_HcastBrendan,
+    [OBJ_EVENT_GFX_HCAST_WALLY] = &gObjectEventGraphicsInfo_HcastWally,
+    [OBJ_EVENT_GFX_HCAST_BIRCH] = &gObjectEventGraphicsInfo_HcastBirch,
     [OBJ_EVENT_GFX_HOENN_TATE] = &gObjectEventGraphicsInfo_HoennTate,
     [OBJ_EVENT_GFX_HOENN_JUAN] = &gObjectEventGraphicsInfo_HoennJuan,
     [OBJ_EVENT_GFX_INVISIBLE] = &gObjectEventGraphicsInfo_Invisible,

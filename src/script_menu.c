@@ -1434,10 +1434,11 @@ u16 GetSelectedSeagallopDestination(void)
 // Lists OLIVINE CITY (S.S. AQUA) first, then Vermilion/One-Seven Island by the old pass rules, then
 // NAVEL ROCK / BIRTH ISLAND when their tickets are in the bag. Up to 5 destinations fit on
 // one page (+ EXIT); longer lists split evenly into pages of 4 or fewer + OTHER + EXIT.
-#define SEAGALLOP_LIST_MAX_DESTS 11
+#define SEAGALLOP_LIST_MAX_DESTS 12
 #define SEAGALLOP_LIST_MAX_ITEMS 6
 
 static const u8 sText_OlivineCity[] = _("OLIVINE CITY");
+static const u8 sText_SlateportCity[] = _("SLATEPORT CITY");
 
 static bool8 IsSeagallopPortAllowed(u8 dest, u8 origin)
 {
@@ -1449,6 +1450,8 @@ static bool8 IsSeagallopPortAllowed(u8 dest, u8 origin)
     {
     case SEAGALLOP_OLIVINE_CITY:
         return origin == SEAGALLOP_VERMILION_CITY && CheckBagHasItem(ITEM_JOHTO_TICKET, 1);
+    case SEAGALLOP_SLATEPORT_CITY:
+        return origin == SEAGALLOP_VERMILION_CITY && CheckBagHasItem(ITEM_HOENN_TICKET, 1);
     case SEAGALLOP_NAVEL_ROCK:
         return origin == SEAGALLOP_VERMILION_CITY && FlagGet(FLAG_ENABLE_SHIP_NAVEL_ROCK) && CheckBagHasItem(ITEM_MYSTIC_TICKET, 1);
     case SEAGALLOP_BIRTH_ISLAND:
@@ -1472,6 +1475,8 @@ static u8 GetSeagallopListDests(u8 *dests)
 
     if (IsSeagallopPortAllowed(SEAGALLOP_OLIVINE_CITY, origin))
         dests[count++] = SEAGALLOP_OLIVINE_CITY;
+    if (IsSeagallopPortAllowed(SEAGALLOP_SLATEPORT_CITY, origin))
+        dests[count++] = SEAGALLOP_SLATEPORT_CITY;
     for (i = SEAGALLOP_VERMILION_CITY; i <= SEAGALLOP_SEVEN_ISLAND; i++)
     {
         if (IsSeagallopPortAllowed(i, origin))
@@ -1517,6 +1522,8 @@ static const u8 *GetSeagallopListItemName(u8 item)
         return gOtherText_Exit;
     if (item == SEAGALLOP_OLIVINE_CITY)
         return sText_OlivineCity;
+    if (item == SEAGALLOP_SLATEPORT_CITY)
+        return sText_SlateportCity;
     if (item == SEAGALLOP_NAVEL_ROCK)
         return gText_NavelRock;
     if (item == SEAGALLOP_BIRTH_ISLAND)

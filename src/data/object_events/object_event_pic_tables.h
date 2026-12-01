@@ -2393,3 +2393,51 @@ static const struct SpriteFrameImage sPicTable_HoennTate[] = {
     overworld_frame(gObjectEventPic_HoennTate, 2, 4, 2),
     overworld_frame(gObjectEventPic_HoennTate, 2, 4, 2),
 };
+
+static const struct SpriteFrameImage sPicTable_HcastBirch[] = {
+    overworld_frame(gObjectEventPic_HcastBirch, 2, 4, 0),
+    overworld_frame(gObjectEventPic_HcastBirch, 2, 4, 1),
+    overworld_frame(gObjectEventPic_HcastBirch, 2, 4, 2),
+    overworld_frame(gObjectEventPic_HcastBirch, 2, 4, 3),
+    overworld_frame(gObjectEventPic_HcastBirch, 2, 4, 4),
+    overworld_frame(gObjectEventPic_HcastBirch, 2, 4, 5),
+    overworld_frame(gObjectEventPic_HcastBirch, 2, 4, 6),
+    overworld_frame(gObjectEventPic_HcastBirch, 2, 4, 7),
+    overworld_frame(gObjectEventPic_HcastBirch, 2, 4, 8),
+};
+
+static const struct SpriteFrameImage sPicTable_HcastWally[] = {
+    overworld_frame(gObjectEventPic_HcastWally, 2, 4, 0),
+    overworld_frame(gObjectEventPic_HcastWally, 2, 4, 1),
+    overworld_frame(gObjectEventPic_HcastWally, 2, 4, 2),
+    overworld_frame(gObjectEventPic_HcastWally, 2, 4, 3),
+    overworld_frame(gObjectEventPic_HcastWally, 2, 4, 4),
+    overworld_frame(gObjectEventPic_HcastWally, 2, 4, 5),
+    overworld_frame(gObjectEventPic_HcastWally, 2, 4, 6),
+    overworld_frame(gObjectEventPic_HcastWally, 2, 4, 7),
+    overworld_frame(gObjectEventPic_HcastWally, 2, 4, 8),
+};
+
+static const struct SpriteFrameImage sPicTable_HcastBrendan[] = {
+    overworld_frame(gObjectEventPic_HcastBrendan, 2, 4, 0),
+    overworld_frame(gObjectEventPic_HcastBrendan, 2, 4, 1),
+    overworld_frame(gObjectEventPic_HcastBrendan, 2, 4, 2),
+    overworld_frame(gObjectEventPic_HcastBrendan, 2, 4, 3),
+    overworld_frame(gObjectEventPic_HcastBrendan, 2, 4, 4),
+    overworld_frame(gObjectEventPic_HcastBrendan, 2, 4, 5),
+    overworld_frame(gObjectEventPic_HcastBrendan, 2, 4, 6),
+    overworld_frame(gObjectEventPic_HcastBrendan, 2, 4, 7),
+    overworld_frame(gObjectEventPic_HcastBrendan, 2, 4, 8),
+};
+
+static const struct SpriteFrameImage sPicTable_HcastMay[] = {
+    overworld_frame(gObjectEventPic_HcastMay, 2, 4, 0),
+    overworld_frame(gObjectEventPic_HcastMay, 2, 4, 1),
+    overworld_frame(gObjectEventPic_HcastMay, 2, 4, 2),
+    overworld_frame(gObjectEventPic_HcastMay, 2, 4, 3),
+    overworld_frame(gObjectEventPic_HcastMay, 2, 4, 4),
+    overworld_frame(gObjectEventPic_HcastMay, 2, 4, 5),
+    overworld_frame(gObjectEventPic_HcastMay, 2, 4, 6),
+    overworld_frame(gObjectEventPic_HcastMay, 2, 4, 7),
+    overworld_frame(gObjectEventPic_HcastMay, 2, 4, 8),
+};

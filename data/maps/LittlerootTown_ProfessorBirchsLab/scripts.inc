@@ -1,4 +1,5 @@
 LittlerootTown_ProfessorBirchsLab_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, LittlerootTown_ProfessorBirchsLab_OnTransition
 	.byte 0
 
 LittlerootTown_ProfessorBirchsLab_EventScript_Aide::

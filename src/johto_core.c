@@ -214,6 +214,12 @@ u8 GetHoennBadgeCount(void)
     return count;
 }
 
+// v3 Hoenn cast: Steven's Skarmory flight checks "7 Hoenn badges" with specialvar VAR_RESULT, HoennBadgeCountSpecial
+u16 HoennBadgeCountSpecial(void)
+{
+    return GetHoennBadgeCount();
+}
+
 bool8 E4Round2FourBeaten(void)
 {
     return FlagGet(TRAINER_FLAG_ID(TRAINER_E4R2_WILL))
@@ -255,6 +261,8 @@ bool8 IsCapScaledRematchTrainer(u16 trainerNum)
     if (trainerNum >= TRAINER_LEADER_BROCK_REMATCH2 && trainerNum <= TRAINER_LEADER_BLAINE_REMATCH2)
         return TRUE;
     if (trainerNum >= TRAINER_WARDEN_FIRST && trainerNum <= TRAINER_WARDEN_LAST)    // v3 Safari wardens (Kanto Warden, Baoba)
+        return TRUE;
+    if (trainerNum >= TRAINER_HCAST_FIRST && trainerNum <= TRAINER_HCAST_LAST)      // v3 Hoenn post-Emerald cast (Birch, Brendan, May, Wally, Maxie & Archie)
         return TRUE;
     return trainerNum == TRAINER_LEADER_GIOVANNI_REMATCH || trainerNum == TRAINER_LEADER_GIOVANNI_REMATCH2
         || trainerNum == TRAINER_LEADER_GIOVANNI_R3;

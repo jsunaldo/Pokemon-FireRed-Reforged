@@ -208,6 +208,7 @@ EventScript_SeagallopListLoop::
 	goto_if_eq VAR_0x8006, SCR_MENU_CANCEL, EventScript_CancelSail
 	goto_if_eq VAR_0x8006, SEAGALLOP_MORE, EventScript_SeagallopListNextPage
 	goto_if_eq VAR_0x8006, SEAGALLOP_OLIVINE_CITY, EventScript_SailToOlivine
+	goto_if_eq VAR_0x8006, SEAGALLOP_SLATEPORT_CITY, EventScript_SailToSlateport
 	goto_if_eq VAR_0x8006, SEAGALLOP_NAVEL_ROCK, EventScript_SailToNavelRock
 	goto_if_eq VAR_0x8006, SEAGALLOP_BIRTH_ISLAND, EventScript_SailToBirthIsland
 	goto EventScript_SailToDest

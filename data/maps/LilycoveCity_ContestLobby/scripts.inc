@@ -1,4 +1,5 @@
 LilycoveCity_ContestLobby_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, LilycoveCity_ContestLobby_OnTransition
 	.byte 0
 
 LilycoveCity_ContestLobby_EventScript_NpcStub2::

@@ -2031,4 +2031,22 @@
 #define FLAG_BLACKTHORN_BRIDGE_3                     FLAG_EXT_GENERAL(882)
 #define FLAG_BLACKTHORN_BRIDGE_4                     FLAG_EXT_GENERAL(883)
 
+// ---- v3 Hoenn post-Emerald cast (branch v3-hoenn-cast): FLAG_EXT_GENERAL(1616..1679), VAR_EXT(186..191) ----
+#define FLAG_HCAST_LAB_DONE            FLAG_EXT_GENERAL(1616) // won the Brendan & May tag battle in Birch's lab (also = VAR_HCAST_LAB_SCENE 1)
+#define FLAG_HIDE_HCAST_LAB_RIVALS     FLAG_EXT_GENERAL(1617) // Brendan and May standing in Birch's lab (set by the lab's OnTransition once the tag battle is won)
+#define FLAG_HIDE_HCAST_BRENDAN        FLAG_EXT_GENERAL(1618) // Brendan at the Cave of Origin entrance (shown once the tag battle is won)
+#define FLAG_HIDE_HCAST_MAY            FLAG_EXT_GENERAL(1619) // May in the Lilycove Contest Hall lobby (shown once the tag battle is won)
+#define FLAG_HCAST_BIRCH_MET           FLAG_EXT_GENERAL(1620)
+#define FLAG_HCAST_BIRCH_COOLDOWN      FLAG_EXT_GENERAL(1621) // cooldown flags: set by a win, cleared by the map's OnTransition (leave and come back = rematch)
+#define FLAG_HCAST_BRENDAN_MET         FLAG_EXT_GENERAL(1622)
+#define FLAG_HCAST_BRENDAN_COOLDOWN    FLAG_EXT_GENERAL(1623)
+#define FLAG_HCAST_MAY_MET             FLAG_EXT_GENERAL(1624)
+#define FLAG_HCAST_MAY_COOLDOWN        FLAG_EXT_GENERAL(1625)
+#define FLAG_HCAST_WALLY_MET           FLAG_EXT_GENERAL(1626)
+#define FLAG_HCAST_WALLY_COOLDOWN      FLAG_EXT_GENERAL(1627)
+#define FLAG_HCAST_PYRE_MET            FLAG_EXT_GENERAL(1628) // Maxie & Archie, Mt. Pyre summit
+#define FLAG_HCAST_PYRE_COOLDOWN       FLAG_EXT_GENERAL(1629)
+#define FLAG_HCAST_STEVEN_MET          FLAG_EXT_GENERAL(1630) // Steven has flown the player to Sootopolis at least once
+#define VAR_HCAST_LAB_SCENE            VAR_EXT(186)           // 0 = Birch's lab tag-battle scene pending, 1 = done
+
 #endif // GUARD_CONSTANTS_FLAGS_H

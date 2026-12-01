@@ -12,8 +12,9 @@
 #define SEAGALLOP_CINNABAR_ISLAND  8
 #define SEAGALLOP_NAVEL_ROCK       9
 #define SEAGALLOP_BIRTH_ISLAND    10
-// v3.0 region link: the S.S. AQUA's Johto port (Vermilion <-> Olivine). Hoenn (Slateport) takes id 12 later.
+// v3.0 region link: the S.S. AQUA's Johto port (Vermilion <-> Olivine) and the Hoenn ship (Vermilion <-> Slateport).
 #define SEAGALLOP_OLIVINE_CITY    11
+#define SEAGALLOP_SLATEPORT_CITY  12
 
 #define SEAGALLOP_MORE           254
 

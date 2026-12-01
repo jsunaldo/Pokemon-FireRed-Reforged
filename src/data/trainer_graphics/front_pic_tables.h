@@ -165,6 +165,8 @@ const struct MonCoords gTrainerFrontPicCoords[] =
     {.size = 8, .y_offset = 1}, // TRAINER_PIC_LEADER_PRYCE (HnS)
     {.size = 8, .y_offset = 1}, // TRAINER_PIC_LEADER_CLAIR (HnS)
     {.size = 8, .y_offset = 1}, // TRAINER_PIC_LEADER_JUAN
+    {.size = 8, .y_offset = 1}, // TRAINER_PIC_MAY_EM
+    {.size = 8, .y_offset = 1}, // TRAINER_PIC_BRENDAN_EM
 };
 
 const struct CompressedSpriteSheet gTrainerFrontPicTable[] =
@@ -334,6 +336,8 @@ const struct CompressedSpriteSheet gTrainerFrontPicTable[] =
     TRAINER_SPRITE(LEADER_PRYCE, gTrainerFrontPic_LeaderPryce, 0x800),
     TRAINER_SPRITE(LEADER_CLAIR, gTrainerFrontPic_LeaderClair, 0x800),
     TRAINER_SPRITE(LEADER_JUAN, gTrainerFrontPic_LeaderJuan, 0x800),
+    TRAINER_SPRITE(MAY_EM, gTrainerFrontPic_MayEm, 0x800),
+    TRAINER_SPRITE(BRENDAN_EM, gTrainerFrontPic_BrendanEm, 0x800),
 };
 
 const struct CompressedSpritePalette gTrainerFrontPicPaletteTable[] =
@@ -503,4 +507,6 @@ const struct CompressedSpritePalette gTrainerFrontPicPaletteTable[] =
     TRAINER_PAL(LEADER_PRYCE, gTrainerPalette_LeaderPryce),
     TRAINER_PAL(LEADER_CLAIR, gTrainerPalette_LeaderClair),
     TRAINER_PAL(LEADER_JUAN, gTrainerPalette_LeaderJuan),
+    TRAINER_PAL(MAY_EM, gTrainerPalette_MayEm),
+    TRAINER_PAL(BRENDAN_EM, gTrainerPalette_BrendanEm),
 };

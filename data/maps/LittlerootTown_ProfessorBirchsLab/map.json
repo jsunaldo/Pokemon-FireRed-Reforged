@@ -27,6 +27,48 @@
       "script": "LittlerootTown_ProfessorBirchsLab_EventScript_Aide",
       "flag": "0",
       "type": "object"
+    },
+    {
+      "local_id": "LOCALID_HCAST_BIRCH",
+      "graphics_id": "OBJ_EVENT_GFX_HCAST_BIRCH",
+      "x": 6,
+      "y": 4,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "LittlerootTown_ProfessorBirchsLab_EventScript_Birch",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_HCAST_LAB_BRENDAN",
+      "graphics_id": "OBJ_EVENT_GFX_HCAST_BRENDAN",
+      "x": 5,
+      "y": 6,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "LittlerootTown_ProfessorBirchsLab_EventScript_RivalStub",
+      "flag": "FLAG_HIDE_HCAST_LAB_RIVALS"
+    },
+    {
+      "local_id": "LOCALID_HCAST_LAB_MAY",
+      "graphics_id": "OBJ_EVENT_GFX_HCAST_MAY",
+      "x": 7,
+      "y": 6,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "LittlerootTown_ProfessorBirchsLab_EventScript_RivalStub",
+      "flag": "FLAG_HIDE_HCAST_LAB_RIVALS"
     }
   ],
   "bg_events": [
@@ -151,7 +193,26 @@
       "script": "LittlerootTown_ProfessorBirchsLab_EventScript_PC"
     }
   ],
-  "coord_events": [],
+  "coord_events": [
+    {
+      "type": "trigger",
+      "x": 6,
+      "y": 10,
+      "elevation": 0,
+      "var": "VAR_HCAST_LAB_SCENE",
+      "var_value": "0",
+      "script": "LittlerootTown_ProfessorBirchsLab_EventScript_SceneLeft"
+    },
+    {
+      "type": "trigger",
+      "x": 7,
+      "y": 10,
+      "elevation": 0,
+      "var": "VAR_HCAST_LAB_SCENE",
+      "var_value": "0",
+      "script": "LittlerootTown_ProfessorBirchsLab_EventScript_SceneRight"
+    }
+  ],
   "warp_events": [
     {
       "x": 6,

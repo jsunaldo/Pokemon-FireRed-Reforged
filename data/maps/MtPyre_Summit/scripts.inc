@@ -1,4 +1,5 @@
 MtPyre_Summit_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, MtPyre_Summit_OnTransition
 	.byte 0
 
 MtPyre_Summit_EventScript_OldMan::

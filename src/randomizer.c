@@ -99,6 +99,7 @@ static bool8 IsBossTrainerClass(u8 trainerClass)
     case TRAINER_CLASS_NURSE:       // secret postgame boss Nurse Joy
     case TRAINER_CLASS_OFFICER:     // secret postgame boss Officer Jenny
     case TRAINER_CLASS_NAVEL_MAXIE_ARCHIE: // Navel Rock summit double battle
+    case TRAINER_CLASS_BRENDAN_MAY:        // Birch lab tag battle
         return TRUE;
     }
     return FALSE;

@@ -17,12 +17,8 @@ EventScript_JohtoTicketNoRoom::
 	msgbox Text_CelioJohtoTicketNoRoom
 	return
 
-@ HOOK for the later Elite Four round 2 work: call this when the player beats E4 round 2
-@ (`call EventScript_GiveHoennTicket`, or `callnative`-free `goto` from a script that releases afterwards).
-@ TODO(v3 Hoenn): the Hoenn ship (Vermilion <-> Slateport, same DoSeagallopFerryScene as the S.S. AQUA)
-@ arrives with the Hoenn maps. Needed then: SEAGALLOP_SLATEPORT in constants/seagallop.h, a row in sSeag and
-@ sTravelDirectionMatrix (src/seagallop.c), a Slateport entry in IsSeagallopPortAllowed (needs ITEM_HOENN_TICKET),
-@ a sailor in the Slateport port map, and EventScript_SailToSlateport (copy EventScript_SailToOlivine).
+@ Called when the player beats Champion Lance (E4 round 2). The Hoenn ship (Vermilion <-> Slateport) uses the same
+@ DoSeagallopFerryScene as the S.S. AQUA; the Vermilion sailor lists SLATEPORT CITY once the HOENN TICKET is in the bag.
 EventScript_GiveHoennTicket::
 	goto_if_set FLAG_GOT_HOENN_TICKET, EventScript_GiveHoennTicketDone
 	checkitemspace ITEM_HOENN_TICKET
@@ -30,14 +26,7 @@ EventScript_GiveHoennTicket::
 	giveitem ITEM_HOENN_TICKET
 	setflag FLAG_GOT_HOENN_TICKET
 	msgbox Text_HoennTicketGiven
-	call EventScript_HoennNotSailingYet @ BETA GATE: delete this line when the Hoenn ship is wired
 EventScript_GiveHoennTicketDone::
-	return
-
-@ BETA GATE (Johto playtest): Hoenn is not playable yet. No ship, warp or connection leads there, and the Hoenn
-@ Fly page only flies to visited towns, so this line is the whole gate. Remove it, and the call above, with the ship.
-EventScript_HoennNotSailingYet::
-	msgbox Text_HoennNotSailingYet
 	return
 
 EventScript_HoennTicketNoRoom::
@@ -80,7 +69,43 @@ EventScript_SailToOlivine::
 	goto EventScript_SetSail
 	end
 
-@ Vermilion sailor, player holds the JOHTO TICKET: one menu with OLIVINE CITY + every port the passes allow.
+@ Hoenn ship, Slateport side. VAR_0x8004 = origin, VAR_0x8006 = destination.
+SlateportCity_Harbor_EventScript_Sailor::
+	lock
+	faceplayer
+	goto_if_questlog EventScript_ReleaseEnd
+	checkitem ITEM_HOENN_TICKET
+	goto_if_eq VAR_RESULT, FALSE, SlateportCity_Harbor_EventScript_NoTicket
+	msgbox SlateportCity_Harbor_Text_BackToVermilion, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, SlateportCity_Harbor_EventScript_StayInHoenn
+	setvar VAR_0x8004, SEAGALLOP_SLATEPORT_CITY
+	goto EventScript_SailToVermilionFromSlateport
+	end
+
+SlateportCity_Harbor_EventScript_NoTicket::
+	msgbox SlateportCity_Harbor_Text_NeedTicket
+	release
+	end
+
+SlateportCity_Harbor_EventScript_StayInHoenn::
+	msgbox SlateportCity_Harbor_Text_StayAWhile
+	release
+	end
+
+EventScript_SailToVermilionFromSlateport::
+	setvar VAR_0x8006, SEAGALLOP_VERMILION_CITY
+	msgbox Text_SSTidalDeparting
+	goto EventScript_SetSail
+	end
+
+@ Vermilion side: VAR_0x8004 = SEAGALLOP_VERMILION_CITY.
+EventScript_SailToSlateport::
+	setvar VAR_0x8006, SEAGALLOP_SLATEPORT_CITY
+	msgbox Text_SSTidalDeparting
+	goto EventScript_SetSail
+	end
+
+@ Vermilion sailor, player holds the JOHTO or HOENN TICKET: one menu with OLIVINE CITY / SLATEPORT CITY + every port the passes allow.
 VermilionCity_EventScript_ChooseSeagallopDestJohto::
 	goto_if_questlog EventScript_ReleaseEnd
 	special QuestLog_CutRecording
@@ -109,12 +134,10 @@ Text_CelioJohtoTicketNoRoom::
 
 Text_HoennTicketGiven::
 	.string "You received a HOENN TICKET!\p"
-	.string "Keep it safe. It will get you\n"
-	.string "aboard the ship to HOENN.$"
-
-Text_HoennNotSailingYet::
-	.string "The ship to HOENN isn't sailing yet.\n"
-	.string "Hold on to the ticket for now!$"
+	.string "Keep it safe. It's your pass for\n"
+	.string "the S.S. TIDAL to HOENN.\p"
+	.string "Show it to the sailor at the\n"
+	.string "VERMILION CITY pier.$"
 
 Text_HoennTicketNoRoom::
 	.string "Your BAG is full. Make some room\n"
@@ -123,6 +146,24 @@ Text_HoennTicketNoRoom::
 Text_SSAquaDeparting::
 	.string "Ticket checked!\p"
 	.string "All aboard the S.S. AQUA!$"
+
+Text_SSTidalDeparting::
+	.string "Ticket checked!\p"
+	.string "All aboard the S.S. TIDAL!\n"
+	.string "Next stop, SLATEPORT CITY!$"
+
+SlateportCity_Harbor_Text_BackToVermilion::
+	.string "Welcome aboard the S.S. TIDAL!\p"
+	.string "Shall I take you back to\n"
+	.string "VERMILION CITY in KANTO?$"
+
+SlateportCity_Harbor_Text_NeedTicket::
+	.string "Sorry, but you can't board the\n"
+	.string "S.S. TIDAL without a HOENN TICKET.$"
+
+SlateportCity_Harbor_Text_StayAWhile::
+	.string "Take your time. The S.S. TIDAL\n"
+	.string "sails whenever you're ready.$"
 
 Text_SSAquaNeedTicketVermilion::
 	.string "Sorry, but you can't board the\n"

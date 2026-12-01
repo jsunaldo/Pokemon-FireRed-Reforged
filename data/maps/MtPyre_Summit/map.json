@@ -83,6 +83,34 @@
       "script": "MtPyre_Summit_EventScript_Grunt1",
       "flag": "0",
       "type": "object"
+    },
+    {
+      "local_id": "LOCALID_HCAST_PYRE_MAXIE",
+      "graphics_id": "OBJ_EVENT_GFX_NAVEL_MAXIE",
+      "x": 22,
+      "y": 7,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "MtPyre_Summit_EventScript_MaxieArchie",
+      "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_HCAST_PYRE_ARCHIE",
+      "graphics_id": "OBJ_EVENT_GFX_NAVEL_ARCHIE",
+      "x": 23,
+      "y": 7,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "MtPyre_Summit_EventScript_MaxieArchie",
+      "flag": "0"
     }
   ],
   "bg_events": [

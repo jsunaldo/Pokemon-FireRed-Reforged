@@ -224,7 +224,11 @@
 
 #define OBJ_EVENT_GFX_HOENN_JUAN                     207
 #define OBJ_EVENT_GFX_HOENN_TATE                     208
-#define NUM_OBJ_EVENT_GFX     209
+#define OBJ_EVENT_GFX_HCAST_BIRCH                    209
+#define OBJ_EVENT_GFX_HCAST_WALLY                    210
+#define OBJ_EVENT_GFX_HCAST_BRENDAN                  211
+#define OBJ_EVENT_GFX_HCAST_MAY                      212
+#define NUM_OBJ_EVENT_GFX     213
 
 // These are dynamic object gfx ids.
 // They correspond with the values of the VAR_OBJ_GFX_ID_X vars.

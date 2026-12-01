@@ -183,6 +183,8 @@
 #define TRAINER_PIC_LEADER_PRYCE                      162 // HnS art
 #define TRAINER_PIC_LEADER_CLAIR                      163 // HnS art
 #define TRAINER_PIC_LEADER_JUAN                       164 // Emerald Legacy art (v3 Hoenn)
+#define TRAINER_PIC_MAY_EM                                   166 // Emerald Legacy art (v3 Hoenn cast)
+#define TRAINER_PIC_BRENDAN_EM                               165 // Emerald Legacy art (v3 Hoenn cast)
 
 // The player back pics are assumed to alternate according to the gender values (MALE/FEMALE)
 #define TRAINER_BACK_PIC_RED                    0
@@ -246,6 +248,7 @@
 #define TRAINER_CLASS_RS_PKMN_RANGER      46
 #define TRAINER_CLASS_MAGMA_LEADER        47
 #define TRAINER_CLASS_NAVEL_MAXIE_ARCHIE  TRAINER_CLASS_MAGMA_LEADER // Reforged: prints "MAXIE &"
+#define TRAINER_CLASS_BRENDAN_MAY         TRAINER_CLASS_BOARDER // Reforged: repurposed unused RSE class, prints "BRENDAN &" (Birch's lab tag battle)
 #define TRAINER_CLASS_TEAM_MAGMA          48
 #define TRAINER_CLASS_RS_LASS             49
 #define TRAINER_CLASS_RS_BUG_CATCHER      50
