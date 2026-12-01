@@ -1,0 +1,152 @@
+{
+ "FiveIsland_WaterLabyrinth": {
+  "objects_removed": [
+   {
+    "gfx": "OBJ_EVENT_GFX_KYOGRE",
+    "x": 67,
+    "y": 8,
+    "local_id": "LOCALID_LEGEND_KYOGRE",
+    "script": "FiveIsland_WaterLabyrinth_EventScript_Legend_KYOGRE"
+   }
+  ],
+  "labels_removed": [
+   "FiveIsland_WaterLabyrinth_EventScript_Legend_KYOGRE",
+   "FiveIsland_WaterLabyrinth_EventScript_LegendDone_KYOGRE",
+   "FiveIsland_WaterLabyrinth_EventScript_LegendGone_KYOGRE",
+   "FiveIsland_WaterLabyrinth_EventScript_HideLegend_KYOGRE",
+   "FiveIsland_WaterLabyrinth_EventScript_DoHideLegend_KYOGRE",
+   "FiveIsland_WaterLabyrinth_OnTransition (only hid the legend)",
+   "FiveIsland_WaterLabyrinth_Text_Legend_KYOGRE"
+  ]
+ },
+ "MtEmber_RubyPath_B5F": {
+  "objects_removed": [
+   {
+    "gfx": "OBJ_EVENT_GFX_GROUDON",
+    "x": 7,
+    "y": 5,
+    "local_id": "LOCALID_LEGEND_GROUDON",
+    "script": "MtEmber_RubyPath_B5F_EventScript_Legend_GROUDON"
+   }
+  ],
+  "labels_removed": [
+   "MtEmber_RubyPath_B5F_EventScript_Legend_GROUDON",
+   "MtEmber_RubyPath_B5F_EventScript_LegendDone_GROUDON",
+   "MtEmber_RubyPath_B5F_EventScript_LegendGone_GROUDON",
+   "MtEmber_RubyPath_B5F_EventScript_HideLegend_GROUDON",
+   "MtEmber_RubyPath_B5F_EventScript_DoHideLegend_GROUDON",
+   "MtEmber_RubyPath_B5F_Text_Legend_GROUDON",
+   "MtEmber_RubyPath_B5F_OnTransition (only hid the legend)"
+  ]
+ },
+ "SevenIsland_SevaultCanyon": {
+  "objects_removed": [
+   {
+    "gfx": "OBJ_EVENT_GFX_RAYQUAZA",
+    "x": 12,
+    "y": 4,
+    "local_id": "LOCALID_LEGEND_RAYQUAZA",
+    "script": "SevenIsland_SevaultCanyon_EventScript_Legend_RAYQUAZA"
+   }
+  ],
+  "labels_removed": [
+   "SevenIsland_SevaultCanyon_EventScript_Legend_RAYQUAZA",
+   "SevenIsland_SevaultCanyon_EventScript_LegendDone_RAYQUAZA",
+   "SevenIsland_SevaultCanyon_EventScript_LegendGone_RAYQUAZA",
+   "SevenIsland_SevaultCanyon_EventScript_HideLegend_RAYQUAZA",
+   "SevenIsland_SevaultCanyon_EventScript_DoHideLegend_RAYQUAZA",
+   "SevenIsland_SevaultCanyon_OnTransition (only hid the legend)",
+   "SevenIsland_SevaultCanyon_Text_Legend_RAYQUAZA"
+  ]
+ },
+ "SevenIsland_TanobyRuins_RixyChamber": {
+  "objects_removed": [
+   {
+    "gfx": "OBJ_EVENT_GFX_REGICE",
+    "x": 11,
+    "y": 8,
+    "local_id": "LOCALID_LEGEND_REGICE",
+    "script": "SevenIsland_TanobyRuins_RixyChamber_EventScript_Legend_REGICE"
+   }
+  ],
+  "labels_removed": [
+   "SevenIsland_TanobyRuins_RixyChamber_EventScript_Legend_REGICE",
+   "SevenIsland_TanobyRuins_RixyChamber_EventScript_LegendDone_REGICE",
+   "SevenIsland_TanobyRuins_RixyChamber_EventScript_LegendGone_REGICE",
+   "SevenIsland_TanobyRuins_RixyChamber_EventScript_HideLegend_REGICE",
+   "SevenIsland_TanobyRuins_RixyChamber_EventScript_DoHideLegend_REGICE",
+   "SevenIsland_TanobyRuins_RixyChamber_Text_Legend_REGICE"
+  ]
+ },
+ "SevenIsland_TanobyRuins_ScufibChamber": {
+  "objects_removed": [
+   {
+    "gfx": "OBJ_EVENT_GFX_REGISTEEL",
+    "x": 11,
+    "y": 8,
+    "local_id": "LOCALID_LEGEND_REGISTEEL",
+    "script": "SevenIsland_TanobyRuins_ScufibChamber_EventScript_Legend_REGISTEEL"
+   }
+  ],
+  "labels_removed": [
+   "SevenIsland_TanobyRuins_ScufibChamber_EventScript_Legend_REGISTEEL",
+   "SevenIsland_TanobyRuins_ScufibChamber_EventScript_LegendDone_REGISTEEL",
+   "SevenIsland_TanobyRuins_ScufibChamber_EventScript_LegendGone_REGISTEEL",
+   "SevenIsland_TanobyRuins_ScufibChamber_EventScript_HideLegend_REGISTEEL",
+   "SevenIsland_TanobyRuins_ScufibChamber_EventScript_DoHideLegend_REGISTEEL",
+   "SevenIsland_TanobyRuins_ScufibChamber_Text_Legend_REGISTEEL"
+  ]
+ },
+ "SevenIsland_TanobyRuins_DilfordChamber": {
+  "objects_removed": [
+   {
+    "gfx": "OBJ_EVENT_GFX_REGIROCK",
+    "x": 11,
+    "y": 8,
+    "local_id": "LOCALID_LEGEND_REGIROCK",
+    "script": "SevenIsland_TanobyRuins_DilfordChamber_EventScript_Legend_REGIROCK"
+   }
+  ],
+  "labels_removed": [
+   "SevenIsland_TanobyRuins_DilfordChamber_EventScript_Legend_REGIROCK",
+   "SevenIsland_TanobyRuins_DilfordChamber_EventScript_LegendDone_REGIROCK",
+   "SevenIsland_TanobyRuins_DilfordChamber_EventScript_LegendGone_REGIROCK",
+   "SevenIsland_TanobyRuins_DilfordChamber_EventScript_HideLegend_REGIROCK",
+   "SevenIsland_TanobyRuins_DilfordChamber_EventScript_DoHideLegend_REGIROCK",
+   "SevenIsland_TanobyRuins_DilfordChamber_Text_Legend_REGIROCK"
+  ]
+ },
+ "OneIsland_TreasureBeach": {
+  "objects_removed": [
+   {
+    "gfx": "OBJ_EVENT_GFX_LATIAS",
+    "x": 8,
+    "y": 18,
+    "local_id": "LOCALID_LEGEND_LATIAS",
+    "script": "OneIsland_TreasureBeach_EventScript_Legend_LATIAS"
+   },
+   {
+    "gfx": "OBJ_EVENT_GFX_LATIOS",
+    "x": 11,
+    "y": 18,
+    "local_id": "LOCALID_LEGEND_LATIOS",
+    "script": "OneIsland_TreasureBeach_EventScript_Legend_LATIOS"
+   }
+  ],
+  "labels_removed": [
+   "OneIsland_TreasureBeach_EventScript_Legend_LATIAS",
+   "OneIsland_TreasureBeach_EventScript_LegendDone_LATIAS",
+   "OneIsland_TreasureBeach_EventScript_LegendGone_LATIAS",
+   "OneIsland_TreasureBeach_EventScript_HideLegend_LATIAS",
+   "OneIsland_TreasureBeach_EventScript_DoHideLegend_LATIAS",
+   "OneIsland_TreasureBeach_EventScript_Legend_LATIOS",
+   "OneIsland_TreasureBeach_EventScript_LegendDone_LATIOS",
+   "OneIsland_TreasureBeach_EventScript_LegendGone_LATIOS",
+   "OneIsland_TreasureBeach_EventScript_HideLegend_LATIOS",
+   "OneIsland_TreasureBeach_EventScript_DoHideLegend_LATIOS",
+   "OneIsland_TreasureBeach_OnTransition (only hid the legend)",
+   "OneIsland_TreasureBeach_Text_Legend_LATIAS",
+   "OneIsland_TreasureBeach_Text_Legend_LATIOS"
+  ]
+ }
+}
