@@ -4052,6 +4052,8 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_HcastMay = {
     .subspriteTables = gObjectEventSpriteOamTables_16x32,
     .anims = sAnimTable_Standard,
     .images = sPicTable_HcastMay,
+    .affineAnims = gDummySpriteAffineAnimTable,
+};
 
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_SpaceRocket = {
     .tileTag = TAG_NONE,

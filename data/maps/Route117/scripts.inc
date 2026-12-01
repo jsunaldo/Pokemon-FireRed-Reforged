@@ -10,8 +10,23 @@ Route117_EventScript_LittleBoy::
 	end
 
 Route117_EventScript_NpcStub2::
-	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
+	msgbox Route117_Text_DayCareManClosed, MSGBOX_NPC
 	end
+
+Route117_EventScript_DayCareDoorClosed::
+	msgbox Route117_Text_DayCareDoorClosed, MSGBOX_SIGN
+	end
+
+Route117_Text_DayCareManClosed:
+	.string "We've closed the DAY CARE, I'm\n"
+	.string "afraid. My wife and I are getting\l"
+	.string "on in years.\p"
+	.string "We still keep the yard, though.\n"
+	.string "That PIKACHU never did go home!$"
+
+Route117_Text_DayCareDoorClosed:
+	.string "The door is locked.\n"
+	.string "A note reads: DAY CARE CLOSED.$"
 
 Route117_EventScript_Item13::
 	finditem ITEM_GREAT_BALL
@@ -61,7 +76,7 @@ Route117_Text_RouteSignMauville:
 
 Route117_Text_DayCareSign:
 	.string "POKéMON DAY CARE\n"
-	.string "“Let us raise your POKéMON.”$"
+	.string "Closed. Thank you for many years!$"
 
 Route117_EventScript_Dylan::
 	trainerbattle_single TRAINER_HR_DYLAN_1, Route117_Text_DylanIntro, Route117_Text_DylanDefeat
