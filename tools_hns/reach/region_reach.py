@@ -44,6 +44,8 @@ LEGEND_GFX = {"OBJ_EVENT_GFX_HO_OH", "OBJ_EVENT_GFX_LUGIA", "OBJ_EVENT_GFX_CELEB
 ICE = {0x23}
 
 
+STRICT_WARPS = False  # --strict-warps: only warp tiles IsWarpMetatileBehavior() / TryArrowWarp() accept can fire (FR engine; Emerald fired on any tile)
+WARP_BEH = {0x60, 0x61, 0x62, 0x63, 0x64, 0x65, 0x66, 0x67, 0x68, 0x69, 0x6A, 0x6B, 0x6C, 0x6D, 0x6E, 0x6F, 0x71}
 SURF_FLAT = False   # Hoenn: IsElevationMismatchAt() is false against map elevation 0/15, so a surfer walks onto flat bridge/shore tiles and stays surfing
 
 
@@ -302,7 +304,8 @@ class World:
                     m2, nx, ny, nz, ns = st
                     key = (m2.i, nx, ny, nz, ns)
                     if (nx, ny) in m2.warp_at:
-                        fire(m2, nx, ny, ns)
+                        if not STRICT_WARPS or m2.beh[ny][nx] in WARP_BEH:
+                            fire(m2, nx, ny, ns)
                         continue
                     consume = False
                     for v in virt_by_src.get((m2.name, nx, ny), []):
@@ -417,7 +420,14 @@ def report(w, res):
     for m in w.maps:
         for wi, wp in enumerate(m.warps):
             if not res.warp_ok(m, wi):
-                out["warps"].append({"map": m.name, "warp": wi, "x": wp["x"], "y": wp["y"], "dest": wp["dest_map"], "map_reached": res.map_reached(m)})
+                x, y = wp["x"], wp["y"]
+                why = ""
+                if 0 <= x < m.W and 0 <= y < m.H:
+                    if any((o["x"], o["y"]) == (x, y) for o in m.objs):
+                        why = "object on the warp tile"
+                    elif m.col[y][x] and m.beh[y][x] != 0x69 and not any(v["src_map"] == m.name and (v["src_x"], v["src_y"]) in ((x, y), (x, y + 1)) for v in w.virtual):
+                        why = "warp tile is a wall"
+                out["warps"].append({"map": m.name, "warp": wi, "x": x, "y": y, "dest": wp["dest_map"], "map_reached": res.map_reached(m), "why": why})
         for oi, o in enumerate(m.objs):
             if not res.near(m, o["x"], o["y"]):
                 out["objects"].append({"map": m.name, "idx": oi, "kind": classify(o), "gfx": o["graphics_id"], "x": o["x"], "y": o["y"], "script": o["script"], "map_reached": res.map_reached(m)})
@@ -492,6 +502,21 @@ def load_virtual(hoenn=False):
     return [e for e in v if e.get("region") != "hoenn"] + elevator_virtual()
 
 
+def fly_check(w, res):
+    """Hoenn Fly landing tiles (src/region_map.c sHoennFlyDestinations): each must be a standing tile the BFS reaches, else Fly would drop the
+    player into a pocket.  Fly itself adds no reach to a closure BFS (the player is wherever the BFS has already been)."""
+    import re
+    src = (FR / "src/region_map.c").read_text()
+    out = []
+    for mm in re.finditer(r"HOENN_FLY\((MAP_\w+),\s*(\d+),\s*(\d+)\)", src):
+        m = w.by_id.get(mm.group(1))
+        if m is None:
+            continue
+        x, y = int(mm.group(2)), int(mm.group(3))
+        out.append((m.name, x, y, (x, y) in res.tiles.get(m.i, ())))
+    return out
+
+
 def summarize(out, label=""):
     ow = [o for o in out["objects"]]
     byk = defaultdict(int)
@@ -509,12 +534,14 @@ def main(argv=None):
     ap.add_argument("--md")
     ap.add_argument("--npcs", default="block", choices=["block", "pass"])
     ap.add_argument("--no-virtual", action="store_true")
+    ap.add_argument("--strict-warps", action="store_true")
     ap.add_argument("--region", default="johto", choices=["johto", "hoenn"])
     ap.add_argument("--start", help="MapName,x,y override of the start tile")
     ap.add_argument("-v", action="store_true")
     a = ap.parse_args(argv)
     set_region(a.region)
-    global START
+    global START, STRICT_WARPS
+    STRICT_WARPS = a.strict_warps
     if a.start:
         n, x, y = a.start.split(",")
         START = (n, int(x), int(y))
@@ -528,6 +555,9 @@ def main(argv=None):
     out["npcs"] = a.npcs
     out["pockets"] = pockets(w, res)
     print(summarize(out, "[npcs=%s]" % a.npcs))
+    if a.region == "hoenn":
+        fc = fly_check(w, res)
+        print("fly landing tiles reached: %d/%d %s" % (sum(1 for f in fc if f[3]), len(fc), [f[:3] for f in fc if not f[3]]))
     if a.v:
         print("UNREACHED MAPS:", ", ".join(out["maps_unreached"]))
         for k in ("warps", "objects", "hidden", "signs"):
