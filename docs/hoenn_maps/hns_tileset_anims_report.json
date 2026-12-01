@@ -1,0 +1,343 @@
+{
+ "azalea_town_gym": {
+  "channels": [
+   {
+    "anim": "secondary/azalea_town_gym/anim/yellow_flower",
+    "runs": [
+     [
+      0,
+      739,
+      4
+     ]
+    ],
+    "tiles": 4
+   }
+  ],
+  "max_dma_entries_in_one_tick": 1,
+  "pruned": []
+ },
+ "bike_shop": {
+  "channels": [
+   {
+    "anim": "secondary/bike_shop/anim/blinking_lights",
+    "runs": [
+     [
+      0,
+      1136,
+      9
+     ]
+    ],
+    "tiles": 9
+   }
+  ],
+  "max_dma_entries_in_one_tick": 1,
+  "pruned": []
+ },
+ "blackthorn_gym": {
+  "channels": [
+   {
+    "anim": "secondary/cave/anim/lava",
+    "runs": [
+     [
+      0,
+      961,
+      4
+     ]
+    ],
+    "tiles": 4
+   }
+  ],
+  "max_dma_entries_in_one_tick": 1,
+  "pruned": []
+ },
+ "ecruteak_theater": {
+  "channels": [
+   {
+    "anim": "secondary/ecruteak_theater/anim/flower",
+    "runs": [
+     [
+      0,
+      744,
+      4
+     ]
+    ],
+    "tiles": 4
+   }
+  ],
+  "max_dma_entries_in_one_tick": 1,
+  "pruned": []
+ },
+ "johto_general": {
+  "channels": [
+   {
+    "anim": "primary/johto_general/anim/sandwatersedge",
+    "runs": [
+     [
+      0,
+      416,
+      18
+     ]
+    ],
+    "tiles": 18
+   },
+   {
+    "anim": "primary/johto_general/anim/flower",
+    "runs": [
+     [
+      0,
+      508,
+      4
+     ]
+    ],
+    "tiles": 4
+   },
+   {
+    "anim": "primary/johto_general/anim/water_current_landwatersedge",
+    "runs": [
+     [
+      34,
+      450,
+      12
+     ]
+    ],
+    "tiles": 12
+   }
+  ],
+  "max_dma_entries_in_one_tick": 1,
+  "pruned": []
+ },
+ "johto_north_east": {
+  "channels": [
+   {
+    "anim": "primary/johto_north_east/anim/sandwatersedge",
+    "runs": [
+     [
+      0,
+      416,
+      18
+     ]
+    ],
+    "tiles": 18
+   },
+   {
+    "anim": "primary/johto_north_east/anim/flower",
+    "runs": [
+     [
+      0,
+      508,
+      4
+     ]
+    ],
+    "tiles": 4
+   },
+   {
+    "anim": "primary/johto_north_east/anim/water_current_landwatersedge",
+    "runs": [
+     [
+      34,
+      450,
+      12
+     ]
+    ],
+    "tiles": 12
+   }
+  ],
+  "max_dma_entries_in_one_tick": 1,
+  "pruned": []
+ },
+ "johto_north_west": {
+  "channels": [
+   {
+    "anim": "primary/johto_north_west/anim/sandwatersedge",
+    "runs": [
+     [
+      0,
+      416,
+      18
+     ]
+    ],
+    "tiles": 18
+   },
+   {
+    "anim": "primary/johto_north_west/anim/flower",
+    "runs": [
+     [
+      0,
+      508,
+      4
+     ]
+    ],
+    "tiles": 4
+   },
+   {
+    "anim": "primary/johto_north_west/anim/water_current_landwatersedge",
+    "runs": [
+     [
+      34,
+      450,
+      12
+     ]
+    ],
+    "tiles": 12
+   }
+  ],
+  "max_dma_entries_in_one_tick": 1,
+  "pruned": []
+ },
+ "johto_south": {
+  "channels": [
+   {
+    "anim": "primary/johto_south/anim/sandwatersedge",
+    "runs": [
+     [
+      0,
+      416,
+      18
+     ]
+    ],
+    "tiles": 18
+   },
+   {
+    "anim": "primary/johto_south/anim/flower",
+    "runs": [
+     [
+      0,
+      508,
+      4
+     ]
+    ],
+    "tiles": 4
+   },
+   {
+    "anim": "primary/johto_south/anim/water_current_landwatersedge",
+    "runs": [
+     [
+      34,
+      450,
+      12
+     ]
+    ],
+    "tiles": 12
+   }
+  ],
+  "max_dma_entries_in_one_tick": 1,
+  "pruned": []
+ },
+ "kanto_general": {
+  "channels": [
+   {
+    "anim": "primary/kanto_general/anim/sandwatersedge",
+    "runs": [
+     [
+      0,
+      416,
+      18
+     ]
+    ],
+    "tiles": 18
+   },
+   {
+    "anim": "primary/kanto_general/anim/flower",
+    "runs": [
+     [
+      0,
+      508,
+      4
+     ]
+    ],
+    "tiles": 4
+   },
+   {
+    "anim": "primary/kanto_general/anim/water_current_landwatersedge",
+    "runs": [
+     [
+      34,
+      450,
+      12
+     ]
+    ],
+    "tiles": 12
+   }
+  ],
+  "max_dma_entries_in_one_tick": 1,
+  "pruned": []
+ },
+ "national_park": {
+  "channels": [
+   {
+    "anim": "secondary/national_park/anim/large_fountain",
+    "runs": [
+     [
+      0,
+      728,
+      8
+     ]
+    ],
+    "tiles": 8
+   },
+   {
+    "anim": "secondary/national_park/anim/small_fountain",
+    "runs": [
+     [
+      0,
+      744,
+      8
+     ]
+    ],
+    "tiles": 8
+   },
+   {
+    "anim": "secondary/national_park/anim/red_flower",
+    "runs": [
+     [
+      0,
+      736,
+      4
+     ]
+    ],
+    "tiles": 4
+   },
+   {
+    "anim": "secondary/national_park/anim/yellow_flower",
+    "runs": [
+     [
+      0,
+      740,
+      4
+     ]
+    ],
+    "tiles": 4
+   }
+  ],
+  "max_dma_entries_in_one_tick": 2,
+  "pruned": []
+ },
+ "sootopolis_gym": {
+  "channels": [
+   {
+    "anim": "secondary/sootopolis_gym/anim/side_waterfall",
+    "runs": [
+     [
+      0,
+      1136,
+      12
+     ]
+    ],
+    "tiles": 12
+   },
+   {
+    "anim": "secondary/sootopolis_gym/anim/front_waterfall",
+    "runs": [
+     [
+      0,
+      1104,
+      20
+     ]
+    ],
+    "tiles": 20
+   }
+  ],
+  "max_dma_entries_in_one_tick": 2,
+  "pruned": []
+ }
+}

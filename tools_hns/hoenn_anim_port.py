@@ -28,8 +28,11 @@ ANIM_DST = FR / "data/tilesets/hoenn_anim"
 NUM_PRIMARY_EM = 512
 
 
-def chan(anim, dest, n, period, phase, seq=None, off=0, nframes=None):
-    return dict(anim=anim, dest=dest, n=n, period=period, phase=phase, seq=seq, off=off)
+HNS = M.T.ROOT / "pokemonHnS"
+
+
+def chan(anim, dest, n, period, phase, seq=None, off=0, srcoff=0, root=None):
+    return dict(anim=anim, dest=dest, n=n, period=period, phase=phase, seq=seq, off=off, srcoff=srcoff, root=root or EM)
 
 
 S = lambda d: NUM_PRIMARY_EM + d          # secondary-relative -> absolute Emerald tile number
@@ -87,9 +90,9 @@ def mauville_seq(m):
     return out
 
 
-def anim_frames(anim):
+def anim_frames(anim, root=EM):
     """list of frame source paths (each a list of PNGs concatenated, in order)."""
-    d = EM / "data/tilesets" / anim
+    d = root / "data/tilesets" / anim
     if "stormy_water" in anim:
         return [[d / ("%d_kyogre.png" % i), d / ("%d_groudon.png" % i)] for i in range(8)]
     fr = sorted((p for p in d.glob("*.png") if p.stem.isdigit()), key=lambda p: int(p.stem))
@@ -119,7 +122,7 @@ def runs_for(ch, tmap):
     """tmap None = primary (identity).  Returns [(src_tile, dst_abs_tile, count)] and the Emerald tiles that were pruned."""
     dest, n = ch["dest"], ch["n"]
     if tmap is None:
-        return [(0, dest, n)], []
+        return [(ch.get("srcoff", 0), dest, n)], []
     assert dest >= NUM_PRIMARY_EM
     e0 = dest - NUM_PRIMARY_EM
     runs, missing = [], []
@@ -139,66 +142,111 @@ def runs_for(ch, tmap):
     return runs, missing
 
 
-def main():
-    maps = M.build()
-    report = {}
-    callbacks = {}
-    used_anims = {}                      # anim path -> ident
-    out_tables = []                      # C text per tileset
+# ---------------------------------------------------------------------------------------------- Johto (Heart & Soul)
+# HnS keeps FireRed's geometry (640-tile primary, secondary at 640, nothing pruned), so destinations are used as they are.
+# Transcribed from pokemonHnS/src/tileset_anims.c: TilesetAnim_JohtoGeneral (its sand/water frames drive tiles 416-433, the
+# waterfall is a slice of the water frames), NationalPark, ecruteak_theater, AzaleaTown_Gym, Lavaridge (= Blackthorn gym lava),
+# BikeShop, SootopolisGym.  max: counter wrap, None = primary's.
+def _h(anim, *a, **k):
+    return chan(anim, *a, root=HNS, **k)
+
+
+def johto_spec(d):
+    return dict(primary=True, max=256, chans=[
+        _h("primary/%s/anim/sandwatersedge" % d, 416, 18, 8, 0),
+        _h("primary/%s/anim/flower" % d, 508, 4, 16, 2),
+        _h("primary/%s/anim/water_current_landwatersedge" % d, 450, 12, 16, 3, srcoff=34),
+    ])
+
+
+JOHTO_PRIMARY = ["johto_general", "johto_north_east", "johto_north_west", "johto_south", "kanto_general"]
+JOHTO_SECONDARY = {
+    "national_park": dict(max=960, chans=[
+        _h("secondary/national_park/anim/large_fountain", 640 + 88, 8, 10, 0),
+        _h("secondary/national_park/anim/small_fountain", 640 + 104, 8, 12, 1),
+        _h("secondary/national_park/anim/red_flower", 640 + 96, 4, 16, 2, [0, 1, 2, 1]),
+        _h("secondary/national_park/anim/yellow_flower", 640 + 100, 4, 16, 12, [2, 1, 0, 1])]),
+    "ecruteak_theater": dict(max=960, chans=[_h("secondary/ecruteak_theater/anim/flower", 640 + 104, 4, 10, 0)]),
+    "azalea_town_gym": dict(max=960, chans=[_h("secondary/azalea_town_gym/anim/yellow_flower", 640 + 99, 4, 10, 0, [0, 1, 2, 1])]),
+    "blackthorn_gym": dict(max=160, chans=[_h("secondary/cave/anim/lava", 961, 4, 16, 1, [0, 1, 2, 3])]),
+    "bike_shop": dict(max=None, chans=[_h("secondary/bike_shop/anim/blinking_lights", 640 + 496, 9, 4, 0)]),
+    "sootopolis_gym": dict(max=240, chans=[
+        _h("secondary/sootopolis_gym/anim/side_waterfall", 640 + 496, 12, 8, 0),
+        _h("secondary/sootopolis_gym/anim/front_waterfall", 640 + 464, 20, 8, 0)]),
+}
+
+
+def camel(d):
+    return "".join(w.capitalize() for w in d.split("_"))
+
+
+def johto_entries():
+    out = []
+    for d in JOHTO_PRIMARY:
+        out.append(("primary", d, "hns_" + d, johto_spec(d)))
+    for d, sp in JOHTO_SECONDARY.items():
+        out.append(("secondary", d, "hns_" + d, dict(sp, primary=False)))
+    return out
+
+
+def hoenn_entries(maps):
+    out = []
     for fr_dir, info in sorted(maps.items(), key=lambda kv: (kv[1]["kind"] != "primary", kv[0])):
         spec = SPEC.get(info["em_dir"])
         if spec is None or (spec.get("primary", False) != (info["kind"] == "primary")):
             continue
-        tmap = None if info["kind"] == "primary" else info
+        out.append((info["kind"], fr_dir, info, spec))
+    return out
+
+
+def file_hash(p):
+    import hashlib
+    return hashlib.sha1(p.read_bytes()).hexdigest()
+
+
+def generate(entries, region, tilemaps, header_path, anim_dst, cb_json, hdr_files, report_path):
+    """entries: [(kind, dir, info-or-fr_dir, spec)].  region: 'Hoenn' / 'Hns' (symbol prefix)."""
+    report, callbacks, tables = {}, {}, []
+    used = {}                                   # frame-set key -> (ident, [frame source parts])
+    for kind, d, info, spec in entries:
+        tmap = tilemaps.get(d) if kind == "secondary" else None
+        rep = {"channels": [], "pruned": []}
         chans = []
-        rep = {"em_dir": info["em_dir"], "channels": [], "unresolved": []}
         for ch in spec["chans"]:
-            frames = anim_frames(ch["anim"])
+            frames = anim_frames(ch["anim"], ch["root"])
             nt = frame_tiles(frames[0])
             assert all(frame_tiles(f) == nt for f in frames), ch["anim"]
-            assert nt >= ch["n"], (ch["anim"], nt, ch["n"])
+            assert nt >= ch["srcoff"] + ch["n"], (ch["anim"], nt, ch["n"])
             seq = chan_seq(ch, len(frames))
             assert max(seq) < len(frames), (ch["anim"], seq)
-            res = runs_for(ch, tmap)
-            runs = res[0]
-            if tmap is not None and res[1]:
-                rep["unresolved"].append({"anim": ch["anim"], "dest": ch["dest"], "pruned_tiles": res[1]})
+            runs, missing = runs_for(ch, tmap)
+            if missing:
+                rep["pruned"].append({"anim": ch["anim"], "dest": ch["dest"], "tiles": missing})
             if not runs:
                 continue
-            used_anims[ch["anim"]] = frames
-            chans.append((ch, seq, runs))
+            key = tuple(tuple(file_hash(p) for p in parts) for parts in frames)
+            if key not in used:
+                used[key] = (ident(ch["anim"], "") if ch["root"] == EM else "hns_" + ident(ch["anim"], ""), frames, ch["root"], ch["anim"])
+            chans.append((ch, seq, runs, used[key][0]))
             rep["channels"].append({"anim": ch["anim"], "runs": runs, "tiles": sum(r[2] for r in runs)})
+        report[d] = rep
         if not chans:
-            report[fr_dir] = rep
             continue
-        cbname = "InitTilesetAnim_" + ("Hoenn" + "".join(w.capitalize() for w in fr_dir.split("_")) if not info["kind"] == "primary" else "Hoenn" + {"general": "General", "int_building": "IntBuilding"}[fr_dir])
-        callbacks[fr_dir] = cbname
-        out_tables.append((fr_dir, info, spec, chans, cbname))
-        # DMA entries per tick (EWRAM buffer holds 20 per frame: primary + secondary together)
+        pfx = camel(d)
+        cbname = "InitTilesetAnim_%s%s" % (region, pfx)
+        callbacks[d] = cbname
+        mx = spec.get("max") or 256
         worst = 0
-        for t in range(spec.get("max") or 256):
-            worst = max(worst, sum(len(r) for c, s, r in chans if t % c["period"] == c["phase"]))
+        for t in range(mx):
+            worst = max(worst, sum(len(r) for c, s_, r, i in chans if t % c["period"] == c["phase"]))
         rep["max_dma_entries_in_one_tick"] = worst
-        report[fr_dir] = rep
-
-    # ---- frame PNGs + C
+        tables.append((kind, d, pfx, spec, chans, cbname))
     cl = []
-    cl.append("// GENERATED by tools_hns/hoenn_anim_port.py - do not edit.  Ported from Emerald Legacy src/tileset_anims.c.")
-    cl.append("// Runs: Emerald DMA ranges split into runs of surviving tiles of the pruned Hoenn tilesets (see the generator).")
-    cl.append("struct HoennAnimRun { u16 src; u16 dst; u16 n; };   // src: first tile inside the frame, dst: absolute VRAM tile, n: tile count")
-    cl.append("struct HoennAnimChannel")
-    cl.append("{")
-    cl.append("    u8 period, phase, seqLen, seqOff, numRuns;")
-    cl.append("    const u16 *const *frames;")
-    cl.append("    const u8 *seq;")
-    cl.append("    const struct HoennAnimRun *runs;")
-    cl.append("};")
+    cl.append("// GENERATED by tools_hns/hoenn_anim_port.py - do not edit.")
+    cl.append("// %s tileset animations; DMA ranges are split into runs of surviving tiles (see the generator)." % region)
     cl.append("")
-    # frames
-    for anim in sorted(used_anims):
-        frames = used_anims[anim]
-        idn = ident(anim, "")
-        dstdir = ANIM_DST / anim.replace("/anim/", "/")
+    for key, (idn, frames, root, anim) in sorted(used.items(), key=lambda kv: kv[1][0]):
+        dstdir = anim_dst / anim.replace("/anim/", "/")
         dstdir.mkdir(parents=True, exist_ok=True)
         names = []
         for i, parts in enumerate(frames):
@@ -207,33 +255,45 @@ def main():
                 dn = dstdir / p.name
                 shutil.copyfile(p, dn)
                 incs.append('"%s"' % (dn.relative_to(FR).as_posix()[:-4] + ".4bpp"))
-            cl.append("static const u16 sHoennAnim_%s_%d[] = INCBIN_U16(%s);" % (idn, i, ", ".join(incs)))
-            names.append("sHoennAnim_%s_%d" % (idn, i))
-        cl.append("static const u16 *const sHoennAnimFrames_%s[] = { %s };" % (idn, ", ".join(names)))
+            cl.append("static const u16 s%sAnim_%s_%d[] = INCBIN_U16(%s);" % (region, idn, i, ", ".join(incs)))
+            names.append("s%sAnim_%s_%d" % (region, idn, i))
+        cl.append("static const u16 *const s%sAnimFrames_%s[] = { %s };" % (region, idn, ", ".join(names)))
         cl.append("")
-    for fr_dir, info, spec, chans, cbname in out_tables:
-        pfx = "".join(w.capitalize() for w in fr_dir.split("_"))
-        entries = []
-        for ci, (ch, seq, runs) in enumerate(chans):
-            idn = ident(ch["anim"], "")
-            cl.append("static const struct HoennAnimRun sHoennAnimRuns_%s_%d[] = { %s };" % (pfx, ci, ", ".join("{%d, %d, %d}" % r for r in runs)))
-            cl.append("static const u8 sHoennAnimSeq_%s_%d[] = { %s };" % (pfx, ci, ", ".join(str(x) for x in seq)))
-            entries.append("    { %d, %d, %d, %d, %d, sHoennAnimFrames_%s, sHoennAnimSeq_%s_%d, sHoennAnimRuns_%s_%d }," %
-                           (ch["period"], ch["phase"], len(seq), ch["off"], len(runs), idn, pfx, ci, pfx, ci))
-        cl.append("static const struct HoennAnimChannel sHoennAnimChannels_%s[] =\n{\n%s\n};" % (pfx, "\n".join(entries)))
+    for kind, d, pfx, spec, chans, cbname in tables:
+        entries_c = []
+        for ci, (ch, seq, runs, idn) in enumerate(chans):
+            cl.append("static const struct HoennAnimRun s%sAnimRuns_%s_%d[] = { %s };" % (region, pfx, ci, ", ".join("{%d, %d, %d}" % r for r in runs)))
+            cl.append("static const u8 s%sAnimSeq_%s_%d[] = { %s };" % (region, pfx, ci, ", ".join(str(x) for x in seq)))
+            entries_c.append("    { %d, %d, %d, %d, %d, s%sAnimFrames_%s, s%sAnimSeq_%s_%d, s%sAnimRuns_%s_%d }," %
+                             (ch["period"], ch["phase"], len(seq), ch["off"], len(runs), region, idn, region, pfx, ci, region, pfx, ci))
+        cl.append("static const struct HoennAnimChannel s%sAnimChannels_%s[] =\n{\n%s\n};" % (region, pfx, "\n".join(entries_c)))
         cl.append("")
-        fn = "TilesetAnim_Hoenn" + pfx
-        cl.append("static void %s(u16 timer)\n{\n    HoennAnimRunChannels(sHoennAnimChannels_%s, ARRAY_COUNT(sHoennAnimChannels_%s), timer);\n}\n" % (fn, pfx, pfx))
-        if info["kind"] == "primary":
+        fn = "TilesetAnim_%s%s" % (region, pfx)
+        cl.append("static void %s(u16 timer)\n{\n    HoennAnimRunChannels(s%sAnimChannels_%s, ARRAY_COUNT(s%sAnimChannels_%s), timer);\n}\n" % (fn, region, pfx, region, pfx))
+        if kind == "primary":
             cl.append("void %s(void)\n{\n    sPrimaryTilesetAnimCounter = 0;\n    sPrimaryTilesetAnimCounterMax = %d;\n    sPrimaryTilesetAnimCallback = %s;\n}\n" % (cbname, spec["max"], fn))
         else:
             cnt = "sPrimaryTilesetAnimCounter" if spec.get("sync") else "0"
             mx = str(spec["max"]) if spec.get("max") else "sPrimaryTilesetAnimCounterMax"
             cl.append("void %s(void)\n{\n    sSecondaryTilesetAnimCounter = %s;\n    sSecondaryTilesetAnimCounterMax = %s;\n    sSecondaryTilesetAnimCallback = %s;\n}\n" % (cbname, cnt, mx, fn))
-    nhdr = cl.index("") + 1                 # struct definitions end at the first blank line
-    hdr = "\n".join(cl[:nhdr]) + "\n"
-    body = "\n".join(cl[nhdr:])
-    engine = '''
+    header_path.write_text("\n".join(cl))
+    cb_json.write_text(json.dumps(callbacks, indent=1, sort_keys=True))
+    report_path.write_text(json.dumps(report, indent=1, sort_keys=True, default=str))
+    return callbacks, report
+
+
+ENGINE = r"""// GENERATED by tools_hns/hoenn_anim_port.py - shared engine for the Hoenn and Heart & Soul tileset animations (do not edit).
+// A channel fires when (timer % period) == phase and shows frame seq[(timer / period + seqOff) % seqLen]; runs are the
+// DMA blocks: src = first tile inside the frame, dst = absolute VRAM tile, n = tile count.
+struct HoennAnimRun { u16 src; u16 dst; u16 n; };
+struct HoennAnimChannel
+{
+    u8 period, phase, seqLen, seqOff, numRuns;
+    const u16 *const *frames;
+    const u8 *seq;
+    const struct HoennAnimRun *runs;
+};
+
 static void HoennAnimQueueRuns(const u16 *frame, const struct HoennAnimRun *runs, u8 numRuns)
 {
     u8 i;
@@ -256,24 +316,54 @@ static void HoennAnimRunChannels(const struct HoennAnimChannel *ch, u8 numChanne
         }
     }
 }
+"""
 
-'''
-    (FR / "src/data/tilesets/hoenn_anims.h").write_text(hdr + engine + body)
-    (FR / "tools_hns/hoenn_anim_callbacks.json").write_text(json.dumps(callbacks, indent=1, sort_keys=True))
-    (FR / "docs/hoenn_maps/tileset_anims_report.json").write_text(json.dumps(report, indent=1, sort_keys=True, default=str))
-    # wire the callbacks into the generated tileset headers (the generators emit the same thing on a re-run)
-    fsym = M.fr_symbols()
-    for fn in ("hoenn_headers.h", "hoenn_int_headers.h"):
+
+def patch_headers(fsym, callbacks, files):
+    for fn in files:
         hp = FR / "src/data/tilesets" / fn
         t = hp.read_text()
         for d, (kind, sym) in fsym.items():
             cb = callbacks.get(d, "NULL")
-            t = re.sub(r"(const struct Tileset %s =\s*\{[^}]*?\.callback = )\w+(,)" % sym, r"\g<1>%s\g<2>" % cb, t)
+            t, n = re.subn(r"(const struct Tileset %s =\s*\{[^}]*?\.callback = )\w+(,)" % sym, r"\g<1>%s\g<2>" % cb, t)
         hp.write_text(t)
-    # declarations
-    decl = "\n".join("void %s(void);" % c for c in sorted(set(callbacks.values())))
-    print(decl)
-    print(json.dumps({k: (v.get("max_dma_entries_in_one_tick"), [(c["anim"].split("/")[-1], c["tiles"]) for c in v["channels"]], len(v["unresolved"])) for k, v in report.items()}, indent=0))
+
+
+def hns_symbols():
+    out = {}
+    t = (FR / "src/data/tilesets/hns_graphics.h").read_text()
+    for m in re.finditer(r'gTilesetTiles_Hns(\w+)\[\] = INCBIN_U32\("data/tilesets/(\w+)/hns_(\w+)/tiles', t):
+        out[m.group(3)] = (m.group(2), "gTileset_Hns" + m.group(1))
+    return out
+
+
+def main():
+    maps = M.build()
+    entries = hoenn_entries(maps)
+    entries = [(k, d, i, sp) for k, d, i, sp in entries]
+    cb_h, rep_h = generate(entries, "Hoenn", maps, FR / "src/data/tilesets/hoenn_anims.h", ANIM_DST,
+                           FR / "tools_hns/hoenn_anim_callbacks.json", None, FR / "docs/hoenn_maps/tileset_anims_report.json")
+    patch_headers(M.fr_symbols(), cb_h, ("hoenn_headers.h", "hoenn_int_headers.h"))
+    # Johto
+    hns = hns_symbols()
+    jent = []
+    for kind, d, frd, spec in johto_entries():
+        assert d in hns, d
+        jent.append((kind, d, None, spec))
+    cb_j, rep_j = generate(jent, "Hns", {}, FR / "src/data/tilesets/hns_anims.h", FR / "data/tilesets/hns_anim",
+                           FR / "tools_hns/hns_anim_callbacks.json", None, FR / "docs/hoenn_maps/hns_tileset_anims_report.json")
+    patch_headers(hns, cb_j, ("hns_headers.h",))
+    # shared engine (included once, before both data files)
+    (FR / "src/data/tilesets/tileset_anim_engine.h").write_text(ENGINE)
+    decl = sorted(set(cb_h.values()) | set(cb_j.values()))
+    p = FR / "include/tileset_anims.h"
+    t = p.read_text()
+    a = t.index("// Hoenn (Emerald Legacy)") if "// Hoenn (Emerald Legacy)" in t else t.index("#endif")
+    t = t[:a] + "// Hoenn (Emerald Legacy) and Heart & Soul tileset animations - GENERATED list, see tools_hns/hoenn_anim_port.py\n" + \
+        "\n".join("void %s(void);" % c for c in decl) + "\n\n#endif // GUARD_TILESET_ANIMS_H\n"
+    p.write_text(t)
+    for name, rep in (("Hoenn", rep_h), ("Hns", rep_j)):
+        print(name, {k: (v.get("max_dma_entries_in_one_tick"), sum(c["tiles"] for c in v["channels"]), len(v["pruned"])) for k, v in rep.items()})
 
 
 if __name__ == "__main__":
