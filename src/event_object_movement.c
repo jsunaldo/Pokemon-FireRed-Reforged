@@ -580,7 +580,7 @@ static const struct SpritePalette sObjectEventSpritePalettes[] = {
     {gObjectEventPal_Seagallop,               OBJ_EVENT_PAL_TAG_SEAGALLOP},
     {gObjectEventPal_Groudon, OBJ_EVENT_PAL_TAG_GROUDON},
     {gObjectEventPal_Kyogre, OBJ_EVENT_PAL_TAG_KYOGRE},
-    {sFollowerPal_Rayquaza, OBJ_EVENT_PAL_TAG_RAYQUAZA},
+    {gObjectEventPal_Rayquaza, OBJ_EVENT_PAL_TAG_RAYQUAZA},
     {gObjectEventPal_Regirock, OBJ_EVENT_PAL_TAG_REGIROCK},
     {gObjectEventPal_Regice, OBJ_EVENT_PAL_TAG_REGICE},
     {gObjectEventPal_Registeel, OBJ_EVENT_PAL_TAG_REGISTEEL},
