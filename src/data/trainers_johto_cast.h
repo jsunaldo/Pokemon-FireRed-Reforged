@@ -1,9 +1,9 @@
-// v3 Johto cast: included inside gTrainers[]. Battle art is existing FR art (no Gold/Silver/Elm pics exist in the ROM):
-// Gold = YOUNGSTER (cap boy), Silver = NINJA BOY (red-haired, scarf), Elm = SCIENTIST (lab coat).
+// v3 Johto cast: included inside gTrainers[]. Battle art: Gold/Silver = official HeartGold/SoulSilver sprites (Game Freak / Nintendo), via Bulbagarden Archives;
+// Elm = PROF_ELM (derivative edit of the FR Oak pic, HnS Elm colours). GBC fallbacks remain registered (TRAINER_PIC_GOLD_GBC/SILVER_GBC).
     [TRAINER_CAST_GOLD] = {
         .trainerClass = TRAINER_CLASS_PKMN_TRAINER,
         .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_INTENSE,
-        .trainerPic = TRAINER_PIC_YOUNGSTER,
+        .trainerPic = TRAINER_PIC_GOLD_HGSS,
         .trainerName = _("GOLD"),
         .items = {ITEM_FULL_RESTORE, ITEM_FULL_RESTORE},
         .doubleBattle = FALSE,
@@ -13,7 +13,7 @@
     [TRAINER_CAST_SILVER] = {
         .trainerClass = TRAINER_CLASS_PKMN_TRAINER, // not RIVAL_LATE: that class prints the player's rival name in battle text
         .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_INTENSE,
-        .trainerPic = TRAINER_PIC_NINJA_BOY,
+        .trainerPic = TRAINER_PIC_SILVER_HGSS,
         .trainerName = _("SILVER"),
         .items = {ITEM_FULL_RESTORE, ITEM_FULL_RESTORE},
         .doubleBattle = FALSE,
@@ -23,7 +23,7 @@
     [TRAINER_CAST_ELM] = {
         .trainerClass = TRAINER_CLASS_PKMN_PROF,
         .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_MALE,
-        .trainerPic = TRAINER_PIC_SCIENTIST,
+        .trainerPic = TRAINER_PIC_PROF_ELM,
         .trainerName = _("ELM"),
         .items = {ITEM_FULL_RESTORE},
         .doubleBattle = FALSE,

@@ -213,7 +213,141 @@ def ow():
     rw(ROOT / "src/event_object_movement.c", mv)
 
 
+# ---- v3.0 round 2: official HGSS Gold/Silver battle sprites + a derivative Elm front pic (edited from the FR Oak pic) ----
+# Credit: official HeartGold/SoulSilver sprites (Game Freak / Nintendo), via Bulbagarden Archives.
+HGSS_DIR = Path(os.environ.get("HGSS_DIR", "/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/"
+                                "8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/dl_hgss"))
+PICS2 = [  # (file base, sym, PIC suffix, id, note)
+    ("gold_hgss", "GoldHgss", "GOLD_HGSS", 169, "official HGSS Ethan sprite"),
+    ("silver_hgss", "SilverHgss", "SILVER_HGSS", 170, "official HGSS Silver sprite"),
+    ("prof_elm", "ProfElm", "PROF_ELM", 171, "Elm: recoloured/edited from the FR Oak pic"),
+]
+
+
+def hgss_pic(name):
+    """80x80 HGSS sprite (frame 1) -> trim -> 64x64 P, idx0 transparent, <=15 colours. Unscaled when it fits, else NEAREST
+    (compared against BOX/area: area blends colours and needs a 15-colour re-quantise, which speckles; nearest is cleaner)."""
+    im = Image.open(HGSS_DIR / f"Spr_HGSS_{name}.png")
+    im.seek(0)
+    r = im.convert("RGBA")
+    r = r.crop(r.getchannel("A").point(lambda v: 255 if v else 0).getbbox())
+    w, h = r.size
+    if w > 64 or h > 64:
+        s = 64 / max(w, h)
+        r = r.resize((max(1, round(w * s)), max(1, round(h * s))), Image.NEAREST)
+        w, h = r.size
+    cols = sorted({r.getpixel((x, y))[:3] for y in range(h) for x in range(w) if r.getpixel((x, y))[3]})
+    assert len(cols) <= 15, (name, len(cols))
+    out = Image.new("P", (64, 64), 0)
+    flat = [115, 197, 164]
+    for c in cols:
+        flat += list(c)
+    out.putpalette(flat + [0] * (768 - len(flat)))
+    m = {c: i + 1 for i, c in enumerate(cols)}
+    ox, oy = (64 - w) // 2, 64 - h  # centred, feet on the bottom edge
+    for y in range(h):
+        for x in range(w):
+            px = r.getpixel((x, y))
+            if px[3]:
+                out.putpixel((x + ox, y + oy), m[px[:3]])
+    return out
+
+
+def elm_pic():
+    """Derivative edit of graphics/trainers/front_pics/professor_oak_front_pic.png (same 64x64 pose): brown hair (HnS Elm browns),
+    round glasses, light-blue shirt, dark trousers. Oak indices: hair=12/13/10/8 (head) , trousers=8/10/13 (body), shirt=6/7."""
+    o = Image.open(ROOT / "graphics/trainers/front_pics/professor_oak_front_pic.png").copy()
+    px = o.load()
+    for y in range(64):
+        for x in range(64):
+            i = px[x, y]
+            if i == 11:
+                px[x, y] = 5          # merge the small grey into the coat-shadow grey, frees slot 11
+            elif y < 17 and i in (8, 10):
+                px[x, y] = 4          # head: dark hair/brows -> dark brown (slot 4)
+            elif y < 17 and i == 13:
+                px[x, y] = 11         # head: mid hair -> new mid brown (slot 11)
+    # glasses (slot 8 = dark navy): lower rims + sides around both eyes, bridge between; brows form the top
+    for x in list(range(31, 35)) + list(range(37, 41)):
+        px[x, 13] = 8
+    for y in (11, 12):
+        for x in (31, 34, 37, 40):
+            px[x, y] = 8
+    px[35, 11] = 8
+    px[36, 11] = 8
+    pal = o.getpalette()
+    def setc(i, c):
+        pal[i * 3:i * 3 + 3] = list(c)
+    setc(12, (172, 133, 82))   # hair light  (HnS Elm brown)
+    setc(11, (132, 98, 64))    # hair mid
+    setc(4, (86, 58, 46))      # hair dark / brows / shoes
+    setc(6, (196, 218, 242))   # shirt light blue
+    setc(7, (140, 172, 214))   # shirt shade
+    setc(8, (40, 44, 66))      # glasses + trousers dark
+    setc(10, (62, 70, 100))    # trousers
+    setc(13, (84, 96, 132))    # trousers light
+    o.putpalette(pal)
+    return o
+
+
+def pics2():
+    fp = ROOT / "graphics/trainers/front_pics"
+    pd = ROOT / "graphics/trainers/palettes"
+    imgs = {"gold_hgss": hgss_pic("Ethan"), "silver_hgss": hgss_pic("Silver"), "prof_elm": elm_pic()}
+    for base, *_ in PICS2:
+        imgs[base].save(fp / f"{base}_front_pic.png")
+        write_pal(fp / f"{base}_front_pic.png", pd / f"{base}.pal")
+    def c(t):
+        if "TRAINER_PIC_GOLD_HGSS" in t:
+            return t
+        a = "#define TRAINER_PIC_SILVER_GBC                      168 // Crystal Legacy GBC art (OPTION, unused until chosen)\n"
+        assert a in t
+        return t.replace(a, a + "".join(f"#define TRAINER_PIC_{p}                      {i} // v3 Johto cast: {n}\n" for _, _, p, i, n in PICS2), 1)
+    rw(ROOT / "include/constants/trainers.h", c)
+    def g(t):
+        if "gTrainerFrontPic_GoldHgss" in t:
+            return t
+        a = 'const u32 gTrainerPalette_SilverGbc[] = INCBIN_U32("graphics/trainers/palettes/silver_gbc.gbapal.lz");\n'
+        assert a in t
+        inc = "\n// v3 Johto cast round 2: official HGSS Gold/Silver + derivative Elm\n" + "\n".join(
+            f'const u32 gTrainerFrontPic_{s}[] = INCBIN_U32("graphics/trainers/front_pics/{b}_front_pic.4bpp.lz");\n'
+            f'const u32 gTrainerPalette_{s}[] = INCBIN_U32("graphics/trainers/palettes/{b}.gbapal.lz");'
+            for b, s, *_ in PICS2) + "\n"
+        return t.replace(a, a + inc, 1)
+    rw(ROOT / "src/data/graphics/trainers.h", g)
+    def h(t):
+        if "gTrainerFrontPic_GoldHgss" in t:
+            return t
+        a = "extern const u32 gTrainerFrontPic_SilverGbc[];\n"
+        b = "extern const u32 gTrainerPalette_SilverGbc[];\n"
+        assert a in t and b in t
+        t = t.replace(a, a + "".join(f"extern const u32 gTrainerFrontPic_{s}[];\n" for _, s, *_ in PICS2), 1)
+        return t.replace(b, b + "".join(f"extern const u32 gTrainerPalette_{s}[];\n" for _, s, *_ in PICS2), 1)
+    rw(ROOT / "include/graphics.h", h)
+    def t3(t):
+        if "TRAINER_SPRITE(GOLD_HGSS" in t:
+            return t
+        t = insert_before_close(t, "gTrainerFrontPicCoords[]", "".join(
+            f"    {{.size = 8, .y_offset = 1}}, // TRAINER_PIC_{p}\n" for _, _, p, *_ in PICS2))
+        t = insert_before_close(t, "gTrainerFrontPicTable[]", "".join(
+            f"    TRAINER_SPRITE({p}, gTrainerFrontPic_{s}, 0x800),\n" for _, s, p, *_ in PICS2))
+        return insert_before_close(t, "gTrainerFrontPicPaletteTable[]", "".join(
+            f"    TRAINER_PAL({p}, gTrainerPalette_{s}),\n" for _, s, p, *_ in PICS2))
+    rw(ROOT / "src/data/trainer_graphics/front_pic_tables.h", t3)
+    def an(t):
+        if "sAnims_GoldHgss" in t:
+            return t
+        decls = "".join(f"static const union AnimCmd *const sAnims_{s}[] =\n{{\n    sAnim_GeneralFrame0,\n}};\n\n"
+                        for _, s, *_ in PICS2)
+        t = t.replace("const union AnimCmd *const *const gTrainerFrontAnimsPtrTable[] =",
+                      decls + "const union AnimCmd *const *const gTrainerFrontAnimsPtrTable[] =", 1)
+        return insert_before_close(t, "gTrainerFrontAnimsPtrTable[]", "".join(
+            f"    [TRAINER_PIC_{p}] = sAnims_{s},\n" for _, s, p, *_ in PICS2))
+    rw(ROOT / "src/data/trainer_graphics/front_pic_anims.h", an)
+
+
 if __name__ == "__main__":
     pics()
+    pics2()
     ow()
     print("ok")

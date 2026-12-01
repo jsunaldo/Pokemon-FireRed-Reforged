@@ -500,5 +500,13 @@ const u32 gTrainerFrontPic_GoldGbc[] = INCBIN_U32("graphics/trainers/front_pics/
 const u32 gTrainerPalette_GoldGbc[] = INCBIN_U32("graphics/trainers/palettes/gold_gbc.gbapal.lz");
 const u32 gTrainerFrontPic_SilverGbc[] = INCBIN_U32("graphics/trainers/front_pics/silver_gbc_front_pic.4bpp.lz");
 const u32 gTrainerPalette_SilverGbc[] = INCBIN_U32("graphics/trainers/palettes/silver_gbc.gbapal.lz");
+
+// v3 Johto cast round 2: official HGSS Gold/Silver + derivative Elm
+const u32 gTrainerFrontPic_GoldHgss[] = INCBIN_U32("graphics/trainers/front_pics/gold_hgss_front_pic.4bpp.lz");
+const u32 gTrainerPalette_GoldHgss[] = INCBIN_U32("graphics/trainers/palettes/gold_hgss.gbapal.lz");
+const u32 gTrainerFrontPic_SilverHgss[] = INCBIN_U32("graphics/trainers/front_pics/silver_hgss_front_pic.4bpp.lz");
+const u32 gTrainerPalette_SilverHgss[] = INCBIN_U32("graphics/trainers/palettes/silver_hgss.gbapal.lz");
+const u32 gTrainerFrontPic_ProfElm[] = INCBIN_U32("graphics/trainers/front_pics/prof_elm_front_pic.4bpp.lz");
+const u32 gTrainerPalette_ProfElm[] = INCBIN_U32("graphics/trainers/palettes/prof_elm.gbapal.lz");
 const u32 gTrainerFrontPic_MayEm[] = INCBIN_U32("graphics/trainers/front_pics/may_em_front_pic.4bpp.lz");
 const u32 gTrainerPalette_MayEm[] = INCBIN_U32("graphics/trainers/palettes/may_em.gbapal.lz");

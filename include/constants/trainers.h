@@ -187,6 +187,9 @@
 #define TRAINER_PIC_BRENDAN_EM                               165 // Emerald Legacy art (v3 Hoenn cast)
 #define TRAINER_PIC_GOLD_GBC                      167 // Crystal Legacy GBC art (OPTION, unused until chosen)
 #define TRAINER_PIC_SILVER_GBC                      168 // Crystal Legacy GBC art (OPTION, unused until chosen)
+#define TRAINER_PIC_GOLD_HGSS                      169 // v3 Johto cast: official HGSS Ethan sprite
+#define TRAINER_PIC_SILVER_HGSS                      170 // v3 Johto cast: official HGSS Silver sprite
+#define TRAINER_PIC_PROF_ELM                      171 // v3 Johto cast: Elm: recoloured/edited from the FR Oak pic
 
 // The player back pics are assumed to alternate according to the gender values (MALE/FEMALE)
 #define TRAINER_BACK_PIC_RED                    0

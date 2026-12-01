@@ -844,6 +844,21 @@ static const union AnimCmd *const sAnims_SilverGbc[] =
     sAnim_GeneralFrame0,
 };
 
+static const union AnimCmd *const sAnims_GoldHgss[] =
+{
+    sAnim_GeneralFrame0,
+};
+
+static const union AnimCmd *const sAnims_SilverHgss[] =
+{
+    sAnim_GeneralFrame0,
+};
+
+static const union AnimCmd *const sAnims_ProfElm[] =
+{
+    sAnim_GeneralFrame0,
+};
+
 const union AnimCmd *const *const gTrainerFrontAnimsPtrTable[] =
 {
     [TRAINER_PIC_AQUA_LEADER_ARCHIE]    = sAnims_AquaLeaderArchie,
@@ -1015,4 +1030,7 @@ const union AnimCmd *const *const gTrainerFrontAnimsPtrTable[] =
     [TRAINER_PIC_BRENDAN_EM] = sAnims_BrendanEm,
     [TRAINER_PIC_GOLD_GBC] = sAnims_GoldGbc,
     [TRAINER_PIC_SILVER_GBC] = sAnims_SilverGbc,
+    [TRAINER_PIC_GOLD_HGSS] = sAnims_GoldHgss,
+    [TRAINER_PIC_SILVER_HGSS] = sAnims_SilverHgss,
+    [TRAINER_PIC_PROF_ELM] = sAnims_ProfElm,
 };

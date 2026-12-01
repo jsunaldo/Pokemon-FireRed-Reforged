@@ -2612,6 +2612,9 @@ extern const u32 gTrainerFrontPic_MayEm[];
 extern const u32 gTrainerFrontPic_BrendanEm[];
 extern const u32 gTrainerFrontPic_GoldGbc[];
 extern const u32 gTrainerFrontPic_SilverGbc[];
+extern const u32 gTrainerFrontPic_GoldHgss[];
+extern const u32 gTrainerFrontPic_SilverHgss[];
+extern const u32 gTrainerFrontPic_ProfElm[];
 
 extern const u32 gTrainerPalette_AquaLeaderArchie[];
 extern const u32 gTrainerPalette_AquaGruntM[];
@@ -2786,6 +2789,9 @@ extern const u32 gTrainerPalette_MayEm[];
 extern const u32 gTrainerPalette_BrendanEm[];
 extern const u32 gTrainerPalette_GoldGbc[];
 extern const u32 gTrainerPalette_SilverGbc[];
+extern const u32 gTrainerPalette_GoldHgss[];
+extern const u32 gTrainerPalette_SilverHgss[];
+extern const u32 gTrainerPalette_ProfElm[];
 
 extern const u8 gMenuInfoElements_Gfx[];
 extern const u16 gMenuInfoElements1_Pal[];
