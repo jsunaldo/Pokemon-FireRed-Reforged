@@ -308,6 +308,129 @@ LegendScene_Deoxys_Short::
 	return
 
 @ ---------------------------------------------------------------------------------------------------------------------
+@ Light touch for the Kanto / Sevii static legendaries: one coloured flash (themed to the Pokemon) and its sound before the
+@ existing cry + battle. Short enough to need no separate repeat version. Hooked just before the cry in each map script.
+@ ---------------------------------------------------------------------------------------------------------------------
+
+LegendScene_Touch_MEWTWO::
+	delay 10
+	legendtint 22, 8, 31, 0, 9, 1
+	playse SE_M_PSYBEAM2
+	delay 20
+	legendtint 22, 8, 31, 9, 0, 2
+	delay 45
+	return
+
+LegendScene_Touch_MEW::
+	delay 10
+	legendtint 31, 18, 28, 0, 9, 1
+	playse SE_M_COSMIC_POWER
+	delay 20
+	legendtint 31, 18, 28, 9, 0, 2
+	delay 45
+	return
+
+LegendScene_Touch_ARTICUNO::
+	delay 10
+	legendtint 16, 26, 31, 0, 9, 1
+	playse SE_M_ICY_WIND
+	delay 20
+	legendtint 16, 26, 31, 9, 0, 2
+	delay 45
+	return
+
+LegendScene_Touch_ZAPDOS::
+	delay 10
+	legendtint 31, 31, 16, 0, 9, 1
+	playse SE_THUNDER
+	delay 20
+	legendtint 31, 31, 16, 9, 0, 2
+	delay 45
+	return
+
+LegendScene_Touch_MOLTRES::
+	delay 10
+	legendtint 31, 14, 2, 0, 9, 1
+	playse SE_M_SACRED_FIRE
+	delay 20
+	legendtint 31, 14, 2, 9, 0, 2
+	delay 45
+	return
+
+LegendScene_Touch_KYOGRE::
+	delay 10
+	legendtint 4, 10, 31, 0, 9, 1
+	playse SE_M_SURF
+	delay 20
+	legendtint 4, 10, 31, 9, 0, 2
+	delay 45
+	return
+
+LegendScene_Touch_GROUDON::
+	delay 10
+	legendtint 31, 4, 2, 0, 9, 1
+	playse SE_M_EARTHQUAKE
+	legendshake 0, 4, 8, 3
+	delay 20
+	legendtint 31, 4, 2, 9, 0, 2
+	delay 45
+	return
+
+LegendScene_Touch_RAYQUAZA::
+	delay 10
+	legendtint 6, 28, 12, 0, 9, 1
+	playse SE_M_DRAGON_RAGE
+	delay 20
+	legendtint 6, 28, 12, 9, 0, 2
+	delay 45
+	return
+
+LegendScene_Touch_REGIROCK::
+	delay 10
+	legendtint 22, 14, 6, 0, 9, 1
+	playse SE_M_EARTHQUAKE
+	delay 20
+	legendtint 22, 14, 6, 9, 0, 2
+	delay 45
+	return
+
+LegendScene_Touch_REGICE::
+	delay 10
+	legendtint 14, 26, 31, 0, 9, 1
+	playse SE_M_ICY_WIND
+	delay 20
+	legendtint 14, 26, 31, 9, 0, 2
+	delay 45
+	return
+
+LegendScene_Touch_REGISTEEL::
+	delay 10
+	legendtint 22, 22, 26, 0, 9, 1
+	playse SE_M_DETECT
+	delay 20
+	legendtint 22, 22, 26, 9, 0, 2
+	delay 45
+	return
+
+LegendScene_Touch_LATIAS::
+	delay 10
+	legendtint 31, 10, 12, 0, 9, 1
+	playse SE_M_PSYBEAM
+	delay 20
+	legendtint 31, 10, 12, 9, 0, 2
+	delay 45
+	return
+
+LegendScene_Touch_LATIOS::
+	delay 10
+	legendtint 10, 12, 31, 0, 9, 1
+	playse SE_M_PSYBEAM
+	delay 20
+	legendtint 10, 12, 31, 9, 0, 2
+	delay 45
+	return
+
+@ ---------------------------------------------------------------------------------------------------------------------
 @ shared movements
 @ ---------------------------------------------------------------------------------------------------------------------
 
