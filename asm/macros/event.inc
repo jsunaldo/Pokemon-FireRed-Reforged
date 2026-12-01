@@ -1633,6 +1633,25 @@
 	.2byte \quantity
 	.endm
 
+	@ v3.0 Trick House puzzle 7: Emerald's rotating tile puzzle commands
+	.macro moverotatingtileobjects puzzleNumber:req
+	.byte 0xd5
+	.2byte \puzzleNumber
+	.endm
+
+	.macro turnrotatingtileobjects
+	.byte 0xd6
+	.endm
+
+	.macro initrotatingtilepuzzle isTrickHouse:req
+	.byte 0xd7
+	.2byte \isTrickHouse
+	.endm
+
+	.macro freerotatingtilepuzzle
+	.byte 0xd8
+	.endm
+
 
 @ Supplementary
 
