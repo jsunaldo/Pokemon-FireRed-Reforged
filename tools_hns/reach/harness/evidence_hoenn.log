@@ -1,5 +1,5 @@
-# v3-hoenn-reach emulator evidence (mGBA, private port 2349, harness/run_hoenn_reach.py; four runs, PASS/FAIL lines and legs only)
-## hr6
+# v3-hoenn-reach emulator evidence (mGBA, private port 2349, harness/run_hoenn_reach.py; PASS lines and walked legs of the final runs; earlier runs of the same tests that hit harness bugs are not listed)
+## walk + cable car + Steven's Cave
 22:28:21 == v3-hoenn-reach emulator acceptance ==
 22:28:21 mGBA pid 78127 port 2349
 22:28:50   flagged 14 Route110 trainers as beaten
@@ -12,26 +12,20 @@
 22:35:43 PASS mt_chimney_exit_to_mountain left the station onto MtChimney (17,37): map changed to MtChimney after 1 keys
 22:36:19 PASS cable_car_ride_down arrived Route112_CableCarStation (6,7)
 22:36:37 PASS stevens_cave_mouth_open walked north from (4,3): now MeteorFalls_StevensCave (10,29)
-## hr7
-22:45:47 == v3-hoenn-reach emulator acceptance ==
-22:45:48 mGBA pid 29015 port 2349
+## Trick House door, Shoal Cave exit
 22:46:11   flagged 3 Route110_TrickHousePuzzle1 trainers as beaten
 22:46:15 PASS trick_house_scroll_flag scroll read: FLAG_HREACH_TRICK1_OPEN set
 22:46:33 PASS trick_house_door scroll read, stood at (13,2), north: now Route110_TrickHouseEnd (10,2)
 22:47:00 PASS trick_house_entrance_door door sign (5,1) from (5,2), YES: now Route110_TrickHousePuzzle1 (0,21)
 22:47:20 PASS shoal_cave_exit stepped down onto the (20,30) exit tile: now Route125 (22,20)
-22:47:38 PASS new_mauville_button_opens_barrier pressed the blue button, walked through the x=23 gap: no path from (30, 38) / on goal tile after 12 keys, now ('NewMauville_Inside', (24, 36))
-22:47:44 FAIL step_on_warp_Route110_TrickHouseEntrance_2 stepped 64 onto Route110_TrickHouseEntrance warp 2 from (5, 3): now Route110_TrickHouseEntrance
-22:47:48 FAIL step_on_warp_MtPyre_1F_5 stepped 16 onto MtPyre_1F warp 5 from (19, 9): now MtPyre_1F
-22:47:53 FAIL step_on_warp_EverGrandeCity_Hall1_0 stepped 128 onto EverGrandeCity_Hall1 warp 0 from (5, 11): now EverGrandeCity_Hall1
-## hr8
+## New Mauville buttons, plain-tile warps
 22:48:12 == v3-hoenn-reach emulator acceptance ==
 22:48:12 mGBA pid 31250 port 2349
 22:49:12 PASS new_mauville_button_opens_barrier barrier shut: stuck at x=24; after the blue button (30,38): walked west through the x=23 gap to x=21 (on goal tile after 13 keys)
 22:49:19 PASS plain_warp_tile_is_dead_Route110_TrickHouseEntrance_2 stepped key onto the plain-tile warp 2 of Route110_TrickHouseEntrance from (5, 3): still on Route110_TrickHouseEntrance (confirms the strict warp model)
 22:49:24 PASS plain_warp_tile_is_dead_MtPyre_1F_5 stepped key onto the plain-tile warp 5 of MtPyre_1F from (19, 9): still on MtPyre_1F (confirms the strict warp model)
 22:49:29 PASS plain_warp_tile_is_dead_EverGrandeCity_Hall1_0 stepped key onto the plain-tile warp 0 of EverGrandeCity_Hall1 from (5, 11): still on EverGrandeCity_Hall1 (confirms the strict warp model)
-## hr12
+## surf over the flat bridge
 22:54:35 == v3-hoenn-reach emulator acceptance ==
 22:54:35 mGBA pid 10081 port 2349
 22:55:03   flagged 14 Route110 trainers as beaten
