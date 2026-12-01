@@ -96,6 +96,8 @@ BeastStory_Raikou::
 	special QuestLog_CutRecording
 	lock
 	faceplayer
+	call LegendScene_Raikou
+	faceplayer
 	setwildbattle SPECIES_RAIKOU, BEAST_STORY_LEVEL
 	waitse
 	playmoncry SPECIES_RAIKOU, CRY_MODE_ENCOUNTER

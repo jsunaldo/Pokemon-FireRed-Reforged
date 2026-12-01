@@ -17,6 +17,7 @@ OneIsland_TreasureBeach_EventScript_Legend_LATIAS::
 	lock
 	faceplayer
 	goto_if_eq VAR_LEGEND_CAUGHT_10, 1, OneIsland_TreasureBeach_EventScript_LegendGone_LATIAS
+	call LegendScene_Touch_LATIAS
 	waitse
 	playmoncry SPECIES_LATIAS, CRY_MODE_ENCOUNTER
 	message OneIsland_TreasureBeach_Text_Legend_LATIAS
@@ -63,6 +64,7 @@ OneIsland_TreasureBeach_EventScript_Legend_LATIOS::
 	lock
 	faceplayer
 	goto_if_eq VAR_LEGEND_CAUGHT_11, 1, OneIsland_TreasureBeach_EventScript_LegendGone_LATIOS
+	call LegendScene_Touch_LATIOS
 	waitse
 	playmoncry SPECIES_LATIOS, CRY_MODE_ENCOUNTER
 	message OneIsland_TreasureBeach_Text_Legend_LATIOS

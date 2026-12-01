@@ -13,6 +13,7 @@ SevenIsland_TanobyRuins_DilfordChamber_EventScript_Legend_REGIROCK::
 	lock
 	faceplayer
 	goto_if_eq VAR_LEGEND_CAUGHT_04, 1, SevenIsland_TanobyRuins_DilfordChamber_EventScript_LegendGone_REGIROCK
+	call LegendScene_Touch_REGIROCK
 	waitse
 	playmoncry SPECIES_REGIROCK, CRY_MODE_ENCOUNTER
 	message SevenIsland_TanobyRuins_DilfordChamber_Text_Legend_REGIROCK

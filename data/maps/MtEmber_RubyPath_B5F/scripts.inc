@@ -27,6 +27,7 @@ MtEmber_RubyPath_B5F_EventScript_Legend_GROUDON::
 	lock
 	faceplayer
 	goto_if_eq VAR_LEGEND_CAUGHT_08, 1, MtEmber_RubyPath_B5F_EventScript_LegendGone_GROUDON
+	call LegendScene_Touch_GROUDON
 	waitse
 	playmoncry SPECIES_GROUDON, CRY_MODE_ENCOUNTER
 	message MtEmber_RubyPath_B5F_Text_Legend_GROUDON

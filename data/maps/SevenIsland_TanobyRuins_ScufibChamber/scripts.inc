@@ -13,6 +13,7 @@ SevenIsland_TanobyRuins_ScufibChamber_EventScript_Legend_REGISTEEL::
 	lock
 	faceplayer
 	goto_if_eq VAR_LEGEND_CAUGHT_06, 1, SevenIsland_TanobyRuins_ScufibChamber_EventScript_LegendGone_REGISTEEL
+	call LegendScene_Touch_REGISTEEL
 	waitse
 	playmoncry SPECIES_REGISTEEL, CRY_MODE_ENCOUNTER
 	message SevenIsland_TanobyRuins_ScufibChamber_Text_Legend_REGISTEEL

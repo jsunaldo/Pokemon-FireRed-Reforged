@@ -13,6 +13,7 @@ SevenIsland_TanobyRuins_RixyChamber_EventScript_Legend_REGICE::
 	lock
 	faceplayer
 	goto_if_eq VAR_LEGEND_CAUGHT_05, 1, SevenIsland_TanobyRuins_RixyChamber_EventScript_LegendGone_REGICE
+	call LegendScene_Touch_REGICE
 	waitse
 	playmoncry SPECIES_REGICE, CRY_MODE_ENCOUNTER
 	message SevenIsland_TanobyRuins_RixyChamber_Text_Legend_REGICE
