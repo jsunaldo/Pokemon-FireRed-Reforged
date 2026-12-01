@@ -39,6 +39,16 @@ def blocks(mapname, pats):
     return out
 
 
+def new_mauville_open():
+    """New Mauville laser barriers: a blue button opens the blue barriers and shuts the green ones (and vice versa), so the room-to-room route needs
+    the buttons in order.  Both colours' OPEN form (hidden top / bottom + the two floor rows: ids 834-837) is applied at once: reach assuming the
+    barrier puzzle is solvable, which it is in Emerald (same layout and scripts)."""
+    out = []
+    for lab in ("NewMauville_Inside_EventScript_SetBarrierStateBlueButton", "NewMauville_Inside_EventScript_SetBarrierStateGreenButton"):
+        out += [t for t in blocks("NewMauville_Inside", [lab]) if t[2] in (834, 835, 836, 837)]
+    return out
+
+
 def main():
     d = json.loads(PP.read_text())
     for name, pats in SPEC.items():
@@ -46,6 +56,7 @@ def main():
         assert s, name
         d["maps"].setdefault(name, {})["set"] = s
     d["scenarios"] = {}
+    d["scenarios"]["NewMauville_Inside"] = {"open": {"set": new_mauville_open()}}
     for name, sc in SCENARIOS.items():
         for sname, pats in sc.items():
             s = blocks(name, pats)

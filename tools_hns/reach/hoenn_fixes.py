@@ -34,7 +34,62 @@ def objects():
     move_obj("MossdeepCity_SpaceCenter_1F", "Grunt2", (13, 2), (14, 2), "stood on the only tile that leads to the 2F stairs")
 
 
-STAGES = [dead_warps, objects]
+def shoal_cave():
+    """Low-tide Shoal Cave: the four pocket back-doors (Entrance 2,3 <-> Inner 6,7) join two pockets nothing reaches (the high-tide Surf
+    route that opened them is gone: v3 has one tide), so the pairs are removed."""
+    for m, exp in {"ShoalCave_LowTideEntranceRoom": {2: (6, 2), 3: (27, 2)}, "ShoalCave_LowTideInnerRoom": {6: (14, 33), 7: (40, 33)}}.items():
+        mj = load_map(m)
+        have = [(w["x"], w["y"]) for w in mj["warp_events"]]
+        todo = [i for i, xy in exp.items() if i < len(have) and have[i] == xy]
+        if todo:
+            remove_warps(m, todo, force=True)
+            print("removed pocket warps", m, todo)
+
+
+def relocate():
+    """item balls / hidden items whose tile no reachable tile touches -> nearest reachable plain floor tile (same rule as the Johto job)."""
+    import region_reach as R
+    R.set_region("hoenn")
+    virt = R.load_virtual(True)
+    w = R.World(npcs="block", virtual=virt)
+    res = R.Union(w.run([R.START]), [R.World(npcs="block", virtual=virt, scenario=sc).run([R.START]) for sc in R.scenarios()])
+    only = {"ShoalCave_LowTideEntranceRoom", "ShoalCave_LowTideInnerRoom"}     # Dive-only / Day Care yard pockets are left as they are (intentional)
+    for m in w.maps:
+        if m.name not in only or not res.map_reached(m):
+            continue
+        T = res.tiles.get(m.i, set())
+        occ = {(o["x"], o["y"]) for o in m.objs} | set(m.warp_at) | {(e["x"], e["y"]) for e in m.bgs + m.coords}
+
+        def spot(x0, y0):
+            for r in range(1, 40):
+                best = None
+                for dx in range(-r, r + 1):
+                    for dy in range(-r, r + 1):
+                        if max(abs(dx), abs(dy)) != r:
+                            continue
+                        p = (x0 + dx, y0 + dy)
+                        if (p in T and p not in occ and 0 <= p[0] < m.W and 0 <= p[1] < m.H and m.beh[p[1]][p[0]] in (0, 8)
+                                and not m.col[p[1]][p[0]] and sum((p[0] + a, p[1] + b) in T for (a, b), _ in R.DIRS) >= 3):
+                            best = best or p
+                if best:
+                    return best
+            return None
+        mj = load_map(m.name)
+        dirty = False
+        for o in mj["object_events"]:
+            if o["graphics_id"] == "OBJ_EVENT_GFX_ITEM_BALL" and not res.near(m, o["x"], o["y"]):
+                p = spot(o["x"], o["y"])
+                if p:
+                    print("moved %s ball %s (%d,%d) -> %s (pocket nothing reaches)" % (m.name, o["script"][-20:], o["x"], o["y"], p))
+                    o["x"], o["y"] = p
+                    o["elevation"] = m.elev[p[1]][p[0]]
+                    occ.add(p)
+                    dirty = True
+        if dirty:
+            save_map(m.name, mj)
+
+
+STAGES = [dead_warps, objects, shoal_cave, relocate]
 
 
 def main():

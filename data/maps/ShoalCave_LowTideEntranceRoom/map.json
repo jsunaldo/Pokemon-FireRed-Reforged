@@ -16,8 +16,8 @@
   "object_events": [
     {
       "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
-      "x": 30,
-      "y": 3,
+      "x": 22,
+      "y": 11,
       "elevation": 3,
       "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
       "movement_range_x": 1,
@@ -59,20 +59,6 @@
       "elevation": 3,
       "dest_map": "MAP_SHOAL_CAVE_LOW_TIDE_INNER_ROOM",
       "dest_warp_id": "0"
-    },
-    {
-      "x": 6,
-      "y": 2,
-      "elevation": 3,
-      "dest_map": "MAP_SHOAL_CAVE_LOW_TIDE_INNER_ROOM",
-      "dest_warp_id": "6"
-    },
-    {
-      "x": 27,
-      "y": 2,
-      "elevation": 3,
-      "dest_map": "MAP_SHOAL_CAVE_LOW_TIDE_INNER_ROOM",
-      "dest_warp_id": "7"
     }
   ]
 }
