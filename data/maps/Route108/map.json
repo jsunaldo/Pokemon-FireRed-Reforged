@@ -151,14 +151,16 @@
       "underfoot": false
     }
   ],
-  "coord_events": [],
-  "warp_events": [
+  "coord_events": [
     {
+      "type": "trigger",
       "x": 29,
       "y": 6,
-      "elevation": 3,
-      "dest_map": "MAP_HOENN_OUT_OF_REGION_STUB",
-      "dest_warp_id": "0"
+      "elevation": 0,
+      "var": "VAR_TEMP_F",
+      "var_value": "0",
+      "script": "Hoenn_Closed_AbandonedShip"
     }
-  ]
+  ],
+  "warp_events": []
 }

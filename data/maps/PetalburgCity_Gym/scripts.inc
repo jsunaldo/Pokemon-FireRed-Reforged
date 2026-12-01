@@ -5,6 +5,7 @@ PetalburgCity_Gym_MapScripts::
 PetalburgCity_Gym_EventScript_Norman::
 	trainerbattle_single TRAINER_HLEADER_NORMAN, PetalburgCity_Gym_Text_NormanIntro, PetalburgCity_Gym_Text_NormanDefeat, PetalburgCity_Gym_EventScript_NormanDefeated, NO_MUSIC
 	goto_if_unset FLAG_HOENN_GOT_TM_BALANCE, PetalburgCity_Gym_EventScript_GiveTM
+	goto_if_set FLAG_HOENN_LEAGUE_CLEARED, HoennRematch_EventScript_Norman
 	msgbox PetalburgCity_Gym_Text_NormanPostBattle, MSGBOX_DEFAULT
 	release
 	end

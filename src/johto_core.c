@@ -264,6 +264,8 @@ bool8 IsCapScaledRematchTrainer(u16 trainerNum)
         return TRUE;
     if (trainerNum >= TRAINER_HCAST_FIRST && trainerNum <= TRAINER_HCAST_LAST)      // v3 Hoenn post-Emerald cast (Birch, Brendan, May, Wally, Maxie & Archie)
         return TRUE;
+    if (trainerNum >= TRAINER_HOENN_SIDE_FIRST && trainerNum <= TRAINER_HOENN_SIDE_LAST)    // v3 Hoenn side: REED + the 8 leader rematches
+        return TRUE;
     return trainerNum == TRAINER_LEADER_GIOVANNI_REMATCH || trainerNum == TRAINER_LEADER_GIOVANNI_REMATCH2
         || trainerNum == TRAINER_LEADER_GIOVANNI_R3;
 }
@@ -323,8 +325,26 @@ bool8 HoennLeagueFourBeaten(void)
     return TRUE;
 }
 
+// Hoenn League rematch tier: once the League is cleared (FLAG_HOENN_LEAGUE_CLEARED) every later run uses the same EL teams with the
+// aces climbing to the level cap: Sidney cap-4, Phoebe cap-3, Glacia cap-2, Drake cap-1, Champion Steven at the cap (96..100).
+static u8 GetHoennLeagueRematchAce(u16 trainerNum)
+{
+    s32 cap = GetProgressLevelCap();
+
+    switch (trainerNum)
+    {
+    case TRAINER_HLEAGUE_SIDNEY: return cap - 4;
+    case TRAINER_HLEAGUE_PHOEBE: return cap - 3;
+    case TRAINER_HLEAGUE_GLACIA: return cap - 2;
+    case TRAINER_HLEAGUE_DRAKE:  return cap - 1;
+    default:                     return cap;
+    }
+}
+
 static u8 GetHoennLeagueAce(u16 trainerNum)
 {
+    if (FlagGet(FLAG_HOENN_LEAGUE_CLEARED))
+        return GetHoennLeagueRematchAce(trainerNum);
     switch (trainerNum)
     {
     case TRAINER_HLEAGUE_SIDNEY: return 89;

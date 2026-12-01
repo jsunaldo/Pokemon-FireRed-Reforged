@@ -1,0 +1,21 @@
+20:44:38 PASS REED before the League: no battle, no stamp ('Route121_SafariZoneEntrance', (16, 6))
+20:45:19 PASS REED battle: team of 6, ace at the cap (100), gaps kept [95, 96, 96, 97, 98, 100]
+20:45:19 PASS REED win sets FLAG_RANGER_STAMP_HOENN 
+20:45:30 PASS Free Roam enters the Hoenn Safari (SafariZone_South) ('SafariZone_South', (32, 34))
+20:45:31 PASS Free Roam: VAR_SAFARI_WHICH=4, safari-mode flag clear which=4
+20:45:35 PASS Free Roam return through the door: back at the gate, state cleared ('Route121_SafariZoneEntrance', (9, 4))
+20:45:47 PASS Safari Game: 500 paid, safari mode on, VAR_SAFARI_WHICH=3 money 500000 -> 499500
+20:45:52 PASS Safari Game early exit: back at the gate, safari mode off ('Route121_SafariZoneEntrance', (9, 4))
+20:48:27 PASS rematch not offered before the League is cleared 
+20:50:41 PASS League rematch tier SIDNEY: ace 96 (cap - n) [94, 95, 95, 95, 94, 96]
+20:51:25 PASS League rematch tier DRAKE: ace 99 (cap - n) [96, 97, 96, 96, 97, 99]
+20:52:09 PASS League first run unchanged: Sidney ace 89 [87, 88, 88, 88, 87, 89]
+20:57:39 PASS blocker Desert Ruins (coord trigger): message shown, still on Route111, pushed back to (29, 88) now Route111 (29, 88) msg='The ruin’s door is sealed by a?stone sla'
+20:57:44 PASS blocker Island Cave (coord trigger): message shown, still on Route105, pushed back to (9, 21) now Route105 (9, 21) msg='The chamber door is sealed with a?slab o'
+20:57:49 PASS blocker Ancient Tomb (coord trigger): message shown, still on Route120, pushed back to (7, 56) now Route120 (7, 56) msg='The tomb door is sealed with heavy?stone'
+20:57:55 PASS blocker Battle Tent door sign (A at the door tile) 'The BATTLE TENT is shut.?CLOSED FOR RENOVATION. Re'
+20:57:55 PASS blocker Battle Tent: walking into the door does nothing ('FallarborTown', (8, 8))
+20:58:07 PASS rematch not offered before the League is cleared 
+20:58:46 PASS Wallace rematch tier: ace at cap 100, EL gaps kept (99 97 98 98 98 100) [99, 97, 98, 98, 98, 100]
+20:58:46 PASS Wallace rematch win sets FLAG_TIER_HOENN_8_G123 (2 pips) 
+20:59:34 PASS Roxanne rematch tier: all six at 100, win sets the pip flag [100, 100, 100, 100, 100, 100]

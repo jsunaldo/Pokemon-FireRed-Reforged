@@ -33,6 +33,9 @@ import kit  # noqa: E402
 FR = kit.FR
 GROUPS = ("gMapGroup_JohtoHnS", "gMapGroup_JohtoHnSInterior", "gMapGroup_JohtoHnSInterior2", "gMapGroup_JohtoSafari")
 START = ("OlivineCity_PortOutside", 15, 7)
+# --region hoenn (v3-hoenn-side): the Hoenn groups, starting outside the Littleroot player's house.
+HOENN_GROUPS = ("gMapGroup_Hoenn", "gMapGroup_HoennInterior1", "gMapGroup_HoennInterior2", "gMapGroup_HoennInterior3")
+HOENN_START = ("LittlerootTown", 8, 9)
 
 DIRS = (((1, 0), "E"), ((-1, 0), "W"), ((0, -1), "N"), ((0, 1), "S"))
 PASSABLE_GFX = {"OBJ_EVENT_GFX_ITEM_BALL", "OBJ_EVENT_GFX_ROCK_SMASH_ROCK", "OBJ_EVENT_GFX_CUT_TREE", "OBJ_EVENT_GFX_WHIRLPOOL",
@@ -471,9 +474,17 @@ def main(argv=None):
     ap.add_argument("--md")
     ap.add_argument("--npcs", default="block", choices=["block", "pass"])
     ap.add_argument("--no-virtual", action="store_true")
+    ap.add_argument("--region", default="johto", choices=["johto", "hoenn"])
+    ap.add_argument("--start", help="MapName,x,y override of the start tile")
     ap.add_argument("-v", action="store_true")
     a = ap.parse_args(argv)
-    virt = [] if a.no_virtual else load_virtual()
+    global GROUPS, START
+    if a.region == "hoenn":
+        GROUPS, START = HOENN_GROUPS, HOENN_START
+    if a.start:
+        n, x, y = a.start.split(",")
+        START = (n, int(x), int(y))
+    virt = [] if (a.no_virtual or a.region == "hoenn") else load_virtual()
     w = World(npcs=a.npcs, virtual=virt)
     res = w.run([START])
     out = report(w, res)
