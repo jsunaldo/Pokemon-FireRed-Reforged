@@ -656,16 +656,17 @@ static const struct TrainerMonNoItemDefaultMoves sParty_YoungsterBen2[] = {
     },
 };
 
+// Yellow Legacy's last Viridian Forest Bug Catcher (the port had matched Rick to the Route 24 team, Lv 13)
 static const struct TrainerMonNoItemDefaultMoves sParty_BugCatcherRick[] = {
     {
         .iv = 0,
-        .lvl = 13,
-        .species = SPECIES_BUTTERFREE,
+        .lvl = 6,
+        .species = SPECIES_CATERPIE,
     },
     {
         .iv = 0,
-        .lvl = 13,
-        .species = SPECIES_BEEDRILL,
+        .lvl = 6,
+        .species = SPECIES_METAPOD,
     },
 };
 
@@ -687,11 +688,17 @@ static const struct TrainerMonNoItemDefaultMoves sParty_BugCatcherDoug[] = {
     },
 };
 
+// Yellow Legacy's third Viridian Forest Bug Catcher (was left at FireRed's Lv 9 Weedle)
 static const struct TrainerMonNoItemDefaultMoves sParty_BugCatcherSammy[] = {
     {
         .iv = 0,
+        .lvl = 8,
+        .species = SPECIES_PINSIR,
+    },
+    {
+        .iv = 0,
         .lvl = 9,
-        .species = SPECIES_WEEDLE,
+        .species = SPECIES_METAPOD,
     },
 };
 
