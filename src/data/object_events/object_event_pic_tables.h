@@ -2310,6 +2310,14 @@ static const struct SpriteFrameImage sPicTable_Whirlpool[] = {
     overworld_frame(gObjectEventPic_Whirlpool, 8, 8, 4),
 };
 
+static const struct SpriteFrameImage sPicTable_SpaceRocket[] = {
+    overworld_frame(gObjectEventPic_SpaceRocket, 8, 8, 0),
+};
+
+static const struct SpriteFrameImage sPicTable_SpaceRocketNose[] = {
+    overworld_frame(gObjectEventPic_SpaceRocketNose, 4, 4, 0),
+};
+
 static const struct SpriteFrameImage sPicTable_Invisible[] = {
     overworld_frame(gObjectEventPic_Invisible, 2, 2, 0),
     overworld_frame(gObjectEventPic_Invisible, 2, 2, 0),

@@ -49,16 +49,8 @@ bool8 EnterHallOfFame(void)
         IncrementGameStat(GAME_STAT_RECEIVED_RIBBONS);
         FlagSet(FLAG_SYS_RIBBON_GET);
     }
-    // Reforged: every Hall of Fame entry hands over the AURORA TICKET if the
-    // player doesn't have it yet (vanilla rev 0 only gave it by Mystery Gift).
-    // (The MYSTIC TICKET used to come from Steven after the Crown League; the Crown League is gone in v3.
-    // Navel Rock / Birth Island are retired in a later v3 job.)
-    if (!FlagGet(FLAG_RECEIVED_AURORA_TICKET) && !CheckBagHasItem(ITEM_AURORA_TICKET, 1))
-    {
-        AddBagItem(ITEM_AURORA_TICKET, 1);
-        FlagSet(FLAG_ENABLE_SHIP_BIRTH_ISLAND);
-        FlagSet(FLAG_RECEIVED_AURORA_TICKET);
-    }
+    // v3.0: Birth Island and Navel Rock are retired (Deoxys lives on the Mossdeep Space Center's
+    // asteroid now), so the Hall of Fame no longer hands over the AURORA TICKET.
     SetMainCallback2(CB2_DoHallOfFameScreen);
     return FALSE;
 }

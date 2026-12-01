@@ -1,0 +1,3248 @@
+{
+  "_doc": "map_lint.py allowlist. Each entry: {\"map\", \"check\", optional x/y/ids/local_id/index to narrow it, \"why\": one line, \"approved\": true}. Only Claude (the coordinator) sets approved; unapproved entries suppress nothing. Builders may instead put entries in their own design file's lint_allow list.",
+  "entries": [
+    {
+      "map": "Route43",
+      "check": "tile",
+      "x": 7,
+      "y": 38,
+      "ids": [
+        "071",
+        "071",
+        "019",
+        "0A9"
+      ],
+      "why": "new cave mouth 0A9 set into the existing south rock face (same 0A9 tile + face art as Route 42/Mt Silver Outside); exact seam beside the tree canopy/rock corner has no vanilla twin, art continues cleanly",
+      "approved": false
+    },
+    {
+      "map": "Route43",
+      "check": "tile",
+      "x": 8,
+      "y": 38,
+      "ids": [
+        "071",
+        "072",
+        "0A9",
+        "07A"
+      ],
+      "why": "new cave mouth 0A9 set into the existing south rock face (same 0A9 tile + face art as Route 42/Mt Silver Outside); exact seam beside the tree canopy/rock corner has no vanilla twin, art continues cleanly",
+      "approved": false
+    },
+    {
+      "map": "Route43",
+      "check": "tile",
+      "x": 7,
+      "y": 39,
+      "ids": [
+        "019",
+        "0A9",
+        "01B",
+        "000"
+      ],
+      "why": "new cave mouth 0A9 set into the existing south rock face (same 0A9 tile + face art as Route 42/Mt Silver Outside); exact seam beside the tree canopy/rock corner has no vanilla twin, art continues cleanly",
+      "approved": false
+    },
+    {
+      "map": "Route43",
+      "check": "tile",
+      "x": 8,
+      "y": 39,
+      "ids": [
+        "0A9",
+        "07A",
+        "000",
+        "001"
+      ],
+      "why": "new cave mouth 0A9 set into the existing south rock face (same 0A9 tile + face art as Route 42/Mt Silver Outside); exact seam beside the tree canopy/rock corner has no vanilla twin, art continues cleanly",
+      "approved": false
+    },
+    {
+      "map": "Route43_StormPlateau",
+      "check": "copy6x6",
+      "x": 16,
+      "y": 12,
+      "why": "one 6x6 window (rock-face corner at the NW of the north corridor, mostly rock fill + 1 edge) coincides with a window of vanilla Route 8; two shape nudges did not remove it",
+      "approved": false
+    },
+    {
+      "map": "MtSilver_SuicuneGrotto",
+      "check": "copy6x6",
+      "why": "178 6x6 windows match vanilla (New Bark/Viridian/Route 27/34/Pewter/Violet/Lake of Rage ...) after the spit was shortened (tip row 18): plain straight strips (solid forest fill inside the tree walls, tree wall | grass, tree wall | water, cliff-foot shore | water, shore | water, open water); 2 (Lake of Rage, corners 16,13 / 16,14) are open water over the straight 12C edge where the west flank tree's lip (2E3 2E4) tops the spit tip, the only tip the solver admits there; 2 are the plain grass notch where the east tree wall steps back for the SE meadow; every 2x2 window is valid and the floor plan (lake, wooded spit, shore path) is original",
+      "approved": false
+    },
+    {
+      "map": "MtMortar_B1F",
+      "check": "tile",
+      "x": 9,
+      "y": 1,
+      "why": "cave-exit arch carpet (vanilla Silver 2F stamp) abuts the NW room: removing the cave rock at (9,2) is the only way to reach it without Surf; no vanilla window has floor beside the carpet under a wall",
+      "approved": false
+    },
+    {
+      "map": "MtMortar_B1F",
+      "check": "tile",
+      "x": 9,
+      "y": 2,
+      "why": "same opening: the carpet edge beside the removed cave rock at (9,2)",
+      "approved": false
+    },
+    {
+      "map": "MtMortar_EnteiChamber",
+      "check": "reach",
+      "local_id": "object#4",
+      "why": "Charcoal ball sits in a side pocket sealed by two Rock Smash rock objects (Pickaxe key item); lint treats every object as a wall. Verified with Rock Smash rocks passable by reach_entei.py",
+      "approved": false
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 13,
+      "y": 1,
+      "ids": [
+        "276",
+        "276",
+        "276",
+        "27A"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 14,
+      "y": 1,
+      "ids": [
+        "276",
+        "276",
+        "27A",
+        "27B"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 23,
+      "y": 1,
+      "ids": [
+        "276",
+        "276",
+        "27B",
+        "27C"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 24,
+      "y": 1,
+      "ids": [
+        "276",
+        "276",
+        "27C",
+        "276"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 2,
+      "y": 2,
+      "ids": [
+        "276",
+        "276",
+        "276",
+        "27A"
+      ],
+      "why": "outer edge: floating rock chunk in the void (edge pieces on all sides); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 3,
+      "y": 2,
+      "ids": [
+        "276",
+        "276",
+        "27A",
+        "27B"
+      ],
+      "why": "outer edge: floating rock chunk in the void (edge pieces on all sides); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 4,
+      "y": 2,
+      "ids": [
+        "276",
+        "276",
+        "27B",
+        "27C"
+      ],
+      "why": "outer edge: floating rock chunk in the void (edge pieces on all sides); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 5,
+      "y": 2,
+      "ids": [
+        "276",
+        "276",
+        "27C",
+        "276"
+      ],
+      "why": "outer edge: floating rock chunk in the void (edge pieces on all sides); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 10,
+      "y": 2,
+      "ids": [
+        "276",
+        "276",
+        "276",
+        "27A"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 11,
+      "y": 2,
+      "ids": [
+        "276",
+        "276",
+        "27A",
+        "27B"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 13,
+      "y": 2,
+      "ids": [
+        "276",
+        "27A",
+        "27B",
+        "073"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 14,
+      "y": 2,
+      "ids": [
+        "27A",
+        "27B",
+        "073",
+        "071"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 23,
+      "y": 2,
+      "ids": [
+        "27B",
+        "27C",
+        "071",
+        "075"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 24,
+      "y": 2,
+      "ids": [
+        "27C",
+        "276",
+        "075",
+        "27B"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 26,
+      "y": 2,
+      "ids": [
+        "276",
+        "276",
+        "27B",
+        "27C"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 27,
+      "y": 2,
+      "ids": [
+        "276",
+        "276",
+        "27C",
+        "276"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 1,
+      "y": 3,
+      "ids": [
+        "276",
+        "276",
+        "276",
+        "270"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 2,
+      "y": 3,
+      "ids": [
+        "276",
+        "27A",
+        "270",
+        "07B"
+      ],
+      "why": "outer edge: floating rock chunk in the void (edge pieces on all sides); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 3,
+      "y": 3,
+      "ids": [
+        "27A",
+        "27B",
+        "07B",
+        "07C"
+      ],
+      "why": "outer edge: floating rock chunk in the void (edge pieces on all sides); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 4,
+      "y": 3,
+      "ids": [
+        "27B",
+        "27C",
+        "07C",
+        "07D"
+      ],
+      "why": "outer edge: floating rock chunk in the void (edge pieces on all sides); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 5,
+      "y": 3,
+      "ids": [
+        "27C",
+        "276",
+        "07D",
+        "271"
+      ],
+      "why": "outer edge: floating rock chunk in the void (edge pieces on all sides); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 6,
+      "y": 3,
+      "ids": [
+        "276",
+        "276",
+        "271",
+        "276"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 8,
+      "y": 3,
+      "ids": [
+        "276",
+        "276",
+        "276",
+        "27A"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 9,
+      "y": 3,
+      "ids": [
+        "276",
+        "276",
+        "27A",
+        "27B"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 10,
+      "y": 3,
+      "ids": [
+        "276",
+        "27A",
+        "27B",
+        "073"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 11,
+      "y": 3,
+      "ids": [
+        "27A",
+        "27B",
+        "073",
+        "079"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 12,
+      "y": 3,
+      "ids": [
+        "27B",
+        "27B",
+        "079",
+        "079"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 13,
+      "y": 3,
+      "ids": [
+        "27B",
+        "073",
+        "079",
+        "079"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 14,
+      "y": 3,
+      "ids": [
+        "073",
+        "071",
+        "079",
+        "079"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 24,
+      "y": 3,
+      "ids": [
+        "075",
+        "27B",
+        "071",
+        "071"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 26,
+      "y": 3,
+      "ids": [
+        "27B",
+        "27C",
+        "071",
+        "075"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 27,
+      "y": 3,
+      "ids": [
+        "27C",
+        "276",
+        "075",
+        "27B"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 28,
+      "y": 3,
+      "ids": [
+        "276",
+        "276",
+        "27B",
+        "27C"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 29,
+      "y": 3,
+      "ids": [
+        "276",
+        "276",
+        "27C",
+        "276"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 34,
+      "y": 3,
+      "ids": [
+        "276",
+        "276",
+        "276",
+        "27A"
+      ],
+      "why": "outer edge: floating rock chunk in the void (edge pieces on all sides); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 35,
+      "y": 3,
+      "ids": [
+        "276",
+        "276",
+        "27A",
+        "27C"
+      ],
+      "why": "outer edge: floating rock chunk in the void (edge pieces on all sides); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 36,
+      "y": 3,
+      "ids": [
+        "276",
+        "276",
+        "27C",
+        "276"
+      ],
+      "why": "outer edge: floating rock chunk in the void (edge pieces on all sides); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 1,
+      "y": 4,
+      "ids": [
+        "276",
+        "270",
+        "276",
+        "278"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 2,
+      "y": 4,
+      "ids": [
+        "270",
+        "07B",
+        "278",
+        "26B"
+      ],
+      "why": "outer edge: floating rock chunk in the void (edge pieces on all sides); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 5,
+      "y": 4,
+      "ids": [
+        "07D",
+        "271",
+        "26B",
+        "279"
+      ],
+      "why": "outer edge: floating rock chunk in the void (edge pieces on all sides); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 6,
+      "y": 4,
+      "ids": [
+        "271",
+        "276",
+        "279",
+        "27A"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 7,
+      "y": 4,
+      "ids": [
+        "276",
+        "276",
+        "27A",
+        "27B"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 8,
+      "y": 4,
+      "ids": [
+        "276",
+        "27A",
+        "27B",
+        "073"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 9,
+      "y": 4,
+      "ids": [
+        "27A",
+        "27B",
+        "073",
+        "349"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 10,
+      "y": 4,
+      "ids": [
+        "27B",
+        "073",
+        "349",
+        "349"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 11,
+      "y": 4,
+      "ids": [
+        "073",
+        "079",
+        "349",
+        "349"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 27,
+      "y": 4,
+      "ids": [
+        "075",
+        "27B",
+        "071",
+        "071"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 28,
+      "y": 4,
+      "ids": [
+        "27B",
+        "27C",
+        "071",
+        "075"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 29,
+      "y": 4,
+      "ids": [
+        "27C",
+        "276",
+        "075",
+        "27C"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 30,
+      "y": 4,
+      "ids": [
+        "276",
+        "276",
+        "27C",
+        "276"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 33,
+      "y": 4,
+      "ids": [
+        "276",
+        "276",
+        "276",
+        "270"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 34,
+      "y": 4,
+      "ids": [
+        "276",
+        "27A",
+        "270",
+        "07B"
+      ],
+      "why": "outer edge: floating rock chunk in the void (edge pieces on all sides); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 35,
+      "y": 4,
+      "ids": [
+        "27A",
+        "27C",
+        "07B",
+        "07D"
+      ],
+      "why": "outer edge: floating rock chunk in the void (edge pieces on all sides); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 36,
+      "y": 4,
+      "ids": [
+        "27C",
+        "276",
+        "07D",
+        "271"
+      ],
+      "why": "outer edge: floating rock chunk in the void (edge pieces on all sides); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 37,
+      "y": 4,
+      "ids": [
+        "276",
+        "276",
+        "271",
+        "276"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 5,
+      "y": 5,
+      "ids": [
+        "26B",
+        "279",
+        "276",
+        "27A"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 6,
+      "y": 5,
+      "ids": [
+        "279",
+        "27A",
+        "27A",
+        "073"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 7,
+      "y": 5,
+      "ids": [
+        "27A",
+        "27B",
+        "073",
+        "079"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 8,
+      "y": 5,
+      "ids": [
+        "27B",
+        "073",
+        "079",
+        "092"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 9,
+      "y": 5,
+      "ids": [
+        "073",
+        "349",
+        "092",
+        "349"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 29,
+      "y": 5,
+      "ids": [
+        "075",
+        "27C",
+        "071",
+        "075"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 30,
+      "y": 5,
+      "ids": [
+        "27C",
+        "276",
+        "075",
+        "27C"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 31,
+      "y": 5,
+      "ids": [
+        "276",
+        "276",
+        "27C",
+        "276"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 33,
+      "y": 5,
+      "ids": [
+        "276",
+        "270",
+        "276",
+        "278"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 34,
+      "y": 5,
+      "ids": [
+        "270",
+        "07B",
+        "278",
+        "26B"
+      ],
+      "why": "outer edge: floating rock chunk in the void (edge pieces on all sides); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 35,
+      "y": 5,
+      "ids": [
+        "07B",
+        "07D",
+        "26B",
+        "26B"
+      ],
+      "why": "outer edge: floating rock chunk in the void (edge pieces on all sides); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 36,
+      "y": 5,
+      "ids": [
+        "07D",
+        "271",
+        "26B",
+        "279"
+      ],
+      "why": "outer edge: floating rock chunk in the void (edge pieces on all sides); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 37,
+      "y": 5,
+      "ids": [
+        "271",
+        "276",
+        "279",
+        "276"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 4,
+      "y": 6,
+      "ids": [
+        "276",
+        "276",
+        "276",
+        "27A"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 5,
+      "y": 6,
+      "ids": [
+        "276",
+        "27A",
+        "27A",
+        "073"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 6,
+      "y": 6,
+      "ids": [
+        "27A",
+        "073",
+        "073",
+        "08A"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 7,
+      "y": 6,
+      "ids": [
+        "073",
+        "079",
+        "08A",
+        "349"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 29,
+      "y": 6,
+      "ids": [
+        "071",
+        "075",
+        "0B3",
+        "071"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 30,
+      "y": 6,
+      "ids": [
+        "075",
+        "27C",
+        "071",
+        "075"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 31,
+      "y": 6,
+      "ids": [
+        "27C",
+        "276",
+        "075",
+        "27C"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 32,
+      "y": 6,
+      "ids": [
+        "276",
+        "276",
+        "27C",
+        "276"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 3,
+      "y": 7,
+      "ids": [
+        "276",
+        "276",
+        "276",
+        "27A"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 4,
+      "y": 7,
+      "ids": [
+        "276",
+        "27A",
+        "27A",
+        "073"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 5,
+      "y": 7,
+      "ids": [
+        "27A",
+        "073",
+        "073",
+        "075"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 6,
+      "y": 7,
+      "ids": [
+        "073",
+        "08A",
+        "075",
+        "08A"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 31,
+      "y": 7,
+      "ids": [
+        "075",
+        "27C",
+        "071",
+        "075"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 32,
+      "y": 7,
+      "ids": [
+        "27C",
+        "276",
+        "075",
+        "27C"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 33,
+      "y": 7,
+      "ids": [
+        "276",
+        "276",
+        "27C",
+        "276"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 2,
+      "y": 8,
+      "ids": [
+        "276",
+        "276",
+        "276",
+        "270"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 3,
+      "y": 8,
+      "ids": [
+        "276",
+        "27A",
+        "270",
+        "073"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 4,
+      "y": 8,
+      "ids": [
+        "27A",
+        "073",
+        "073",
+        "071"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 5,
+      "y": 8,
+      "ids": [
+        "073",
+        "075",
+        "071",
+        "075"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 32,
+      "y": 8,
+      "ids": [
+        "075",
+        "27C",
+        "071",
+        "075"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 33,
+      "y": 8,
+      "ids": [
+        "27C",
+        "276",
+        "075",
+        "271"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 34,
+      "y": 8,
+      "ids": [
+        "276",
+        "276",
+        "271",
+        "276"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 2,
+      "y": 9,
+      "ids": [
+        "276",
+        "270",
+        "276",
+        "27A"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 3,
+      "y": 9,
+      "ids": [
+        "270",
+        "073",
+        "27A",
+        "073"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 33,
+      "y": 9,
+      "ids": [
+        "075",
+        "271",
+        "075",
+        "27C"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 34,
+      "y": 9,
+      "ids": [
+        "271",
+        "276",
+        "27C",
+        "276"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 1,
+      "y": 10,
+      "ids": [
+        "276",
+        "276",
+        "276",
+        "270"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 2,
+      "y": 10,
+      "ids": [
+        "276",
+        "27A",
+        "270",
+        "073"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 3,
+      "y": 10,
+      "ids": [
+        "27A",
+        "073",
+        "073",
+        "071"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 4,
+      "y": 10,
+      "ids": [
+        "073",
+        "071",
+        "071",
+        "07C"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 33,
+      "y": 10,
+      "ids": [
+        "075",
+        "27C",
+        "071",
+        "075"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 34,
+      "y": 10,
+      "ids": [
+        "27C",
+        "276",
+        "075",
+        "271"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 35,
+      "y": 10,
+      "ids": [
+        "276",
+        "276",
+        "271",
+        "276"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 1,
+      "y": 11,
+      "ids": [
+        "276",
+        "270",
+        "276",
+        "27A"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 2,
+      "y": 11,
+      "ids": [
+        "270",
+        "073",
+        "27A",
+        "073"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 34,
+      "y": 11,
+      "ids": [
+        "075",
+        "271",
+        "075",
+        "27C"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 35,
+      "y": 11,
+      "ids": [
+        "271",
+        "276",
+        "27C",
+        "276"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 0,
+      "y": 12,
+      "ids": [
+        "276",
+        "276",
+        "276",
+        "270"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 1,
+      "y": 12,
+      "ids": [
+        "276",
+        "27A",
+        "270",
+        "073"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 2,
+      "y": 12,
+      "ids": [
+        "27A",
+        "073",
+        "073",
+        "071"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 34,
+      "y": 12,
+      "ids": [
+        "075",
+        "27C",
+        "071",
+        "075"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 35,
+      "y": 12,
+      "ids": [
+        "27C",
+        "276",
+        "075",
+        "271"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 36,
+      "y": 12,
+      "ids": [
+        "276",
+        "244",
+        "271",
+        "24C"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 36,
+      "y": 13,
+      "ids": [
+        "271",
+        "24C",
+        "272",
+        "276"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 35,
+      "y": 14,
+      "ids": [
+        "075",
+        "272",
+        "075",
+        "27C"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 36,
+      "y": 14,
+      "ids": [
+        "272",
+        "276",
+        "27C",
+        "276"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 35,
+      "y": 15,
+      "ids": [
+        "075",
+        "27C",
+        "071",
+        "075"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 36,
+      "y": 15,
+      "ids": [
+        "27C",
+        "276",
+        "075",
+        "271"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 37,
+      "y": 15,
+      "ids": [
+        "276",
+        "276",
+        "271",
+        "276"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 36,
+      "y": 16,
+      "ids": [
+        "075",
+        "271",
+        "075",
+        "27C"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 37,
+      "y": 16,
+      "ids": [
+        "271",
+        "276",
+        "27C",
+        "276"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 2,
+      "y": 17,
+      "ids": [
+        "073",
+        "071",
+        "073",
+        "07C"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 36,
+      "y": 17,
+      "ids": [
+        "075",
+        "27C",
+        "071",
+        "075"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 37,
+      "y": 17,
+      "ids": [
+        "27C",
+        "276",
+        "075",
+        "271"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 38,
+      "y": 17,
+      "ids": [
+        "276",
+        "276",
+        "271",
+        "276"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 2,
+      "y": 18,
+      "ids": [
+        "073",
+        "07C",
+        "073",
+        "071"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 35,
+      "y": 20,
+      "ids": [
+        "071",
+        "07C",
+        "071",
+        "075"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 36,
+      "y": 20,
+      "ids": [
+        "07C",
+        "07D",
+        "075",
+        "26B"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 2,
+      "y": 21,
+      "ids": [
+        "07B",
+        "07C",
+        "26B",
+        "073"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 3,
+      "y": 21,
+      "ids": [
+        "07C",
+        "071",
+        "073",
+        "075"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 36,
+      "y": 21,
+      "ids": [
+        "075",
+        "26B",
+        "075",
+        "272"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 37,
+      "y": 21,
+      "ids": [
+        "26B",
+        "279",
+        "272",
+        "276"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 1,
+      "y": 22,
+      "ids": [
+        "278",
+        "26B",
+        "276",
+        "274"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 2,
+      "y": 22,
+      "ids": [
+        "26B",
+        "073",
+        "274",
+        "073"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 36,
+      "y": 24,
+      "ids": [
+        "075",
+        "272",
+        "075",
+        "27C"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 37,
+      "y": 24,
+      "ids": [
+        "272",
+        "276",
+        "27C",
+        "276"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 1,
+      "y": 25,
+      "ids": [
+        "276",
+        "274",
+        "276",
+        "27A"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 2,
+      "y": 25,
+      "ids": [
+        "274",
+        "073",
+        "27A",
+        "073"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 36,
+      "y": 25,
+      "ids": [
+        "075",
+        "27C",
+        "071",
+        "075"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 37,
+      "y": 25,
+      "ids": [
+        "27C",
+        "276",
+        "075",
+        "271"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 38,
+      "y": 25,
+      "ids": [
+        "276",
+        "276",
+        "271",
+        "276"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 0,
+      "y": 26,
+      "ids": [
+        "276",
+        "276",
+        "276",
+        "270"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 1,
+      "y": 26,
+      "ids": [
+        "276",
+        "27A",
+        "270",
+        "073"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 2,
+      "y": 26,
+      "ids": [
+        "27A",
+        "073",
+        "073",
+        "071"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 3,
+      "y": 26,
+      "ids": [
+        "073",
+        "075",
+        "071",
+        "075"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 3,
+      "y": 28,
+      "ids": [
+        "071",
+        "075",
+        "07C",
+        "075"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 2,
+      "y": 29,
+      "ids": [
+        "07B",
+        "07C",
+        "26B",
+        "073"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 3,
+      "y": 29,
+      "ids": [
+        "07C",
+        "075",
+        "073",
+        "075"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 35,
+      "y": 29,
+      "ids": [
+        "071",
+        "07C",
+        "071",
+        "075"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 36,
+      "y": 29,
+      "ids": [
+        "07C",
+        "07D",
+        "075",
+        "26B"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 1,
+      "y": 30,
+      "ids": [
+        "278",
+        "26B",
+        "276",
+        "274"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 2,
+      "y": 30,
+      "ids": [
+        "26B",
+        "073",
+        "274",
+        "073"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 3,
+      "y": 30,
+      "ids": [
+        "073",
+        "075",
+        "073",
+        "0BA"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 36,
+      "y": 30,
+      "ids": [
+        "075",
+        "26B",
+        "075",
+        "272"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 37,
+      "y": 30,
+      "ids": [
+        "26B",
+        "279",
+        "272",
+        "276"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 3,
+      "y": 31,
+      "ids": [
+        "073",
+        "0BA",
+        "073",
+        "071"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 34,
+      "y": 33,
+      "ids": [
+        "071",
+        "07C",
+        "071",
+        "075"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 35,
+      "y": 33,
+      "ids": [
+        "07C",
+        "07D",
+        "075",
+        "26B"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 4,
+      "y": 34,
+      "ids": [
+        "071",
+        "075",
+        "07C",
+        "075"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 35,
+      "y": 34,
+      "ids": [
+        "075",
+        "26B",
+        "075",
+        "272"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 36,
+      "y": 34,
+      "ids": [
+        "26B",
+        "279",
+        "272",
+        "276"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 3,
+      "y": 35,
+      "ids": [
+        "07B",
+        "07C",
+        "26B",
+        "073"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 4,
+      "y": 35,
+      "ids": [
+        "07C",
+        "075",
+        "073",
+        "075"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 33,
+      "y": 35,
+      "ids": [
+        "088",
+        "071",
+        "088",
+        "07C"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 1,
+      "y": 36,
+      "ids": [
+        "245",
+        "278",
+        "24D",
+        "276"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 2,
+      "y": 36,
+      "ids": [
+        "278",
+        "26B",
+        "276",
+        "274"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 3,
+      "y": 36,
+      "ids": [
+        "26B",
+        "073",
+        "274",
+        "07B"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 4,
+      "y": 36,
+      "ids": [
+        "073",
+        "075",
+        "07B",
+        "07C"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 5,
+      "y": 36,
+      "ids": [
+        "075",
+        "08A",
+        "07C",
+        "08A"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 32,
+      "y": 36,
+      "ids": [
+        "349",
+        "088",
+        "349",
+        "07C"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 33,
+      "y": 36,
+      "ids": [
+        "088",
+        "07C",
+        "07C",
+        "07D"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 34,
+      "y": 36,
+      "ids": [
+        "07C",
+        "07D",
+        "07D",
+        "26B"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 4,
+      "y": 37,
+      "ids": [
+        "07B",
+        "07C",
+        "26B",
+        "07B"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 5,
+      "y": 37,
+      "ids": [
+        "07C",
+        "08A",
+        "07B",
+        "07C"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 6,
+      "y": 37,
+      "ids": [
+        "08A",
+        "349",
+        "07C",
+        "07C"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 32,
+      "y": 37,
+      "ids": [
+        "349",
+        "07C",
+        "07C",
+        "07D"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 33,
+      "y": 37,
+      "ids": [
+        "07C",
+        "07D",
+        "07D",
+        "26B"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 34,
+      "y": 37,
+      "ids": [
+        "07D",
+        "26B",
+        "26B",
+        "27A"
+      ],
+      "why": "outer edge: floating rock chunk in the void (edge pieces on all sides); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 35,
+      "y": 37,
+      "ids": [
+        "26B",
+        "279",
+        "27A",
+        "27C"
+      ],
+      "why": "outer edge: floating rock chunk in the void (edge pieces on all sides); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 36,
+      "y": 37,
+      "ids": [
+        "279",
+        "276",
+        "27C",
+        "276"
+      ],
+      "why": "outer edge: floating rock chunk in the void (edge pieces on all sides); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 3,
+      "y": 38,
+      "ids": [
+        "278",
+        "26B",
+        "276",
+        "278"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 4,
+      "y": 38,
+      "ids": [
+        "26B",
+        "07B",
+        "278",
+        "26B"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 6,
+      "y": 38,
+      "ids": [
+        "07C",
+        "07C",
+        "26B",
+        "07B"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 7,
+      "y": 38,
+      "ids": [
+        "07C",
+        "07C",
+        "07B",
+        "07C"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 10,
+      "y": 38,
+      "ids": [
+        "07C",
+        "07C",
+        "07C",
+        "071"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 27,
+      "y": 38,
+      "ids": [
+        "07C",
+        "07C",
+        "071",
+        "07C"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 30,
+      "y": 38,
+      "ids": [
+        "07C",
+        "07C",
+        "07C",
+        "07D"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 31,
+      "y": 38,
+      "ids": [
+        "07C",
+        "07C",
+        "07D",
+        "26B"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 33,
+      "y": 38,
+      "ids": [
+        "07D",
+        "26B",
+        "26B",
+        "270"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 34,
+      "y": 38,
+      "ids": [
+        "26B",
+        "27A",
+        "270",
+        "07B"
+      ],
+      "why": "outer edge: floating rock chunk in the void (edge pieces on all sides); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 35,
+      "y": 38,
+      "ids": [
+        "27A",
+        "27C",
+        "07B",
+        "07D"
+      ],
+      "why": "outer edge: floating rock chunk in the void (edge pieces on all sides); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 36,
+      "y": 38,
+      "ids": [
+        "27C",
+        "276",
+        "07D",
+        "271"
+      ],
+      "why": "outer edge: floating rock chunk in the void (edge pieces on all sides); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 37,
+      "y": 38,
+      "ids": [
+        "276",
+        "276",
+        "271",
+        "276"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 3,
+      "y": 39,
+      "ids": [
+        "276",
+        "278",
+        "244",
+        "245"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 4,
+      "y": 39,
+      "ids": [
+        "278",
+        "26B",
+        "245",
+        "276"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 5,
+      "y": 39,
+      "ids": [
+        "26B",
+        "26B",
+        "276",
+        "278"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 6,
+      "y": 39,
+      "ids": [
+        "26B",
+        "07B",
+        "278",
+        "26B"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 9,
+      "y": 39,
+      "ids": [
+        "07C",
+        "07C",
+        "26B",
+        "07B"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 10,
+      "y": 39,
+      "ids": [
+        "07C",
+        "071",
+        "07B",
+        "07C"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 27,
+      "y": 39,
+      "ids": [
+        "071",
+        "07C",
+        "07C",
+        "07D"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 28,
+      "y": 39,
+      "ids": [
+        "07C",
+        "07C",
+        "07D",
+        "26B"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 31,
+      "y": 39,
+      "ids": [
+        "07D",
+        "26B",
+        "26B",
+        "279"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 32,
+      "y": 39,
+      "ids": [
+        "26B",
+        "26B",
+        "279",
+        "276"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 33,
+      "y": 39,
+      "ids": [
+        "26B",
+        "270",
+        "276",
+        "278"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 34,
+      "y": 39,
+      "ids": [
+        "270",
+        "07B",
+        "278",
+        "26B"
+      ],
+      "why": "outer edge: floating rock chunk in the void (edge pieces on all sides); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 35,
+      "y": 39,
+      "ids": [
+        "07B",
+        "07D",
+        "26B",
+        "26B"
+      ],
+      "why": "outer edge: floating rock chunk in the void (edge pieces on all sides); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 36,
+      "y": 39,
+      "ids": [
+        "07D",
+        "271",
+        "26B",
+        "279"
+      ],
+      "why": "outer edge: floating rock chunk in the void (edge pieces on all sides); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 37,
+      "y": 39,
+      "ids": [
+        "271",
+        "276",
+        "279",
+        "276"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 8,
+      "y": 40,
+      "ids": [
+        "26B",
+        "26B",
+        "276",
+        "278"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 9,
+      "y": 40,
+      "ids": [
+        "26B",
+        "07B",
+        "278",
+        "26B"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 28,
+      "y": 40,
+      "ids": [
+        "07D",
+        "26B",
+        "26B",
+        "279"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    },
+    {
+      "map": "SpaceAsteroid",
+      "check": "tile",
+      "x": 29,
+      "y": 40,
+      "ids": [
+        "26B",
+        "26B",
+        "279",
+        "276"
+      ],
+      "why": "outer edge: rock rim meets the black void (round asteroid silhouette); owner-approved 2026-11-30 for SpaceAsteroid void edge only",
+      "approved": true,
+      "approved_by": "owner (Jason) 2026-11-30: SpaceAsteroid void edge only"
+    }
+  ]
+}

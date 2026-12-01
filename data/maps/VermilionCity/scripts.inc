@@ -54,7 +54,9 @@ VermilionCity_EventScript_FerrySailor::
 	release
 	end
 
+@ v3.0: Navel Rock and Birth Island are retired; neither ticket opens a route any more.
 VermilionCity_EventScript_CheckHasMysticTicket::
+	goto EventScript_SetResultFalse
 	goto_if_unset FLAG_ENABLE_SHIP_NAVEL_ROCK, EventScript_SetResultFalse
 	checkitem ITEM_MYSTIC_TICKET
 	goto_if_eq VAR_RESULT, FALSE, EventScript_SetResultFalse
@@ -62,6 +64,7 @@ VermilionCity_EventScript_CheckHasMysticTicket::
 	end
 
 VermilionCity_EventScript_CheckHasAuroraTicket::
+	goto EventScript_SetResultFalse
 	goto_if_unset FLAG_ENABLE_SHIP_BIRTH_ISLAND, EventScript_SetResultFalse
 	checkitem ITEM_AURORA_TICKET
 	goto_if_eq VAR_RESULT, FALSE, EventScript_SetResultFalse

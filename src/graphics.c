@@ -1257,6 +1257,26 @@ const u16 gTilesetPalettes_General[][16] =
     INCBIN_U16("data/tilesets/primary/general/palettes/15.gbapal"),
 };
 
+const u16 gTilesetPalettes_GeneralSpace[][16] =
+{
+    INCBIN_U16("data/tilesets/primary/general_space/palettes/00.gbapal"),
+    INCBIN_U16("data/tilesets/primary/general_space/palettes/01.gbapal"),
+    INCBIN_U16("data/tilesets/primary/general_space/palettes/02.gbapal"),
+    INCBIN_U16("data/tilesets/primary/general_space/palettes/03.gbapal"),
+    INCBIN_U16("data/tilesets/primary/general_space/palettes/04.gbapal"),
+    INCBIN_U16("data/tilesets/primary/general_space/palettes/05.gbapal"),
+    INCBIN_U16("data/tilesets/primary/general_space/palettes/06.gbapal"),
+    INCBIN_U16("data/tilesets/primary/general_space/palettes/07.gbapal"),
+    INCBIN_U16("data/tilesets/primary/general_space/palettes/08.gbapal"),
+    INCBIN_U16("data/tilesets/primary/general_space/palettes/09.gbapal"),
+    INCBIN_U16("data/tilesets/primary/general_space/palettes/10.gbapal"),
+    INCBIN_U16("data/tilesets/primary/general_space/palettes/11.gbapal"),
+    INCBIN_U16("data/tilesets/primary/general_space/palettes/12.gbapal"),
+    INCBIN_U16("data/tilesets/primary/general_space/palettes/13.gbapal"),
+    INCBIN_U16("data/tilesets/primary/general_space/palettes/14.gbapal"),
+    INCBIN_U16("data/tilesets/primary/general_space/palettes/15.gbapal"),
+};
+
 const u32 gTilesetTiles_General[] = INCBIN_U32("data/tilesets/primary/general/tiles.4bpp.lz");
 
 const u8 gBerryFixGameboy_Pal[] = INCBIN_U8("graphics/berry_fix/gba_small.gbapal");

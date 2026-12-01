@@ -12,4 +12,12 @@
 #define LEGENDS_CELEBI_LEVEL 40  // Heart & Soul
 #define BEAST_STORY_LEVEL    60  // Suicune, Raikou, Entei: Crystal Legacy (InitRoamMons / Tin Tower Suicune) and Heart & Soul both use 40
 
+// v3.0 Deoxys space trip (Mossdeep Space Center -> SpaceAsteroid). The launch unlocks after the Hoenn League.
+// FLAG_HOENN_LEAGUE_CLEARED is being added on branch v3-hoenn-trainers; until it lands on v3 this single
+// gate stands in for it. Every Deoxys-trip check uses ONLY this macro.
+#define FLAG_DEOXYS_GATE FLAG_HOENN_LEAGUE_CLEARED  // Space Center launch after the Hoenn League
+
+// Hoenn legendaries sit on the post-League ladder (caps: Hoenn 81-88, League 93/95, then 100).
+#define LEGENDS_DEOXYS_LEVEL 80
+
 #endif // GUARD_CONSTANTS_LEGENDS_H

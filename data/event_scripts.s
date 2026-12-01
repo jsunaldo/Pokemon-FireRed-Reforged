@@ -521,6 +521,7 @@ gStdScriptsEnd::
 	.include "data/maps/MtMortar_EnteiChamber/scripts.inc"
 	.include "data/maps/Route43_StormPlateau/scripts.inc"
 	.include "data/maps/MtSilver_SuicuneGrotto/scripts.inc"
+	.include "data/maps/SpaceAsteroid/scripts.inc"
 
 	.include "data/maps/ViridianForest/text.inc"
 	.include "data/maps/NavelRock_Summit/text.inc"
@@ -816,6 +817,7 @@ gStdScriptsEnd::
 	.include "data/maps/MtMortar_EnteiChamber/text.inc"
 	.include "data/maps/Route43_StormPlateau/text.inc"
 	.include "data/maps/MtSilver_SuicuneGrotto/text.inc"
+	.include "data/maps/SpaceAsteroid/text.inc"
 
 	.include "data/scripts/std_msgbox.inc"
 	.include "data/scripts/trainer_battle.inc"
@@ -1090,6 +1092,7 @@ EventScript_ResetAllMapFlags::
 	.include "data/scripts/johto_reach.inc"
 	.include "data/scripts/hoenn_reach.inc"
 	.include "data/scripts/johto_legends.inc"
+	.include "data/scripts/deoxys_space.inc"
 	.include "data/scripts/johto_beast_story.inc"
 	.include "data/scripts/johto_cast.inc"
 	.include "data/scripts/hoenn_cast.inc"

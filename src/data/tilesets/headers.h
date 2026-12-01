@@ -9,6 +9,19 @@ const struct Tileset gTileset_General =
     .callback = InitTilesetAnim_General,
 };
 
+// Deoxys space trip: General with its water palettes recoloured to the black of space
+// (tools_hns/deoxys/spacepal.py). Same tiles, metatiles, attributes and animation.
+const struct Tileset gTileset_GeneralSpace =
+{
+    .isCompressed = TRUE,
+    .isSecondary = FALSE,
+    .tiles = gTilesetTiles_General,
+    .palettes = gTilesetPalettes_GeneralSpace,
+    .metatiles = gMetatiles_General,
+    .metatileAttributes = gMetatileAttributes_General,
+    .callback = InitTilesetAnim_General,
+};
+
 const struct Tileset gTileset_PalletTown =
 {
     .isCompressed = TRUE,
