@@ -1,0 +1,164 @@
+[
+ {
+  "map": "RustboroCity_Gym",
+  "want": "MUS_HOENN_GYM",
+  "song_id": 361,
+  "song": "MUS_HOENN_GYM",
+  "status": "0x7f",
+  "tracks": 14,
+  "player_active": true,
+  "pcm": {
+   "samples": 1495296,
+   "snaps": 472,
+   "rms": 8.43,
+   "peak": 42,
+   "lag1_autocorr": 0.764,
+   "nonzero_frac": 0.931
+  },
+  "ok": true
+ },
+ {
+  "map": "EverGrandeCity_SidneysRoom",
+  "want": "MUS_HOENN_VICTORY_ROAD",
+  "song_id": 367,
+  "song": "MUS_HOENN_VICTORY_ROAD",
+  "status": "0x3ff",
+  "tracks": 14,
+  "player_active": true,
+  "pcm": {
+   "samples": 3114144,
+   "snaps": 983,
+   "rms": 4.42,
+   "peak": 19,
+   "lag1_autocorr": 0.69,
+   "nonzero_frac": 0.916
+  },
+  "ok": true
+ },
+ {
+  "map": "SkyPillar_1F",
+  "want": "MUS_HOENN_MT_CHIMNEY",
+  "song_id": 359,
+  "song": "MUS_HOENN_MT_CHIMNEY",
+  "status": "0x1ff",
+  "tracks": 14,
+  "player_active": true,
+  "pcm": {
+   "samples": 2711808,
+   "snaps": 856,
+   "rms": 4.2,
+   "peak": 23,
+   "lag1_autocorr": 0.858,
+   "nonzero_frac": 0.897
+  },
+  "ok": true
+ },
+ {
+  "map": "CaveOfOrigin_1F",
+  "want": "MUS_HOENN_CAVE_OF_ORIGIN",
+  "song_id": 354,
+  "song": "MUS_HOENN_CAVE_OF_ORIGIN",
+  "status": "0x1ff",
+  "tracks": 14,
+  "player_active": true,
+  "pcm": {
+   "samples": 3301056,
+   "snaps": 1042,
+   "rms": 10.75,
+   "peak": 47,
+   "lag1_autocorr": 0.893,
+   "nonzero_frac": 0.946
+  },
+  "ok": true
+ },
+ {
+  "map": "CaveOfOrigin_B1F",
+  "want": "MUS_HOENN_CAVE_OF_ORIGIN",
+  "song_id": 354,
+  "song": "MUS_HOENN_CAVE_OF_ORIGIN",
+  "status": "0x1ff",
+  "tracks": 14,
+  "player_active": true,
+  "pcm": {
+   "samples": 3316896,
+   "snaps": 1047,
+   "rms": 3.07,
+   "peak": 12,
+   "lag1_autocorr": 0.847,
+   "nonzero_frac": 0.917
+  },
+  "ok": true
+ },
+ {
+  "map": "SealedChamber_InnerRoom",
+  "want": "MUS_HOENN_SEALED_CHAMBER",
+  "song_id": 347,
+  "song": "MUS_HOENN_SEALED_CHAMBER",
+  "status": "0xff",
+  "tracks": 14,
+  "player_active": true,
+  "pcm": {
+   "samples": 11316096,
+   "snaps": 3572,
+   "rms": 6.6,
+   "peak": 26,
+   "lag1_autocorr": 0.885,
+   "nonzero_frac": 0.927
+  },
+  "ok": true
+ },
+ {
+  "map": "SouthernIsland_Interior",
+  "want": "MUS_HOENN_ABANDONED_SHIP",
+  "song_id": 417,
+  "song": "MUS_HOENN_ABANDONED_SHIP",
+  "status": "0xff",
+  "tracks": 14,
+  "player_active": true,
+  "pcm": {
+   "samples": 11588544,
+   "snaps": 3658,
+   "rms": 11.5,
+   "peak": 43,
+   "lag1_autocorr": 0.88,
+   "nonzero_frac": 0.954
+  },
+  "ok": true
+ },
+ {
+  "map": "SpaceAsteroid",
+  "want": "MUS_HOENN_SEALED_CHAMBER",
+  "song_id": 305,
+  "song": "MUS_SURF",
+  "status": "0x7f",
+  "tracks": 14,
+  "player_active": true,
+  "pcm": {
+   "samples": 7568352,
+   "snaps": 2389,
+   "rms": 5.39,
+   "peak": 20,
+   "lag1_autocorr": 0.882,
+   "nonzero_frac": 0.934
+  },
+  "ok": false
+ },
+ {
+  "map": "JohtoSafari_Top_Mid",
+  "want": "MUS_HG_SAFARI_ZONE",
+  "song_id": 384,
+  "song": "MUS_HG_SAFARI_ZONE",
+  "status": "0x1ff",
+  "tracks": 14,
+  "player_active": true,
+  "pcm": {
+   "samples": 4584096,
+   "snaps": 1447,
+   "rms": 18.02,
+   "peak": 65,
+   "lag1_autocorr": 0.963,
+   "nonzero_frac": 0.956
+  },
+  "ok": true
+ }
+]

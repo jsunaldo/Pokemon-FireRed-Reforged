@@ -2,7 +2,7 @@
   "id": "MAP_JOHTO_SAFARI_GATE_POKEMON_CENTER",
   "name": "JohtoSafariGate_PokemonCenter",
   "layout": "LAYOUT_JOHTO_SAFARI_GATE_POKEMON_CENTER",
-  "music": "MUS_POKE_CENTER",
+  "music": "MUS_HG_POKE_CENTER",
   "region_map_section": "MAPSEC_ROUTE_48",
   "requires_flash": false,
   "allow_cycling": false,

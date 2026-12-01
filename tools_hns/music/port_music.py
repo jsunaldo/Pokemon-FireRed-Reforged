@@ -243,6 +243,18 @@ EXPLICIT = {
     "MahoganyHideout_B3F": ("hns", "MUS_HG_TEAM_ROCKET_HQ"),
     "HoennSafariZone_North": ("el", "MUS_SAFARI_ZONE"),
     "HoennVictoryRoad_1F": ("el", "MUS_VICTORY_ROAD"),
+    "CaveOfOrigin_B1F": ("el", "MUS_CAVE_OF_ORIGIN"),            # EL leaves B1F silent; keep the cave theme
+    "SpaceAsteroid": ("el", "MUS_SEALED_CHAMBER"),              # mysterious ruin theme for the asteroid
+    "JohtoSafariGate": ("hns", "MUS_HG_SAFARI_ZONE_GATE"),
+    "JohtoSafariGate_Lobby": ("hns", "MUS_HG_SAFARI_ZONE_GATE"),
+    "JohtoSafariGate_PokemonCenter": ("hns", "MUS_HG_POKE_CENTER"),
+    "JohtoSafari_Entrance": ("hns", "MUS_HG_SAFARI_ZONE_GATE"),
+    "JohtoSafari_Low_Left": ("hns", "MUS_HG_SAFARI_ZONE"),
+    "JohtoSafari_Low_Mid": ("hns", "MUS_HG_SAFARI_ZONE"),
+    "JohtoSafari_Low_Right": ("hns", "MUS_HG_SAFARI_ZONE"),
+    "JohtoSafari_Top_Left": ("hns", "MUS_HG_SAFARI_ZONE"),
+    "JohtoSafari_Top_Mid": ("hns", "MUS_HG_SAFARI_ZONE"),
+    "JohtoSafari_Top_Right": ("hns", "MUS_HG_SAFARI_ZONE"),
 }
 SKIP_MAPS = {"JohtoOutOfRegionStub", "HoennOutOfRegionStub"}
 
@@ -264,7 +276,7 @@ def src_map_music(srcname, mapname):
     return json.load(open(p))["music"]
 
 assign = {}     # map -> (src, srcconst)
-for grp, srcname in [(g, "hns") for g in JOHTO_GROUPS] + [(g, "el") for g in HOENN_GROUPS]:
+for grp, srcname in [(g, "hns") for g in JOHTO_GROUPS + ["gMapGroup_JohtoSafari"]] + [(g, "el") for g in HOENN_GROUPS]:
     for m in groups[grp]:
         if m in SKIP_MAPS:
             continue
