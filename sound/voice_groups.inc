@@ -8075,6 +8075,138 @@ voicegroup190::
 @ ---- ported music (tools_hns/music/port_music.py) ----
 	.align 2
 voicegroup300::
+	voice_keysplit_all voicegroup001
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_tubular_bell, 255, 165, 90, 216
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_nylon_str_guitar, 255, 249, 25, 76
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_harp, 255, 242, 51, 242
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_timpani, 255, 0, 180, 246
+	voice_keysplit voicegroup004, KeySplitTable2
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_keysplit voicegroup007, KeySplitTable5
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_flute, 255, 0, 255, 127
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1_alt 60, 0, 0, 1, 0, 2, 4, 0
+	voice_square_2_alt 60, 0, 1, 0, 2, 4, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_programmable_wave_alt 60, 0, ProgrammableWaveData_6, 0, 7, 15, 1
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_noise_alt 60, 0, 0, 0, 1, 7, 1
+	voice_noise_alt 60, 0, 0, 0, 1, 0, 0
+
+
+	.align 2
+voicegroup301::
 	voice_directsound 60, 0, DirectSoundWaveData_hg_051pnoc2, 255, 249, 0, 224
 	voice_directsound 60, 0, DirectSoundWaveData_hg_052pnoc3, 255, 249, 0, 224
 	voice_directsound 60, 0, DirectSoundWaveData_hg_053pnoc4, 255, 249, 0, 205
@@ -8082,149 +8214,149 @@ voicegroup300::
 	voice_directsound 60, 0, DirectSoundWaveData_hg_055pnoc6, 255, 247, 0, 205
 
 	.align 2
-voicegroup301::
+voicegroup302::
 	voice_directsound 60, 0, DirectSoundWaveData_hg_005pnoffc4, 255, 249, 0, 171
 	voice_directsound 60, 0, DirectSoundWaveData_hg_006pnoffc5, 255, 249, 0, 171
 
 	.align 2
-voicegroup302::
+voicegroup303::
 	voice_directsound 60, 0, DirectSoundWaveData_hg_082octpnoc2, 255, 249, 0, 205
 	voice_directsound 60, 0, DirectSoundWaveData_hg_083octpnoc3, 255, 249, 0, 205
 	voice_directsound 60, 0, DirectSoundWaveData_hg_084octpnoc4, 255, 249, 0, 205
 	voice_directsound 60, 0, DirectSoundWaveData_hg_085octpnoc5, 255, 249, 0, 205
 
 	.align 2
-voicegroup303::
+voicegroup304::
 	voice_directsound 60, 0, DirectSoundWaveData_hg_043rhodc4, 255, 250, 0, 210
 	voice_directsound 60, 0, DirectSoundWaveData_hg_044rhodc5, 255, 250, 0, 210
 
 	.align 2
-voicegroup304::
+voicegroup305::
 	voice_directsound 60, 0, DirectSoundWaveData_hg_043rhodc4, 255, 250, 0, 32
 	voice_directsound 60, 0, DirectSoundWaveData_hg_044rhodc5, 255, 250, 0, 32
 
 	.align 2
-voicegroup305::
+voicegroup306::
 	voice_directsound 60, 0, DirectSoundWaveData_hg_148vibrc4, 255, 246, 0, 192
 	voice_directsound 60, 0, DirectSoundWaveData_hg_149vibrc5, 255, 246, 0, 205
 
 	.align 2
-voicegroup306::
+voicegroup307::
 	voice_directsound 60, 0, DirectSoundWaveData_hg_068marimc4, 255, 246, 0, 214
 	voice_directsound 60, 0, DirectSoundWaveData_hg_069marimc5, 255, 246, 0, 214
 	voice_directsound 60, 0, DirectSoundWaveData_hg_070marimc6, 255, 246, 0, 214
 
 	.align 2
-voicegroup307::
+voicegroup308::
 	voice_directsound 60, 0, DirectSoundWaveData_hg_156xylo1c4, 255, 248, 25, 192
 	voice_directsound 60, 0, DirectSoundWaveData_hg_155xylo1a4, 255, 248, 25, 192
 	voice_directsound 60, 0, DirectSoundWaveData_hg_157xylo1f5, 255, 248, 57, 192
 
 	.align 2
-voicegroup308::
+voicegroup309::
 	voice_directsound 60, 0, DirectSoundWaveData_hg_147tbellg4, 255, 248, 25, 205
 	voice_directsound 60, 0, DirectSoundWaveData_hg_146tbellc5, 255, 248, 25, 205
 
 	.align 2
-voicegroup309::
+voicegroup310::
 	voice_directsound 60, 0, DirectSoundWaveData_hg_049glocknc4, 255, 248, 2, 205
 	voice_directsound 60, 0, DirectSoundWaveData_hg_050glocknc5, 255, 248, 2, 205
 
 	.align 2
-voicegroup310::
+voicegroup311::
 	voice_directsound 60, 0, DirectSoundWaveData_hg_071musboxc4, 255, 246, 0, 205
 	voice_directsound 60, 0, DirectSoundWaveData_hg_072musboxc5, 255, 246, 0, 205
 	voice_directsound 60, 0, DirectSoundWaveData_hg_073musboxc6, 255, 246, 0, 205
 
 	.align 2
-voicegroup311::
+voicegroup312::
 	voice_directsound 60, 0, DirectSoundWaveData_hg_038drawbc3, 255, 197, 227, 205
 	voice_directsound 60, 0, DirectSoundWaveData_hg_039drawbc4, 255, 0, 255, 205
 	voice_directsound 60, 0, DirectSoundWaveData_hg_040drawbc5, 255, 0, 255, 205
 
 	.align 2
-voicegroup312::
+voicegroup313::
 	voice_directsound 60, 0, DirectSoundWaveData_hg_091jazorgc3, 255, 0, 255, 205
 	voice_directsound 60, 0, DirectSoundWaveData_hg_092jazorgc4, 255, 0, 255, 205
 	voice_directsound 60, 0, DirectSoundWaveData_hg_093jazorgc5, 255, 0, 255, 205
 
 	.align 2
-voicegroup313::
+voicegroup314::
 	voice_directsound 60, 0, DirectSoundWaveData_hg_002accorc3, 255, 0, 217, 192
 	voice_directsound 60, 0, DirectSoundWaveData_hg_003accorc4, 255, 0, 217, 192
 	voice_directsound 60, 0, DirectSoundWaveData_hg_004accorc5, 254, 197, 217, 192
 
 	.align 2
-voicegroup314::
+voicegroup315::
 	voice_directsound 60, 0, DirectSoundWaveData_hg_077nylong2, 255, 251, 6, 205
 	voice_directsound 60, 0, DirectSoundWaveData_hg_078nylong3, 255, 251, 6, 205
 	voice_directsound 60, 0, DirectSoundWaveData_hg_076nylone4, 255, 251, 6, 205
 	voice_directsound 60, 0, DirectSoundWaveData_hg_075nylonc5, 255, 251, 6, 205
 
 	.align 2
-voicegroup315::
+voicegroup316::
 	voice_directsound 60, 0, DirectSoundWaveData_hg_117marting2, 255, 251, 14, 192
 	voice_directsound 60, 0, DirectSoundWaveData_hg_118marting3, 255, 251, 14, 192
 	voice_directsound 60, 0, DirectSoundWaveData_hg_116martine4, 255, 251, 14, 192
 	voice_directsound 60, 0, DirectSoundWaveData_hg_115martinc5, 255, 251, 14, 192
 
 	.align 2
-voicegroup316::
+voicegroup317::
 	voice_directsound 60, 0, DirectSoundWaveData_dp_disgt_e1_16, 255, 253, 0, 32
 	voice_directsound 60, 0, DirectSoundWaveData_dp_disgt_c2_16, 255, 253, 0, 32
 	voice_directsound 60, 0, DirectSoundWaveData_dp_disgt_e3_16, 255, 253, 0, 32
 	voice_directsound 60, 0, DirectSoundWaveData_dp_disgt_e4_16, 255, 253, 0, 32
 
 	.align 2
-voicegroup317::
+voicegroup318::
 	voice_directsound 60, 0, DirectSoundWaveData_dp_disgt_e1_16, 255, 253, 0, 171
 	voice_directsound 60, 0, DirectSoundWaveData_dp_disgt_c2_16, 255, 253, 0, 171
 	voice_directsound 60, 0, DirectSoundWaveData_dp_disgt_e3_16, 255, 253, 0, 171
 	voice_directsound 60, 0, DirectSoundWaveData_dp_disgt_e4_16, 255, 253, 0, 171
 
 	.align 2
-voicegroup318::
+voicegroup319::
 	voice_directsound 60, 0, DirectSoundWaveData_hg_029cleang2, 255, 246, 0, 171
 	voice_directsound 60, 0, DirectSoundWaveData_hg_030cleang3, 255, 246, 0, 171
 	voice_directsound 60, 0, DirectSoundWaveData_hg_028cleane4, 255, 246, 0, 171
 	voice_directsound 60, 0, DirectSoundWaveData_hg_027cleanc5, 255, 246, 0, 171
 
 	.align 2
-voicegroup319::
+voicegroup320::
 	voice_directsound 60, 0, DirectSoundWaveData_hg_000uprigc2, 255, 251, 0, 192
 	voice_directsound 60, 0, DirectSoundWaveData_hg_001uprigc3, 255, 251, 0, 192
 
 	.align 2
-voicegroup320::
+voicegroup321::
 	voice_directsound 60, 0, DirectSoundWaveData_hg_041ampega2, 255, 234, 159, 192
 	voice_directsound 60, 0, DirectSoundWaveData_hg_042ampega3, 255, 234, 159, 192
 
 	.align 2
-voicegroup321::
+voicegroup322::
 	voice_directsound 60, 0, DirectSoundWaveData_hg_123elastkc2, 255, 42, 227, 171
 	voice_directsound 60, 0, DirectSoundWaveData_hg_124elastkc3, 255, 42, 227, 171
 
 	.align 2
-voicegroup322::
+voicegroup323::
 	voice_directsound 60, 0, DirectSoundWaveData_hg_120str1c4, 255, 242, 191, 192
 	voice_directsound 60, 0, DirectSoundWaveData_hg_119str1a4, 255, 242, 191, 192
 	voice_directsound 60, 0, DirectSoundWaveData_hg_122str1f5, 254, 242, 191, 192
 	voice_directsound 60, 0, DirectSoundWaveData_hg_121str1c6, 254, 242, 191, 192
 
 	.align 2
-voicegroup323::
+voicegroup324::
 	voice_directsound 60, 0, DirectSoundWaveData_hg_152violne4, 254, 242, 255, 205
 	voice_directsound 60, 0, DirectSoundWaveData_hg_151violnc5, 254, 246, 255, 205
 	voice_directsound 60, 0, DirectSoundWaveData_hg_150violna5, 254, 246, 255, 205
 
 	.align 2
-voicegroup324::
+voicegroup325::
 	voice_directsound 60, 0, DirectSoundWaveData_hg_021cellog2, 254, 242, 255, 205
 	voice_directsound 60, 0, DirectSoundWaveData_hg_020celloe3, 254, 246, 255, 205
 	voice_directsound 60, 0, DirectSoundWaveData_hg_019celloc4, 254, 246, 255, 205
 
 	.align 2
-voicegroup325::
+voicegroup326::
 	voice_directsound 60, 0, DirectSoundWaveData_hg_102pizzg2, 255, 242, 25, 205
 	voice_directsound 60, 0, DirectSoundWaveData_hg_100pizze3, 255, 242, 25, 205
 	voice_directsound 60, 0, DirectSoundWaveData_hg_099pizzc4, 255, 242, 25, 205
@@ -8232,81 +8364,81 @@ voicegroup325::
 	voice_directsound 60, 0, DirectSoundWaveData_hg_101pizzf5, 255, 239, 25, 205
 
 	.align 2
-voicegroup326::
+voicegroup327::
 	voice_directsound 60, 0, DirectSoundWaveData_hg_058harpc3, 255, 248, 0, 205
 	voice_directsound 60, 0, DirectSoundWaveData_hg_059harpc4, 255, 246, 0, 205
 	voice_directsound 60, 0, DirectSoundWaveData_hg_060harpc5, 255, 242, 0, 205
 
 	.align 2
-voicegroup327::
+voicegroup328::
 	voice_directsound 60, 0, DirectSoundWaveData_hg_133timpg3, 255, 251, 25, 192
 	voice_directsound 60, 0, DirectSoundWaveData_hg_132timpc4, 255, 251, 25, 192
 	voice_directsound 60, 0, DirectSoundWaveData_hg_134timpg4, 255, 251, 25, 192
 
 	.align 2
-voicegroup328::
+voicegroup329::
 	voice_directsound 60, 0, DirectSoundWaveData_hg_144tptc4, 255, 242, 191, 205
 	voice_directsound 60, 0, DirectSoundWaveData_hg_143tpta4, 255, 242, 191, 205
 	voice_directsound 60, 0, DirectSoundWaveData_hg_145tptg5, 255, 234, 191, 205
 
 	.align 2
-voicegroup329::
+voicegroup330::
 	voice_directsound 60, 0, DirectSoundWaveData_hg_142tbng2, 255, 242, 159, 205
 	voice_directsound 60, 0, DirectSoundWaveData_hg_141tbne3, 255, 242, 159, 205
 	voice_directsound 60, 0, DirectSoundWaveData_hg_140tbnc4, 255, 242, 159, 205
 
 	.align 2
-voicegroup330::
+voicegroup331::
 	voice_directsound 60, 0, DirectSoundWaveData_hg_016fhsolof3, 255, 0, 252, 192
 	voice_directsound 60, 0, DirectSoundWaveData_hg_015fhsolod4, 255, 0, 252, 192
 	voice_directsound 60, 0, DirectSoundWaveData_hg_014fhsolob4, 255, 0, 252, 192
 
 	.align 2
-voicegroup331::
+voicegroup332::
 	voice_directsound 60, 0, DirectSoundWaveData_hg_048fhnsf3, 255, 216, 219, 205
 	voice_directsound 60, 0, DirectSoundWaveData_hg_047fhnsd4, 255, 216, 219, 205
 	voice_directsound 60, 0, DirectSoundWaveData_hg_046fhnsb4, 255, 216, 255, 205
 
 	.align 2
-voicegroup332::
+voicegroup333::
 	voice_directsound 60, 0, DirectSoundWaveData_hg_081oboee4, 255, 242, 191, 214
 	voice_directsound 60, 0, DirectSoundWaveData_hg_080oboec5, 255, 242, 191, 214
 	voice_directsound 60, 0, DirectSoundWaveData_hg_079oboea5, 255, 242, 191, 214
 
 	.align 2
-voicegroup333::
+voicegroup334::
 	voice_directsound 60, 0, DirectSoundWaveData_hg_025clarig3, 255, 242, 127, 214
 	voice_directsound 60, 0, DirectSoundWaveData_hg_024clarie4, 255, 242, 127, 214
 	voice_directsound 60, 0, DirectSoundWaveData_hg_023claric5, 255, 242, 127, 214
 
 	.align 2
-voicegroup334::
+voicegroup335::
 	voice_directsound 60, 0, DirectSoundWaveData_hg_095flt1c4, 255, 246, 159, 192
 	voice_directsound 60, 0, DirectSoundWaveData_hg_094flt1a4, 255, 246, 127, 192
 	voice_directsound 60, 0, DirectSoundWaveData_hg_097flt1f5, 255, 246, 127, 192
 	voice_directsound 60, 0, DirectSoundWaveData_hg_096flt1c6, 255, 246, 78, 192
 
 	.align 2
-voicegroup335::
+voicegroup336::
 	voice_directsound 60, 0, DirectSoundWaveData_hg_012bsne2, 255, 242, 127, 214
 	voice_directsound 60, 0, DirectSoundWaveData_hg_011bsnc3, 255, 242, 127, 214
 	voice_directsound 60, 0, DirectSoundWaveData_hg_010bsna3, 255, 242, 127, 214
 
 	.align 2
-voicegroup336::
+voicegroup337::
 	voice_directsound 60, 0, DirectSoundWaveData_hg_086orchitc4, 255, 248, 25, 205
 	voice_directsound 60, 0, DirectSoundWaveData_hg_087orchitc5, 255, 248, 25, 205
 	voice_directsound 60, 0, DirectSoundWaveData_hg_089orchitg5, 255, 248, 25, 205
 	voice_directsound 60, 0, DirectSoundWaveData_hg_088orchitc6, 255, 248, 25, 205
 
 	.align 2
-voicegroup337::
+voicegroup338::
 	voice_directsound 60, 0, DirectSoundWaveData_hg_125squarc4, 255, 242, 191, 171
 	voice_directsound 60, 0, DirectSoundWaveData_hg_126squarc5, 255, 242, 191, 171
 	voice_directsound 60, 0, DirectSoundWaveData_hg_127squarc6, 255, 234, 191, 171
 
 	.align 2
-voicegroup338::
+voicegroup339::
 	voice_directsound 80, 40, DirectSoundWaveData_hg_130jdrumh, 255, 0, 227, 171
 	voice_directsound 81, 40, DirectSoundWaveData_hg_130jdrumh, 255, 0, 227, 171
 	voice_directsound 82, 40, DirectSoundWaveData_hg_130jdrumh, 255, 0, 227, 171
@@ -8348,18 +8480,18 @@ voicegroup338::
 	voice_directsound 60, 64, DirectSoundWaveData_dp_synthsnare, 255, 0, 255, 171
 
 	.align 2
-voicegroup339::
+voicegroup340::
 	voice_directsound 60, 0, DirectSoundWaveData_dp_timpany_e_16, 255, 248, 0, 205
 	voice_directsound 60, 0, DirectSoundWaveData_dp_timpany_as_16, 255, 248, 0, 205
 
 	.align 2
-voicegroup340::
+voicegroup341::
 	voice_directsound 60, 0, DirectSoundWaveData_hg_shamisend3, 255, 250, 0, 205
 	voice_directsound 60, 0, DirectSoundWaveData_hg_shamisenas3, 255, 248, 0, 205
 	voice_directsound 60, 0, DirectSoundWaveData_hg_shamiseng4, 255, 247, 0, 205
 
 	.align 2
-voicegroup341::
+voicegroup342::
 	voice_directsound 60, 0, DirectSoundWaveData_hg_pno4c2, 255, 249, 0, 224
 	voice_directsound 60, 0, DirectSoundWaveData_hg_pno4a2, 255, 249, 0, 224
 	voice_directsound 60, 0, DirectSoundWaveData_hg_pno4f3, 255, 249, 0, 205
@@ -8369,19 +8501,19 @@ voicegroup341::
 	voice_directsound 60, 0, DirectSoundWaveData_hg_pno4e6, 255, 247, 0, 205
 
 	.align 2
-voicegroup342::
+voicegroup343::
 	voice_directsound 60, 0, DirectSoundWaveData_dp_tp_cs3_16, 255, 243, 101, 208
 	voice_directsound 60, 0, DirectSoundWaveData_dp_tp_cs4_16, 255, 243, 101, 208
 	voice_directsound 60, 0, DirectSoundWaveData_dp_tp_b4_16, 255, 235, 101, 208
 
 	.align 2
-voicegroup343::
+voicegroup344::
 	voice_directsound 60, 0, DirectSoundWaveData_dp_trombone_c2_16, 255, 243, 159, 208
 	voice_directsound 60, 0, DirectSoundWaveData_dp_trombone_c3_16, 255, 243, 159, 208
 	voice_directsound 60, 0, DirectSoundWaveData_dp_trombone_c4_16, 255, 243, 159, 208
 
 	.align 2
-voicegroup344::
+voicegroup345::
 	voice_directsound 60, 0, DirectSoundWaveData_dp_whistle_c5_16, 255, 246, 78, 192
 	voice_directsound 60, 0, DirectSoundWaveData_dp_reverscyn_16, 255, 0, 255, 16
 	voice_directsound 60, 0, DirectSoundWaveData_dp_org5_c3_16, 255, 167, 235, 171
@@ -8389,12 +8521,12 @@ voicegroup344::
 	voice_directsound 60, 0, DirectSoundWaveData_puresquare_12, 80, 234, 191, 220
 	voice_directsound 60, 0, DirectSoundWaveData_dp_orchhitmajor60, 255, 197, 255, 171
 	voice_directsound 60, 0, DirectSoundWaveData_dp_orchhitminor60, 255, 197, 255, 171
-	voice_keysplit_all voicegroup338				 @ synth kick+snare
-	voice_keysplit voicegroup339, KeySplitTableP25    @ DPPt timpani
+	voice_keysplit_all voicegroup339				 @ synth kick+snare
+	voice_keysplit voicegroup340, KeySplitTableP25    @ DPPt timpani
 	voice_directsound 60, 0, DirectSoundWaveData_dp_synbass1_c2_16, 255, 42, 255, 192
 	voice_directsound 60, 0, DirectSoundWaveData_dp_synbass2_c1_16, 255, 0, 255, 220
 	voice_directsound 60, 0, DirectSoundWaveData_dp_sawtoothlead60, 255, 197, 255, 171
-	voice_keysplit voicegroup340, KeySplitTableP26    @ shamisen
+	voice_keysplit voicegroup341, KeySplitTableP26    @ shamisen
 	voice_directsound 60, 0, DirectSoundWaveData_hg_hyoshigi, 255, 0, 255, 171
 	voice_directsound 60, 0, DirectSoundWaveData_hg_kodaiko, 255, 0, 255, 171
 	voice_directsound 60, 0, DirectSoundWaveData_hg_tsuzumi, 255, 0, 255, 171
@@ -8407,10 +8539,10 @@ voicegroup344::
 	voice_directsound 60, 0, DirectSoundWaveData_dp_spearpillarwind60, 255, 0, 255, 32
 	voice_directsound 60, 0, DirectSoundWaveData_dp_altosax_c3_16, 255, 216, 252, 192
 	voice_directsound 60, 0, DirectSoundWaveData_dp_synthsnare, 255, 0, 255, 171
-	voice_keysplit voicegroup341, KeySplitTableP27    @ piano (national park)
+	voice_keysplit voicegroup342, KeySplitTableP27    @ piano (national park)
 	voice_directsound 60, 0, DirectSoundWaveData_dp_tom1_16, 255, 0, 255, 32
-	voice_keysplit voicegroup342, KeySplitTableP28    @ dp trumpets (arceus)
-	voice_keysplit voicegroup343, KeySplitTableP29    @ dp trombone (arceus)
+	voice_keysplit voicegroup343, KeySplitTableP28    @ dp trumpets (arceus)
+	voice_keysplit voicegroup344, KeySplitTableP29    @ dp trombone (arceus)
 	voice_directsound 60, 64, DirectSoundWaveData_dp_handclup1, 255, 0, 227, 171
 	voice_directsound 60, 64, DirectSoundWaveData_dp_sne2_loop, 255, 255, 191, 171
 	voice_directsound 48, 64, DirectSoundWaveData_dp_reverscyn_16, 2, 0, 227, 171
@@ -8454,7 +8586,7 @@ voicegroup344::
 	voice_directsound 60, 105, DirectSoundWaveData_dp_060conga, 255, 0, 255, 171
 
 	.align 2
-voicegroup345::
+voicegroup346::
 	voice_directsound 63, 105, DirectSoundWaveData_dp_060conga, 255, 0, 255, 171
 	voice_directsound 64, 105, DirectSoundWaveData_dp_060conga, 255, 0, 255, 171
 	voice_directsound 65, 105, DirectSoundWaveData_dp_060conga, 255, 0, 255, 171
@@ -8550,56 +8682,56 @@ voicegroup345::
 
 
 	.align 2
-voicegroup346::
+voicegroup347::
 	voice_directsound 60, 0, DirectSoundWaveData_hg_067kotoe3, 255, 246, 0, 192
 	voice_directsound 60, 0, DirectSoundWaveData_hg_066kotoc4, 255, 246, 0, 192
 	voice_directsound 60, 0, DirectSoundWaveData_hg_065kotoa4, 255, 246, 0, 192
 
 	.align 2
-voicegroup347::
-	voice_keysplit voicegroup300, KeySplitTableP1    @ piano
-	voice_keysplit voicegroup301, KeySplitTableP2    @ piano 2
-	voice_keysplit voicegroup302, KeySplitTableP3    @ piano octave
-	voice_keysplit voicegroup303, KeySplitTableP4     @ rhodes 1
-	voice_keysplit voicegroup304, KeySplitTableP4     @ rhodes 2
-	voice_keysplit voicegroup305, KeySplitTableP2    @ vibraphone
-	voice_keysplit voicegroup306, KeySplitTableP5    @ marimba
-	voice_keysplit voicegroup307, KeySplitTableP6    @ xylophone
-	voice_keysplit voicegroup308, KeySplitTableP7    @ tubular bell
-	voice_keysplit voicegroup309, KeySplitTableP2    @ glockenspiel
-	voice_keysplit voicegroup310, KeySplitTableP5    @ music box
-	voice_keysplit voicegroup311, KeySplitTableP8    @ drawbar organ
-	voice_keysplit voicegroup312, KeySplitTableP8    @ jazz organ
-	voice_keysplit voicegroup313, KeySplitTableP8    @ accordion
-	voice_keysplit voicegroup314, KeySplitTableP9    @ nylon guitar
-	voice_keysplit voicegroup315, KeySplitTableP9    @ martin guitar
-	voice_keysplit voicegroup316, KeySplitTableP10    @ distortion guitar 1
-	voice_keysplit voicegroup317, KeySplitTableP10    @ distortion guitar 2
-	voice_keysplit voicegroup318, KeySplitTableP9    @ clean guitar
-	voice_keysplit voicegroup319, KeySplitTableP11    @ upright bass
-	voice_keysplit voicegroup320, KeySplitTableP12    @ fingered bass
+voicegroup348::
+	voice_keysplit voicegroup301, KeySplitTableP1    @ piano
+	voice_keysplit voicegroup302, KeySplitTableP2    @ piano 2
+	voice_keysplit voicegroup303, KeySplitTableP3    @ piano octave
+	voice_keysplit voicegroup304, KeySplitTableP4     @ rhodes 1
+	voice_keysplit voicegroup305, KeySplitTableP4     @ rhodes 2
+	voice_keysplit voicegroup306, KeySplitTableP2    @ vibraphone
+	voice_keysplit voicegroup307, KeySplitTableP5    @ marimba
+	voice_keysplit voicegroup308, KeySplitTableP6    @ xylophone
+	voice_keysplit voicegroup309, KeySplitTableP7    @ tubular bell
+	voice_keysplit voicegroup310, KeySplitTableP2    @ glockenspiel
+	voice_keysplit voicegroup311, KeySplitTableP5    @ music box
+	voice_keysplit voicegroup312, KeySplitTableP8    @ drawbar organ
+	voice_keysplit voicegroup313, KeySplitTableP8    @ jazz organ
+	voice_keysplit voicegroup314, KeySplitTableP8    @ accordion
+	voice_keysplit voicegroup315, KeySplitTableP9    @ nylon guitar
+	voice_keysplit voicegroup316, KeySplitTableP9    @ martin guitar
+	voice_keysplit voicegroup317, KeySplitTableP10    @ distortion guitar 1
+	voice_keysplit voicegroup318, KeySplitTableP10    @ distortion guitar 2
+	voice_keysplit voicegroup319, KeySplitTableP9    @ clean guitar
+	voice_keysplit voicegroup320, KeySplitTableP11    @ upright bass
+	voice_keysplit voicegroup321, KeySplitTableP12    @ fingered bass
 	voice_directsound 60, 0, DirectSoundWaveData_dp_slapbass_c1_16, 255, 0, 255, 192
-	voice_keysplit voicegroup321, KeySplitTableP13    @ synth bass
-	voice_keysplit voicegroup322, KeySplitTableP14    @ strings
-	voice_keysplit voicegroup323, KeySplitTableP15    @ violin
-	voice_keysplit voicegroup324, KeySplitTableP16    @ cello
-	voice_keysplit voicegroup325, KeySplitTableP17    @ pizzicato
-	voice_keysplit voicegroup326, KeySplitTableP8    @ harp
-	voice_keysplit voicegroup327, KeySplitTableP8    @ timpani
-	voice_keysplit voicegroup328, KeySplitTableP6    @ trumpets
-	voice_keysplit voicegroup329, KeySplitTableP16    @ trombones
-	voice_keysplit voicegroup330, KeySplitTableP18    @ french horn solo
-	voice_keysplit voicegroup331, KeySplitTableP19    @ french horns
-	voice_keysplit voicegroup332, KeySplitTableP20    @ oboe
-	voice_keysplit voicegroup333, KeySplitTableP21    @ clarinet
-	voice_keysplit voicegroup334, KeySplitTableP22    @ flute
-	voice_keysplit voicegroup335, KeySplitTableP23    @ bassoon
-	voice_keysplit voicegroup336, KeySplitTableP24    @ orchestra hit
-	voice_keysplit voicegroup337, KeySplitTableP5    @ square wave
-	voice_keysplit_all voicegroup344				 @ drums
-	voice_keysplit_all voicegroup345				 @ taiko drums
+	voice_keysplit voicegroup322, KeySplitTableP13    @ synth bass
+	voice_keysplit voicegroup323, KeySplitTableP14    @ strings
+	voice_keysplit voicegroup324, KeySplitTableP15    @ violin
+	voice_keysplit voicegroup325, KeySplitTableP16    @ cello
+	voice_keysplit voicegroup326, KeySplitTableP17    @ pizzicato
+	voice_keysplit voicegroup327, KeySplitTableP8    @ harp
+	voice_keysplit voicegroup328, KeySplitTableP8    @ timpani
+	voice_keysplit voicegroup329, KeySplitTableP6    @ trumpets
+	voice_keysplit voicegroup330, KeySplitTableP16    @ trombones
+	voice_keysplit voicegroup331, KeySplitTableP18    @ french horn solo
+	voice_keysplit voicegroup332, KeySplitTableP19    @ french horns
+	voice_keysplit voicegroup333, KeySplitTableP20    @ oboe
+	voice_keysplit voicegroup334, KeySplitTableP21    @ clarinet
+	voice_keysplit voicegroup335, KeySplitTableP22    @ flute
+	voice_keysplit voicegroup336, KeySplitTableP23    @ bassoon
+	voice_keysplit voicegroup337, KeySplitTableP24    @ orchestra hit
+	voice_keysplit voicegroup338, KeySplitTableP5    @ square wave
+	voice_keysplit_all voicegroup345				 @ drums
+	voice_keysplit_all voicegroup346				 @ taiko drums
 	voice_directsound 60, 0, DirectSoundWaveData_dp_woodbass_d3_16, 255, 251, 0, 171
-	voice_keysplit voicegroup346, KeySplitTableP30    @ koto
+	voice_keysplit voicegroup347, KeySplitTableP30    @ koto
 	voice_directsound 60, 0, DirectSoundWaveData_puresquare_50, 255, 242, 40, 211
 	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_wind, 67, 243, 155, 224
 	voice_directsound 60, 0, DirectSoundWaveData_dp_explosion, 67, 255, 0, 245
@@ -8619,12 +8751,12 @@ voicegroup347::
 @	voice_directsound 60, 0, DirectSoundWaveData_puresquare_12, 80, 234, 191, 220
 @	voice_directsound 60, 0, DirectSoundWaveData_dp_orchhitmajor60, 255, 197, 255, 171						@ 60
 @	voice_directsound 60, 0, DirectSoundWaveData_dp_orchhitminor60, 255, 197, 255, 171						@ 61
-@	voice_keysplit_all voicegroup338				 @ synth kick+snare										@ 62
-@	voice_keysplit voicegroup339, KeySplitTableP25    @ DPPt timpani											@ 63
+@	voice_keysplit_all voicegroup339				 @ synth kick+snare										@ 62
+@	voice_keysplit voicegroup340, KeySplitTableP25    @ DPPt timpani											@ 63
 @	voice_directsound 60, 0, DirectSoundWaveData_dp_synbass1_c2_16, 255, 42, 255, 192						@ 64
 @	voice_directsound 60, 0, DirectSoundWaveData_dp_synbass2_c1_16, 255, 0, 255, 220						@ 65
 @	voice_directsound 60, 0, DirectSoundWaveData_dp_sawtoothlead60, 255, 197, 255, 171						@ 66
-@	voice_keysplit voicegroup340, KeySplitTableP26    @ shamisen												@ 67
+@	voice_keysplit voicegroup341, KeySplitTableP26    @ shamisen												@ 67
 @	voice_directsound 60, 0, DirectSoundWaveData_hg_hyoshigi, 255, 0, 255, 171								@ 68
 @	voice_directsound 60, 0, DirectSoundWaveData_hg_kodaiko, 255, 0, 255, 171								@ 69
 @	voice_directsound 60, 0, DirectSoundWaveData_hg_tsuzumi, 255, 0, 255, 171								@ 70
@@ -8637,13 +8769,13 @@ voicegroup347::
 @	voice_directsound 60, 0, DirectSoundWaveData_dp_spearpillarwind60, 255, 0, 255, 32						@ 77
 @	voice_directsound 60, 0, DirectSoundWaveData_dp_altosax_c3_16, 255, 216, 252, 192						@ 78
 @	voice_directsound 60, 0, DirectSoundWaveData_dp_synthsnare, 255, 0, 255, 171							@ 79
-@	voice_keysplit voicegroup341, KeySplitTableP27    @ piano (national park)								@ 80
+@	voice_keysplit voicegroup342, KeySplitTableP27    @ piano (national park)								@ 80
 @	voice_directsound 60, 0, DirectSoundWaveData_dp_tom1_16, 255, 0, 255, 32								@ 81
-@	voice_keysplit voicegroup342, KeySplitTableP28    @ dp trumpets (arceus)									@ 82
-@	voice_keysplit voicegroup343, KeySplitTableP29    @ dp trombone (arceus)									@ 83
+@	voice_keysplit voicegroup343, KeySplitTableP28    @ dp trumpets (arceus)									@ 82
+@	voice_keysplit voicegroup344, KeySplitTableP29    @ dp trombone (arceus)									@ 83
 
 	.align 2
-voicegroup348::
+voicegroup349::
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
@@ -8712,8 +8844,8 @@ voicegroup348::
 
 
 	.align 2
-voicegroup349::
-	voice_keysplit_all voicegroup348
+voicegroup350::
+	voice_keysplit_all voicegroup349
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
@@ -8805,7 +8937,7 @@ voicegroup349::
 
 
 	.align 2
-voicegroup350::
+voicegroup351::
 	voice_keysplit_all voicegroup001
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_square_1 60, 0, 0, 3, 1, 2, 6, 0
@@ -8937,7 +9069,7 @@ voicegroup350::
 
 
 	.align 2
-voicegroup351::
+voicegroup352::
 	voice_keysplit_all voicegroup001
 	voice_keysplit voicegroup003, KeySplitTable1
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
@@ -9069,7 +9201,7 @@ voicegroup351::
 
 
 	.align 2
-voicegroup352::
+voicegroup353::
 	voice_keysplit_all voicegroup001
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
@@ -9163,7 +9295,7 @@ voicegroup352::
 
 
 	.align 2
-voicegroup353::
+voicegroup354::
 	voice_keysplit voicegroup003, KeySplitTable1
 	voice_programmable_wave_alt 60, 0, ProgrammableWaveData_9, 0, 1, 12, 0
 	voice_square_1_alt 60, 0, 0, 0, 1, 1, 9, 0
@@ -9295,7 +9427,7 @@ voicegroup353::
 
 
 	.align 2
-voicegroup354::
+voicegroup355::
 	voice_keysplit_all voicegroup001
 	voice_keysplit voicegroup003, KeySplitTable1
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
@@ -9427,7 +9559,7 @@ voicegroup354::
 
 
 	.align 2
-voicegroup355::
+voicegroup356::
 	voice_keysplit_all voicegroup001
 	voice_keysplit voicegroup003, KeySplitTable1
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
@@ -9559,7 +9691,7 @@ voicegroup355::
 
 
 	.align 2
-voicegroup356::
+voicegroup357::
 	voice_keysplit_all voicegroup001
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
@@ -9691,7 +9823,7 @@ voicegroup356::
 
 
 	.align 2
-voicegroup357::
+voicegroup358::
 	voice_keysplit_all voicegroup001
 	voice_keysplit voicegroup003, KeySplitTable1
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
@@ -9779,7 +9911,7 @@ voicegroup357::
 
 
 	.align 2
-voicegroup358::
+voicegroup359::
 	voice_keysplit_all voicegroup001
 	voice_keysplit voicegroup003, KeySplitTable1
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
@@ -9911,7 +10043,7 @@ voicegroup358::
 
 
 	.align 2
-voicegroup359::
+voicegroup360::
 	voice_keysplit_all voicegroup001
 	voice_keysplit voicegroup003, KeySplitTable1
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
@@ -10043,7 +10175,7 @@ voicegroup359::
 
 
 	.align 2
-voicegroup360::
+voicegroup361::
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
@@ -10112,8 +10244,8 @@ voicegroup360::
 
 
 	.align 2
-voicegroup361::
-	voice_keysplit_all voicegroup360
+voicegroup362::
+	voice_keysplit_all voicegroup361
 	voice_keysplit voicegroup003, KeySplitTable1
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
@@ -10244,7 +10376,7 @@ voicegroup361::
 
 
 	.align 2
-voicegroup362::
+voicegroup363::
 	voice_keysplit_all voicegroup001
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
@@ -10376,7 +10508,7 @@ voicegroup362::
 
 
 	.align 2
-voicegroup363::
+voicegroup364::
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
@@ -10465,7 +10597,7 @@ voicegroup363::
 
 
 	.align 2
-voicegroup364::
+voicegroup365::
 	voice_keysplit_all voicegroup001
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
@@ -10597,7 +10729,7 @@ voicegroup364::
 
 
 	.align 2
-voicegroup365::
+voicegroup366::
 	voice_keysplit_all voicegroup001
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
@@ -10729,7 +10861,7 @@ voicegroup365::
 
 
 	.align 2
-voicegroup366::
+voicegroup367::
 	voice_keysplit voicegroup003, KeySplitTable1
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
@@ -10820,7 +10952,7 @@ voicegroup366::
 
 
 	.align 2
-voicegroup367::
+voicegroup368::
 	voice_keysplit_all voicegroup001
 	voice_keysplit voicegroup003, KeySplitTable1
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
@@ -10898,7 +11030,7 @@ voicegroup367::
 
 
 	.align 2
-voicegroup368::
+voicegroup369::
 	voice_keysplit_all voicegroup001
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
@@ -10985,7 +11117,7 @@ voicegroup368::
 
 
 	.align 2
-voicegroup369::
+voicegroup370::
 	voice_keysplit_all voicegroup001
 	voice_square_1_alt 60, 0, 0, 1, 0, 2, 0, 1
 	voice_square_1_alt 60, 0, 0, 3, 1, 2, 6, 0
@@ -11117,7 +11249,7 @@ voicegroup369::
 
 
 	.align 2
-voicegroup370::
+voicegroup371::
 	voice_keysplit_all voicegroup001
 	voice_keysplit voicegroup003, KeySplitTable1
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
@@ -11249,8 +11381,8 @@ voicegroup370::
 
 
 	.align 2
-voicegroup371::
-	voice_keysplit_all voicegroup348
+voicegroup372::
+	voice_keysplit_all voicegroup349
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
@@ -11337,7 +11469,7 @@ voicegroup371::
 
 
 	.align 2
-voicegroup372::
+voicegroup373::
 	voice_keysplit_all voicegroup001
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
@@ -11469,7 +11601,7 @@ voicegroup372::
 
 
 	.align 2
-voicegroup373::
+voicegroup374::
 	voice_keysplit_all voicegroup001
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
@@ -11601,8 +11733,8 @@ voicegroup373::
 
 
 	.align 2
-voicegroup374::
-	voice_keysplit_all voicegroup360
+voicegroup375::
+	voice_keysplit_all voicegroup361
 	voice_keysplit voicegroup003, KeySplitTable1
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
@@ -11697,7 +11829,7 @@ voicegroup374::
 
 
 	.align 2
-voicegroup375::
+voicegroup376::
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
@@ -11766,8 +11898,8 @@ voicegroup375::
 
 
 	.align 2
-voicegroup376::
-	voice_keysplit_all voicegroup375
+voicegroup377::
+	voice_keysplit_all voicegroup376
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
@@ -11898,7 +12030,7 @@ voicegroup376::
 
 
 	.align 2
-voicegroup377::
+voicegroup378::
 	voice_keysplit_all voicegroup001
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
@@ -12030,7 +12162,7 @@ voicegroup377::
 
 
 	.align 2
-voicegroup378::
+voicegroup379::
 	voice_keysplit_all voicegroup001
 	voice_keysplit voicegroup003, KeySplitTable1
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
@@ -12162,7 +12294,7 @@ voicegroup378::
 
 
 	.align 2
-voicegroup379::
+voicegroup380::
 	voice_keysplit_all voicegroup001
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
@@ -12294,7 +12426,7 @@ voicegroup379::
 
 
 	.align 2
-voicegroup380::
+voicegroup381::
 	voice_keysplit_all voicegroup001
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
@@ -12426,7 +12558,7 @@ voicegroup380::
 
 
 	.align 2
-voicegroup381::
+voicegroup382::
 	voice_keysplit_all voicegroup001
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
@@ -12518,7 +12650,7 @@ voicegroup381::
 
 
 	.align 2
-voicegroup382::
+voicegroup383::
 	voice_keysplit_all voicegroup001
 	voice_keysplit voicegroup003, KeySplitTable1
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
@@ -12607,7 +12739,7 @@ voicegroup382::
 
 
 	.align 2
-voicegroup383::
+voicegroup384::
 	voice_keysplit_all voicegroup001
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_square_2_alt 60, 0, 3, 0, 2, 0, 0
@@ -12662,7 +12794,7 @@ voicegroup383::
 
 
 	.align 2
-voicegroup384::
+voicegroup385::
 	voice_keysplit voicegroup003, KeySplitTable1
 	voice_keysplit_all voicegroup001
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
@@ -12755,7 +12887,7 @@ voicegroup384::
 
 
 	.align 2
-voicegroup385::
+voicegroup386::
 	voice_keysplit_all voicegroup001
 	voice_keysplit voicegroup003, KeySplitTable1
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
@@ -12887,7 +13019,66 @@ voicegroup385::
 
 
 	.align 2
-voicegroup386::
+voicegroup387::
+	voice_keysplit_all voicegroup349
+	voice_keysplit voicegroup003, KeySplitTable1
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_2_alt 60, 0, 3, 0, 2, 4, 0
+	voice_square_1_alt 60, 0, 0, 3, 0, 2, 4, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_tubular_bell, 255, 216, 90, 242
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_organ2, 37, 165, 180, 127
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_harp, 255, 246, 0, 235
+	voice_directsound 60, 0, DirectSoundWaveData_sc88pro_timpani, 255, 246, 0, 226
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
+
+
+	.align 2
+voicegroup388::
 	voice_keysplit voicegroup003, KeySplitTable1
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
@@ -12972,7 +13163,7 @@ voicegroup386::
 
 
 	.align 2
-voicegroup387::
+voicegroup389::
 	voice_keysplit_all voicegroup001
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
@@ -13058,7 +13249,7 @@ voicegroup387::
 
 
 	.align 2
-voicegroup388::
+voicegroup390::
 	voice_keysplit_all voicegroup001
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0
@@ -13153,7 +13344,7 @@ voicegroup388::
 
 
 	.align 2
-voicegroup389::
+voicegroup391::
 	voice_keysplit_all voicegroup001
 	voice_keysplit voicegroup003, KeySplitTable1
 	voice_square_1 60, 0, 0, 2, 0, 0, 15, 0

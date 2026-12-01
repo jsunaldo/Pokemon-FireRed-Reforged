@@ -2,7 +2,7 @@
   "id": "MAP_SPACE_ASTEROID",
   "name": "SpaceAsteroid",
   "layout": "LAYOUT_SPACE_ASTEROID",
-  "music": "MUS_NONE",
+  "music": "MUS_HOENN_SEALED_CHAMBER",
   "region_map_section": "MAPSEC_MOSSDEEP_CITY",
   "requires_flash": false,
   "allow_cycling": false,

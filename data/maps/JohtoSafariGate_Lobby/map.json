@@ -2,7 +2,7 @@
   "id": "MAP_JOHTO_SAFARI_GATE_LOBBY",
   "name": "JohtoSafariGate_Lobby",
   "layout": "LAYOUT_JOHTO_SAFARI_GATE_LOBBY",
-  "music": "MUS_FUCHSIA",
+  "music": "MUS_HG_SAFARI_ZONE_GATE",
   "region_map_section": "MAPSEC_ROUTE_48",
   "requires_flash": false,
   "allow_cycling": false,

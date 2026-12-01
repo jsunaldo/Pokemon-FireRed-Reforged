@@ -219,6 +219,16 @@
   "WhirlIslands_B3F": "MUS_HG_UNION_CAVE",
   "WhirlIslands_Descent": "MUS_HG_UNION_CAVE",
   "WhirlIslands_LugiaChamber": "MUS_HG_UNION_CAVE",
+  "JohtoSafariGate": "MUS_HG_SAFARI_ZONE_GATE",
+  "JohtoSafariGate_PokemonCenter": "MUS_HG_POKE_CENTER",
+  "JohtoSafariGate_Lobby": "MUS_HG_SAFARI_ZONE_GATE",
+  "JohtoSafari_Entrance": "MUS_HG_SAFARI_ZONE_GATE",
+  "JohtoSafari_Low_Left": "MUS_HG_SAFARI_ZONE",
+  "JohtoSafari_Low_Mid": "MUS_HG_SAFARI_ZONE",
+  "JohtoSafari_Low_Right": "MUS_HG_SAFARI_ZONE",
+  "JohtoSafari_Top_Left": "MUS_HG_SAFARI_ZONE",
+  "JohtoSafari_Top_Mid": "MUS_HG_SAFARI_ZONE",
+  "JohtoSafari_Top_Right": "MUS_HG_SAFARI_ZONE",
   "LittlerootTown": "MUS_HOENN_LITTLEROOT",
   "OldaleTown": "MUS_HOENN_OLDALE",
   "PetalburgCity": "MUS_HOENN_PETALBURG",
@@ -494,9 +504,36 @@
   "VerdanturfTown_WandasHouse": "MUS_HOENN_VERDANTURF",
   "HoennVictoryRoad_1F": "MUS_HOENN_VICTORY_ROAD",
   "VictoryRoad_B1F": "MUS_HOENN_VICTORY_ROAD",
-  "VictoryRoad_B2F": "MUS_HOENN_VICTORY_ROAD"
+  "VictoryRoad_B2F": "MUS_HOENN_VICTORY_ROAD",
+  "SpaceAsteroid": "MUS_HOENN_SEALED_CHAMBER",
+  "CaveOfOrigin_1F": "MUS_HOENN_CAVE_OF_ORIGIN",
+  "CaveOfOrigin_B1F": "MUS_HOENN_CAVE_OF_ORIGIN",
+  "SkyPillar_Outside": "MUS_HOENN_MT_CHIMNEY",
+  "SkyPillar_Entrance": "MUS_HOENN_MT_CHIMNEY",
+  "SkyPillar_1F": "MUS_HOENN_MT_CHIMNEY",
+  "SkyPillar_2F": "MUS_HOENN_MT_CHIMNEY",
+  "SkyPillar_3F": "MUS_HOENN_MT_CHIMNEY",
+  "SkyPillar_4F": "MUS_HOENN_MT_CHIMNEY",
+  "SkyPillar_5F": "MUS_HOENN_MT_CHIMNEY",
+  "SkyPillar_Top": "MUS_HOENN_MT_CHIMNEY",
+  "SealedChamber_OuterRoom": "MUS_HOENN_SEALED_CHAMBER",
+  "SealedChamber_InnerRoom": "MUS_HOENN_SEALED_CHAMBER",
+  "DesertRuins": "MUS_HOENN_SEALED_CHAMBER",
+  "IslandCave": "MUS_HOENN_SEALED_CHAMBER",
+  "AncientTomb": "MUS_HOENN_SEALED_CHAMBER",
+  "SouthernIsland_Exterior": "MUS_HOENN_ABANDONED_SHIP",
+  "SouthernIsland_Interior": "MUS_HOENN_ABANDONED_SHIP"
  },
  "songs": [
+  {
+   "src": "el",
+   "const": "MUS_SEALED_CHAMBER",
+   "base": "mus_sealed_chamber",
+   "local": "mus_hoenn_sealed_chamber",
+   "lconst": "MUS_HOENN_SEALED_CHAMBER",
+   "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/Pokemon_Emerald_Legacy/sound/songs/midi/mus_sealed_chamber.mid",
+   "flags": "-E -R50 -G300 -V100"
+  },
   {
    "src": "hns",
    "const": "MUS_HG_AZALEA",
@@ -504,7 +541,7 @@
    "local": "mus_hg_azalea",
    "lconst": "MUS_HG_AZALEA",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/pokemonHnS/sound/songs/midi/mus_hg_azalea.mid",
-   "flags": "-E -R0 -G347 -V073"
+   "flags": "-E -R0 -G348 -V073"
   },
   {
    "src": "hns",
@@ -513,7 +550,7 @@
    "local": "mus_hg_gym",
    "lconst": "MUS_HG_GYM",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/pokemonHnS/sound/songs/midi/mus_hg_gym.mid",
-   "flags": "-E -R0 -G347 -V080"
+   "flags": "-E -R0 -G348 -V080"
   },
   {
    "src": "hns",
@@ -522,7 +559,7 @@
    "local": "mus_hg_poke_mart",
    "lconst": "MUS_HG_POKE_MART",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/pokemonHnS/sound/songs/midi/mus_hg_poke_mart.mid",
-   "flags": "-E -R0 -G347 -V078"
+   "flags": "-E -R0 -G348 -V078"
   },
   {
    "src": "hns",
@@ -531,7 +568,7 @@
    "local": "mus_hg_poke_center",
    "lconst": "MUS_HG_POKE_CENTER",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/pokemonHnS/sound/songs/midi/mus_hg_poke_center.mid",
-   "flags": "-E -R0 -G347 -V075"
+   "flags": "-E -R0 -G348 -V075"
   },
   {
    "src": "hns",
@@ -540,7 +577,7 @@
    "local": "mus_hg_bell_tower",
    "lconst": "MUS_HG_BELL_TOWER",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/pokemonHnS/sound/songs/midi/mus_hg_bell_tower.mid",
-   "flags": "-E -R0 -G347 -V080"
+   "flags": "-E -R0 -G348 -V080"
   },
   {
    "src": "hns",
@@ -549,7 +586,7 @@
    "local": "mus_hg_burned_tower",
    "lconst": "MUS_HG_BURNED_TOWER",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/pokemonHnS/sound/songs/midi/mus_hg_burned_tower.mid",
-   "flags": "-E -R0 -G347 -V070"
+   "flags": "-E -R0 -G348 -V070"
   },
   {
    "src": "el",
@@ -558,7 +595,7 @@
    "local": "mus_hoenn_cave_of_origin",
    "lconst": "MUS_HOENN_CAVE_OF_ORIGIN",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/Pokemon_Emerald_Legacy/sound/songs/midi/mus_cave_of_origin.mid",
-   "flags": "-E -R50 -G349 -V080"
+   "flags": "-E -R50 -G350 -V080"
   },
   {
    "src": "hns",
@@ -567,7 +604,7 @@
    "local": "mus_hg_cherrygrove",
    "lconst": "MUS_HG_CHERRYGROVE",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/pokemonHnS/sound/songs/midi/mus_hg_cherrygrove.mid",
-   "flags": "-E -R0 -G347 -V068"
+   "flags": "-E -R0 -G348 -V068"
   },
   {
    "src": "hns",
@@ -576,7 +613,7 @@
    "local": "mus_hg_cianwood",
    "lconst": "MUS_HG_CIANWOOD",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/pokemonHnS/sound/songs/midi/mus_hg_cianwood.mid",
-   "flags": "-E -R0 -G347 -V073"
+   "flags": "-E -R0 -G348 -V073"
   },
   {
    "src": "hns",
@@ -585,7 +622,7 @@
    "local": "mus_hg_route47",
    "lconst": "MUS_HG_ROUTE47",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/pokemonHnS/sound/songs/midi/mus_hg_route47.mid",
-   "flags": "-E -R0 -G347 -V073"
+   "flags": "-E -R0 -G348 -V073"
   },
   {
    "src": "hns",
@@ -594,7 +631,7 @@
    "local": "mus_hg_union_cave",
    "lconst": "MUS_HG_UNION_CAVE",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/pokemonHnS/sound/songs/midi/mus_hg_union_cave.mid",
-   "flags": "-E -R0 -G347 -V080"
+   "flags": "-E -R0 -G348 -V080"
   },
   {
    "src": "el",
@@ -603,7 +640,7 @@
    "local": "mus_hoenn_mt_chimney",
    "lconst": "MUS_HOENN_MT_CHIMNEY",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/Pokemon_Emerald_Legacy/sound/songs/midi/mus_mt_chimney.mid",
-   "flags": "-E -R50 -G350 -V078"
+   "flags": "-E -R50 -G351 -V078"
   },
   {
    "src": "el",
@@ -612,7 +649,7 @@
    "local": "mus_hoenn_dewford",
    "lconst": "MUS_HOENN_DEWFORD",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/Pokemon_Emerald_Legacy/sound/songs/midi/mus_dewford.mid",
-   "flags": "-E -R50 -G351 -V078"
+   "flags": "-E -R50 -G352 -V078"
   },
   {
    "src": "el",
@@ -621,7 +658,7 @@
    "local": "mus_hoenn_gym",
    "lconst": "MUS_HOENN_GYM",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/Pokemon_Emerald_Legacy/sound/songs/midi/mus_gym.mid",
-   "flags": "-E -R50 -G352 -V080"
+   "flags": "-E -R50 -G353 -V080"
   },
   {
    "src": "el",
@@ -630,7 +667,7 @@
    "local": "mus_hoenn_poke_center",
    "lconst": "MUS_HOENN_POKE_CENTER",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/Pokemon_Emerald_Legacy/sound/songs/midi/mus_poke_center.mid",
-   "flags": "-E -R50 -G353 -V092"
+   "flags": "-E -R50 -G354 -V092"
   },
   {
    "src": "hns",
@@ -639,7 +676,7 @@
    "local": "mus_hg_dragons_den",
    "lconst": "MUS_HG_DRAGONS_DEN",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/pokemonHnS/sound/songs/midi/mus_hg_dragons_den.mid",
-   "flags": "-E -R0 -G347 -V087"
+   "flags": "-E -R0 -G348 -V087"
   },
   {
    "src": "hns",
@@ -648,7 +685,7 @@
    "local": "mus_hg_ecruteak",
    "lconst": "MUS_HG_ECRUTEAK",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/pokemonHnS/sound/songs/midi/mus_hg_ecruteak.mid",
-   "flags": "-E -R0 -G347 -V054"
+   "flags": "-E -R0 -G348 -V054"
   },
   {
    "src": "hns",
@@ -657,7 +694,7 @@
    "local": "mus_hg_dance_theater",
    "lconst": "MUS_HG_DANCE_THEATER",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/pokemonHnS/sound/songs/midi/mus_hg_dance_theater.mid",
-   "flags": "-E -R0 -G347 -V080"
+   "flags": "-E -R0 -G348 -V080"
   },
   {
    "src": "el",
@@ -666,7 +703,7 @@
    "local": "mus_hoenn_ever_grande",
    "lconst": "MUS_HOENN_EVER_GRANDE",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/Pokemon_Emerald_Legacy/sound/songs/midi/mus_ever_grande.mid",
-   "flags": "-E -R50 -G354 -V086"
+   "flags": "-E -R50 -G355 -V086"
   },
   {
    "src": "el",
@@ -675,7 +712,7 @@
    "local": "mus_hoenn_victory_road",
    "lconst": "MUS_HOENN_VICTORY_ROAD",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/Pokemon_Emerald_Legacy/sound/songs/midi/mus_victory_road.mid",
-   "flags": "-E -R50 -G355 -V076"
+   "flags": "-E -R50 -G356 -V076"
   },
   {
    "src": "el",
@@ -684,7 +721,7 @@
    "local": "mus_hoenn_hall_of_fame_room",
    "lconst": "MUS_HOENN_HALL_OF_FAME_ROOM",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/Pokemon_Emerald_Legacy/sound/songs/midi/mus_hall_of_fame_room.mid",
-   "flags": "-E -R50 -G356 -V080"
+   "flags": "-E -R50 -G357 -V080"
   },
   {
    "src": "el",
@@ -693,7 +730,7 @@
    "local": "mus_hoenn_fallarbor",
    "lconst": "MUS_HOENN_FALLARBOR",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/Pokemon_Emerald_Legacy/sound/songs/midi/mus_fallarbor.mid",
-   "flags": "-E -R50 -G357 -V100"
+   "flags": "-E -R50 -G358 -V100"
   },
   {
    "src": "el",
@@ -702,7 +739,7 @@
    "local": "mus_hoenn_poke_mart",
    "lconst": "MUS_HOENN_POKE_MART",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/Pokemon_Emerald_Legacy/sound/songs/midi/mus_poke_mart.mid",
-   "flags": "-E -R50 -G358 -V085"
+   "flags": "-E -R50 -G359 -V085"
   },
   {
    "src": "el",
@@ -711,7 +748,7 @@
    "local": "mus_hoenn_petalburg_woods",
    "lconst": "MUS_HOENN_PETALBURG_WOODS",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/Pokemon_Emerald_Legacy/sound/songs/midi/mus_petalburg_woods.mid",
-   "flags": "-E -R50 -G359 -V080"
+   "flags": "-E -R50 -G360 -V080"
   },
   {
    "src": "el",
@@ -720,7 +757,7 @@
    "local": "mus_hoenn_fortree",
    "lconst": "MUS_HOENN_FORTREE",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/Pokemon_Emerald_Legacy/sound/songs/midi/mus_fortree.mid",
-   "flags": "-E -R50 -G361 -V080"
+   "flags": "-E -R50 -G362 -V080"
   },
   {
    "src": "hns",
@@ -729,7 +766,7 @@
    "local": "mus_hg_route38",
    "lconst": "MUS_HG_ROUTE38",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/pokemonHnS/sound/songs/midi/mus_hg_route38.mid",
-   "flags": "-E -R0 -G347 -V083"
+   "flags": "-E -R0 -G348 -V083"
   },
   {
    "src": "hns",
@@ -738,7 +775,7 @@
    "local": "mus_hg_route42",
    "lconst": "MUS_HG_ROUTE42",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/pokemonHnS/sound/songs/midi/mus_hg_route42.mid",
-   "flags": "-E -R0 -G347 -V085"
+   "flags": "-E -R0 -G348 -V085"
   },
   {
    "src": "hns",
@@ -747,7 +784,7 @@
    "local": "mus_hg_route34",
    "lconst": "MUS_HG_ROUTE34",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/pokemonHnS/sound/songs/midi/mus_hg_route34.mid",
-   "flags": "-E -R0 -G347 -V092"
+   "flags": "-E -R0 -G348 -V092"
   },
   {
    "src": "hns",
@@ -756,7 +793,7 @@
    "local": "mus_hg_route29",
    "lconst": "MUS_HG_ROUTE29",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/pokemonHnS/sound/songs/midi/mus_hg_route29.mid",
-   "flags": "-E -R0 -G347 -V063"
+   "flags": "-E -R0 -G348 -V063"
   },
   {
    "src": "hns",
@@ -765,7 +802,7 @@
    "local": "mus_hg_route30",
    "lconst": "MUS_HG_ROUTE30",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/pokemonHnS/sound/songs/midi/mus_hg_route30.mid",
-   "flags": "-E -R0 -G347 -V093"
+   "flags": "-E -R0 -G348 -V093"
   },
   {
    "src": "hns",
@@ -774,7 +811,7 @@
    "local": "mus_hg_goldenrod",
    "lconst": "MUS_HG_GOLDENROD",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/pokemonHnS/sound/songs/midi/mus_hg_goldenrod.mid",
-   "flags": "-E -R0 -G347 -V072"
+   "flags": "-E -R0 -G348 -V072"
   },
   {
    "src": "hns",
@@ -783,7 +820,7 @@
    "local": "mus_hg_game_corner",
    "lconst": "MUS_HG_GAME_CORNER",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/pokemonHnS/sound/songs/midi/mus_hg_game_corner.mid",
-   "flags": "-E -R0 -G347 -V092"
+   "flags": "-E -R0 -G348 -V092"
   },
   {
    "src": "hns",
@@ -792,7 +829,7 @@
    "local": "mus_hg_rocket_takeover",
    "lconst": "MUS_HG_ROCKET_TAKEOVER",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/pokemonHnS/sound/songs/midi/mus_hg_rocket_takeover.mid",
-   "flags": "-E -R0 -G347 -V069"
+   "flags": "-E -R0 -G348 -V069"
   },
   {
    "src": "el",
@@ -801,7 +838,7 @@
    "local": "mus_hoenn_safari_zone",
    "lconst": "MUS_HOENN_SAFARI_ZONE",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/Pokemon_Emerald_Legacy/sound/songs/midi/mus_safari_zone.mid",
-   "flags": "-E -R50 -G362 -V082"
+   "flags": "-E -R50 -G363 -V082"
   },
   {
    "src": "hns",
@@ -810,7 +847,25 @@
    "local": "mus_hg_ice_path",
    "lconst": "MUS_HG_ICE_PATH",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/pokemonHnS/sound/songs/midi/mus_hg_ice_path.mid",
-   "flags": "-E -R0 -G347 -V072"
+   "flags": "-E -R0 -G348 -V072"
+  },
+  {
+   "src": "hns",
+   "const": "MUS_HG_SAFARI_ZONE_GATE",
+   "base": "mus_hg_safari_zone_gate",
+   "local": "mus_hg_safari_zone_gate",
+   "lconst": "MUS_HG_SAFARI_ZONE_GATE",
+   "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/pokemonHnS/sound/songs/midi/mus_hg_safari_zone_gate.mid",
+   "flags": "-E -R0 -G348 -V079"
+  },
+  {
+   "src": "hns",
+   "const": "MUS_HG_SAFARI_ZONE",
+   "base": "mus_hg_safari_zone",
+   "local": "mus_hg_safari_zone",
+   "lconst": "MUS_HG_SAFARI_ZONE",
+   "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/pokemonHnS/sound/songs/midi/mus_hg_safari_zone.mid",
+   "flags": "-E -R0 -G348 -V087"
   },
   {
    "src": "el",
@@ -819,7 +874,7 @@
    "local": "mus_hoenn_oldale",
    "lconst": "MUS_HOENN_OLDALE",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/Pokemon_Emerald_Legacy/sound/songs/midi/mus_oldale.mid",
-   "flags": "-E -R50 -G363 -V080"
+   "flags": "-E -R50 -G364 -V080"
   },
   {
    "src": "el",
@@ -828,7 +883,7 @@
    "local": "mus_hoenn_lilycove",
    "lconst": "MUS_HOENN_LILYCOVE",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/Pokemon_Emerald_Legacy/sound/songs/midi/mus_lilycove.mid",
-   "flags": "-E -R50 -G364 -V085"
+   "flags": "-E -R50 -G365 -V085"
   },
   {
    "src": "el",
@@ -837,7 +892,7 @@
    "local": "mus_hoenn_contest_lobby",
    "lconst": "MUS_HOENN_CONTEST_LOBBY",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/Pokemon_Emerald_Legacy/sound/songs/midi/mus_contest_lobby.mid",
-   "flags": "-E -R50 -G365 -V060"
+   "flags": "-E -R50 -G366 -V060"
   },
   {
    "src": "el",
@@ -846,7 +901,7 @@
    "local": "mus_hoenn_lilycove_museum",
    "lconst": "MUS_HOENN_LILYCOVE_MUSEUM",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/Pokemon_Emerald_Legacy/sound/songs/midi/mus_lilycove_museum.mid",
-   "flags": "-E -R50 -G366 -V080"
+   "flags": "-E -R50 -G367 -V080"
   },
   {
    "src": "el",
@@ -855,7 +910,7 @@
    "local": "mus_hoenn_littleroot",
    "lconst": "MUS_HOENN_LITTLEROOT",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/Pokemon_Emerald_Legacy/sound/songs/midi/mus_littleroot.mid",
-   "flags": "-E -R50 -G367 -V100"
+   "flags": "-E -R50 -G368 -V100"
   },
   {
    "src": "el",
@@ -864,7 +919,7 @@
    "local": "mus_hoenn_birch_lab",
    "lconst": "MUS_HOENN_BIRCH_LAB",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/Pokemon_Emerald_Legacy/sound/songs/midi/mus_birch_lab.mid",
-   "flags": "-E -R50 -G368 -V080"
+   "flags": "-E -R50 -G369 -V080"
   },
   {
    "src": "hns",
@@ -873,7 +928,7 @@
    "local": "mus_hg_team_rocket_hq",
    "lconst": "MUS_HG_TEAM_ROCKET_HQ",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/pokemonHnS/sound/songs/midi/mus_hg_team_rocket_hq.mid",
-   "flags": "-E -R0 -G347 -V081"
+   "flags": "-E -R0 -G348 -V081"
   },
   {
    "src": "el",
@@ -882,7 +937,7 @@
    "local": "mus_hoenn_rustboro",
    "lconst": "MUS_HOENN_RUSTBORO",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/Pokemon_Emerald_Legacy/sound/songs/midi/mus_rustboro.mid",
-   "flags": "-E -R50 -G369 -V085"
+   "flags": "-E -R50 -G370 -V085"
   },
   {
    "src": "el",
@@ -891,7 +946,7 @@
    "local": "mus_hoenn_game_corner",
    "lconst": "MUS_HOENN_GAME_CORNER",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/Pokemon_Emerald_Legacy/sound/songs/midi/mus_game_corner.mid",
-   "flags": "-E -R50 -G370 -V072"
+   "flags": "-E -R50 -G371 -V072"
   },
   {
    "src": "el",
@@ -900,7 +955,7 @@
    "local": "mus_hoenn_route110",
    "lconst": "MUS_HOENN_ROUTE110",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/Pokemon_Emerald_Legacy/sound/songs/midi/mus_route110.mid",
-   "flags": "-E -R50 -G371 -V080"
+   "flags": "-E -R50 -G372 -V080"
   },
   {
    "src": "el",
@@ -909,7 +964,7 @@
    "local": "mus_hoenn_mt_pyre",
    "lconst": "MUS_HOENN_MT_PYRE",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/Pokemon_Emerald_Legacy/sound/songs/midi/mus_mt_pyre.mid",
-   "flags": "-E -R50 -G372 -V088"
+   "flags": "-E -R50 -G373 -V088"
   },
   {
    "src": "el",
@@ -918,7 +973,7 @@
    "local": "mus_hoenn_mt_pyre_exterior",
    "lconst": "MUS_HOENN_MT_PYRE_EXTERIOR",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/Pokemon_Emerald_Legacy/sound/songs/midi/mus_mt_pyre_exterior.mid",
-   "flags": "-E -R50 -G373 -V080"
+   "flags": "-E -R50 -G374 -V080"
   },
   {
    "src": "hns",
@@ -927,7 +982,7 @@
    "local": "mus_hg_lighthouse",
    "lconst": "MUS_HG_LIGHTHOUSE",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/pokemonHnS/sound/songs/midi/mus_hg_lighthouse.mid",
-   "flags": "-E -R0 -G347 -V050"
+   "flags": "-E -R0 -G348 -V050"
   },
   {
    "src": "hns",
@@ -936,7 +991,7 @@
    "local": "mus_hg_national_park",
    "lconst": "MUS_HG_NATIONAL_PARK",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/pokemonHnS/sound/songs/midi/mus_hg_national_park.mid",
-   "flags": "-E -R0 -G347 -V087"
+   "flags": "-E -R0 -G348 -V087"
   },
   {
    "src": "hns",
@@ -945,7 +1000,7 @@
    "local": "mus_hg_new_bark",
    "lconst": "MUS_HG_NEW_BARK",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/pokemonHnS/sound/songs/midi/mus_hg_new_bark.mid",
-   "flags": "-E -R0 -G347 -V080"
+   "flags": "-E -R0 -G348 -V080"
   },
   {
    "src": "hns",
@@ -954,7 +1009,7 @@
    "local": "mus_hg_elm_lab",
    "lconst": "MUS_HG_ELM_LAB",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/pokemonHnS/sound/songs/midi/mus_hg_elm_lab.mid",
-   "flags": "-E -R0 -G347 -V080"
+   "flags": "-E -R0 -G348 -V080"
   },
   {
    "src": "hns",
@@ -963,7 +1018,7 @@
    "local": "mus_hg_violet",
    "lconst": "MUS_HG_VIOLET",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/pokemonHnS/sound/songs/midi/mus_hg_violet.mid",
-   "flags": "-E -R0 -G347 -V078"
+   "flags": "-E -R0 -G348 -V078"
   },
   {
    "src": "el",
@@ -972,7 +1027,7 @@
    "local": "mus_hoenn_petalburg",
    "lconst": "MUS_HOENN_PETALBURG",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/Pokemon_Emerald_Legacy/sound/songs/midi/mus_petalburg.mid",
-   "flags": "-E -R50 -G374 -V080"
+   "flags": "-E -R50 -G375 -V080"
   },
   {
    "src": "hns",
@@ -981,7 +1036,7 @@
    "local": "mus_hg_route26",
    "lconst": "MUS_HG_ROUTE26",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/pokemonHnS/sound/songs/midi/mus_hg_route26.mid",
-   "flags": "-E -R0 -G347 -V078"
+   "flags": "-E -R0 -G348 -V078"
   },
   {
    "src": "el",
@@ -990,7 +1045,7 @@
    "local": "mus_hoenn_route101",
    "lconst": "MUS_HOENN_ROUTE101",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/Pokemon_Emerald_Legacy/sound/songs/midi/mus_route101.mid",
-   "flags": "-E -R50 -G376 -V080"
+   "flags": "-E -R50 -G377 -V080"
   },
   {
    "src": "el",
@@ -999,7 +1054,7 @@
    "local": "mus_hoenn_route104",
    "lconst": "MUS_HOENN_ROUTE104",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/Pokemon_Emerald_Legacy/sound/songs/midi/mus_route104.mid",
-   "flags": "-E -R50 -G377 -V097"
+   "flags": "-E -R50 -G378 -V097"
   },
   {
    "src": "el",
@@ -1008,7 +1063,7 @@
    "local": "mus_hoenn_slateport",
    "lconst": "MUS_HOENN_SLATEPORT",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/Pokemon_Emerald_Legacy/sound/songs/midi/mus_slateport.mid",
-   "flags": "-E -R50 -G378 -V070"
+   "flags": "-E -R50 -G379 -V070"
   },
   {
    "src": "el",
@@ -1017,7 +1072,7 @@
    "local": "mus_hoenn_trick_house",
    "lconst": "MUS_HOENN_TRICK_HOUSE",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/Pokemon_Emerald_Legacy/sound/songs/midi/mus_trick_house.mid",
-   "flags": "-E -R50 -G379 -V070"
+   "flags": "-E -R50 -G380 -V070"
   },
   {
    "src": "el",
@@ -1026,7 +1081,7 @@
    "local": "mus_hoenn_route113",
    "lconst": "MUS_HOENN_ROUTE113",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/Pokemon_Emerald_Legacy/sound/songs/midi/mus_route113.mid",
-   "flags": "-E -R50 -G380 -V084"
+   "flags": "-E -R50 -G381 -V084"
   },
   {
    "src": "el",
@@ -1035,7 +1090,7 @@
    "local": "mus_hoenn_route119",
    "lconst": "MUS_HOENN_ROUTE119",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/Pokemon_Emerald_Legacy/sound/songs/midi/mus_route119.mid",
-   "flags": "-E -R50 -G381 -V096"
+   "flags": "-E -R50 -G382 -V096"
   },
   {
    "src": "el",
@@ -1044,7 +1099,7 @@
    "local": "mus_hoenn_route120",
    "lconst": "MUS_HOENN_ROUTE120",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/Pokemon_Emerald_Legacy/sound/songs/midi/mus_route120.mid",
-   "flags": "-E -R50 -G382 -V080"
+   "flags": "-E -R50 -G383 -V080"
   },
   {
    "src": "el",
@@ -1053,7 +1108,7 @@
    "local": "mus_hoenn_route122",
    "lconst": "MUS_HOENN_ROUTE122",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/Pokemon_Emerald_Legacy/sound/songs/midi/mus_route122.mid",
-   "flags": "-E -R50 -G383 -V080"
+   "flags": "-E -R50 -G384 -V080"
   },
   {
    "src": "hns",
@@ -1062,7 +1117,7 @@
    "local": "mus_hg_rock_tunnel",
    "lconst": "MUS_HG_ROCK_TUNNEL",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/pokemonHnS/sound/songs/midi/mus_hg_rock_tunnel.mid",
-   "flags": "-E -R0 -G347 -V079"
+   "flags": "-E -R0 -G348 -V079"
   },
   {
    "src": "hns",
@@ -1071,7 +1126,7 @@
    "local": "mus_hg_ruins_of_alph",
    "lconst": "MUS_HG_RUINS_OF_ALPH",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/pokemonHnS/sound/songs/midi/mus_hg_ruins_of_alph.mid",
-   "flags": "-E -R0 -G347 -V093"
+   "flags": "-E -R0 -G348 -V093"
   },
   {
    "src": "el",
@@ -1089,7 +1144,7 @@
    "local": "mus_hoenn_oceanic_museum",
    "lconst": "MUS_HOENN_OCEANIC_MUSEUM",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/Pokemon_Emerald_Legacy/sound/songs/midi/mus_oceanic_museum.mid",
-   "flags": "-E -R50 -G384 -V080"
+   "flags": "-E -R50 -G385 -V080"
   },
   {
    "src": "el",
@@ -1098,7 +1153,16 @@
    "local": "mus_hoenn_sootopolis",
    "lconst": "MUS_HOENN_SOOTOPOLIS",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/Pokemon_Emerald_Legacy/sound/songs/midi/mus_sootopolis.mid",
-   "flags": "-E -R50 -G385 -V062"
+   "flags": "-E -R50 -G386 -V062"
+  },
+  {
+   "src": "el",
+   "const": "MUS_ABANDONED_SHIP",
+   "base": "mus_abandoned_ship",
+   "local": "mus_hoenn_abandoned_ship",
+   "lconst": "MUS_HOENN_ABANDONED_SHIP",
+   "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/Pokemon_Emerald_Legacy/sound/songs/midi/mus_abandoned_ship.mid",
+   "flags": "-E -R50 -G387 -V080"
   },
   {
    "src": "hns",
@@ -1107,7 +1171,7 @@
    "local": "mus_hg_sprout_tower",
    "lconst": "MUS_HG_SPROUT_TOWER",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/pokemonHnS/sound/songs/midi/mus_hg_sprout_tower.mid",
-   "flags": "-E -R0 -G347 -V062"
+   "flags": "-E -R0 -G348 -V062"
   },
   {
    "src": "el",
@@ -1116,7 +1180,7 @@
    "local": "mus_hoenn_verdanturf",
    "lconst": "MUS_HOENN_VERDANTURF",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/Pokemon_Emerald_Legacy/sound/songs/midi/mus_verdanturf.mid",
-   "flags": "-E -R50 -G386 -V090"
+   "flags": "-E -R50 -G388 -V090"
   },
   {
    "src": "hns",
@@ -1125,7 +1189,7 @@
    "local": "mus_hg_vs_wild",
    "lconst": "MUS_HG_VS_WILD",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/pokemonHnS/sound/songs/midi/mus_hg_vs_wild.mid",
-   "flags": "-E -R0 -G347 -V110"
+   "flags": "-E -R0 -G348 -V110"
   },
   {
    "src": "hns",
@@ -1134,7 +1198,7 @@
    "local": "mus_hg_vs_trainer",
    "lconst": "MUS_HG_VS_TRAINER",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/pokemonHnS/sound/songs/midi/mus_hg_vs_trainer.mid",
-   "flags": "-E -R0 -G347 -V111"
+   "flags": "-E -R0 -G348 -V111"
   },
   {
    "src": "hns",
@@ -1143,7 +1207,7 @@
    "local": "mus_hg_vs_gym_leader",
    "lconst": "MUS_HG_VS_GYM_LEADER",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/pokemonHnS/sound/songs/midi/mus_hg_vs_gym_leader.mid",
-   "flags": "-E -R0 -G347 -V108"
+   "flags": "-E -R0 -G348 -V108"
   },
   {
    "src": "hns",
@@ -1152,7 +1216,7 @@
    "local": "mus_hg_victory_wild",
    "lconst": "MUS_HG_VICTORY_WILD",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/pokemonHnS/sound/songs/midi/mus_hg_victory_wild.mid",
-   "flags": "-E -R0 -G347 -V110"
+   "flags": "-E -R0 -G348 -V110"
   },
   {
    "src": "hns",
@@ -1161,7 +1225,7 @@
    "local": "mus_hg_victory_trainer",
    "lconst": "MUS_HG_VICTORY_TRAINER",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/pokemonHnS/sound/songs/midi/mus_hg_victory_trainer.mid",
-   "flags": "-E -R0 -G347 -V110"
+   "flags": "-E -R0 -G348 -V110"
   },
   {
    "src": "hns",
@@ -1170,7 +1234,7 @@
    "local": "mus_hg_victory_gym_leader",
    "lconst": "MUS_HG_VICTORY_GYM_LEADER",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/pokemonHnS/sound/songs/midi/mus_hg_victory_gym_leader.mid",
-   "flags": "-E -R0 -G347 -V102"
+   "flags": "-E -R0 -G348 -V102"
   },
   {
    "src": "hns",
@@ -1179,7 +1243,7 @@
    "local": "mus_hg_vs_rocket",
    "lconst": "MUS_HG_VS_ROCKET",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/pokemonHnS/sound/songs/midi/mus_hg_vs_rocket.mid",
-   "flags": "-E -R0 -G347 -V102"
+   "flags": "-E -R0 -G348 -V102"
   },
   {
    "src": "hns",
@@ -1188,7 +1252,7 @@
    "local": "mus_hg_vs_champion",
    "lconst": "MUS_HG_VS_CHAMPION",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/pokemonHnS/sound/songs/midi/mus_hg_vs_champion.mid",
-   "flags": "-E -R0 -G347 -V113"
+   "flags": "-E -R0 -G348 -V113"
   },
   {
    "src": "el",
@@ -1197,7 +1261,7 @@
    "local": "mus_hoenn_vs_wild",
    "lconst": "MUS_HOENN_VS_WILD",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/Pokemon_Emerald_Legacy/sound/songs/midi/mus_vs_wild.mid",
-   "flags": "-E -R50 -G387 -V080 -P1"
+   "flags": "-E -R50 -G389 -V080 -P1"
   },
   {
    "src": "el",
@@ -1242,7 +1306,7 @@
    "local": "mus_hoenn_victory_gym_leader",
    "lconst": "MUS_HOENN_VICTORY_GYM_LEADER",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/Pokemon_Emerald_Legacy/sound/songs/midi/mus_victory_gym_leader.mid",
-   "flags": "-E -R50 -G388 -V080"
+   "flags": "-E -R50 -G390 -V080"
   },
   {
    "src": "el",
@@ -1251,7 +1315,7 @@
    "local": "mus_hoenn_vs_champion",
    "lconst": "MUS_HOENN_VS_CHAMPION",
    "mid": "/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/Pokemon_Emerald_Legacy/sound/songs/midi/mus_vs_champion.mid",
-   "flags": "-E -R50 -G389 -V080 -P1"
+   "flags": "-E -R50 -G391 -V080 -P1"
   }
  ]
 }

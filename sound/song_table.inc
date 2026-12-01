@@ -347,6 +347,7 @@ gSongTable::
 	song mus_slow_pallet, 0, 0
 	song mus_teachy_tv_menu, 0, 0
 @ ---- ported music (tools_hns/music/port_music.py) ----
+	song mus_hoenn_sealed_chamber, 0, 0
 	song mus_hg_azalea, 0, 0
 	song mus_hg_gym, 0, 0
 	song mus_hg_poke_mart, 0, 0
@@ -382,6 +383,8 @@ gSongTable::
 	song mus_hg_rocket_takeover, 0, 0
 	song mus_hoenn_safari_zone, 0, 0
 	song mus_hg_ice_path, 0, 0
+	song mus_hg_safari_zone_gate, 0, 0
+	song mus_hg_safari_zone, 0, 0
 	song mus_hoenn_oldale, 0, 0
 	song mus_hoenn_lilycove, 0, 0
 	song mus_hoenn_contest_lobby, 0, 0
@@ -414,6 +417,7 @@ gSongTable::
 	song mus_hoenn_school, 0, 0
 	song mus_hoenn_oceanic_museum, 0, 0
 	song mus_hoenn_sootopolis, 0, 0
+	song mus_hoenn_abandoned_ship, 0, 0
 	song mus_hg_sprout_tower, 0, 0
 	song mus_hoenn_verdanturf, 0, 0
 	song mus_hg_vs_wild, 0, 0
