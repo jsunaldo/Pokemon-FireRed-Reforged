@@ -329,10 +329,9 @@ Route14_Text_BeckRematchIntro::
 	.string "Just holding them is useless.$"
 
 Route14_Text_MarlonRematchIntro::
-	.string "Have you taught your bird POKéMON\n"
-	.string "how to FLY?\p"
-	.string "You'll be able to soar with it into\n"
-	.string "the sky! Give it a try.$"
+	.string "Have you tried the FLY WHISTLE?\p"
+	.string "You'll be able to soar into the\n"
+	.string "sky! Give it a try.$"
 
 Route14_Text_DonaldRematchIntro::
 	.string "The legend of the winged mirages…\n"
