@@ -158,6 +158,7 @@ void TryShowChampionAce(void);
 void MoveFollowerPokemon(u8 direction, u8 speed);
 void UpdateFollowerPokemonVisibility(void);
 void HideFollowerPokemon(void);
+void MoveFollowerOutOfTrainerPath(struct ObjectEvent *trainer, u8 steps);
 void CameraObjectSetFollowedObjectId(u8 objectId);
 void UnfreezeObjectEvents(void);
 u8 GetSlideMovementAction(u32);

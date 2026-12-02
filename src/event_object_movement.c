@@ -9887,6 +9887,82 @@ void HideFollowerPokemon(void)
     ObjectEventClearHeldMovementIfFinished(follower);
 }
 
+// A trainer that has spotted the player walks (without collision checks) from its
+// tile to the tile next to the player, so the visible follower must not be on that
+// stretch. Called when the trainer spots the player, before the walk starts.
+// Preferred: the follower steps one tile sideways (perpendicular to the approach)
+// onto a tile that passes the normal collision rules. Fallback: it is hidden and
+// re-emerges on the player's next on-foot step (MoveFollowerPokemon snaps it onto
+// the player's tile when !shown), so after the battle it comes back cleanly.
+// trainer = the approaching trainer, steps = number of tiles it will walk.
+void MoveFollowerOutOfTrainerPath(struct ObjectEvent *trainer, u8 steps)
+{
+    struct ObjectEvent *follower = GetFollowerObject();
+    s16 px, py, fx, fy, x, y, sx, sy;
+    u8 dir, side, i, sideDir[2];
+    bool8 onPath = FALSE;
+
+    if (follower == NULL || follower->invisible || steps == 0)
+        return;
+
+    PlayerGetDestCoords(&px, &py);
+    if (trainer->currentCoords.y == py)
+        dir = (px > trainer->currentCoords.x) ? DIR_EAST : DIR_WEST;
+    else
+        dir = (py > trainer->currentCoords.y) ? DIR_SOUTH : DIR_NORTH;
+
+    // Tiles the trainer will occupy: the `steps` tiles after its own.
+    x = trainer->currentCoords.x;
+    y = trainer->currentCoords.y;
+    for (i = 0; i < steps; i++)
+    {
+        MoveCoords(dir, &x, &y);
+        fx = follower->currentCoords.x;
+        fy = follower->currentCoords.y;
+        if ((fx == x && fy == y) || (follower->previousCoords.x == x && follower->previousCoords.y == y))
+            onPath = TRUE;
+    }
+    if (!onPath)
+        return;
+
+    // Only step aside if the follower is standing still on its tile.
+    ObjectEventClearHeldMovementIfFinished(follower);
+    if (!ObjectEventIsMovementOverridden(follower) && !follower->heldMovementActive
+     && follower->currentCoords.x == follower->previousCoords.x
+     && follower->currentCoords.y == follower->previousCoords.y)
+    {
+        if (dir == DIR_EAST || dir == DIR_WEST)
+        {
+            sideDir[0] = DIR_NORTH;
+            sideDir[1] = DIR_SOUTH;
+        }
+        else
+        {
+            sideDir[0] = DIR_WEST;
+            sideDir[1] = DIR_EAST;
+        }
+        for (side = 0; side < 2; side++)
+        {
+            sx = follower->currentCoords.x;
+            sy = follower->currentCoords.y;
+            MoveCoords(sideDir[side], &sx, &sy);
+            if (GetCollisionAtCoords(follower, sx, sy, sideDir[side]) == COLLISION_NONE
+             && !(sx == px && sy == py)
+             && !MetatileBehavior_IsSurfable(MapGridGetMetatileBehaviorAt(sx, sy))
+             && !IsFollowerHidingTile(MapGridGetMetatileBehaviorAt(sx, sy))
+             && !MetatileBehavior_IsJumpEast(MapGridGetMetatileBehaviorAt(sx, sy))
+             && !MetatileBehavior_IsJumpWest(MapGridGetMetatileBehaviorAt(sx, sy))
+             && !MetatileBehavior_IsJumpNorth(MapGridGetMetatileBehaviorAt(sx, sy))
+             && !MetatileBehavior_IsJumpSouth(MapGridGetMetatileBehaviorAt(sx, sy)))
+            {
+                ObjectEventSetHeldMovement(follower, GetWalkNormalMovementAction(sideDir[side]));
+                return;
+            }
+        }
+    }
+    HideFollowerPokemon(); // no free side tile: tuck it away until the player's next step
+}
+
 // Hooked from the player-avatar transition handler so mounting a bike or starting
 // to surf hides the follower immediately, even while standing still.
 void UpdateFollowerPokemonVisibility(void)

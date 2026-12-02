@@ -114,6 +114,7 @@ static bool8 CheckTrainer(u8 trainerObjId)
         if (script[1] == TRAINER_BATTLE_DOUBLE && GetMonsStateToDoubles())
             return FALSE;
         ConfigureAndSetUpOneTrainerBattle(trainerObjId, script);
+        MoveFollowerOutOfTrainerPath(&gObjectEvents[trainerObjId], approachDistance - 1); // keep the follower off the walk-up path
         TrainerApproachPlayer(&gObjectEvents[trainerObjId], approachDistance - 1);
         return TRUE;
     }
