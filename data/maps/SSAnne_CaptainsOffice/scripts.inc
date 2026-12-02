@@ -16,6 +16,7 @@ SSAnne_CaptainsOffice_EventScript_Captain::
 	waitmovement 0
 	msgbox SSAnne_CaptainsOffice_Text_ThankYouHaveHMForCut
 	giveitem_msg SSAnne_CaptainsOffice_Text_ObtainedHM01FromCaptain, ITEM_HM01, 1, MUS_OBTAIN_KEY_ITEM
+	msgbox SSAnne_CaptainsOffice_Text_TakeMyOldMachete
 	givefieldtool ITEM_MACHETE
 	msgbox SSAnne_CaptainsOffice_Text_ExplainCut
 	setflag FLAG_GOT_HM01

@@ -25,10 +25,19 @@ SSAnne_CaptainsOffice_Text_ObtainedHM01FromCaptain::
     .string "{PLAYER} obtained HM01\n"
     .string "from the CAPTAIN!$"
 
+SSAnne_CaptainsOffice_Text_TakeMyOldMachete::
+    .string "Oh, and one more thing!\p"
+    .string "Long before I found that HM,\n"
+    .string "I mastered CUT with this old\l"
+    .string "MACHETE of mine.\p"
+    .string "A true CUT master shares his\n"
+    .string "tools. Take it, too!$"
+
 SSAnne_CaptainsOffice_Text_ExplainCut::
-    .string "Using CUT, you can chop down\n"
-    .string "small trees.\p"
-    .string "Why not try it with the trees\n"
+    .string "With the MACHETE, you can chop\n"
+    .string "down small trees yourself.\p"
+    .string "No POKéMON has to know CUT!\p"
+    .string "Why not try it on the trees\n"
     .string "around VERMILION CITY?$"
 
 SSAnne_CaptainsOffice_Text_SSAnneWillSetSailSoon::
