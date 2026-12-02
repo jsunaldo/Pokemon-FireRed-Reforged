@@ -7,6 +7,8 @@ PalletTown_MapScripts::
 
 PalletTown_OnTransition::
 	setworldmapflag FLAG_WORLD_MAP_PALLET_TOWN
+	setflag FLAG_HIDE_PALLET_MOM
+	call_if_unset FLAG_SYS_B_DASH, PalletTown_EventScript_TryArmMomShoes
 	call_if_set FLAG_PALLET_LADY_NOT_BLOCKING_SIGN, PalletTown_EventScript_TryReadySignLady
 	call_if_eq VAR_MAP_SCENE_PALLET_TOWN_SIGN_LADY, 0, PalletTown_EventScript_SetSignLadyPos
 	call_if_eq VAR_MAP_SCENE_PALLET_TOWN_SIGN_LADY, 1, PalletTown_EventScript_SetSignLadyDone
@@ -36,6 +38,7 @@ PalletTown_EventScript_MoveSignLadyToRouteEntrance::
 
 PalletTown_OnFrame::
 	map_script_2 VAR_MAP_SCENE_PALLET_TOWN_OAK, 2, PalletTown_EventScript_OakRatingScene
+	map_script_2 VAR_TEMP_3, 1, PalletTown_EventScript_MomRunningShoes
 	.2byte 0
 
 @ Oak approaches player after exiting their house post Elite Four to check if they should receieve the National Dex
@@ -540,3 +543,108 @@ PalletTown_EventScript_NuzlockeHelperDone::
 	msgbox PalletTown_Text_NuzlockeHelperGoodbye
 	release
 	end
+
+@ v3: Mom gives the RUNNING SHOES the first time the player steps out of Oak's lab with a Pokemon
+@ (they used to come from Oak's aide in Pewter after Brock; that aide now only appears on saves without them).
+PalletTown_EventScript_TryArmMomShoes::
+	goto_if_unset FLAG_SYS_POKEMON_GET, EventScript_Return
+	setvar VAR_TEMP_3, 1
+	return
+
+PalletTown_EventScript_MomRunningShoes::
+	setvar VAR_TEMP_3, 0
+	getplayerxy VAR_0x8004, VAR_0x8005
+	goto_if_ne VAR_0x8004, 16, PalletTown_EventScript_MomShoesEnd
+	goto_if_ne VAR_0x8005, 14, PalletTown_EventScript_MomShoesEnd
+	lockall
+	special HideFollowerPokemon
+	opendoor 6, 7
+	waitdooranim
+	clearflag FLAG_HIDE_PALLET_MOM
+	addobject LOCALID_PALLET_MOM
+	applymovement LOCALID_PALLET_MOM, PalletTown_Movement_MomExitHouse
+	waitmovement 0
+	closedoor 6, 7
+	waitdooranim
+	textcolor NPC_TEXT_COLOR_FEMALE
+	msgbox PalletTown_Text_MomWaitUp
+	closemessage
+	applymovement LOCALID_PALLET_MOM, PalletTown_Movement_MomWalkToLab
+	waitmovement 0
+	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterLeft
+	waitmovement 0
+	msgbox PalletTown_Text_MomYoullNeedThese
+	textcolor NPC_TEXT_COLOR_NEUTRAL
+	playfanfare MUS_OBTAIN_KEY_ITEM
+	message PalletTown_Text_ReceivedRunningShoesFromMom
+	waitmessage
+	waitfanfare
+	msgbox PalletTown_Text_SwitchedShoesWithRunningShoes
+	special DisableMsgBoxWalkaway
+	signmsg
+	msgbox PalletTown_Text_ExplainRunningShoes
+	normalmsg
+	setflag FLAG_SYS_B_DASH
+	textcolor NPC_TEXT_COLOR_FEMALE
+	msgbox PalletTown_Text_MomCheerForYou
+	closemessage
+	applymovement LOCALID_PALLET_MOM, PalletTown_Movement_MomWalkHome
+	waitmovement 0
+	opendoor 6, 7
+	waitdooranim
+	applymovement LOCALID_PALLET_MOM, PalletTown_Movement_MomEnterHouse
+	waitmovement 0
+	removeobject LOCALID_PALLET_MOM
+	closedoor 6, 7
+	waitdooranim
+	releaseall
+	end
+
+PalletTown_EventScript_MomShoesEnd::
+	end
+
+PalletTown_Movement_MomExitHouse::
+	walk_down
+	step_end
+
+@ (6,8) -> (6,9) -> (12,9) -> (12,14) -> (15,14), beside the player at the lab door
+PalletTown_Movement_MomWalkToLab::
+	walk_down
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_right
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	walk_right
+	walk_right
+	walk_right
+	step_end
+
+PalletTown_Movement_MomWalkHome::
+	walk_left
+	walk_left
+	walk_left
+	walk_up
+	walk_up
+	walk_up
+	walk_up
+	walk_up
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_up
+	step_end
+
+PalletTown_Movement_MomEnterHouse::
+	walk_up
+	set_invisible
+	step_end

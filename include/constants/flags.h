@@ -2074,6 +2074,8 @@
 #define FLAG_JHID_SPACE_ASTEROID_01                  FLAG_EXT_GENERAL(1803) // hidden STARDUST, landing shelf
 #define FLAG_SPACE_SEEN_LAUNCH_INTRO                 FLAG_EXT_GENERAL(1804) // the Space Center scientist has explained the launch once
 
+#define FLAG_HIDE_PALLET_MOM                         FLAG_EXT_GENERAL(1860) // Mom's outdoor object for the RUNNING SHOES scene in Pallet Town (hidden except during it)
+
 // ---- v3-legend-scenes flags (FLAG_EXT_GENERAL 2000..2047): "this legendary's full entrance scene has played once"; later tries get the short version ----
 #define FLAG_LSCENE_RAIKOU                           FLAG_EXT_GENERAL(2000)
 #define FLAG_LSCENE_ENTEI                            FLAG_EXT_GENERAL(2001)

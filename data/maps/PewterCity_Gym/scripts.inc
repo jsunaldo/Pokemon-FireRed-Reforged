@@ -17,6 +17,7 @@ PewterCity_Gym_EventScript_DefeatedBrock::
 	setvar VAR_MAP_SCENE_PEWTER_CITY, 1
 	setflag FLAG_HIDE_PEWTER_CITY_GYM_GUIDE
 	clearflag FLAG_HIDE_PEWTER_CITY_RUNNING_SHOES_GUY
+	call_if_set FLAG_SYS_B_DASH, PewterCity_Gym_EventScript_SkipShoesAide
 	set_gym_trainers 1
 	goto PewterCity_Gym_EventScript_GiveTM39
 	end
@@ -133,3 +134,9 @@ PewterCity_Gym_EventScript_BrockRematchChoice::
 	msgbox PewterCity_Gym_Text_BrockRematchPost
 	release
 	end
+
+@ v3: Mom gives the RUNNING SHOES in Pallet Town, so Oak's aide only comes to Pewter for saves without them.
+PewterCity_Gym_EventScript_SkipShoesAide::
+	setvar VAR_MAP_SCENE_PEWTER_CITY, 2
+	setflag FLAG_HIDE_PEWTER_CITY_RUNNING_SHOES_GUY
+	return

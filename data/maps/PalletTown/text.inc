@@ -90,3 +90,30 @@ PalletTown_Text_NuzlockeHelperEverything::
     .string "MASTER BALLS, FULL RESTORES,\l"
     .string "MAX REPELS and MAX ELIXIRS are\l"
     .string "all stocked up to 999!$"
+
+PalletTown_Text_MomWaitUp::
+    .string "MOM: {PLAYER}!\n"
+    .string "Wait up, honey!$"
+
+PalletTown_Text_MomYoullNeedThese::
+    .string "MOM: Oh! A POKéMON of your very\n"
+    .string "own! I'm so proud of you!\p"
+    .string "If you're heading out on a\n"
+    .string "journey, you'll need these.$"
+
+PalletTown_Text_ReceivedRunningShoesFromMom::
+    .string "{PLAYER} received the\n"
+    .string "RUNNING SHOES from MOM.$"
+
+PalletTown_Text_SwitchedShoesWithRunningShoes::
+    .string "{PLAYER} switched shoes with the\n"
+    .string "RUNNING SHOES.$"
+
+PalletTown_Text_ExplainRunningShoes::
+    .string "Press the B Button to run.\n"
+    .string "But only where there's room to run!$"
+
+PalletTown_Text_MomCheerForYou::
+    .string "MOM: Remember, I'll always cheer\n"
+    .string "for you! Don't ever give up!\p"
+    .string "Come home and visit sometimes!$"
