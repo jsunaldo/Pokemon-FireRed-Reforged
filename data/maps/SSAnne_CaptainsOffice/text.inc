@@ -36,9 +36,7 @@ SSAnne_CaptainsOffice_Text_TakeMyOldMachete::
 SSAnne_CaptainsOffice_Text_ExplainCut::
     .string "With the MACHETE, you can chop\n"
     .string "down small trees yourself.\p"
-    .string "No POKéMON has to know CUT!\p"
-    .string "Why not try it on the trees\n"
-    .string "around VERMILION CITY?$"
+    .string "No POKéMON has to know CUT!$"
 
 SSAnne_CaptainsOffice_Text_SSAnneWillSetSailSoon::
     .string "CAPTAIN: …Whew!\p"
