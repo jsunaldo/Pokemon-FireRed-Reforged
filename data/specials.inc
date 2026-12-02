@@ -435,6 +435,10 @@ gSpecials::
 	def_special Script_HasEnoughBerryPowder
 	def_special Script_TakeBerryPowder
 	def_special PrintPlayerBerryPowderAmount
+	def_special ChooseBerryToCrush
+	def_special GetCrushBerryChoice
+	def_special CrushBerriesForPowder
+	def_special BufferJarPowder
 	def_special DoPokemonLeagueLightingEffect
 	def_special ShowBerryCrushRankings
 	def_special CapeBrinkGetMoveToTeachLeadPokemon

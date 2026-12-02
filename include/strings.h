@@ -484,6 +484,7 @@ extern const u8 gCreditsString_Akira_Kinashi[];
 // berry_pouch
 extern const u8 gText_TheStrVar1CantBeHeldHere[];
 extern const u8 gText_TossOutHowManyStrVar1s[];
+extern const u8 gText_CrushHowManyStrVar1s[];
 extern const u8 gText_ThrewAwayStrVar2StrVar1s[];
 extern const u8 gText_ThrowAwayStrVar2OfThisItemQM[];
 extern const u8 gText_BerryPouch[];

@@ -547,6 +547,16 @@ static const struct MenuAction sMultichoiceList_NuzlockeItems[] = {
     { gText_Exit }
 };
 
+static const u8 sText_CrushBerries[] = _("CRUSH BERRIES");
+static const u8 sText_CancelCaps[] = _("CANCEL");
+static const u8 sText_ExchangePowder[] = _("EXCHANGE POWDER");
+
+static const struct MenuAction sMultichoiceList_BerryCrusher[] = {
+    { sText_CrushBerries },
+    { sText_ExchangePowder },
+    { sText_CancelCaps }
+};
+
 #include "data/script_menu_trick_house.h"
 
 static const struct MultichoiceListStruct sMultichoiceLists[] = {
@@ -618,6 +628,7 @@ static const struct MultichoiceListStruct sMultichoiceLists[] = {
     [MULTICHOICE_NUZLOCKE_ITEMS]                             = MULTICHOICE(sMultichoiceList_NuzlockeItems),
     [MULTICHOICE_GOLDENROD_ELEVATOR]                         = MULTICHOICE(sMultichoiceList_GoldenrodElevator),
     [MULTICHOICE_SAFARI_MODE]                                = MULTICHOICE(sMultichoiceList_SafariMode),
+    [MULTICHOICE_BERRY_CRUSHER]                              = MULTICHOICE(sMultichoiceList_BerryCrusher),
     TRICK_QUIZ_MULTICHOICE_ENTRIES
 };
 

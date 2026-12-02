@@ -4,7 +4,7 @@ CeruleanCity_House5_MapScripts::
 CeruleanCity_House5_EventScript_BerryPowderMan::
 	lock
 	faceplayer
-	goto_if_set FLAG_GOT_POWDER_JAR, CeruleanCity_House5_EventScript_AskToExchangePowder
+	goto_if_set FLAG_GOT_POWDER_JAR, CeruleanCity_House5_EventScript_JarMenu
 	msgbox CeruleanCity_House1_Text_AnyInterestInBerries, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, CeruleanCity_House5_EventScript_NoInterestInBerries
 	goto_if_unset FLAG_SYS_GOT_BERRY_POUCH, CeruleanCity_House5_EventScript_NoBerries
@@ -23,6 +23,57 @@ CeruleanCity_House5_EventScript_NoBerries::
 
 CeruleanCity_House5_EventScript_NoInterestInBerries::
 	msgbox CeruleanCity_House1_Text_TakeInterestInAllSortsOfThings
+	release
+	end
+
+CeruleanCity_House5_EventScript_JarMenu::
+	message CeruleanCity_House5_Text_WhatShallIDo
+	waitmessage
+	multichoice 0, 0, MULTICHOICE_BERRY_CRUSHER, FALSE
+	switch VAR_RESULT
+	case 0, CeruleanCity_House5_EventScript_CrushBerries
+	case 1, CeruleanCity_House5_EventScript_AskToExchangePowder
+	msgbox CeruleanCity_House5_Text_ComeAgain
+	release
+	end
+
+CeruleanCity_House5_EventScript_CrushBerries::
+	specialvar VAR_RESULT, HasAtLeastOneBerry
+	goto_if_eq VAR_RESULT, FALSE, CeruleanCity_House5_EventScript_NoBerriesToCrush
+	msgbox CeruleanCity_House5_Text_WhichBerry
+	special ChooseBerryToCrush
+	waitstate
+	specialvar VAR_RESULT, GetCrushBerryChoice
+	goto_if_eq VAR_RESULT, 0, CeruleanCity_House5_EventScript_JarMenu
+	specialvar VAR_RESULT, CrushBerriesForPowder
+	goto_if_eq VAR_RESULT, 0, CeruleanCity_House5_EventScript_JarFull
+	msgbox CeruleanCity_House5_Text_CrushedBerries
+	goto_if_eq VAR_0x8006, 1, CeruleanCity_House5_EventScript_JarNearlyFull
+	goto CeruleanCity_House5_EventScript_CrushAgainAsk
+	end
+
+CeruleanCity_House5_EventScript_JarNearlyFull::
+	msgbox CeruleanCity_House5_Text_JarNearlyFull
+	goto CeruleanCity_House5_EventScript_CrushAgainAsk
+	end
+
+CeruleanCity_House5_EventScript_CrushAgainAsk::
+	special DisplayBerryPowderVendorMenu
+	special BufferJarPowder
+	msgbox CeruleanCity_House5_Text_YouNowHaveCrushMore, MSGBOX_YESNO
+	special RemoveBerryPowderVendorMenu
+	goto_if_eq VAR_RESULT, YES, CeruleanCity_House5_EventScript_CrushBerries
+	msgbox CeruleanCity_House5_Text_ComeAgain
+	release
+	end
+
+CeruleanCity_House5_EventScript_JarFull::
+	msgbox CeruleanCity_House5_Text_JarFull
+	release
+	end
+
+CeruleanCity_House5_EventScript_NoBerriesToCrush::
+	msgbox CeruleanCity_House5_Text_NoBerriesToCrush
 	release
 	end
 
