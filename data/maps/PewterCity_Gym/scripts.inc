@@ -52,6 +52,7 @@ PewterCity_Gym_EventScript_GymGuy::
 
 PewterCity_Gym_EventScript_GymGuyPostVictory::
 	msgbox PewterCity_Gym_Text_YoureChampMaterial
+	msgbox PewterCity_Gym_Text_LeadersMatchYourBadges
 	release
 	end
 
@@ -66,6 +67,7 @@ PewterCity_Gym_EventScript_GymGuyDontTakeMeToTop::
 	end
 
 PewterCity_Gym_EventScript_GymGuyAdvice::
+	msgbox PewterCity_Gym_Text_LeadersMatchYourBadges
 	msgbox PewterCity_Gym_Text_TryDifferentPartyOrders
 	release
 	end

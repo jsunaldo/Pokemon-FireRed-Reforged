@@ -27,10 +27,10 @@ PewterCity_Gym_Text_BrockDefeat::
     .string "from BROCK!{PAUSE_MUSIC}{PLAY_BGM}{MUS_OBTAIN_BADGE}{PAUSE 0xFE}{PAUSE 0x56}{RESUME_MUSIC}\p"
     .string "{FONT_MALE}Just having the BOULDERBADGE makes\n"
     .string "your POKéMON more powerful.\p"
-    .string "It also enables the use of the\n"
-    .string "move FLASH outside of battle.\p"
-    .string "Of course, a POKéMON must know the\n"
-    .string "move FLASH to use it.$"
+    .string "It also lets you use the LANTERN\n"
+    .string "outside of battle.\p"
+    .string "It lights up dark caves. No\n"
+    .string "POKéMON needs to know FLASH!$"
 
 PewterCity_Gym_Text_TakeThisWithYou::
     .string "Wait!\n"
@@ -91,6 +91,16 @@ PewterCity_Gym_Text_LetMeTakeYouToTheTop::
 PewterCity_Gym_Text_LetsGetHappening::
     .string "All right!\n"
     .string "Let's get happening!$"
+
+PewterCity_Gym_Text_LeadersMatchYourBadges::
+    .string "GYM LEADERS are some of the\n"
+    .string "strongest TRAINERS in the world.\p"
+    .string "They pick their teams to match\n"
+    .string "the number of BADGES you hold.\p"
+    .string "BROCK goes easy on a TRAINER\n"
+    .string "going for a first BADGE.\p"
+    .string "Come back with more BADGES, and\n"
+    .string "his POKéMON will be much stronger!$"
 
 PewterCity_Gym_Text_TryDifferentPartyOrders::
     .string "The first POKéMON out in a match is\n"
