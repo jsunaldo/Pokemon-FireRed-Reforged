@@ -133,10 +133,14 @@ VermilionCity_Text_Route2AideHasPackageForYou::
 VermilionCity_Text_OfficerJennyGreeting::
     .string "This is OFFICER JENNY, keeping\n"
     .string "the peace in VERMILION CITY.\p"
-    .string "The force trains hard for any\n"
-    .string "trouble. Come find me once you've\l"
-    .string "become the CHAMPION--I'll test\l"
-    .string "how strong you've really gotten.$"
+    .string "My SQUIRTLE SQUAD used to be a\n"
+    .string "gang of troublemakers.\p"
+    .string "Now they're the city's fire\n"
+    .string "brigade, and their leader grew\l"
+    .string "into a mighty BLASTOISE.\p"
+    .string "We don't spar with rookies,\n"
+    .string "though. Take the LEAGUE's top\l"
+    .string "spot, and then we'll talk.$"
 
 VermilionCity_Text_OfficerJennyIntro::
     .string "So the new CHAMPION walks my\n"
