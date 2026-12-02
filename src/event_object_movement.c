@@ -6,6 +6,7 @@
 #include "field_control_avatar.h"
 #include "field_effect.h"
 #include "field_effect_helpers.h"
+#include "field_weather.h"
 #include "field_player_avatar.h"
 #include "fieldmap.h"
 #include "metatile_behavior.h"
@@ -529,6 +530,7 @@ static const u8 gInitialMovementTypeFacingDirections[MOVEMENT_TYPES_COUNT] = {
 #define OBJ_EVENT_PAL_TAG_OFFICER_JENNY 0x113c // FRLG Legacy: dedicated navy-blue OW palette (loaded via the ace hook)
 #define OBJ_EVENT_PAL_TAG_JANINE 0x113d // FRLG Legacy: Janine purple OW palette (loaded via the ace hook)
 #define OBJ_EVENT_PAL_TAG_FOLLOWER 0x1140 // following Pokémon; its 16 colors are rewritten per species at runtime
+#define OBJ_EVENT_PAL_TAG_FOLLOWER_REFLECTION 0x11E0 // water-tinted copy of the follower palette, built at runtime (never in the palette table)
 #define OBJ_EVENT_PAL_TAG_SS_ANNE                     0x1115
 #define OBJ_EVENT_PAL_TAG_RS_PLAYER_UNDERWATER        0x1116
 #define OBJ_EVENT_PAL_TAG_RS_KYOGRE                   0x1117
@@ -2430,6 +2432,61 @@ void LoadSpecialObjectReflectionPalette(u16 tag, u8 slot)
 static u8 GetReflectionEffectPaletteSlot(u8 slot)
 {
     return gReflectionEffectPaletteMap[slot];
+}
+
+// The follower's palette lives in a dynamic slot (>= OBJ_PALSLOT_COUNT) that is
+// rewritten per species, so it has no entry in gReflectionEffectPaletteMap (which
+// only covers the 12 reserved slots; any other slot reads as 0 = the player's
+// palette). Build its reflection palette from the follower's current colors:
+// each color pulled one third of the way toward water blue, the same
+// pale-blue cast the NPC reflection palettes have. The result lives in its own
+// dynamic slot and is rebuilt whenever the follower's colors change (species swap).
+static u16 sFollowerReflectionSrc[16];
+
+static u8 UpdateFollowerReflectionPalette(u8 mainSlot)
+{
+    u16 tinted[16];
+    const u16 *src = &gPlttBufferUnfaded[OBJ_PLTT_ID(mainSlot)];
+    u8 i;
+    u8 slot = IndexOfSpritePaletteTag(OBJ_EVENT_PAL_TAG_FOLLOWER_REFLECTION);
+
+    if (slot == 0xFF)
+    {
+        slot = AllocSpritePalette(OBJ_EVENT_PAL_TAG_FOLLOWER_REFLECTION);
+        if (slot == 0xFF)
+            return mainSlot; // no free palette: fall back to the follower's own colors
+        sFollowerReflectionSrc[0] = ~src[0]; // force a build below
+    }
+    else if (memcmp(src, sFollowerReflectionSrc, sizeof(sFollowerReflectionSrc)) == 0)
+    {
+        return slot; // already built for these colors
+    }
+    memcpy(sFollowerReflectionSrc, src, sizeof(sFollowerReflectionSrc));
+    tinted[0] = src[0];
+    for (i = 1; i < 16; i++)
+    {
+        u16 c = src[i];
+        u16 r = ((c & 0x1F) * 2 + 8) / 3;
+        u16 g = (((c >> 5) & 0x1F) * 2 + 18) / 3;
+        u16 b = (((c >> 10) & 0x1F) * 2 + 27) / 3;
+        tinted[i] = RGB(r, g, b);
+    }
+    LoadPalette(tinted, OBJ_PLTT_ID(slot), PLTT_SIZE_4BPP);
+    UpdateSpritePaletteWithWeather(slot);
+    return slot;
+}
+
+// Palette slot a reflection sprite should use for an object whose sprite is
+// drawn with mainSlot. Reserved slots go through gReflectionEffectPaletteMap; the
+// follower gets its tinted palette; any other object in a dynamic slot (e.g. the
+// Champion's ace) reflects in its own colors rather than reading past the map.
+u8 GetObjectReflectionPaletteSlot(struct ObjectEvent *objectEvent, u8 mainSlot)
+{
+    if (mainSlot < OBJ_PALSLOT_COUNT)
+        return gReflectionEffectPaletteMap[mainSlot];
+    if (objectEvent->localId == LOCALID_FOLLOWER)
+        return UpdateFollowerReflectionPalette(mainSlot);
+    return mainSlot;
 }
 
 // Unused
