@@ -5103,6 +5103,8 @@ static bool8 IsMetatileDirectionallyImpassable(struct ObjectEvent *objectEvent, 
     return FALSE;
 }
 
+bool8 gFollowerIgnoreForSight; // set by trainer_see.c while it checks a sight line
+
 static bool8 DoesObjectCollideWithObjectAt(struct ObjectEvent *objectEvent, s16 x, s16 y)
 {
     u8 i;
@@ -5113,9 +5115,14 @@ static bool8 DoesObjectCollideWithObjectAt(struct ObjectEvent *objectEvent, s16 
         curObject = &gObjectEvents[i];
         if (curObject->active && curObject != objectEvent)
         {
-            // The following Pokémon is intangible: it never blocks anyone, and
-            // the player never blocks it, so the two can swap tiles freely.
-            if (curObject->localId == LOCALID_FOLLOWER)
+            // The following Pokémon never blocks the player (the two swap tiles freely)
+            // or a trainer's line of sight, and the player never blocks it. It DOES block
+            // other NPCs' own steps while it is visible, so wanderers no longer walk on top
+            // of it while the player stands still.
+            if (curObject->localId == LOCALID_FOLLOWER
+             && (objectEvent == &gObjectEvents[gPlayerAvatar.objectEventId]
+              || curObject->invisible
+              || gFollowerIgnoreForSight))
                 continue;
             if (objectEvent->localId == LOCALID_FOLLOWER && curObject == &gObjectEvents[gPlayerAvatar.objectEventId])
                 continue;

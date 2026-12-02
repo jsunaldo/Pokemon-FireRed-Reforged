@@ -209,11 +209,15 @@ static u8 CheckPathBetweenTrainerAndPlayer(struct ObjectEvent *trainerObj, u8 ap
     x = trainerObj->currentCoords.x;
     y = trainerObj->currentCoords.y;
 
+    gFollowerIgnoreForSight = TRUE; // the following Pokemon never blocks a trainer's sight line
     for (i = 0; i <= approachDistance - 1; i++, MoveCoords(direction, &x, &y))
     {
         collision = GetCollisionFlagsAtCoords(trainerObj, x, y, direction);
         if (collision != 0 && (collision & COLLISION_MASK))
+        {
+            gFollowerIgnoreForSight = FALSE;
             return 0;
+        }
     }
 
     // preserve mapobj_unk_19 before clearing.
@@ -223,6 +227,7 @@ static u8 CheckPathBetweenTrainerAndPlayer(struct ObjectEvent *trainerObj, u8 ap
     trainerObj->rangeY = 0;
 
     collision = GetCollisionAtCoords(trainerObj, x, y, direction);
+    gFollowerIgnoreForSight = FALSE;
 
     trainerObj->rangeX = unk19_temp;
     trainerObj->rangeY = unk19b_temp;
