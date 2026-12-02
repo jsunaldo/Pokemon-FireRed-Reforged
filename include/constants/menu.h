@@ -89,6 +89,8 @@
 #define MULTICHOICE_TRICK_QUIZ5_2                            81 // v3.0 Trick House puzzle 5
 #define MULTICHOICE_TRICK_QUIZ5_3                            82 // v3.0 Trick House puzzle 5
 
+#define MULTICHOICE_BERRY_CRUSHER                            83 // Cerulean BERRY POWDER man: CRUSH / EXCHANGE / CANCEL
+
 #define MULTICHOICE_NONE                                      255
 
 #define LISTMENU_BADGES                    0

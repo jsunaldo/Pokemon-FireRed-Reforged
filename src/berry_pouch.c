@@ -30,6 +30,11 @@
 #include "constants/items.h"
 #include "constants/songs.h"
 #include "constants/quest_log.h"
+#include "event_data.h"
+
+// Set by ChooseBerryToCrush (berry_powder.c): the pouch is the solo BERRY POWDER
+// man's picker, so B cancels and A asks for a quantity.
+u8 gBerryPouchSoloCrush;
 
 struct BerryPouchStruct_203F36C
 {
@@ -931,6 +936,8 @@ static void PrintxQuantityOnWindow(u8 whichWindow, s16 quantity, u8 ndigits)
     BerryPouchPrint(windowId, FONT_SMALL, gStringVar4, 4, 10, 1, 0, 0, 1);
 }
 
+static void Task_Crush_SelectMultiple(u8 taskId);
+
 static void Task_BerryPouchMain(u8 taskId)
 {
     s16 * data = gTasks[taskId].data;
@@ -952,7 +959,7 @@ static void Task_BerryPouchMain(u8 taskId)
             case -1:
                 return;
             case -2:
-                if (sStaticCnt.type != BERRYPOUCH_FROMBERRYCRUSH)
+                if (sStaticCnt.type != BERRYPOUCH_FROMBERRYCRUSH || gBerryPouchSoloCrush)
                 {
                     PlaySE(SE_SELECT);
                     gSpecialVar_ItemId = 0;
@@ -961,7 +968,27 @@ static void Task_BerryPouchMain(u8 taskId)
                 break;
             default:
                 PlaySE(SE_SELECT);
-                if (sStaticCnt.type == BERRYPOUCH_FROMBERRYCRUSH)
+                if (sStaticCnt.type == BERRYPOUCH_FROMBERRYCRUSH && gBerryPouchSoloCrush)
+                {
+                    DestroyScrollIndicatorArrows();
+                    BerryPouchSetArrowCursorFromListMenu(data[0], 2);
+                    data[1] = menuInput;
+                    data[2] = BagGetQuantityByPocketPosition(POCKET_BERRY_POUCH, menuInput);
+                    data[8] = 1;
+                    gSpecialVar_ItemId = BagGetItemIdByPocketPosition(POCKET_BERRY_POUCH, menuInput);
+                    gSpecialVar_0x8005 = 1;
+                    if (data[2] == 1)
+                        BerryPouch_StartFadeToExitCallback(taskId);
+                    else
+                    {
+                        if (data[2] > 999)
+                            data[2] = 999;
+                        InitTossQuantitySelectUI(taskId, gText_CrushHowManyStrVar1s);
+                        CreateScrollIndicatorArrows_TossQuantity();
+                        gTasks[taskId].func = Task_Crush_SelectMultiple;
+                    }
+                }
+                else if (sStaticCnt.type == BERRYPOUCH_FROMBERRYCRUSH)
                 {
                     gSpecialVar_ItemId = BagGetItemIdByPocketPosition(POCKET_BERRY_POUCH, menuInput);
                     BerryPouch_StartFadeToExitCallback(taskId);
@@ -1136,6 +1163,33 @@ static void Task_Toss_SelectMultiple(u8 taskId)
         ScheduleBgCopyTilemapToVram(2);
         DestroyScrollIndicatorArrows();
         Task_AskTossMultiple(taskId);
+    }
+    else if (JOY_NEW(B_BUTTON))
+    {
+        PlaySE(SE_SELECT);
+        DestroyVariableWindow(8);
+        DestroyVariableWindow(0);
+        PutWindowTilemap(0);
+        PutWindowTilemap(1);
+        ScheduleBgCopyTilemapToVram(0);
+        ScheduleBgCopyTilemapToVram(2);
+        BerryPouchSetArrowCursorFromListMenu(data[0], 1);
+        DestroyScrollIndicatorArrows();
+        Task_CleanUpAndReturnToMain(taskId);
+    }
+}
+
+static void Task_Crush_SelectMultiple(u8 taskId)
+{
+    s16 * data = gTasks[taskId].data;
+    if (AdjustQuantityAccordingToDPadInput(&data[8], data[2]) == TRUE)
+        PrintxQuantityOnWindow(0, data[8], 3);
+    else if (JOY_NEW(A_BUTTON))
+    {
+        PlaySE(SE_SELECT);
+        gSpecialVar_0x8005 = data[8];
+        DestroyScrollIndicatorArrows();
+        BerryPouch_StartFadeToExitCallback(taskId);
     }
     else if (JOY_NEW(B_BUTTON))
     {

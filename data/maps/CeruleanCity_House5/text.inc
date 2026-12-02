@@ -11,22 +11,43 @@ CeruleanCity_House1_Text_HaveJustTheThing::
     .string "just the thing.$"
 
 CeruleanCity_House1_Text_GoCrushBerriesAtDirectCorner::
-    .string "There's something new on the second\n"
-    .string "floor of POKéMON CENTERS, at the\l"
-    .string "DIRECT CORNER.\p"
-    .string "They installed a Wireless Adapter\n"
-    .string "machine for crushing BERRIES.\p"
-    .string "This is where you come in.\p"
-    .string "I have a favor to ask, one that\n"
-    .string "I can entrust only to you.\p"
-    .string "Could you make BERRY POWDER for\n"
-    .string "me using that machine?\p"
-    .string "Don't forget, the machine is at the\n"
-    .string "DIRECT CORNER of POKéMON CENTERS.\p"
-    .string "I'll concoct medicine for you if\n"
-    .string "you bring me some BERRY POWDER.\p"
-    .string "Don't forget, crush BERRIES into\n"
-    .string "BERRY POWDER and bring it to me.$"
+    .string "That's a POWDER JAR. It holds\n"
+    .string "BERRY POWDER.\p"
+    .string "Bring me your BERRIES and I'll\n"
+    .string "crush them into BERRY POWDER.\p"
+    .string "Then trade me that BERRY POWDER\n"
+    .string "for medicine and vitamins!$"
+
+CeruleanCity_House5_Text_WhatShallIDo::
+    .string "What shall I do for you?$"
+
+CeruleanCity_House5_Text_ComeAgain::
+    .string "Bring me BERRIES any time.$"
+
+CeruleanCity_House5_Text_WhichBerry::
+    .string "Which BERRY shall I crush?$"
+
+CeruleanCity_House5_Text_NoBerriesToCrush::
+    .string "Hm? You don't have any BERRIES.$"
+
+CeruleanCity_House5_Text_CrushedBerries::
+    .string "There! I crushed {STR_VAR_2}\n"
+    .string "{STR_VAR_1}(s) into\l"
+    .string "{STR_VAR_3} BERRY POWDER!$"
+
+CeruleanCity_House5_Text_JarNearlyFull::
+    .string "That's all your jar can hold!\n"
+    .string "I'll keep the rest of your BERRIES\l"
+    .string "for you to use another time.$"
+
+CeruleanCity_House5_Text_YouNowHaveCrushMore::
+    .string "You now have {STR_VAR_1}\n"
+    .string "BERRY POWDER.\p"
+    .string "Shall I crush some more BERRIES?$"
+
+CeruleanCity_House5_Text_JarFull::
+    .string "Your jar is full of BERRY POWDER!\n"
+    .string "Trade some in first.$"
 
 CeruleanCity_House1_Text_WhyMustYouLieNoBerries::
     .string "Why must you lie to me?\p"
