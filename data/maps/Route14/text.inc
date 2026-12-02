@@ -6,8 +6,8 @@ Route14_Text_CarterDefeat::
     .string "Not good enough quite yet.$"
 
 Route14_Text_CarterPostBattle::
-    .string "You have some HMs, right? POKéMON\n"
-    .string "can't forget those moves easily.$"
+    .string "You have some HMs, right? Those\n"
+    .string "moves can be forgotten any time.$"
 
 Route14_Text_MitchIntro::
     .string "My bird POKéMON should be ready\n"
@@ -36,10 +36,9 @@ Route14_Text_BeckPostBattle::
     .string "of the move.$"
 
 Route14_Text_MarlonIntro::
-    .string "Have you taught your bird POKéMON\n"
-    .string "how to FLY?\p"
-    .string "You'll be able to soar with it into\n"
-    .string "the sky!$"
+    .string "Have you tried the FLY WHISTLE?\p"
+    .string "You'll be able to soar into the\n"
+    .string "sky!$"
 
 Route14_Text_MarlonDefeat::
     .string "Shot down in flames!$"

@@ -406,10 +406,10 @@ Help_Text_AnswerWhatAreHiddenMoves::
 	.string "HIDDEN moves are those that are\n"
 	.string "especially important for your\l"
 	.string "adventure. To use such a move outside\l"
-	.string "of battle, open the “POKéMON” MENU\l"
-	.string "and make the POKéMON that knows the\l"
-	.string "move use it. A fainted POKéMON may use\l"
-	.string "a HIDDEN move outside of battle.$"
+	.string "of battle, use its tool from the\l"
+	.string "BAG, or use it from the “POKéMON”\l"
+	.string "MENU with a POKéMON that knows it.\l"
+	.string "A fainted POKéMON can use it too.$"
 
 Help_Text_AnswerWhatMovesShouldIUse::
 	.string "Select “FIGHT,” and the MENU of moves\n"
@@ -805,7 +805,7 @@ Help_Text_HowToUseHM::
 	.string "{CIRCLE_3} “OPEN” the TM CASE.\n"
 	.string "{CIRCLE_4} Select and “USE” an HM.\n"
 	.string "{CIRCLE_5} Select a POKéMON that can learn it.\n"
-	.string "HMs are hard to remove, so be careful!$"
+	.string "HMs can be forgotten any time!$"
 
 Help_Text_HowToUseMoveOutsideOfBattle::
 	.string "{CIRCLE_1} Open the MENU.\n"
@@ -1447,17 +1447,17 @@ Help_Text_DefineHM::
 	.string "A HIDDEN move can be taught only to\l"
 	.string "those POKéMON capable of using it.\l"
 	.string "Unlike a TM, an HM can be used over\l"
-	.string "and over. A HIDDEN move can be tough\l"
-	.string "for a POKéMON to forget.$"
+	.string "and over. A HIDDEN move can be\l"
+	.string "forgotten at any time.$"
 
 Help_Text_DefineHMMove::
 	.string "HIDDEN moves are those that are\n"
 	.string "especially important for your\l"
 	.string "adventure. To use such a move outside\l"
-	.string "of battle, open the “POKéMON” MENU\l"
-	.string "and make the POKéMON that knows the\l"
-	.string "move use it. A fainted POKéMON may use\l"
-	.string "a HIDDEN move outside of battle.$"
+	.string "of battle, use its tool from the\l"
+	.string "BAG, or use it from the “POKéMON”\l"
+	.string "MENU with a POKéMON that knows it.\l"
+	.string "A fainted POKéMON can use it too.$"
 
 Help_Text_DefineEvolution::
 	.string "Among POKéMON, there are some that\n"

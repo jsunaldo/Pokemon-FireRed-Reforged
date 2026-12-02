@@ -4,9 +4,8 @@ SSAnne_2F_Room3_Text_SeenMonsFerryPeople::
 
 SSAnne_2F_Room3_Text_SomeTreesCanBeCutDown::
     .string "Small trees can be chopped down\n"
-    .string "using the move CUT.\p"
-    .string "But remember this!\n"
-    .string "CUT is an HM technique.\p"
-    .string "Once learned, it is not so easily\n"
-    .string "discarded.$"
+    .string "with a MACHETE.\p"
+    .string "No POKéMON has to know CUT, and\n"
+    .string "one that learns it can forget it\l"
+    .string "again any time!$"
 

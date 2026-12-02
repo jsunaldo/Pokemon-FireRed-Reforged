@@ -23,12 +23,13 @@ Route2_EastBuilding_Text_ReceivedHM05FromAide::
 Route2_EastBuilding_Text_ExplainHM05::
     .string "HM05 contains the hidden move\n"
     .string "FLASH.\p"
-    .string "FLASH lights up even the darkest\n"
-    .string "of caves and dungeons.$"
+    .string "The LANTERN does the same job.\n"
+    .string "It lights up even the darkest of\l"
+    .string "caves and dungeons.$"
 
 Route2_EastBuilding_Text_CanGetThroughRockTunnel::
-    .string "Once a POKéMON learns FLASH, you\n"
-    .string "can get through ROCK TUNNEL.$"
+    .string "With the LANTERN, you can get\n"
+    .string "through ROCK TUNNEL.$"
 
 Route2_EastBuilding_Text_OakAskedMeToGiveYouThis::
     .string "Oh! {PLAYER}, right?\p"
