@@ -164,8 +164,8 @@ EventScript_DontUseStrength::
 	end
 
 Text_UseStrength::
-	.string "It's a big boulder, but a POKéMON\n"
-	.string "may be able to push it aside.\p"
+	.string "It's a big boulder, but it may be\n"
+	.string "possible to push it aside.\p"
 	.string "Would you like to use STRENGTH?$"
 
 Text_MonUsedStrengthCanMoveBoulders::
@@ -174,8 +174,8 @@ Text_MonUsedStrengthCanMoveBoulders::
 	.string "possible to move boulders around!$"
 
 Text_MonMayPushBoulder::
-	.string "It's a big boulder, but a POKéMON\n"
-	.string "may be able to push it aside.$"
+	.string "It's a big boulder, but it may be\n"
+	.string "possible to push it aside.$"
 
 Text_StrengthMadeMovingBouldersPossible::
 	.string "STRENGTH made it possible to move\n"

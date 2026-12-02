@@ -45,8 +45,8 @@ FuchsiaCity_WardensHouse_Text_ReceivedHM04FromWarden::
 FuchsiaCity_WardensHouse_Text_ExplainStrength::
     .string "WARDEN: Inside HM04 you'll find\n"
     .string "STRENGTH.\p"
-    .string "It lets POKéMON move boulders when\n"
-    .string "you're outside of battle.\p"
+    .string "The PUSH BRACE lets you move\n"
+    .string "boulders outside of battle.\p"
     .string "Oh yes, did you find the SECRET\n"
     .string "HOUSE in the SAFARI ZONE?$"
 

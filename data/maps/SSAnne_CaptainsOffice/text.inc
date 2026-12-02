@@ -26,8 +26,9 @@ SSAnne_CaptainsOffice_Text_ObtainedHM01FromCaptain::
     .string "from the CAPTAIN!$"
 
 SSAnne_CaptainsOffice_Text_ExplainCut::
-    .string "Using CUT, you can chop down\n"
-    .string "small trees.\p"
+    .string "With the MACHETE, you can chop\n"
+    .string "down small trees.\p"
+    .string "No POKéMON has to know CUT!\p"
     .string "Why not try it with the trees\n"
     .string "around VERMILION CITY?$"
 

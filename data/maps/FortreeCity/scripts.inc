@@ -63,9 +63,9 @@ FortreeCity_Text_EveryoneHealthyAndLively:
 	.string "grown thirty years younger.$"
 
 FortreeCity_Text_PokemonThatEvolveWhenTraded:
-	.string "There are POKéMON that evolve when\n"
-	.string "you trade them! That's what I\l"
-	.string "heard.$"
+	.string "There are POKéMON that used to\n"
+	.string "evolve when traded! Nowadays, an\l"
+	.string "item or level does it, I heard.$"
 
 FortreeCity_Text_CitySign:
 	.string "FORTREE CITY\n"
