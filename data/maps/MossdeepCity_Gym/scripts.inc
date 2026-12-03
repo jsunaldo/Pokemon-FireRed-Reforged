@@ -275,8 +275,8 @@ MossdeepCity_Gym_Text_ReceivedMindBadge:
 	.string "from TATE and LIZA.$"
 
 MossdeepCity_Gym_Text_ExplainMindBadgeTakeThis:
-	.string "TATE: The MIND BADGE enhances the\n"
-	.string "SP. ATK and SP. DEF of POKéMON.\p"
+	.string "TATE: The MIND BADGE is proof that\n"
+	.string "you beat both of us.\p"
 	.string "LIZA: It also shows that you're\n"
 	.string "in harmony with your POKéMON.\p"
 	.string "TATE: You should also take this,\n"

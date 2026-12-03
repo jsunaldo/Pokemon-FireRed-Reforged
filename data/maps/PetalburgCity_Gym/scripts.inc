@@ -457,11 +457,8 @@ PetalburgCity_Gym_Text_ReceivedBalanceBadge:
 	.string "BADGE from NORMAN!$"
 
 PetalburgCity_Gym_Text_ExplainBalanceBadgeTakeThis:
-	.string "NORMAN: With that BADGE, the\n"
-	.string "DEFENSE of all your POKéMON will\l"
-	.string "increase.\p"
-	.string "With the RAFT in your pack, you can\n"
-	.string "travel over water.\p"
+	.string "NORMAN: That BADGE is proof that\n"
+	.string "you beat me fair and square.\p"
 	.string "This is my gift to you.\n"
 	.string "I'm sure you can use it correctly.$"
 

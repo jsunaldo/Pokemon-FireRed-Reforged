@@ -285,10 +285,8 @@ MauvilleCity_Gym_Text_ReceivedDynamoBadge:
 	.string "BADGE from WATTSON.$"
 
 MauvilleCity_Gym_Text_ExplainDynamoBadgeTakeThis:
-	.string "With the DYNAMO BADGE, POKéMON can\n"
-	.string "smash rocks with the PICKAXE.\p"
-	.string "And, it will make your POKéMON a\n"
-	.string "little bit faster, too.\p"
+	.string "Wahahahah! The DYNAMO BADGE is\n"
+	.string "yours. You earned it!\p"
 	.string "Hmm...\n"
 	.string "You should take this, too!$"
 

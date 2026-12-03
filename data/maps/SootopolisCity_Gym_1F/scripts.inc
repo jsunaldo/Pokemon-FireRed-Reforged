@@ -179,12 +179,8 @@ SootopolisCity_Gym_1F_Text_ReceivedRainBadgeWallace:
 	.string "from WALLACE.$"
 
 SootopolisCity_Gym_1F_Text_ExplainRainBadgeTakeThis:
-	.string "Having the RAIN BADGE shall assure\n"
-	.string "you the full obedience of all your\l"
-	.string "POKéMON to your every command.\p"
-	.string "The RAIN BADGE also allows the use\n"
-	.string "of the ASCENDER to scale walls of\l"
-	.string "cascading water.\p"
+	.string "The RAIN BADGE is yours. Wear it\n"
+	.string "with the grace you showed here.\p"
 	.string "And, so that you never forget the\n"
 	.string "battle we shared, take this...$"
 

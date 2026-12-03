@@ -344,12 +344,8 @@ DewfordTown_Gym_Text_ReceivedKnuckleBadge:
 	.string "BADGE from BRAWLY.$"
 
 DewfordTown_Gym_Text_KnuckleBadgeInfoTakeThis:
-	.string "The KNUCKLE BADGE makes all\n"
-	.string "POKéMON up to Level 33, even those\l"
-	.string "you get in trades, obey without\l"
-	.string "question.\p"
-	.string "And, with the LANTERN in your pack,\n"
-	.string "you can light up dark caves.\p"
+	.string "The KNUCKLE BADGE is yours. You\n"
+	.string "earned it fair and square!\p"
 	.string "If you'd like, use this TECHNICAL\n"
 	.string "MACHINE, too.$"
 

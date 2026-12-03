@@ -133,10 +133,8 @@ RustboroCity_Gym_Text_ReceivedStoneBadge:
 	.string "from ROXANNE.$"
 
 RustboroCity_Gym_Text_StoneBadgeInfoTakeThis:
-	.string "The STONE BADGE heightens the\n"
-	.string "ATTACK power of your POKéMON.\p"
-	.string "With the MACHETE in hand, you can\n"
-	.string "cut down small trees outside battle.\p"
+	.string "This STONE BADGE is proof of your\n"
+	.string "victory here in RUSTBORO.\p"
 	.string "Please take this with you, too.$"
 
 RustboroCity_Gym_Text_ExplainRockTomb:

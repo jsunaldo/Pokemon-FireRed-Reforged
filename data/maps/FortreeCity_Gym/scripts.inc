@@ -189,12 +189,8 @@ FortreeCity_Gym_Text_ReceivedFeatherBadge:
 	.string "BADGE from WINONA.$"
 
 FortreeCity_Gym_Text_ExplainFeatherBadgeTakeThis:
-	.string "With the FEATHER BADGE, all\n"
-	.string "POKéMON up to LV 70, even those\l"
-	.string "received through trades, will obey\l"
-	.string "your every command.\p"
-	.string "You will also be able to use\n"
-	.string "the FLIGHT WHISTLE to fly to towns.\p"
+	.string "The FEATHER BADGE is yours. You\n"
+	.string "and your POKéMON soared today.\p"
 	.string "And this...\n"
 	.string "This is a gift from me.$"
 

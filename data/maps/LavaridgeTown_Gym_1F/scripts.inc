@@ -150,12 +150,8 @@ LavaridgeTown_Gym_1F_Text_ReceivedHeatBadge:
 	.string "from FLANNERY.$"
 
 LavaridgeTown_Gym_1F_Text_ExplainHeatBadgeTakeThis:
-	.string "If you have a HEAT BADGE, all\n"
-	.string "POKéMON up to Level 50, even those\l"
-	.string "you get in trades from other\l"
-	.string "people, will obey you completely.\p"
-	.string "And, with the PUSH BRACE, you can\n"
-	.string "STRENGTH boulders out of your way.\p"
+	.string "The HEAT BADGE is yours. You\n"
+	.string "earned it with that fiery spirit!\p"
 	.string "This is a token of my appreciation.\n"
 	.string "Don't be shy about taking it!$"
 
