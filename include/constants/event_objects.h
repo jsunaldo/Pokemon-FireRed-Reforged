@@ -259,6 +259,9 @@
 #define OBJ_EVENT_GFX_HRP_VIGOROTH_BOX             234
 #define OBJ_EVENT_GFX_HRP_VIGOROTH_AWAY            235
 
+// v3 Hoenn berry trees (hr3): one shared tree sprite (Emerald Legacy's CHERI berry-tree art, remapped to the NPC green palette)
+#define OBJ_EVENT_GFX_BERRY_TREE                        219
+
 #define NUM_OBJ_EVENT_GFX     236
 
 // These are dynamic object gfx ids.

@@ -388,3 +388,4 @@ const u32 gObjectEventPic_HrpPikachuDoll[] = INCBIN_U32("graphics/object_events/
 const u16 gObjectEventPal_HrpPikachuDoll[] = INCBIN_U16("graphics/object_events/palettes/hrp_pikachu_doll.gbapal");
 const u32 gObjectEventPic_HrpVigoroth[] = INCBIN_U32("graphics/object_events/pics/misc/hrp_vigoroth.4bpp");
 const u16 gObjectEventPal_HrpVigoroth[] = INCBIN_U16("graphics/object_events/palettes/hrp_vigoroth.gbapal");
+const u32 gObjectEventPic_BerryTree[] = INCBIN_U32("graphics/object_events/pics/misc/berry_tree.4bpp");

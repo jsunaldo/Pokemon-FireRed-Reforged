@@ -2519,3 +2519,7 @@ static const struct SpriteFrameImage sPicTable_HrpVigorothAway[] = {
     overworld_frame(gObjectEventPic_HrpVigoroth, 4, 4, 4),
 };
 
+static const struct SpriteFrameImage sPicTable_BerryTree[] = {
+    overworld_frame(gObjectEventPic_BerryTree, 2, 4, 0),
+};
+
