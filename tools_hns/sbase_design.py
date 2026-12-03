@@ -7,18 +7,18 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import sbase_solve as S, sbase_decor as D
 
 W, H = 14, 11
-RECTS = [(1, 1, 12, 4), (1, 5, 6, 7), (2, 8, 6, 9), (10, 5, 12, 8)]   # hall + west room (SW notch) + east wing
-PC, EXIT = (1, 1), (4, 9)
+RECTS = [(1, 1, 12, 9)]   # one deliberate rectangular chamber: wall line all round, no notches or sand channels
+PC, EXIT = (1, 1), (6, 9)
 # (stamp, x, y of top-left)
 STAMPS = [
     ("PIKA_POSTER", 3, 0), ("RED_PLANT", 5, 0), ("SKY_POSTER", 7, 0), ("CUTE_POSTER", 10, 0), ("BIG_PLANT", 11, 0),
     ("ROUND_TV", 2, 1), ("HEAVY_CHAIR", 1, 2),
     ("CAMP_DESK", 7, 2), ("CAMP_CHAIR", 6, 3), ("CAMP_CHAIR", 10, 3),
     ("POKEMON_DESK", 3, 3), ("POKEMON_CHAIR", 3, 4), ("BLUE_BALLOON", 5, 4),
-    ("RED_TENT", 1, 5), ("SURF_MAT", 4, 6), ("ATTRACT_MAT", 10, 6),
+    ("RED_TENT", 2, 6), ("ATTRACT_MAT", 9, 6),
 ]
-TRAINER = (4, 5)
-DOLLS = [(10, 6), (12, 6), (10, 8), (12, 8)]
+TRAINER = (6, 5)
+DOLLS = [(9, 6), (11, 6), (9, 8), (11, 8)]
 
 
 def mask():

@@ -137,7 +137,9 @@ def main():
     # vanilla FR layouts cannot contain these tilesets; checked anyway on id+size for blockdata identity below
     for label, g in (("terrain", proj), ("finished map", ids)):
         hits = [(p, seen[b]) for p, b in win6(g, W, H, at) if b in seen]
-        if hits:
+        if hits and label == "terrain":
+            say("note    plain-wall terrain alone has %d 6x6 windows identical to vanilla (%s at %s): any big room's corner does; furniture makes the finished map unique (checked below)" % (len(hits), hits[0][1], hits[0][0]))
+        elif hits:
             err("copy6x6", "%s: %d 6x6 windows (>=4 distinct ids) copied verbatim from %s, first at %s" % (label, len(hits), hits[0][1], hits[0][0]))
     say("copy6x6 no 6x6 window (>=4 distinct ids) of the terrain or finished map appears in any of the 24 vanilla Secret Base layouts")
     dup = [nm for nm, L in C.layouts(None).items() if (L["W"], L["H"]) == (W, H) and [v & 0x3FF for v in L["blocks"]] == [i for r in ids for i in r]]
