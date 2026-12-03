@@ -22,6 +22,7 @@
 #include "constants/species.h"
 
 #define GFXTAG_FOSSIL 7000
+#define PALTAG_FOSSIL 7000
 
 #define MULTICHOICE(name) {.list = name, .count = ARRAY_COUNT(name)}
 
@@ -1239,6 +1240,7 @@ void Task_WaitMuseumFossilPic(u8 taskId)
     case 2:
         DestroySprite(&gSprites[task->tSpriteId]);
         FreeSpriteTilesByTag(GFXTAG_FOSSIL);
+        FreeSpritePaletteByTag(PALTAG_FOSSIL);
         task->tState++;
         break;
     case 3:
@@ -1248,32 +1250,35 @@ void Task_WaitMuseumFossilPic(u8 taskId)
     }
 }
 
-#define FOSSIL_PIC_PAL_NUM  13
-
 bool8 OpenMuseumFossilPic(void)
 {
+    u8 palSlot;
     u8 spriteId;
     u8 taskId;
     if (QL_AvoidDisplay(QL_DestroyAbortedDisplay) == TRUE)
         return TRUE;
     if (FindTaskIdByFunc(Task_WaitMuseumFossilPic) != TASK_NONE)
         return FALSE;
+    if (gSpecialVar_0x8004 != SPECIES_KABUTOPS && gSpecialVar_0x8004 != SPECIES_AERODACTYL)
+        return FALSE;
+    // Take a FREE dynamic sprite palette slot. This used to write straight into
+    // fixed slot 13, which is the following Pokemon's slot, so the follower came
+    // back in garbage colors after the fossil picture closed.
+    palSlot = AllocSpritePalette(PALTAG_FOSSIL);
+    if (palSlot == 0xFF)
+        return FALSE;
     if (gSpecialVar_0x8004 == SPECIES_KABUTOPS)
     {
         LoadSpriteSheets(sMuseumKabutopsSprSheets);
-        LoadPalette(sMuseumKabutopsSprPalette, OBJ_PLTT_ID(FOSSIL_PIC_PAL_NUM), sizeof(sMuseumKabutopsSprPalette));
-    }
-    else if (gSpecialVar_0x8004 == SPECIES_AERODACTYL)
-    {
-        LoadSpriteSheets(sMuseumAerodactylSprSheets);
-        LoadPalette(sMuseumAerodactylSprPalette, OBJ_PLTT_ID(FOSSIL_PIC_PAL_NUM), sizeof(sMuseumAerodactylSprPalette));
+        LoadPalette(sMuseumKabutopsSprPalette, OBJ_PLTT_ID(palSlot), sizeof(sMuseumKabutopsSprPalette));
     }
     else
     {
-        return FALSE;
+        LoadSpriteSheets(sMuseumAerodactylSprSheets);
+        LoadPalette(sMuseumAerodactylSprPalette, OBJ_PLTT_ID(palSlot), sizeof(sMuseumAerodactylSprPalette));
     }
     spriteId = CreateSprite(&sMuseumFossilSprTemplate, gSpecialVar_0x8005 * 8 + 40, gSpecialVar_0x8006 * 8 + 40, 0);
-    gSprites[spriteId].oam.paletteNum = FOSSIL_PIC_PAL_NUM;
+    gSprites[spriteId].oam.paletteNum = palSlot;
     taskId = CreateTask(Task_WaitMuseumFossilPic, 80);
     gTasks[taskId].tWindowId = CreateWindowFromRect(gSpecialVar_0x8005, gSpecialVar_0x8006, 8, 8);
     gTasks[taskId].tState = 0;
@@ -1329,6 +1334,7 @@ void QL_DestroyAbortedDisplay(void)
         {
             DestroySprite(&gSprites[tSpriteId]);
             FreeSpriteTilesByTag(GFXTAG_FOSSIL);
+            FreeSpritePaletteByTag(PALTAG_FOSSIL);
         }
     }
 }
