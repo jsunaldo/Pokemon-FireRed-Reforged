@@ -2075,6 +2075,7 @@
 #define FLAG_SPACE_SEEN_LAUNCH_INTRO                 FLAG_EXT_GENERAL(1804) // the Space Center scientist has explained the launch once
 
 #define FLAG_HIDE_PALLET_MOM                         FLAG_EXT_GENERAL(1860) // Mom's outdoor object for the RUNNING SHOES scene in Pallet Town (hidden except during it)
+#define FLAG_KURT_TOLD_STORY                         FLAG_EXT_GENERAL(1861) // Kurt has told the SLOWPOKE WELL story once; later talks go straight to his BALL shop
 
 // ---- v3-legend-scenes flags (FLAG_EXT_GENERAL 2000..2047): "this legendary's full entrance scene has played once"; later tries get the short version ----
 #define FLAG_LSCENE_RAIKOU                           FLAG_EXT_GENERAL(2000)

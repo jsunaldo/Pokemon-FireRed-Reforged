@@ -3,12 +3,35 @@ AzaleaTown_KurtsHouse_MapScripts::
 
 @ The GS BALL event (data/scripts/johto_legends.inc) takes over his talk while it is active.
 AzaleaTown_KurtsHouse_EventScript_Kurt::
+	goto_if_questlog EventScript_ReleaseEnd
 	lock
 	faceplayer
 	call Legends_Kurt_GSBall
 	goto_if_eq VAR_RESULT, TRUE, AzaleaTown_KurtsHouse_EventScript_KurtDone
+	goto_if_set FLAG_KURT_TOLD_STORY, AzaleaTown_KurtsHouse_EventScript_KurtShopAgain
 	msgbox AzaleaTown_KurtsHouse_Text_Kurt, MSGBOX_DEFAULT
+	setflag FLAG_KURT_TOLD_STORY
+	message AzaleaTown_KurtsHouse_Text_KurtFirstShop
+	goto AzaleaTown_KurtsHouse_EventScript_KurtShop
+AzaleaTown_KurtsHouse_EventScript_KurtShopAgain::
+	message AzaleaTown_KurtsHouse_Text_KurtAgain
+AzaleaTown_KurtsHouse_EventScript_KurtShop::
+	waitmessage
+	pokemart AzaleaTown_KurtsHouse_BallShop
+	msgbox AzaleaTown_KurtsHouse_Text_KurtBye, MSGBOX_DEFAULT
 AzaleaTown_KurtsHouse_EventScript_KurtDone::
+	release
+	end
+
+	.align 2
+AzaleaTown_KurtsHouse_BallShop::
+	.2byte ITEM_NET_BALL
+	.2byte ITEM_DIVE_BALL
+	.2byte ITEM_NEST_BALL
+	.2byte ITEM_REPEAT_BALL
+	.2byte ITEM_TIMER_BALL
+	.2byte ITEM_LUXURY_BALL
+	.2byte ITEM_NONE
 	release
 	end
 
@@ -20,18 +43,29 @@ AzaleaTown_KurtsHouse_EventScript_Girl::
 	end
 
 AzaleaTown_KurtsHouse_Text_Kurt:
-	.string "KURT: Hm? You want BALLs made?\n"
-	.string "You will have to wait your turn.\p"
+	.string "KURT: Hm? A customer? Business\n"
+	.string "has been slow lately.\p"
 	.string "I lost days of work. TEAM ROCKET\n"
 	.string "stormed into the SLOWPOKE WELL and\l"
 	.string "started cutting off SLOWPOKE tails.\p"
 	.string "It was not that long ago. They had\n"
 	.string "only just broken up, and there they\l"
 	.string "were again!\p"
-	.string "A young trainer named GOLD went down\n"
-	.string "there and drove every one of them\l"
-	.string "out. The WELL is quiet again.\p"
+	.string "A young trainer named GOLD went\n"
+	.string "down there and drove every one of\l"
+	.string "them out. The WELL is quiet again.\p"
 	.string "Good lad. I still owe him a BALL.$"
+
+AzaleaTown_KurtsHouse_Text_KurtFirstShop:
+	.string "Now then. I make special BALLs by\n"
+	.string "hand. Have a look.$"
+
+AzaleaTown_KurtsHouse_Text_KurtAgain:
+	.string "KURT: Back for more BALLs?\n"
+	.string "Have a look.$"
+
+AzaleaTown_KurtsHouse_Text_KurtBye:
+	.string "KURT: Use them well.$"
 
 AzaleaTown_KurtsHouse_Text_Girl:
 	.string "Grandpa has been grumpy since the\n"
