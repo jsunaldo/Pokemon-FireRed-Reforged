@@ -16,6 +16,8 @@ for m in sorted(loc):
     for t in loc[m]:
         if t in tr and tr[t][0] in SKIP_CLASS:
             continue
+        if t.startswith("TRAINER_HR_"):   # Hoenn's VictoryRoad_B1F/B2F share Kanto's map-name pattern; Hoenn scales via HoennScaleLevel
+            continue
         base.setdefault(t, m)
 # VS Seeker rematch variants: raise-only
 vs = open("src/vs_seeker.c").read()
