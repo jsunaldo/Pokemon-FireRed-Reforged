@@ -27,7 +27,20 @@ LavaridgeTown_EventScript_HotSpringsOldWoman2::
 	end
 
 LavaridgeTown_EventScript_EggWoman::
-	msgbox LavaridgeTown_Text_EggWoman, MSGBOX_NPC
+	lock
+	faceplayer
+	goto_if_set FLAG_HR2_GOT_WYNAUT_EGG, LavaridgeTown_EventScript_ReceivedEgg
+	msgbox LavaridgeTown_Text_HaveEggWillYouTakeIt, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, LavaridgeTown_EventScript_DeclineEgg
+	getpartysize
+	goto_if_eq VAR_RESULT, PARTY_SIZE, LavaridgeTown_EventScript_NoRoomForEgg
+	msgbox LavaridgeTown_Text_HopeYoullWalkPlentyWithEgg, MSGBOX_DEFAULT
+	setflag FLAG_HR2_GOT_WYNAUT_EGG
+	playfanfare MUS_OBTAIN_ITEM
+	message LavaridgeTown_Text_ReceivedTheEgg
+	waitfanfare
+	giveegg SPECIES_WYNAUT
+	release
 	end
 
 LavaridgeTown_EventScript_HerbShopSign::
@@ -103,3 +116,52 @@ LavaridgeTown_Text_EggWoman:
 	.string "sand by the springs.\p"
 	.string "The sand did more than any blanket.\p"
 	.string "Now I just sit and soak.$"
+
+LavaridgeTown_EventScript_ReceivedEgg::
+	msgbox LavaridgeTown_Text_EverySoOftenEggFoundAtDayCare, MSGBOX_DEFAULT
+	release
+	end
+
+LavaridgeTown_Text_EverySoOftenEggFoundAtDayCare:
+	.string "Every so often, an EGG will be found at\n"
+	.string "the POKéMON DAY CARE.\p"
+	.string "Or at least that's how the rumor goes.$"
+
+LavaridgeTown_EventScript_NoRoomForEgg::
+	msgbox LavaridgeTown_Text_NoRoomForThisEgg, MSGBOX_DEFAULT
+	release
+	end
+
+LavaridgeTown_Text_NoRoomForThisEgg:
+	.string "Oh? You've too many POKéMON.\n"
+	.string "There's no room for this EGG…$"
+
+LavaridgeTown_EventScript_DeclineEgg::
+	msgbox LavaridgeTown_Text_AsYouWishThen, MSGBOX_DEFAULT
+	release
+	end
+
+LavaridgeTown_Text_AsYouWishThen:
+	.string "As you wish, then…\p"
+	.string "If you have a change of heart about\n"
+	.string "hatching this EGG, I will be here.$"
+
+LavaridgeTown_Text_ReceivedTheEgg:
+	.string "{PLAYER} received the EGG.$"
+
+LavaridgeTown_Text_HopeYoullWalkPlentyWithEgg:
+	.string "Good! I hope you'll walk plenty with\n"
+	.string "this here EGG!$"
+
+LavaridgeTown_Text_HaveEggWillYouTakeIt:
+	.string "I have here an EGG.\p"
+	.string "I'd hoped to hatch it by covering it in\n"
+	.string "hot sand by the hot springs.\l"
+	.string "But that doesn't seem to be enough…\p"
+	.string "I've heard it would be best if it were\n"
+	.string "kept together with POKéMON and\l"
+	.string "carried about.\p"
+	.string "You are a TRAINER, yes?\n"
+	.string "And your POKéMON radiate vitality.\p"
+	.string "So, what say you?\n"
+	.string "Will you take this EGG to hatch?$"

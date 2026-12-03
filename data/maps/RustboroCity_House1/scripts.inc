@@ -2,7 +2,21 @@ RustboroCity_House1_MapScripts::
 	.byte 0
 
 RustboroCity_House1_EventScript_Trader::
-	msgbox RustboroCity_House1_Text_Trader, MSGBOX_NPC
+	lock
+	faceplayer
+	goto_if_set FLAG_HR2_TRADE_NUMEL, RustboroCity_House1_EventScript_TradeCompleted
+	setvar VAR_0x8008, INGAME_TRADE_NUMEL
+	call EventScript_GetInGameTradeSpeciesInfo
+	msgbox RustboroCity_House1_Text_IllTradeIfYouWant, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, RustboroCity_House1_EventScript_DeclineTrade
+	call EventScript_ChooseMonForInGameTrade
+	goto_if_ge VAR_0x8004, PARTY_SIZE, RustboroCity_House1_EventScript_DeclineTrade
+	call EventScript_GetInGameTradeSpecies
+	goto_if_ne VAR_RESULT, VAR_0x8009, RustboroCity_House1_EventScript_NotRequestedMon
+	call EventScript_DoInGameTrade
+	msgbox RustboroCity_House1_Text_PleaseBeGoodToMyPokemon, MSGBOX_DEFAULT
+	setflag FLAG_HR2_TRADE_NUMEL
+	release
 	end
 
 RustboroCity_House1_EventScript_Hiker::
@@ -18,3 +32,43 @@ RustboroCity_House1_Text_AllSortsOfPlaces:
 RustboroCity_House1_Text_Trader:
 	.string "My NUMEL is my little explorer.\p"
 	.string "We go everywhere together.$"
+
+RustboroCity_House1_Text_IllTradeIfYouWant:
+	.string "Oh, do you think my POKéMON is cool?\n"
+	.string "Yeah, I think so too!\p"
+	.string "But hey, if you're interested, I'd be\n"
+	.string "willing to trade it with you.\p"
+	.string "I'll trade you my {STR_VAR_2} for\n"
+	.string "a {STR_VAR_1}, what do you say?$"
+
+RustboroCity_House1_Text_PleaseBeGoodToMyPokemon:
+	.string "Hehe… Take good care of {STR_VAR_2},\n"
+	.string "okay? It loves adventure!$"
+
+RustboroCity_House1_EventScript_NotRequestedMon::
+	bufferspeciesname STR_VAR_1, VAR_0x8009
+	msgbox RustboroCity_House1_Text_DoesntLookLikeMonToMe, MSGBOX_DEFAULT
+	release
+	end
+
+RustboroCity_House1_Text_DoesntLookLikeMonToMe:
+	.string "Hmm? That doesn't seem like a\n"
+	.string "{STR_VAR_1} to me…$"
+
+RustboroCity_House1_EventScript_TradeCompleted::
+	msgbox RustboroCity_House1_Text_AnyPokemonCanBeCute, MSGBOX_DEFAULT
+	release
+	end
+
+RustboroCity_House1_Text_AnyPokemonCanBeCute:
+	.string "You know, any POKéMON can be special\n"
+	.string "if you show it love and patience.$"
+
+RustboroCity_House1_EventScript_DeclineTrade::
+	msgbox RustboroCity_House1_Text_YouDontWantToThatsOkay, MSGBOX_DEFAULT
+	release
+	end
+
+RustboroCity_House1_Text_YouDontWantToThatsOkay:
+	.string "Oh, that's fine if you don't want to.\n"
+	.string "NUMEL will always be my little explorer.$"

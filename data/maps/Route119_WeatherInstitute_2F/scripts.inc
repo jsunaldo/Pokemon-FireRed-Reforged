@@ -2,7 +2,25 @@ Route119_WeatherInstitute_2F_MapScripts::
 	.byte 0
 
 Route119_WeatherInstitute_2F_EventScript_WeatherScientist::
-	msgbox Route119_WeatherInstitute_2F_Text_WeatherScientist, MSGBOX_NPC
+	lock
+	faceplayer
+	goto_if_set FLAG_HR2_GOT_CASTFORM, Route119_WeatherInstitute_2F_EventScript_ScientistChat
+	goto_if_defeated TRAINER_HR_SHELLY_WEATHER_INSTITUTE, Route119_WeatherInstitute_2F_EventScript_ReceiveCastform
+	goto Route119_WeatherInstitute_2F_EventScript_ScientistChat
+	end
+
+Route119_WeatherInstitute_2F_EventScript_ScientistChat::
+	msgbox Route119_WeatherInstitute_2F_Text_WeatherScientist, MSGBOX_DEFAULT
+	release
+	end
+
+Route119_WeatherInstitute_2F_EventScript_ReceiveCastform::
+	msgbox Route119_WeatherInstitute_2F_Text_ThanksPleaseTakePokemon, MSGBOX_DEFAULT
+	setvar VAR_TEMP_1, SPECIES_CASTFORM
+	givemon SPECIES_CASTFORM, 25, ITEM_MYSTIC_WATER
+	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PARTY, Route119_WeatherInstitute_2F_EventScript_ReceiveCastformParty
+	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PC, Route119_WeatherInstitute_2F_EventScript_ReceiveCastformPC
+	goto EventScript_NoMoreRoomForPokemon
 	end
 
 Route119_WeatherInstitute_2F_EventScript_Grunt2::
@@ -82,3 +100,56 @@ Route119_WeatherInstitute_2F_Text_WeatherScientist:
 	.string "Thanks to you, we're safe!\p"
 	.string "We study how weather changes the\n"
 	.string "world around us.$"
+
+Route119_WeatherInstitute_2F_EventScript_ReceiveCastformParty::
+	call Route119_WeatherInstitute_2F_EventScript_ReceivedCastformFanfare
+	msgbox gText_NicknameThisPokemon, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, Route119_WeatherInstitute_2F_EventScript_ExplainCastform
+	call EventScript_GetGiftMonPartySlot
+	call EventScript_NameReceivedPartyMon
+	goto Route119_WeatherInstitute_2F_EventScript_ExplainCastform
+	end
+
+Route119_WeatherInstitute_2F_EventScript_ReceiveCastformPC::
+	call Route119_WeatherInstitute_2F_EventScript_ReceivedCastformFanfare
+	msgbox gText_NicknameThisPokemon, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, Route119_WeatherInstitute_2F_EventScript_SendCastformToPC
+	call EventScript_NameReceivedBoxMon
+	goto Route119_WeatherInstitute_2F_EventScript_SendCastformToPC
+	end
+
+Route119_WeatherInstitute_2F_EventScript_ReceivedCastformFanfare::
+	playfanfare MUS_OBTAIN_ITEM
+	message Route119_WeatherInstitute_2F_Text_PlayerReceivedCastform
+	waitmessage
+	waitfanfare
+	bufferspeciesname STR_VAR_1, SPECIES_CASTFORM
+	return
+
+Route119_WeatherInstitute_2F_Text_PlayerReceivedCastform:
+	.string "{PLAYER} received CASTFORM!$"
+
+Route119_WeatherInstitute_2F_EventScript_SendCastformToPC::
+	call EventScript_TransferredToPC
+	goto Route119_WeatherInstitute_2F_EventScript_ExplainCastform
+	end
+
+Route119_WeatherInstitute_2F_EventScript_ExplainCastform::
+	msgbox Route119_WeatherInstitute_2F_Text_PokemonChangesWithWeather, MSGBOX_DEFAULT
+	setflag FLAG_HR2_GOT_CASTFORM
+	release
+	end
+
+Route119_WeatherInstitute_2F_Text_PokemonChangesWithWeather:
+	.string "That POKéMON changes shape according\n"
+	.string "to the weather conditions.\p"
+	.string "There're plenty of them in the\n"
+	.string "INSTITUTE--go ahead and take it.$"
+
+Route119_WeatherInstitute_2F_Text_ThanksPleaseTakePokemon:
+	.string "Thanks!\n"
+	.string "Thanks to you, we're safe!\p"
+	.string "It might be an odd way of thanking you,\n"
+	.string "but take this POKéMON.$"
+
+@ Unused

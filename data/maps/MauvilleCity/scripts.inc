@@ -25,10 +25,6 @@ MauvilleCity_EventScript_Item8::
 	finditem ITEM_X_SPEED
 	end
 
-MauvilleCity_EventScript_NpcStub9::
-	msgbox MauvilleCity_Text_NpcStub9, MSGBOX_NPC
-	end
-
 MauvilleCity_EventScript_GymSign::
 	msgbox MauvilleCity_Text_GymSign, MSGBOX_SIGN
 	end
@@ -96,3 +92,63 @@ MauvilleCity_Text_NpcStub9:
 	.string "with.\p"
 	.string "ROLLOUT looks easy, but it's all\n"
 	.string "about timing.$"
+
+MauvilleCity_EventScript_RolloutTutor::
+	lock
+	faceplayer
+	goto_if_set FLAG_SYS_GAME_CLEAR, MauvilleCity_EventScript_RolloutUnlimited
+	goto_if_set FLAG_HR2_TUTOR_ROLLOUT, MauvilleCity_EventScript_RolloutTaught
+	msgbox MoveTutor_Text_RolloutTeach, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, MauvilleCity_EventScript_RolloutDeclined
+	call EventScript_CanOnlyBeLearnedOnce
+	goto_if_eq VAR_RESULT, NO, MauvilleCity_EventScript_RolloutDeclined
+	goto MauvilleCity_EventScript_RolloutChoose
+	end
+
+MauvilleCity_EventScript_RolloutUnlimited::
+	msgbox MoveTutor_Text_RolloutTeach, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, MauvilleCity_EventScript_RolloutDeclined
+	goto MauvilleCity_EventScript_RolloutChoose
+	end
+
+MauvilleCity_EventScript_RolloutChoose::
+	msgbox MoveTutor_Text_RolloutWhichMon, MSGBOX_DEFAULT
+	setvar VAR_0x8005, MOVETUTOR_ROLLOUT
+	call EventScript_ChooseMoveTutorMon
+	goto_if_eq VAR_RESULT, FALSE, MauvilleCity_EventScript_RolloutDeclined
+	setflag FLAG_HR2_TUTOR_ROLLOUT
+	goto MauvilleCity_EventScript_RolloutTaught
+	end
+
+MauvilleCity_EventScript_RolloutDeclined::
+	msgbox MoveTutor_Text_RolloutDeclined, MSGBOX_DEFAULT
+	release
+	end
+
+MauvilleCity_EventScript_RolloutTaught::
+	msgbox MoveTutor_Text_RolloutTaught, MSGBOX_DEFAULT
+	release
+	end
+
+MoveTutor_Text_RolloutTeach:
+	.string "Did you know that you can go from\n"
+	.string "here a long way in that direction\l"
+	.string "without changing direction?\p"
+	.string "I might even be able to roll\n"
+	.string "that way.\p"
+	.string "Do you think your POKéMON will\n"
+	.string "want to roll, too?\p"
+	.string "I can teach one the move ROLLOUT\n"
+	.string "if you'd like.$"
+
+MoveTutor_Text_RolloutDeclined:
+	.string "You don't need to be shy about it.\n"
+	.string "Let's roll!$"
+
+MoveTutor_Text_RolloutWhichMon:
+	.string "Ehehe, sure thing! It'd be great if\n"
+	.string "the POKéMON looked like me.$"
+
+MoveTutor_Text_RolloutTaught:
+	.string "Rolling around in the grass makes me\n"
+	.string "happy. Come on, let's roll!$"
