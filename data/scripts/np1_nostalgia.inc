@@ -617,7 +617,7 @@ MeteorFalls_1F_1R_EventScript_CourtneyDecline::
 
 SlateportCity_Harbor_Text_MattIntro:
 	.string "Hehehe! Look who it is!\p"
-	.string "The one who beat the HOENN LEAGUE.\n"
+	.string "The KANTO CHAMPION, here in HOENN.\n"
 	.string "I heard, {PLAYER}.\p"
 	.string "After TEAM AQUA broke up, I took a\n"
 	.string "job on these docks. Honest sweat\l"
@@ -639,8 +639,8 @@ SlateportCity_Harbor_Text_MattAfter:
 	.string "lunch is on me. Hehehe!$"
 
 LavaridgeTown_Text_TabithaIntro:
-	.string "Hehehe! So the CHAMPION finds me\n"
-	.string "at last!\p"
+	.string "Hehehe! So the KANTO CHAMPION\n"
+	.string "finds me at last!\p"
 	.string "These hot springs are the finest\n"
 	.string "reward for a former TEAM MAGMA\l"
 	.string "man.\p"
@@ -663,8 +663,8 @@ LavaridgeTown_Text_TabithaAfter:
 MeteorFalls_1F_1R_Text_CourtneyIntro:
 	.string "Ahahahaha! Observation complete.\p"
 	.string "You are {PLAYER}, the KANTO\n"
-	.string "CHAMPION, who beat the HOENN\l"
-	.string "LEAGUE.\p"
+	.string "CHAMPION. Arrival in HOENN\l"
+	.string "confirmed.\p"
 	.string "TEAM MAGMA is no more. I now study\n"
 	.string "the rocks of METEOR FALLS.\l"
 	.string "Peacefully.\p"
