@@ -1342,7 +1342,7 @@ GabbyAndTy_Text_GabbyNotEnoughMons:
 
 GabbyAndTy_Text_GabbyPreFirstBattle:
 	.string "GABBY: Oh! We've just spotted a\n"
-	.string "tough- looking TRAINER here of all\l"
+	.string "tough-looking TRAINER here of all\l"
 	.string "places!\p"
 	.string "Okay, roll camera!\n"
 	.string "Let's get this interview.$"

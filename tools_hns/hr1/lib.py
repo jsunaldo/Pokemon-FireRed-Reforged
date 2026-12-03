@@ -77,7 +77,10 @@ def fit_text(raw_lines):
         if all(width(l) <= 200 for l in lines):
             outp.append(lines); continue
         changed = True
-        words = " ".join(lines).split(" ")
+        joined = ""
+        for l in lines:
+            joined = (joined + l) if joined.endswith("-") else ((joined + " " + l) if joined else l)
+        words = joined.split(" ")
         cur = ""; nl = []
         for w in words:
             t = (cur + " " + w) if cur else w
