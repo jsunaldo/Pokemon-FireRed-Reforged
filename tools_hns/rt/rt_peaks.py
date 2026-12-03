@@ -2,7 +2,7 @@
 """v3 route-trainer "shift the whole route" scaling table.
 
 Groups every scaled route/dungeon trainer (Kanto, Johto, Hoenn, Trick House) by LOCATION and records each group's
-routePeak = the highest data level of any mon of any scaled trainer in the group.  The C side
+routePeak = the highest data level of any scaled trainer in the group after dropping outlier trainers.  The C side
 (src/johto_core.c) computes  delta = target - routePeak  and sets every mon to  data level + delta.
 
 Writes src/data/route_peak_table.h (sorted by trainer id, binary-searched) and tools_hns/rt/route_groups.md.
@@ -26,6 +26,7 @@ JOHTO_RANGES = [(1000, 1151), (1152, 1163), (1500, 1500), (1520, 1524), (1550, 1
 HOENN_RANGES = [(1672, 2021)]
 TRICK_RANGE = (2160, 2180)
 KANTO_MAX = 999
+OUTLIER_GAP = 5
 
 # ---- trainer data ------------------------------------------------------------------------------------------
 def load_levels():
@@ -117,15 +118,25 @@ def build():
         if len(i["maps"]) > 1:
             multi.append((t, i["maps"]))
         i["group"] = group_of(i["region"], i["maps"][0])
-    peak = collections.defaultdict(int)
+    # Robust group peak: sort the trainers' peaks high to low; while the highest is more than OUTLIER_GAP above the next,
+    # drop it as an outlier. routePeak = the highest remaining. (The C side caps every trainer's top mon at the target.)
+    tp = collections.defaultdict(list)
     for t, i in info.items():
         if i["kind"] == "scaled" and i["levels"]:
-            peak[i["group"]] = max(peak[i["group"]], max(i["levels"]))
+            tp[i["group"]].append(max(i["levels"]))
+    peak = {}; outliers = {}
+    for g, v in tp.items():
+        v = sorted(v, reverse=True); drop = []
+        while True:   # tied trainers (Route 103: two at 29) go together, so compare against the next DISTINCT peak
+            nxt = [x for x in v if x < v[0]]
+            if not nxt or v[0] - nxt[0] <= OUTLIER_GAP:
+                break
+            drop += [x for x in v if x == v[0]]; v = nxt
+        peak[g] = v[0]; outliers[g] = drop
     for t, i in info.items():
-        gp = peak.get(i["group"], 0)
         own = max(i["levels"]) if i["levels"] else 0
-        # VS Seeker rematch variants are raise-only: their peak is never under their own data peak
-        i["peak"] = max(gp, own) if i["kind"] == "rematch" else (gp or own)
+        i["peak"] = peak.get(i["group"]) or own
+    build.outliers = outliers
     return info, peak, multi, unmapped
 
 def main():
@@ -146,6 +157,7 @@ def main():
         by[i["group"]].append("%s L%d%s" % (t[8:], max(i["levels"]), " (rematch)" if i["kind"] == "rematch" else ""))
     for g in sorted(by):
         md.append("- **%s** peak %d: %s" % (g, peak.get(g, 0), ", ".join(by[g])))
+    md += ["", "Outlier peaks dropped from routePeak (more than %d above the next trainer): " % OUTLIER_GAP + (", ".join("%s %s" % (g, v) for g, v in sorted(build.outliers.items()) if v) or "none")]
     md += ["", "Trainers on several maps (grouped by the first map, alphabetically):"] + ["- %s: %s" % m for m in multi]
     md += ["", "Unmapped (fall back to own team peak): %s" % (", ".join(unmapped) or "none")]
     open(HERE + "/route_groups.md", "w").write("\n".join(md) + "\n")

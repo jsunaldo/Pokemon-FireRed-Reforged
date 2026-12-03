@@ -39,12 +39,12 @@ static const struct RoutePeak sRoutePeaks[] = {
     {TRAINER_PICNICKER_ISABELLE, 20}, // K:Route6
     {TRAINER_PICNICKER_ALICIA, 24}, // K:Route9
     {TRAINER_PICNICKER_CAITLIN, 24}, // K:Route9
-    {TRAINER_PICNICKER_HEIDI, 43}, // K:Route10
-    {TRAINER_PICNICKER_CAROL, 43}, // K:Route10
+    {TRAINER_PICNICKER_HEIDI, 27}, // K:Route10
+    {TRAINER_PICNICKER_CAROL, 27}, // K:Route10
     {TRAINER_PICNICKER_SOFIA, 26}, // K:RockTunnel
     {TRAINER_PICNICKER_MARTHA, 26}, // K:RockTunnel
-    {TRAINER_POKEMANIAC_MARK, 43}, // K:Route10
-    {TRAINER_POKEMANIAC_HERMAN, 43}, // K:Route10
+    {TRAINER_POKEMANIAC_MARK, 27}, // K:Route10
+    {TRAINER_POKEMANIAC_HERMAN, 27}, // K:Route10
     {TRAINER_POKEMANIAC_COOPER, 26}, // K:RockTunnel
     {TRAINER_POKEMANIAC_STEVE, 26}, // K:RockTunnel
     {TRAINER_POKEMANIAC_WINSTON, 26}, // K:RockTunnel
@@ -55,8 +55,8 @@ static const struct RoutePeak sRoutePeaks[] = {
     {TRAINER_SUPER_NERD_LESLIE, 28}, // K:Route8
     {TRAINER_HIKER_ALAN, 24}, // K:Route9
     {TRAINER_HIKER_BRICE, 24}, // K:Route9
-    {TRAINER_HIKER_CLARK, 43}, // K:Route10
-    {TRAINER_HIKER_TRENT, 43}, // K:Route10
+    {TRAINER_HIKER_CLARK, 27}, // K:Route10
+    {TRAINER_HIKER_TRENT, 27}, // K:Route10
     {TRAINER_HIKER_DUDLEY, 26}, // K:RockTunnel
     {TRAINER_HIKER_ALLEN, 26}, // K:RockTunnel
     {TRAINER_HIKER_ERIC, 26}, // K:RockTunnel
@@ -206,78 +206,78 @@ static const struct RoutePeak sRoutePeaks[] = {
     {TRAINER_YOUNGSTER_JOHNSON, 46}, // K:PokemonMansion
     {TRAINER_BIKER_RICARDO, 28}, // K:Route8
     {TRAINER_BIKER_JAREN, 28}, // K:Route8
-    {TRAINER_POKEMANIAC_MARK_2, 47}, // K:Route10
-    {TRAINER_CAMPER_RICKY_2, 22}, // K:Route6
-    {TRAINER_CAMPER_RICKY_3, 30}, // K:Route6
-    {TRAINER_CAMPER_RICKY_4, 55}, // K:Route6
-    {TRAINER_CAMPER_JEFF_2, 22}, // K:Route6
-    {TRAINER_CAMPER_JEFF_3, 30}, // K:Route6
-    {TRAINER_CAMPER_JEFF_4, 55}, // K:Route6
+    {TRAINER_POKEMANIAC_MARK_2, 27}, // K:Route10
+    {TRAINER_CAMPER_RICKY_2, 20}, // K:Route6
+    {TRAINER_CAMPER_RICKY_3, 20}, // K:Route6
+    {TRAINER_CAMPER_RICKY_4, 20}, // K:Route6
+    {TRAINER_CAMPER_JEFF_2, 20}, // K:Route6
+    {TRAINER_CAMPER_JEFF_3, 20}, // K:Route6
+    {TRAINER_CAMPER_JEFF_4, 20}, // K:Route6
     {TRAINER_PICNICKER_ISABELLE_2, 20}, // K:Route6
-    {TRAINER_PICNICKER_ISABELLE_3, 28}, // K:Route6
-    {TRAINER_PICNICKER_ISABELLE_4, 48}, // K:Route6
-    {TRAINER_YOUNGSTER_YASU_2, 25}, // K:Route11
-    {TRAINER_YOUNGSTER_YASU_3, 50}, // K:Route11
-    {TRAINER_ENGINEER_BERNIE_2, 28}, // K:Route11
-    {TRAINER_GAMER_DARIAN_2, 29}, // K:Route11
+    {TRAINER_PICNICKER_ISABELLE_3, 20}, // K:Route6
+    {TRAINER_PICNICKER_ISABELLE_4, 20}, // K:Route6
+    {TRAINER_YOUNGSTER_YASU_2, 21}, // K:Route11
+    {TRAINER_YOUNGSTER_YASU_3, 21}, // K:Route11
+    {TRAINER_ENGINEER_BERNIE_2, 21}, // K:Route11
+    {TRAINER_GAMER_DARIAN_2, 21}, // K:Route11
     {TRAINER_CAMPER_CHRIS_2, 24}, // K:Route9
-    {TRAINER_CAMPER_CHRIS_3, 29}, // K:Route9
-    {TRAINER_CAMPER_CHRIS_4, 54}, // K:Route9
-    {TRAINER_PICNICKER_ALICIA_2, 28}, // K:Route9
-    {TRAINER_PICNICKER_ALICIA_3, 33}, // K:Route9
-    {TRAINER_PICNICKER_ALICIA_4, 58}, // K:Route9
-    {TRAINER_HIKER_JEREMY_2, 32}, // K:Route9
-    {TRAINER_POKEMANIAC_MARK_3, 68}, // K:Route10
-    {TRAINER_POKEMANIAC_HERMAN_2, 43}, // K:Route10
-    {TRAINER_POKEMANIAC_HERMAN_3, 61}, // K:Route10
-    {TRAINER_HIKER_TRENT_2, 43}, // K:Route10
+    {TRAINER_CAMPER_CHRIS_3, 24}, // K:Route9
+    {TRAINER_CAMPER_CHRIS_4, 24}, // K:Route9
+    {TRAINER_PICNICKER_ALICIA_2, 24}, // K:Route9
+    {TRAINER_PICNICKER_ALICIA_3, 24}, // K:Route9
+    {TRAINER_PICNICKER_ALICIA_4, 24}, // K:Route9
+    {TRAINER_HIKER_JEREMY_2, 24}, // K:Route9
+    {TRAINER_POKEMANIAC_MARK_3, 27}, // K:Route10
+    {TRAINER_POKEMANIAC_HERMAN_2, 27}, // K:Route10
+    {TRAINER_POKEMANIAC_HERMAN_3, 27}, // K:Route10
+    {TRAINER_HIKER_TRENT_2, 27}, // K:Route10
     {TRAINER_LASS_MEGAN_2, 28}, // K:Route8
-    {TRAINER_LASS_MEGAN_3, 48}, // K:Route8
-    {TRAINER_SUPER_NERD_GLENN_2, 33}, // K:Route8
-    {TRAINER_GAMER_RICH_2, 30}, // K:Route8
-    {TRAINER_BIKER_JAREN_2, 30}, // K:Route8
+    {TRAINER_LASS_MEGAN_3, 28}, // K:Route8
+    {TRAINER_SUPER_NERD_GLENN_2, 28}, // K:Route8
+    {TRAINER_GAMER_RICH_2, 28}, // K:Route8
+    {TRAINER_BIKER_JAREN_2, 28}, // K:Route8
     {TRAINER_FISHERMAN_ELLIOT_2, 32}, // K:Route12
-    {TRAINER_ROCKER_LUCA_2, 33}, // K:Route12
-    {TRAINER_BEAUTY_SHEILA_2, 50}, // K:Route13
+    {TRAINER_ROCKER_LUCA_2, 32}, // K:Route12
+    {TRAINER_BEAUTY_SHEILA_2, 32}, // K:Route13
     {TRAINER_BIRD_KEEPER_ROBERT_2, 32}, // K:Route13
-    {TRAINER_BIRD_KEEPER_ROBERT_3, 51}, // K:Route13
+    {TRAINER_BIRD_KEEPER_ROBERT_3, 32}, // K:Route13
     {TRAINER_PICNICKER_SUSIE_2, 32}, // K:Route13
-    {TRAINER_PICNICKER_SUSIE_3, 47}, // K:Route13
-    {TRAINER_PICNICKER_SUSIE_4, 52}, // K:Route13
-    {TRAINER_BIKER_LUKAS_2, 52}, // K:Route14
+    {TRAINER_PICNICKER_SUSIE_3, 32}, // K:Route13
+    {TRAINER_PICNICKER_SUSIE_4, 32}, // K:Route13
+    {TRAINER_BIKER_LUKAS_2, 34}, // K:Route14
     {TRAINER_BIRD_KEEPER_BENNY_2, 34}, // K:Route14
-    {TRAINER_BIRD_KEEPER_BENNY_3, 51}, // K:Route14
+    {TRAINER_BIRD_KEEPER_BENNY_3, 34}, // K:Route14
     {TRAINER_BIRD_KEEPER_MARLON_2, 34}, // K:Route14
-    {TRAINER_BIRD_KEEPER_MARLON_3, 52}, // K:Route14
-    {TRAINER_BEAUTY_GRACE_2, 55}, // K:Route15
+    {TRAINER_BIRD_KEEPER_MARLON_3, 34}, // K:Route14
+    {TRAINER_BEAUTY_GRACE_2, 38}, // K:Route15
     {TRAINER_BIRD_KEEPER_CHESTER_2, 38}, // K:Route15
-    {TRAINER_BIRD_KEEPER_CHESTER_3, 56}, // K:Route15
+    {TRAINER_BIRD_KEEPER_CHESTER_3, 38}, // K:Route15
     {TRAINER_PICNICKER_BECKY_2, 38}, // K:Route15
-    {TRAINER_PICNICKER_BECKY_3, 49}, // K:Route15
-    {TRAINER_PICNICKER_BECKY_4, 54}, // K:Route15
+    {TRAINER_PICNICKER_BECKY_3, 38}, // K:Route15
+    {TRAINER_PICNICKER_BECKY_4, 38}, // K:Route15
     {TRAINER_CRUSH_KIN_RON_MYA_2, 38}, // K:Route15
-    {TRAINER_CRUSH_KIN_RON_MYA_3, 51}, // K:Route15
-    {TRAINER_CRUSH_KIN_RON_MYA_4, 56}, // K:Route15
-    {TRAINER_BIKER_RUBEN_2, 53}, // K:Route16
-    {TRAINER_CUE_BALL_CAMRON_2, 49}, // K:Route16
-    {TRAINER_BIKER_JAXON_2, 52}, // K:Route17
-    {TRAINER_CUE_BALL_ISAIAH_2, 49}, // K:Route17
-    {TRAINER_CUE_BALL_COREY_2, 52}, // K:Route17
+    {TRAINER_CRUSH_KIN_RON_MYA_3, 38}, // K:Route15
+    {TRAINER_CRUSH_KIN_RON_MYA_4, 38}, // K:Route15
+    {TRAINER_BIKER_RUBEN_2, 33}, // K:Route16
+    {TRAINER_CUE_BALL_CAMRON_2, 33}, // K:Route16
+    {TRAINER_BIKER_JAXON_2, 35}, // K:Route17
+    {TRAINER_CUE_BALL_ISAIAH_2, 35}, // K:Route17
+    {TRAINER_CUE_BALL_COREY_2, 35}, // K:Route17
     {TRAINER_BIRD_KEEPER_JACOB_2, 36}, // K:Route18
-    {TRAINER_BIRD_KEEPER_JACOB_3, 53}, // K:Route18
-    {TRAINER_SWIMMER_FEMALE_ALICE_2, 49}, // K:Route19
-    {TRAINER_SWIMMER_MALE_DARRIN_2, 52}, // K:Route20
-    {TRAINER_PICNICKER_MISSY_2, 59}, // K:Route20
-    {TRAINER_PICNICKER_MISSY_3, 64}, // K:Route20
-    {TRAINER_FISHERMAN_WADE_2, 60}, // K:Route21
-    {TRAINER_SWIMMER_MALE_JACK_2, 50}, // K:Route21
-    {TRAINER_SIS_AND_BRO_LIL_IAN_2, 50}, // K:Route21
-    {TRAINER_SIS_AND_BRO_LIL_IAN_3, 55}, // K:Route21
+    {TRAINER_BIRD_KEEPER_JACOB_3, 36}, // K:Route18
+    {TRAINER_SWIMMER_FEMALE_ALICE_2, 30}, // K:Route19
+    {TRAINER_SWIMMER_MALE_DARRIN_2, 41}, // K:Route20
+    {TRAINER_PICNICKER_MISSY_2, 41}, // K:Route20
+    {TRAINER_PICNICKER_MISSY_3, 41}, // K:Route20
+    {TRAINER_FISHERMAN_WADE_2, 41}, // K:Route21
+    {TRAINER_SWIMMER_MALE_JACK_2, 41}, // K:Route21
+    {TRAINER_SIS_AND_BRO_LIL_IAN_2, 41}, // K:Route21
+    {TRAINER_SIS_AND_BRO_LIL_IAN_3, 41}, // K:Route21
     {TRAINER_YOUNG_COUPLE_GIA_JES_2, 32}, // K:Route12
-    {TRAINER_YOUNG_COUPLE_GIA_JES_3, 55}, // K:Route12
-    {TRAINER_SWIMMER_MALE_MATTHEW_2, 49}, // K:Route19
-    {TRAINER_SWIMMER_MALE_TONY_2, 49}, // K:Route19
-    {TRAINER_SWIMMER_FEMALE_MELISSA_2, 49}, // K:Route20
+    {TRAINER_YOUNG_COUPLE_GIA_JES_3, 32}, // K:Route12
+    {TRAINER_SWIMMER_MALE_MATTHEW_2, 30}, // K:Route19
+    {TRAINER_SWIMMER_MALE_TONY_2, 30}, // K:Route19
+    {TRAINER_SWIMMER_FEMALE_MELISSA_2, 41}, // K:Route20
     {TRAINER_BUG_CATCHER_VICTOR, 53}, // K:VictoryRoad
     {TRAINER_BEAUTY_VIOLA, 53}, // K:VictoryRoad
     {TRAINER_BURGLAR_SID, 53}, // K:VictoryRoad
@@ -353,12 +353,12 @@ static const struct RoutePeak sRoutePeaks[] = {
     {TRAINER_JR_WENDY, 27}, // J:Route41
     {TRAINER_JR_SHANE, 24}, // J:Route42
     {TRAINER_JR_BENJAMIN, 24}, // J:Route42
-    {TRAINER_JR_SPENCER, 34}, // J:Route43
-    {TRAINER_JR_TIFFANY, 34}, // J:Route43
-    {TRAINER_JR_BEN, 34}, // J:Route43
-    {TRAINER_JR_MARVIN, 34}, // J:Route43
-    {TRAINER_JR_RON, 34}, // J:Route43
-    {TRAINER_JR_BRENT, 34}, // J:Route43
+    {TRAINER_JR_SPENCER, 26}, // J:Route43
+    {TRAINER_JR_TIFFANY, 26}, // J:Route43
+    {TRAINER_JR_BEN, 26}, // J:Route43
+    {TRAINER_JR_MARVIN, 26}, // J:Route43
+    {TRAINER_JR_RON, 26}, // J:Route43
+    {TRAINER_JR_BRENT, 26}, // J:Route43
     {TRAINER_JR_PHIL, 40}, // J:Route44
     {TRAINER_JR_EDGAR, 40}, // J:Route44
     {TRAINER_JR_WILTON, 40}, // J:Route44
@@ -366,14 +366,14 @@ static const struct RoutePeak sRoutePeaks[] = {
     {TRAINER_JR_ALLEN, 40}, // J:Route44
     {TRAINER_JR_CYBIL, 40}, // J:Route44
     {TRAINER_JR_VANCE, 40}, // J:Route44
-    {TRAINER_JR_ERIK, 48}, // J:Route45
-    {TRAINER_JR_RYAN, 48}, // J:Route45
-    {TRAINER_JR_MICHAEL, 48}, // J:Route45
-    {TRAINER_JR_KELLY, 48}, // J:Route45
-    {TRAINER_JR_KENJI, 48}, // J:Route45
-    {TRAINER_JR_TIMOTHY, 48}, // J:Route45
-    {TRAINER_JR_PARRY, 48}, // J:Route45
-    {TRAINER_JR_QUENTIN, 48}, // J:Route45
+    {TRAINER_JR_ERIK, 39}, // J:Route45
+    {TRAINER_JR_RYAN, 39}, // J:Route45
+    {TRAINER_JR_MICHAEL, 39}, // J:Route45
+    {TRAINER_JR_KELLY, 39}, // J:Route45
+    {TRAINER_JR_KENJI, 39}, // J:Route45
+    {TRAINER_JR_TIMOTHY, 39}, // J:Route45
+    {TRAINER_JR_PARRY, 39}, // J:Route45
+    {TRAINER_JR_QUENTIN, 39}, // J:Route45
     {TRAINER_JR_TED, 40}, // J:Route46
     {TRAINER_JR_ERIN, 40}, // J:Route46
     {TRAINER_JR_BAILEY, 40}, // J:Route46
@@ -398,9 +398,9 @@ static const struct RoutePeak sRoutePeaks[] = {
     {TRAINER_JR_ERIC, 15}, // J:GoldenrodCity_UndergroundTunnel
     {TRAINER_JR_DONALD, 15}, // J:GoldenrodCity_UndergroundTunnel
     {TRAINER_JR_WAYNE, 15}, // J:IlexForest
-    {TRAINER_JR_MARKUS, 39}, // J:MtMortar
-    {TRAINER_JR_MILLER, 39}, // J:MtMortar
-    {TRAINER_JR_HUGH, 39}, // J:MtMortar
+    {TRAINER_JR_MARKUS, 20}, // J:MtMortar
+    {TRAINER_JR_MILLER, 20}, // J:MtMortar
+    {TRAINER_JR_HUGH, 20}, // J:MtMortar
     {TRAINER_JR_BEVERLY, 20}, // J:NationalPark_Normal
     {TRAINER_JR_JACK, 20}, // J:NationalPark_Normal
     {TRAINER_JR_KRISE, 20}, // J:NationalPark_Normal
@@ -414,8 +414,8 @@ static const struct RoutePeak sRoutePeaks[] = {
     {TRAINER_JR_CONNIE, 24}, // J:OlivineCity_Lighthouse
     {TRAINER_JR_DENIS, 24}, // J:OlivineCity_Lighthouse
     {TRAINER_JR_ERNEST, 24}, // J:OlivineCity_Lighthouse
-    {TRAINER_JR_NATHAN, 26}, // J:RuinsOfAlph
-    {TRAINER_JR_STAN, 26}, // J:RuinsOfAlph
+    {TRAINER_JR_NATHAN, 20}, // J:RuinsOfAlph
+    {TRAINER_JR_STAN, 20}, // J:RuinsOfAlph
     {TRAINER_JR_CHOW, 7}, // J:SproutTower
     {TRAINER_JR_EDMOND, 7}, // J:SproutTower
     {TRAINER_JR_NICO, 7}, // J:SproutTower
@@ -452,22 +452,22 @@ static const struct RoutePeak sRoutePeaks[] = {
     {TRAINER_KIMONO_ZUKI, 48}, // J:EcruteakCity_Theater
     {TRAINER_KIMONO_KUNI, 48}, // J:EcruteakCity_Theater
     {TRAINER_KIMONO_MIKI, 48}, // J:EcruteakCity_Theater
-    {TRAINER_BLACK_BELT_TAKESHI, 39}, // J:MtMortar
-    {TRAINER_HIKER_DALE, 39}, // J:MtMortar
+    {TRAINER_BLACK_BELT_TAKESHI, 20}, // J:MtMortar
+    {TRAINER_HIKER_DALE, 20}, // J:MtMortar
     {TRAINER_SP_HIKER_DWIGHT, 29}, // J:Route43_StormPlateau
     {TRAINER_SP_BIRD_KEEPER_WREN, 29}, // J:Route43_StormPlateau
     {TRAINER_HR_CALVIN_1, 5}, // H:Route102
     {TRAINER_HR_RICK, 5}, // H:Route102
     {TRAINER_HR_TIANA, 5}, // H:Route102
     {TRAINER_HR_ALLEN, 5}, // H:Route102
-    {TRAINER_HR_DAISY, 29}, // H:Route103
-    {TRAINER_HR_AMY_AND_LIV_1, 29}, // H:Route103
-    {TRAINER_HR_ANDREW, 29}, // H:Route103
-    {TRAINER_HR_MIGUEL_1, 29}, // H:Route103
-    {TRAINER_HR_RHETT, 29}, // H:Route103
-    {TRAINER_HR_MARCOS, 29}, // H:Route103
-    {TRAINER_HR_ISABELLE, 29}, // H:Route103
-    {TRAINER_HR_PETE, 29}, // H:Route103
+    {TRAINER_HR_DAISY, 19}, // H:Route103
+    {TRAINER_HR_AMY_AND_LIV_1, 19}, // H:Route103
+    {TRAINER_HR_ANDREW, 19}, // H:Route103
+    {TRAINER_HR_MIGUEL_1, 19}, // H:Route103
+    {TRAINER_HR_RHETT, 19}, // H:Route103
+    {TRAINER_HR_MARCOS, 19}, // H:Route103
+    {TRAINER_HR_ISABELLE, 19}, // H:Route103
+    {TRAINER_HR_PETE, 19}, // H:Route103
     {TRAINER_HR_HALEY_1, 9}, // H:Route104
     {TRAINER_HR_IVAN, 9}, // H:Route104
     {TRAINER_HR_GINA_AND_MIA_1, 9}, // H:Route104

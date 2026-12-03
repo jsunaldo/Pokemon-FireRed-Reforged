@@ -162,6 +162,8 @@ static u8 GetRoutePeakLevel(u16 trainerNum)
 // (the whole route shifts down with it). Returns the signed delta; FinishRouteLevel applies it.
 static s32 RouteLevelDelta(s32 target, u16 trainerNum)
 {
+    s32 peak, own;
+
     if (FlagGet(FLAG_HARD_MODE))
     {
         u8 cap = GetLevelCap();
@@ -169,7 +171,11 @@ static s32 RouteLevelDelta(s32 target, u16 trainerNum)
         if (cap < MAX_LEVEL && target > cap)
             target = cap;
     }
-    return target - (s32)GetRoutePeakLevel(trainerNum);
+    // Outlier trainers sit above routePeak: the shift is capped so no trainer's top mon exceeds the target
+    // (the team keeps its own internal gaps). routePeak ignores group outliers (rt_peaks.py).
+    peak = GetRoutePeakLevel(trainerNum);
+    own = GetPartyPeakLevel(trainerNum);
+    return target - (s32)(own > peak ? own : peak);
 }
 
 static u8 ApplyRouteDelta(s32 delta, u8 lvl)
