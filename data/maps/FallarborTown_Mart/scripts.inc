@@ -93,15 +93,15 @@ FallarborTown_Mart_EventScript_MetronomeTaught::
 	end
 
 MoveTutor_Text_MetronomeTeach:
-	.string "I want all sorts of things!\n"
-	.string "But I used up my allowance…\p"
-	.string "Wouldn't it be nice if there were\n"
-	.string "a spell that made money appear when\l"
+	.string "I want all sorts of things! But I\n"
+	.string "used up my allowance…\p"
+	.string "Wouldn't it be nice if there were a\n"
+	.string "spell that made money appear when\l"
 	.string "you waggle a finger?\p"
-	.string "If you want, I can teach your POKéMON\n"
-	.string "the move METRONOME.\p"
-	.string "Money won't appear, but your POKéMON\n"
-	.string "will waggle a finger. Yes?$"
+	.string "If you want, I can teach your\n"
+	.string "POKéMON the move METRONOME.\p"
+	.string "Money won't appear, but your\n"
+	.string "POKéMON will waggle a finger. Yes?$"
 
 MoveTutor_Text_MetronomeDeclined:
 	.string "Okay. I'll be here if you change\n"

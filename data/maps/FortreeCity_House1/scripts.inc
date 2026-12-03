@@ -41,18 +41,19 @@ FortreeCity_House1_EventScript_DeclineTrade::
 	end
 
 FortreeCity_House1_Text_YouWontTradeMe:
-	.string "Oh, I see… Not interested in trading,\n"
-	.string "huh? That’s okay, maybe another time!$"
+	.string "Oh, I see… Not interested in\n"
+	.string "trading, huh? That’s okay, maybe\l"
+	.string "another time!$"
 
 FortreeCity_House1_Text_YouWillTradeWontYou:
 	.string "Hey, listen up! I've been searching\n"
-	.string "for a {STR_VAR_1} forever!\l"
-	.string "I can’t rest until I have one!\p"
-	.string "…Did you catch that?\n"
-	.string "That’s the sound of pure determination!\p"
+	.string "for a {STR_VAR_1} forever! I\l"
+	.string "can’t rest until I have one!\p"
+	.string "…Did you catch that? That’s the\n"
+	.string "sound of pure determination!\p"
 	.string "Now that you know, you'll trade\n"
-	.string "your {STR_VAR_1} for my {STR_VAR_2},\l"
-	.string "right?$"
+	.string "your {STR_VAR_1} for my\l"
+	.string "{STR_VAR_2}, right?$"
 
 FortreeCity_House1_EventScript_NotRequestedMon::
 	bufferspeciesname STR_VAR_1, VAR_0x8009
@@ -65,11 +66,11 @@ FortreeCity_House1_Text_ThisIsntAMon:
 	.string "I need a real {STR_VAR_1}.$"
 
 FortreeCity_House1_Text_MonYouTakeCare:
-	.string "Wow! You really want to trade! I’ll make\n"
-	.string "sure to keep this {STR_VAR_1} in top\l"
-	.string "shape.\p"
-	.string "You take good care of my {STR_VAR_2},\n"
-	.string "okay?$"
+	.string "Wow! You really want to trade! I’ll\n"
+	.string "make sure to keep this\l"
+	.string "{STR_VAR_1} in top shape.\p"
+	.string "You take good care of my\n"
+	.string "{STR_VAR_2}, okay?$"
 
 FortreeCity_House1_EventScript_TradeCompleted::
 	msgbox FortreeCity_House1_Text_GoingToMakeVolbeatStrong, MSGBOX_DEFAULT
@@ -77,6 +78,6 @@ FortreeCity_House1_EventScript_TradeCompleted::
 	end
 
 FortreeCity_House1_Text_GoingToMakeVolbeatStrong:
-	.string "My KECLEON is gonna be the strongest\n"
-	.string "one around! I hope LOUDRED fits\l"
-	.string "right into your team!$"
+	.string "My KECLEON is gonna be the\n"
+	.string "strongest one around! I hope\l"
+	.string "LOUDRED fits right into your team!$"

@@ -354,10 +354,10 @@ Route104_EventScript_WhiteHerbFlorist::
 Route104_Text_DontNeedThisTakeIt:
 	.string "This FLOWER SHOP started selling\n"
 	.string "saplings recently.\p"
-	.string "It made me so happy, I went overboard\n"
-	.string "shopping.\p"
-	.string "I don't need this WHITE HERB anymore.\n"
-	.string "Would you take it, please?$"
+	.string "It made me so happy, I went\n"
+	.string "overboard shopping.\p"
+	.string "I don't need this WHITE HERB\n"
+	.string "anymore. Would you take it, please?$"
 
 Route104_EventScript_ReceivedWhiteHerb::
 	msgbox Route104_Text_FlowerShopSellingSaplings, MSGBOX_DEFAULT
@@ -367,5 +367,6 @@ Route104_EventScript_ReceivedWhiteHerb::
 Route104_Text_FlowerShopSellingSaplings:
 	.string "This FLOWER SHOP started selling\n"
 	.string "saplings recently.\p"
-	.string "It made me so happy, I went overboard\n"
-	.string "shopping. Where should I put them?$"
+	.string "It made me so happy, I went\n"
+	.string "overboard shopping. Where should I\l"
+	.string "put them?$"

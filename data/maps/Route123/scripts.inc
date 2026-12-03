@@ -376,7 +376,8 @@ Route123_EventScript_NoGrassMons::
 
 Route123_Text_LoveGrassMonsHaveAny:
 	.string "I love GRASS-type POKéMON!\p"
-	.string "Do you have any GRASS-type POKéMON?$"
+	.string "Do you have any GRASS-type\n"
+	.string "POKéMON?$"
 
 Route123_EventScript_ReceivedGigaDrain::
 	msgbox Route123_Text_CheckTreesWithMyGrassMon, MSGBOX_DEFAULT

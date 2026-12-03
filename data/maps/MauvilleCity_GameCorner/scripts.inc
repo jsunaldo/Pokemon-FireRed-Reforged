@@ -551,11 +551,12 @@ MauvilleCity_GameCorner_Text_UpgradePrize:
 	.string "Oh, it's you again!\p"
 	.string "I see you've already claimed your\n"
 	.string "special PORYGON.\p"
-	.string "While you can't have another, there's an\n"
-	.string "exclusive UPGRADE waiting if you can\l"
-	.string "muster another 9999 COINS.\p"
-	.string "Though, between us, I doubt you'll ever\n"
-	.string "hit that mark again…$"
+	.string "While you can't have another,\n"
+	.string "there's an exclusive UPGRADE\l"
+	.string "waiting if you can muster another\n"
+	.string "9999 COINS.\p"
+	.string "Though, between us, I doubt you'll\n"
+	.string "ever hit that mark again…$"
 
 MauvilleCity_GameCorner_EventScript_GiveUpgrade::
 	playfanfare MUS_OBTAIN_ITEM
@@ -588,8 +589,8 @@ MauvilleCity_GameCorner_EventScript_NeedCoinCase::
 MauvilleCity_GameCorner_Text_NeedCoinCaseForCoins:
 	.string "Okay, you wanted some COINS for\n"
 	.string "the games?\p"
-	.string "But you don't have a COIN CASE for\n"
-	.string "stowing the COINS.$"
+	.string "But you don't have a COIN CASE\n"
+	.string "for stowing the COINS.$"
 
 MauvilleCity_GameCorner_Text_WereYouLookingForCoins:
 	.string "Were you looking for COINS?\p"

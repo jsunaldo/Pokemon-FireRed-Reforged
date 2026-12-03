@@ -254,11 +254,11 @@ FortreeCity_Gym_EventScript_NoRoom::
 	end
 
 FortreeCity_Gym_Text_WinonaGiveRematchReward:
-	.string "Your performance in battle was truly\n"
-	.string "breathtaking, {PLAYER}.\p"
-	.string "To honor your graceful strength, I wish\n"
-	.string "to present you with a most cherished\l"
-	.string "gift.$"
+	.string "Your performance in battle was\n"
+	.string "truly breathtaking, {PLAYER}.\p"
+	.string "To honor your graceful strength, I\n"
+	.string "wish to present you with a most\l"
+	.string "cherished gift.$"
 
 FortreeCity_Gym_Text_NoRoomForReward:
 	.string "Ah, it seems your party is full.\n"
@@ -268,5 +268,5 @@ FortreeCity_Gym_Text_NoRoomForReward:
 FortreeCity_Gym_Text_GaveReward:
 	.string "Please accept this TOGEPI EGG.\p"
 	.string "It embodies the hope and wonder of\n"
-	.string "new beginnings and the sky's limitless\l"
-	.string "potential.$"
+	.string "new beginnings and the sky's\l"
+	.string "limitless potential.$"

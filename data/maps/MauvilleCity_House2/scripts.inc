@@ -22,10 +22,11 @@ MauvilleCity_House2_Text_Woman:
 	.string "POKéMON MART in SLATEPORT...$"
 
 MauvilleCity_House2_Text_BuyHarborMailAtSlateport:
-	.string "If I had a BIKE, it'd be easy to cycle to\n"
-	.string "SLATEPORT for some shopping.\p"
-	.string "I'd be able to buy HARBOR MAIL at the\n"
-	.string "POKéMON MART in SLATEPORT…$"
+	.string "If I had a BIKE, it'd be easy to\n"
+	.string "cycle to SLATEPORT for some\l"
+	.string "shopping.\p"
+	.string "I'd be able to buy HARBOR MAIL at\n"
+	.string "the POKéMON MART in SLATEPORT…$"
 
 MauvilleCity_House2_EventScript_AskToTradeForHarborMail::
 	playse SE_PIN

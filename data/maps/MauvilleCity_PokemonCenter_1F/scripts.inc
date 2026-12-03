@@ -76,18 +76,21 @@ MauvilleCity_PokemonCenter_1F_EventScript_TradeCompleted::
 
 MauvilleCity_PokemonCenter_1F_Text_ThrilledToSeeNewPlaces:
 	.string "I know NIPPY will be thrilled to\n"
-	.string "see new places! With a bit of training, I\l"
-	.string "bet it'll become a real star!$"
+	.string "see new places! With a bit of\l"
+	.string "training, I bet it'll become a real\n"
+	.string "star!$"
 
 MauvilleCity_PokemonCenter_1F_Text_MonYouTakeCare:
 	.string "Take good care of NIPPY, okay?\p"
-	.string "It's a bit shy at first, but it warms up\n"
-	.string "quickly!$"
+	.string "It's a bit shy at first, but it\n"
+	.string "warms up quickly!$"
 
 MauvilleCity_PokemonCenter_1F_Text_YouWillTradeWontYou:
-	.string "Oh! You have a {STR_VAR_1}, don't you?\p"
-	.string "They're so lively! Would you be willing\n"
-	.string "to trade it for my {STR_VAR_2}?\p"
+	.string "Oh! You have a {STR_VAR_1},\n"
+	.string "don't you?\p"
+	.string "They're so lively! Would you be\n"
+	.string "willing to trade it for my\l"
+	.string "{STR_VAR_2}?\p"
 	.string "It's quite the unique POKéMON!$"
 
 MauvilleCity_PokemonCenter_1F_EventScript_DeclinePokemonTrade::
@@ -97,6 +100,6 @@ MauvilleCity_PokemonCenter_1F_EventScript_DeclinePokemonTrade::
 
 MauvilleCity_PokemonCenter_1F_Text_YouWontTradeMe:
 	.string "Oh, you don't want to trade?\p"
-	.string "That's alright, but if you change your\n"
-	.string "mind, I'd love to find a good partner for\l"
-	.string "my SNORUNT!$"
+	.string "That's alright, but if you change\n"
+	.string "your mind, I'd love to find a good\l"
+	.string "partner for my SNORUNT!$"

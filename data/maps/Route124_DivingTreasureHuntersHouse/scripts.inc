@@ -36,8 +36,8 @@ Route124_DivingTreasureHuntersHouse_EventScript_SkipGreeting::
 	end
 
 Route124_DivingTreasureHuntersHouse_Text_HaveYouSeenAnyShards:
-	.string "Tell me, have you seen any SHARDS of\n"
-	.string "tools made in ancient times?$"
+	.string "Tell me, have you seen any SHARDS\n"
+	.string "of tools made in ancient times?$"
 
 Route124_DivingTreasureHuntersHouse_EventScript_CheckPlayerHasShard::
 	call Route124_DivingTreasureHuntersHouse_EventScript_GetPlayersShards
@@ -79,10 +79,11 @@ Route124_DivingTreasureHuntersHouse_EventScript_NoShards::
 	end
 
 Route124_DivingTreasureHuntersHouse_Text_YouHaventGotAnyShards:
-	.string "You haven't got any treasures\n"
-	.string "for me…\p"
-	.string "If you see any SHARDS, like the RED\n"
-	.string "SHARD, you've got to trade it with me!$"
+	.string "You haven't got any treasures for\n"
+	.string "me…\p"
+	.string "If you see any SHARDS, like the\n"
+	.string "RED SHARD, you've got to trade it\l"
+	.string "with me!$"
 
 Route124_DivingTreasureHuntersHouse_EventScript_HasShard::
 	msgbox Route124_DivingTreasureHuntersHouse_Text_ThatsAShardIllTradeYou, MSGBOX_DEFAULT
@@ -90,10 +91,11 @@ Route124_DivingTreasureHuntersHouse_EventScript_HasShard::
 	end
 
 Route124_DivingTreasureHuntersHouse_Text_ThatsAShardIllTradeYou:
-	.string "Oh, hey! That…\n"
-	.string "That's a SHARD! I'm looking for those!\p"
+	.string "Oh, hey! That… That's a SHARD!\n"
+	.string "I'm looking for those!\p"
 	.string "Oh, man, you've got to trade that\n"
-	.string "with me! I'll give you something good!$"
+	.string "with me! I'll give you something\l"
+	.string "good!$"
 
 Route124_DivingTreasureHuntersHouse_EventScript_ShowTradeOptions::
 	message Route124_DivingTreasureHuntersHouse_Text_WhatDoYouWantToTrade
@@ -133,8 +135,8 @@ Route124_DivingTreasureHuntersHouse_EventScript_DeclineTrade::
 	end
 
 Route124_DivingTreasureHuntersHouse_Text_ComeBackIfYouChangeMind:
-	.string "No? That's a downer.\n"
-	.string "Well, if you change your mind, come back.$"
+	.string "No? That's a downer. Well, if you\n"
+	.string "change your mind, come back.$"
 
 Route124_DivingTreasureHuntersHouse_EventScript_TradeBlueShard::
 	setvar VAR_0x8008, ITEM_BLUE_SHARD
@@ -154,8 +156,8 @@ Route124_DivingTreasureHuntersHouse_EventScript_TryTradeShard::
 	end
 
 Route124_DivingTreasureHuntersHouse_Text_YoullTradeShardForStone:
-	.string "You'll trade your {STR_VAR_1} for\n"
-	.string "my {STR_VAR_2}, then?$"
+	.string "You'll trade your {STR_VAR_1}\n"
+	.string "for my {STR_VAR_2}, then?$"
 
 Route124_DivingTreasureHuntersHouse_EventScript_TradeShard::
 	removeitem VAR_0x8008
@@ -169,7 +171,8 @@ Route124_DivingTreasureHuntersHouse_EventScript_TradeShard::
 	end
 
 Route124_DivingTreasureHuntersHouse_Text_TradeSomethingElse:
-	.string "Do you want to trade something else?$"
+	.string "Do you want to trade something\n"
+	.string "else?$"
 
 Route124_DivingTreasureHuntersHouse_Text_ItsADeal:
 	.string "It's a done deal!\n"

@@ -48,20 +48,19 @@ FortreeCity_House4_Text_BringsWorldCloserTogether:
 	.string "together. I think it's wonderful!$"
 
 FortreeCity_House4_Text_FriendsFarAwayThanksToWingull:
-	.string "Thanks to my WINGULL, I have friends\n"
-	.string "who live far away.$"
+	.string "Thanks to my WINGULL, I have\n"
+	.string "friends who live far away.$"
 
 FortreeCity_House4_Text_GoBirdPokemon:
 	.string "There!\n"
 	.string "Go, BIRD POKéMON!$"
 
 FortreeCity_House4_Text_WelcomeWingullTakeMentalHerb:
-	.string "Good!\n"
-	.string "Welcome back, WINGULL!\p"
-	.string "Huh? What is this?\n"
-	.string "What is it holding?\p"
-	.string "A MENTAL HERB?\n"
-	.string "It must have picked it up somewhere.\p"
+	.string "Good! Welcome back, WINGULL!\p"
+	.string "Huh? What is this? What is it\n"
+	.string "holding?\p"
+	.string "A MENTAL HERB? It must have picked\n"
+	.string "it up somewhere.\p"
 	.string "But I'm not a TRAINER, so you can\n"
 	.string "have it.$"
 

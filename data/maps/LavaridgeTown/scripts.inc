@@ -123,9 +123,10 @@ LavaridgeTown_EventScript_ReceivedEgg::
 	end
 
 LavaridgeTown_Text_EverySoOftenEggFoundAtDayCare:
-	.string "Every so often, an EGG will be found at\n"
-	.string "the POKéMON DAY CARE.\p"
-	.string "Or at least that's how the rumor goes.$"
+	.string "Every so often, an EGG will be\n"
+	.string "found at the POKéMON DAY CARE.\p"
+	.string "Or at least that's how the rumor\n"
+	.string "goes.$"
 
 LavaridgeTown_EventScript_NoRoomForEgg::
 	msgbox LavaridgeTown_Text_NoRoomForThisEgg, MSGBOX_DEFAULT
@@ -143,25 +144,27 @@ LavaridgeTown_EventScript_DeclineEgg::
 
 LavaridgeTown_Text_AsYouWishThen:
 	.string "As you wish, then…\p"
-	.string "If you have a change of heart about\n"
-	.string "hatching this EGG, I will be here.$"
+	.string "If you have a change of heart\n"
+	.string "about hatching this EGG, I will be\l"
+	.string "here.$"
 
 LavaridgeTown_Text_ReceivedTheEgg:
 	.string "{PLAYER} received the EGG.$"
 
 LavaridgeTown_Text_HopeYoullWalkPlentyWithEgg:
-	.string "Good! I hope you'll walk plenty with\n"
-	.string "this here EGG!$"
+	.string "Good! I hope you'll walk plenty\n"
+	.string "with this here EGG!$"
 
 LavaridgeTown_Text_HaveEggWillYouTakeIt:
 	.string "I have here an EGG.\p"
-	.string "I'd hoped to hatch it by covering it in\n"
-	.string "hot sand by the hot springs.\l"
-	.string "But that doesn't seem to be enough…\p"
-	.string "I've heard it would be best if it were\n"
-	.string "kept together with POKéMON and\l"
+	.string "I'd hoped to hatch it by covering\n"
+	.string "it in hot sand by the hot springs.\l"
+	.string "But that doesn't seem to be\n"
+	.string "enough…\p"
+	.string "I've heard it would be best if it\n"
+	.string "were kept together with POKéMON and\l"
 	.string "carried about.\p"
-	.string "You are a TRAINER, yes?\n"
-	.string "And your POKéMON radiate vitality.\p"
-	.string "So, what say you?\n"
-	.string "Will you take this EGG to hatch?$"
+	.string "You are a TRAINER, yes? And your\n"
+	.string "POKéMON radiate vitality.\p"
+	.string "So, what say you? Will you take\n"
+	.string "this EGG to hatch?$"

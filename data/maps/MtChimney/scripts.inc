@@ -221,6 +221,6 @@ MtChimney_EventScript_RemoveMoney::
 	return
 
 MtChimney_Text_LavaCookiesJust200:
-	.string "LAVA COOKIES are MT. CHIMNEY's local\n"
-	.string "specialty.\p"
+	.string "LAVA COOKIES are MT. CHIMNEY's\n"
+	.string "local specialty.\p"
 	.string "Try one. It's just ¥200.$"

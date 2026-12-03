@@ -133,13 +133,13 @@ Route119_WeatherInstitute_2F_EventScript_ExplainCastform::
 	end
 
 Route119_WeatherInstitute_2F_Text_PokemonChangesWithWeather:
-	.string "That POKéMON changes shape according\n"
-	.string "to the weather conditions.\p"
+	.string "That POKéMON changes shape\n"
+	.string "according to the weather conditions.\p"
 	.string "There're plenty of them in the\n"
 	.string "INSTITUTE--go ahead and take it.$"
 
 Route119_WeatherInstitute_2F_Text_ThanksPleaseTakePokemon:
-	.string "Thanks!\n"
-	.string "Thanks to you, I've left TEAM AQUA behind!\p"
-	.string "It might be an odd way of thanking you,\n"
-	.string "but take this POKéMON.$"
+	.string "Thanks! Thanks to you, I've left\n"
+	.string "TEAM AQUA behind!\p"
+	.string "It might be an odd way of thanking\n"
+	.string "you, but take this POKéMON.$"

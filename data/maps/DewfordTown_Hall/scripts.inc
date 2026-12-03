@@ -109,10 +109,10 @@ DewfordTown_Hall_EventScript_SludgeBombMan::
 DewfordTown_Hall_Text_GiveYouSludgeBomb:
 	.string "For me, SLUDGE BOMB is at the peak\n"
 	.string "of popularity. It's the one.\p"
-	.string "Hunh? You're telling me that you don't\n"
-	.string "know about SLUDGE BOMB?\p"
-	.string "That's outright pitiful.\n"
-	.string "I'll give you one.$"
+	.string "Hunh? You're telling me that you\n"
+	.string "don't know about SLUDGE BOMB?\p"
+	.string "That's outright pitiful. I'll give\n"
+	.string "you one.$"
 
 DewfordTown_Hall_EventScript_ReceivedSludgeBomb::
 	msgbox DewfordTown_Hall_Text_LoveSludgeBombButTrendInToo, MSGBOX_DEFAULT

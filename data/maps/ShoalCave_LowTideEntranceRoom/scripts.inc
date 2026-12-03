@@ -84,10 +84,10 @@ ShoalCave_LowTideEntranceRoom_EventScript_HasSomeShoalSaltOrShell::
 	end
 
 ShoalCave_LowTideEntranceRoom_Text_WouldYouLikeShellBell:
-	.string "Oh, hey! SHOAL SALT and SHOAL SHELLS!\n"
-	.string "And enough of them, too!\p"
-	.string "Would you like me to make you\n"
-	.string "a SHELL BELL with them?$"
+	.string "Oh, hey! SHOAL SALT and SHOAL\n"
+	.string "SHELLS! And enough of them, too!\p"
+	.string "Would you like me to make you a\n"
+	.string "SHELL BELL with them?$"
 
 ShoalCave_LowTideEntranceRoom_Text_MakeShellBellRightAway:
 	.string "All righty, then! I'll make you\n"
@@ -99,10 +99,10 @@ ShoalCave_LowTideEntranceRoom_Text_MakeShellBellRightAway:
 ShoalCave_LowTideEntranceRoom_Text_ExplainShellBell:
 	.string "Have a POKéMON hold on to that.\n"
 	.string "It'll love it, that's for certain.\p"
-	.string "Why, the SHELL BELL's chime…\n"
-	.string "It's simply sublime!\p"
-	.string "You can get its ingredients every day,\n"
-	.string "so I can make you more.$"
+	.string "Why, the SHELL BELL's chime… It's\n"
+	.string "simply sublime!\p"
+	.string "You can get its ingredients every\n"
+	.string "day, so I can make you more.$"
 
 ShoalCave_LowTideEntranceRoom_Text_NoSpaceInYourBag:
 	.string "You don't have space in your BAG\n"

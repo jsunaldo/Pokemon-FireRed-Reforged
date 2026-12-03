@@ -89,24 +89,26 @@ PacifidlogTown_PokemonCenter_1F_EventScript_ExplosionTaught::
 MoveTutor_Text_ExplosionTeach:
 	.string "I don't intend to be going nowhere\n"
 	.string "fast in the sticks like this forever.\p"
-	.string "You watch me, I'll get out to the city\n"
-	.string "and become a huge hit.\p"
-	.string "Seriously, I'm going to cause\n"
-	.string "a huge EXPLOSION of popularity!\p"
-	.string "If you overheard that, I'll happily\n"
-	.string "teach EXPLOSION to your POKéMON!$"
+	.string "You watch me, I'll get out to the\n"
+	.string "city and become a huge hit.\p"
+	.string "Seriously, I'm going to cause a\n"
+	.string "huge EXPLOSION of popularity!\p"
+	.string "If you overheard that, I'll\n"
+	.string "happily teach EXPLOSION to your\l"
+	.string "POKéMON!$"
 
 MoveTutor_Text_ExplosionDeclined:
-	.string "Gaah! You're turning me down because\n"
-	.string "I live in the country?$"
+	.string "Gaah! You're turning me down\n"
+	.string "because I live in the country?$"
 
 MoveTutor_Text_ExplosionWhichMon:
 	.string "Fine! An EXPLOSION it is!\n"
 	.string "Which POKéMON wants to blow up?$"
 
 MoveTutor_Text_ExplosionTaught:
-	.string "For a long time, I've taught POKéMON\n"
-	.string "how to use EXPLOSION, but I've yet\l"
-	.string "to ignite my own EXPLOSION…\p"
-	.string "Maybe it's because deep down,\n"
-	.string "I would rather stay here…$"
+	.string "For a long time, I've taught\n"
+	.string "POKéMON how to use EXPLOSION, but\l"
+	.string "I've yet to ignite my own\n"
+	.string "EXPLOSION…\p"
+	.string "Maybe it's because deep down, I\n"
+	.string "would rather stay here…$"
