@@ -475,33 +475,29 @@ Np2_Briney_EventScript_SayR109::
 Np2_Briney_EventScript_Depart::
 	closemessage
 	hidemoneybox
-	fadeoutbgm 4
 	playse SE_SHIP
-	fadescreen FADE_TO_BLACK
 	delay 50
 	playse SE_SHIP
-	delay 60
-	playse SE_SHIP
-	delay 60
+	delay 50
 	switch VAR_0x8004
 	case 0, Np2_Briney_EventScript_WarpR104
 	case 1, Np2_Briney_EventScript_WarpDewford
 	case 2, Np2_Briney_EventScript_WarpR109
 	end
 
-@ Arrival tiles: Route 104 pier end (13,51); Dewford pier (12,10) below Briney (12,9); Route 109 sand spit (21,25) below Briney (21,24).
+@ Arrival tiles: Route 104 pier end (13,51); Dewford pier (12,10) below Briney (12,9); Route 109 sand spit (21,25) beside Briney (20,25; the spit's last row is elevation 1).
 Np2_Briney_EventScript_WarpR104::
-	warpsilent MAP_ROUTE104, 255, 13, 51
+	warp MAP_ROUTE104, 255, 13, 51
 	waitstate
 	end
 
 Np2_Briney_EventScript_WarpDewford::
-	warpsilent MAP_DEWFORD_TOWN, 255, 12, 10
+	warp MAP_DEWFORD_TOWN, 255, 12, 10
 	waitstate
 	end
 
 Np2_Briney_EventScript_WarpR109::
-	warpsilent MAP_ROUTE109, 255, 21, 25
+	warp MAP_ROUTE109, 255, 21, 25
 	waitstate
 	end
 
