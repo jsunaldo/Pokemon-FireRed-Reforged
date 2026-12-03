@@ -908,6 +908,18 @@ void GetElevatorFloor(void)
             break;
         }
     }
+    if (gSaveBlock1Ptr->dynamicWarp.mapGroup == MAP_GROUP(MAP_LILYCOVE_CITY_DEPARTMENT_STORE_1F))
+    {
+        // Hoenn restore (hr2): Lilycove Dept. Store shares the Celadon floor numbers 4..8 (1F..5F)
+        switch (gSaveBlock1Ptr->dynamicWarp.mapNum)
+        {
+        case MAP_NUM(MAP_LILYCOVE_CITY_DEPARTMENT_STORE_1F): floor = 4; break;
+        case MAP_NUM(MAP_LILYCOVE_CITY_DEPARTMENT_STORE_2F): floor = 5; break;
+        case MAP_NUM(MAP_LILYCOVE_CITY_DEPARTMENT_STORE_3F): floor = 6; break;
+        case MAP_NUM(MAP_LILYCOVE_CITY_DEPARTMENT_STORE_4F): floor = 7; break;
+        case MAP_NUM(MAP_LILYCOVE_CITY_DEPARTMENT_STORE_5F): floor = 8; break;
+        }
+    }
     if (gSaveBlock1Ptr->dynamicWarp.mapGroup == MAP_GROUP(MAP_TRAINER_TOWER_1F))
     {
         switch (gSaveBlock1Ptr->dynamicWarp.mapNum)
@@ -1022,6 +1034,17 @@ u16 InitElevatorFloorSelectMenuPos(void)
             sElevatorScroll = 0;
             sElevatorCursorPos = 4;
             break;
+        }
+    }
+    if (gSaveBlock1Ptr->dynamicWarp.mapGroup == MAP_GROUP(MAP_LILYCOVE_CITY_DEPARTMENT_STORE_1F))
+    {
+        switch (gSaveBlock1Ptr->dynamicWarp.mapNum)
+        {
+        case MAP_NUM(MAP_LILYCOVE_CITY_DEPARTMENT_STORE_5F): sElevatorCursorPos = 0; break;
+        case MAP_NUM(MAP_LILYCOVE_CITY_DEPARTMENT_STORE_4F): sElevatorCursorPos = 1; break;
+        case MAP_NUM(MAP_LILYCOVE_CITY_DEPARTMENT_STORE_3F): sElevatorCursorPos = 2; break;
+        case MAP_NUM(MAP_LILYCOVE_CITY_DEPARTMENT_STORE_2F): sElevatorCursorPos = 3; break;
+        case MAP_NUM(MAP_LILYCOVE_CITY_DEPARTMENT_STORE_1F): sElevatorCursorPos = 4; break;
         }
     }
     if (gSaveBlock1Ptr->dynamicWarp.mapGroup == MAP_GROUP(MAP_TRAINER_TOWER_1F))
