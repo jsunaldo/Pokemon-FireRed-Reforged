@@ -2523,3 +2523,90 @@ static const struct SpriteFrameImage sPicTable_BerryTree[] = {
     overworld_frame(gObjectEventPic_BerryTree, 2, 4, 0),
 };
 
+static const struct SpriteFrameImage sPicTable_Np1BirchBag[] = {
+    obj_frame_tiles(gObjectEventPic_Np1BirchBag),
+};
+
+static const struct SpriteFrameImage sPicTable_Np1AquaGruntM[] = {
+    overworld_frame(gObjectEventPic_Np1AquaGruntM, 2, 4, 0),
+    overworld_frame(gObjectEventPic_Np1AquaGruntM, 2, 4, 1),
+    overworld_frame(gObjectEventPic_Np1AquaGruntM, 2, 4, 2),
+    overworld_frame(gObjectEventPic_Np1AquaGruntM, 2, 4, 3),
+    overworld_frame(gObjectEventPic_Np1AquaGruntM, 2, 4, 4),
+    overworld_frame(gObjectEventPic_Np1AquaGruntM, 2, 4, 5),
+    overworld_frame(gObjectEventPic_Np1AquaGruntM, 2, 4, 6),
+    overworld_frame(gObjectEventPic_Np1AquaGruntM, 2, 4, 7),
+    overworld_frame(gObjectEventPic_Np1AquaGruntM, 2, 4, 8),
+};
+
+static const struct SpriteFrameImage sPicTable_Np1MagmaGruntM[] = {
+    overworld_frame(gObjectEventPic_Np1MagmaGruntM, 2, 4, 0),
+    overworld_frame(gObjectEventPic_Np1MagmaGruntM, 2, 4, 1),
+    overworld_frame(gObjectEventPic_Np1MagmaGruntM, 2, 4, 2),
+    overworld_frame(gObjectEventPic_Np1MagmaGruntM, 2, 4, 3),
+    overworld_frame(gObjectEventPic_Np1MagmaGruntM, 2, 4, 4),
+    overworld_frame(gObjectEventPic_Np1MagmaGruntM, 2, 4, 5),
+    overworld_frame(gObjectEventPic_Np1MagmaGruntM, 2, 4, 6),
+    overworld_frame(gObjectEventPic_Np1MagmaGruntM, 2, 4, 7),
+    overworld_frame(gObjectEventPic_Np1MagmaGruntM, 2, 4, 8),
+};
+
+static const struct SpriteFrameImage sPicTable_Np1AquaGruntF[] = {
+    overworld_frame(gObjectEventPic_Np1AquaGruntF, 2, 4, 0),
+    overworld_frame(gObjectEventPic_Np1AquaGruntF, 2, 4, 1),
+    overworld_frame(gObjectEventPic_Np1AquaGruntF, 2, 4, 2),
+    overworld_frame(gObjectEventPic_Np1AquaGruntF, 2, 4, 3),
+    overworld_frame(gObjectEventPic_Np1AquaGruntF, 2, 4, 4),
+    overworld_frame(gObjectEventPic_Np1AquaGruntF, 2, 4, 5),
+    overworld_frame(gObjectEventPic_Np1AquaGruntF, 2, 4, 6),
+    overworld_frame(gObjectEventPic_Np1AquaGruntF, 2, 4, 7),
+    overworld_frame(gObjectEventPic_Np1AquaGruntF, 2, 4, 8),
+};
+
+static const struct SpriteFrameImage sPicTable_Np1MagmaGruntF[] = {
+    overworld_frame(gObjectEventPic_Np1MagmaGruntF, 2, 4, 0),
+    overworld_frame(gObjectEventPic_Np1MagmaGruntF, 2, 4, 1),
+    overworld_frame(gObjectEventPic_Np1MagmaGruntF, 2, 4, 2),
+    overworld_frame(gObjectEventPic_Np1MagmaGruntF, 2, 4, 3),
+    overworld_frame(gObjectEventPic_Np1MagmaGruntF, 2, 4, 4),
+    overworld_frame(gObjectEventPic_Np1MagmaGruntF, 2, 4, 5),
+    overworld_frame(gObjectEventPic_Np1MagmaGruntF, 2, 4, 6),
+    overworld_frame(gObjectEventPic_Np1MagmaGruntF, 2, 4, 7),
+    overworld_frame(gObjectEventPic_Np1MagmaGruntF, 2, 4, 8),
+};
+
+static const struct SpriteFrameImage sPicTable_Np1Matt[] = {
+    overworld_frame(gObjectEventPic_Np1Matt, 2, 4, 0),
+    overworld_frame(gObjectEventPic_Np1Matt, 2, 4, 1),
+    overworld_frame(gObjectEventPic_Np1Matt, 2, 4, 2),
+    overworld_frame(gObjectEventPic_Np1Matt, 2, 4, 3),
+    overworld_frame(gObjectEventPic_Np1Matt, 2, 4, 4),
+    overworld_frame(gObjectEventPic_Np1Matt, 2, 4, 5),
+    overworld_frame(gObjectEventPic_Np1Matt, 2, 4, 6),
+    overworld_frame(gObjectEventPic_Np1Matt, 2, 4, 7),
+    overworld_frame(gObjectEventPic_Np1Matt, 2, 4, 8),
+};
+
+static const struct SpriteFrameImage sPicTable_Np1Tabitha[] = {
+    overworld_frame(gObjectEventPic_Np1Tabitha, 2, 4, 0),
+    overworld_frame(gObjectEventPic_Np1Tabitha, 2, 4, 1),
+    overworld_frame(gObjectEventPic_Np1Tabitha, 2, 4, 2),
+    overworld_frame(gObjectEventPic_Np1Tabitha, 2, 4, 3),
+    overworld_frame(gObjectEventPic_Np1Tabitha, 2, 4, 4),
+    overworld_frame(gObjectEventPic_Np1Tabitha, 2, 4, 5),
+    overworld_frame(gObjectEventPic_Np1Tabitha, 2, 4, 6),
+    overworld_frame(gObjectEventPic_Np1Tabitha, 2, 4, 7),
+    overworld_frame(gObjectEventPic_Np1Tabitha, 2, 4, 8),
+};
+
+static const struct SpriteFrameImage sPicTable_Np1Courtney[] = {
+    overworld_frame(gObjectEventPic_Np1Courtney, 2, 4, 0),
+    overworld_frame(gObjectEventPic_Np1Courtney, 2, 4, 1),
+    overworld_frame(gObjectEventPic_Np1Courtney, 2, 4, 2),
+    overworld_frame(gObjectEventPic_Np1Courtney, 2, 4, 3),
+    overworld_frame(gObjectEventPic_Np1Courtney, 2, 4, 4),
+    overworld_frame(gObjectEventPic_Np1Courtney, 2, 4, 5),
+    overworld_frame(gObjectEventPic_Np1Courtney, 2, 4, 6),
+    overworld_frame(gObjectEventPic_Np1Courtney, 2, 4, 7),
+    overworld_frame(gObjectEventPic_Np1Courtney, 2, 4, 8),
+};

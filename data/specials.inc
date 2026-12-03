@@ -490,4 +490,6 @@ gSpecials::
 	def_special FieldTool_RunPostMenuCallback
 	def_special FieldTool_ClearAnnounce
 	def_special IsGrassTypeInParty
+	def_special NP1_BeginStarterBattle
+	def_special NP1_RestorePartyAfterStarterBattle
 gSpecialsEnd::

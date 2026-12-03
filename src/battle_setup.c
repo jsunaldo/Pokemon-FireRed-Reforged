@@ -434,8 +434,11 @@ static void CB2_EndWildBattle(void)
     }
 }
 
+void NP1_RestorePartyAfterStarterBattle(void);
+
 static void CB2_EndScriptedWildBattle(void)
 {
+    NP1_RestorePartyAfterStarterBattle(); // np1: Route 101 starter battle swaps the party; always put it back first
     CpuFill16(0, (void *)BG_PLTT, BG_PLTT_SIZE);
     ResetOamRange(0, 128);
     if (IsPlayerDefeated(gBattleOutcome) == TRUE)

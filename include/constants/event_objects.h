@@ -24,7 +24,7 @@
 #define OBJ_EVENT_GFX_YOUNGSTER 18
 #define OBJ_EVENT_GFX_BOY 19
 #define OBJ_EVENT_GFX_BUG_CATCHER 20
-#define OBJ_EVENT_GFX_SITTING_BOY 21
+#define OBJ_EVENT_GFX_NP1_COURTNEY 21 // RECLAIMED (was SITTING_BOY, unused): np1 nostalgia pack
 #define OBJ_EVENT_GFX_LASS 22
 #define OBJ_EVENT_GFX_WOMAN_1 23
 #define OBJ_EVENT_GFX_CRUSH_GIRL 24
@@ -70,7 +70,7 @@
 #define OBJ_EVENT_GFX_NURSE 64
 #define OBJ_EVENT_GFX_CABLE_CLUB_RECEPTIONIST 65
 #define OBJ_EVENT_GFX_UNION_ROOM_RECEPTIONIST 66
-#define OBJ_EVENT_GFX_UNUSED_MALE_RECEPTIONIST 67
+#define OBJ_EVENT_GFX_NP1_AQUA_GRUNT_F 67 // RECLAIMED (was UNUSED_MALE_RECEPTIONIST, unused): np1 nostalgia pack
 #define OBJ_EVENT_GFX_CLERK 68
 #define OBJ_EVENT_GFX_MG_DELIVERYMAN 69
 #define OBJ_EVENT_GFX_TRAINER_TOWER_DUDE 70
@@ -107,7 +107,7 @@
 #define OBJ_EVENT_GFX_OLD_AMBER 101
 #define OBJ_EVENT_GFX_GYM_SIGN 102
 #define OBJ_EVENT_GFX_SIGN 103
-#define OBJ_EVENT_GFX_TRAINER_TIPS 104
+#define OBJ_EVENT_GFX_NP1_MAGMA_GRUNT_F 104 // RECLAIMED (was TRAINER_TIPS, unused): np1 nostalgia pack
 #define OBJ_EVENT_GFX_CLIPBOARD 105
 #define OBJ_EVENT_GFX_METEORITE 106
 #define OBJ_EVENT_GFX_LAPRAS_DOLL 107
@@ -151,8 +151,8 @@
 #define OBJ_EVENT_GFX_HO_OH 145
 #define OBJ_EVENT_GFX_CELEBI 146
 #define OBJ_EVENT_GFX_KABUTO 147
-#define OBJ_EVENT_GFX_DEOXYS_D 148
-#define OBJ_EVENT_GFX_DEOXYS_A 149
+#define OBJ_EVENT_GFX_NP1_MATT 148 // RECLAIMED (was DEOXYS_D, unused): np1 nostalgia pack
+#define OBJ_EVENT_GFX_NP1_TABITHA 149 // RECLAIMED (was DEOXYS_A, unused): np1 nostalgia pack
 #define OBJ_EVENT_GFX_DEOXYS_N 150
 #define OBJ_EVENT_GFX_SS_ANNE 151
 
@@ -262,7 +262,10 @@
 // v3 Hoenn berry trees (hr3): one shared tree sprite (Emerald Legacy's CHERI berry-tree art, remapped to the NPC green palette)
 #define OBJ_EVENT_GFX_BERRY_TREE                        219
 
-#define NUM_OBJ_EVENT_GFX     236
+#define OBJ_EVENT_GFX_NP1_BIRCH_BAG                  236 // np1 nostalgia pack
+#define OBJ_EVENT_GFX_NP1_AQUA_GRUNT_M               237 // np1 nostalgia pack
+#define OBJ_EVENT_GFX_NP1_MAGMA_GRUNT_M              238 // np1 nostalgia pack
+#define NUM_OBJ_EVENT_GFX     239
 
 // These are dynamic object gfx ids.
 // They correspond with the values of the VAR_OBJ_GFX_ID_X vars.

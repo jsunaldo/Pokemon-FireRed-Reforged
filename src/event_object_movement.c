@@ -563,10 +563,18 @@ static const u8 gInitialMovementTypeFacingDirections[MOVEMENT_TYPES_COUNT] = {
 #define OBJ_EVENT_PAL_TAG_HRP_PIKACHU_DOLL 0x1184 // own palette, ace hook (hr1 Hoenn restore)
 #define OBJ_EVENT_PAL_TAG_HRP_VIGOROTH_BOX 0x1185 // own palette, ace hook (hr1 Hoenn restore)
 #define OBJ_EVENT_PAL_TAG_HRP_VIGOROTH_AWAY 0x1186 // own palette, ace hook (hr1 Hoenn restore)
+#define OBJ_EVENT_PAL_TAG_NP1_BIRCH_BAG 0x1190 // own palette, ace hook (np1 nostalgia pack)
+#define OBJ_EVENT_PAL_TAG_NP1_AQUA_GRUNT_M 0x1191 // own palette, ace hook (np1 nostalgia pack)
+#define OBJ_EVENT_PAL_TAG_NP1_MAGMA_GRUNT_M 0x1192 // own palette, ace hook (np1 nostalgia pack)
+#define OBJ_EVENT_PAL_TAG_NP1_AQUA_GRUNT_F 0x1193 // own palette, ace hook (np1 nostalgia pack)
+#define OBJ_EVENT_PAL_TAG_NP1_MAGMA_GRUNT_F 0x1194 // own palette, ace hook (np1 nostalgia pack)
+#define OBJ_EVENT_PAL_TAG_NP1_MATT 0x1195 // own palette, ace hook (np1 nostalgia pack)
+#define OBJ_EVENT_PAL_TAG_NP1_TABITHA 0x1196 // own palette, ace hook (np1 nostalgia pack)
+#define OBJ_EVENT_PAL_TAG_NP1_COURTNEY 0x1197 // own palette, ace hook (np1 nostalgia pack)
 // REMINDER for future ports: any new own-palette tag must be added ABOVE this line and ACE_LAST moved to the highest tag,
 // or the object never gets its palette through the ace hook (see the two ACE_LAST range checks below).
 // Every own-palette tag above sits in [GENGAR, ACE_LAST]; keep ACE_LAST = the highest one.
-#define OBJ_EVENT_PAL_TAG_ACE_LAST OBJ_EVENT_PAL_TAG_HRP_VIGOROTH_AWAY
+#define OBJ_EVENT_PAL_TAG_ACE_LAST OBJ_EVENT_PAL_TAG_NP1_COURTNEY
 #define OBJ_EVENT_PAL_TAG_NONE                        0x11FF
 
 #include "data/object_events/object_event_graphics_info_pointers.h"
@@ -667,6 +675,14 @@ static const struct SpritePalette sObjectEventSpritePalettes[] = {
     {gObjectEventPal_HrpPikachuDoll, OBJ_EVENT_PAL_TAG_HRP_PIKACHU_DOLL},
     {gObjectEventPal_HrpVigoroth, OBJ_EVENT_PAL_TAG_HRP_VIGOROTH_BOX},
     {gObjectEventPal_HrpVigoroth, OBJ_EVENT_PAL_TAG_HRP_VIGOROTH_AWAY},
+    {gObjectEventPal_Np1Courtney, OBJ_EVENT_PAL_TAG_NP1_COURTNEY},
+    {gObjectEventPal_Np1Tabitha, OBJ_EVENT_PAL_TAG_NP1_TABITHA},
+    {gObjectEventPal_Np1Matt, OBJ_EVENT_PAL_TAG_NP1_MATT},
+    {gObjectEventPal_Np1MagmaGruntF, OBJ_EVENT_PAL_TAG_NP1_MAGMA_GRUNT_F},
+    {gObjectEventPal_Np1AquaGruntF, OBJ_EVENT_PAL_TAG_NP1_AQUA_GRUNT_F},
+    {gObjectEventPal_Np1MagmaGruntM, OBJ_EVENT_PAL_TAG_NP1_MAGMA_GRUNT_M},
+    {gObjectEventPal_Np1AquaGruntM, OBJ_EVENT_PAL_TAG_NP1_AQUA_GRUNT_M},
+    {gObjectEventPal_Np1BirchBag, OBJ_EVENT_PAL_TAG_NP1_BIRCH_BAG},
     {gObjectEventPal_Gengar, OBJ_EVENT_PAL_TAG_GENGAR},
     {gObjectEventPal_Machamp, OBJ_EVENT_PAL_TAG_MACHAMP},
     {gObjectEventPal_Dragonite, OBJ_EVENT_PAL_TAG_DRAGONITE},
