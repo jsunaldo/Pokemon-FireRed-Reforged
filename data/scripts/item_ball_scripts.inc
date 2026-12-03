@@ -619,7 +619,9 @@ FourIsland_IcefallCave_1F_EventScript_ItemHM07::
 	@ HM replacement tool: only once the HM was really picked up (VAR_0x8007 = it had room)
 	goto_if_ne VAR_0x8007, TRUE, FourIsland_IcefallCave_1F_EventScript_ItemHM07End
 	lockall
+	msgbox FourIsland_IcefallCave_1F_Text_AscenderTuckedIn
 	givefieldtool ITEM_ASCENDER
+	msgbox FourIsland_IcefallCave_1F_Text_ExplainAscender
 	releaseall
 FourIsland_IcefallCave_1F_EventScript_ItemHM07End::
 	end
@@ -675,3 +677,13 @@ SevenIsland_SevaultCanyon_House_EventScript_ItemLuckyPunch::
 SilphCo_4F_EventScript_ItemTM41::
 	finditem ITEM_TM41
 	end
+
+FourIsland_IcefallCave_1F_Text_AscenderTuckedIn::
+	.string "Something else was tucked in\n"
+	.string "beside the HM…$"
+
+FourIsland_IcefallCave_1F_Text_ExplainAscender::
+	.string "With the ASCENDER, you can climb\n"
+	.string "waterfalls yourself.\p"
+	.string "No POKéMON has to know\n"
+	.string "WATERFALL!$"

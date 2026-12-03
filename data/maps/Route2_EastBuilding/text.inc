@@ -20,12 +20,16 @@ Route2_EastBuilding_Text_ReceivedHM05FromAide::
     .string "{PLAYER} received HM05\n"
     .string "from the AIDE.$"
 
+Route2_EastBuilding_Text_OakPackedLanternToo::
+    .string "Oh, and PROF. OAK packed this,\n"
+    .string "too. Here you go!$"
+
 Route2_EastBuilding_Text_ExplainHM05::
     .string "HM05 contains the hidden move\n"
     .string "FLASH.\p"
-    .string "The LANTERN does the same job.\n"
-    .string "It lights up even the darkest of\l"
-    .string "caves and dungeons.$"
+    .string "But with the LANTERN, you can light\n"
+    .string "up even the darkest of caves.\p"
+    .string "No POKéMON has to know FLASH!$"
 
 Route2_EastBuilding_Text_CanGetThroughRockTunnel::
     .string "With the LANTERN, you can get\n"

@@ -42,11 +42,16 @@ FuchsiaCity_WardensHouse_Text_ReceivedHM04FromWarden::
     .string "{PLAYER} received HM04\n"
     .string "from the WARDEN.$"
 
+FuchsiaCity_WardensHouse_Text_TakePushBraceToo::
+    .string "WARDEN: And take my old PUSH\n"
+    .string "BRACE, too!$"
+
 FuchsiaCity_WardensHouse_Text_ExplainStrength::
     .string "WARDEN: Inside HM04 you'll find\n"
     .string "STRENGTH.\p"
-    .string "The PUSH BRACE lets you move\n"
-    .string "boulders outside of battle.\p"
+    .string "With the PUSH BRACE, you can\n"
+    .string "move boulders yourself.\p"
+    .string "No POKéMON has to know STRENGTH!\p"
     .string "Oh yes, did you find the SECRET\n"
     .string "HOUSE in the SAFARI ZONE?$"
 

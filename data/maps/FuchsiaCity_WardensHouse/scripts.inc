@@ -24,7 +24,9 @@ FuchsiaCity_WardensHouse_EventScript_GiveGoldTeeth::
 	call_if_eq VAR_RESULT, MALE, FuchsiaCity_WardensHouse_EventScript_WardenThanksMale
 	call_if_eq VAR_RESULT, FEMALE, FuchsiaCity_WardensHouse_EventScript_WardenThanksFemale
 	giveitem_msg FuchsiaCity_WardensHouse_Text_ReceivedHM04FromWarden, ITEM_HM04
+	msgbox FuchsiaCity_WardensHouse_Text_TakePushBraceToo
 	givefieldtool ITEM_PUSH_BRACE
+	msgbox FuchsiaCity_WardensHouse_Text_ExplainStrength
 	setflag FLAG_GOT_HM04
 	removeitem ITEM_GOLD_TEETH
 	release

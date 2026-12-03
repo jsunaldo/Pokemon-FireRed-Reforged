@@ -45,12 +45,18 @@ OneIsland_KindleRoad_EmberSpa_Text_UsedThisToMakeEmberSpa::
     .string "I made it years ago.\p"
     .string "I hewed the pool right out of a\n"
     .string "gigantic boulder by hand.\p"
-    .string "I was using this at the time.\n"
-    .string "I suppose I can part with it.$"
+    .string "I suppose I can part with what\n"
+    .string "I learned back then.$"
+
+OneIsland_KindleRoad_EmberSpa_Text_AndMyPickaxe::
+    .string "And this is the PICKAXE I used.\n"
+    .string "Take it, too!$"
 
 OneIsland_KindleRoad_EmberSpa_Text_ExplainHM06::
-    .string "That shatters boulders as if they\n"
-    .string "were made of crackers.$"
+    .string "That PICKAXE shatters boulders as\n"
+    .string "if they were made of crackers.\p"
+    .string "No POKéMON has to know\n"
+    .string "ROCK SMASH!$"
 
 
 OneIsland_KindleRoad_EmberSpa_Text_NurseJoyGreeting::

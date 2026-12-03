@@ -13,11 +13,15 @@ SafariZone_SecretHouse_Text_ReceivedHM03FromAttendant::
     .string "{PLAYER} received HM03\n"
     .string "from the attendant!$"
 
+SafariZone_SecretHouse_Text_AndThisRaftToo::
+    .string "But wait, there's more!\n"
+    .string "You also win this RAFT!$"
+
 SafariZone_SecretHouse_Text_ExplainSurf::
     .string "HM03 is SURF.\p"
-    .string "The RAFT will let you ferry across\n"
-    .string "water, even if no POKéMON knows\l"
-    .string "SURF.\p"
+    .string "With the RAFT, you can cross\n"
+    .string "water yourself.\p"
+    .string "No POKéMON has to know SURF!\p"
     .string "And, it is not disposable, so\n"
     .string "you can use it over and over.\p"
     .string "You're super lucky for winning this\n"
