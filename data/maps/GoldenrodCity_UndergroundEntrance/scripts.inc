@@ -7,7 +7,7 @@ GoldenrodCity_UndergroundEntrance_EventScript_Teacher::
 	end
 
 GoldenrodCity_UndergroundEntrance_Text_Teacher:
-	.string "There are some shops downstairs.\n"
+	.string "There are some items downstairs.\n"
 	.string "But there are also trainers.\p"
 	.string "I'm scared to go down there.$"
 

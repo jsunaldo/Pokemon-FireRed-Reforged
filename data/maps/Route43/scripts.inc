@@ -97,10 +97,9 @@ Route43_Text_FisherMarvinBeaten:
 	.string "I lost, but I feel better anyway.$"
 
 Route43_Text_FisherMarvinAfter:
-	.string "KURT's LURE BALL is the best for\n"
-	.string "catching hooked POKéMON.\p"
-	.string "It's much more effective than a\n"
-	.string "ULTRA BALL.$"
+	.string "I fish for POKéMON all day.\p"
+	.string "Bring plenty of BALLS when you go\n"
+	.string "fishing.$"
 
 Route43_Text_PokemaniacRonSeen:
 	.string "Would you get this?\p"

@@ -43,7 +43,8 @@ GoldenrodUnderground_Text_SupernerdTeruBeaten:
 
 GoldenrodUnderground_Text_SupernerdTeruAfterBattle:
 	.string "I know my POKéMON type alignments.\p"
-	.string "But I only use one type of POKéMON.$"
+	.string "But I still lost. I need more\n"
+	.string "training.$"
 
 GoldenrodUnderground_Text_SupernerdEricSeen:
 	.string "I got booted out of the GAME CORNER.\p"

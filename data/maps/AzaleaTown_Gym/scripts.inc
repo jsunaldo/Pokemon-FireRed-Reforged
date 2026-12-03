@@ -344,8 +344,8 @@ AzaleaTown_Gym_Text_FuryCutterSpeech:
 	.string "TM09 contains BULLET SEED.\p"
 	.string "It shoots a torrent of seeds\n"
 	.string "between 2 and 5 times every turn.\p"
-	.string "So even though the power is 25, it\n"
-	.string "is really between 50 and 125 power!\p"
+	.string "So even though the power is 15, it\n"
+	.string "is really between 30 and 75 power!\p"
 	.string "Isn't that great?\n"
 	.string "I discovered it!$"
 
@@ -394,8 +394,8 @@ AzaleaTown_Gym_Text_TwinsAmyMay2After:
 	.string "MAY: Our bug POKéMON lost!\n"
 	.string "Oh, what a shame.\p"
 	.string "BUGSY's won't lose though!\p"
-	.string "His PINECO makes short work\n"
-	.string "of ROCK-type POKéMON!$"
+	.string "His FORRETRESS is a tough one\n"
+	.string "to crack!$"
 
 AzaleaTown_Gym_Text_BugCatcherBennySeen:
 	.string "Bug POKéMON evolve young. So they\n"
@@ -409,8 +409,7 @@ AzaleaTown_Gym_Text_BugCatcherBennyAfter:
 	.string "if they evolve. Really!$"
 
 AzaleaTown_Gym_Text_BugCatcherJoshSeen:
-	.string "You saved all the SLOWPOKE?\n"
-	.string "Whew, you're mighty!\p"
+	.string "Whew, you look mighty!\p"
 	.string "But my grown-up POKéMON are\n"
 	.string "pretty tough too!$"
 

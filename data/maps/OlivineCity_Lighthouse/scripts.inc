@@ -67,10 +67,9 @@ OlivineLighthouse_Text_GentlemanAlfredBeaten:
 	.string "serious.$"
 
 OlivineLighthouse_Text_GentlemanAlfredAfter:
-	.string "Up top is a POKéMON that keeps\n"
-	.string "the LIGHTHOUSE lit.\p"
-	.string "But I hear that it's sick now,\n"
-	.string "and can't be cured normally.$"
+	.string "This LIGHTHOUSE is a fine place\n"
+	.string "to train.\p"
+	.string "Keep climbing.$"
 
 OlivineLighthouse_Text_SailorTerrellSeen:
 	.string "Sailors are both kind and strong.\n"
@@ -90,13 +89,13 @@ OlivineLighthouse_Text_BirdKeeperTheoSeen:
 	.string "going to gawk? I suggest you leave!$"
 
 OlivineLighthouse_Text_BirdKeeperTheoBeaten:
-	.string "You really are concerned about\n"
-	.string "the sick POKéMON...$"
+	.string "You really are serious about\n"
+	.string "this climb...$"
 
 OlivineLighthouse_Text_BirdKeeperTheoAfter:
 	.string "How the heck do you go up?\p"
-	.string "I want to visit the sick POKéMON,\n"
-	.string "but I can't get up there...$"
+	.string "I want to reach the top, but I\n"
+	.string "can't find the way...$"
 
 OlivineLighthouse_Text_GentlemanPrestonSeen:
 	.string "I travel the world to train my\n"
@@ -110,30 +109,27 @@ OlivineLighthouse_Text_GentlemanPrestonAfter:
 	.string "POKéMON like ONIX.$"
 
 OlivineLighthouse_Text_SailorKentSeen:
-	.string "JASMINE must be worried sick about\n"
-	.string "the POKéMON here.\p"
-	.string "She won't even smile these days.$"
+	.string "JASMINE is the GYM LEADER here.\p"
+	.string "Her STEEL POKéMON are tough.$"
 
 OlivineLighthouse_Text_SailorKentBeaten:
-	.string "I can't manage a smile either...$"
+	.string "Ugh, I lost!$"
 
 OlivineLighthouse_Text_SailorKentAfter:
-	.string "Speaking of sick, I've heard there's\n"
-	.string "a good PHARMACY in CIANWOOD.$"
+	.string "I've heard there's a good\n"
+	.string "PHARMACY in CIANWOOD.$"
 
 OlivineLighthouse_Text_LassConnieSeen:
 	.string "JASMINE is this city's GYM LEADER.\p"
-	.string "I mean to bring her back with me.\p"
+	.string "I want to challenge her someday.\p"
 	.string "Nobody had better get in my way!$"
 
 OlivineLighthouse_Text_LassConnieBeaten:
 	.string "Aaack! My POKéMON!$"
 
 OlivineLighthouse_Text_LassConnieAfter:
-	.string "Right. Anybody would be worried if\n"
-	.string "his or her own POKéMON were hurt.\p"
-	.string "I'll pray for the POKéMON here, so\n"
-	.string "JASMINE can come back to the GYM.$"
+	.string "I'll train harder so I can face\n"
+	.string "JASMINE at the GYM.$"
 
 OlivineLighthouse_Text_BirdKeeperDenisSeen:
 	.string "We're pretty high up here. My bird\n"
@@ -149,9 +145,8 @@ OlivineLighthouse_Text_BirdKeeperDenisAfter:
 	.string "across the sea.$"
 
 OlivineLighthouse_Text_SailorErnestSeen:
-	.string "I wanted to battle JASMINE, but she's\n"
-	.string "not up to it now.\p"
-	.string "So, how about you?$"
+	.string "I'm training to take on JASMINE.\p"
+	.string "How about a practice battle?$"
 
 OlivineLighthouse_Text_SailorErnestBeaten:
 	.string "Whoa, whoa. You're overwhelming!$"

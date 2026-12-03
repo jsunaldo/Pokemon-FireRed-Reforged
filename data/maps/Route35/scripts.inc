@@ -64,11 +64,8 @@ Route35_Text_BirdKeeperBryanBeaten:
 
 Route35_Text_BirdKeeperBryanAfter:
 	.string "Some POKéMON flee right away.\p"
-	.string "Try catching them with KURT's\n"
-	.string "FAST BALL.\p"
-	.string "Whenever I find a ASPEAR BERRY, I\n"
-	.string "take it to KURT.\p"
-	.string "He turns it into a custom BALL.$"
+	.string "Throw a BALL as soon as one\n"
+	.string "shows up, before it runs.$"
 
 Route35_Text_PicnickerBrookeSeen:
 	.string "My boyfriend's weak, so I can't rely\n"
@@ -100,8 +97,8 @@ Route35_Text_CamperIvanBeaten:
 	.string "I give!$"
 
 Route35_Text_CamperIvanAfter:
-	.string "Music on the radio changes the\n"
-	.string "moods of wild POKéMON.$"
+	.string "I listen to the radio every day.\n"
+	.string "It's full of POKéMON talk.$"
 
 Route35_Text_FirebreatherWaltSeen:
 	.string "I'm practicing my fire breathing.$"
@@ -110,8 +107,8 @@ Route35_Text_FirebreatherWaltBeaten:
 	.string "Ow! I scorched the tip of my nose!$"
 
 Route35_Text_FirebreatherWaltAfter:
-	.string "The POKéMON March on the radio\n"
-	.string "lures wild POKéMON.$"
+	.string "I like the POKéMON March on the\n"
+	.string "radio. It gets me pumped!$"
 
 Route35_Text_JugglerIrwinSeen:
 	.string "Behold my graceful BALL dexterity!$"

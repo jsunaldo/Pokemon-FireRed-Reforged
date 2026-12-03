@@ -42,5 +42,5 @@ Route30_House_Text_BaldMan_NoRoomText:
 
 Route30_House_Text_BaldMan_After:
 	.string "Check trees for BERRIES.\n"
-	.string "They grow back after a few hours.$"
+	.string "Each tree only gives one BERRY.$"
 @ ---- v3-npc END ----
