@@ -2523,3 +2523,7 @@ static const struct SpriteFrameImage sPicTable_BerryTree[] = {
     overworld_frame(gObjectEventPic_BerryTree, 2, 4, 0),
 };
 
+// v3 nostalgia pack B (np2): Mr. Briney's boat, frame 0 only (static at the docks)
+static const struct SpriteFrameImage sPicTable_Np2BrineyBoat[] = {
+    overworld_frame(gObjectEventPic_Np2BrineyBoat, 4, 4, 0),
+};

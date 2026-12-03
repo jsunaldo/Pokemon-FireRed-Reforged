@@ -591,3 +591,6 @@ $(OBJEVENTGFXDIR)/people/cast_gold.4bpp: %.4bpp: %.png
 
 $(OBJEVENTGFXDIR)/misc/hrp_vigoroth.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 4 -mheight 4
+
+$(OBJEVENTGFXDIR)/misc/np2_briney_boat.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 4 -mheight 4

@@ -123,6 +123,7 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_HrpMudkipDo
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_HrpPikachuDoll;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_HrpVigorothBox;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_HrpVigorothAway;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Np2BrineyBoat;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_BerryTree;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Seagallop;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Snorlax;
@@ -473,4 +474,5 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_HRP_PIKACHU_DOLL] = &gObjectEventGraphicsInfo_HrpPikachuDoll,
     [OBJ_EVENT_GFX_HRP_VIGOROTH_BOX] = &gObjectEventGraphicsInfo_HrpVigorothBox,
     [OBJ_EVENT_GFX_HRP_VIGOROTH_AWAY] = &gObjectEventGraphicsInfo_HrpVigorothAway,
+    [OBJ_EVENT_GFX_NP2_BRINEY_BOAT] = &gObjectEventGraphicsInfo_Np2BrineyBoat,
 };

@@ -4479,3 +4479,23 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_BerryTree = {
     .images = sPicTable_BerryTree,
     .affineAnims = gDummySpriteAffineAnimTable,
 };
+
+// v3 nostalgia pack B (np2): Mr. Briney's boat (Emerald Legacy art), static
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Np2BrineyBoat = {
+    .tileTag = TAG_NONE,
+    .paletteTag = OBJ_EVENT_PAL_TAG_NP2_BRINEY_BOAT,
+    .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
+    .size = 512,
+    .width = 32,
+    .height = 32,
+    .paletteSlot = PALSLOT_NPC_1,
+    .shadowSize = SHADOW_SIZE_S,
+    .inanimate = TRUE,
+    .disableReflectionPaletteLoad = FALSE,
+    .tracks = TRACKS_NONE,
+    .oam = &gObjectEventBaseOam_32x32,
+    .subspriteTables = gObjectEventSpriteOamTables_32x32,
+    .anims = sAnimTable_Inanimate,
+    .images = sPicTable_Np2BrineyBoat,
+    .affineAnims = gDummySpriteAffineAnimTable,
+};

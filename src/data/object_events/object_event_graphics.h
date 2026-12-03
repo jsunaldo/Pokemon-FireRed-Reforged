@@ -389,3 +389,7 @@ const u16 gObjectEventPal_HrpPikachuDoll[] = INCBIN_U16("graphics/object_events/
 const u32 gObjectEventPic_HrpVigoroth[] = INCBIN_U32("graphics/object_events/pics/misc/hrp_vigoroth.4bpp");
 const u16 gObjectEventPal_HrpVigoroth[] = INCBIN_U16("graphics/object_events/palettes/hrp_vigoroth.gbapal");
 const u32 gObjectEventPic_BerryTree[] = INCBIN_U32("graphics/object_events/pics/misc/berry_tree.4bpp");
+
+// v3 nostalgia pack B (np2)
+const u32 gObjectEventPic_Np2BrineyBoat[] = INCBIN_U32("graphics/object_events/pics/misc/np2_briney_boat.4bpp");
+const u16 gObjectEventPal_Np2BrineyBoat[] = INCBIN_U16("graphics/object_events/palettes/np2_briney_boat.gbapal");

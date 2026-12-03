@@ -262,7 +262,10 @@
 // v3 Hoenn berry trees (hr3): one shared tree sprite (Emerald Legacy's CHERI berry-tree art, remapped to the NPC green palette)
 #define OBJ_EVENT_GFX_BERRY_TREE                        219
 
-#define NUM_OBJ_EVENT_GFX     236
+// v3 nostalgia pack B (np2): Mr. Briney's boat (Emerald Legacy art), static at the ferry docks. Ids 236-238 belong to other packs.
+#define OBJ_EVENT_GFX_NP2_BRINEY_BOAT              239
+
+#define NUM_OBJ_EVENT_GFX     240
 
 // These are dynamic object gfx ids.
 // They correspond with the values of the VAR_OBJ_GFX_ID_X vars.
