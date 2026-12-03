@@ -489,4 +489,5 @@ gSpecials::
 	def_special FieldTool_BufferUsedMessage
 	def_special FieldTool_RunPostMenuCallback
 	def_special FieldTool_ClearAnnounce
+	def_special IsGrassTypeInParty
 gSpecialsEnd::

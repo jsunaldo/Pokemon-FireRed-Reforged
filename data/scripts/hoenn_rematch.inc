@@ -113,7 +113,9 @@ HoennRematch_EventScript_Winona::
 @ the battle ends the script; this continuation runs after the win
 HoennRematch_EventScript_WinonaWon::
 	setflag FLAG_TIER_HOENN_6_G123
+	setflag FLAG_HR2_WINONA_REMATCH_WON
 	msgbox HoennRematch_Text_WinonaPost, MSGBOX_DEFAULT
+	goto_if_unset FLAG_HR2_GOT_WINONA_EGG, FortreeCity_Gym_EventScript_GiveRematchReward
 	release
 	end
 

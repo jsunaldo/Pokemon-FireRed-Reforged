@@ -796,6 +796,15 @@ void LoadMapFromCameraTransition(u8 mapGroup, u8 mapNum)
 // v3.0 Trick House puzzle 7 (branch v3-trick-house): a warp pad inside the room keeps the objects where the colour buttons moved them.
 // Emerald does this with MB_MOSSDEEP_GYM_WARP + DoMossdeepGymWarp (SKIP_OBJECT_EVENT_LOAD); here the pads are plain warps, so a warp whose
 // source and destination are both puzzle 7 simply keeps the object event templates the rotating tile puzzle has been editing.
+static bool8 IsMossdeepGymPadWarp(void)
+{
+    // Hoenn restore (hr2): same idea for the Mossdeep Gym statue puzzle (pads and WarpToEntrance are in-map warps)
+    return gLastUsedWarp.mapGroup == MAP_GROUP(MAP_MOSSDEEP_CITY_GYM)
+        && gLastUsedWarp.mapNum == MAP_NUM(MAP_MOSSDEEP_CITY_GYM)
+        && gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_MOSSDEEP_CITY_GYM)
+        && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_MOSSDEEP_CITY_GYM);
+}
+
 static bool8 IsTrickHousePuzzle7PadWarp(void)
 {
     return gLastUsedWarp.mapGroup == MAP_GROUP(MAP_ROUTE110_TRICK_HOUSE_PUZZLE7)
@@ -809,7 +818,7 @@ static void LoadMapFromWarp(bool32 unused)
     bool8 isOutdoors;
 
     LoadCurrentMapData();
-    if (!IsTrickHousePuzzle7PadWarp())
+    if (!IsTrickHousePuzzle7PadWarp() && !IsMossdeepGymPadWarp())
         LoadObjEventTemplatesFromHeader();
     isOutdoors = IsMapTypeOutdoors(gMapHeader.mapType);
 

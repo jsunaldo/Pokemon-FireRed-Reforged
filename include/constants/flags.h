@@ -2080,6 +2080,36 @@
 #define FLAG_HR1_HIDE_R120_KECLEON4                     FLAG_EXT_GENERAL(1159) // Route120 invisible KECLEON blocker Kecleon4 (set when it is removed)
 #define VAR_HCAST_LAB_SCENE            VAR_EXT(186)           // 0 = Birch's lab tag-battle scene pending, 1 = done
 
+// ---- v3 Hoenn restore (hr2): FLAG_EXT_GENERAL(1200)..(1399) ----
+#define FLAG_HR2_GOT_GC_PORYGON                      FLAG_EXT_GENERAL(1227) // Mauville Game Corner: Porygon prize claimed
+#define FLAG_HR2_DEFEATED_NM_VOLTORB_3               FLAG_EXT_GENERAL(1226) // New Mauville disguised Voltorb ball 3 beaten/captured (hides it)
+#define FLAG_HR2_DEFEATED_NM_VOLTORB_2               FLAG_EXT_GENERAL(1225) // New Mauville disguised Voltorb ball 2 beaten/captured (hides it)
+#define FLAG_HR2_DEFEATED_NM_VOLTORB_1               FLAG_EXT_GENERAL(1224) // New Mauville disguised Voltorb ball 1 beaten/captured (hides it)
+#define FLAG_HR2_HIDE_STEVEN_BELDUM_BALL             FLAG_EXT_GENERAL(1223) // hides Steven's House BELDUM Poke Ball once taken
+#define FLAG_HR2_GOT_BELDUM                          FLAG_EXT_GENERAL(1222) // Steven's House: took the BELDUM ball
+#define FLAG_HR2_GOT_TM_SLUDGE_BOMB                  FLAG_EXT_GENERAL(1221) // Dewford Hall man gave TM Sludge Bomb
+#define FLAG_HR2_GOT_WHITE_HERB                      FLAG_EXT_GENERAL(1220) // Route 104 florist gave the WHITE HERB
+#define FLAG_HR2_MET_TREASURE_HUNTER                 FLAG_EXT_GENERAL(1219) // Route 124 treasure hunter has greeted the player
+#define FLAG_HR2_GOT_CASTFORM                        FLAG_EXT_GENERAL(1218) // Weather Institute scientist gave CASTFORM
+#define FLAG_HR2_GOT_MENTAL_HERB                     FLAG_EXT_GENERAL(1217) // Fortree boy gave the MENTAL HERB
+#define FLAG_HR2_WINGULL_BACK                        FLAG_EXT_GENERAL(1216) // Fortree boy's WINGULL has returned with the MENTAL HERB
+#define FLAG_HR2_WINGULL_ERRAND                      FLAG_EXT_GENERAL(1215) // Fortree boy's WINGULL was sent on its errand (returns next time you enter the house)
+#define FLAG_HR2_GOT_EXP_SHARE                       FLAG_EXT_GENERAL(1214) // Mr. Stone gave the EXP. SHARE
+#define FLAG_HR2_GOT_TM_GIGA_DRAIN                   FLAG_EXT_GENERAL(1213) // Route 123 girl gave TM Giga Drain
+#define FLAG_HR2_OLDALE_POTION                       FLAG_EXT_GENERAL(1212) // Oldale Mart employee gave the POTION
+#define FLAG_HR2_WINONA_REMATCH_WON                  FLAG_EXT_GENERAL(1211) // won Winona's post-league rematch (egg reward owed until FLAG_HR2_GOT_WINONA_EGG)
+#define FLAG_HR2_GOT_WINONA_EGG                      FLAG_EXT_GENERAL(1210) // Winona gave the TOGEPI EGG (reward for winning her post-league rematch)
+#define FLAG_HR2_GOT_COIN_CASE_MAUVILLE              FLAG_EXT_GENERAL(1209) // Mauville house woman traded the COIN CASE for HARBOR MAIL
+#define FLAG_HR2_GOT_WYNAUT_EGG                      FLAG_EXT_GENERAL(1208) // Lavaridge egg woman gave the WYNAUT EGG
+#define FLAG_HR2_TUTOR_EXPLOSION                     FLAG_EXT_GENERAL(1207) // Explosion tutor has taught once (until Hall of Fame makes it unlimited)
+#define FLAG_HR2_TUTOR_SUBSTITUTE                    FLAG_EXT_GENERAL(1206) // Substitute tutor has taught once (until Hall of Fame makes it unlimited)
+#define FLAG_HR2_TUTOR_ROLLOUT                       FLAG_EXT_GENERAL(1205) // Rollout tutor has taught once (until Hall of Fame makes it unlimited)
+#define FLAG_HR2_TUTOR_METRONOME                     FLAG_EXT_GENERAL(1204) // Metronome tutor has taught once (until Hall of Fame makes it unlimited)
+#define FLAG_HR2_TRADE_NUMEL                         FLAG_EXT_GENERAL(1203) // Rustboro: Numel (MEL) for Shroomish trade done
+#define FLAG_HR2_TRADE_BAGON                         FLAG_EXT_GENERAL(1202) // Pacifidlog: Bagon (SEASOR) for Relicanth trade done
+#define FLAG_HR2_TRADE_SNORUNT                       FLAG_EXT_GENERAL(1201) // Mauville PC: Snorunt (NIPPY) for Whismur trade done
+#define FLAG_HR2_TRADE_LOUDRED                       FLAG_EXT_GENERAL(1200) // Fortree: Loudred (ECHO) for Kecleon trade done
+
 // v3.0 Hoenn reach (v3-hoenn-reach): FLAG_EXT_GENERAL(1760)..(1799) reserved
 #define FLAG_HREACH_TRICK1_OPEN        FLAG_EXT_GENERAL(1760) // retired (v3 Trick House uses VAR_TRICK_HOUSE_SCROLL); kept so old tools still compile
 // v3.0 Trick House (v3-trick-house): FLAG_EXT_GENERAL(1761)..(1799) are ours, VAR_EXT(214)..(219)

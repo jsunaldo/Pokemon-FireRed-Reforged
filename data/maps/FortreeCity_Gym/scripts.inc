@@ -19,9 +19,15 @@ FortreeCity_Gym_EventScript_InitRotatingGates::
 FortreeCity_Gym_EventScript_Winona::
 	trainerbattle_single TRAINER_HLEADER_WINONA, FortreeCity_Gym_Text_WinonaIntro, FortreeCity_Gym_Text_WinonaDefeat, FortreeCity_Gym_EventScript_WinonaDefeated, NO_MUSIC
 	goto_if_unset FLAG_HOENN_GOT_TM_FEATHER, FortreeCity_Gym_EventScript_GiveTM
-	goto_if_set FLAG_HOENN_LEAGUE_CLEARED, HoennRematch_EventScript_Winona
+	goto_if_set FLAG_HOENN_LEAGUE_CLEARED, FortreeCity_Gym_EventScript_WinonaPostLeague
 	msgbox FortreeCity_Gym_Text_WinonaPostBattle, MSGBOX_DEFAULT
 	release
+	end
+
+FortreeCity_Gym_EventScript_WinonaPostLeague::
+	goto_if_unset FLAG_HR2_WINONA_REMATCH_WON, HoennRematch_EventScript_Winona
+	goto_if_unset FLAG_HR2_GOT_WINONA_EGG, FortreeCity_Gym_EventScript_GiveRematchReward
+	goto HoennRematch_EventScript_Winona
 	end
 
 FortreeCity_Gym_EventScript_WinonaDefeated::
@@ -227,3 +233,40 @@ FortreeCity_Gym_Text_GymStatueCertified:
 	.string "WINONA'S CERTIFIED TRAINERS:\n"
 	.string "{PLAYER}$"
 
+FortreeCity_Gym_EventScript_GiveRematchReward::
+	msgbox FortreeCity_Gym_Text_WinonaGiveRematchReward, MSGBOX_DEFAULT
+	getpartysize
+	goto_if_eq VAR_RESULT, PARTY_SIZE, FortreeCity_Gym_EventScript_NoRoom
+	playfanfare MUS_OBTAIN_ITEM
+	message LavaridgeTown_Text_ReceivedTheEgg
+	waitfanfare
+	giveegg SPECIES_TOGEPI
+	msgbox FortreeCity_Gym_Text_GaveReward, MSGBOX_DEFAULT
+	closemessage
+	setflag FLAG_HR2_GOT_WINONA_EGG
+	release
+	end
+
+FortreeCity_Gym_EventScript_NoRoom::
+	msgbox FortreeCity_Gym_Text_NoRoomForReward, MSGBOX_DEFAULT
+	closemessage
+	release
+	end
+
+FortreeCity_Gym_Text_WinonaGiveRematchReward:
+	.string "Your performance in battle was\n"
+	.string "truly breathtaking, {PLAYER}.\p"
+	.string "To honor your graceful strength, I\n"
+	.string "wish to present you with a most\l"
+	.string "cherished gift.$"
+
+FortreeCity_Gym_Text_NoRoomForReward:
+	.string "Ah, it seems your party is full.\n"
+	.string "Clear some space, and I shall keep\l"
+	.string "this EGG safe for you until then.$"
+
+FortreeCity_Gym_Text_GaveReward:
+	.string "Please accept this TOGEPI EGG.\p"
+	.string "It embodies the hope and wonder of\n"
+	.string "new beginnings and the sky's\l"
+	.string "limitless potential.$"

@@ -178,6 +178,70 @@ static const struct InGameTrade sInGameTrades[] = {
         .otGender = MALE,
         .sheen = 10,
         .requestedSpecies = SPECIES_PONYTA
+    },
+    [INGAME_TRADE_LOUDRED] = 
+    {
+        .nickname = _("ECHO"),
+        .species = SPECIES_LOUDRED,
+        .ivs = {16, 17, 13, 13, 13, 13},
+        .abilityNum = 0,
+        .otId = 73997,
+        .conditions = {5, 5, 30, 5, 5},
+        .personality = 0x8B,
+        .heldItem = ITEM_WOOD_MAIL,
+        .mailNum = 2,
+        .otName = _("ANTON"),
+        .otGender = MALE,
+        .sheen = 10,
+        .requestedSpecies = SPECIES_KECLEON
+    },
+    [INGAME_TRADE_SNORUNT] = 
+    {
+        .nickname = _("NIPPY"),
+        .species = SPECIES_SNORUNT,
+        .ivs = {14, 14, 14, 15, 15, 14},
+        .abilityNum = 0,
+        .otId = 12345,
+        .conditions = {10, 10, 10, 10, 10},
+        .personality = 0x6F,
+        .heldItem = ITEM_NONE,
+        .mailNum = 255,
+        .otName = _("DANIELLA"),
+        .otGender = FEMALE,
+        .sheen = 10,
+        .requestedSpecies = SPECIES_WHISMUR
+    },
+    [INGAME_TRADE_BAGON] = 
+    {
+        .nickname = _("SEASOR"),
+        .species = SPECIES_BAGON,
+        .ivs = {13, 15, 14, 15, 15, 14},
+        .abilityNum = 0,
+        .otId = 46285,
+        .conditions = {5, 5, 5, 5, 30},
+        .personality = 0x7F,
+        .heldItem = ITEM_WAVE_MAIL,
+        .mailNum = 1,
+        .otName = _("SKYLAR"),
+        .otGender = MALE,
+        .sheen = 10,
+        .requestedSpecies = SPECIES_RELICANTH
+    },
+    [INGAME_TRADE_NUMEL] = 
+    {
+        .nickname = _("MEL"),
+        .species = SPECIES_NUMEL,
+        .ivs = {15, 16, 13, 13, 17, 15},
+        .abilityNum = 0,
+        .otId = 38727,
+        .conditions = {30, 5, 5, 5, 5},
+        .personality = 0x84,
+        .heldItem = ITEM_CHESTO_BERRY,
+        .mailNum = 255,
+        .otName = _("MARLI"),
+        .otGender = FEMALE,
+        .sheen = 10,
+        .requestedSpecies = SPECIES_SHROOMISH
     }
 };
 
@@ -192,5 +256,27 @@ static const u16 sInGameTradeMailMessages[][10] = {
         EC_WORD_KIND,
         EC_WORD_TO,
         EC_WORD_IT
+    },
+    {
+        EC_WORD_I,
+        EC_WORD_WILL,
+        EC_WORD_MAKE,
+        EC_POKEMON(RELICANTH),
+        EC_WORD_TOUGH,
+        EC_WORD_PLEASE,
+        EC_WORD_TRAIN,
+        EC_POKEMON(BAGON),
+        EC_WORD_WELL
+    },
+    {
+        EC_WORD_BE,
+        EC_WORD_NICE,
+        EC_WORD_TO,
+        EC_POKEMON(LOUDRED),
+        EC_WORD_EXCL,
+        EC_POKEMON(KECLEON),
+        EC_WORD_WILL,
+        EC_WORD_BE,
+        EC_WORD_FANTASTIC
     }
 };

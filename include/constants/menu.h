@@ -91,6 +91,24 @@
 
 #define MULTICHOICE_BERRY_CRUSHER                            83 // Cerulean BERRY POWDER man: CRUSH / EXCHANGE / CANCEL
 
+#define MULTICHOICE_SHARDS_R     84 // Route 124 treasure hunter
+#define MULTICHOICE_SHARDS_Y     85 // Route 124 treasure hunter
+#define MULTICHOICE_SHARDS_RY    86 // Route 124 treasure hunter
+#define MULTICHOICE_SHARDS_B     87 // Route 124 treasure hunter
+#define MULTICHOICE_SHARDS_RB    88 // Route 124 treasure hunter
+#define MULTICHOICE_SHARDS_YB    89 // Route 124 treasure hunter
+#define MULTICHOICE_SHARDS_RYB   90 // Route 124 treasure hunter
+#define MULTICHOICE_SHARDS_G     91 // Route 124 treasure hunter
+#define MULTICHOICE_SHARDS_RG    92 // Route 124 treasure hunter
+#define MULTICHOICE_SHARDS_YG    93 // Route 124 treasure hunter
+#define MULTICHOICE_SHARDS_RYG   94 // Route 124 treasure hunter
+#define MULTICHOICE_SHARDS_BG    95 // Route 124 treasure hunter
+#define MULTICHOICE_SHARDS_RBG   96 // Route 124 treasure hunter
+#define MULTICHOICE_SHARDS_YBG   97 // Route 124 treasure hunter
+#define MULTICHOICE_SHARDS_RYBG  98 // Route 124 treasure hunter
+
+#define MULTICHOICE_MAUVILLE_TM_PRIZES                        99 // Mauville Game Corner TM prizes
+
 #define MULTICHOICE_NONE                                      255
 
 #define LISTMENU_BADGES                    0

@@ -19,6 +19,10 @@
 #define INGAME_TRADE_ELECTRODE 6
 #define INGAME_TRADE_TANGELA   7
 #define INGAME_TRADE_SEEL      8
+#define INGAME_TRADE_LOUDRED   9   // Hoenn: Fortree
+#define INGAME_TRADE_SNORUNT   10  // Hoenn: Mauville
+#define INGAME_TRADE_BAGON     11  // Hoenn: Pacifidlog
+#define INGAME_TRADE_NUMEL     12  // Hoenn: Rustboro
 
 // Return values for CanTradeSelectedMon and CanSpinTradeMon
 #define CAN_TRADE_MON              0

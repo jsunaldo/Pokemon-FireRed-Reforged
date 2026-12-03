@@ -275,3 +275,38 @@ SlateportCity_Text_SignStub11:
 SlateportCity_Text_SignStub12:
 	.string "BERRY CRUSH RANKINGS\p"
 	.string "The board is blank for now.$"
+
+SlateportCity_EventScript_PowerTMClerk::
+	lock
+	faceplayer
+	message Text_MayIHelpYou
+	waitmessage
+	pokemart SlateportCity_Pokemart_PowerTMs
+	msgbox Text_PleaseComeAgain, MSGBOX_DEFAULT
+	release
+	end
+
+	.align 2
+
+SlateportCity_Pokemart_PowerTMs:
+	.2byte ITEM_TM10_HIDDEN_POWER
+	.2byte ITEM_TM43_SECRET_POWER
+	.2byte ITEM_NONE
+
+SlateportCity_EventScript_InsenseWoman::
+	lock
+	faceplayer
+	message Text_MayIHelpYou
+	waitmessage
+	pokemart SlateportCity_Pokemart_Incense
+	msgbox Text_PleaseComeAgain, MSGBOX_DEFAULT
+	release
+	end
+
+.align 2
+	SlateportCity_Pokemart_Incense:
+	.2byte ITEM_SEA_INCENSE
+	.2byte ITEM_LAX_INCENSE
+	.2byte ITEM_NONE
+
+@ Scene with Capt Sterns interview and Team Aqua announcing plans to steal Submarine

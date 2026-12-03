@@ -908,6 +908,18 @@ void GetElevatorFloor(void)
             break;
         }
     }
+    if (gSaveBlock1Ptr->dynamicWarp.mapGroup == MAP_GROUP(MAP_LILYCOVE_CITY_DEPARTMENT_STORE_1F))
+    {
+        // Hoenn restore (hr2): Lilycove Dept. Store shares the Celadon floor numbers 4..8 (1F..5F)
+        switch (gSaveBlock1Ptr->dynamicWarp.mapNum)
+        {
+        case MAP_NUM(MAP_LILYCOVE_CITY_DEPARTMENT_STORE_1F): floor = 4; break;
+        case MAP_NUM(MAP_LILYCOVE_CITY_DEPARTMENT_STORE_2F): floor = 5; break;
+        case MAP_NUM(MAP_LILYCOVE_CITY_DEPARTMENT_STORE_3F): floor = 6; break;
+        case MAP_NUM(MAP_LILYCOVE_CITY_DEPARTMENT_STORE_4F): floor = 7; break;
+        case MAP_NUM(MAP_LILYCOVE_CITY_DEPARTMENT_STORE_5F): floor = 8; break;
+        }
+    }
     if (gSaveBlock1Ptr->dynamicWarp.mapGroup == MAP_GROUP(MAP_TRAINER_TOWER_1F))
     {
         switch (gSaveBlock1Ptr->dynamicWarp.mapNum)
@@ -1022,6 +1034,17 @@ u16 InitElevatorFloorSelectMenuPos(void)
             sElevatorScroll = 0;
             sElevatorCursorPos = 4;
             break;
+        }
+    }
+    if (gSaveBlock1Ptr->dynamicWarp.mapGroup == MAP_GROUP(MAP_LILYCOVE_CITY_DEPARTMENT_STORE_1F))
+    {
+        switch (gSaveBlock1Ptr->dynamicWarp.mapNum)
+        {
+        case MAP_NUM(MAP_LILYCOVE_CITY_DEPARTMENT_STORE_5F): sElevatorCursorPos = 0; break;
+        case MAP_NUM(MAP_LILYCOVE_CITY_DEPARTMENT_STORE_4F): sElevatorCursorPos = 1; break;
+        case MAP_NUM(MAP_LILYCOVE_CITY_DEPARTMENT_STORE_3F): sElevatorCursorPos = 2; break;
+        case MAP_NUM(MAP_LILYCOVE_CITY_DEPARTMENT_STORE_2F): sElevatorCursorPos = 3; break;
+        case MAP_NUM(MAP_LILYCOVE_CITY_DEPARTMENT_STORE_1F): sElevatorCursorPos = 4; break;
         }
     }
     if (gSaveBlock1Ptr->dynamicWarp.mapGroup == MAP_GROUP(MAP_TRAINER_TOWER_1F))
@@ -2653,4 +2676,26 @@ void LegendSlideSprite(void)
     gTasks[taskId].data[0] = gObjectEvents[objectEventId].spriteId;
     gTasks[taskId].data[1] = gSpecialVar_0x8006 == 0 ? 1 : gSpecialVar_0x8006;
     gTasks[taskId].data[2] = 0;
+}
+
+// Hoenn restore: Route 123 TM Giga Drain girl wants a Grass-type in the party
+void IsGrassTypeInParty(void)
+{
+    u8 i;
+    u16 species;
+    struct Pokemon *pokemon;
+    for (i = 0; i < PARTY_SIZE; i++)
+    {
+        pokemon = &gPlayerParty[i];
+        if (GetMonData(pokemon, MON_DATA_SPECIES) != SPECIES_NONE && !GetMonData(pokemon, MON_DATA_IS_EGG))
+        {
+            species = GetMonData(pokemon, MON_DATA_SPECIES);
+            if (gSpeciesInfo[species].types[0] == TYPE_GRASS || gSpeciesInfo[species].types[1] == TYPE_GRASS)
+            {
+                gSpecialVar_Result = TRUE;
+                return;
+            }
+        }
+    }
+    gSpecialVar_Result = FALSE;
 }

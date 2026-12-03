@@ -169,3 +169,58 @@ MtChimney_Text_SignStub0:
 	.string "has gone quiet.\p"
 	.string "There is nothing left to fit into\n"
 	.string "it.$"
+
+MtChimney_EventScript_LavaCookieLady::
+	lock
+	faceplayer
+	showmoneybox 0, 0
+	msgbox MtChimney_Text_LavaCookiesJust200, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, MtChimney_EventScript_DeclineLavaCookie
+	checkmoney 200
+	goto_if_eq VAR_RESULT, FALSE, MtChimney_EventScript_NotEnoughMoney
+	msgbox MtChimney_Text_ThankYouDear, MSGBOX_DEFAULT
+	checkitemspace ITEM_LAVA_COOKIE
+	call_if_eq VAR_RESULT, TRUE, MtChimney_EventScript_RemoveMoney
+	giveitem ITEM_LAVA_COOKIE
+	goto_if_eq VAR_RESULT, FALSE, MtChimney_EventScript_BagIsFull
+	hidemoneybox
+	release
+	end
+
+MtChimney_EventScript_BagIsFull::
+	msgbox Text_TooBadBagFull, MSGBOX_DEFAULT
+	hidemoneybox
+	release
+	end
+
+MtChimney_Text_ThankYouDear:
+	.string "Thank you, dear!$"
+
+MtChimney_EventScript_DeclineLavaCookie::
+	msgbox MtChimney_Text_OhFineThen, MSGBOX_DEFAULT
+	hidemoneybox
+	release
+	end
+
+MtChimney_Text_OhFineThen:
+	.string "Oh, fine then.$"
+
+MtChimney_EventScript_NotEnoughMoney::
+	msgbox MtChimney_Text_YouveNotGotTheMoney, MSGBOX_DEFAULT
+	hidemoneybox
+	release
+	end
+
+MtChimney_Text_YouveNotGotTheMoney:
+	.string "Oh, dear. You can't buy a thing if\n"
+	.string "you've not got the money.$"
+
+MtChimney_EventScript_RemoveMoney::
+	removemoney 200
+	updatemoneybox
+	return
+
+MtChimney_Text_LavaCookiesJust200:
+	.string "LAVA COOKIES are MT. CHIMNEY's\n"
+	.string "local specialty.\p"
+	.string "Try one. It's just ¥200.$"

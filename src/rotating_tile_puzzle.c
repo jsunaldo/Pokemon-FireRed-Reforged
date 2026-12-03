@@ -91,6 +91,24 @@ static void TurnUnsavedRotatingTileObject(u8, u8);
 
 EWRAM_DATA static struct RotatingTilePuzzle *sRotatingTilePuzzle = NULL;
 
+// Hoenn restore (hr2): the Mossdeep Gym half. The v3 gym tileset was compacted (unused metatiles dropped), so its arrow
+// metatiles are 0x2a6..0x2c0 instead of Emerald's 0x250 + 8 per colour. Map them back so the Emerald row/column maths
+// (colour = row of 8, arrow/rotate tile = column) can be reused: the result is shifted onto the Trick House start id.
+#define GYM_ARROW_FIRST 0x2a6
+#define GYM_ARROW_COUNT 27
+#define EMERALD_GYM_ARROW_START 0x250
+static const u16 sGymArrowEmeraldIds[GYM_ARROW_COUNT] = { 0x250, 0x251, 0x252, 0x253, 0x254, 0x258, 0x259, 0x25a, 0x25b, 0x25c, 0x25d, 0x260, 0x261, 0x262, 0x263, 0x264, 0x268, 0x269, 0x26a, 0x26b, 0x26c, 0x26d, 0x270, 0x271, 0x272, 0x273, 0x274 };
+
+static u16 NormalizeMetatile(u16 metatile)
+{
+    if (sRotatingTilePuzzle->isTrickHouse)
+        return metatile;
+    if (metatile < GYM_ARROW_FIRST || metatile >= GYM_ARROW_FIRST + GYM_ARROW_COUNT)
+        return 0;
+    return METATILE_TrickHousePuzzle_Arrow_YellowOnWhite_Right + (sGymArrowEmeraldIds[metatile - GYM_ARROW_FIRST] - EMERALD_GYM_ARROW_START);
+}
+
+
 void InitRotatingTilePuzzle(bool8 isTrickHouse)
 {
     if (sRotatingTilePuzzle == NULL)
@@ -122,7 +140,7 @@ u16 MoveRotatingTileObjects(u8 puzzleNumber)
         u8 puzzleTileNum;
         s16 x = objectEvents[i].x + MAP_OFFSET;
         s16 y = objectEvents[i].y + MAP_OFFSET;
-        u16 metatile = MapGridGetMetatileIdAt(x, y);
+        u16 metatile = NormalizeMetatile(MapGridGetMetatileIdAt(x, y));
 
         puzzleTileStart = METATILE_TrickHousePuzzle_Arrow_YellowOnWhite_Right;
 
@@ -208,7 +226,7 @@ void TurnRotatingTileObjects(void)
         u8 objectEventId;
         s16 x = objectEvents[sRotatingTilePuzzle->objects[i].eventTemplateId].x + MAP_OFFSET;
         s16 y = objectEvents[sRotatingTilePuzzle->objects[i].eventTemplateId].y + MAP_OFFSET;
-        u16 metatile = MapGridGetMetatileIdAt(x, y);
+        u16 metatile = NormalizeMetatile(MapGridGetMetatileIdAt(x, y));
 
         // NOTE: The following 2 assignments and if else could all be replaced with rotation = ROTATE_COUNTERCLOCKWISE
         // For an object to be saved in sRotatingTilePuzzle->objects, it must have been on a colored arrow tile
@@ -319,7 +337,7 @@ static void TurnUnsavedRotatingTileObject(u8 eventTemplateId, u8 puzzleTileNum)
     struct ObjectEventTemplate *objectEvents = gSaveBlock1Ptr->objectEventTemplates;
     s16 x = objectEvents[eventTemplateId].x + MAP_OFFSET;
     s16 y = objectEvents[eventTemplateId].y + MAP_OFFSET;
-    u16 metatile = MapGridGetMetatileIdAt(x, y);
+    u16 metatile = NormalizeMetatile(MapGridGetMetatileIdAt(x, y));
 
     puzzleTileStart = METATILE_TrickHousePuzzle_Arrow_YellowOnWhite_Right;
 

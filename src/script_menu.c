@@ -174,6 +174,18 @@ static const struct MenuAction sMultichoiceList_CeladonVendingMachine[] = {
     { gOtherText_Exit }
 };
 
+// Mauville Game Corner TM prize list (Emerald Legacy prices)
+static const u8 sText_Tm32_1500Coins[] = _("TM32{CLEAR_TO 0x48}{FONT_SMALL}1,500 COINS");
+static const u8 sText_Tm29_3500Coins[] = _("TM29{CLEAR_TO 0x48}{FONT_SMALL}3,500 COINS");
+static const struct MenuAction sMultichoiceList_MauvilleTMPrizes[] = {
+    { sText_Tm32_1500Coins },
+    { sText_Tm29_3500Coins },
+    { gText_Tm35_4000Coins },
+    { gText_Tm24_4000Coins },
+    { gText_Tm13_4000Coins },
+    { gText_NoThanks_2 }
+};
+
 static const struct MenuAction sMultichoiceList_GameCornerTMPrizes[] = {
     { gText_Tm13_4000Coins },
     { gText_Tm23_3500Coins },
@@ -560,6 +572,115 @@ static const struct MenuAction sMultichoiceList_BerryCrusher[] = {
 
 #include "data/script_menu_trick_house.h"
 
+// Diving Treasure Hunter (Route 124): which SHARDS you hold (Hoenn restore)
+static const struct MenuAction sMultichoiceList_ShardsR[] =
+{
+    {gText_RedShard},
+    {gText_Exit},
+};
+
+static const struct MenuAction sMultichoiceList_ShardsY[] =
+{
+    {gText_YellowShard},
+    {gText_Exit},
+};
+
+static const struct MenuAction sMultichoiceList_ShardsRY[] =
+{
+    {gText_RedShard},
+    {gText_YellowShard},
+    {gText_Exit},
+};
+
+static const struct MenuAction sMultichoiceList_ShardsB[] =
+{
+    {gText_BlueShard},
+    {gText_Exit},
+};
+
+static const struct MenuAction sMultichoiceList_ShardsRB[] =
+{
+    {gText_RedShard},
+    {gText_BlueShard},
+    {gText_Exit},
+};
+
+static const struct MenuAction sMultichoiceList_ShardsYB[] =
+{
+    {gText_YellowShard},
+    {gText_BlueShard},
+    {gText_Exit},
+};
+
+static const struct MenuAction sMultichoiceList_ShardsRYB[] =
+{
+    {gText_RedShard},
+    {gText_YellowShard},
+    {gText_BlueShard},
+    {gText_Exit},
+};
+
+static const struct MenuAction sMultichoiceList_ShardsG[] =
+{
+    {gText_GreenShard},
+    {gText_Exit},
+};
+
+static const struct MenuAction sMultichoiceList_ShardsRG[] =
+{
+    {gText_RedShard},
+    {gText_GreenShard},
+    {gText_Exit},
+};
+
+static const struct MenuAction sMultichoiceList_ShardsYG[] =
+{
+    {gText_YellowShard},
+    {gText_GreenShard},
+    {gText_Exit},
+};
+
+static const struct MenuAction sMultichoiceList_ShardsRYG[] =
+{
+    {gText_RedShard},
+    {gText_YellowShard},
+    {gText_GreenShard},
+    {gText_Exit},
+};
+
+static const struct MenuAction sMultichoiceList_ShardsBG[] =
+{
+    {gText_BlueShard},
+    {gText_GreenShard},
+    {gText_Exit},
+};
+
+static const struct MenuAction sMultichoiceList_ShardsRBG[] =
+{
+    {gText_RedShard},
+    {gText_BlueShard},
+    {gText_GreenShard},
+    {gText_Exit},
+};
+
+static const struct MenuAction sMultichoiceList_ShardsYBG[] =
+{
+    {gText_YellowShard},
+    {gText_BlueShard},
+    {gText_GreenShard},
+    {gText_Exit},
+};
+
+static const struct MenuAction sMultichoiceList_ShardsRYBG[] =
+{
+    {gText_RedShard},
+    {gText_YellowShard},
+    {gText_BlueShard},
+    {gText_GreenShard},
+    {gText_Exit},
+};
+
+
 static const struct MultichoiceListStruct sMultichoiceLists[] = {
     [MULTICHOICE_YES_NO]                                     = MULTICHOICE(sMultichoiceList_YesNo),
     [MULTICHOICE_EEVEELUTIONS]                               = MULTICHOICE(sMultichoiceList_Eeveelutions),
@@ -631,6 +752,22 @@ static const struct MultichoiceListStruct sMultichoiceLists[] = {
     [MULTICHOICE_SAFARI_MODE]                                = MULTICHOICE(sMultichoiceList_SafariMode),
     [MULTICHOICE_BERRY_CRUSHER]                              = MULTICHOICE(sMultichoiceList_BerryCrusher),
     TRICK_QUIZ_MULTICHOICE_ENTRIES
+    [MULTICHOICE_MAUVILLE_TM_PRIZES] = MULTICHOICE(sMultichoiceList_MauvilleTMPrizes),
+    [MULTICHOICE_SHARDS_R] = MULTICHOICE(sMultichoiceList_ShardsR),
+    [MULTICHOICE_SHARDS_Y] = MULTICHOICE(sMultichoiceList_ShardsY),
+    [MULTICHOICE_SHARDS_RY] = MULTICHOICE(sMultichoiceList_ShardsRY),
+    [MULTICHOICE_SHARDS_B] = MULTICHOICE(sMultichoiceList_ShardsB),
+    [MULTICHOICE_SHARDS_RB] = MULTICHOICE(sMultichoiceList_ShardsRB),
+    [MULTICHOICE_SHARDS_YB] = MULTICHOICE(sMultichoiceList_ShardsYB),
+    [MULTICHOICE_SHARDS_RYB] = MULTICHOICE(sMultichoiceList_ShardsRYB),
+    [MULTICHOICE_SHARDS_G] = MULTICHOICE(sMultichoiceList_ShardsG),
+    [MULTICHOICE_SHARDS_RG] = MULTICHOICE(sMultichoiceList_ShardsRG),
+    [MULTICHOICE_SHARDS_YG] = MULTICHOICE(sMultichoiceList_ShardsYG),
+    [MULTICHOICE_SHARDS_RYG] = MULTICHOICE(sMultichoiceList_ShardsRYG),
+    [MULTICHOICE_SHARDS_BG] = MULTICHOICE(sMultichoiceList_ShardsBG),
+    [MULTICHOICE_SHARDS_RBG] = MULTICHOICE(sMultichoiceList_ShardsRBG),
+    [MULTICHOICE_SHARDS_YBG] = MULTICHOICE(sMultichoiceList_ShardsYBG),
+    [MULTICHOICE_SHARDS_RYBG] = MULTICHOICE(sMultichoiceList_ShardsRYBG),
 };
 
 // From Cool to Berries goes unused
@@ -843,6 +980,7 @@ static void DrawVerticalMultichoiceMenu(u8 left, u8 top, u8 mcId, u8 ignoreBpres
         windowId = CreateWindowFromRect(left, top, width, height);
         SetStdWindowBorderStyle(windowId, FALSE);
         if (mcId == MULTICHOICE_GAME_CORNER_TMPRIZES
+         || mcId == MULTICHOICE_MAUVILLE_TM_PRIZES
          || mcId == MULTICHOICE_BIKE_SHOP
          || mcId == MULTICHOICE_GAME_CORNER_BATTLE_ITEM_PRIZES)
             MultichoiceList_PrintItems(windowId, FONT_NORMAL, 8, 2, 14, count, list, 0, 2);

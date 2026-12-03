@@ -8,12 +8,15 @@ Route123_EventScript_Item20::
 Route123_EventScript_GigaDrainGirl::
 	lock
 	faceplayer
-	goto_if_set FLAG_HNPC_ROUTE123_GIGADRAINGIRL, Route123_EventScript_GigaDrainGirl_Done
-	msgbox Route123_Text_GigaDrainGirlIntro, MSGBOX_DEFAULT
-	checkitemspace ITEM_TM19_GIGA_DRAIN, 1
-	goto_if_eq VAR_RESULT, FALSE, Route123_EventScript_GigaDrainGirl_NoRoom
-	giveitem ITEM_TM19_GIGA_DRAIN, 1
-	setflag FLAG_HNPC_ROUTE123_GIGADRAINGIRL
+	goto_if_set FLAG_HR2_GOT_TM_GIGA_DRAIN, Route123_EventScript_ReceivedGigaDrain
+	msgbox Route123_Text_LoveGrassMonsHaveAny, MSGBOX_DEFAULT
+	special IsGrassTypeInParty
+	goto_if_eq VAR_RESULT, FALSE, Route123_EventScript_NoGrassMons
+	msgbox Route123_Text_YouLikeGrassMonsTooHaveThis, MSGBOX_DEFAULT
+	giveitem ITEM_TM19_GIGA_DRAIN
+	goto_if_eq VAR_RESULT, FALSE, EventScript_BagIsFull
+	setflag FLAG_HR2_GOT_TM_GIGA_DRAIN
+	msgbox Route123_Text_CheckTreesWithMyGrassMon, MSGBOX_DEFAULT
 	release
 	end
 
@@ -366,3 +369,28 @@ Route123_Text_GigaDrainGirlDone:
 Route123_Text_GigaDrainGirlNoRoom:
 	.string "Oh, your BAG is full.\p"
 	.string "Come back when you have room.$"
+
+Route123_EventScript_NoGrassMons::
+	release
+	end
+
+Route123_Text_LoveGrassMonsHaveAny:
+	.string "I love GRASS-type POKéMON!\p"
+	.string "Do you have any GRASS-type\n"
+	.string "POKéMON?$"
+
+Route123_EventScript_ReceivedGigaDrain::
+	msgbox Route123_Text_CheckTreesWithMyGrassMon, MSGBOX_DEFAULT
+	release
+	end
+
+Route123_Text_CheckTreesWithMyGrassMon:
+	.string "I check trees with my GRASS-type\n"
+	.string "POKéMON. I'm like a tree doctor.$"
+
+Route123_Text_YouLikeGrassMonsTooHaveThis:
+	.string "Oh?\p"
+	.string "You like GRASS-type POKéMON, too,\n"
+	.string "don't you?\p"
+	.string "I'm so happy, you can have this!\n"
+	.string "It's a token of our friendship.$"
