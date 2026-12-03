@@ -107,6 +107,8 @@
 #define MULTICHOICE_SHARDS_YBG   97 // Route 124 treasure hunter
 #define MULTICHOICE_SHARDS_RYBG  98 // Route 124 treasure hunter
 
+#define MULTICHOICE_MAUVILLE_TM_PRIZES                        99 // Mauville Game Corner TM prizes
+
 #define MULTICHOICE_NONE                                      255
 
 #define LISTMENU_BADGES                    0

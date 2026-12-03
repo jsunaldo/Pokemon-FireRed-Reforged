@@ -174,6 +174,18 @@ static const struct MenuAction sMultichoiceList_CeladonVendingMachine[] = {
     { gOtherText_Exit }
 };
 
+// Mauville Game Corner TM prize list (Emerald Legacy prices)
+static const u8 sText_Tm32_1500Coins[] = _("TM32{CLEAR_TO 0x48}{FONT_SMALL}1,500 COINS");
+static const u8 sText_Tm29_3500Coins[] = _("TM29{CLEAR_TO 0x48}{FONT_SMALL}3,500 COINS");
+static const struct MenuAction sMultichoiceList_MauvilleTMPrizes[] = {
+    { sText_Tm32_1500Coins },
+    { sText_Tm29_3500Coins },
+    { gText_Tm35_4000Coins },
+    { gText_Tm24_4000Coins },
+    { gText_Tm13_4000Coins },
+    { gText_NoThanks_2 }
+};
+
 static const struct MenuAction sMultichoiceList_GameCornerTMPrizes[] = {
     { gText_Tm13_4000Coins },
     { gText_Tm23_3500Coins },
@@ -740,6 +752,7 @@ static const struct MultichoiceListStruct sMultichoiceLists[] = {
     [MULTICHOICE_SAFARI_MODE]                                = MULTICHOICE(sMultichoiceList_SafariMode),
     [MULTICHOICE_BERRY_CRUSHER]                              = MULTICHOICE(sMultichoiceList_BerryCrusher),
     TRICK_QUIZ_MULTICHOICE_ENTRIES
+    [MULTICHOICE_MAUVILLE_TM_PRIZES] = MULTICHOICE(sMultichoiceList_MauvilleTMPrizes),
     [MULTICHOICE_SHARDS_R] = MULTICHOICE(sMultichoiceList_ShardsR),
     [MULTICHOICE_SHARDS_Y] = MULTICHOICE(sMultichoiceList_ShardsY),
     [MULTICHOICE_SHARDS_RY] = MULTICHOICE(sMultichoiceList_ShardsRY),
@@ -967,6 +980,7 @@ static void DrawVerticalMultichoiceMenu(u8 left, u8 top, u8 mcId, u8 ignoreBpres
         windowId = CreateWindowFromRect(left, top, width, height);
         SetStdWindowBorderStyle(windowId, FALSE);
         if (mcId == MULTICHOICE_GAME_CORNER_TMPRIZES
+         || mcId == MULTICHOICE_MAUVILLE_TM_PRIZES
          || mcId == MULTICHOICE_BIKE_SHOP
          || mcId == MULTICHOICE_GAME_CORNER_BATTLE_ITEM_PRIZES)
             MultichoiceList_PrintItems(windowId, FONT_NORMAL, 8, 2, 14, count, list, 0, 2);

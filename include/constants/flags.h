@@ -2053,6 +2053,7 @@
 #define VAR_HCAST_LAB_SCENE            VAR_EXT(186)           // 0 = Birch's lab tag-battle scene pending, 1 = done
 
 // ---- v3 Hoenn restore (hr2): FLAG_EXT_GENERAL(1200)..(1399) ----
+#define FLAG_HR2_GOT_GC_PORYGON                      FLAG_EXT_GENERAL(1227) // Mauville Game Corner: Porygon prize claimed
 #define FLAG_HR2_DEFEATED_NM_VOLTORB_3               FLAG_EXT_GENERAL(1226) // New Mauville disguised Voltorb ball 3 beaten/captured (hides it)
 #define FLAG_HR2_DEFEATED_NM_VOLTORB_2               FLAG_EXT_GENERAL(1225) // New Mauville disguised Voltorb ball 2 beaten/captured (hides it)
 #define FLAG_HR2_DEFEATED_NM_VOLTORB_1               FLAG_EXT_GENERAL(1224) // New Mauville disguised Voltorb ball 1 beaten/captured (hides it)
