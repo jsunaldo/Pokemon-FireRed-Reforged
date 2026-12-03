@@ -100,5 +100,13 @@ pairs = [("Lass (3,11)", "LassStevenFan", "ImPullingForYou"), ("Man (8,10)", "Ma
 for who, a, b in pairs:
     out.append("**%s** | Lilycove Trainer Fan Club\n\nBefore the Hoenn League:\n\n%s\n\nAfter the Hoenn League:\n\n%s\n\n" % (who, T("LilycoveCity_PokemonTrainerFanClub_Text_" + a), T("LilycoveCity_PokemonTrainerFanClub_Text_" + b)))
 out.append("Changed from Emerald: Pokefan M's after-line (\"You've surpassed your own father in every regard!\" would imply the player is Norman's child) now says \"all of us\". The Lass's old Brawly line is gone (before the League she is a Steven fan like the others).\n")
+sec("Appendix: ids, flags, reclaimed graphics")
+out.append("""- Flags FLAG_EXT_GENERAL(640..646), vars VAR_EXT(246) VAR_NP1_ROUTE101_STATE and VAR_EXT(247) VAR_NP1_OLDMAN_TALE (include/constants/flags_np1.h).
+- Trainers 2510..2516 (include/constants/opponents_np1.h). Route-style (list for the route_peak_table regen): 2510-2513 (the four ex-grunts). HCAST-style: 2514-2516 (admins).
+- Multichoice id 130 (MULTICHOICE_NP1_STARTERS), specials NP1_BeginStarterBattle / NP1_RestorePartyAfterStarterBattle appended to data/specials.inc.
+- Object gfx: new 236 (Birch's bag), 237 (Aqua grunt M), 238 (Magma grunt M); RECLAIMED 67 (was UNUSED_MALE_RECEPTIONIST -> Aqua grunt F), 104 (TRAINER_TIPS -> Magma grunt F), 148 (DEOXYS_D -> Matt), 149 (DEOXYS_A -> Tabitha), 21 (SITTING_BOY -> Courtney). NUM_OBJ_EVENT_GFX is now 239.
+  Proof (grep of data/, src/, include/, tools_hns/, tools/, asm/ at the base commit 05ca378b5): each of those five OBJ_EVENT_GFX_* names appeared only in its #define, in object_event_graphics_info_pointers.h (the table) and, for the text-colour table, as a comment in src/dynamic_placeholder_text_util.c; zero map.json objects, zero scripts, no numeric VAR_OBJ_GFX_ID use, and none is a player avatar. (scratchpad/nostalgia/gfxrefs.py is the scan.) The old info structs and picture data stay in the tree as dead, unreferenced data.
+- Palette tags 0x1190 (bag), 0x1191 (Aqua: grunt M/F + Matt share one palette), 0x1192 (Magma: grunt M/F + Tabitha + Courtney share one); OBJ_EVENT_PAL_TAG_ACE_LAST moved to 0x1192.
+""")
 open(sys.argv[1] if len(sys.argv) > 1 else "np1_review.md", "w", encoding="utf-8").write("".join(out))
 print("ok")
