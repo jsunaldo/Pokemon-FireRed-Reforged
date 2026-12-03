@@ -59,6 +59,7 @@ bool8 IsMoveHm(u16 move);
 bool8 MonKnowsMove(struct Pokemon *mon, u16 move);
 bool8 PartyMenu_SetUpFieldMoveForTool(u8 fieldMove, u8 monId);
 void PartyMenu_RunPostMenuFieldCallback(void);
+void FieldTool_RunPostMenuCallback(void);
 void ItemUseCB_TMHM(u8 taskId, TaskFunc func);
 void ItemUseCB_RareCandy(u8 taskId, TaskFunc func);
 void ItemUseCB_SacredAsh(u8 taskId, TaskFunc func);

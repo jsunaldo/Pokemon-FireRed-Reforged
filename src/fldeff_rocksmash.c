@@ -5,6 +5,7 @@
 #include "party_menu.h"
 #include "event_data.h"
 #include "script.h"
+#include "field_tools.h"
 #include "fldeff.h"
 #include "event_scripts.h"
 #include "overworld.h"
@@ -52,7 +53,12 @@ static void Task_FieldEffectShowMon_Init(u8 taskId)
     if (!ObjectEventIsMovementOverridden(&gObjectEvents[mapObjId])
      || ObjectEventClearHeldMovementIfFinished(&gObjectEvents[mapObjId]))
     {
-        if (gMapHeader.mapType == MAP_TYPE_UNDERWATER)
+        if (gFieldToolItem != 0)
+        {
+            // Key item, not a Pokemon: skip the Poke Ball pose and the cut-in entirely.
+            gTasks[taskId].func = Task_FieldEffectShowMon_WaitFldeff;
+        }
+        else if (gMapHeader.mapType == MAP_TYPE_UNDERWATER)
         {
             // Leftover from RS, inhibits the player anim while underwater.
             FieldEffectStart(FLDEFF_FIELD_MOVE_SHOW_MON_INIT);

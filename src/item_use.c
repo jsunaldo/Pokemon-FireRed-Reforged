@@ -693,6 +693,7 @@ void FieldUseFunc_FieldTool(u8 taskId)
     u8 monId = FieldTool_GetLeadMon();
 
     StringCopy(gStringVar1, ItemId_GetName(gSpecialVar_ItemId));
+    FieldTool_Clear();
     if (monId == PARTY_SIZE)
     {
         DisplayItemMessageInCurrentContext(taskId, inField, FONT_NORMAL, gText_FieldToolCantUseHere);
@@ -708,6 +709,10 @@ void FieldUseFunc_FieldTool(u8 taskId)
         DisplayItemMessageInCurrentContext(taskId, inField, FONT_NORMAL, gText_FieldToolCantUseHere);
         return;
     }
+    // The tool does the work: no Pokemon name, no Pokemon cut-in. Strength announces itself
+    // in its own script and Fly announces once the destination is chosen.
+    gFieldToolItem = gSpecialVar_ItemId;
+    gFieldToolAnnounce = (fieldMove != FIELD_MOVE_FLY && fieldMove != FIELD_MOVE_STRENGTH);
     if (fieldMove == FIELD_MOVE_FLY)
     {
         if (!inField)

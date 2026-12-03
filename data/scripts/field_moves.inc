@@ -10,12 +10,19 @@ EventScript_CutTree::
 	buffermovename STR_VAR_2, MOVE_CUT
 	msgbox Text_CutTreeDown, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, EventScript_DontCutTree
+	special FieldTool_BufferUsedMessage
+	goto_if_eq VAR_RESULT, TRUE, EventScript_CutTreeUsedTool
 	msgbox Text_MonUsedMove
+EventScript_CutTreeStart:
 	closemessage
 	dofieldeffect FLDEFF_USE_CUT_ON_TREE
 	waitstate
 	goto EventScript_CutTreeDown
 	end
+
+EventScript_CutTreeUsedTool::
+	msgbox Text_PlayerUsedTool
+	goto EventScript_CutTreeStart
 
 EventScript_FldEffCut::
 	lockall
@@ -56,6 +63,25 @@ Text_CutTreeDown::
 Text_MonUsedMove::
 	.string "{STR_VAR_1} used {STR_VAR_2}!$"
 
+@ FieldTool_BufferUsedMessage put the tool's name in STR_VAR_2 (key item doing the move, no Pokemon).
+Text_PlayerUsedTool::
+	.string "{PLAYER} used the {STR_VAR_2}!$"
+
+@ Tool used from the Bag: announce, then start the field move the bag armed.
+EventScript_FieldToolAnnounce::
+	special FieldTool_BufferUsedMessage
+	msgbox Text_PlayerUsedTool
+	closemessage
+	special FieldTool_RunPostMenuCallback
+	end
+
+EventScript_FlyToolAnnounce::
+	special FieldTool_BufferUsedMessage
+	msgbox Text_PlayerUsedTool
+	closemessage
+	special FieldTool_ClearAnnounce
+	end
+
 Text_TreeCanBeCutDown::
 	.string "This tree looks like it can be CUT\n"
 	.string "down!$"
@@ -72,12 +98,19 @@ EventScript_RockSmash::
 	buffermovename STR_VAR_2, MOVE_ROCK_SMASH
 	msgbox Text_UseRockSmash, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, EventScript_DontSmashRock
+	special FieldTool_BufferUsedMessage
+	goto_if_eq VAR_RESULT, TRUE, EventScript_SmashRockUsedTool
 	msgbox Text_MonUsedMove
+EventScript_SmashRockStart:
 	closemessage
 	dofieldeffect FLDEFF_USE_ROCK_SMASH
 	waitstate
 	goto EventScript_UseRockSmash
 	end
+
+EventScript_SmashRockUsedTool::
+	msgbox Text_PlayerUsedTool
+	goto EventScript_SmashRockStart
 
 EventScript_FldEffRockSmash::
 	lockall
@@ -147,7 +180,13 @@ EventScript_FldEffStrength::
 
 EventScript_UseStrength::
 	setflag FLAG_SYS_USE_STRENGTH
+	special FieldTool_BufferUsedMessage
+	goto_if_eq VAR_RESULT, TRUE, EventScript_UseStrengthTool
 	msgbox Text_MonUsedStrengthCanMoveBoulders, MSGBOX_SIGN
+	end
+
+EventScript_UseStrengthTool::
+	msgbox Text_PlayerUsedStrengthTool, MSGBOX_SIGN
 	end
 
 EventScript_CantMoveBoulder::
@@ -173,6 +212,11 @@ Text_MonUsedStrengthCanMoveBoulders::
 	.string "{STR_VAR_1}'s STRENGTH made it\n"
 	.string "possible to move boulders around!$"
 
+Text_PlayerUsedStrengthTool::
+	.string "{PLAYER} used the {STR_VAR_2}!\p"
+	.string "The {STR_VAR_2} made it possible\n"
+	.string "to move boulders around!$"
+
 Text_MonMayPushBoulder::
 	.string "It's a big boulder, but it may be\n"
 	.string "possible to push it aside.$"
@@ -190,9 +234,16 @@ EventScript_Waterfall::
 	setfieldeffectargument 0, VAR_RESULT
 	msgbox Text_UseWaterfall, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, EventScript_EndWaterfall
+	special FieldTool_BufferUsedMessage
+	goto_if_eq VAR_RESULT, TRUE, EventScript_WaterfallUsedTool
 	msgbox Text_MonUsedWaterfall
+EventScript_WaterfallStart:
 	dofieldeffect FLDEFF_USE_WATERFALL
 	goto EventScript_EndWaterfall
+
+EventScript_WaterfallUsedTool::
+	msgbox Text_PlayerUsedTool
+	goto EventScript_WaterfallStart
 
 EventScript_CantUseWaterfall::
 	lockall

@@ -27,6 +27,7 @@
 #include "item_menu.h"
 #include "item_use.h"
 #include "field_tools.h"
+#include "event_scripts.h"
 #include "link.h"
 #include "link_rfu.h"
 #include "load_save.h"
@@ -312,6 +313,7 @@ static void Task_FieldMoveExitAreaYesNo(u8 taskId);
 static void Task_HandleFieldMoveExitAreaYesNoInput(u8 taskId);
 static void Task_FieldMoveWaitForFade(u8 taskId);
 static u16 GetFieldMoveMonSpecies(void);
+static void RunPostMenuFieldCallback(void);
 static u8 GetPartyLayoutFromBattleType(void);
 static void Task_SetSacredAshCB(u8 taskId);
 static void CB2_ReturnToBagMenu(void);
@@ -2981,37 +2983,8 @@ static void SetPartyMonFieldSelectionActions(struct Pokemon *mons, u8 slotId)
             }
         }
     }
-    // HM replacement tools (MACHETE, RAFT, ...) offer their move on every Pokemon, after the
-    // moves it knows itself. Flash, Fly, Surf and Waterfall only show where they could be used
-    // (cave, outdoors, not yet surfing, while surfing), and the list stops while there is still
-    // room for Switch, Item and Cancel.
-    for (i = 0; i < NUM_FIELD_TOOLS; ++i)
-    {
-        bool8 listed = FALSE;
-        u8 reserved = 2;
-
-        if (GetMonData(&mons[1], MON_DATA_SPECIES) != SPECIES_NONE)
-            reserved++;
-        if (sPartyMenuInternal->numActions + reserved >= ARRAY_COUNT(sPartyMenuInternal->actions))
-            break;
-        if (!CheckBagHasItem(FieldTool_GetItem(i), 1))
-            continue;
-        if (i == FIELD_MOVE_FLASH && (gMapHeader.cave != TRUE || FlagGet(FLAG_SYS_FLASH_ACTIVE)))
-            continue;
-        if (i == FIELD_MOVE_FLY && Overworld_MapTypeAllowsTeleportAndFly(gMapHeader.mapType) != TRUE)
-            continue;
-        if (i == FIELD_MOVE_SURF && TestPlayerAvatarFlags(PLAYER_AVATAR_FLAG_SURFING))
-            continue;
-        if (i == FIELD_MOVE_WATERFALL && !TestPlayerAvatarFlags(PLAYER_AVATAR_FLAG_SURFING))
-            continue;
-        for (j = 0; j < sPartyMenuInternal->numActions; ++j)
-        {
-            if (sPartyMenuInternal->actions[j] == i + CURSOR_OPTION_FIELD_MOVES)
-                listed = TRUE;
-        }
-        if (!listed)
-            AppendToList(sPartyMenuInternal->actions, &sPartyMenuInternal->numActions, i + CURSOR_OPTION_FIELD_MOVES);
-    }
+    // Tools (MACHETE, RAFT, ...) are used from the Bag or at the obstacle, so the party menu
+    // lists only moves the Pokemon really knows.
     if (GetMonData(&mons[1], MON_DATA_SPECIES) != SPECIES_NONE)
         AppendToList(sPartyMenuInternal->actions, &sPartyMenuInternal->numActions, CURSOR_OPTION_SWITCH);
     if (ItemIsMail(GetMonData(&mons[slotId], MON_DATA_HELD_ITEM)))
@@ -3944,6 +3917,7 @@ static void CursorCB_FieldMove(u8 taskId)
     PlaySE(SE_SELECT);
     if (sFieldMoveCursorCallbacks[fieldMove].fieldMoveFunc == NULL)
         return;
+    FieldTool_Clear(); // chosen from the party menu: a Pokemon really knows this move
     PartyMenuRemoveWindow(&sPartyMenuInternal->windowId[0]);
     PartyMenuRemoveWindow(&sPartyMenuInternal->windowId[1]);
     if (MenuHelpers_IsLinkActive() == TRUE || InUnionRoom() == TRUE)
@@ -4051,6 +4025,27 @@ static void Task_HandleFieldMoveExitAreaYesNoInput(u8 taskId)
     }
 }
 
+// Tool used from the Bag: say "{PLAYER} used the X!" first, then start the field move
+// from the script (FieldTool_RunPostMenuCallback). Otherwise start it directly.
+static void RunPostMenuFieldCallback(void)
+{
+    if (gFieldToolItem != 0 && gFieldToolAnnounce)
+    {
+        gFieldToolAnnounce = FALSE;
+        ScriptContext_SetupScript(EventScript_FieldToolAnnounce);
+    }
+    else
+    {
+        gFieldToolAnnounce = FALSE;
+        gPostMenuFieldCallback();
+    }
+}
+
+void FieldTool_RunPostMenuCallback(void)
+{
+    gPostMenuFieldCallback();
+}
+
 bool8 FieldCallback_PrepareFadeInFromMenu(void)
 {
     FadeInFromBlack();
@@ -4063,7 +4058,7 @@ static void Task_FieldMoveWaitForFade(u8 taskId)
     if (IsWeatherNotFadingIn() == TRUE)
     {
         gFieldEffectArguments[0] = GetFieldMoveMonSpecies();
-        gPostMenuFieldCallback();
+        RunPostMenuFieldCallback();
         DestroyTask(taskId);
     }
 }
@@ -4180,7 +4175,7 @@ void PartyMenu_RunPostMenuFieldCallback(void)
 {
     gFieldCallback2 = NULL;
     gFieldEffectArguments[0] = GetFieldMoveMonSpecies();
-    gPostMenuFieldCallback();
+    RunPostMenuFieldCallback();
 }
 
 static void SetSwappedHeldItemQuestLogEvent(struct Pokemon *mon, u16 item, u16 item2)
