@@ -6,8 +6,20 @@ MossdeepCity_SpaceCenter_2F_EventScript_RichBoy::
 	end
 
 MossdeepCity_SpaceCenter_2F_EventScript_Gentleman::
-	msgbox MossdeepCity_SpaceCenter_2F_Text_Gentleman, MSGBOX_NPC
+	lock
+	faceplayer
+	message MossdeepCity_SpaceCenter_2F_EventScript_GentlemanMartText
+	waitmessage
+	pokemart MossdeepCity_SpaceCenter_2F_Pokemart_EvoStoneMart
+	msgbox Text_PleaseComeAgain, MSGBOX_DEFAULT
+	release
 	end
+
+	.align 2
+MossdeepCity_SpaceCenter_2F_Pokemart_EvoStoneMart:
+	.2byte ITEM_MOON_STONE
+	.2byte ITEM_SUN_STONE
+	.2byte ITEM_NONE
 
 MossdeepCity_SpaceCenter_2F_EventScript_Scientist::
 	msgbox MossdeepCity_SpaceCenter_2F_Text_Scientist, MSGBOX_NPC
@@ -50,3 +62,8 @@ MossdeepCity_SpaceCenter_2F_Text_Scientist:
 	.string "and its winds are stable.\p"
 	.string "It's an ideal location for launching\n"
 	.string "rockets.$"
+
+MossdeepCity_SpaceCenter_2F_EventScript_GentlemanMartText::
+	.string "Harness the power of the stars and\n"
+	.string "watch your POKéMON evolve in ways\l"
+	.string "you've never imagined!$"
