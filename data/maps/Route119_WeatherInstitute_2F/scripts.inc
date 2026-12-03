@@ -2,25 +2,7 @@ Route119_WeatherInstitute_2F_MapScripts::
 	.byte 0
 
 Route119_WeatherInstitute_2F_EventScript_WeatherScientist::
-	lock
-	faceplayer
-	goto_if_set FLAG_HR2_GOT_CASTFORM, Route119_WeatherInstitute_2F_EventScript_ScientistChat
-	goto_if_defeated TRAINER_HR_SHELLY_WEATHER_INSTITUTE, Route119_WeatherInstitute_2F_EventScript_ReceiveCastform
-	goto Route119_WeatherInstitute_2F_EventScript_ScientistChat
-	end
-
-Route119_WeatherInstitute_2F_EventScript_ScientistChat::
-	msgbox Route119_WeatherInstitute_2F_Text_WeatherScientist, MSGBOX_DEFAULT
-	release
-	end
-
-Route119_WeatherInstitute_2F_EventScript_ReceiveCastform::
-	msgbox Route119_WeatherInstitute_2F_Text_ThanksPleaseTakePokemon, MSGBOX_DEFAULT
-	setvar VAR_TEMP_1, SPECIES_CASTFORM
-	givemon SPECIES_CASTFORM, 25, ITEM_MYSTIC_WATER
-	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PARTY, Route119_WeatherInstitute_2F_EventScript_ReceiveCastformParty
-	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PC, Route119_WeatherInstitute_2F_EventScript_ReceiveCastformPC
-	goto EventScript_NoMoreRoomForPokemon
+	msgbox Route119_WeatherInstitute_2F_Text_WeatherScientist, MSGBOX_NPC
 	end
 
 Route119_WeatherInstitute_2F_EventScript_Grunt2::
@@ -35,7 +17,17 @@ Route119_WeatherInstitute_2F_EventScript_Grunt3::
 
 Route119_WeatherInstitute_2F_EventScript_Shelly::
 	trainerbattle_single TRAINER_HR_SHELLY_WEATHER_INSTITUTE, Route119_WeatherInstitute_2F_Text_ShellyIntro, Route119_WeatherInstitute_2F_Text_ShellyDefeat
+	goto_if_unset FLAG_HR2_GOT_CASTFORM, Route119_WeatherInstitute_2F_EventScript_ReceiveCastform
 	msgbox Route119_WeatherInstitute_2F_Text_ShellyPostBattle, MSGBOX_AUTOCLOSE
+	end
+
+Route119_WeatherInstitute_2F_EventScript_ReceiveCastform::
+	msgbox Route119_WeatherInstitute_2F_Text_ThanksPleaseTakePokemon, MSGBOX_DEFAULT
+	setvar VAR_TEMP_1, SPECIES_CASTFORM
+	givemon SPECIES_CASTFORM, 25, ITEM_MYSTIC_WATER
+	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PARTY, Route119_WeatherInstitute_2F_EventScript_ReceiveCastformParty
+	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PC, Route119_WeatherInstitute_2F_EventScript_ReceiveCastformPC
+	goto EventScript_NoMoreRoomForPokemon
 	end
 
 Route119_WeatherInstitute_2F_EventScript_Grunt5::
@@ -103,16 +95,16 @@ Route119_WeatherInstitute_2F_Text_WeatherScientist:
 
 Route119_WeatherInstitute_2F_EventScript_ReceiveCastformParty::
 	call Route119_WeatherInstitute_2F_EventScript_ReceivedCastformFanfare
-	msgbox gText_NicknameThisPokemon, MSGBOX_YESNO
+	msgbox Text_GiveNicknameToThisMon, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, Route119_WeatherInstitute_2F_EventScript_ExplainCastform
 	call EventScript_GetGiftMonPartySlot
-	call EventScript_NameReceivedPartyMon
+	call EventScript_ChangePokemonNickname
 	goto Route119_WeatherInstitute_2F_EventScript_ExplainCastform
 	end
 
 Route119_WeatherInstitute_2F_EventScript_ReceiveCastformPC::
 	call Route119_WeatherInstitute_2F_EventScript_ReceivedCastformFanfare
-	msgbox gText_NicknameThisPokemon, MSGBOX_YESNO
+	msgbox Text_GiveNicknameToThisMon, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, Route119_WeatherInstitute_2F_EventScript_SendCastformToPC
 	call EventScript_NameReceivedBoxMon
 	goto Route119_WeatherInstitute_2F_EventScript_SendCastformToPC
@@ -148,8 +140,6 @@ Route119_WeatherInstitute_2F_Text_PokemonChangesWithWeather:
 
 Route119_WeatherInstitute_2F_Text_ThanksPleaseTakePokemon:
 	.string "Thanks!\n"
-	.string "Thanks to you, we're safe!\p"
+	.string "Thanks to you, I've left TEAM AQUA behind!\p"
 	.string "It might be an odd way of thanking you,\n"
 	.string "but take this POKéMON.$"
-
-@ Unused

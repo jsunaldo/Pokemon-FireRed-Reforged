@@ -2654,3 +2654,25 @@ void LegendSlideSprite(void)
     gTasks[taskId].data[1] = gSpecialVar_0x8006 == 0 ? 1 : gSpecialVar_0x8006;
     gTasks[taskId].data[2] = 0;
 }
+
+// Hoenn restore: Route 123 TM Giga Drain girl wants a Grass-type in the party
+void IsGrassTypeInParty(void)
+{
+    u8 i;
+    u16 species;
+    struct Pokemon *pokemon;
+    for (i = 0; i < PARTY_SIZE; i++)
+    {
+        pokemon = &gPlayerParty[i];
+        if (GetMonData(pokemon, MON_DATA_SPECIES) != SPECIES_NONE && !GetMonData(pokemon, MON_DATA_IS_EGG))
+        {
+            species = GetMonData(pokemon, MON_DATA_SPECIES);
+            if (gSpeciesInfo[species].types[0] == TYPE_GRASS || gSpeciesInfo[species].types[1] == TYPE_GRASS)
+            {
+                gSpecialVar_Result = TRUE;
+                return;
+            }
+        }
+    }
+    gSpecialVar_Result = FALSE;
+}

@@ -88,7 +88,7 @@ OldaleTown_EventScript_ExplainPokemonMart::
 	end
 
 OldaleTown_EventScript_BagIsFull::
-	msgbox gText_TooBadBagIsFull, MSGBOX_DEFAULT
+	msgbox Text_TooBadBagFull, MSGBOX_DEFAULT
 	fadedefaultbgm
 	release
 	end
