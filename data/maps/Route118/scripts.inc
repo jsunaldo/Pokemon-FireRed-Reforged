@@ -1,4 +1,5 @@
 Route118_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, HR1_Route118_OnTransition
 	.byte 0
 
 Route118_EventScript_Girl::

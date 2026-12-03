@@ -341,6 +341,7 @@
 #define VAR_UI_JOHTO_FLY           VAR_EXT(64) // bit n = Johto town n visited (order of JOHTO_FLY_* in region_map.h)
 #define VAR_UI_HOENN_FLY           VAR_EXT(65) // bit n = Hoenn town n visited (placeholders until Hoenn maps land)
 #define VAR_UI_JOHTO_DUNGEON       VAR_EXT(66) // bit n = Johto dungeon n visited (MAPSEC_DARK_CAVE + n); shown as the dungeon icon
+#define VAR_HR1_GABBY_TY           VAR_EXT(233) // v3 Hoenn restore (hr1): Gabby & Ty battles won (Emerald gabbyAndTyData.battleNum)
 
 #define SPECIAL_VARS_START         0x8000
 

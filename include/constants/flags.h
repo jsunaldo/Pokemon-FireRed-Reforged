@@ -2050,6 +2050,33 @@
 #define FLAG_HCAST_PYRE_MET            FLAG_EXT_GENERAL(1628) // Maxie & Archie, Mt. Pyre summit
 #define FLAG_HCAST_PYRE_COOLDOWN       FLAG_EXT_GENERAL(1629)
 #define FLAG_HCAST_STEVEN_MET          FLAG_EXT_GENERAL(1630) // Steven has flown the player to Sootopolis at least once
+// v3.0 Hoenn restore, Pokemon NPCs and people (branch hr1): FLAG_EXT_GENERAL(1133)..(1279) are ours; only numbers not used elsewhere in that range
+#define FLAG_HR1_HIDE_LANETTE_PC                        FLAG_EXT_GENERAL(1133) // LANETTE in the Fallarbor Pokemon Center (set when she walks out to her house)
+#define FLAG_HR1_HIDE_FORTREE_KECLEON                   FLAG_EXT_GENERAL(1134) // Fortree City invisible KECLEON (set when the DEVON SCOPE sends it fleeing)
+#define FLAG_HR1_HIDE_WINSTRATE_VICTOR                  FLAG_EXT_GENERAL(1135) // Route 111 Winstrate VICTOR hidden (Emerald FLAG_HIDE_ROUTE_111_VICTOR_WINSTRATE)
+#define FLAG_HR1_HIDE_WINSTRATE_VICTORIA                FLAG_EXT_GENERAL(1136) // Route 111 Winstrate VICTORIA hidden (Emerald FLAG_HIDE_ROUTE_111_VICTORIA_WINSTRATE)
+#define FLAG_HR1_HIDE_WINSTRATE_VIVI                    FLAG_EXT_GENERAL(1137) // Route 111 Winstrate VIVI hidden (Emerald FLAG_HIDE_ROUTE_111_VIVI_WINSTRATE)
+#define FLAG_HR1_HIDE_WINSTRATE_VICKY                   FLAG_EXT_GENERAL(1138) // Route 111 Winstrate VICKY hidden (Emerald FLAG_HIDE_ROUTE_111_VICKY_WINSTRATE)
+#define FLAG_HR1_HIDE_GT_R111_1                         FLAG_EXT_GENERAL(1139) // Gabby & Ty hidden at R111_1 (the schedule shows exactly one spot)
+#define FLAG_HR1_HIDE_GT_R111_2                         FLAG_EXT_GENERAL(1140) // Gabby & Ty hidden at R111_2 (the schedule shows exactly one spot)
+#define FLAG_HR1_HIDE_GT_R111_3                         FLAG_EXT_GENERAL(1141) // Gabby & Ty hidden at R111_3 (the schedule shows exactly one spot)
+#define FLAG_HR1_HIDE_GT_R118_1                         FLAG_EXT_GENERAL(1142) // Gabby & Ty hidden at R118_1 (the schedule shows exactly one spot)
+#define FLAG_HR1_HIDE_GT_R118_2                         FLAG_EXT_GENERAL(1143) // Gabby & Ty hidden at R118_2 (the schedule shows exactly one spot)
+#define FLAG_HR1_HIDE_GT_R118_3                         FLAG_EXT_GENERAL(1144) // Gabby & Ty hidden at R118_3 (the schedule shows exactly one spot)
+#define FLAG_HR1_HIDE_GT_R120_1                         FLAG_EXT_GENERAL(1145) // Gabby & Ty hidden at R120_1 (the schedule shows exactly one spot)
+#define FLAG_HR1_HIDE_GT_R120_2                         FLAG_EXT_GENERAL(1146) // Gabby & Ty hidden at R120_2 (the schedule shows exactly one spot)
+#define FLAG_HR1_HIDE_R116_GLASSES_MAN                  FLAG_EXT_GENERAL(1147) // Route 116 glasses man (set when he gives up the search and walks off)
+#define FLAG_HR1_HIDE_R119_KECLEON1                     FLAG_EXT_GENERAL(1148) // Route119 invisible KECLEON blocker Kecleon1 (set when it is removed)
+#define FLAG_HR1_HIDE_R119_KECLEON2                     FLAG_EXT_GENERAL(1149) // Route119 invisible KECLEON blocker Kecleon2 (set when it is removed)
+#define FLAG_HR1_HIDE_INSTITUTE_WORKERS                 FLAG_EXT_GENERAL(1150) // Weather Institute workers hidden until the Institute is cleared (TRAINER_HR_SHELLY_WEATHER_INSTITUTE beaten); set/cleared by HR1_WeatherInstitute_OnTransition
+#define FLAG_HR1_HIDE_R120_KECLEON_BRIDGE               FLAG_EXT_GENERAL(1151) // Route 120 bridge invisible KECLEON (set when Steven's DEVON SCOPE demonstration removes it)
+#define FLAG_HR1_HIDE_R120_STEVEN                       FLAG_EXT_GENERAL(1152) // Route 120 STEVEN (set when he has handed over the DEVON SCOPE and left; also tells OnLoad to clear the bridge)
+#define FLAG_HR1_NOT_READY_FOR_BATTLE_R120              FLAG_EXT_GENERAL(1153) // Steven asked 'ready for battle?' and the player said no (Emerald FLAG_NOT_READY_FOR_BATTLE_ROUTE_120)
+#define FLAG_HR1_HIDE_R120_KECLEON1                     FLAG_EXT_GENERAL(1154) // Route120 invisible KECLEON blocker Kecleon1 (set when it is removed)
+#define FLAG_HR1_HIDE_R120_KECLEON2                     FLAG_EXT_GENERAL(1155) // Route120 invisible KECLEON blocker Kecleon2 (set when it is removed)
+#define FLAG_HR1_HIDE_R120_KECLEON3                     FLAG_EXT_GENERAL(1156) // Route120 invisible KECLEON blocker Kecleon3 (set when it is removed)
+#define FLAG_HR1_HIDE_R120_KECLEON5                     FLAG_EXT_GENERAL(1157) // Route120 invisible KECLEON blocker Kecleon5 (set when it is removed)
+#define FLAG_HR1_HIDE_R120_KECLEON4                     FLAG_EXT_GENERAL(1158) // Route120 invisible KECLEON blocker Kecleon4 (set when it is removed)
 #define VAR_HCAST_LAB_SCENE            VAR_EXT(186)           // 0 = Birch's lab tag-battle scene pending, 1 = done
 
 // v3.0 Hoenn reach (v3-hoenn-reach): FLAG_EXT_GENERAL(1760)..(1799) reserved

@@ -1100,6 +1100,7 @@ EventScript_ResetAllMapFlags::
 	.include "data/scripts/legend_scenes.inc"
 	.include "data/scripts/johto_cast.inc"
 	.include "data/scripts/hoenn_cast.inc"
+	.include "data/scripts/hr1_people.inc"
 	.include "data/scripts/obtain_item.inc"
 	.include "data/scripts/pc.inc"
 

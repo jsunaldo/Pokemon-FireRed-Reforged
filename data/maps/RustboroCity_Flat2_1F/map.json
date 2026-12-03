@@ -27,6 +27,20 @@
       "script": "RustboroCity_Flat2_1F_EventScript_OldWoman",
       "flag": "0",
       "type": "object"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_HRP_SKITTY",
+      "x": 11,
+      "y": 4,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "RustboroCity_Flat2_1F_EventScript_Skitty",
+      "flag": "0",
+      "type": "object"
     }
   ],
   "bg_events": [],

@@ -1,5 +1,7 @@
 Route120_MapScripts::
 	map_script MAP_SCRIPT_ON_LOAD, Route120_OnLoad_HLeg
+	map_script MAP_SCRIPT_ON_RESUME, HR1_KecleonOnResume
+	map_script MAP_SCRIPT_ON_TRANSITION, HR1_Route120_OnTransition
 	.byte 0
 
 Route120_EventScript_Item15::
@@ -307,6 +309,7 @@ Route120_Text_BerryBeautyNoRoom:
 
 Route120_OnLoad_HLeg::
 	call_if_unset FLAG_HLEG_DOORS_OPENED, Route120_EventScript_HLegCloseRegiEntrance
+	call HR1_Route120_OnLoad
 	end
 
 Route120_EventScript_HLegCloseRegiEntrance::

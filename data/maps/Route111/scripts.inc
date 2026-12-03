@@ -1,5 +1,6 @@
 Route111_MapScripts::
 	map_script MAP_SCRIPT_ON_LOAD, Route111_OnLoad_HLeg
+	map_script MAP_SCRIPT_ON_TRANSITION, HR1_Route111_OnTransition
 	.byte 0
 
 Route111_EventScript_Man1::

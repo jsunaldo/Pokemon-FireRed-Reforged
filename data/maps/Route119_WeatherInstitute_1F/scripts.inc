@@ -1,4 +1,5 @@
 Route119_WeatherInstitute_1F_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, HR1_WeatherInstitute_OnTransition
 	.byte 0
 
 Route119_WeatherInstitute_1F_EventScript_LittleBoy::

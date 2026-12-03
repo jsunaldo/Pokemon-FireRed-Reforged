@@ -14,7 +14,7 @@ DOLLS = ["SKITTY", "SWABLU", "PICHU", "TREECKO", "TORCHIC", "MUDKIP", "PIKACHU"]
 # (const suffix, camel, kind)
 ITEMS = [(s, s.capitalize(), "mon") for s in SPECIES] + [(d + "_DOLL", d.capitalize() + "Doll", "doll") for d in DOLLS] \
     + [("VIGOROTH_BOX", "VigorothBox", "vig"), ("VIGOROTH_AWAY", "VigorothAway", "vig")]
-FIRST_GFX = 219
+FIRST_GFX = 220
 FIRST_TAG = 0x1177
 
 # --- art

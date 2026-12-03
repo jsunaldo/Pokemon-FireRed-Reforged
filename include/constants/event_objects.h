@@ -242,24 +242,24 @@
 #define OBJ_EVENT_GFX_TRICK_HOUSE_STATUE                218
 
 // v3.0 Hoenn restore (hr1): static Pokemon NPCs (following-Pokemon art), Vigoroth movers and Poke Dolls (Emerald Legacy art)
-#define OBJ_EVENT_GFX_HRP_ZIGZAGOON                219
-#define OBJ_EVENT_GFX_HRP_SKITTY                   220
-#define OBJ_EVENT_GFX_HRP_AZUMARILL                221
-#define OBJ_EVENT_GFX_HRP_AZURILL                  222
-#define OBJ_EVENT_GFX_HRP_WINGULL                  223
-#define OBJ_EVENT_GFX_HRP_KECLEON                  224
-#define OBJ_EVENT_GFX_HRP_POOCHYENA                225
-#define OBJ_EVENT_GFX_HRP_SKITTY_DOLL              226
-#define OBJ_EVENT_GFX_HRP_SWABLU_DOLL              227
-#define OBJ_EVENT_GFX_HRP_PICHU_DOLL               228
-#define OBJ_EVENT_GFX_HRP_TREECKO_DOLL             229
-#define OBJ_EVENT_GFX_HRP_TORCHIC_DOLL             230
-#define OBJ_EVENT_GFX_HRP_MUDKIP_DOLL              231
-#define OBJ_EVENT_GFX_HRP_PIKACHU_DOLL             232
-#define OBJ_EVENT_GFX_HRP_VIGOROTH_BOX             233
-#define OBJ_EVENT_GFX_HRP_VIGOROTH_AWAY            234
+#define OBJ_EVENT_GFX_HRP_ZIGZAGOON                220
+#define OBJ_EVENT_GFX_HRP_SKITTY                   221
+#define OBJ_EVENT_GFX_HRP_AZUMARILL                222
+#define OBJ_EVENT_GFX_HRP_AZURILL                  223
+#define OBJ_EVENT_GFX_HRP_WINGULL                  224
+#define OBJ_EVENT_GFX_HRP_KECLEON                  225
+#define OBJ_EVENT_GFX_HRP_POOCHYENA                226
+#define OBJ_EVENT_GFX_HRP_SKITTY_DOLL              227
+#define OBJ_EVENT_GFX_HRP_SWABLU_DOLL              228
+#define OBJ_EVENT_GFX_HRP_PICHU_DOLL               229
+#define OBJ_EVENT_GFX_HRP_TREECKO_DOLL             230
+#define OBJ_EVENT_GFX_HRP_TORCHIC_DOLL             231
+#define OBJ_EVENT_GFX_HRP_MUDKIP_DOLL              232
+#define OBJ_EVENT_GFX_HRP_PIKACHU_DOLL             233
+#define OBJ_EVENT_GFX_HRP_VIGOROTH_BOX             234
+#define OBJ_EVENT_GFX_HRP_VIGOROTH_AWAY            235
 
-#define NUM_OBJ_EVENT_GFX     235
+#define NUM_OBJ_EVENT_GFX     236
 
 // These are dynamic object gfx ids.
 // They correspond with the values of the VAR_OBJ_GFX_ID_X vars.

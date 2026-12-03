@@ -1,4 +1,5 @@
 Route119_MapScripts::
+	map_script MAP_SCRIPT_ON_RESUME, HR1_KecleonOnResume
 	.byte 0
 
 Route119_EventScript_Item16::

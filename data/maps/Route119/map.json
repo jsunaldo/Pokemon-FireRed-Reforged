@@ -431,6 +431,34 @@
       "script": "Route119_EventScript_Item41",
       "flag": "FLAG_ITEM_ROUTE_119_ELIXIR_2",
       "type": "object"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_HRP_KECLEON",
+      "x": 31,
+      "y": 6,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_INVISIBLE",
+      "movement_range_x": 1,
+      "movement_range_y": 1,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Route119_EventScript_Kecleon1",
+      "flag": "FLAG_HR1_HIDE_R119_KECLEON1",
+      "type": "object"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_HRP_KECLEON",
+      "x": 25,
+      "y": 15,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_INVISIBLE",
+      "movement_range_x": 1,
+      "movement_range_y": 1,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Route119_EventScript_Kecleon2",
+      "flag": "FLAG_HR1_HIDE_R119_KECLEON2",
+      "type": "object"
     }
   ],
   "bg_events": [
