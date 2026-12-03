@@ -241,7 +241,10 @@
 // v3.0 Trick House: the puzzle 7 statue
 #define OBJ_EVENT_GFX_TRICK_HOUSE_STATUE                218
 
-#define NUM_OBJ_EVENT_GFX     219
+// v3 Hoenn berry trees (hr3): one shared tree sprite (Emerald Legacy's CHERI berry-tree art, remapped to the NPC green palette)
+#define OBJ_EVENT_GFX_BERRY_TREE                        219
+
+#define NUM_OBJ_EVENT_GFX     220
 
 // These are dynamic object gfx ids.
 // They correspond with the values of the VAR_OBJ_GFX_ID_X vars.

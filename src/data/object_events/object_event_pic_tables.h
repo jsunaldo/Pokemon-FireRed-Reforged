@@ -2465,3 +2465,7 @@ static const struct SpriteFrameImage sPicTable_CastGold[] = {
 static const struct SpriteFrameImage sPicTable_TrickHouseStatue[] = {
     overworld_frame(gObjectEventPic_TrickHouseStatue, 2, 4, 0),
 };
+
+static const struct SpriteFrameImage sPicTable_BerryTree[] = {
+    overworld_frame(gObjectEventPic_BerryTree, 2, 4, 0),
+};
