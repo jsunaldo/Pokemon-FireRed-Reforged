@@ -62,8 +62,9 @@ Route123_BerryMastersHouse_EventScript_BerryMastersWife_NoRoom::
 Route123_BerryMastersHouse_Text_YoureDeservingOfBerry_En:
 	.string "You may call me the BERRY MASTER.\p"
 	.string "I dream of filling the world with\n"
-	.string "beautiful flowers, so I raise BERRIES\l"
-	.string "and hand them out to everyone.\p"
+	.string "beautiful flowers, so I raise\l"
+	.string "BERRIES and hand them out to\l"
+	.string "everyone.\p"
 	.string "You're deserving of one!$"
 
 Route123_BerryMastersHouse_Text_WhyBeStingyTakeAnother_En:

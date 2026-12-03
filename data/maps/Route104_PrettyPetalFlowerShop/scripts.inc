@@ -62,17 +62,18 @@ Route104_PrettyPetalFlowerShop_Text_WailmerPailGirl:
 	.string "A little care makes them bloom.$"
 
 Route104_PrettyPetalFlowerShop_Text_RandomBerryGirlIntro:
-	.string "I'm trying to be like my big sisters.\n"
-	.string "I'm growing flowers, too!\p"
+	.string "I'm trying to be like my big\n"
+	.string "sisters. I'm growing flowers, too!\p"
 	.string "Here you go!\n"
 	.string "It's for you!$"
 
 Route104_PrettyPetalFlowerShop_Text_YouCanHaveThis_En:
 	.string "Hello!\p"
-	.string "The more attention you give to flowers,\n"
-	.string "the more beautifully they bloom.\p"
-	.string "You'll like tending flowers. I'm sure\n"
-	.string "of it. You can have this.$"
+	.string "The more attention you give to\n"
+	.string "flowers, the more beautifully they\l"
+	.string "bloom.\p"
+	.string "You'll like tending flowers. I'm\n"
+	.string "sure of it. You can have this.$"
 
 Route104_PrettyPetalFlowerShop_Text_RandomBerryGirlDone:
 	.string "My flowers are doing wonderfully.\n"
