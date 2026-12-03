@@ -144,9 +144,7 @@ RustboroCity_Gym_Text_ExplainRockTomb:
 	.string "dropping rocks, it also lowers\l"
 	.string "SPEED.\p"
 	.string "If you use a TM, it instantly teaches\n"
-	.string "the move to a POKéMON.\p"
-	.string "Remember, a TM can be used only\n"
-	.string "once, so think before you use it.$"
+	.string "the move to a POKéMON.$"
 
 RustboroCity_Gym_Text_GymGuideAdvice:
 	.string "Hey! What's up, KANTO CHAMPION?\p"
