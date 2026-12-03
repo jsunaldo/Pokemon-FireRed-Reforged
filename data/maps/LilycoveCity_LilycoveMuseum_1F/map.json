@@ -95,7 +95,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "LilycoveCity_LilycoveMuseum_1F_EventScript_Curator",
-      "flag": "0",
+      "flag": "FLAG_HR1_HIDE_CURATOR",
       "type": "object"
     },
     {

@@ -759,7 +759,8 @@ FallarborTown_PokemonCenter_1F_EventScript_LanetteExited::
 
 def curator(t, base):
     v = t["v3map"]; m = t["map"]
-    add_obj(v, base, "OBJ_EVENT_GFX_GENTLEMAN", script=base["script"], flag_="0")
+    fl = flag("FLAG_HR1_HIDE_CURATOR", "Lilycove Museum curator (set once he has led the player up to the paintings, like Emerald's FLAG_HIDE_LILYCOVE_MUSEUM_CURATOR)")
+    add_obj(v, base, "OBJ_EVENT_GFX_GENTLEMAN", script=base["script"], flag_=fl)
     lid = len(v3(v)["object_events"]) + len(OBJS[v])
     for l in ("LilycoveCity_LilycoveMuseum_1F_Text_ImCuratorHaveYouViewedOurPaintings", "LilycoveCity_LilycoveMuseum_1F_Text_HaveYouAnInterestInPaintings",
               "LilycoveCity_LilycoveMuseum_1F_Text_NotDisturbYouTakeYourTime", "LilycoveCity_LilycoveMuseum_1F_Text_HonoredYoudVisitInSpiteOfThat",
@@ -1014,7 +1015,9 @@ def route116_bf(t, base):
     v = t["v3map"]; m = t["map"]
     T(m, "Route116_Text_WantToDigTunnel")
     raw("Route116_EventScript_WandasBoyfriend::\n\tmsgbox Route116_Text_WantToDigTunnel, MSGBOX_NPC\n\tend\n")
-    add_obj(v, base, fr_gfx(t), script=base["script"], flag_="0")
+    # Emerald stands him on (38,9), the only tile in front of the Tunnelers' Rest House door (38,8); he only exists there while the door is shut
+    # in the story. In v3 the house is open, so he stands one tile east (39,9) and the door stays reachable.
+    add_obj(v, dict(base, x=39), fr_gfx(t), script=base["script"], flag_="0")
 
 def devon_employee(t, base):
     v = t["v3map"]; m = t["map"]
