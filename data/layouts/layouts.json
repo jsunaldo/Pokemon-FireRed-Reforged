@@ -9834,6 +9834,18 @@
       "secondary_tileset": "gTileset_HoennIntTrickHousePuzzleBuilding",
       "border_filepath": "data/layouts/Route110_TrickHousePuzzle8/border.bin",
       "blockdata_filepath": "data/layouts/Route110_TrickHousePuzzle8/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE119_SECRET_BASE",
+      "name": "Route119_SecretBase_Layout",
+      "width": 14,
+      "height": 11,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_HoennIntSecretBase",
+      "secondary_tileset": "gTileset_HoennIntSecretBaseBlueCave",
+      "border_filepath": "data/layouts/Route119_SecretBase/border.bin",
+      "blockdata_filepath": "data/layouts/Route119_SecretBase/map.bin"
     }
   ]
 }

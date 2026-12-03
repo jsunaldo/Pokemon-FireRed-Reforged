@@ -131,6 +131,7 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Np1AquaGrun
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Np1MagmaGruntM;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Np1AquaGruntM;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Np1BirchBag;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Np2BrineyBoat;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_BerryTree;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Seagallop;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Snorlax;
@@ -484,4 +485,5 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_NP1_MAGMA_GRUNT_M] = &gObjectEventGraphicsInfo_Np1MagmaGruntM,
     [OBJ_EVENT_GFX_NP1_AQUA_GRUNT_M] = &gObjectEventGraphicsInfo_Np1AquaGruntM,
     [OBJ_EVENT_GFX_NP1_BIRCH_BAG] = &gObjectEventGraphicsInfo_Np1BirchBag,
+    [OBJ_EVENT_GFX_NP2_BRINEY_BOAT] = &gObjectEventGraphicsInfo_Np2BrineyBoat,
 };

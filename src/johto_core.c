@@ -355,6 +355,8 @@ bool8 IsHoennScaledTrainer(u16 trainerNum)
         return TRUE;
     if (trainerNum >= TRAINER_NP1_GRUNT_FIRST && trainerNum <= TRAINER_NP1_GRUNT_LAST) // np1: ex-Aqua/Magma grunts, scaled like Hoenn route trainers
         return TRUE;
+    if (trainerNum >= TRAINER_NP2_FIRST && trainerNum <= TRAINER_NP2_LAST) // v3 nostalgia pack B: secret-base owner (route-style), Contest Hall stars (gym-style)
+        return TRUE;
     return trainerNum >= TRAINER_HOENN_CORE_LEADER_FIRST && trainerNum <= TRAINER_HOENN_ROUTE_LAST;
 }
 
@@ -413,6 +415,8 @@ u8 HoennScaleLevel(u16 trainerNum, u8 lvl)
 
     if (IsHoennLeagueTrainer(trainerNum))
         target = GetHoennLeagueAce(trainerNum);
+    else if (trainerNum >= TRAINER_NP2_STAR_FIRST && trainerNum <= TRAINER_NP2_LAST)
+        target -= HOENN_GYM_TRAINER_GAP; // Contest Hall Spectacular stars: like Hoenn gym trainers
     else if (trainerNum > TRAINER_HOENN_CORE_GYM_LAST)
         return FinishRouteLevel(target - HOENN_ROUTE_TRAINER_GAP, trainerNum, lvl);
     else if (trainerNum > TRAINER_HOENN_CORE_LEADER_LAST)

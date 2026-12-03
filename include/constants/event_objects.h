@@ -265,7 +265,10 @@
 #define OBJ_EVENT_GFX_NP1_BIRCH_BAG                  236 // np1 nostalgia pack
 #define OBJ_EVENT_GFX_NP1_AQUA_GRUNT_M               237 // np1 nostalgia pack
 #define OBJ_EVENT_GFX_NP1_MAGMA_GRUNT_M              238 // np1 nostalgia pack
-#define NUM_OBJ_EVENT_GFX     239
+// v3 nostalgia pack B (np2): Mr. Briney's boat (Emerald Legacy art), static at the ferry docks. Ids 236-238 belong to other packs.
+#define OBJ_EVENT_GFX_NP2_BRINEY_BOAT              239
+
+#define NUM_OBJ_EVENT_GFX     240
 
 // These are dynamic object gfx ids.
 // They correspond with the values of the VAR_OBJ_GFX_ID_X vars.

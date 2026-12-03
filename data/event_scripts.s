@@ -1102,6 +1102,7 @@ EventScript_ResetAllMapFlags::
 	.include "data/scripts/hoenn_cast.inc"
 	.include "data/scripts/hr1_people.inc"
 	.include "data/scripts/np1_nostalgia.inc"
+	.include "data/scripts/np2.inc"
 	.include "data/scripts/obtain_item.inc"
 	.include "data/scripts/pc.inc"
 

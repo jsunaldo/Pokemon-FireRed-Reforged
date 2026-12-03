@@ -566,10 +566,11 @@ static const u8 gInitialMovementTypeFacingDirections[MOVEMENT_TYPES_COUNT] = {
 #define OBJ_EVENT_PAL_TAG_NP1_BIRCH_BAG 0x1190 // own palette, ace hook (np1 nostalgia pack)
 #define OBJ_EVENT_PAL_TAG_NP1_AQUA 0x1191 // own palette, ace hook (np1 nostalgia pack)
 #define OBJ_EVENT_PAL_TAG_NP1_MAGMA 0x1192 // own palette, ace hook (np1 nostalgia pack)
+#define OBJ_EVENT_PAL_TAG_NP2_BRINEY_BOAT 0x11A0 // own palette, ace hook (nostalgia pack B)
 // REMINDER for future ports: any new own-palette tag must be added ABOVE this line and ACE_LAST moved to the highest tag,
 // or the object never gets its palette through the ace hook (see the two ACE_LAST range checks below).
 // Every own-palette tag above sits in [GENGAR, ACE_LAST]; keep ACE_LAST = the highest one.
-#define OBJ_EVENT_PAL_TAG_ACE_LAST OBJ_EVENT_PAL_TAG_NP1_MAGMA
+#define OBJ_EVENT_PAL_TAG_ACE_LAST OBJ_EVENT_PAL_TAG_NP2_BRINEY_BOAT
 #define OBJ_EVENT_PAL_TAG_NONE                        0x11FF
 
 #include "data/object_events/object_event_graphics_info_pointers.h"
@@ -673,6 +674,7 @@ static const struct SpritePalette sObjectEventSpritePalettes[] = {
     {gObjectEventPal_Np1MagmaGruntM, OBJ_EVENT_PAL_TAG_NP1_MAGMA},
     {gObjectEventPal_Np1AquaGruntM, OBJ_EVENT_PAL_TAG_NP1_AQUA},
     {gObjectEventPal_Np1BirchBag, OBJ_EVENT_PAL_TAG_NP1_BIRCH_BAG},
+    {gObjectEventPal_Np2BrineyBoat, OBJ_EVENT_PAL_TAG_NP2_BRINEY_BOAT},
     {gObjectEventPal_Gengar, OBJ_EVENT_PAL_TAG_GENGAR},
     {gObjectEventPal_Machamp, OBJ_EVENT_PAL_TAG_MACHAMP},
     {gObjectEventPal_Dragonite, OBJ_EVENT_PAL_TAG_DRAGONITE},

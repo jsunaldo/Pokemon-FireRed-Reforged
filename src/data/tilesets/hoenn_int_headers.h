@@ -450,3 +450,24 @@ const struct Tileset gTileset_HoennIntRusturfTunnel =
     .callback = NULL,
 };
 
+const struct Tileset gTileset_HoennIntSecretBase =
+{
+    .isCompressed = TRUE,
+    .isSecondary = FALSE,
+    .tiles = gTilesetTiles_HoennIntSecretBase,
+    .palettes = gTilesetPalettes_HoennIntSecretBase,
+    .metatiles = gMetatiles_HoennIntSecretBase,
+    .metatileAttributes = gMetatileAttributes_HoennIntSecretBase,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_HoennIntSecretBaseBlueCave =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_HoennIntSecretBaseBlueCave,
+    .palettes = gTilesetPalettes_HoennIntSecretBaseBlueCave,
+    .metatiles = gMetatiles_HoennIntSecretBaseBlueCave,
+    .metatileAttributes = gMetatileAttributes_HoennIntSecretBaseBlueCave,
+    .callback = NULL,
+};

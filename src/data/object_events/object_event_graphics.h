@@ -400,3 +400,7 @@ const u16 gObjectEventPic_Np1MagmaGruntF[] = INCBIN_U16("graphics/object_events/
 const u16 gObjectEventPic_Np1Matt[] = INCBIN_U16("graphics/object_events/pics/people/np1_matt.4bpp");
 const u16 gObjectEventPic_Np1Tabitha[] = INCBIN_U16("graphics/object_events/pics/people/np1_tabitha.4bpp");
 const u16 gObjectEventPic_Np1Courtney[] = INCBIN_U16("graphics/object_events/pics/people/np1_courtney.4bpp");
+
+// v3 nostalgia pack B (np2)
+const u32 gObjectEventPic_Np2BrineyBoat[] = INCBIN_U32("graphics/object_events/pics/misc/np2_briney_boat.4bpp");
+const u16 gObjectEventPal_Np2BrineyBoat[] = INCBIN_U16("graphics/object_events/palettes/np2_briney_boat.gbapal");

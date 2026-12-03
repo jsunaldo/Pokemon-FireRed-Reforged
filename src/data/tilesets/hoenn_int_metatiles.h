@@ -119,3 +119,8 @@ const u32 gMetatileAttributes_HoennIntRustboro[] = INCBIN_U32("data/tilesets/sec
 const u16 gMetatiles_HoennIntRusturfTunnel[] = INCBIN_U16("data/tilesets/secondary/hoenn_int_rusturf_tunnel/metatiles.bin");
 const u32 gMetatileAttributes_HoennIntRusturfTunnel[] = INCBIN_U32("data/tilesets/secondary/hoenn_int_rusturf_tunnel/metatile_attributes.bin");
 
+const u16 gMetatiles_HoennIntSecretBase[] = INCBIN_U16("data/tilesets/primary/hoenn_int_secret_base/metatiles.bin");
+const u32 gMetatileAttributes_HoennIntSecretBase[] = INCBIN_U32("data/tilesets/primary/hoenn_int_secret_base/metatile_attributes.bin");
+
+const u16 gMetatiles_HoennIntSecretBaseBlueCave[] = INCBIN_U16("data/tilesets/secondary/hoenn_int_secret_base_blue_cave/metatiles.bin");
+const u32 gMetatileAttributes_HoennIntSecretBaseBlueCave[] = INCBIN_U32("data/tilesets/secondary/hoenn_int_secret_base_blue_cave/metatile_attributes.bin");
