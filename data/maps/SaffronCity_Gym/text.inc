@@ -62,8 +62,8 @@ SaffronCity_Gym_Text_JohanDefeat::
     .string "I never foresaw this!$"
 
 SaffronCity_Gym_Text_JohanPostBattle::
-    .string "PSYCHIC POKéMON fear only ghosts\n"
-    .string "and bugs!$"
+    .string "PSYCHIC POKéMON fear ghosts,\n"
+    .string "bugs and DARK types!$"
 
 SaffronCity_Gym_Text_StacyIntro::
     .string "POKéMON take on the appearance of\n"

@@ -1,6 +1,6 @@
 CeladonCity_DepartmentStore_5F_Text_ExplainStatEnhancers::
     .string "POKéMON stat enhancers can be\n"
-    .string "bought only here.\p"
+    .string "bought here.\p"
     .string "HP UP increases the base HP of a\n"
     .string "POKéMON.\p"
     .string "CALCIUM raises the base SP. ATK\n"

@@ -26,8 +26,8 @@ SixIsland_PatternBush_Text_AllisonPostBattle::
     .string "POKéMON responsibly.$"
 
 SixIsland_PatternBush_Text_GarretIntro::
-    .string "I caught a BUG POKéMON that lives\n"
-    .string "only around here!$"
+    .string "I caught a BUG POKéMON\n"
+    .string "around here!$"
 
 SixIsland_PatternBush_Text_GarretDefeat::
     .string "Heheh…\n"

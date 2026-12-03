@@ -1,7 +1,7 @@
 FuchsiaCity_Text_DidYouTrySafariGame::
     .string "Did you try the SAFARI GAME?\p"
     .string "There are some rare POKéMON that\n"
-    .string "can only be caught there.$"
+    .string "can be caught there.$"
 
 FuchsiaCity_Text_SafariZoneZooInFront::
     .string "The SAFARI ZONE has a zoo in front\n"

@@ -42,7 +42,7 @@ Route17_Text_BillyPostBattle::
     .string "Are you looking for adventure?$"
 
 Route17_Text_NikolasIntro::
-    .string "Let VOLTORB electrify you!$"
+    .string "Let ELECTRODE electrify you!$"
 
 Route17_Text_NikolasDefeat::
     .string "Grounded out!$"
