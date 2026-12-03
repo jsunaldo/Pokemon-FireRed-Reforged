@@ -3221,6 +3221,13 @@ static void Cmd_getexp(void)
             }
             else if (GetMonData(&gPlayerParty[gBattleStruct->expGetterMonId], MON_DATA_LEVEL) >= GetLevelCap())
             {
+                // A mon at its level cap (Hard Mode cap, or Lv 100 in any mode) gains no EXP but still earns
+                // EVs, and its stats update right away since it can't level up to apply them (Jason 2026-12-03).
+                if (GetMonData(&gPlayerParty[gBattleStruct->expGetterMonId], MON_DATA_HP))
+                {
+                    MonGainEVs(&gPlayerParty[gBattleStruct->expGetterMonId], gBattleMons[gBattlerFainted].species);
+                    CalculateMonStats(&gPlayerParty[gBattleStruct->expGetterMonId]);
+                }
                 *(&gBattleStruct->sentInPokes) >>= 1;
                 gBattleScripting.getexpState = 5;
                 gBattleMoveDamage = 0; // used for exp
