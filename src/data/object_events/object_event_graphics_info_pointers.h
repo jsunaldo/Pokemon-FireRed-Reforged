@@ -123,6 +123,14 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_HrpMudkipDo
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_HrpPikachuDoll;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_HrpVigorothBox;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_HrpVigorothAway;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Np1Courtney;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Np1Tabitha;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Np1Matt;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Np1MagmaGruntF;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Np1AquaGruntF;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Np1MagmaGruntM;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Np1AquaGruntM;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Np1BirchBag;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_BerryTree;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Seagallop;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Snorlax;
@@ -258,7 +266,7 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_YOUNGSTER]                = &gObjectEventGraphicsInfo_Youngster,
     [OBJ_EVENT_GFX_BOY]                      = &gObjectEventGraphicsInfo_Boy,
     [OBJ_EVENT_GFX_BUG_CATCHER]              = &gObjectEventGraphicsInfo_BugCatcher,
-    [OBJ_EVENT_GFX_SITTING_BOY]              = &gObjectEventGraphicsInfo_SittingBoy,
+    [OBJ_EVENT_GFX_NP1_COURTNEY] = &gObjectEventGraphicsInfo_Np1Courtney,
     [OBJ_EVENT_GFX_LASS]                     = &gObjectEventGraphicsInfo_Lass,
     [OBJ_EVENT_GFX_WOMAN_1]                  = &gObjectEventGraphicsInfo_Woman1,
     [OBJ_EVENT_GFX_CRUSH_GIRL]               = &gObjectEventGraphicsInfo_CrushGirl,
@@ -304,7 +312,7 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_NURSE]                    = &gObjectEventGraphicsInfo_Nurse,
     [OBJ_EVENT_GFX_CABLE_CLUB_RECEPTIONIST]  = &gObjectEventGraphicsInfo_CableClubReceptionist,
     [OBJ_EVENT_GFX_UNION_ROOM_RECEPTIONIST]  = &gObjectEventGraphicsInfo_UnionRoomReceptionist,
-    [OBJ_EVENT_GFX_UNUSED_MALE_RECEPTIONIST] = &gObjectEventGraphicsInfo_UnusedMaleReceptionist,
+    [OBJ_EVENT_GFX_NP1_AQUA_GRUNT_F] = &gObjectEventGraphicsInfo_Np1AquaGruntF,
     [OBJ_EVENT_GFX_CLERK]                    = &gObjectEventGraphicsInfo_Clerk,
     [OBJ_EVENT_GFX_MG_DELIVERYMAN]           = &gObjectEventGraphicsInfo_MGDeliveryman,
     [OBJ_EVENT_GFX_TRAINER_TOWER_DUDE]       = &gObjectEventGraphicsInfo_TrainerTowerDude,
@@ -341,7 +349,7 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_OLD_AMBER]                = &gObjectEventGraphicsInfo_OldAmber,
     [OBJ_EVENT_GFX_GYM_SIGN]                 = &gObjectEventGraphicsInfo_GymSign,
     [OBJ_EVENT_GFX_SIGN]                     = &gObjectEventGraphicsInfo_Sign,
-    [OBJ_EVENT_GFX_TRAINER_TIPS]             = &gObjectEventGraphicsInfo_TrainerTips,
+    [OBJ_EVENT_GFX_NP1_MAGMA_GRUNT_F] = &gObjectEventGraphicsInfo_Np1MagmaGruntF,
     [OBJ_EVENT_GFX_CLIPBOARD]                = &gObjectEventGraphicsInfo_Clipboard,
     [OBJ_EVENT_GFX_METEORITE]                = &gObjectEventGraphicsInfo_Meteorite,
     [OBJ_EVENT_GFX_LAPRAS_DOLL]              = &gObjectEventGraphicsInfo_LaprasDoll,
@@ -385,8 +393,8 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_HO_OH]                    = &gObjectEventGraphicsInfo_HoOh,
     [OBJ_EVENT_GFX_CELEBI]                   = &gObjectEventGraphicsInfo_Celebi,
     [OBJ_EVENT_GFX_KABUTO]                   = &gObjectEventGraphicsInfo_Kabuto,
-    [OBJ_EVENT_GFX_DEOXYS_D]                 = &gObjectEventGraphicsInfo_DeoxysD,
-    [OBJ_EVENT_GFX_DEOXYS_A]                 = &gObjectEventGraphicsInfo_DeoxysA,
+    [OBJ_EVENT_GFX_NP1_MATT] = &gObjectEventGraphicsInfo_Np1Matt,
+    [OBJ_EVENT_GFX_NP1_TABITHA] = &gObjectEventGraphicsInfo_Np1Tabitha,
     [OBJ_EVENT_GFX_DEOXYS_N]                 = &gObjectEventGraphicsInfo_DeoxysN,
     [OBJ_EVENT_GFX_SS_ANNE]                  = &gObjectEventGraphicsInfo_SSAnne,
     [OBJ_EVENT_GFX_GROUDON] = &gObjectEventGraphicsInfo_Groudon,
@@ -473,4 +481,7 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_HRP_PIKACHU_DOLL] = &gObjectEventGraphicsInfo_HrpPikachuDoll,
     [OBJ_EVENT_GFX_HRP_VIGOROTH_BOX] = &gObjectEventGraphicsInfo_HrpVigorothBox,
     [OBJ_EVENT_GFX_HRP_VIGOROTH_AWAY] = &gObjectEventGraphicsInfo_HrpVigorothAway,
+    [OBJ_EVENT_GFX_NP1_MAGMA_GRUNT_M] = &gObjectEventGraphicsInfo_Np1MagmaGruntM,
+    [OBJ_EVENT_GFX_NP1_AQUA_GRUNT_M] = &gObjectEventGraphicsInfo_Np1AquaGruntM,
+    [OBJ_EVENT_GFX_NP1_BIRCH_BAG] = &gObjectEventGraphicsInfo_Np1BirchBag,
 };

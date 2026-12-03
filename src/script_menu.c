@@ -186,6 +186,15 @@ static const struct MenuAction sMultichoiceList_MauvilleTMPrizes[] = {
     { gText_NoThanks_2 }
 };
 
+static const u8 sText_Np1Treecko[] = _("TREECKO");
+static const u8 sText_Np1Torchic[] = _("TORCHIC");
+static const u8 sText_Np1Mudkip[] = _("MUDKIP");
+static const struct MenuAction sMultichoiceList_Np1Starters[] = {
+    { sText_Np1Treecko },
+    { sText_Np1Torchic },
+    { sText_Np1Mudkip }
+};
+
 static const struct MenuAction sMultichoiceList_GameCornerTMPrizes[] = {
     { gText_Tm13_4000Coins },
     { gText_Tm23_3500Coins },
@@ -753,6 +762,7 @@ static const struct MultichoiceListStruct sMultichoiceLists[] = {
     [MULTICHOICE_BERRY_CRUSHER]                              = MULTICHOICE(sMultichoiceList_BerryCrusher),
     TRICK_QUIZ_MULTICHOICE_ENTRIES
     [MULTICHOICE_MAUVILLE_TM_PRIZES] = MULTICHOICE(sMultichoiceList_MauvilleTMPrizes),
+    [MULTICHOICE_NP1_STARTERS] = MULTICHOICE(sMultichoiceList_Np1Starters),
     [MULTICHOICE_SHARDS_R] = MULTICHOICE(sMultichoiceList_ShardsR),
     [MULTICHOICE_SHARDS_Y] = MULTICHOICE(sMultichoiceList_ShardsY),
     [MULTICHOICE_SHARDS_RY] = MULTICHOICE(sMultichoiceList_ShardsRY),

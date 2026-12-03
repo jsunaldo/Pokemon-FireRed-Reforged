@@ -307,6 +307,8 @@ bool8 IsCapScaledRematchTrainer(u16 trainerNum)
         return TRUE;
     if (trainerNum >= TRAINER_HJIRACHI_FIRST && trainerNum <= TRAINER_HJIRACHI_LAST)        // v3 Jirachi quest: BUTLER
         return TRUE;
+    if (trainerNum >= TRAINER_NP1_ADMIN_FIRST && trainerNum <= TRAINER_NP1_ADMIN_LAST)      // np1: reformed Matt, Tabitha, Courtney (ace at the progress cap)
+        return TRUE;
     return trainerNum == TRAINER_LEADER_GIOVANNI_REMATCH || trainerNum == TRAINER_LEADER_GIOVANNI_REMATCH2
         || trainerNum == TRAINER_LEADER_GIOVANNI_R3;
 }
@@ -350,6 +352,8 @@ bool8 IsHoennScaledTrainer(u16 trainerNum)
     if (trainerNum >= TRAINER_HTRICK_FIRST && trainerNum <= TRAINER_HTRICK_LAST) // v3 Trick House: scaled like Hoenn route trainers
         return TRUE;
     if (trainerNum >= TRAINER_HR1_FIRST && trainerNum <= TRAINER_HR1_LAST) // v3 Gabby & Ty, Winstrates: scaled like Hoenn route trainers
+        return TRUE;
+    if (trainerNum >= TRAINER_NP1_GRUNT_FIRST && trainerNum <= TRAINER_NP1_GRUNT_LAST) // np1: ex-Aqua/Magma grunts, scaled like Hoenn route trainers
         return TRUE;
     return trainerNum >= TRAINER_HOENN_CORE_LEADER_FIRST && trainerNum <= TRAINER_HOENN_ROUTE_LAST;
 }

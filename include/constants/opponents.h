@@ -877,8 +877,9 @@
 #include "constants/opponents_hoenn_jirachi.h"
 #include "constants/opponents_hoenn_trick.h"
 #include "constants/opponents_hoenn_people.h"
+#include "constants/opponents_np1.h"
 
 #define NUM_TRAINERS                             TRAINER_JOHTO_CORE_COUNT_END
-#define MAX_TRAINERS_COUNT                       TRAINER_HR1_COUNT_END // gTrainers is padded to this; flag room exists to 2816 (ids 1792+ use ext.trainerFlags2)
+#define MAX_TRAINERS_COUNT                       (TRAINER_NP1_COUNT_END + 1) // gTrainers is padded to this; the pad entry sits at MAX-1, so it must be ONE PAST the last real id (np1 fix: with MAX == last id + 1 the pad entry overwrote the last trainer). Flag room exists to 2816 (ids 1792+ use ext.trainerFlags2)
 
 #endif  // GUARD_CONSTANTS_OPPONENTS_H

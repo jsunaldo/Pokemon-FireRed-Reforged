@@ -109,6 +109,8 @@
 
 #define MULTICHOICE_MAUVILLE_TM_PRIZES                        99 // Mauville Game Corner TM prizes
 
+#define MULTICHOICE_NP1_STARTERS                              130 // np1: Birch's bag on Route 101 (Treecko / Torchic / Mudkip)
+
 #define MULTICHOICE_NONE                                      255
 
 #define LISTMENU_BADGES                    0

@@ -1,5 +1,5 @@
 LavaridgeTown_MapScripts::
-	map_script MAP_SCRIPT_ON_TRANSITION, HoennJirachi_OnTransition_Lavaridge
+	map_script MAP_SCRIPT_ON_TRANSITION, NP1_OnTransition_Lavaridge
 	.byte 0
 
 LavaridgeTown_EventScript_ExpertF::

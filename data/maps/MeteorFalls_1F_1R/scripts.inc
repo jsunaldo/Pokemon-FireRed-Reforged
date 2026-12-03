@@ -1,5 +1,6 @@
 MeteorFalls_1F_1R_MapScripts::
 	map_script MAP_SCRIPT_ON_LOAD, MeteorFalls_1F_1R_OnLoad
+	map_script MAP_SCRIPT_ON_TRANSITION, MeteorFalls_1F_1R_OnTransition
 	.byte 0
 
 @ v3-hoenn-reach: Emerald's OnLoad was dropped, so Steven's Cave mouth stayed a wall. Ids 690/696/697/698 are the converted
