@@ -111,10 +111,9 @@ RustboroCity_PokemonSchool_Text_Lass:
 	.string "MAGMA ARMOR is so hot, it evaporates\n"
 	.string "WATER attacks and reduces their\l"
 	.string "damage.\p"
-	.string "STENCH smells so bad that the\n"
-	.string "opponent might miss you, while\l"
-	.string "ILLUMINATE makes it easier to see\l"
-	.string "and ignore accuracy loss!$"
+	.string "STENCH makes wild POKéMON show\n"
+	.string "up less often, while ILLUMINATE\l"
+	.string "makes them show up more often!$"
 
 RustboroCity_PokemonSchool_Text_TeacherIntro:
 	.string "Class is in session. Pay attention!\n"

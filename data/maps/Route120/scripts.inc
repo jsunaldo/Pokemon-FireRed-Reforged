@@ -133,7 +133,7 @@ Route120_Text_ColinDefeat:
 	.string "You soared above me!$"
 
 Route120_Text_ColinPostBattle:
-	.string "A FLIGHT WHISTLE is so convenient,\n"
+	.string "A FLY WHISTLE is so convenient,\n"
 	.string "don't you think?\p"
 	.string "While a POKéMON is flying, almost\n"
 	.string "no moves can strike it.$"
