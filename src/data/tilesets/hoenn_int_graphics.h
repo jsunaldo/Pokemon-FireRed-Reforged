@@ -859,3 +859,44 @@ const u16 gTilesetPalettes_HoennIntRusturfTunnel[][16] =
     INCBIN_U16("data/tilesets/secondary/hoenn_int_rusturf_tunnel/palettes/15.gbapal"),
 };
 
+const u32 gTilesetTiles_HoennIntSecretBase[] = INCBIN_U32("data/tilesets/primary/hoenn_int_secret_base/tiles.4bpp.lz");
+const u16 gTilesetPalettes_HoennIntSecretBase[][16] =
+{
+    INCBIN_U16("data/tilesets/primary/hoenn_int_secret_base/palettes/00.gbapal"),
+    INCBIN_U16("data/tilesets/primary/hoenn_int_secret_base/palettes/01.gbapal"),
+    INCBIN_U16("data/tilesets/primary/hoenn_int_secret_base/palettes/02.gbapal"),
+    INCBIN_U16("data/tilesets/primary/hoenn_int_secret_base/palettes/03.gbapal"),
+    INCBIN_U16("data/tilesets/primary/hoenn_int_secret_base/palettes/04.gbapal"),
+    INCBIN_U16("data/tilesets/primary/hoenn_int_secret_base/palettes/05.gbapal"),
+    INCBIN_U16("data/tilesets/primary/hoenn_int_secret_base/palettes/06.gbapal"),
+    INCBIN_U16("data/tilesets/primary/hoenn_int_secret_base/palettes/07.gbapal"),
+    INCBIN_U16("data/tilesets/primary/hoenn_int_secret_base/palettes/08.gbapal"),
+    INCBIN_U16("data/tilesets/primary/hoenn_int_secret_base/palettes/09.gbapal"),
+    INCBIN_U16("data/tilesets/primary/hoenn_int_secret_base/palettes/10.gbapal"),
+    INCBIN_U16("data/tilesets/primary/hoenn_int_secret_base/palettes/11.gbapal"),
+    INCBIN_U16("data/tilesets/primary/hoenn_int_secret_base/palettes/12.gbapal"),
+    INCBIN_U16("data/tilesets/primary/hoenn_int_secret_base/palettes/13.gbapal"),
+    INCBIN_U16("data/tilesets/primary/hoenn_int_secret_base/palettes/14.gbapal"),
+    INCBIN_U16("data/tilesets/primary/hoenn_int_secret_base/palettes/15.gbapal"),
+};
+
+const u32 gTilesetTiles_HoennIntSecretBaseBlueCave[] = INCBIN_U32("data/tilesets/secondary/hoenn_int_secret_base_blue_cave/tiles.4bpp.lz");
+const u16 gTilesetPalettes_HoennIntSecretBaseBlueCave[][16] =
+{
+    INCBIN_U16("data/tilesets/secondary/hoenn_int_secret_base_blue_cave/palettes/00.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/hoenn_int_secret_base_blue_cave/palettes/01.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/hoenn_int_secret_base_blue_cave/palettes/02.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/hoenn_int_secret_base_blue_cave/palettes/03.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/hoenn_int_secret_base_blue_cave/palettes/04.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/hoenn_int_secret_base_blue_cave/palettes/05.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/hoenn_int_secret_base_blue_cave/palettes/06.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/hoenn_int_secret_base_blue_cave/palettes/07.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/hoenn_int_secret_base_blue_cave/palettes/08.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/hoenn_int_secret_base_blue_cave/palettes/09.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/hoenn_int_secret_base_blue_cave/palettes/10.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/hoenn_int_secret_base_blue_cave/palettes/11.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/hoenn_int_secret_base_blue_cave/palettes/12.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/hoenn_int_secret_base_blue_cave/palettes/13.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/hoenn_int_secret_base_blue_cave/palettes/14.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/hoenn_int_secret_base_blue_cave/palettes/15.gbapal"),
+};
