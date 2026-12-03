@@ -339,3 +339,33 @@ Route104_Text_Boy2Done:
 Route104_Text_Boy2NoRoom:
 	.string "Oh, your BAG is full.\p"
 	.string "Come back when you have room.$"
+
+Route104_EventScript_WhiteHerbFlorist::
+	lock
+	faceplayer
+	goto_if_set FLAG_HR2_GOT_WHITE_HERB, Route104_EventScript_ReceivedWhiteHerb
+	msgbox Route104_Text_DontNeedThisTakeIt, MSGBOX_DEFAULT
+	giveitem ITEM_WHITE_HERB
+	goto_if_eq VAR_RESULT, FALSE, EventScript_BagIsFull
+	setflag FLAG_HR2_GOT_WHITE_HERB
+	release
+	end
+
+Route104_Text_DontNeedThisTakeIt:
+	.string "This FLOWER SHOP started selling\n"
+	.string "saplings recently.\p"
+	.string "It made me so happy, I went overboard\n"
+	.string "shopping.\p"
+	.string "I don't need this WHITE HERB anymore.\n"
+	.string "Would you take it, please?$"
+
+Route104_EventScript_ReceivedWhiteHerb::
+	msgbox Route104_Text_FlowerShopSellingSaplings, MSGBOX_DEFAULT
+	release
+	end
+
+Route104_Text_FlowerShopSellingSaplings:
+	.string "This FLOWER SHOP started selling\n"
+	.string "saplings recently.\p"
+	.string "It made me so happy, I went overboard\n"
+	.string "shopping. Where should I put them?$"

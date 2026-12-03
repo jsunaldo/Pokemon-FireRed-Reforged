@@ -2053,6 +2053,13 @@
 #define VAR_HCAST_LAB_SCENE            VAR_EXT(186)           // 0 = Birch's lab tag-battle scene pending, 1 = done
 
 // ---- v3 Hoenn restore (hr2): FLAG_EXT_GENERAL(1200)..(1399) ----
+#define FLAG_HR2_DEFEATED_NM_VOLTORB_3               FLAG_EXT_GENERAL(1226) // New Mauville disguised Voltorb ball 3 beaten/captured (hides it)
+#define FLAG_HR2_DEFEATED_NM_VOLTORB_2               FLAG_EXT_GENERAL(1225) // New Mauville disguised Voltorb ball 2 beaten/captured (hides it)
+#define FLAG_HR2_DEFEATED_NM_VOLTORB_1               FLAG_EXT_GENERAL(1224) // New Mauville disguised Voltorb ball 1 beaten/captured (hides it)
+#define FLAG_HR2_HIDE_STEVEN_BELDUM_BALL             FLAG_EXT_GENERAL(1223) // hides Steven's House BELDUM Poke Ball once taken
+#define FLAG_HR2_GOT_BELDUM                          FLAG_EXT_GENERAL(1222) // Steven's House: took the BELDUM ball
+#define FLAG_HR2_GOT_TM_SLUDGE_BOMB                  FLAG_EXT_GENERAL(1221) // Dewford Hall man gave TM Sludge Bomb
+#define FLAG_HR2_GOT_WHITE_HERB                      FLAG_EXT_GENERAL(1220) // Route 104 florist gave the WHITE HERB
 #define FLAG_HR2_MET_TREASURE_HUNTER                 FLAG_EXT_GENERAL(1219) // Route 124 treasure hunter has greeted the player
 #define FLAG_HR2_GOT_CASTFORM                        FLAG_EXT_GENERAL(1218) // Weather Institute scientist gave CASTFORM
 #define FLAG_HR2_GOT_MENTAL_HERB                     FLAG_EXT_GENERAL(1217) // Fortree boy gave the MENTAL HERB

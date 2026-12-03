@@ -94,3 +94,30 @@ DewfordTown_Hall_Text_SignStub1:
 	.string "here.\p"
 	.string "The frame is worn from the salty\n"
 	.string "air.$"
+
+DewfordTown_Hall_EventScript_SludgeBombMan::
+	lock
+	faceplayer
+	goto_if_set FLAG_HR2_GOT_TM_SLUDGE_BOMB, DewfordTown_Hall_EventScript_ReceivedSludgeBomb
+	msgbox DewfordTown_Hall_Text_GiveYouSludgeBomb, MSGBOX_DEFAULT
+	giveitem ITEM_TM36_SLUDGE_BOMB
+	goto_if_eq VAR_RESULT, FALSE, EventScript_BagIsFull
+	setflag FLAG_HR2_GOT_TM_SLUDGE_BOMB
+	release
+	end
+
+DewfordTown_Hall_Text_GiveYouSludgeBomb:
+	.string "For me, SLUDGE BOMB is at the peak\n"
+	.string "of popularity. It's the one.\p"
+	.string "Hunh? You're telling me that you don't\n"
+	.string "know about SLUDGE BOMB?\p"
+	.string "That's outright pitiful.\n"
+	.string "I'll give you one.$"
+
+DewfordTown_Hall_EventScript_ReceivedSludgeBomb::
+	msgbox DewfordTown_Hall_Text_LoveSludgeBombButTrendInToo, MSGBOX_DEFAULT
+	release
+	end
+
+DewfordTown_Hall_Text_LoveSludgeBombButTrendInToo:
+	.string "I love SLUDGE BOMB.$"

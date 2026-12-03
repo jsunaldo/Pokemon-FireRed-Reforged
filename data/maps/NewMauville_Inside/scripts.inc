@@ -196,3 +196,69 @@ NewMauville_Inside_Text_SignStub6:
 
 NewMauville_Inside_Text_SignStub7:
 	.string "The generator is idle now.$"
+
+NewMauville_Inside_EventScript_Voltorb1::
+	lock
+	faceplayer
+	setwildbattle SPECIES_VOLTORB, 25
+	waitse
+	playmoncry SPECIES_VOLTORB, CRY_MODE_ENCOUNTER
+	delay 40
+	waitmoncry
+	dowildbattle
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_eq VAR_RESULT, B_OUTCOME_WON, NewMauville_Inside_EventScript_DefeatedVoltorb1
+	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, NewMauville_Inside_EventScript_DefeatedVoltorb1
+	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, NewMauville_Inside_EventScript_DefeatedVoltorb1
+	setflag FLAG_HR2_DEFEATED_NM_VOLTORB_1
+	release
+	end
+
+NewMauville_Inside_EventScript_DefeatedVoltorb1::
+	setflag FLAG_HR2_DEFEATED_NM_VOLTORB_1
+	goto EventScript_RemoveStaticMon
+	end
+
+NewMauville_Inside_EventScript_Voltorb2::
+	lock
+	faceplayer
+	setwildbattle SPECIES_VOLTORB, 25
+	waitse
+	playmoncry SPECIES_VOLTORB, CRY_MODE_ENCOUNTER
+	delay 40
+	waitmoncry
+	dowildbattle
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_eq VAR_RESULT, B_OUTCOME_WON, NewMauville_Inside_EventScript_DefeatedVoltorb2
+	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, NewMauville_Inside_EventScript_DefeatedVoltorb2
+	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, NewMauville_Inside_EventScript_DefeatedVoltorb2
+	setflag FLAG_HR2_DEFEATED_NM_VOLTORB_2
+	release
+	end
+
+NewMauville_Inside_EventScript_DefeatedVoltorb2::
+	setflag FLAG_HR2_DEFEATED_NM_VOLTORB_2
+	goto EventScript_RemoveStaticMon
+	end
+
+NewMauville_Inside_EventScript_Voltorb3::
+	lock
+	faceplayer
+	setwildbattle SPECIES_VOLTORB, 25
+	waitse
+	playmoncry SPECIES_VOLTORB, CRY_MODE_ENCOUNTER
+	delay 40
+	waitmoncry
+	dowildbattle
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_eq VAR_RESULT, B_OUTCOME_WON, NewMauville_Inside_EventScript_DefeatedVoltorb3
+	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, NewMauville_Inside_EventScript_DefeatedVoltorb3
+	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, NewMauville_Inside_EventScript_DefeatedVoltorb3
+	setflag FLAG_HR2_DEFEATED_NM_VOLTORB_3
+	release
+	end
+
+NewMauville_Inside_EventScript_DefeatedVoltorb3::
+	setflag FLAG_HR2_DEFEATED_NM_VOLTORB_3
+	goto EventScript_RemoveStaticMon
+	end
