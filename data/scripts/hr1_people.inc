@@ -1679,8 +1679,8 @@ Route119_WeatherInstitute_1F_Text_WhatWereAquasUpTo:
 Route120_Text_StevenGiveDevonScope:
 	.string "STEVEN: I see…\n"
 	.string "Your battle style is intriguing.\p"
-	.string "Your POKéMON have obviously grown\n"
-	.string "since I first met you.\p"
+	.string "Your POKéMON are clearly\n"
+	.string "well raised.\p"
 	.string "I'd like you to have this\n"
 	.string "DEVON SCOPE.\p"
 	.string "Who knows, there may be other\n"
@@ -1848,9 +1848,10 @@ SootopolisCity_Text_SootopolisDidntGetWrecked:
 
 SootopolisCity_Text_YouBroughtFlyingMon:
 	.string "Oh?\p"
-	.string "It was a TRAINER who brought that\n"
-	.string "flying POKéMON here?\p"
-	.string "Well, aren't they amazing!$"
+	.string "They say a TRAINER from\n"
+	.string "LITTLEROOT brought that flying\l"
+	.string "POKéMON here.\p"
+	.string "Isn't that amazing!$"
 
 VerdanturfTown_WandasHouse_Text_CanSeeGirlfriendEveryDay:
 	.string "Thanks to you, I can see my\n"

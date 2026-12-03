@@ -44,7 +44,7 @@ RustboroCity_DevonCorp_3F_Text_NotFamiliarWithTrends:
 	.string "TRAINERS in the POKéMON LEAGUE?$"
 
 RustboroCity_DevonCorp_3F_Text_ThankYouForErrands:
-	.string "MR. STONE: You ran errands for\n"
-	.string "DEVON? Thank you kindly!\p"
-	.string "This is my way of thanking you.\n"
+	.string "MR. STONE: A TRAINER visiting from\n"
+	.string "KANTO? Welcome to DEVON!\p"
+	.string "Here, take this.\n"
 	.string "It should help you, a TRAINER.$"
