@@ -206,6 +206,7 @@
 
 #define TRAINER_CLASS_NONE                0
 #define TRAINER_CLASS_PKMN_TRAINER_UNUSED 1
+#define TRAINER_CLASS_WINSTRATE           TRAINER_CLASS_PKMN_TRAINER_UNUSED // Reforged: repurposed unused RSE class, prints "WINSTRATE" (Route 111 family)
 #define TRAINER_CLASS_AQUA_LEADER         2
 #define TRAINER_CLASS_TEAM_AQUA           3
 #define TRAINER_CLASS_RS_AROMA_LADY       4
