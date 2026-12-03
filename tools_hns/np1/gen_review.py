@@ -1,0 +1,104 @@
+#!/usr/bin/env python3
+"""Write np1_review.md (every new/changed line + every new team) from data/scripts/np1_nostalgia.inc and the generated party files."""
+import re, sys
+ROOT = "."
+inc = open(ROOT + "/data/scripts/np1_nostalgia.inc", encoding="utf-8").read()
+texts = {}
+for m in re.finditer(r"^(\w+):\n((?:\t\.string .*\n)+)", inc, re.M):
+    s = "".join(re.findall(r'\.string "(.*)"', m.group(2)))
+    s = s.replace("\\n", "\n").replace("\\l", "\n").replace("\\p", "\n\n").rstrip("$")
+    texts[m.group(1)] = s
+def T(label):
+    return "> " + texts[label].replace("\n", "\n> ")
+def entry(label, who, where, when):
+    return "**%s** | %s | %s\n\n%s\n\n" % (who, where, when, T(label))
+
+out = ["# np1 review: nostalgia pack A (story replacements)\n\nBranch `np1`. Every new or changed line, every new team. `{PLAYER}` = the player's name; `{PLAYER}` may be 7 letters.\n\nFormat: who | where | when it appears, then the full text.\n"]
+def sec(t): out.append("\n## %s\n\n" % t)
+sec("1. Birch and the Zigzagoon, again (Route 101)")
+out.append("Trigger: FLAG_HCAST_LAB_DONE set (the Brendan & May tag battle in Birch's lab won) and FLAG_NP1_R101_DONE not yet set. Walk onto Route 101 from Littleroot (south edge, trigger tiles (10,19)/(11,19), Emerald's). One time only. Birch's lines never refer to Littleroot as the player's home. The starter fight uses a one-mon party (Lv 5 starter vs ZIGZAGOON Lv 2, as in Emerald); the player's real party is stashed and always restored. The player keeps the starter (Lv 5, nickname offered, goes to a box if the party is full).\n\n")
+for lab, who, when in [
+ ("Route101_Text_HelpMe", "PROF. BIRCH (off screen)", "scene start"),
+ ("Route101_Text_PleaseHelp", "PROF. BIRCH", "after the Zigzagoon chase"),
+ ("Route101_Text_DontLeaveMe", "PROF. BIRCH", "if the player walks toward an exit during the scene (Emerald line)"),
+ ("Route101_Text_BagIntro", "narration", "talking to Birch's bag"),
+ ("Route101_Text_TakeThisOne", "narration", "after picking a POKé BALL (shows the POKéMON, YES/NO)"),
+ ("Route101_Text_GoGo", "PROF. BIRCH", "before the fight"),
+ ("Route101_Text_YouSavedMe", "PROF. BIRCH", "after the fight"),
+ ("Route101_Text_NoRoomKeepBag", "PROF. BIRCH", "only if party and boxes are completely full"),
+ ("Route101_Text_Farewell", "PROF. BIRCH", "after the starter is received")]:
+    out.append(entry(lab, who, "Route 101", when))
+out.append("Menu: TREECKO / TORCHIC / MUDKIP (new multichoice MULTICHOICE_NP1_STARTERS = 130). Fight: ZIGZAGOON Lv 2 vs the Lv 5 starter.\n")
+
+sec("2. Ex-grunts with new jobs")
+out.append("Talk to them, YES/NO for the battle \"for old times' sake\". One-time battles (trainer flag), route-scaled like Hoenn route trainers (top mon = 73 + Hoenn badges, Hard Mode capped; the lower mon keeps its Emerald level gap). Always there (no gating).\n\n")
+for lab, who, where, when in [
+ ("SlateportCity_Harbor_Text_AquaGrunt1Intro", "EX-GRUNT (Aqua, male, battle)", "Slateport Harbor (7,10)", "talk"),
+ ("SlateportCity_Harbor_Text_AquaGrunt1Decline", "same", "same", "answer NO"),
+ ("SlateportCity_Harbor_Text_AquaGrunt1Defeat", "same", "same", "after the battle"),
+ ("SlateportCity_Harbor_Text_AquaGrunt1After", "same", "same", "every later talk"),
+ ("SlateportCity_Harbor_Text_AquaGrunt2Intro", "EX-GRUNT (Aqua, female, battle)", "Slateport Harbor (3,12)", "talk"),
+ ("SlateportCity_Harbor_Text_AquaGrunt2Decline", "same", "same", "answer NO"),
+ ("SlateportCity_Harbor_Text_AquaGrunt2Defeat", "same", "same", "after the battle"),
+ ("SlateportCity_Harbor_Text_AquaGrunt2After", "same", "same", "every later talk"),
+ ("SlateportCity_Harbor_Text_AquaGrunt3", "Aqua ex-grunt (male, chat only)", "Slateport Harbor (15,12)", "talk"),
+ ("MtChimney_CableCarStation_Text_MagmaGrunt2Intro", "EX-GRUNT (Magma, female, battle)", "Mt. Chimney Cable Car Station (9,9)", "talk"),
+ ("MtChimney_CableCarStation_Text_MagmaGrunt2Decline", "same", "same", "answer NO"),
+ ("MtChimney_CableCarStation_Text_MagmaGrunt2Defeat", "same", "same", "after the battle"),
+ ("MtChimney_CableCarStation_Text_MagmaGrunt2After", "same", "same", "every later talk"),
+ ("MtChimney_CableCarStation_Text_MagmaGrunt3", "Magma ex-grunt (male, chat only)", "Mt. Chimney Cable Car Station (3,9)", "talk"),
+ ("LavaridgeTown_Text_MagmaGrunt1Intro", "EX-GRUNT (Magma, male, battle)", "Lavaridge Town hot springs (6,5)", "talk"),
+ ("LavaridgeTown_Text_MagmaGrunt1Decline", "same", "same", "answer NO"),
+ ("LavaridgeTown_Text_MagmaGrunt1Defeat", "same", "same", "after the battle"),
+ ("LavaridgeTown_Text_MagmaGrunt1After", "same", "same", "every later talk")]:
+    out.append(entry(lab, who, where, when))
+parties = open(ROOT + "/src/data/trainer_parties_np1.h").read()
+def team(sym):
+    body = re.search(sym + r"\[\] = \{\n(.*?)\n\};", parties, re.S).group(1)
+    return ", ".join("%s Lv %s" % (m.group(3)[8:].title(), m.group(2)) for m in re.finditer(r"\.iv = (\d+), \.lvl = (\d+), \.species = (\w+)", body)) + "  (iv %s)" % re.search(r"\.iv = (\d+)", body).group(1)
+out.append("### Ex-grunt teams (Emerald Legacy grunt teams; IV floor 100; levels are the EL data levels, rescaled at battle time)\n\n")
+for const, sym, src in [("TRAINER_NP1_GRUNT_AQUA_1 (2510)", "sParty_Np1GruntAqua1", "EL GRUNT_RUSTURF_TUNNEL"), ("TRAINER_NP1_GRUNT_AQUA_2 (2511)", "sParty_Np1GruntAqua2", "EL GRUNT_UNUSED"), ("TRAINER_NP1_GRUNT_MAGMA_1 (2512)", "sParty_Np1GruntMagma1", "EL GRUNT_JAGGED_PASS"), ("TRAINER_NP1_GRUNT_MAGMA_2 (2513)", "sParty_Np1GruntMagma2", "EL GRUNT_SPACE_CENTER_3")]:
+    out.append("- %s, class TEAM AQUA/MAGMA, name EX-GRUNT, from %s: %s\n" % (const, src, team(sym)))
+
+sec("3. Reformed admins (after the Hoenn League)")
+out.append("Appear only once FLAG_HOENN_LEAGUE_CLEARED is set (Steven beaten); their map's OnTransition shows or hides them. One-time battle each (trainer flag). Teams = Emerald Legacy admin teams, scaled like the HCAST cast (E4Round2ScaleLevel: top mon at GetProgressLevelCap(), the others keep their EL gaps). Shelly is untouched.\n\n")
+for lab, who, where, when in [
+ ("SlateportCity_Harbor_Text_MattIntro", "MATT", "Slateport Harbor (8,10)", "talk (after the Hoenn League)"),
+ ("SlateportCity_Harbor_Text_MattDecline", "MATT", "same", "answer NO"),
+ ("SlateportCity_Harbor_Text_MattDefeat", "MATT", "same", "after the battle"),
+ ("SlateportCity_Harbor_Text_MattAfter", "MATT", "same", "every later talk"),
+ ("LavaridgeTown_Text_TabithaIntro", "TABITHA", "Lavaridge Town hot springs (3,4)", "talk (after the Hoenn League)"),
+ ("LavaridgeTown_Text_TabithaDecline", "TABITHA", "same", "answer NO"),
+ ("LavaridgeTown_Text_TabithaDefeat", "TABITHA", "same", "after the battle"),
+ ("LavaridgeTown_Text_TabithaAfter", "TABITHA", "same", "every later talk"),
+ ("MeteorFalls_1F_1R_Text_CourtneyIntro", "COURTNEY", "Meteor Falls 1F (13,20)", "talk (after the Hoenn League)"),
+ ("MeteorFalls_1F_1R_Text_CourtneyDecline", "COURTNEY", "same", "answer NO"),
+ ("MeteorFalls_1F_1R_Text_CourtneyDefeat", "COURTNEY", "same", "after the battle"),
+ ("MeteorFalls_1F_1R_Text_CourtneyAfter", "COURTNEY", "same", "every later talk")]:
+    out.append(entry(lab, who, where, when))
+out.append("### Admin teams (2514-2516; ITEM_CUSTOM_MOVES, held items and moves exactly as Emerald Legacy, 2 Full Restores)\n\n")
+for const, sym, src in [("TRAINER_NP1_MATT (2514)", "sParty_Np1Matt", "EL TRAINER_MATT"), ("TRAINER_NP1_TABITHA (2515)", "sParty_Np1Tabitha", "EL TRAINER_TABITHA_MOSSDEEP"), ("TRAINER_NP1_COURTNEY (2516)", "sParty_Np1Courtney", "EL TRAINER_COURTNEY_2")]:
+    body = re.search(sym + r"\[\] = \{\n(.*?)\n\};", parties, re.S).group(1)
+    mons = [ "%s Lv %s %s [%s]" % (m.group(3)[8:].title(), m.group(2), "" if m.group(4) == "ITEM_NONE" else m.group(4)[5:].title().replace("_", " "), m.group(5).replace("MOVE_", "").title().replace("_", " ")) for m in re.finditer(r"\.iv = (\d+), \.lvl = (\d+), \.species = (\w+), \.heldItem = (\w+), \.moves = \{([^}]*)\}", body)]
+    out.append("- %s from %s:\n" % (const, src) + "".join("  - %s\n" % x for x in mons) + "  - ace = the last mon (highest level in the data) is set to the progress level cap (96..100 after the League); the rest keep their EL gaps.\n")
+
+sec("4. Mauville storyteller (Mauville Pokemon Center 1F, (2,3), Emerald's MauvilleOldMan spot)")
+out.append("Old man sprite (FR OLD_MAN_1). Each talk: intro YES/NO, then one fixed tale, rotating (VAR_NP1_OLDMAN_TALE). Before the Hoenn League: Brendan tale, Champion tale, Brendan, ... After the League: Brendan, Champion, player's tale, Brendan, ... No easy-chat or record mixing. Champion verified in code as STEVEN (Ever Grande Champion's Room, TRAINER_HLEAGUE_STEVEN, Champion 95; Wallace leads the Sootopolis gym).\n\n")
+for lab, who, when in [
+ ("MauvilleCity_PokemonCenter_1F_Text_WillYouHearMyTale", "STORYTELLER (Emerald's line)", "every talk"),
+ ("MauvilleCity_PokemonCenter_1F_Text_StorytellerFeelingTheBlues", "STORYTELLER (Emerald's line)", "answer NO"),
+ ("MauvilleCity_PokemonCenter_1F_Text_TaleBrendan", "STORYTELLER", "tale 1"),
+ ("MauvilleCity_PokemonCenter_1F_Text_TaleChampion", "STORYTELLER", "tale 2"),
+ ("MauvilleCity_PokemonCenter_1F_Text_CouldThereBeOtherLegends", "STORYTELLER (Emerald's line)", "end of tales 1 and 2"),
+ ("MauvilleCity_PokemonCenter_1F_Text_TalePlayer", "STORYTELLER", "tale 3, only after the Hoenn League"),
+ ("MauvilleCity_PokemonCenter_1F_Text_NewLegend", "STORYTELLER (Emerald's line)", "end of tale 3")]:
+    out.append(entry(lab, who, "Mauville PC 1F", when))
+
+sec("5. Lilycove Trainer Fan Club")
+out.append("Eight members: the four already in v3 (Lass, Man, Pokefan M, Little Girl; their old lines are replaced) plus the four hr1 skipped (Ninja Boy at (7,11) shown with LITTLE_BOY, Boy (1,9), Woman (3,10), Expert F (10,10) shown with OLD_WOMAN; Emerald positions). The interviewer and the fan-count TV show are not restored (they need the fan-club engine). Before FLAG_HOENN_LEAGUE_CLEARED: the members are fans of the Champion (Emerald's \"favourite trainer\" lines with STEVEN filled in). After: Emerald's \"you're our favourite\" lines for the player.\n\n")
+pairs = [("Lass (3,11)", "LassStevenFan", "ImPullingForYou"), ("Man (8,10)", "ManStevenFan", "YoureOneWeWantToWin"), ("Pokefan M (6,11)", "WeDiscussStrongestTrainers", "YouveSurpassedUs"), ("Little Girl (5,8)", "LittleGirlStevenFan", "OhWoweeItsPlayer"), ("Ninja Boy (7,11)", "NinjaBoyStevenFan", "WantToBeStrongLikeYou"), ("Boy (1,9)", "BoyStevenFan", "YoureAmazingAfterAll"), ("Woman (3,10)", "WomanStevenFan", "YouChangedMyMind"), ("Expert F (10,10)", "HaventRealizedPotential", "YouImpressive")]
+for who, a, b in pairs:
+    out.append("**%s** | Lilycove Trainer Fan Club\n\nBefore the Hoenn League:\n\n%s\n\nAfter the Hoenn League:\n\n%s\n\n" % (who, T("LilycoveCity_PokemonTrainerFanClub_Text_" + a), T("LilycoveCity_PokemonTrainerFanClub_Text_" + b)))
+out.append("Changed from Emerald: Pokefan M's after-line (\"You've surpassed your own father in every regard!\" would imply the player is Norman's child) now says \"all of us\". The Lass's old Brawly line is gone (before the League she is a Steven fan like the others).\n")
+open(sys.argv[1] if len(sys.argv) > 1 else "np1_review.md", "w", encoding="utf-8").write("".join(out))
+print("ok")

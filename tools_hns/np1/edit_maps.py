@@ -2,10 +2,10 @@
 """np1: add the nostalgia-pack objects/triggers to the map JSONs and wire the map scripts. Idempotent. Run from the worktree root."""
 import json, re
 ROOT = "."
-def obj(gfx, x, y, move, script, flag="0", local_id=None, rx=0, ry=0):
+def obj(gfx, x, y, move, script, flag="0", local_id=None, rx=0, ry=0, elev=3):
     o = {}
     if local_id: o["local_id"] = local_id
-    o.update({"graphics_id": gfx, "x": x, "y": y, "elevation": 3, "movement_type": move, "movement_range_x": rx, "movement_range_y": ry,
+    o.update({"graphics_id": gfx, "x": x, "y": y, "elevation": elev, "movement_type": move, "movement_range_x": rx, "movement_range_y": ry,
               "trainer_type": "TRAINER_TYPE_NONE", "trainer_sight_or_berry_tree_id": "0", "script": script, "flag": flag})
     return o
 def trig(x, y, var, val, script):
@@ -14,10 +14,12 @@ def trig(x, y, var, val, script):
 def edit(m, objs=(), coords=()):
     p = "%s/data/maps/%s/map.json" % (ROOT, m)
     d = json.load(open(p))
-    have = {(o["script"]) for o in d["object_events"]}
+    have = {(o["script"]): o for o in d["object_events"]}
     for o in objs:
         if o["script"] not in have:
             d["object_events"].append(o)
+        else:   # already there: keep it in sync with this script (position / sprite / flag)
+            have[o["script"]].update({k: o[k] for k in ("x", "y", "elevation", "graphics_id", "movement_type", "flag")})
     haveC = {(c["x"], c["y"], c["script"]) for c in d["coord_events"]}
     for c in coords:
         if (c["x"], c["y"], c["script"]) not in haveC:
@@ -37,10 +39,10 @@ edit("Route101",
       trig(7, 13, "VAR_NP1_ROUTE101_STATE", 2, "Route101_EventScript_PreventExitNorth")])
 # 2/3. Slateport Harbor: two Aqua ex-grunts + a chatting one; Matt after the Hoenn League
 edit("SlateportCity_Harbor",
-     [obj(NPC + "NP1_AQUA_GRUNT_M", 7, 10, "MOVEMENT_TYPE_FACE_DOWN", "SlateportCity_Harbor_EventScript_AquaGrunt1"),
-      obj(NPC + "NP1_AQUA_GRUNT_F", 3, 12, "MOVEMENT_TYPE_FACE_RIGHT", "SlateportCity_Harbor_EventScript_AquaGrunt2"),
-      obj(NPC + "NP1_AQUA_GRUNT_M", 15, 12, "MOVEMENT_TYPE_FACE_LEFT", "SlateportCity_Harbor_EventScript_AquaGrunt3"),
-      obj(NPC + "NP1_MATT", 8, 10, "MOVEMENT_TYPE_FACE_DOWN", "SlateportCity_Harbor_EventScript_Matt", "FLAG_NP1_HIDE_MATT", "LOCALID_NP1_MATT")])
+     [obj(NPC + "NP1_AQUA_GRUNT_M", 8, 13, "MOVEMENT_TYPE_FACE_DOWN", "SlateportCity_Harbor_EventScript_AquaGrunt1", elev=0),
+      obj(NPC + "NP1_AQUA_GRUNT_F", 4, 13, "MOVEMENT_TYPE_FACE_RIGHT", "SlateportCity_Harbor_EventScript_AquaGrunt2", elev=0),
+      obj(NPC + "NP1_AQUA_GRUNT_M", 14, 13, "MOVEMENT_TYPE_FACE_LEFT", "SlateportCity_Harbor_EventScript_AquaGrunt3", elev=0),
+      obj(NPC + "NP1_MATT", 6, 14, "MOVEMENT_TYPE_FACE_UP", "SlateportCity_Harbor_EventScript_Matt", "FLAG_NP1_HIDE_MATT", "LOCALID_NP1_MATT", elev=0)])
 # 2. Mt. Chimney Cable Car Station: Magma ex-grunts
 edit("MtChimney_CableCarStation",
      [obj(NPC + "NP1_MAGMA_GRUNT_F", 9, 9, "MOVEMENT_TYPE_FACE_LEFT", "MtChimney_CableCarStation_EventScript_MagmaGrunt2"),

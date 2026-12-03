@@ -24,17 +24,22 @@ def edit(path, marker, fn):
     p.write_text(n)
 
 # (Sym, GFX_CONST, file base, source in EL pics, id, palette tag, reclaimed-old-const or None, kind)
+# Palette tags are SHARED: EL's Aqua grunt M/F + Matt palettes are byte-identical, so are Magma grunt M/F + Tabitha + Courtney.
+# (Three separate ace palettes in one map ran the free sprite palette slots out in Slateport Harbor: the sprites drew garbled.)
+# Entry: (Sym, GFX_CONST, file base, EL source, id, palette tag NAME, palette tag value or None if already defined, reclaimed-old-const, kind)
+AQUA, MAGMA, BAG = ("NP1_AQUA", 0x1191), ("NP1_MAGMA", 0x1192), ("NP1_BIRCH_BAG", 0x1190)
 OW = [
-    ("Np1BirchBag",     "NP1_BIRCH_BAG",     "np1_birch_bag",     "misc/birchs_bag.png",              236, 0x1190, None, "bag"),
-    ("Np1AquaGruntM",   "NP1_AQUA_GRUNT_M",  "np1_aqua_grunt_m",  "people/team_aqua/aqua_member_m.png",  237, 0x1191, None, "npc"),
-    ("Np1MagmaGruntM",  "NP1_MAGMA_GRUNT_M", "np1_magma_grunt_m", "people/team_magma/magma_member_m.png", 238, 0x1192, None, "npc"),
-    ("Np1AquaGruntF",   "NP1_AQUA_GRUNT_F",  "np1_aqua_grunt_f",  "people/team_aqua/aqua_member_f.png",  67,  0x1193, "UNUSED_MALE_RECEPTIONIST", "npc"),
-    ("Np1MagmaGruntF",  "NP1_MAGMA_GRUNT_F", "np1_magma_grunt_f", "people/team_magma/magma_member_f.png", 104, 0x1194, "TRAINER_TIPS", "npc"),
-    ("Np1Matt",         "NP1_MATT",          "np1_matt",          "people/team_aqua/matt.png",           148, 0x1195, "DEOXYS_D", "npc"),
-    ("Np1Tabitha",      "NP1_TABITHA",       "np1_tabitha",       "people/team_magma/tabitha.png",       149, 0x1196, "DEOXYS_A", "npc"),
-    ("Np1Courtney",     "NP1_COURTNEY",      "np1_courtney",      "people/team_magma/courtney.png",      21,  0x1197, "SITTING_BOY", "npc"),
+    ("Np1BirchBag",     "NP1_BIRCH_BAG",     "np1_birch_bag",     "misc/birchs_bag.png",              236, BAG, None, "bag"),
+    ("Np1AquaGruntM",   "NP1_AQUA_GRUNT_M",  "np1_aqua_grunt_m",  "people/team_aqua/aqua_member_m.png",  237, AQUA, None, "npc"),
+    ("Np1MagmaGruntM",  "NP1_MAGMA_GRUNT_M", "np1_magma_grunt_m", "people/team_magma/magma_member_m.png", 238, MAGMA, None, "npc"),
+    ("Np1AquaGruntF",   "NP1_AQUA_GRUNT_F",  "np1_aqua_grunt_f",  "people/team_aqua/aqua_member_f.png",  67,  AQUA, "UNUSED_MALE_RECEPTIONIST", "npc"),
+    ("Np1MagmaGruntF",  "NP1_MAGMA_GRUNT_F", "np1_magma_grunt_f", "people/team_magma/magma_member_f.png", 104, MAGMA, "TRAINER_TIPS", "npc"),
+    ("Np1Matt",         "NP1_MATT",          "np1_matt",          "people/team_aqua/matt.png",           148, AQUA, "DEOXYS_D", "npc"),
+    ("Np1Tabitha",      "NP1_TABITHA",       "np1_tabitha",       "people/team_magma/tabitha.png",       149, MAGMA, "DEOXYS_A", "npc"),
+    ("Np1Courtney",     "NP1_COURTNEY",      "np1_courtney",      "people/team_magma/courtney.png",      21,  MAGMA, "SITTING_BOY", "npc"),
 ]
-ACE_LAST_TAG = "OBJ_EVENT_PAL_TAG_NP1_COURTNEY"
+ACE_LAST_TAG = "OBJ_EVENT_PAL_TAG_NP1_MAGMA"
+OWNER = {"NP1_BIRCH_BAG": "Np1BirchBag", "NP1_AQUA": "Np1AquaGruntM", "NP1_MAGMA": "Np1MagmaGruntM"}   # which sprite's palette file backs each tag
 
 def pic_table(sym, kind):
     if kind == "bag":
@@ -83,10 +88,11 @@ def info(sym, tag, kind):
 """ % (sym, tag, sym)
 
 POINTERS = "src/data/object_events/object_event_graphics_info_pointers.h"
-for sym, gfx, base, src, num, tag, old, kind in OW:
+for sym, gfx, base, src, num, (tagname, tag), old, kind in OW:
     dstdir = "graphics/object_events/pics/people/" if kind == "npc" else "graphics/object_events/pics/misc/"
     shutil.copyfile(EM / src, ROOT / (dstdir + base + ".png"))
-    write_pal(EM / src, ROOT / ("graphics/object_events/palettes/%s.pal" % base))
+    if OWNER[tagname] == sym:
+        write_pal(EM / src, ROOT / ("graphics/object_events/palettes/%s.pal" % base))
     # --- constant
     if old:
         edit("include/constants/event_objects.h", "OBJ_EVENT_GFX_" + gfx,
@@ -96,13 +102,14 @@ for sym, gfx, base, src, num, tag, old, kind in OW:
         edit("include/constants/event_objects.h", "OBJ_EVENT_GFX_" + gfx,
              lambda t: t.replace("#define NUM_OBJ_EVENT_GFX     236", "#define OBJ_EVENT_GFX_%-30s %d // np1 nostalgia pack\n#define NUM_OBJ_EVENT_GFX     236" % (gfx, num)))
     # --- palette tag
-    edit("src/event_object_movement.c", "OBJ_EVENT_PAL_TAG_" + gfx + " ",
-         lambda t: t.replace("// REMINDER for future ports:", "#define OBJ_EVENT_PAL_TAG_%s 0x%X // own palette, ace hook (np1 nostalgia pack)\n// REMINDER for future ports:" % (gfx, tag), 1)
-                   .replace("    {gObjectEventPal_HrpVigoroth, OBJ_EVENT_PAL_TAG_HRP_VIGOROTH_AWAY},\n", "    {gObjectEventPal_HrpVigoroth, OBJ_EVENT_PAL_TAG_HRP_VIGOROTH_AWAY},\n    {gObjectEventPal_%s, OBJ_EVENT_PAL_TAG_%s},\n" % (sym, gfx), 1))
+    if OWNER[tagname] == sym:
+        edit("src/event_object_movement.c", "OBJ_EVENT_PAL_TAG_" + tagname + " ",
+             lambda t: t.replace("// REMINDER for future ports:", "#define OBJ_EVENT_PAL_TAG_%s 0x%X // own palette, ace hook (np1 nostalgia pack)\n// REMINDER for future ports:" % (tagname, tag), 1)
+                       .replace("    {gObjectEventPal_HrpVigoroth, OBJ_EVENT_PAL_TAG_HRP_VIGOROTH_AWAY},\n", "    {gObjectEventPal_HrpVigoroth, OBJ_EVENT_PAL_TAG_HRP_VIGOROTH_AWAY},\n    {gObjectEventPal_%s, OBJ_EVENT_PAL_TAG_%s},\n" % (sym, tagname), 1))
     edit("src/data/object_events/object_event_graphics.h", "gObjectEventPic_" + sym + "[]",
-         lambda t: t.rstrip("\n") + '\nconst u16 gObjectEventPic_%s[] = INCBIN_U16("%s%s.4bpp");\nconst u16 gObjectEventPal_%s[] = INCBIN_U16("graphics/object_events/palettes/%s.gbapal");\n' % (sym, dstdir, base, sym, base))
+         lambda t: t.rstrip("\n") + '\nconst u16 gObjectEventPic_%s[] = INCBIN_U16("%s%s.4bpp");\n' % (sym, dstdir, base) + ('const u16 gObjectEventPal_%s[] = INCBIN_U16("graphics/object_events/palettes/%s.gbapal");\n' % (sym, base) if OWNER[tagname] == sym else ""))
     edit("src/data/object_events/object_event_pic_tables.h", "sPicTable_" + sym, lambda t: t.rstrip("\n") + "\n" + pic_table(sym, kind))
-    edit("src/data/object_events/object_event_graphics_info.h", "GraphicsInfo_" + sym, lambda t: t.rstrip("\n") + "\n" + info(sym, gfx, kind))
+    edit("src/data/object_events/object_event_graphics_info.h", "GraphicsInfo_" + sym, lambda t: t.rstrip("\n") + "\n" + info(sym, tagname, kind))
     # --- pointer table
     def ptr(t, sym=sym, gfx=gfx, old=old, num=num):
         t = t.replace("extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_HrpVigorothAway;\n", "extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_HrpVigorothAway;\nextern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_%s;\n" % sym, 1)

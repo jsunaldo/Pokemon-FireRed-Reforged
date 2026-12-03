@@ -4499,7 +4499,7 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Np1BirchBag = {
 };
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Np1AquaGruntM = {
     .tileTag = TAG_NONE,
-    .paletteTag = OBJ_EVENT_PAL_TAG_NP1_AQUA_GRUNT_M,
+    .paletteTag = OBJ_EVENT_PAL_TAG_NP1_AQUA,
     .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
     .size = 256,
     .width = 16,
@@ -4517,7 +4517,7 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Np1AquaGruntM = {
 };
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Np1MagmaGruntM = {
     .tileTag = TAG_NONE,
-    .paletteTag = OBJ_EVENT_PAL_TAG_NP1_MAGMA_GRUNT_M,
+    .paletteTag = OBJ_EVENT_PAL_TAG_NP1_MAGMA,
     .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
     .size = 256,
     .width = 16,
@@ -4535,7 +4535,7 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Np1MagmaGruntM = {
 };
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Np1AquaGruntF = {
     .tileTag = TAG_NONE,
-    .paletteTag = OBJ_EVENT_PAL_TAG_NP1_AQUA_GRUNT_F,
+    .paletteTag = OBJ_EVENT_PAL_TAG_NP1_AQUA,
     .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
     .size = 256,
     .width = 16,
@@ -4553,7 +4553,7 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Np1AquaGruntF = {
 };
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Np1MagmaGruntF = {
     .tileTag = TAG_NONE,
-    .paletteTag = OBJ_EVENT_PAL_TAG_NP1_MAGMA_GRUNT_F,
+    .paletteTag = OBJ_EVENT_PAL_TAG_NP1_MAGMA,
     .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
     .size = 256,
     .width = 16,
@@ -4571,7 +4571,7 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Np1MagmaGruntF = {
 };
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Np1Matt = {
     .tileTag = TAG_NONE,
-    .paletteTag = OBJ_EVENT_PAL_TAG_NP1_MATT,
+    .paletteTag = OBJ_EVENT_PAL_TAG_NP1_AQUA,
     .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
     .size = 256,
     .width = 16,
@@ -4589,7 +4589,7 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Np1Matt = {
 };
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Np1Tabitha = {
     .tileTag = TAG_NONE,
-    .paletteTag = OBJ_EVENT_PAL_TAG_NP1_TABITHA,
+    .paletteTag = OBJ_EVENT_PAL_TAG_NP1_MAGMA,
     .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
     .size = 256,
     .width = 16,
@@ -4607,7 +4607,7 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Np1Tabitha = {
 };
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Np1Courtney = {
     .tileTag = TAG_NONE,
-    .paletteTag = OBJ_EVENT_PAL_TAG_NP1_COURTNEY,
+    .paletteTag = OBJ_EVENT_PAL_TAG_NP1_MAGMA,
     .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
     .size = 256,
     .width = 16,
