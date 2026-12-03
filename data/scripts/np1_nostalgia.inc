@@ -954,8 +954,10 @@ LilycoveCity_PokemonTrainerFanClub_Text_WeDiscussStrongestTrainers:
 	.string "of POKéMON battles.\p"
 	.string "We discuss who we consider to be\n"
 	.string "the strongest of all TRAINERS.\p"
-	.string "If you were to become famous,\n"
-	.string "we might even become your fans!$"
+	.string "And now the KANTO CHAMPION walks\n"
+	.string "into our club!\p"
+	.string "Beat the HOENN LEAGUE, and we\n"
+	.string "might even become your fans!$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_LittleGirlStevenFan:
 	.string "STEVEN is really cool…\p"
@@ -966,9 +968,9 @@ LilycoveCity_PokemonTrainerFanClub_Text_NinjaBoyStevenFan:
 	.string "I want to shake hands with my hero.$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_BoyStevenFan:
-	.string "You're a pretty decent TRAINER,\n"
-	.string "I think.\p"
-	.string "But I also think that STEVEN\n"
+	.string "You're the KANTO CHAMPION,\n"
+	.string "I know.\p"
+	.string "But here in HOENN, I think STEVEN\n"
 	.string "is number one right now.\p"
 	.string "That's just my opinion.\n"
 	.string "Don't worry about it too much.$"
@@ -978,14 +980,16 @@ LilycoveCity_PokemonTrainerFanClub_Text_WomanStevenFan:
 	.string "STEVEN is the standout.\p"
 	.string "That toughness, it's simply not\n"
 	.string "normal.\p"
-	.string "You're doing okay, but you're not\n"
-	.string "in the same class as STEVEN.$"
+	.string "A CHAMPION from KANTO, you say?\n"
+	.string "Well, STEVEN is in a class of\l"
+	.string "his own.$"
 
 LilycoveCity_PokemonTrainerFanClub_Text_HaventRealizedPotential:
-	.string "Yes, I see strength in your eyes.\p"
+	.string "Yes, I see a CHAMPION's strength\n"
+	.string "in your eyes.\p"
 	.string "But!\p"
-	.string "You still haven't realized your\n"
-	.string "potential.$"
+	.string "HOENN has yet to see what you\n"
+	.string "can really do.$"
 
 @ ---- after the Hoenn League: the player's fans (Emerald's "you're our favourite" lines)
 LilycoveCity_PokemonTrainerFanClub_Text_ImPullingForYou:
