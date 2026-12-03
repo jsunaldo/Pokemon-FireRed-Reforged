@@ -12,4 +12,15 @@ bool8 FieldTool_HasForMove(u16 move);
 u8 FieldTool_GetLeadMon(void);
 void FieldTool_GrantMissing(void);
 
+// "Tool only" tracking. gFieldToolItem is the key item doing the field move when no
+// party Pokemon knows it (0 = a real Pokemon is doing it). Every entry point that
+// can start a field move sets or clears it before anything reads it: checkpartymove,
+// FieldUseFunc_FieldTool and the party menu's field-move cursor callback.
+extern u16 gFieldToolItem;
+extern bool8 gFieldToolAnnounce; // bag use: announce "{PLAYER} used the X!" before the effect
+u16 FieldTool_GetItemForMove(u16 move);
+void FieldTool_Clear(void);
+void FieldTool_BufferUsedMessage(void);
+void FieldTool_ClearAnnounce(void);
+
 #endif // GUARD_FIELD_TOOLS_H

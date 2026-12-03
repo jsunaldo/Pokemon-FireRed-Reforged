@@ -19,6 +19,8 @@
 #include "party_menu.h"
 #include "quest_log.h"
 #include "script.h"
+#include "field_tools.h"
+#include "event_scripts.h"
 #include "special_field_anim.h"
 #include "task.h"
 #include "trainer_pokemon_sprites.h"
@@ -1085,6 +1087,16 @@ static void Task_UseFly(u8 taskId)
     if (task->data[0] == 0)
     {
         if (!IsWeatherNotFadingIn())
+            return;
+        if (gFieldToolItem != 0 && gFieldToolAnnounce == FALSE && task->data[1] == 0)
+        {
+            // FLY WHISTLE: "{PLAYER} used the FLY WHISTLE!" before taking off.
+            task->data[1] = 1;
+            gFieldToolAnnounce = TRUE; // reused as "message pending"; the script clears it
+            ScriptContext_SetupScript(EventScript_FlyToolAnnounce);
+            return;
+        }
+        if (gFieldToolAnnounce)
             return;
         gFieldEffectArguments[0] = GetCursorSelectionMonId();
         if ((int)gFieldEffectArguments[0] >= PARTY_SIZE)
@@ -2588,6 +2600,14 @@ u32 FldEff_FieldMoveShowMon(void)
 
 u32 FldEff_FieldMoveShowMonInit(void)
 {
+    if (gFieldToolItem != 0)
+    {
+        // A key item (MACHETE, RAFT, ...) is doing the move, not a Pokemon: no cut-in.
+        // Callers wait for FLDEFF_FIELD_MOVE_SHOW_MON to leave the active list, and it
+        // never entered it, so they carry on at once.
+        FieldEffectActiveListRemove(FLDEFF_FIELD_MOVE_SHOW_MON_INIT);
+        return 0;
+    }
     u32 r6 = gFieldEffectArguments[0] & 0x80000000;
     u8 partyIdx = gFieldEffectArguments[0];
     gFieldEffectArguments[0] = GetMonData(&gPlayerParty[partyIdx], MON_DATA_SPECIES);
@@ -3012,8 +3032,11 @@ static void UseSurfEffect_2(struct Task *task)
     objectEvent = &gObjectEvents[gPlayerAvatar.objectEventId];
     if (!ObjectEventIsMovementOverridden(objectEvent) || ObjectEventClearHeldMovementIfFinished(objectEvent))
     {
-        StartPlayerAvatarSummonMonForFieldMoveAnim();
-        ObjectEventSetHeldMovement(objectEvent, MOVEMENT_ACTION_START_ANIM_IN_DIRECTION);
+        if (gFieldToolItem == 0) // the tool needs no "throw a Poke Ball" pose
+        {
+            StartPlayerAvatarSummonMonForFieldMoveAnim();
+            ObjectEventSetHeldMovement(objectEvent, MOVEMENT_ACTION_START_ANIM_IN_DIRECTION);
+        }
         task->data[0]++;
     }
 }
@@ -3233,8 +3256,11 @@ static void FlyOutFieldEffect_FieldMovePose(struct Task *task)
         task->tAvatarFlags = gPlayerAvatar.flags;
         gPlayerAvatar.preventStep = TRUE;
         SetPlayerAvatarStateMask(PLAYER_AVATAR_FLAG_ON_FOOT);
-        StartPlayerAvatarSummonMonForFieldMoveAnim();
-        ObjectEventSetHeldMovement(objectEvent, MOVEMENT_ACTION_START_ANIM_IN_DIRECTION);
+        if (gFieldToolItem == 0) // the tool needs no "throw a Poke Ball" pose
+        {
+            StartPlayerAvatarSummonMonForFieldMoveAnim();
+            ObjectEventSetHeldMovement(objectEvent, MOVEMENT_ACTION_START_ANIM_IN_DIRECTION);
+        }
         task->tState++;
     }
 }

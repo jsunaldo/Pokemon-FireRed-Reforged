@@ -2,6 +2,8 @@
 #include "field_tools.h"
 #include "event_data.h"
 #include "item.h"
+#include "string_util.h"
+#include "strings.h"
 #include "pokemon.h"
 #include "constants/flags.h"
 #include "constants/items.h"
@@ -20,6 +22,9 @@ static const u16 sFieldToolHmFlags[NUM_FIELD_TOOLS] =
     FLAG_GOT_HM05, FLAG_GOT_HM01, FLAG_GOT_HM02, FLAG_GOT_HM04, FLAG_GOT_HM03, FLAG_GOT_HM06,
     FLAG_HIDE_FOUR_ISLAND_ICEFALL_CAVE_1F_HM07,
 };
+
+EWRAM_DATA u16 gFieldToolItem = 0;
+EWRAM_DATA bool8 gFieldToolAnnounce = FALSE;
 
 u16 FieldTool_GetItem(u8 fieldMove)
 {
@@ -64,5 +69,44 @@ void FieldTool_GrantMissing(void)
     {
         if (FlagGet(sFieldToolHmFlags[i]) && !CheckBagHasItem(FieldTool_GetItem(i), 1))
             AddBagItem(FieldTool_GetItem(i), 1);
+    }
+}
+
+// The tool item that would do this move, or 0.
+u16 FieldTool_GetItemForMove(u16 move)
+{
+    u8 i;
+
+    for (i = 0; i < NUM_FIELD_TOOLS; i++)
+    {
+        if (sFieldToolMoves[i] == move)
+            return FieldTool_GetItem(i);
+    }
+    return 0;
+}
+
+void FieldTool_Clear(void)
+{
+    gFieldToolItem = 0;
+    gFieldToolAnnounce = FALSE;
+}
+
+// Script special. VAR_RESULT = TRUE when the tool (not a Pokemon) is doing the field
+// move; STR_VAR_2 then holds the tool's name for "{PLAYER} used the {STR_VAR_2}!".
+void FieldTool_ClearAnnounce(void)
+{
+    gFieldToolAnnounce = FALSE;
+}
+
+void FieldTool_BufferUsedMessage(void)
+{
+    if (gFieldToolItem != 0)
+    {
+        StringCopy(gStringVar2, ItemId_GetName(gFieldToolItem));
+        gSpecialVar_Result = TRUE;
+    }
+    else
+    {
+        gSpecialVar_Result = FALSE;
     }
 }

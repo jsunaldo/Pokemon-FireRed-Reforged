@@ -486,4 +486,7 @@ gSpecials::
 	def_special RotatingGate_InitPuzzleAndGraphics
 	def_special ReviveFaintedPartyAfterLabBattle
 	def_special HideFollowerPokemon
+	def_special FieldTool_BufferUsedMessage
+	def_special FieldTool_RunPostMenuCallback
+	def_special FieldTool_ClearAnnounce
 gSpecialsEnd::

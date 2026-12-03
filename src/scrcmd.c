@@ -1785,6 +1785,7 @@ bool8 ScrCmd_checkpartymove(struct ScriptContext * ctx)
     u16 moveId = ScriptReadHalfword(ctx);
 
     gSpecialVar_Result = PARTY_SIZE;
+    FieldTool_Clear(); // a real Pokemon is the default; only the tool fallback below sets it
     for (i = 0; i < PARTY_SIZE; i++)
     {
         u16 species = GetMonData(&gPlayerParty[i], MON_DATA_SPECIES, NULL);
@@ -1797,7 +1798,7 @@ bool8 ScrCmd_checkpartymove(struct ScriptContext * ctx)
             break;
         }
     }
-    // HM replacement tool (MACHETE, RAFT, ...): the lead Pokemon does the animation.
+    // HM replacement tool (MACHETE, RAFT, ...): the lead Pokemon only stands in for the party index.
     if (gSpecialVar_Result == PARTY_SIZE && FieldTool_HasForMove(moveId))
     {
         i = FieldTool_GetLeadMon();
@@ -1805,6 +1806,7 @@ bool8 ScrCmd_checkpartymove(struct ScriptContext * ctx)
         {
             gSpecialVar_Result = i;
             gSpecialVar_0x8004 = GetMonData(&gPlayerParty[i], MON_DATA_SPECIES, NULL);
+            gFieldToolItem = FieldTool_GetItemForMove(moveId); // the tool, not the Pokemon, does it
         }
     }
     return FALSE;
