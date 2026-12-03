@@ -200,6 +200,7 @@ LittlerootTown_ProfessorBirchsLab_Text_RivalStub:
 LittlerootTown_ProfessorBirchsLab_EventScript_Birch::
 	lock
 	faceplayer
+	goto_if_set FLAG_NP1_STARTER_OWED, NP1_Lab_ReofferStarter
 	goto_if_set FLAG_HCAST_BIRCH_COOLDOWN, LittlerootTown_ProfessorBirchsLab_EventScript_BirchCooldown
 	goto_if_set FLAG_HCAST_BIRCH_MET, LittlerootTown_ProfessorBirchsLab_EventScript_BirchAgain
 	msgbox LittlerootTown_ProfessorBirchsLab_Text_BirchIntro, MSGBOX_YESNO

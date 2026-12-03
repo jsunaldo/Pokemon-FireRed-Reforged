@@ -29,9 +29,8 @@ def edit(m, objs=(), coords=()):
 NPC = "OBJ_EVENT_GFX_"
 # 1. Route 101: Birch, his bag, the Zigzagoon (Emerald positions) + Emerald's trigger tiles
 edit("Route101",
-     [obj(NPC + "HCAST_BIRCH", 9, 13, "MOVEMENT_TYPE_FACE_DOWN", "0x0", "FLAG_NP1_HIDE_R101_BIRCH", "LOCALID_NP1_R101_BIRCH"),
-      obj(NPC + "NP1_BIRCH_BAG", 7, 14, "MOVEMENT_TYPE_FACE_DOWN", "Route101_EventScript_BirchsBag", "FLAG_NP1_HIDE_R101_BAG", "LOCALID_NP1_R101_BAG"),
-      obj(NPC + "HRP_ZIGZAGOON", 10, 13, "MOVEMENT_TYPE_FACE_DOWN", "0x0", "FLAG_NP1_HIDE_R101_ZIGZAGOON", "LOCALID_NP1_R101_ZIGZAGOON")],
+     [obj(NPC + "HCAST_BIRCH", 9, 13, "MOVEMENT_TYPE_FACE_DOWN", "Route101_EventScript_BirchTalk", "FLAG_NP1_HIDE_R101_BIRCH", "LOCALID_NP1_R101_BIRCH"),
+      obj(NPC + "HRP_ZIGZAGOON", 10, 13, "MOVEMENT_TYPE_FACE_DOWN", "Route101_EventScript_ZigzagoonTalk", "FLAG_NP1_HIDE_R101_ZIGZAGOON", "LOCALID_NP1_R101_ZIGZAGOON")],
      [trig(10, 19, "VAR_NP1_ROUTE101_STATE", 1, "Route101_EventScript_StartBirchRescue"), trig(11, 19, "VAR_NP1_ROUTE101_STATE", 1, "Route101_EventScript_StartBirchRescue"),
       trig(10, 18, "VAR_NP1_ROUTE101_STATE", 2, "Route101_EventScript_PreventExitSouth"), trig(11, 18, "VAR_NP1_ROUTE101_STATE", 2, "Route101_EventScript_PreventExitSouth"),
       trig(6, 16, "VAR_NP1_ROUTE101_STATE", 2, "Route101_EventScript_PreventExitWest"), trig(6, 15, "VAR_NP1_ROUTE101_STATE", 2, "Route101_EventScript_PreventExitWest"),

@@ -16,19 +16,20 @@ def entry(label, who, where, when):
 out = ["# np1 review: nostalgia pack A (story replacements)\n\nBranch `np1`. Every new or changed line, every new team. `{PLAYER}` = the player's name; `{PLAYER}` may be 7 letters.\n\nFormat: who | where | when it appears, then the full text.\n"]
 def sec(t): out.append("\n## %s\n\n" % t)
 sec("1. Birch and the Zigzagoon, again (Route 101)")
-out.append("Trigger: FLAG_HCAST_LAB_DONE set (the Brendan & May tag battle in Birch's lab won) and FLAG_NP1_R101_DONE not yet set. Walk onto Route 101 from Littleroot (south edge, trigger tiles (10,19)/(11,19), Emerald's). One time only. Birch's lines never refer to Littleroot as the player's home. The starter fight uses a one-mon party (Lv 5 starter vs ZIGZAGOON Lv 2, as in Emerald); the player's real party is stashed and always restored. The player keeps the starter (Lv 5, nickname offered, goes to a box if the party is full).\n\n")
-for lab, who, when in [
- ("Route101_Text_HelpMe", "PROF. BIRCH (off screen)", "scene start"),
- ("Route101_Text_PleaseHelp", "PROF. BIRCH", "after the Zigzagoon chase"),
- ("Route101_Text_DontLeaveMe", "PROF. BIRCH", "if the player walks toward an exit during the scene (Emerald line)"),
- ("Route101_Text_BagIntro", "narration", "talking to Birch's bag"),
- ("Route101_Text_TakeThisOne", "narration", "after picking a POKé BALL (shows the POKéMON, YES/NO)"),
- ("Route101_Text_GoGo", "PROF. BIRCH", "before the fight"),
- ("Route101_Text_YouSavedMe", "PROF. BIRCH", "after the fight"),
- ("Route101_Text_NoRoomKeepBag", "PROF. BIRCH", "only if party and boxes are completely full"),
- ("Route101_Text_Farewell", "PROF. BIRCH", "after the starter is received")]:
-    out.append(entry(lab, who, "Route 101", when))
-out.append("Menu: TREECKO / TORCHIC / MUDKIP (new multichoice MULTICHOICE_NP1_STARTERS = 130). Fight: ZIGZAGOON Lv 2 vs the Lv 5 starter.\n")
+out.append("Trigger: FLAG_HCAST_LAB_DONE set (the Brendan & May tag battle in Birch's lab won) and FLAG_NP1_R101_DONE not yet set. Walk onto Route 101 from Littleroot (south edge, trigger tiles (10,19)/(11,19), Emerald's). One time only. Birch's lines never refer to Littleroot as the player's home.\n\nFlow: Emerald's Zigzagoon chase and exit blockers, unchanged. The player saves Birch with THEIR OWN party: a scripted wild battle vs ZIGZAGOON Lv 3 (Route 101's wild level), no party swap. Won or caught: Birch thanks the player, the screen fades, and the player is warped into Birch's lab (arrives at (6,5), directly below Birch at (6,4)). If the player runs (or the ZIGZAGOON flees): Birch says the exit-blocker line and the exits stay blocked; talking to Birch or to the ZIGZAGOON restarts the battle. If the player whites out: the scene stays pending (FLAG_NP1_R101_DONE unset) and re-arms on the next entry to Route 101.\n\nIn the lab: Birch's speech, then the player picks TREECKO / TORCHIC / MUDKIP (multichoice 130, POKéMON picture, YES/NO), receives it at Lv 5 (same level as Steven's Beldum), nickname prompt, goes to a box if the party is full (randomizer-aware, as before). If party AND boxes are full, Birch keeps it (FLAG_NP1_STARTER_OWED stays set) and talking to him re-offers the choice until received. FLAG_NP1_R101_DONE is set once the lab scene starts, so the Route 101 trigger never fires again. Afterwards Birch's normal lab dialogue resumes.\n\n")
+for lab, who, where, when in [
+ ("Route101_Text_HelpMe", "PROF. BIRCH (off screen)", "Route 101", "scene start"),
+ ("Route101_Text_PleaseHelp", "PROF. BIRCH", "Route 101", "after the Zigzagoon chase (then the wild battle starts)"),
+ ("Route101_Text_DontLeaveMe", "PROF. BIRCH", "Route 101", "if the player walks toward an exit during the scene (Emerald line), and after running from / losing track of the ZIGZAGOON"),
+ ("Route101_Text_ThankYou", "PROF. BIRCH", "Route 101", "after the win or catch, before the fade and warp"),
+ ("NP1_Lab_Text_Thanks", "PROF. BIRCH", "Birch's lab", "first speech; the starter menu opens at the end"),
+ ("NP1_Lab_Text_PickAgain", "PROF. BIRCH", "Birch's lab", "after answering NO at the confirm (fragment of the line above)"),
+ ("NP1_Lab_Text_TakeThisOne", "narration", "Birch's lab", "after picking a POKéMON (shows it, YES/NO)"),
+ ("NP1_Lab_Text_AfterReceiving", "PROF. BIRCH", "Birch's lab", "after the starter is received"),
+ ("NP1_Lab_Text_NoRoom", "PROF. BIRCH", "Birch's lab", "only if party and boxes are completely full"),
+ ("NP1_Lab_Text_Reoffer", "PROF. BIRCH", "Birch's lab", "talking to him while the starter is still owed")]:
+    out.append(entry(lab, who, where, when))
+out.append("Menu: TREECKO / TORCHIC / MUDKIP (new multichoice MULTICHOICE_NP1_STARTERS = 130). Wild battle: ZIGZAGOON Lv 3 vs the player's own party.\n")
 
 sec("2. Ex-grunts with new jobs")
 out.append("Talk to them, YES/NO for the battle \"for old times' sake\". One-time battles (trainer flag), route-scaled like Hoenn route trainers (top mon = 73 + Hoenn badges, Hard Mode capped; the lower mon keeps its Emerald level gap). Always there (no gating).\n\n")
@@ -101,10 +102,10 @@ for who, a, b in pairs:
     out.append("**%s** | Lilycove Trainer Fan Club\n\nBefore the Hoenn League:\n\n%s\n\nAfter the Hoenn League:\n\n%s\n\n" % (who, T("LilycoveCity_PokemonTrainerFanClub_Text_" + a), T("LilycoveCity_PokemonTrainerFanClub_Text_" + b)))
 out.append("Changed from Emerald: Pokefan M's after-line (\"You've surpassed your own father in every regard!\" would imply the player is Norman's child) now says \"all of us\". The Lass's old Brawly line is gone (before the League she is a Steven fan like the others).\n")
 sec("Appendix: ids, flags, reclaimed graphics")
-out.append("""- Flags FLAG_EXT_GENERAL(640..646), vars VAR_EXT(246) VAR_NP1_ROUTE101_STATE and VAR_EXT(247) VAR_NP1_OLDMAN_TALE (include/constants/flags_np1.h).
+out.append("""- Flags FLAG_EXT_GENERAL(640..647; 642 retired) incl. FLAG_NP1_STARTER_OWED = 647, vars VAR_EXT(246) VAR_NP1_ROUTE101_STATE and VAR_EXT(247) VAR_NP1_OLDMAN_TALE (include/constants/flags_np1.h).
 - Trainers 2510..2516 (include/constants/opponents_np1.h). Route-style (list for the route_peak_table regen): 2510-2513 (the four ex-grunts). HCAST-style: 2514-2516 (admins).
-- Multichoice id 130 (MULTICHOICE_NP1_STARTERS), specials NP1_BeginStarterBattle / NP1_RestorePartyAfterStarterBattle appended to data/specials.inc.
-- Object gfx: new 236 (Birch's bag), 237 (Aqua grunt M), 238 (Magma grunt M); RECLAIMED 67 (was UNUSED_MALE_RECEPTIONIST -> Aqua grunt F), 104 (TRAINER_TIPS -> Magma grunt F), 148 (DEOXYS_D -> Matt), 149 (DEOXYS_A -> Tabitha), 21 (SITTING_BOY -> Courtney). NUM_OBJ_EVENT_GFX is now 239.
+- Multichoice id 130 (MULTICHOICE_NP1_STARTERS). VAR_NP1_ROUTE101_STATE values: 0 idle, 1 pending, 2 running, 4 lab thank-you scene (lab ON_FRAME_TABLE).
+- Object gfx: new 236 (Birch's bag, now unused), 237 (Aqua grunt M), 238 (Magma grunt M); RECLAIMED 67 (was UNUSED_MALE_RECEPTIONIST -> Aqua grunt F), 104 (TRAINER_TIPS -> Magma grunt F), 148 (DEOXYS_D -> Matt), 149 (DEOXYS_A -> Tabitha), 21 (SITTING_BOY -> Courtney). NUM_OBJ_EVENT_GFX is now 239.
   Proof (grep of data/, src/, include/, tools_hns/, tools/, asm/ at the base commit 05ca378b5): each of those five OBJ_EVENT_GFX_* names appeared only in its #define, in object_event_graphics_info_pointers.h (the table) and, for the text-colour table, as a comment in src/dynamic_placeholder_text_util.c; zero map.json objects, zero scripts, no numeric VAR_OBJ_GFX_ID use, and none is a player avatar. (scratchpad/nostalgia/gfxrefs.py is the scan.) The old info structs and picture data stay in the tree as dead, unreferenced data.
 - Palette tags 0x1190 (bag), 0x1191 (Aqua: grunt M/F + Matt share one palette), 0x1192 (Magma: grunt M/F + Tabitha + Courtney share one); OBJ_EVENT_PAL_TAG_ACE_LAST moved to 0x1192.
 """)

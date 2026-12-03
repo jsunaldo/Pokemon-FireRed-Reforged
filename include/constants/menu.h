@@ -109,7 +109,7 @@
 
 #define MULTICHOICE_MAUVILLE_TM_PRIZES                        99 // Mauville Game Corner TM prizes
 
-#define MULTICHOICE_NP1_STARTERS                              130 // np1: Birch's bag on Route 101 (Treecko / Torchic / Mudkip)
+#define MULTICHOICE_NP1_STARTERS                              130 // np1: Birch's lab starter gift (Treecko / Torchic / Mudkip)
 // v3 nostalgia pack B (np2): Mr. Briney's ferry destination menus (one per dock, so the dock you are at is not listed)
 #define MULTICHOICE_NP2_BRINEY_R104                           140 // at Route 104: Dewford / Route 109 / Cancel
 #define MULTICHOICE_NP2_BRINEY_DEWFORD                        141 // at Dewford: Route 104 / Route 109 / Cancel

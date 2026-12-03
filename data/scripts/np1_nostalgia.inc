@@ -1,5 +1,5 @@
 @ np1 nostalgia pack A: story replacements for Emerald scenes. Hand-written (no generator). Branch np1.
-@   1. Birch and the Zigzagoon, again (Route 101)        Emerald scene, Birch's bag, Lv 5 starter fight; one time only
+@   1. Birch and the Zigzagoon, again (Route 101)        Emerald scene; the player saves Birch with their own party (Lv 3 ZIGZAGOON), Birch thanks them in his lab and gifts a Lv 5 starter; one time only
 @   2. Ex-grunts with new jobs (Slateport Harbor, Mt. Chimney Cable Car Station, Lavaridge Town hot springs)
 @   3. Reformed admins: Matt (Slateport Harbor), Tabitha (Lavaridge hot springs), Courtney (Meteor Falls), after the Hoenn League
 @   4. Mauville storyteller (Mauville Pokemon Center 1F)
@@ -8,24 +8,21 @@
 
 @ ---------------------------------------------------------------- 1. Birch and the Zigzagoon (Route 101)
 @ Pending when the lab tag battle was won (FLAG_HCAST_LAB_DONE) and the scene has not been played (FLAG_NP1_R101_DONE).
-@ VAR_NP1_ROUTE101_STATE: 0 idle, 1 pending (OnTransition), 2 running (exit blockers). Re-set to 1 on every entry while pending,
-@ so a whiteout or reset mid-scene just re-arms the scene.
+@ VAR_NP1_ROUTE101_STATE: 0 idle, 1 pending (OnTransition), 2 running (exit blockers), 4 won: Birch's lab runs the thank-you scene.
+@ Re-set to 1 on every entry while pending, so a whiteout or reset mid-scene just re-arms the scene.
 Route101_OnTransition::
 	goto_if_set FLAG_NP1_R101_DONE, NP1_Route101_Idle
 	goto_if_unset FLAG_HCAST_LAB_DONE, NP1_Route101_Idle
 	setvar VAR_NP1_ROUTE101_STATE, 1
 	setobjectxyperm LOCALID_NP1_R101_BIRCH, 9, 13
-	setobjectxyperm LOCALID_NP1_R101_BAG, 7, 14
 	setobjectxyperm LOCALID_NP1_R101_ZIGZAGOON, 10, 13
 	clearflag FLAG_NP1_HIDE_R101_BIRCH
-	clearflag FLAG_NP1_HIDE_R101_BAG
 	clearflag FLAG_NP1_HIDE_R101_ZIGZAGOON
 	end
 
 NP1_Route101_Idle::
 	setvar VAR_NP1_ROUTE101_STATE, 0
 	setflag FLAG_NP1_HIDE_R101_BIRCH
-	setflag FLAG_NP1_HIDE_R101_BAG
 	setflag FLAG_NP1_HIDE_R101_ZIGZAGOON
 	end
 
@@ -50,7 +47,45 @@ Route101_EventScript_StartBirchRescue::
 	msgbox Route101_Text_PleaseHelp, MSGBOX_DEFAULT
 	closemessage
 	setvar VAR_NP1_ROUTE101_STATE, 2
+	goto Route101_EventScript_ZigzagoonBattle
+	end
+
+@ Scripted wild battle with the player's OWN party. Won or caught: the scene moves on. Ran / it fled / drew: Birch calls out and the
+@ battle restarts whenever the player talks to Birch or the ZIGZAGOON (the exit blockers keep them on the scene meanwhile).
+@ Whiteout: the engine warps to the POKéMON CENTER; the scene stays pending (state is re-set to 1 on the next entry, DONE unset).
+Route101_EventScript_ZigzagoonBattle::
+	setwildbattle SPECIES_ZIGZAGOON, 3
+	dowildbattle
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_eq VAR_RESULT, B_OUTCOME_WON, Route101_EventScript_BirchSaved
+	goto_if_eq VAR_RESULT, B_OUTCOME_CAUGHT, Route101_EventScript_BirchSaved
+	msgbox Route101_Text_DontLeaveMe, MSGBOX_DEFAULT
+	closemessage
 	releaseall
+	end
+
+Route101_EventScript_BirchTalk::
+	lock
+	faceplayer
+	msgbox Route101_Text_DontLeaveMe, MSGBOX_DEFAULT
+	closemessage
+	goto Route101_EventScript_ZigzagoonBattle
+	end
+
+Route101_EventScript_ZigzagoonTalk::
+	lock
+	goto Route101_EventScript_ZigzagoonBattle
+	end
+
+Route101_EventScript_BirchSaved::
+	removeobject LOCALID_NP1_R101_ZIGZAGOON
+	msgbox Route101_Text_ThankYou, MSGBOX_DEFAULT
+	closemessage
+	fadescreen FADE_TO_BLACK
+	removeobject LOCALID_NP1_R101_BIRCH
+	setvar VAR_NP1_ROUTE101_STATE, 4
+	warp MAP_LITTLEROOT_TOWN_PROFESSOR_BIRCHS_LAB, 6, 5
+	waitstate
 	end
 
 Route101_EventScript_PreventExitSouth::
@@ -79,107 +114,6 @@ Route101_EventScript_PreventExitNorth::
 	waitmovement 0
 	releaseall
 	end
-
-Route101_EventScript_BirchsBag::
-	lock
-	faceplayer
-	fadescreen FADE_TO_BLACK
-	removeobject LOCALID_NP1_R101_ZIGZAGOON
-	setobjectxy LOCALID_PLAYER, 6, 13
-	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterLeft
-	waitmovement 0
-	fadescreen FADE_FROM_BLACK
-Route101_EventScript_StarterMenu::
-	message Route101_Text_BagIntro
-	waitmessage
-	multichoice 0, 0, MULTICHOICE_NP1_STARTERS, FALSE
-	switch VAR_RESULT
-	case 0, Route101_EventScript_PickTreecko
-	case 1, Route101_EventScript_PickTorchic
-	case 2, Route101_EventScript_PickMudkip
-	goto Route101_EventScript_StarterMenu
-	end
-
-Route101_EventScript_PickTreecko::
-	setvar VAR_TEMP_2, SPECIES_TREECKO
-	goto Route101_EventScript_ConfirmStarter
-
-Route101_EventScript_PickTorchic::
-	setvar VAR_TEMP_2, SPECIES_TORCHIC
-	goto Route101_EventScript_ConfirmStarter
-
-Route101_EventScript_PickMudkip::
-	setvar VAR_TEMP_2, SPECIES_MUDKIP
-	goto Route101_EventScript_ConfirmStarter
-
-@ VAR_TEMP_2 = vanilla species (what givemon wants), VAR_TEMP_1 = species the randomizer will really hand over
-Route101_EventScript_ConfirmStarter::
-	copyvar VAR_0x8004, VAR_TEMP_2
-	special Randomizer_PreviewGift
-	copyvar VAR_TEMP_1, VAR_0x8004
-	showmonpic VAR_TEMP_1, 10, 3
-	msgbox Route101_Text_TakeThisOne, MSGBOX_YESNO
-	hidemonpic
-	goto_if_eq VAR_RESULT, NO, Route101_EventScript_StarterMenu
-	msgbox Route101_Text_GoGo, MSGBOX_DEFAULT
-	closemessage
-	copyvar VAR_0x8004, VAR_TEMP_1
-	special NP1_BeginStarterBattle
-	setwildbattle SPECIES_ZIGZAGOON, 2
-	dowildbattle
-	special NP1_RestorePartyAfterStarterBattle
-	applymovement LOCALID_NP1_R101_BIRCH, Route101_Movement_BirchApproachPlayer
-	waitmovement 0
-	msgbox Route101_Text_YouSavedMe, MSGBOX_DEFAULT
-	givemon VAR_TEMP_2, 5
-	copyvar VAR_0x8005, VAR_RESULT
-	goto_if_eq VAR_0x8005, 2, Route101_EventScript_NoRoomForStarter
-	bufferspeciesname STR_VAR_1, VAR_TEMP_1
-	playfanfare MUS_LEVEL_UP
-	message Text_PlayerObtainedTheMon
-	waitmessage
-	waitfanfare
-	msgbox Text_GiveNicknameToThisMon, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, NO, Route101_EventScript_StarterNamed
-	goto_if_eq VAR_0x8005, 1, Route101_EventScript_NameStarterInBox
-	call EventScript_GetGiftMonPartySlot
-	call EventScript_ChangePokemonNickname
-	goto Route101_EventScript_StarterNamed
-
-Route101_EventScript_NameStarterInBox::
-	call EventScript_NameReceivedBoxMon
-Route101_EventScript_StarterNamed::
-	goto_if_eq VAR_0x8005, 1, Route101_EventScript_StarterSentToPC
-	goto Route101_EventScript_Finish
-
-Route101_EventScript_StarterSentToPC::
-	call EventScript_TransferredToPC
-	goto Route101_EventScript_Finish
-
-Route101_EventScript_NoRoomForStarter::
-	msgbox Text_NoMoreRoomForPokemon, MSGBOX_DEFAULT
-	msgbox Route101_Text_NoRoomKeepBag, MSGBOX_DEFAULT
-	@ no room anywhere: nothing is lost. The exit blockers drop (state 3), the scene stays pending (FLAG_NP1_R101_DONE unset),
-	@ the bag stays, and the scene re-arms on the next visit to the route once the player has made room.
-	setvar VAR_NP1_ROUTE101_STATE, 3
-	release
-	end
-
-Route101_EventScript_Finish::
-	msgbox Route101_Text_Farewell, MSGBOX_DEFAULT
-	closemessage
-	fadescreen FADE_TO_BLACK
-	removeobject LOCALID_NP1_R101_BIRCH
-	removeobject LOCALID_NP1_R101_BAG
-	setflag FLAG_NP1_R101_DONE
-	setvar VAR_NP1_ROUTE101_STATE, 0
-	fadescreen FADE_FROM_BLACK
-	release
-	end
-
-Route101_Movement_BirchApproachPlayer:
-	walk_right
-	step_end
 
 Route101_Movement_PreventExitSouth:
 	walk_up
@@ -303,53 +237,154 @@ Route101_Text_HelpMe:
 	.string "H-help me!$"
 
 Route101_Text_PleaseHelp:
-	.string "Hello! You over there!\n"
-	.string "{PLAYER}?!\p"
+	.string "PROF. BIRCH: Hello! You over\n"
+	.string "there! {PLAYER}?!\p"
 	.string "Not again! Why is it always this\n"
 	.string "route?!\p"
-	.string "Please, help! In my BAG!\n"
-	.string "There's a POKé BALL!$"
+	.string "Please, help! Your POKéMON, quick!$"
 
 Route101_Text_DontLeaveMe:
 	.string "Wh-Where are you going?!\n"
 	.string "Don't leave me like this!$"
 
-Route101_Text_BagIntro:
-	.string "PROF. BIRCH's BAG.\n"
-	.string "Three POKé BALLS are inside.\p"
-	.string "Which POKéMON will you take?$"
+Route101_Text_ThankYou:
+	.string "PROF. BIRCH: Whew…\n"
+	.string "Thank you, {PLAYER}!\p"
+	.string "Come back to my LAB with me. I\n"
+	.string "can't thank you properly out here.$"
 
-Route101_Text_TakeThisOne:
-	.string "Take this one?\n"
-	.string "It will fight the ZIGZAGOON.$"
+@ ---------------------------------------------------------------- 1b. Birch's lab: the thank-you and the starter gift
+@ Frame script of the lab (state 4, set by Route101_EventScript_BirchSaved just before the warp). The player arrives at (6,5), right
+@ under Birch (6,4). FLAG_NP1_R101_DONE is set here, after the warp, so the Route 101 trigger can never fire again.
+@ FLAG_NP1_STARTER_OWED stays set until the starter is actually received (party or box); Birch's normal talk re-offers it meanwhile.
+NP1_Lab_ThankYouScene::
+	lockall
+	setvar VAR_NP1_ROUTE101_STATE, 0
+	setflag FLAG_NP1_R101_DONE
+	setflag FLAG_NP1_STARTER_OWED
+	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterUp
+	waitmovement 0
+	turnobject LOCALID_HCAST_BIRCH, DIR_SOUTH
+	message NP1_Lab_Text_Thanks
+	waitmessage
+	goto NP1_Lab_StarterMenu
+	end
 
-Route101_Text_GoGo:
-	.string "PROF. BIRCH: Your own POKéMON\n"
-	.string "would flatten the poor thing!\p"
-	.string "Quick, send out that little one!$"
+NP1_Lab_ReofferStarter::
+	message NP1_Lab_Text_Reoffer
+	waitmessage
+NP1_Lab_StarterMenu::
+	multichoice 0, 0, MULTICHOICE_NP1_STARTERS, FALSE
+	switch VAR_RESULT
+	case 0, NP1_Lab_PickTreecko
+	case 1, NP1_Lab_PickTorchic
+	case 2, NP1_Lab_PickMudkip
+	goto NP1_Lab_StarterMenuAgain
+	end
 
-Route101_Text_YouSavedMe:
-	.string "PROF. BIRCH: Whew…\p"
-	.string "I was in the tall grass studying\n"
-	.string "wild POKéMON when I was jumped.\l"
-	.string "Again.\p"
-	.string "You saved me.\n"
-	.string "Thanks a lot!\p"
-	.string "Please, keep that POKéMON. It's\n"
-	.string "the least an old professor can do.$"
+NP1_Lab_StarterMenuAgain::
+	message NP1_Lab_Text_PickAgain
+	waitmessage
+	goto NP1_Lab_StarterMenu
+	end
 
-Route101_Text_NoRoomKeepBag:
-	.string "PROF. BIRCH: Oh dear, your BOX is\n"
-	.string "completely full!\p"
-	.string "Make some room at a POKéMON CENTER\n"
-	.string "and take the POKé BALL from my BAG\l"
-	.string "again. I'll wait right here.$"
+NP1_Lab_PickTreecko::
+	setvar VAR_TEMP_2, SPECIES_TREECKO
+	goto NP1_Lab_ConfirmStarter
 
-Route101_Text_Farewell:
-	.string "PROF. BIRCH: And do drop by my LAB\n"
-	.string "in LITTLEROOT TOWN again.\p"
-	.string "I owe you far more than one\n"
-	.string "POKéMON. See you, {PLAYER}!$"
+NP1_Lab_PickTorchic::
+	setvar VAR_TEMP_2, SPECIES_TORCHIC
+	goto NP1_Lab_ConfirmStarter
+
+NP1_Lab_PickMudkip::
+	setvar VAR_TEMP_2, SPECIES_MUDKIP
+	goto NP1_Lab_ConfirmStarter
+
+@ VAR_TEMP_2 = vanilla species (what givemon wants), VAR_TEMP_1 = species the randomizer will really hand over
+NP1_Lab_ConfirmStarter::
+	copyvar VAR_0x8004, VAR_TEMP_2
+	special Randomizer_PreviewGift
+	copyvar VAR_TEMP_1, VAR_0x8004
+	showmonpic VAR_TEMP_1, 10, 3
+	msgbox NP1_Lab_Text_TakeThisOne, MSGBOX_YESNO
+	hidemonpic
+	goto_if_eq VAR_RESULT, NO, NP1_Lab_StarterMenuAgain
+	givemon VAR_TEMP_2, 5
+	copyvar VAR_0x8005, VAR_RESULT
+	goto_if_eq VAR_0x8005, 2, NP1_Lab_NoRoomForStarter
+	clearflag FLAG_NP1_STARTER_OWED
+	bufferspeciesname STR_VAR_1, VAR_TEMP_1
+	playfanfare MUS_LEVEL_UP
+	message Text_PlayerObtainedTheMon
+	waitmessage
+	waitfanfare
+	msgbox Text_GiveNicknameToThisMon, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, NP1_Lab_StarterNamed
+	goto_if_eq VAR_0x8005, 1, NP1_Lab_NameStarterInBox
+	call EventScript_GetGiftMonPartySlot
+	call EventScript_ChangePokemonNickname
+	goto NP1_Lab_StarterNamed
+
+NP1_Lab_NameStarterInBox::
+	call EventScript_NameReceivedBoxMon
+NP1_Lab_StarterNamed::
+	goto_if_eq VAR_0x8005, 1, NP1_Lab_StarterSentToPC
+	goto NP1_Lab_StarterDone
+
+NP1_Lab_StarterSentToPC::
+	call EventScript_TransferredToPC
+NP1_Lab_StarterDone::
+	msgbox NP1_Lab_Text_AfterReceiving, MSGBOX_DEFAULT
+	closemessage
+	turnobject LOCALID_HCAST_BIRCH, DIR_SOUTH
+	releaseall
+	end
+
+NP1_Lab_NoRoomForStarter::
+	msgbox NP1_Lab_Text_NoRoom, MSGBOX_DEFAULT
+	closemessage
+	turnobject LOCALID_HCAST_BIRCH, DIR_SOUTH
+	releaseall
+	end
+
+NP1_Lab_Text_Thanks:
+	.string "PROF. BIRCH: That's twice now a\n"
+	.string "TRAINER has saved me on that\l"
+	.string "route!\p"
+	.string "The first was BRENDAN. And now a\n"
+	.string "CHAMPION from KANTO, no less!\p"
+	.string "I was in the grass studying wild\n"
+	.string "POKéMON again. Old habits, I\l"
+	.string "suppose.\p"
+	.string "Please, let me thank you properly.\p"
+	.string "These are the POKéMON I give to\n"
+	.string "new TRAINERS here in HOENN.\p"
+	.string "Pick whichever one you like.\n"
+	.string "You've earned it.$"
+
+NP1_Lab_Text_PickAgain:
+	.string "Pick whichever one you like.$"
+
+NP1_Lab_Text_TakeThisOne:
+	.string "Take this one?$"
+
+NP1_Lab_Text_AfterReceiving:
+	.string "PROF. BIRCH: Raise it well,\n"
+	.string "{PLAYER}.\p"
+	.string "Even a CHAMPION can learn something\n"
+	.string "from a POKéMON at its very start.$"
+
+NP1_Lab_Text_NoRoom:
+	.string "PROF. BIRCH: Oh dear, your BOXES\n"
+	.string "are completely full!\p"
+	.string "Make some room at a POKéMON\n"
+	.string "CENTER, then come see me. I'll\l"
+	.string "keep it safe.$"
+
+NP1_Lab_Text_Reoffer:
+	.string "PROF. BIRCH: Ah, {PLAYER}! Have\n"
+	.string "you made some room?\p"
+	.string "Pick whichever one you like.$"
 
 @ ---------------------------------------------------------------- Hide-flag helpers (admins, after the Hoenn League)
 @ Each map's OnTransition calls one of these (hidden unless FLAG_HOENN_LEAGUE_CLEARED).

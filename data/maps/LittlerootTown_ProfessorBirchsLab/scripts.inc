@@ -1,6 +1,11 @@
 LittlerootTown_ProfessorBirchsLab_MapScripts::
 	map_script MAP_SCRIPT_ON_TRANSITION, LittlerootTown_ProfessorBirchsLab_OnTransition
+	map_script MAP_SCRIPT_ON_FRAME_TABLE, LittlerootTown_ProfessorBirchsLab_OnFrame
 	.byte 0
+
+LittlerootTown_ProfessorBirchsLab_OnFrame:
+	map_script_2 VAR_NP1_ROUTE101_STATE, 4, NP1_Lab_ThankYouScene
+	.2byte 0
 
 LittlerootTown_ProfessorBirchsLab_EventScript_Aide::
 	msgbox Hoenn_Text_NpcStub, MSGBOX_NPC
