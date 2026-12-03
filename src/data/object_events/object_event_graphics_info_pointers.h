@@ -107,6 +107,22 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Clipboard;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Meteorite;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_LaprasDoll;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_TrickHouseStatue;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_HrpZigzagoon;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_HrpSkitty;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_HrpAzumarill;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_HrpAzurill;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_HrpWingull;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_HrpKecleon;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_HrpPoochyena;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_HrpSkittyDoll;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_HrpSwabluDoll;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_HrpPichuDoll;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_HrpTreeckoDoll;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_HrpTorchicDoll;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_HrpMudkipDoll;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_HrpPikachuDoll;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_HrpVigorothBox;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_HrpVigorothAway;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Seagallop;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Snorlax;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Spearow;
@@ -439,4 +455,20 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_MAGMAR] = &gObjectEventGraphicsInfo_Magmar,
     [OBJ_EVENT_GFX_RHYDON] = &gObjectEventGraphicsInfo_Rhydon,
     [OBJ_EVENT_GFX_TRICK_HOUSE_STATUE] = &gObjectEventGraphicsInfo_TrickHouseStatue,
+    [OBJ_EVENT_GFX_HRP_ZIGZAGOON] = &gObjectEventGraphicsInfo_HrpZigzagoon,
+    [OBJ_EVENT_GFX_HRP_SKITTY] = &gObjectEventGraphicsInfo_HrpSkitty,
+    [OBJ_EVENT_GFX_HRP_AZUMARILL] = &gObjectEventGraphicsInfo_HrpAzumarill,
+    [OBJ_EVENT_GFX_HRP_AZURILL] = &gObjectEventGraphicsInfo_HrpAzurill,
+    [OBJ_EVENT_GFX_HRP_WINGULL] = &gObjectEventGraphicsInfo_HrpWingull,
+    [OBJ_EVENT_GFX_HRP_KECLEON] = &gObjectEventGraphicsInfo_HrpKecleon,
+    [OBJ_EVENT_GFX_HRP_POOCHYENA] = &gObjectEventGraphicsInfo_HrpPoochyena,
+    [OBJ_EVENT_GFX_HRP_SKITTY_DOLL] = &gObjectEventGraphicsInfo_HrpSkittyDoll,
+    [OBJ_EVENT_GFX_HRP_SWABLU_DOLL] = &gObjectEventGraphicsInfo_HrpSwabluDoll,
+    [OBJ_EVENT_GFX_HRP_PICHU_DOLL] = &gObjectEventGraphicsInfo_HrpPichuDoll,
+    [OBJ_EVENT_GFX_HRP_TREECKO_DOLL] = &gObjectEventGraphicsInfo_HrpTreeckoDoll,
+    [OBJ_EVENT_GFX_HRP_TORCHIC_DOLL] = &gObjectEventGraphicsInfo_HrpTorchicDoll,
+    [OBJ_EVENT_GFX_HRP_MUDKIP_DOLL] = &gObjectEventGraphicsInfo_HrpMudkipDoll,
+    [OBJ_EVENT_GFX_HRP_PIKACHU_DOLL] = &gObjectEventGraphicsInfo_HrpPikachuDoll,
+    [OBJ_EVENT_GFX_HRP_VIGOROTH_BOX] = &gObjectEventGraphicsInfo_HrpVigorothBox,
+    [OBJ_EVENT_GFX_HRP_VIGOROTH_AWAY] = &gObjectEventGraphicsInfo_HrpVigorothAway,
 };

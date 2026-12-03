@@ -2465,3 +2465,57 @@ static const struct SpriteFrameImage sPicTable_CastGold[] = {
 static const struct SpriteFrameImage sPicTable_TrickHouseStatue[] = {
     overworld_frame(gObjectEventPic_TrickHouseStatue, 2, 4, 0),
 };
+
+// v3.0 Hoenn restore (hr1)
+static const struct SpriteFrameImage sPicTable_HrpSkittyDoll[] = {
+    obj_frame_tiles(gObjectEventPic_HrpSkittyDoll),
+};
+
+static const struct SpriteFrameImage sPicTable_HrpSwabluDoll[] = {
+    obj_frame_tiles(gObjectEventPic_HrpSwabluDoll),
+};
+
+static const struct SpriteFrameImage sPicTable_HrpPichuDoll[] = {
+    obj_frame_tiles(gObjectEventPic_HrpPichuDoll),
+};
+
+static const struct SpriteFrameImage sPicTable_HrpTreeckoDoll[] = {
+    obj_frame_tiles(gObjectEventPic_HrpTreeckoDoll),
+};
+
+static const struct SpriteFrameImage sPicTable_HrpTorchicDoll[] = {
+    obj_frame_tiles(gObjectEventPic_HrpTorchicDoll),
+};
+
+static const struct SpriteFrameImage sPicTable_HrpMudkipDoll[] = {
+    obj_frame_tiles(gObjectEventPic_HrpMudkipDoll),
+};
+
+static const struct SpriteFrameImage sPicTable_HrpPikachuDoll[] = {
+    obj_frame_tiles(gObjectEventPic_HrpPikachuDoll),
+};
+
+static const struct SpriteFrameImage sPicTable_HrpVigorothBox[] = {
+    overworld_frame(gObjectEventPic_HrpVigoroth, 4, 4, 0),
+    overworld_frame(gObjectEventPic_HrpVigoroth, 4, 4, 0),
+    overworld_frame(gObjectEventPic_HrpVigoroth, 4, 4, 0),
+    overworld_frame(gObjectEventPic_HrpVigoroth, 4, 4, 1),
+    overworld_frame(gObjectEventPic_HrpVigoroth, 4, 4, 2),
+    overworld_frame(gObjectEventPic_HrpVigoroth, 4, 4, 1),
+    overworld_frame(gObjectEventPic_HrpVigoroth, 4, 4, 2),
+    overworld_frame(gObjectEventPic_HrpVigoroth, 4, 4, 1),
+    overworld_frame(gObjectEventPic_HrpVigoroth, 4, 4, 2),
+};
+
+static const struct SpriteFrameImage sPicTable_HrpVigorothAway[] = {
+    overworld_frame(gObjectEventPic_HrpVigoroth, 4, 4, 3),
+    overworld_frame(gObjectEventPic_HrpVigoroth, 4, 4, 3),
+    overworld_frame(gObjectEventPic_HrpVigoroth, 4, 4, 3),
+    overworld_frame(gObjectEventPic_HrpVigoroth, 4, 4, 4),
+    overworld_frame(gObjectEventPic_HrpVigoroth, 4, 4, 4),
+    overworld_frame(gObjectEventPic_HrpVigoroth, 4, 4, 4),
+    overworld_frame(gObjectEventPic_HrpVigoroth, 4, 4, 4),
+    overworld_frame(gObjectEventPic_HrpVigoroth, 4, 4, 4),
+    overworld_frame(gObjectEventPic_HrpVigoroth, 4, 4, 4),
+};
+

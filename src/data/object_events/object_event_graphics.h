@@ -370,3 +370,21 @@ const u16 gObjectEventPal_CastSilver[] = INCBIN_U16("graphics/object_events/pale
 const u16 gObjectEventPic_CastGold[] = INCBIN_U16("graphics/object_events/pics/people/cast_gold.4bpp");
 const u16 gObjectEventPal_CastGold[] = INCBIN_U16("graphics/object_events/palettes/cast_gold.gbapal");
 const u32 gObjectEventPic_TrickHouseStatue[] = INCBIN_U32("graphics/object_events/pics/misc/trick_house_statue.4bpp");
+
+// v3.0 Hoenn restore (hr1)
+const u32 gObjectEventPic_HrpSkittyDoll[] = INCBIN_U32("graphics/object_events/pics/misc/hrp_skitty_doll.4bpp");
+const u16 gObjectEventPal_HrpSkittyDoll[] = INCBIN_U16("graphics/object_events/palettes/hrp_skitty_doll.gbapal");
+const u32 gObjectEventPic_HrpSwabluDoll[] = INCBIN_U32("graphics/object_events/pics/misc/hrp_swablu_doll.4bpp");
+const u16 gObjectEventPal_HrpSwabluDoll[] = INCBIN_U16("graphics/object_events/palettes/hrp_swablu_doll.gbapal");
+const u32 gObjectEventPic_HrpPichuDoll[] = INCBIN_U32("graphics/object_events/pics/misc/hrp_pichu_doll.4bpp");
+const u16 gObjectEventPal_HrpPichuDoll[] = INCBIN_U16("graphics/object_events/palettes/hrp_pichu_doll.gbapal");
+const u32 gObjectEventPic_HrpTreeckoDoll[] = INCBIN_U32("graphics/object_events/pics/misc/hrp_treecko_doll.4bpp");
+const u16 gObjectEventPal_HrpTreeckoDoll[] = INCBIN_U16("graphics/object_events/palettes/hrp_treecko_doll.gbapal");
+const u32 gObjectEventPic_HrpTorchicDoll[] = INCBIN_U32("graphics/object_events/pics/misc/hrp_torchic_doll.4bpp");
+const u16 gObjectEventPal_HrpTorchicDoll[] = INCBIN_U16("graphics/object_events/palettes/hrp_torchic_doll.gbapal");
+const u32 gObjectEventPic_HrpMudkipDoll[] = INCBIN_U32("graphics/object_events/pics/misc/hrp_mudkip_doll.4bpp");
+const u16 gObjectEventPal_HrpMudkipDoll[] = INCBIN_U16("graphics/object_events/palettes/hrp_mudkip_doll.gbapal");
+const u32 gObjectEventPic_HrpPikachuDoll[] = INCBIN_U32("graphics/object_events/pics/misc/hrp_pikachu_doll.4bpp");
+const u16 gObjectEventPal_HrpPikachuDoll[] = INCBIN_U16("graphics/object_events/palettes/hrp_pikachu_doll.gbapal");
+const u32 gObjectEventPic_HrpVigoroth[] = INCBIN_U32("graphics/object_events/pics/misc/hrp_vigoroth.4bpp");
+const u16 gObjectEventPal_HrpVigoroth[] = INCBIN_U16("graphics/object_events/palettes/hrp_vigoroth.gbapal");

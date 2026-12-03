@@ -588,3 +588,6 @@ $(OBJEVENTGFXDIR)/people/hoenn_tate.4bpp: %.4bpp: %.png
 
 $(OBJEVENTGFXDIR)/people/cast_gold.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 2 -mheight 4
+
+$(OBJEVENTGFXDIR)/misc/hrp_vigoroth.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 4 -mheight 4
