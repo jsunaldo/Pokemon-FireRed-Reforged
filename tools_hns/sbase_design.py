@@ -12,7 +12,7 @@ PC, EXIT = (1, 1), (6, 9)
 # (stamp, x, y of top-left)
 STAMPS = [
     ("PIKA_POSTER", 3, 0), ("RED_PLANT", 5, 0), ("SKY_POSTER", 7, 0), ("CUTE_POSTER", 10, 0), ("BIG_PLANT", 11, 0),
-    ("ROUND_TV", 2, 1), ("HEAVY_CHAIR", 1, 2),
+    ("ROUND_TV", 2, 1),
     ("CAMP_DESK", 7, 2), ("CAMP_CHAIR", 6, 3), ("CAMP_CHAIR", 10, 3),
     ("POKEMON_DESK", 3, 3), ("POKEMON_CHAIR", 3, 4), ("BLUE_BALLOON", 5, 4),
     ("RED_TENT", 2, 6), ("ATTRACT_MAT", 9, 6),
