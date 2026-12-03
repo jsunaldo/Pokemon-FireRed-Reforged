@@ -681,6 +681,15 @@ static const struct MenuAction sMultichoiceList_ShardsRYBG[] =
 };
 
 
+// v3 nostalgia pack B (np2): Mr. Briney's ferry menus
+static const u8 sText_Np2Route104[] = _("ROUTE 104");
+static const u8 sText_Np2Dewford[] = _("DEWFORD TOWN");
+static const u8 sText_Np2Route109[] = _("ROUTE 109");
+static const u8 sText_Np2Cancel[] = _("CANCEL");
+static const struct MenuAction sMultichoiceList_Np2BrineyR104[] = { { sText_Np2Dewford }, { sText_Np2Route109 }, { sText_Np2Cancel } };
+static const struct MenuAction sMultichoiceList_Np2BrineyDewford[] = { { sText_Np2Route104 }, { sText_Np2Route109 }, { sText_Np2Cancel } };
+static const struct MenuAction sMultichoiceList_Np2BrineyR109[] = { { sText_Np2Route104 }, { sText_Np2Dewford }, { sText_Np2Cancel } };
+
 static const struct MultichoiceListStruct sMultichoiceLists[] = {
     [MULTICHOICE_YES_NO]                                     = MULTICHOICE(sMultichoiceList_YesNo),
     [MULTICHOICE_EEVEELUTIONS]                               = MULTICHOICE(sMultichoiceList_Eeveelutions),
@@ -768,6 +777,9 @@ static const struct MultichoiceListStruct sMultichoiceLists[] = {
     [MULTICHOICE_SHARDS_RBG] = MULTICHOICE(sMultichoiceList_ShardsRBG),
     [MULTICHOICE_SHARDS_YBG] = MULTICHOICE(sMultichoiceList_ShardsYBG),
     [MULTICHOICE_SHARDS_RYBG] = MULTICHOICE(sMultichoiceList_ShardsRYBG),
+    [MULTICHOICE_NP2_BRINEY_R104] = MULTICHOICE(sMultichoiceList_Np2BrineyR104),
+    [MULTICHOICE_NP2_BRINEY_DEWFORD] = MULTICHOICE(sMultichoiceList_Np2BrineyDewford),
+    [MULTICHOICE_NP2_BRINEY_R109] = MULTICHOICE(sMultichoiceList_Np2BrineyR109),
 };
 
 // From Cool to Berries goes unused
