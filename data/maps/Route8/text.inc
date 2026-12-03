@@ -32,15 +32,15 @@ Route8_Text_GlennPostBattle::
     .string "…and…then…$"
 
 Route8_Text_PaigeIntro::
-    .string "I like NIDORAN, so I collect them!$"
+    .string "I like NIDORAN, so I raised one!$"
 
 Route8_Text_PaigeDefeat::
     .string "Why?\n"
     .string "Why??$"
 
 Route8_Text_PaigePostBattle::
-    .string "When POKéMON grow up, they get\n"
-    .string "ugly! They shouldn't evolve.$"
+    .string "My NIDORINA evolved anyway…\n"
+    .string "I liked it better before!$"
 
 Route8_Text_LeslieIntro::
     .string "School is fun, but so are POKéMON.$"

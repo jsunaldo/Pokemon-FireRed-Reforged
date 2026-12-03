@@ -104,7 +104,7 @@ SixIsland_PatternBush_Text_DaliaPostBattle::
     .string "Isn't it refreshing?$"
 
 SixIsland_PatternBush_Text_JoanaIntro::
-    .string "I love BUG POKéMON.\n"
+    .string "I love watching BUG POKéMON.\n"
     .string "That's why I'm here all the time.\p"
     .string "Am I the only girl like that?$"
 
@@ -113,8 +113,8 @@ SixIsland_PatternBush_Text_JoanaDefeat::
     .string "Am I the only girl like that?$"
 
 SixIsland_PatternBush_Text_JoanaPostBattle::
-    .string "I'm going to keep on collecting\n"
-    .string "BUG POKéMON.\p"
+    .string "I'm going to catch a BUG POKéMON\n"
+    .string "of my own one day.\p"
     .string "Am I the only girl like that?$"
 
 SixIsland_PatternBush_Text_RileyIntro::
