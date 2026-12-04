@@ -62,6 +62,8 @@ EventScript_ObtainedItem::
 	message Text_ObtainedTheX
 	waitfanfare
 	waitmessage
+	@ Reforged: hold "Obtained the X!" until A/B (it used to vanish when the short fanfare ended)
+	waitbuttonpress
 	msgbox Text_PutItemAway
 	setvar VAR_RESULT, 1
 	return

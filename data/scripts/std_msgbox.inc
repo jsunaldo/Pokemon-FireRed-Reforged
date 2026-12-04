@@ -35,6 +35,8 @@ Std_ReceivedItem::
 	waitmessage
 	waitfanfare
 	call_if_eq VAR_0x8002, MUS_LEVEL_UP, EventScript_ReceivedItemWaitFanfare
+	@ Reforged: hold the "received" line until A/B before the put-away line replaces it
+	waitbuttonpress
 	putitemaway VAR_0x8000, VAR_0x8001
 	call EventScript_RestorePrevTextColor
 	return
