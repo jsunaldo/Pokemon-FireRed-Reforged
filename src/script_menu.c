@@ -216,6 +216,7 @@ static const struct MenuAction sMultichoiceList_GameCornerBattleItemPrizes[] = {
 static const struct MenuAction sMultichoiceList_GameCornerCoinPurchaseCounter[] = {
     { gText_50Coins_1000 },
     { gText_500Coins_10000 },
+    { gText_5000Coins_100000 },
     { gOtherText_Exit }
 };
 
