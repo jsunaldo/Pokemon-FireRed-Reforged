@@ -19,7 +19,7 @@ VermilionCity_Gym_Text_ExplainThunderBadgeTakeThis::
     .string "The THUNDERBADGE cranks up your\n"
     .string "POKéMON's SPEED!\p"
     .string "It also lets you use the FLY\n"
-    .string "WHISTLE anytime, kid!\p"
+    .string "WHISTLE or FLY anytime, kid!\p"
     .string "You're special, kid!\n"
     .string "Take this!$"
 

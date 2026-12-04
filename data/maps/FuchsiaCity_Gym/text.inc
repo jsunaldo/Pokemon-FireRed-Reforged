@@ -28,7 +28,7 @@ FuchsiaCity_Gym_Text_KogaExplainSoulBadge::
     .string "Now that you have the SOULBADGE,\n"
     .string "the DEFENSE of your POKéMON rises.\p"
     .string "It also lets you use the RAFT\n"
-    .string "outside of battle.\p"
+    .string "or SURF outside of battle.\p"
     .string "Ah!\n"
     .string "Take this, too!$"
 

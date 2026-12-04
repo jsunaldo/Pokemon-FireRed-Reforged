@@ -31,7 +31,7 @@ CeladonCity_Gym_Text_ExplainRainbowBadgeTakeThis::
     .string "The RAINBOWBADGE will make\n"
     .string "POKéMON up to Lv. 50 obey.\p"
     .string "It also lets you use the PUSH\n"
-    .string "BRACE outside of battle.\p"
+    .string "BRACE or STRENGTH in the field.\p"
     .string "Please also take this with you.$"
 
 CeladonCity_Gym_Text_ReceivedTM19FromErika::

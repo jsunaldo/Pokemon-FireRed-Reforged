@@ -17,7 +17,7 @@ CeruleanCity_Gym_Text_ExplainCascadeBadge::
     .string "That includes even outsiders you\n"
     .string "got in trades.\p"
     .string "There's more. You can now use the\n"
-    .string "MACHETE outside of battle.\p"
+    .string "MACHETE or CUT outside of battle.\p"
     .string "You can chop down small trees to\n"
     .string "open new pathways.\p"
     .string "You can also have my favorite TM.$"

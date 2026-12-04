@@ -28,7 +28,7 @@ PewterCity_Gym_Text_BrockDefeat::
     .string "{FONT_MALE}Just having the BOULDERBADGE makes\n"
     .string "your POKéMON more powerful.\p"
     .string "It also lets you use the LANTERN\n"
-    .string "outside of battle.\p"
+    .string "or FLASH outside of battle.\p"
     .string "It lights up dark caves. No\n"
     .string "POKéMON needs to know FLASH!$"
 
