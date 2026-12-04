@@ -223,7 +223,8 @@ u8 KantoRouteScaleLevel(u16 trainerNum, u8 lvl)
         raiseOnly = TRUE;
     }
     target = GetKantoNextGymAceLevel(badges) - KANTO_ROUTE_TRAINER_GAP;
-    if (trainerNum == TRAINER_BOSS_GIOVANNI || trainerNum == TRAINER_BOSS_GIOVANNI_2)
+    if (trainerNum == TRAINER_BOSS_GIOVANNI || trainerNum == TRAINER_BOSS_GIOVANNI_2
+     || trainerNum == TRAINER_TEAM_ROCKET_ADMIN || trainerNum == TRAINER_TEAM_ROCKET_ADMIN_2)
         target += KANTO_ROCKET_BOSS_BONUS;
     delta = RouteLevelDelta(target, trainerNum);
     if (raiseOnly && delta < 0)

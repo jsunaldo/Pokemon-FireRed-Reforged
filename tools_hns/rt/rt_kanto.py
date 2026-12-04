@@ -24,6 +24,20 @@ for m in sorted(loc):
         if t.startswith("TRAINER_HR_"):   # Hoenn's VictoryRoad_B1F/B2F share Kanto's map-name pattern; Hoenn scales via HoennScaleLevel
             continue
         base.setdefault(t, m)
+# Sevii Islands scale too (Jason 2026-12-04). One-Three Island + Mt. Ember open after Blaine (6-8 badges or postgame),
+# so they follow the badge count; Four-Seven Island are post-Champion only (8 badges), which pins them at the 8-badge
+# target. Rockets included. Not scaled: Lorelei (E4), the Ember Spa Nurse Joy fight, Navel Rock / Birth Island.
+SEVII_MAPS = re.compile(r"^((One|Two|Three|Four|Five|Six|Seven)Island(_.*)?|MtEmber_.*)$")
+SEVII_SKIP = {"TRAINER_NURSE_JOY"}
+for p in sorted(glob.glob("data/maps/*/scripts.inc")):
+    m = p.split("/")[2]
+    if not SEVII_MAPS.match(m):
+        continue
+    ids = sorted(set(re.findall(r"trainerbattle_\w+\s+(TRAINER_\w+)", open(p).read())) | set(loc.get(m, [])))
+    for t in ids:
+        if t in SEVII_SKIP or (t in tr and tr[t][0] in SKIP_CLASS - ROCKET_CLASS) or t.startswith("TRAINER_LORELEI"):
+            continue
+        base.setdefault(t, m)
 # Giovanni's hideout and Silph battles run from cutscene scripts, not an object label, so the survey can't map them
 for t, m in (("TRAINER_BOSS_GIOVANNI", "RocketHideout_B4F"), ("TRAINER_BOSS_GIOVANNI_2", "SilphCo_11F")):
     base.setdefault(t, m)

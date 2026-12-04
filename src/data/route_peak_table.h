@@ -136,6 +136,7 @@ static const struct RoutePeak sRoutePeaks[] = {
     {TRAINER_JUGGLER_DALTON, 43}, // K:SilphCo
     {TRAINER_JUGGLER_NELSON, 53}, // K:VictoryRoad
     {TRAINER_JUGGLER_GREGORY, 53}, // K:VictoryRoad
+    {TRAINER_JUGGLER_EDWARD, 57}, // K:SixIsland_WaterPath
     {TRAINER_TAMER_VINCENT, 53}, // K:VictoryRoad
     {TRAINER_BIRD_KEEPER_SEBASTIAN, 32}, // K:Route13
     {TRAINER_BIRD_KEEPER_PERRY, 32}, // K:Route13
@@ -249,11 +250,108 @@ static const struct RoutePeak sRoutePeaks[] = {
     {TRAINER_YOUNG_COUPLE_LEA_JED, 33}, // K:Route16
     {TRAINER_SIS_AND_BRO_LIA_LUC, 30}, // K:Route19
     {TRAINER_SIS_AND_BRO_LIL_IAN, 41}, // K:Route21
+    {TRAINER_TEAM_ROCKET_GRUNT_42, 56}, // K:FiveIsland_RocketWarehouse
+    {TRAINER_PSYCHIC_JACLYN, 56}, // K:SixIsland_GreenPath
+    {TRAINER_CRUSH_GIRL_SHARON, 39}, // K:OneIsland_KindleRoad
+    {TRAINER_TUBER_AMIRA, 38}, // K:ThreeIsland_BondBridge
+    {TRAINER_PKMN_BREEDER_ALIZE, 55}, // K:FiveIsland_WaterLabyrinth
+    {TRAINER_PKMN_RANGER_NICOLAS, 59}, // K:SevenIsland_SevaultCanyon_Entrance
+    {TRAINER_PKMN_RANGER_MADELINE, 59}, // K:SevenIsland_SevaultCanyon_Entrance
+    {TRAINER_AROMA_LADY_NIKKI, 38}, // K:ThreeIsland_BondBridge
+    {TRAINER_RUIN_MANIAC_STANLY, 57}, // K:SixIsland_RuinValley
+    {TRAINER_LADY_JACKI, 56}, // K:FiveIsland_ResortGorgeous
+    {TRAINER_PAINTER_DAISY, 56}, // K:FiveIsland_ResortGorgeous
+    {TRAINER_BIKER_GOON, 31}, // K:ThreeIsland
+    {TRAINER_BIKER_GOON_2, 31}, // K:ThreeIsland
+    {TRAINER_BIKER_GOON_3, 31}, // K:ThreeIsland
     {TRAINER_TWINS_ELI_ANNE_2, 28}, // K:Route8
     {TRAINER_YOUNGSTER_JOHNSON, 46}, // K:PokemonMansion
     {TRAINER_BIKER_RICARDO, 28}, // K:Route8
     {TRAINER_BIKER_JAREN, 28}, // K:Route8
+    {TRAINER_TEAM_ROCKET_GRUNT_43, 40}, // K:MtEmber_Exterior
+    {TRAINER_TEAM_ROCKET_GRUNT_44, 40}, // K:MtEmber_Exterior
+    {TRAINER_TEAM_ROCKET_GRUNT_45, 54}, // K:FourIsland_IcefallCave_Back
+    {TRAINER_TEAM_ROCKET_GRUNT_46, 57}, // K:SixIsland_OutcastIsland
+    {TRAINER_TEAM_ROCKET_GRUNT_47, 56}, // K:FiveIsland_RocketWarehouse
+    {TRAINER_TEAM_ROCKET_GRUNT_48, 56}, // K:FiveIsland_RocketWarehouse
+    {TRAINER_TEAM_ROCKET_ADMIN, 55}, // K:RocketAdmin_FiveIsland_RocketWarehouse
+    {TRAINER_TEAM_ROCKET_ADMIN_2, 55}, // K:RocketAdmin_FiveIsland_RocketWarehouse
+    {TRAINER_SCIENTIST_GIDEON, 56}, // K:FiveIsland_RocketWarehouse
+    {TRAINER_SWIMMER_FEMALE_AMARA, 36}, // K:OneIsland_TreasureBeach
+    {TRAINER_SWIMMER_FEMALE_MARIA, 39}, // K:OneIsland_KindleRoad
+    {TRAINER_SWIMMER_FEMALE_ABIGAIL, 39}, // K:OneIsland_KindleRoad
+    {TRAINER_SWIMMER_MALE_FINN, 39}, // K:OneIsland_KindleRoad
+    {TRAINER_SWIMMER_MALE_GARRETT, 39}, // K:OneIsland_KindleRoad
+    {TRAINER_FISHERMAN_TOMMY, 39}, // K:OneIsland_KindleRoad
+    {TRAINER_CRUSH_GIRL_TANYA, 39}, // K:OneIsland_KindleRoad
+    {TRAINER_BLACK_BELT_SHEA, 39}, // K:OneIsland_KindleRoad
+    {TRAINER_BLACK_BELT_HUGH, 39}, // K:OneIsland_KindleRoad
+    {TRAINER_CAMPER_BRYCE, 39}, // K:OneIsland_KindleRoad
+    {TRAINER_PICNICKER_CLAIRE, 39}, // K:OneIsland_KindleRoad
+    {TRAINER_CRUSH_KIN_MIK_KIA, 39}, // K:OneIsland_KindleRoad
+    {TRAINER_AROMA_LADY_VIOLET, 38}, // K:ThreeIsland_BondBridge
+    {TRAINER_TUBER_ALEXIS, 38}, // K:ThreeIsland_BondBridge
+    {TRAINER_TWINS_JOY_MEG, 38}, // K:ThreeIsland_BondBridge
+    {TRAINER_SWIMMER_FEMALE_TISHA, 38}, // K:ThreeIsland_BondBridge
+    {TRAINER_PAINTER_CELINA, 56}, // K:FiveIsland_ResortGorgeous
+    {TRAINER_PAINTER_RAYNA, 56}, // K:FiveIsland_ResortGorgeous
+    {TRAINER_LADY_GILLIAN, 56}, // K:FiveIsland_ResortGorgeous
+    {TRAINER_YOUNGSTER_DESTIN, 56}, // K:FiveIsland_ResortGorgeous
+    {TRAINER_SWIMMER_MALE_TOBY, 56}, // K:FiveIsland_ResortGorgeous
+    {TRAINER_TEAM_ROCKET_GRUNT_49, 56}, // K:FiveIsland_Meadow
+    {TRAINER_TEAM_ROCKET_GRUNT_50, 56}, // K:FiveIsland_Meadow
+    {TRAINER_TEAM_ROCKET_GRUNT_51, 56}, // K:FiveIsland_Meadow
+    {TRAINER_BIRD_KEEPER_MILO, 56}, // K:FiveIsland_MemorialPillar
+    {TRAINER_BIRD_KEEPER_CHAZ, 56}, // K:FiveIsland_MemorialPillar
+    {TRAINER_BIRD_KEEPER_HAROLD, 56}, // K:FiveIsland_MemorialPillar
+    {TRAINER_FISHERMAN_TYLOR, 57}, // K:SixIsland_OutcastIsland
+    {TRAINER_SWIMMER_MALE_MYMO, 57}, // K:SixIsland_OutcastIsland
+    {TRAINER_SWIMMER_FEMALE_NICOLE, 57}, // K:SixIsland_OutcastIsland
+    {TRAINER_SIS_AND_BRO_AVA_GEB, 57}, // K:SixIsland_OutcastIsland
+    {TRAINER_AROMA_LADY_ROSE, 57}, // K:SixIsland_WaterPath
+    {TRAINER_SWIMMER_MALE_SAMIR, 57}, // K:SixIsland_WaterPath
+    {TRAINER_SWIMMER_FEMALE_DENISE, 57}, // K:SixIsland_WaterPath
+    {TRAINER_TWINS_MIU_MIA, 57}, // K:SixIsland_WaterPath
+    {TRAINER_HIKER_EARL, 57}, // K:SixIsland_WaterPath
+    {TRAINER_RUIN_MANIAC_FOSTER, 57}, // K:SixIsland_RuinValley
+    {TRAINER_RUIN_MANIAC_LARRY, 57}, // K:SixIsland_RuinValley
+    {TRAINER_HIKER_DARYL, 57}, // K:SixIsland_RuinValley
+    {TRAINER_POKEMANIAC_HECTOR, 57}, // K:SixIsland_RuinValley
+    {TRAINER_PSYCHIC_DARIO, 58}, // K:SevenIsland_TrainerTower
+    {TRAINER_PSYCHIC_RODETTE, 58}, // K:SevenIsland_TrainerTower
+    {TRAINER_AROMA_LADY_MIAH, 59}, // K:SevenIsland_SevaultCanyon_Entrance
+    {TRAINER_YOUNG_COUPLE_EVE_JON, 59}, // K:SevenIsland_SevaultCanyon_Entrance
+    {TRAINER_JUGGLER_MASON, 59}, // K:SevenIsland_SevaultCanyon_Entrance
+    {TRAINER_CRUSH_GIRL_CYNDY, 59}, // K:SevenIsland_SevaultCanyon
+    {TRAINER_CRUSH_GIRL_JOCELYN, 40}, // K:MtEmber_Exterior
+    {TRAINER_TAMER_EVAN, 59}, // K:SevenIsland_SevaultCanyon
     {TRAINER_POKEMANIAC_MARK_2, 27}, // K:Route10
+    {TRAINER_PKMN_RANGER_LOGAN, 40}, // K:MtEmber_Exterior
+    {TRAINER_PKMN_RANGER_JACKSON, 59}, // K:SevenIsland_SevaultCanyon
+    {TRAINER_PKMN_RANGER_BETH, 40}, // K:MtEmber_Exterior
+    {TRAINER_PKMN_RANGER_KATELYN, 59}, // K:SevenIsland_SevaultCanyon
+    {TRAINER_COOLTRAINER_LEROY, 59}, // K:SevenIsland_SevaultCanyon
+    {TRAINER_COOLTRAINER_MICHELLE, 59}, // K:SevenIsland_SevaultCanyon
+    {TRAINER_COOL_COUPLE_LEX_NYA, 59}, // K:SevenIsland_SevaultCanyon
+    {TRAINER_RUIN_MANIAC_BRANDON, 59}, // K:SevenIsland_TanobyRuins
+    {TRAINER_RUIN_MANIAC_BENJAMIN, 59}, // K:SevenIsland_TanobyRuins
+    {TRAINER_PAINTER_EDNA, 59}, // K:SevenIsland_TanobyRuins
+    {TRAINER_GENTLEMAN_CLIFFORD, 59}, // K:SevenIsland_TanobyRuins
+    {TRAINER_LADY_SELPHY, 56}, // K:FiveIsland_LostCave_Room10
+    {TRAINER_RUIN_MANIAC_LAWSON, 55}, // K:FiveIsland_LostCave_Room1
+    {TRAINER_PSYCHIC_LAURA, 55}, // K:FiveIsland_LostCave_Room4
+    {TRAINER_PKMN_BREEDER_BETHANY, 57}, // K:SixIsland_PatternBush
+    {TRAINER_PKMN_BREEDER_ALLISON, 57}, // K:SixIsland_PatternBush
+    {TRAINER_BUG_CATCHER_GARRET, 57}, // K:SixIsland_PatternBush
+    {TRAINER_BUG_CATCHER_JONAH, 57}, // K:SixIsland_PatternBush
+    {TRAINER_BUG_CATCHER_VANCE, 57}, // K:SixIsland_PatternBush
+    {TRAINER_YOUNGSTER_NASH, 57}, // K:SixIsland_PatternBush
+    {TRAINER_YOUNGSTER_CORDELL, 57}, // K:SixIsland_PatternBush
+    {TRAINER_LASS_DALIA, 57}, // K:SixIsland_PatternBush
+    {TRAINER_LASS_JOANA, 57}, // K:SixIsland_PatternBush
+    {TRAINER_CAMPER_RILEY, 57}, // K:SixIsland_PatternBush
+    {TRAINER_PICNICKER_MARCY, 57}, // K:SixIsland_PatternBush
+    {TRAINER_RUIN_MANIAC_LAYTON, 57}, // K:SixIsland_PatternBush
     {TRAINER_CAMPER_RICKY_2, 20}, // K:Route6
     {TRAINER_CAMPER_RICKY_3, 20}, // K:Route6
     {TRAINER_CAMPER_RICKY_4, 20}, // K:Route6
@@ -320,11 +418,49 @@ static const struct RoutePeak sRoutePeaks[] = {
     {TRAINER_SWIMMER_MALE_JACK_2, 41}, // K:Route21
     {TRAINER_SIS_AND_BRO_LIL_IAN_2, 41}, // K:Route21
     {TRAINER_SIS_AND_BRO_LIL_IAN_3, 41}, // K:Route21
+    {TRAINER_SWIMMER_MALE_FINN_2, 39}, // K:OneIsland_KindleRoad
+    {TRAINER_CRUSH_GIRL_SHARON_2, 39}, // K:OneIsland_KindleRoad
+    {TRAINER_CRUSH_GIRL_SHARON_3, 39}, // K:OneIsland_KindleRoad
+    {TRAINER_CRUSH_GIRL_TANYA_2, 39}, // K:OneIsland_KindleRoad
+    {TRAINER_CRUSH_GIRL_TANYA_3, 39}, // K:OneIsland_KindleRoad
+    {TRAINER_BLACK_BELT_SHEA_2, 39}, // K:OneIsland_KindleRoad
+    {TRAINER_BLACK_BELT_SHEA_3, 39}, // K:OneIsland_KindleRoad
+    {TRAINER_BLACK_BELT_HUGH_2, 39}, // K:OneIsland_KindleRoad
+    {TRAINER_BLACK_BELT_HUGH_3, 39}, // K:OneIsland_KindleRoad
+    {TRAINER_CRUSH_KIN_MIK_KIA_2, 39}, // K:OneIsland_KindleRoad
+    {TRAINER_CRUSH_KIN_MIK_KIA_3, 39}, // K:OneIsland_KindleRoad
+    {TRAINER_TUBER_AMIRA_2, 38}, // K:ThreeIsland_BondBridge
+    {TRAINER_TWINS_JOY_MEG_2, 38}, // K:ThreeIsland_BondBridge
+    {TRAINER_PAINTER_RAYNA_2, 56}, // K:FiveIsland_ResortGorgeous
+    {TRAINER_YOUNGSTER_DESTIN_2, 56}, // K:FiveIsland_ResortGorgeous
+    {TRAINER_PKMN_BREEDER_ALIZE_2, 55}, // K:FiveIsland_WaterLabyrinth
     {TRAINER_YOUNG_COUPLE_GIA_JES_2, 32}, // K:Route12
     {TRAINER_YOUNG_COUPLE_GIA_JES_3, 32}, // K:Route12
+    {TRAINER_BIRD_KEEPER_MILO_2, 56}, // K:FiveIsland_MemorialPillar
+    {TRAINER_BIRD_KEEPER_CHAZ_2, 56}, // K:FiveIsland_MemorialPillar
+    {TRAINER_BIRD_KEEPER_HAROLD_2, 56}, // K:FiveIsland_MemorialPillar
+    {TRAINER_SWIMMER_FEMALE_NICOLE_2, 57}, // K:SixIsland_OutcastIsland
+    {TRAINER_PSYCHIC_JACLYN_2, 56}, // K:SixIsland_GreenPath
+    {TRAINER_SWIMMER_MALE_SAMIR_2, 57}, // K:SixIsland_WaterPath
+    {TRAINER_HIKER_EARL_2, 57}, // K:SixIsland_WaterPath
+    {TRAINER_RUIN_MANIAC_LARRY_2, 57}, // K:SixIsland_RuinValley
+    {TRAINER_POKEMANIAC_HECTOR_2, 57}, // K:SixIsland_RuinValley
+    {TRAINER_PSYCHIC_DARIO_2, 58}, // K:SevenIsland_TrainerTower
+    {TRAINER_PSYCHIC_RODETTE_2, 58}, // K:SevenIsland_TrainerTower
+    {TRAINER_JUGGLER_MASON_2, 59}, // K:SevenIsland_SevaultCanyon_Entrance
+    {TRAINER_PKMN_RANGER_NICOLAS_2, 59}, // K:SevenIsland_SevaultCanyon_Entrance
+    {TRAINER_PKMN_RANGER_MADELINE_2, 59}, // K:SevenIsland_SevaultCanyon_Entrance
+    {TRAINER_CRUSH_GIRL_CYNDY_2, 59}, // K:SevenIsland_SevaultCanyon
+    {TRAINER_TAMER_EVAN_2, 59}, // K:SevenIsland_SevaultCanyon
+    {TRAINER_PKMN_RANGER_JACKSON_2, 59}, // K:SevenIsland_SevaultCanyon
+    {TRAINER_PKMN_RANGER_KATELYN_2, 59}, // K:SevenIsland_SevaultCanyon
+    {TRAINER_COOLTRAINER_LEROY_2, 59}, // K:SevenIsland_SevaultCanyon
+    {TRAINER_COOLTRAINER_MICHELLE_2, 59}, // K:SevenIsland_SevaultCanyon
+    {TRAINER_COOL_COUPLE_LEX_NYA_2, 59}, // K:SevenIsland_SevaultCanyon
     {TRAINER_SWIMMER_MALE_MATTHEW_2, 30}, // K:Route19
     {TRAINER_SWIMMER_MALE_TONY_2, 30}, // K:Route19
     {TRAINER_SWIMMER_FEMALE_MELISSA_2, 41}, // K:Route20
+    {TRAINER_CUE_BALL_PAXTON, 31}, // K:ThreeIsland
     {TRAINER_BUG_CATCHER_VICTOR, 53}, // K:VictoryRoad
     {TRAINER_BEAUTY_VIOLA, 53}, // K:VictoryRoad
     {TRAINER_BURGLAR_SID, 53}, // K:VictoryRoad
