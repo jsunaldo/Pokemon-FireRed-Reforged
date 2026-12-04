@@ -100,6 +100,7 @@ u8 JohtoCoreScaleLevel(u16 trainerNum, u8 lvl)
 #define JOHTO_ROCKET_BOSS_BONUS   4   // Archer/Ariana/Giovanni top mon = next gym ace - 4
 #define KANTO_ROUTE_TRAINER_GAP   3
 #define KANTO_SCALING_MIN_BADGES  2
+#define KANTO_ROCKET_BOSS_BONUS   2   // Giovanni (Rocket Hideout, Silph Co.) top mon = next gym ace - 1
 
 bool8 IsJohtoRouteScaledTrainer(u16 trainerNum)
 {
@@ -210,7 +211,7 @@ u8 KantoRouteScaleLevel(u16 trainerNum, u8 lvl)
 {
     u8 badges = GetKantoBadgeCount();
     bool8 raiseOnly = FALSE;
-    s32 delta;
+    s32 delta, target;
     u8 scaled;
 
     if (badges < KANTO_SCALING_MIN_BADGES)
@@ -221,7 +222,10 @@ u8 KantoRouteScaleLevel(u16 trainerNum, u8 lvl)
             return lvl;
         raiseOnly = TRUE;
     }
-    delta = RouteLevelDelta(GetKantoNextGymAceLevel(badges) - KANTO_ROUTE_TRAINER_GAP, trainerNum);
+    target = GetKantoNextGymAceLevel(badges) - KANTO_ROUTE_TRAINER_GAP;
+    if (trainerNum == TRAINER_BOSS_GIOVANNI || trainerNum == TRAINER_BOSS_GIOVANNI_2)
+        target += KANTO_ROCKET_BOSS_BONUS;
+    delta = RouteLevelDelta(target, trainerNum);
     if (raiseOnly && delta < 0)
         delta = 0;
     // Floor (Jason 2026-11-30): scaling only ever raises a Kanto route mon, never below its own data level.

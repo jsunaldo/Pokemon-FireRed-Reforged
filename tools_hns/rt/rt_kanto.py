@@ -9,16 +9,24 @@ exec(open(HERE + "/kanto_survey.py").read().split("if __name__")[0])   # tr (id 
 SCALED = re.compile(r"^(Route(5|6|7|8|9|10|11|12|13|14|15|16|17|18|19|20|21_North|21_South)|SSAnne_.*|RockTunnel_.*|PokemonTower_[2-7]F|PokemonMansion_.*|VictoryRoad_.*)$")
 # Early game stays exactly as it is: Route 3/4/22/24/25, Viridian Forest, Mt. Moon, Pewter, Cerulean (everything before badge 2).
 SKIP_CLASS = {"TEAM_ROCKET", "BOSS", "RIVAL_EARLY", "RIVAL_LATE", "LEADER", "ELITE_FOUR", "CHAMPION"}
+# Team Rocket's Kanto bases scale too (Jason 2026-12-03): grunts, Silph scientists and Giovanni (hideout + Silph).
+# Mt. Moon, Route 24 and Cerulean stay with the unscaled early game; Sevii Rocket spots stay with unscaled Sevii.
+ROCKET_MAPS = re.compile(r"^(CeladonCity_GameCorner|RocketHideout_.*|PokemonTower_7F|SilphCo_.*)$")
+ROCKET_CLASS = {"TEAM_ROCKET", "BOSS"}
 base = collections.OrderedDict()
 for m in sorted(loc):
-    if not SCALED.match(m):
+    rocket_map = bool(ROCKET_MAPS.match(m))
+    if not SCALED.match(m) and not rocket_map:
         continue
     for t in loc[m]:
-        if t in tr and tr[t][0] in SKIP_CLASS:
+        if t in tr and tr[t][0] in SKIP_CLASS and not (rocket_map and tr[t][0] in ROCKET_CLASS):
             continue
         if t.startswith("TRAINER_HR_"):   # Hoenn's VictoryRoad_B1F/B2F share Kanto's map-name pattern; Hoenn scales via HoennScaleLevel
             continue
         base.setdefault(t, m)
+# Giovanni's hideout and Silph battles run from cutscene scripts, not an object label, so the survey can't map them
+for t, m in (("TRAINER_BOSS_GIOVANNI", "RocketHideout_B4F"), ("TRAINER_BOSS_GIOVANNI_2", "SilphCo_11F")):
+    base.setdefault(t, m)
 # VS Seeker rematch variants: raise-only
 vs = open("src/vs_seeker.c").read()
 rem = collections.OrderedDict()

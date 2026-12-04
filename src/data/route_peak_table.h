@@ -133,6 +133,7 @@ static const struct RoutePeak sRoutePeaks[] = {
     {TRAINER_SWIMMER_FEMALE_CONNIE, 30}, // K:Route19
     {TRAINER_SWIMMER_FEMALE_SHIRLEY, 41}, // K:Route20
     {TRAINER_ROCKER_LUCA, 32}, // K:Route12
+    {TRAINER_JUGGLER_DALTON, 43}, // K:SilphCo
     {TRAINER_JUGGLER_NELSON, 53}, // K:VictoryRoad
     {TRAINER_JUGGLER_GREGORY, 53}, // K:VictoryRoad
     {TRAINER_TAMER_VINCENT, 53}, // K:VictoryRoad
@@ -153,8 +154,54 @@ static const struct RoutePeak sRoutePeaks[] = {
     {TRAINER_BIRD_KEEPER_MARLON, 34}, // K:Route14
     {TRAINER_BLACK_BELT_DAISUKE, 53}, // K:VictoryRoad
     {TRAINER_SCIENTIST_TED, 46}, // K:PokemonMansion
+    {TRAINER_SCIENTIST_CONNOR, 43}, // K:SilphCo
+    {TRAINER_SCIENTIST_JERRY, 43}, // K:SilphCo
+    {TRAINER_SCIENTIST_JOSE, 43}, // K:SilphCo
+    {TRAINER_SCIENTIST_RODNEY, 43}, // K:SilphCo
+    {TRAINER_SCIENTIST_BEAU, 43}, // K:SilphCo
+    {TRAINER_SCIENTIST_TAYLOR, 43}, // K:SilphCo
+    {TRAINER_SCIENTIST_JOSHUA, 43}, // K:SilphCo
+    {TRAINER_SCIENTIST_PARKER, 43}, // K:SilphCo
+    {TRAINER_SCIENTIST_ED, 43}, // K:SilphCo
+    {TRAINER_SCIENTIST_TRAVIS, 43}, // K:SilphCo
     {TRAINER_SCIENTIST_BRAYDON, 46}, // K:PokemonMansion
     {TRAINER_SCIENTIST_IVAN, 46}, // K:PokemonMansion
+    {TRAINER_BOSS_GIOVANNI, 32}, // K:Giovanni_RocketHideout_B4F
+    {TRAINER_BOSS_GIOVANNI_2, 47}, // K:Giovanni_SilphCo_11F
+    {TRAINER_TEAM_ROCKET_GRUNT_7, 23}, // K:CeladonCity_GameCorner
+    {TRAINER_TEAM_ROCKET_GRUNT_8, 27}, // K:RocketHideout
+    {TRAINER_TEAM_ROCKET_GRUNT_9, 27}, // K:RocketHideout
+    {TRAINER_TEAM_ROCKET_GRUNT_10, 27}, // K:RocketHideout
+    {TRAINER_TEAM_ROCKET_GRUNT_11, 27}, // K:RocketHideout
+    {TRAINER_TEAM_ROCKET_GRUNT_12, 27}, // K:RocketHideout
+    {TRAINER_TEAM_ROCKET_GRUNT_13, 27}, // K:RocketHideout
+    {TRAINER_TEAM_ROCKET_GRUNT_14, 27}, // K:RocketHideout
+    {TRAINER_TEAM_ROCKET_GRUNT_15, 27}, // K:RocketHideout
+    {TRAINER_TEAM_ROCKET_GRUNT_16, 27}, // K:RocketHideout
+    {TRAINER_TEAM_ROCKET_GRUNT_17, 27}, // K:RocketHideout
+    {TRAINER_TEAM_ROCKET_GRUNT_18, 27}, // K:RocketHideout
+    {TRAINER_TEAM_ROCKET_GRUNT_19, 26}, // K:PokemonTower_Rocket
+    {TRAINER_TEAM_ROCKET_GRUNT_20, 26}, // K:PokemonTower_Rocket
+    {TRAINER_TEAM_ROCKET_GRUNT_21, 26}, // K:PokemonTower_Rocket
+    {TRAINER_TEAM_ROCKET_GRUNT_23, 43}, // K:SilphCo
+    {TRAINER_TEAM_ROCKET_GRUNT_24, 43}, // K:SilphCo
+    {TRAINER_TEAM_ROCKET_GRUNT_25, 43}, // K:SilphCo
+    {TRAINER_TEAM_ROCKET_GRUNT_26, 43}, // K:SilphCo
+    {TRAINER_TEAM_ROCKET_GRUNT_27, 43}, // K:SilphCo
+    {TRAINER_TEAM_ROCKET_GRUNT_28, 43}, // K:SilphCo
+    {TRAINER_TEAM_ROCKET_GRUNT_29, 43}, // K:SilphCo
+    {TRAINER_TEAM_ROCKET_GRUNT_30, 43}, // K:SilphCo
+    {TRAINER_TEAM_ROCKET_GRUNT_31, 43}, // K:SilphCo
+    {TRAINER_TEAM_ROCKET_GRUNT_32, 43}, // K:SilphCo
+    {TRAINER_TEAM_ROCKET_GRUNT_33, 43}, // K:SilphCo
+    {TRAINER_TEAM_ROCKET_GRUNT_34, 43}, // K:SilphCo
+    {TRAINER_TEAM_ROCKET_GRUNT_35, 43}, // K:SilphCo
+    {TRAINER_TEAM_ROCKET_GRUNT_36, 43}, // K:SilphCo
+    {TRAINER_TEAM_ROCKET_GRUNT_37, 43}, // K:SilphCo
+    {TRAINER_TEAM_ROCKET_GRUNT_38, 43}, // K:SilphCo
+    {TRAINER_TEAM_ROCKET_GRUNT_39, 43}, // K:SilphCo
+    {TRAINER_TEAM_ROCKET_GRUNT_40, 43}, // K:SilphCo
+    {TRAINER_TEAM_ROCKET_GRUNT_41, 43}, // K:SilphCo
     {TRAINER_COOLTRAINER_GEORGE, 53}, // K:VictoryRoad
     {TRAINER_COOLTRAINER_COLBY, 53}, // K:VictoryRoad
     {TRAINER_COOLTRAINER_ROLANDO, 53}, // K:VictoryRoad

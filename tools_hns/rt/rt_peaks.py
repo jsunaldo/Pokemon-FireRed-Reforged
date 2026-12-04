@@ -59,7 +59,7 @@ def load_locations():
                 mp[lab[o["script"]]].add(d["name"])
     return mp
 
-KANTO_SCALED_MAP = re.compile(r"^(Route(5|6|7|8|9|10|11|12|13|14|15|16|17|18|19|20|21_North|21_South)|SSAnne_.*|RockTunnel_.*|PokemonTower_[2-7]F|PokemonMansion_.*|VictoryRoad_.*)$")
+KANTO_SCALED_MAP = re.compile(r"^(Route(5|6|7|8|9|10|11|12|13|14|15|16|17|18|19|20|21_North|21_South)|SSAnne_.*|RockTunnel_.*|PokemonTower_[2-7]F|PokemonMansion_.*|VictoryRoad_.*|CeladonCity_GameCorner|RocketHideout_.*|SilphCo_.*)$")
 
 # Grouping rules, first match wins.  Returns the group name for a map.
 GROUP_RULES = [
@@ -118,6 +118,12 @@ def build():
         if len(i["maps"]) > 1:
             multi.append((t, i["maps"]))
         i["group"] = group_of(i["region"], i["maps"][0])
+        # Rocket: the Tower 7F grunts are their own group (not shifted by the Channelers' peak); Giovanni is his own
+        # group (his top mon gets KANTO_ROCKET_BOSS_BONUS on the C side, so he must not set the grunts' peak).
+        if t.startswith("TRAINER_TEAM_ROCKET_GRUNT") and i["maps"][0] == "PokemonTower_7F":
+            i["group"] = "K:PokemonTower_Rocket"
+        if t.startswith("TRAINER_BOSS_GIOVANNI"):
+            i["group"] = "K:Giovanni_" + i["maps"][0]
     # Robust group peak: sort the trainers' peaks high to low; while the highest is more than OUTLIER_GAP above the next,
     # drop it as an outlier. routePeak = the highest remaining. (The C side caps every trainer's top mon at the target.)
     tp = collections.defaultdict(list)
