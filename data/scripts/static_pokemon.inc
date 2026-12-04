@@ -19,5 +19,6 @@ EventScript_AwakenSnorlax::
     waitmessage
     playfanfare MUS_POKE_FLUTE
     waitfanfare
+    waitbuttonpress
     msgbox Text_SnorlaxWokeUp
     return

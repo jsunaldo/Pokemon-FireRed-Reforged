@@ -287,6 +287,7 @@ TrainerTower_Roof_EventScript_ReceivePrize:
 	message Text_ObtainedTheX
 	waitfanfare
 	waitmessage
+	waitbuttonpress
 	bufferstdstring STR_VAR_3, STDSTRING_ITEMS_POCKET
 	msgbox Text_PutItemAway
 	call EventScript_RestorePrevTextColor

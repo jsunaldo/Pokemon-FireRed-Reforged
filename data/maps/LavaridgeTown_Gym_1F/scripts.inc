@@ -14,6 +14,7 @@ LavaridgeTown_Gym_1F_EventScript_FlanneryDefeated::
 	waitmessage
 	playfanfare MUS_OBTAIN_BADGE
 	waitfanfare
+	waitbuttonpress
 	msgbox LavaridgeTown_Gym_1F_Text_ExplainHeatBadgeTakeThis, MSGBOX_DEFAULT
 	setflag FLAG_BADGE_HOENN_HEAT
 	goto LavaridgeTown_Gym_1F_EventScript_GiveTM

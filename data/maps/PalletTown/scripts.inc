@@ -579,6 +579,7 @@ PalletTown_EventScript_MomRunningShoes::
 	message PalletTown_Text_ReceivedRunningShoesFromMom
 	waitmessage
 	waitfanfare
+	waitbuttonpress
 	msgbox PalletTown_Text_SwitchedShoesWithRunningShoes
 	special DisableMsgBoxWalkaway
 	signmsg

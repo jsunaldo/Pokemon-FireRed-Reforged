@@ -97,6 +97,7 @@ EventScript_ObtainedDecor::
 	message Text_ObtainedTheDecor
 	waitfanfare
 	waitmessage
+	waitbuttonpress
 	msgbox Text_DecorTransferredToPC
 	setvar VAR_RESULT, TRUE
 	return
@@ -131,6 +132,7 @@ EventScript_PickUpItem::
 	call_if_eq VAR_0x8008, FALSE, EventScript_FoundItem
 	waitfanfare
 	waitmessage
+	waitbuttonpress
 	msgbox Text_PutItemAway
 	return
 

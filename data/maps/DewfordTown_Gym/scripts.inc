@@ -16,6 +16,7 @@ DewfordTown_Gym_EventScript_BrawlyDefeated::
 	waitmessage
 	playfanfare MUS_OBTAIN_BADGE
 	waitfanfare
+	waitbuttonpress
 	msgbox DewfordTown_Gym_Text_KnuckleBadgeInfoTakeThis, MSGBOX_DEFAULT
 	setflag FLAG_BADGE_HOENN_KNUCKLE
 	goto DewfordTown_Gym_EventScript_GiveTM

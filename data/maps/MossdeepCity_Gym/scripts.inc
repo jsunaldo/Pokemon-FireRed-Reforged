@@ -14,6 +14,7 @@ MossdeepCity_Gym_EventScript_TateAndLizaDefeated::
 	waitmessage
 	playfanfare MUS_OBTAIN_BADGE
 	waitfanfare
+	waitbuttonpress
 	msgbox MossdeepCity_Gym_Text_ExplainMindBadgeTakeThis, MSGBOX_DEFAULT
 	setflag FLAG_BADGE_HOENN_MIND
 	goto MossdeepCity_Gym_EventScript_GiveTM

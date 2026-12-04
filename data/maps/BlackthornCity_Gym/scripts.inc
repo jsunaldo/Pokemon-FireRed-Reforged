@@ -178,6 +178,7 @@ BlackthornCity_Gym_EventScript_Defeated::
 	waitmessage
 	playfanfare MUS_OBTAIN_BADGE
 	waitfanfare
+	waitbuttonpress
 	msgbox JohtoCore_Text_RisingBadgeSpeech
 	setflag FLAG_BADGE_JOHTO_RISING
 	goto BlackthornCity_Gym_EventScript_GiveTM

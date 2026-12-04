@@ -114,6 +114,7 @@ Route4_PokemonCenter_1F_EventScript_PayForMagikarp::
 	message Route4_PokemonCenter_1F_Text_PaidOutrageouslyForMagikarp
 	waitmessage
 	waitfanfare
+	waitbuttonpress
 	bufferspeciesname STR_VAR_1, SPECIES_MAGIKARP
 	return
 

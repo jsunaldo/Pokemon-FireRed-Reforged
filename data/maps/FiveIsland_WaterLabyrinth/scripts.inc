@@ -34,6 +34,7 @@ FiveIsland_WaterLabyrinth_EventScript_TryGiveEgg::
 	message FiveIsland_WaterLabyrinth_Text_ReceivedEggFromMan
 	waitfanfare
 	waitmessage
+	waitbuttonpress
 	call EventScript_RestorePrevTextColor
 	goto FiveIsland_WaterLabyrinth_EventScript_PostEggComment
 	end

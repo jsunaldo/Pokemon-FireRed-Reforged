@@ -153,6 +153,7 @@ JohtoSafariGate_Lobby_EventScript_TryEnterSafariZone::
 	playfanfare MUS_LEVEL_UP
 	message JohtoSafariGate_Lobby_Text_PlayerReceived30SafariBalls
 	waitfanfare
+	waitbuttonpress
 	call EventScript_RestorePrevTextColor
 	msgbox JohtoSafariGate_Lobby_Text_CallYouOnPAWhenYouRunOut
 	closemessage

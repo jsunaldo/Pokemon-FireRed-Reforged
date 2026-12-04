@@ -92,6 +92,7 @@ SootopolisCity_Gym_1F_EventScript_WallaceDefeated::
 	waitmessage
 	playfanfare MUS_OBTAIN_BADGE
 	waitfanfare
+	waitbuttonpress
 	msgbox SootopolisCity_Gym_1F_Text_ExplainRainBadgeTakeThis, MSGBOX_DEFAULT
 	setflag FLAG_BADGE_HOENN_RAIN
 	goto SootopolisCity_Gym_1F_EventScript_GiveTM

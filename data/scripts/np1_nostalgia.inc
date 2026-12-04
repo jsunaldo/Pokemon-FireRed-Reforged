@@ -318,6 +318,7 @@ NP1_Lab_ConfirmStarter::
 	message Text_PlayerObtainedTheMon
 	waitmessage
 	waitfanfare
+	waitbuttonpress
 	msgbox Text_GiveNicknameToThisMon, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, NP1_Lab_StarterNamed
 	goto_if_eq VAR_0x8005, 1, NP1_Lab_NameStarterInBox

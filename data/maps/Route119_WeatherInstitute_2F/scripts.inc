@@ -116,6 +116,7 @@ Route119_WeatherInstitute_2F_EventScript_ReceivedCastformFanfare::
 	message Route119_WeatherInstitute_2F_Text_PlayerReceivedCastform
 	waitmessage
 	waitfanfare
+	waitbuttonpress
 	bufferspeciesname STR_VAR_1, SPECIES_CASTFORM
 	return
 

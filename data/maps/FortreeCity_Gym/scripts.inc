@@ -35,6 +35,7 @@ FortreeCity_Gym_EventScript_WinonaDefeated::
 	waitmessage
 	playfanfare MUS_OBTAIN_BADGE
 	waitfanfare
+	waitbuttonpress
 	msgbox FortreeCity_Gym_Text_ExplainFeatherBadgeTakeThis, MSGBOX_DEFAULT
 	setflag FLAG_BADGE_HOENN_FEATHER
 	goto FortreeCity_Gym_EventScript_GiveTM
@@ -240,6 +241,7 @@ FortreeCity_Gym_EventScript_GiveRematchReward::
 	playfanfare MUS_OBTAIN_ITEM
 	message LavaridgeTown_Text_ReceivedTheEgg
 	waitfanfare
+	waitbuttonpress
 	giveegg SPECIES_TOGEPI
 	msgbox FortreeCity_Gym_Text_GaveReward, MSGBOX_DEFAULT
 	closemessage

@@ -15,6 +15,7 @@ MauvilleCity_Gym_EventScript_WattsonDefeated::
 	waitmessage
 	playfanfare MUS_OBTAIN_BADGE
 	waitfanfare
+	waitbuttonpress
 	msgbox MauvilleCity_Gym_Text_ExplainDynamoBadgeTakeThis, MSGBOX_DEFAULT
 	setflag FLAG_BADGE_HOENN_DYNAMO
 	special MauvilleGymDeactivatePuzzle

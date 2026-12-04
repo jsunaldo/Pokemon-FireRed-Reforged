@@ -15,6 +15,7 @@ PetalburgCity_Gym_EventScript_NormanDefeated::
 	waitmessage
 	playfanfare MUS_OBTAIN_BADGE
 	waitfanfare
+	waitbuttonpress
 	msgbox PetalburgCity_Gym_Text_ExplainBalanceBadgeTakeThis, MSGBOX_DEFAULT
 	setflag FLAG_BADGE_HOENN_BALANCE
 	goto PetalburgCity_Gym_EventScript_GiveTM

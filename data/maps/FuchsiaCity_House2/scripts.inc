@@ -33,6 +33,7 @@ FuchsiaCity_House2_EventScript_FossilMonParty::
 	message FuchsiaCity_House2_Text_ObtainedFossilMon
 	waitmessage
 	waitfanfare
+	waitbuttonpress
 	msgbox Text_GiveNicknameToThisMon, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, FuchsiaCity_House2_EventScript_SetGotFossilMon
 	call EventScript_GetGiftMonPartySlot
@@ -46,6 +47,7 @@ FuchsiaCity_House2_EventScript_FossilMonPC::
 	message FuchsiaCity_House2_Text_ObtainedFossilMon
 	waitmessage
 	waitfanfare
+	waitbuttonpress
 	msgbox Text_GiveNicknameToThisMon, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, FuchsiaCity_House2_EventScript_TransferFossilMonToPC
 	call EventScript_NameReceivedBoxMon

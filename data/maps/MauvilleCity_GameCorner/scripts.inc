@@ -491,6 +491,7 @@ MauvilleCity_GameCorner_EventScript_ReceivedPorygonFanfare::
 	message MauvilleCity_GameCorner_Text_PlayerReceivedPorygon
 	waitmessage
 	waitfanfare
+	waitbuttonpress
 	bufferspeciesname STR_VAR_1, SPECIES_PORYGON
 	return
 

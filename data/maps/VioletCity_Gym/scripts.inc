@@ -13,6 +13,7 @@ VioletCity_Gym_EventScript_Defeated::
 	waitmessage
 	playfanfare MUS_OBTAIN_BADGE
 	waitfanfare
+	waitbuttonpress
 	msgbox JohtoCore_Text_ZephyrBadgeSpeech
 	setflag FLAG_BADGE_JOHTO_ZEPHYR
 	goto VioletCity_Gym_EventScript_GiveTM

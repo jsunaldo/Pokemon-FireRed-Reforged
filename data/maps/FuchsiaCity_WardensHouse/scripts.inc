@@ -18,6 +18,7 @@ FuchsiaCity_WardensHouse_EventScript_GiveGoldTeeth::
 	message FuchsiaCity_WardensHouse_Text_GaveGoldTeethToWarden
 	waitmessage
 	waitfanfare
+	waitbuttonpress
 	msgbox FuchsiaCity_WardensHouse_Text_WardenPoppedInHisTeeth
 	call EventScript_RestorePrevTextColor
 	checkplayergender

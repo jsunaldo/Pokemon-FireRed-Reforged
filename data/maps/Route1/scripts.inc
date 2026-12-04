@@ -14,6 +14,7 @@ Route1_EventScript_MartClerk::
 	message Text_ObtainedTheX
 	waitmessage
 	waitfanfare
+	waitbuttonpress
 	additem ITEM_POTION
 	msgbox Route1_Text_PutPotionAway
 	call EventScript_RestorePrevTextColor

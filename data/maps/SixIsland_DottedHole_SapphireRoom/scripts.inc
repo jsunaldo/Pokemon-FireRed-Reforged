@@ -9,6 +9,7 @@ SixIsland_DottedHole_SapphireRoom_EventScript_Sapphire::
 	message SixIsland_DottedHole_SapphireRoom_Text_FoundSapphire
 	waitmessage
 	waitfanfare
+	waitbuttonpress
 	closemessage
 	setobjectxyperm LOCALID_DOTTED_HOLE_THIEF, 5, 0
 	addobject LOCALID_DOTTED_HOLE_THIEF

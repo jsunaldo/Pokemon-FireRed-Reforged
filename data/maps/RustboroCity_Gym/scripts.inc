@@ -14,6 +14,7 @@ RustboroCity_Gym_EventScript_RoxanneDefeated::
 	waitmessage
 	playfanfare MUS_OBTAIN_BADGE
 	waitfanfare
+	waitbuttonpress
 	msgbox RustboroCity_Gym_Text_StoneBadgeInfoTakeThis, MSGBOX_DEFAULT
 	setflag FLAG_BADGE_HOENN_STONE
 	goto RustboroCity_Gym_EventScript_GiveTM

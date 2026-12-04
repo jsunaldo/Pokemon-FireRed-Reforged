@@ -81,6 +81,7 @@ EverGrandeCity_PokemonLeague_1F_EventScript_DoorGuard::
 	message EverGrandeCity_PokemonLeague_1F_Text_GoForth
 	waitmessage
 	waitfanfare
+	waitbuttonpress
 	closemessage
 	copyobjectxytoperm LOCALID_HLEAGUE_GUARD_1
 	copyobjectxytoperm LOCALID_HLEAGUE_GUARD_2

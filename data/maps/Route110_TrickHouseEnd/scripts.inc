@@ -144,6 +144,7 @@ Route110_TrickHouseEnd_EventScript_GiveMrMime::
 	message Text_PlayerObtainedTheMon
 	waitmessage
 	waitfanfare
+	waitbuttonpress
 	msgbox Text_GiveNicknameToThisMon, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, Route110_TrickHouseEnd_EventScript_GiveMrMimeDone
 	goto_if_eq VAR_0x8005, 1, Route110_TrickHouseEnd_EventScript_GiveMrMimeNamePC

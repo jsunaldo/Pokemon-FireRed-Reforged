@@ -147,6 +147,7 @@ CeladonCity_DepartmentStore_Roof_EventScript_GiveDrink::
 	message Text_ReceivedItemFromLittleGirl
 	waitmessage
 	waitfanfare
+	waitbuttonpress
 	putitemaway VAR_0x8009
 	call EventScript_RestorePrevTextColor
 	call_if_eq VAR_0x8008, ITEM_FRESH_WATER, CeladonCity_DepartmentStore_Roof_EventScript_ExplainTM16

@@ -139,6 +139,7 @@ Route121_SafariZoneEntrance_EventScript_TryEnterSafariZone::
 	playfanfare MUS_LEVEL_UP
 	message Route121_SafariZoneEntrance_Text_PlayerReceived30SafariBalls
 	waitfanfare
+	waitbuttonpress
 	call EventScript_RestorePrevTextColor
 	msgbox Route121_SafariZoneEntrance_Text_CallYouOnPAWhenYouRunOut
 	closemessage

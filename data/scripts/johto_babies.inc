@@ -23,6 +23,7 @@ JohtoGift_Given::
 	message Text_PlayerObtainedTheMon
 	waitmessage
 	waitfanfare
+	waitbuttonpress
 	msgbox Text_GiveNicknameToThisMon, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, JohtoGift_Finish
 	goto_if_eq VAR_0x8005, 1, JohtoGift_NamePCMon
@@ -290,6 +291,7 @@ Route34_EventScript_DayCareMan::
 	message Route34_Text_ReceivedEgg
 	waitmessage
 	waitfanfare
+	waitbuttonpress
 	call EventScript_RestorePrevTextColor
 	msgbox Route34_Text_DayCareManGave, MSGBOX_DEFAULT
 	release

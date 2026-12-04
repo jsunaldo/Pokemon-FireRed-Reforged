@@ -14,6 +14,7 @@ GoldenrodCity_Gym_EventScript_Defeated::
 	waitmessage
 	playfanfare MUS_OBTAIN_BADGE
 	waitfanfare
+	waitbuttonpress
 	msgbox JohtoCore_Text_PlainBadgeSpeech
 	setflag FLAG_BADGE_JOHTO_PLAIN
 	goto GoldenrodCity_Gym_EventScript_GiveTM

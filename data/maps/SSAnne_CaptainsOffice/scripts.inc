@@ -10,6 +10,7 @@ SSAnne_CaptainsOffice_EventScript_Captain::
 	waitmessage
 	playfanfare MUS_HEAL
 	waitfanfare
+	waitbuttonpress
 	call EventScript_RestorePrevTextColor
 	delay 50
 	applymovement LOCALID_SS_ANNE_CAPTAIN, Common_Movement_FacePlayer

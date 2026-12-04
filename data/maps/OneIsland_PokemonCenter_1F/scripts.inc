@@ -132,6 +132,7 @@ OneIsland_PokemonCenter_1F_EventScript_ReceiveTownMapPage::
 	message OneIsland_PokemonCenter_1F_Text_ReceivedExtraPageForTownMap
 	waitmessage
 	waitfanfare
+	waitbuttonpress
 	call EventScript_RestorePrevTextColor
 	return
 
@@ -260,6 +261,7 @@ OneIsland_PokemonCenter_1F_EventScript_GiveCelioSapphire::
 	message OneIsland_PokemonCenter_1F_Text_HandedSapphireToCelio
 	waitmessage
 	waitfanfare
+	waitbuttonpress
 	call EventScript_RestorePrevTextColor
 	removeitem ITEM_SAPPHIRE
 	msgbox OneIsland_PokemonCenter_1F_Text_ThankYouGiveMeTime
@@ -307,6 +309,7 @@ OneIsland_PokemonCenter_1F_EventScript_GiveCelioRuby::
 	message OneIsland_PokemonCenter_1F_Text_HandedRubyToCelio
 	waitmessage
 	waitfanfare
+	waitbuttonpress
 	call EventScript_RestorePrevTextColor
 	closemessage
 	applymovement LOCALID_CELIO, OneIsland_PokemonCenter_1F_Movement_CelioPutGemInMachine
@@ -340,10 +343,12 @@ OneIsland_PokemonCenter_1F_EventScript_GiveRainbowPass::
 	message OneIsland_PokemonCenter_1F_Text_ReturnedTriPassForRainbowPass
 	waitmessage
 	waitfanfare
+	waitbuttonpress
 	playfanfare MUS_OBTAIN_KEY_ITEM
 	message OneIsland_PokemonCenter_1F_Text_ObtainedExtraMapPage
 	waitmessage
 	waitfanfare
+	waitbuttonpress
 	call EventScript_RestorePrevTextColor
 	goto OneIsland_PokemonCenter_1F_EventScript_ExplainRainbowPass
 	end

@@ -702,6 +702,7 @@ PewterCity_EventScript_AideGiveRunningShoes::
 	message PewterCity_Text_ReceivedRunningShoesFromAide
 	waitmessage
 	waitfanfare
+	waitbuttonpress
 	msgbox PewterCity_Text_SwitchedShoesWithRunningShoes
 	special DisableMsgBoxWalkaway
 	signmsg
