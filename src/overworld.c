@@ -357,6 +357,8 @@ static void Overworld_ResetStateOnContinue(void)
     ChooseAmbientCrySpecies();
     UpdateLocationHistoryForRoamer();
     RoamerMoveToOtherLocationSet();
+    if (!IsNationalPokedexEnabled())   // older saves: National Dex from the start in every mode (2026-12-04)
+        EnableNationalPokedex();
 }
 
 // Routines related to game stats
