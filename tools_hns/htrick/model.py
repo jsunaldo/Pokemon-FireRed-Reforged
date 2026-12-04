@@ -232,16 +232,17 @@ def solve_toggle3(P):
         cos.append({(x, y): (1 if imp else 0) for x, y, imp in E})
 
     def succ(s):
-        x, y, par = s
+        x, y, par, last = s   # the ROM latches the last button pressed: stepping on it again does nothing
         out = []
         for k in "udlr":
             r = walk_step(P, x, y, k, cos[par], blk)
             if r:
-                p2 = par ^ 1 if r in btn else par
-                out.append(((r[0], r[1], p2), k))
+                hit = (r[0], r[1]) in btn
+                p2 = par ^ 1 if hit and last != (r[0], r[1]) else par
+                out.append(((r[0], r[1], p2, (r[0], r[1]) if hit else last), k))
         return out
     tg = facing_goal(P, P.scroll)
-    st = (P.start[0], P.start[1], 0)
+    st = (P.start[0], P.start[1], 0, None)
     p1 = bfs(st, succ, lambda s: (s[0], s[1]) in tg)
     if p1 is None:
         return finish(P, None, None)
