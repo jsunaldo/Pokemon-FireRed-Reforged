@@ -146,6 +146,10 @@ def build():
     for t, i in info.items():
         own = max(i["levels"]) if i["levels"] else 0
         i["peak"] = peak.get(i["group"]) or own
+        # Kanto + Sevii low outliers (Jason 2026-12-07: Victory Road Cooltrainers sat ~10 below the rest): a trainer more than
+        # OUTLIER_GAP below its group's peak gets its own peak = own + 3, so its ace lands 3 under the target instead of ~10.
+        if i["region"] == "kanto" and i["kind"] == "scaled" and own and own < i["peak"] - OUTLIER_GAP:
+            i["peak"] = own + 3
     build.outliers = outliers
     return info, peak, multi, unmapped
 
