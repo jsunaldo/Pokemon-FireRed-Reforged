@@ -24,6 +24,8 @@ static const struct RoutePeak sRoutePeaks[] = {
     {TRAINER_LASS_ANDREA, 28}, // K:Route8
     {TRAINER_LASS_MEGAN, 28}, // K:Route8
     {TRAINER_LASS_JULIA, 28}, // K:Route8
+    {TRAINER_LASS_KAY, 28}, // K:CeladonCity_Gym_LASS_KAY
+    {TRAINER_LASS_LISA, 29}, // K:CeladonCity_Gym_LASS_LISA
     {TRAINER_SAILOR_EDMOND, 23}, // K:SSAnne
     {TRAINER_SAILOR_TREVOR, 23}, // K:SSAnne
     {TRAINER_SAILOR_LEONARD, 23}, // K:SSAnne
@@ -31,6 +33,7 @@ static const struct RoutePeak sRoutePeaks[] = {
     {TRAINER_SAILOR_HUEY, 23}, // K:SSAnne
     {TRAINER_SAILOR_DYLAN, 23}, // K:SSAnne
     {TRAINER_SAILOR_PHILLIP, 23}, // K:SSAnne
+    {TRAINER_SAILOR_DWAYNE, 21}, // K:VermilionCity_Gym_SAILOR_DWAYNE
     {TRAINER_CAMPER_RICKY, 20}, // K:Route6
     {TRAINER_CAMPER_JEFF, 20}, // K:Route6
     {TRAINER_CAMPER_CHRIS, 24}, // K:Route9
@@ -43,6 +46,7 @@ static const struct RoutePeak sRoutePeaks[] = {
     {TRAINER_PICNICKER_CAROL, 27}, // K:Route10
     {TRAINER_PICNICKER_SOFIA, 26}, // K:RockTunnel
     {TRAINER_PICNICKER_MARTHA, 26}, // K:RockTunnel
+    {TRAINER_PICNICKER_TINA, 29}, // K:CeladonCity_Gym_PICNICKER_TINA
     {TRAINER_POKEMANIAC_MARK, 27}, // K:Route10
     {TRAINER_POKEMANIAC_HERMAN, 27}, // K:Route10
     {TRAINER_POKEMANIAC_COOPER, 26}, // K:RockTunnel
@@ -53,6 +57,10 @@ static const struct RoutePeak sRoutePeaks[] = {
     {TRAINER_SUPER_NERD_AIDAN, 28}, // K:Route8
     {TRAINER_SUPER_NERD_GLENN, 28}, // K:Route8
     {TRAINER_SUPER_NERD_LESLIE, 28}, // K:Route8
+    {TRAINER_SUPER_NERD_ERIK, 49}, // K:CinnabarIsland_Gym_SUPER_NERD_ERIK
+    {TRAINER_SUPER_NERD_AVERY, 53}, // K:CinnabarIsland_Gym_SUPER_NERD_AVERY
+    {TRAINER_SUPER_NERD_DEREK, 52}, // K:CinnabarIsland_Gym_SUPER_NERD_DEREK
+    {TRAINER_SUPER_NERD_ZAC, 50}, // K:CinnabarIsland_Gym_SUPER_NERD_ZAC
     {TRAINER_HIKER_ALAN, 24}, // K:Route9
     {TRAINER_HIKER_BRICE, 24}, // K:Route9
     {TRAINER_HIKER_CLARK, 27}, // K:Route10
@@ -77,9 +85,13 @@ static const struct RoutePeak sRoutePeaks[] = {
     {TRAINER_BIKER_LUKAS, 34}, // K:Route14
     {TRAINER_BIKER_ISAAC, 34}, // K:Route14
     {TRAINER_BIKER_GERALD, 34}, // K:Route14
+    {TRAINER_BURGLAR_QUINN, 48}, // K:CinnabarIsland_Gym_BURGLAR_QUINN
+    {TRAINER_BURGLAR_RAMON, 51}, // K:CinnabarIsland_Gym_BURGLAR_RAMON
+    {TRAINER_BURGLAR_DUSTY, 54}, // K:CinnabarIsland_Gym_BURGLAR_DUSTY
     {TRAINER_BURGLAR_ARNIE, 46}, // K:PokemonMansion
     {TRAINER_BURGLAR_SIMON, 46}, // K:PokemonMansion
     {TRAINER_BURGLAR_LEWIS, 46}, // K:PokemonMansion
+    {TRAINER_ENGINEER_BAILY, 21}, // K:VermilionCity_Gym_ENGINEER_BAILY
     {TRAINER_ENGINEER_BRAXTON, 21}, // K:Route11
     {TRAINER_ENGINEER_BERNIE, 21}, // K:Route11
     {TRAINER_FISHERMAN_DALE, 23}, // K:SSAnne
@@ -121,6 +133,9 @@ static const struct RoutePeak sRoutePeaks[] = {
     {TRAINER_GAMER_DARIAN, 21}, // K:Route11
     {TRAINER_GAMER_STAN, 28}, // K:Route8
     {TRAINER_GAMER_RICH, 28}, // K:Route8
+    {TRAINER_BEAUTY_BRIDGET, 29}, // K:CeladonCity_Gym_BEAUTY_BRIDGET
+    {TRAINER_BEAUTY_TAMIA, 30}, // K:CeladonCity_Gym_BEAUTY_TAMIA
+    {TRAINER_BEAUTY_LORI, 32}, // K:CeladonCity_Gym_BEAUTY_LORI
     {TRAINER_BEAUTY_LOLA, 32}, // K:Route13
     {TRAINER_BEAUTY_SHEILA, 32}, // K:Route13
     {TRAINER_SWIMMER_FEMALE_TIFFANY, 41}, // K:Route20
@@ -132,11 +147,23 @@ static const struct RoutePeak sRoutePeaks[] = {
     {TRAINER_SWIMMER_FEMALE_ALICE, 30}, // K:Route19
     {TRAINER_SWIMMER_FEMALE_CONNIE, 30}, // K:Route19
     {TRAINER_SWIMMER_FEMALE_SHIRLEY, 41}, // K:Route20
+    {TRAINER_PSYCHIC_JOHAN, 42}, // K:SaffronCity_Gym_PSYCHIC_JOHAN
+    {TRAINER_PSYCHIC_TYRON, 43}, // K:SaffronCity_Gym_PSYCHIC_TYRON
+    {TRAINER_PSYCHIC_CAMERON, 41}, // K:SaffronCity_Gym_PSYCHIC_CAMERON
+    {TRAINER_PSYCHIC_PRESTON, 45}, // K:SaffronCity_Gym_PSYCHIC_PRESTON
     {TRAINER_ROCKER_LUCA, 32}, // K:Route12
     {TRAINER_JUGGLER_DALTON, 43}, // K:SilphCo
     {TRAINER_JUGGLER_NELSON, 53}, // K:VictoryRoad
+    {TRAINER_JUGGLER_KIRK, 34}, // K:FuchsiaCity_Gym_JUGGLER_KIRK
+    {TRAINER_JUGGLER_SHAWN, 37}, // K:FuchsiaCity_Gym_JUGGLER_SHAWN
     {TRAINER_JUGGLER_GREGORY, 53}, // K:VictoryRoad
     {TRAINER_JUGGLER_EDWARD, 57}, // K:SixIsland_WaterPath
+    {TRAINER_JUGGLER_KAYDEN, 40}, // K:FuchsiaCity_Gym_JUGGLER_KAYDEN
+    {TRAINER_JUGGLER_NATE, 36}, // K:FuchsiaCity_Gym_JUGGLER_NATE
+    {TRAINER_TAMER_PHIL, 36}, // K:FuchsiaCity_Gym_TAMER_PHIL
+    {TRAINER_TAMER_EDGAR, 35}, // K:FuchsiaCity_Gym_TAMER_EDGAR
+    {TRAINER_TAMER_JASON, 55}, // K:ViridianCity_Gym_TAMER_JASON
+    {TRAINER_TAMER_COLE, 53}, // K:ViridianCity_Gym_TAMER_COLE
     {TRAINER_TAMER_VINCENT, 53}, // K:VictoryRoad
     {TRAINER_BIRD_KEEPER_SEBASTIAN, 32}, // K:Route13
     {TRAINER_BIRD_KEEPER_PERRY, 32}, // K:Route13
@@ -153,6 +180,9 @@ static const struct RoutePeak sRoutePeaks[] = {
     {TRAINER_BIRD_KEEPER_MITCH, 34}, // K:Route14
     {TRAINER_BIRD_KEEPER_BECK, 34}, // K:Route14
     {TRAINER_BIRD_KEEPER_MARLON, 34}, // K:Route14
+    {TRAINER_BLACK_BELT_ATSUSHI, 52}, // K:ViridianCity_Gym_BLACK_BELT_ATSUSHI
+    {TRAINER_BLACK_BELT_KIYO, 53}, // K:ViridianCity_Gym_BLACK_BELT_KIYO
+    {TRAINER_BLACK_BELT_TAKASHI, 51}, // K:ViridianCity_Gym_BLACK_BELT_TAKASHI
     {TRAINER_BLACK_BELT_DAISUKE, 53}, // K:VictoryRoad
     {TRAINER_SCIENTIST_TED, 46}, // K:PokemonMansion
     {TRAINER_SCIENTIST_CONNOR, 43}, // K:SilphCo
@@ -203,14 +233,19 @@ static const struct RoutePeak sRoutePeaks[] = {
     {TRAINER_TEAM_ROCKET_GRUNT_39, 43}, // K:SilphCo
     {TRAINER_TEAM_ROCKET_GRUNT_40, 43}, // K:SilphCo
     {TRAINER_TEAM_ROCKET_GRUNT_41, 43}, // K:SilphCo
+    {TRAINER_COOLTRAINER_SAMUEL, 39}, // K:ViridianCity_Gym_COOLTRAINER_SAMUEL
     {TRAINER_COOLTRAINER_GEORGE, 53}, // K:VictoryRoad
     {TRAINER_COOLTRAINER_COLBY, 53}, // K:VictoryRoad
     {TRAINER_COOLTRAINER_ROLANDO, 53}, // K:VictoryRoad
+    {TRAINER_COOLTRAINER_YUJI, 38}, // K:ViridianCity_Gym_COOLTRAINER_YUJI
+    {TRAINER_COOLTRAINER_WARREN, 39}, // K:ViridianCity_Gym_COOLTRAINER_WARREN
+    {TRAINER_COOLTRAINER_MARY, 22}, // K:CeladonCity_Gym_COOLTRAINER_MARY
     {TRAINER_COOLTRAINER_CAROLINE, 53}, // K:VictoryRoad
     {TRAINER_COOLTRAINER_ALEXA, 53}, // K:VictoryRoad
     {TRAINER_COOLTRAINER_NAOMI, 53}, // K:VictoryRoad
     {TRAINER_GENTLEMAN_THOMAS, 23}, // K:SSAnne
     {TRAINER_GENTLEMAN_ARTHUR, 23}, // K:SSAnne
+    {TRAINER_GENTLEMAN_TUCKER, 23}, // K:VermilionCity_Gym_GENTLEMAN_TUCKER
     {TRAINER_CHANNELER_PATRICIA, 35}, // K:PokemonTower
     {TRAINER_CHANNELER_CARLY, 35}, // K:PokemonTower
     {TRAINER_CHANNELER_HOPE, 35}, // K:PokemonTower
@@ -224,6 +259,9 @@ static const struct RoutePeak sRoutePeaks[] = {
     {TRAINER_CHANNELER_ANGELICA, 35}, // K:PokemonTower
     {TRAINER_CHANNELER_EMILIA, 35}, // K:PokemonTower
     {TRAINER_CHANNELER_JENNIFER, 35}, // K:PokemonTower
+    {TRAINER_CHANNELER_AMANDA, 44}, // K:SaffronCity_Gym_CHANNELER_AMANDA
+    {TRAINER_CHANNELER_STACY, 45}, // K:SaffronCity_Gym_CHANNELER_STACY
+    {TRAINER_CHANNELER_TASHA, 43}, // K:SaffronCity_Gym_CHANNELER_TASHA
     {TRAINER_HIKER_JEREMY, 24}, // K:Route9
     {TRAINER_PICNICKER_ALMA, 32}, // K:Route13
     {TRAINER_PICNICKER_SUSIE, 32}, // K:Route13

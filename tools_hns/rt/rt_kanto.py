@@ -6,7 +6,8 @@ HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(os.pat
 os.chdir(ROOT); sys.path.insert(0, HERE)
 exec(open(HERE + "/kanto_survey.py").read().split("if __name__")[0])   # tr (id -> class, levels), loc (map -> trainer consts)
 
-SCALED = re.compile(r"^(Route(5|6|7|8|9|10|11|12|13|14|15|16|17|18|19|20|21_North|21_South)|SSAnne_.*|RockTunnel_.*|PokemonTower_[2-7]F|PokemonMansion_.*|VictoryRoad_.*)$")
+SCALED = re.compile(r"^(Route(5|6|7|8|9|10|11|12|13|14|15|16|17|18|19|20|21_North|21_South)|SSAnne_.*|RockTunnel_.*|PokemonTower_[2-7]F|PokemonMansion_.*|VictoryRoad_.*|(VermilionCity|CeladonCity|FuchsiaCity|SaffronCity|CinnabarIsland|ViridianCity)_Gym)$")
+# Kanto gym trainers (not leaders) from gym 3 on scale too (Jason 2026-12-07); Pewter + Cerulean gyms stay early game.
 # Early game stays exactly as it is: Route 3/4/22/24/25, Viridian Forest, Mt. Moon, Pewter, Cerulean (everything before badge 2).
 SKIP_CLASS = {"TEAM_ROCKET", "BOSS", "RIVAL_EARLY", "RIVAL_LATE", "LEADER", "ELITE_FOUR", "CHAMPION"}
 # Team Rocket's Kanto bases scale too (Jason 2026-12-03): grunts, Silph scientists and Giovanni (hideout + Silph).

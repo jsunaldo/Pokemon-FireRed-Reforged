@@ -7,6 +7,7 @@ ViridianCity_Gym_OnTransition::
 	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_GIOVANNI
 	setvar VAR_OBJ_GFX_ID_1, OBJ_EVENT_GFX_RHYDON
 	goto_if_unset FLAG_SYS_GAME_CLEAR, ViridianCity_Gym_OnTransitionEnd
+	clearflag FLAG_HIDE_VIRIDIAN_GIOVANNI   @ Giovanni left after his loss; the same object is BLUE now
 	setvar VAR_OBJ_GFX_ID_0, OBJ_EVENT_GFX_BLUE
 	setvar VAR_OBJ_GFX_ID_1, OBJ_EVENT_GFX_ALAKAZAM
 ViridianCity_Gym_OnTransitionEnd::
@@ -20,12 +21,15 @@ ViridianCity_Gym_EventScript_Giovanni::
 	goto ViridianCity_Gym_EventScript_GiovanniAfterBattle
 	end
 
-@ FRLG Legacy: GIOVANNI no longer dissolves his gym and flees; he stays like the
-@ other Kanto leaders and can be rematched postgame.
+@ v3: vanilla again (Jason 2026-12-07) - after TM26, GIOVANNI says farewell and leaves the gym for good
+@ (the Johto story needs him gone). Postgame the gym belongs to BLUE (ViridianCity_Gym_EventScript_BlueLeader).
 ViridianCity_Gym_EventScript_GiovanniAfterBattle::
 	goto_if_unset FLAG_GOT_TM26_FROM_GIOVANNI, ViridianCity_Gym_EventScript_GiveTM26
-	goto_if_set FLAG_SYS_GAME_CLEAR, ViridianCity_Gym_EventScript_GiovanniRematch
 	msgbox ViridianCity_Gym_Text_GiovanniPostBattle
+	closemessage
+	fadescreen FADE_TO_BLACK
+	removeobject LOCALID_VIRIDIAN_GIOVANNI
+	fadescreen FADE_FROM_BLACK
 	release
 	end
 

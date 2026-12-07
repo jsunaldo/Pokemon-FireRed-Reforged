@@ -59,7 +59,7 @@ def load_locations():
                 mp[lab[o["script"]]].add(d["name"])
     return mp
 
-KANTO_SCALED_MAP = re.compile(r"^(Route(5|6|7|8|9|10|11|12|13|14|15|16|17|18|19|20|21_North|21_South)|SSAnne_.*|RockTunnel_.*|PokemonTower_[2-7]F|PokemonMansion_.*|VictoryRoad_.*|CeladonCity_GameCorner|RocketHideout_.*|SilphCo_.*|(One|Two|Three|Four|Five|Six|Seven)Island(_.*)?|MtEmber_.*)$")
+KANTO_SCALED_MAP = re.compile(r"^(Route(5|6|7|8|9|10|11|12|13|14|15|16|17|18|19|20|21_North|21_South)|SSAnne_.*|RockTunnel_.*|PokemonTower_[2-7]F|PokemonMansion_.*|VictoryRoad_.*|(VermilionCity|CeladonCity|FuchsiaCity|SaffronCity|CinnabarIsland|ViridianCity)_Gym|CeladonCity_GameCorner|RocketHideout_.*|SilphCo_.*|(One|Two|Three|Four|Five|Six|Seven)Island(_.*)?|MtEmber_.*)$")
 
 # Grouping rules, first match wins.  Returns the group name for a map.
 GROUP_RULES = [
@@ -124,6 +124,8 @@ def build():
             i["group"] = "K:PokemonTower_Rocket"
         if t in ("TRAINER_TEAM_ROCKET_ADMIN", "TRAINER_TEAM_ROCKET_ADMIN_2"):   # Warehouse admins: + boss bonus, own group
             i["group"] = "K:RocketAdmin_" + i["maps"][0]
+        if i["region"] == "kanto" and i["maps"][0].endswith("_Gym"):   # gym trainers: each its own group, so every one's ace = target
+            i["group"] = "K:%s_%s" % (i["maps"][0], t[8:])
         if t.startswith("TRAINER_BOSS_GIOVANNI"):
             i["group"] = "K:Giovanni_" + i["maps"][0]
     # Robust group peak: sort the trainers' peaks high to low; while the highest is more than OUTLIER_GAP above the next,
