@@ -274,12 +274,14 @@ Route36_Text_TreeAttacked:
 	.string "watering!\p"
 	.string "The weird tree attacked!$"
 
-@ ---------------------------------------------------------------- Route 34: the closed Day Care -> Togepi egg (v3-dialog)
+@ ---------------------------------------------------------------- Route 34: Day-Care Man -> one-time Togepi egg, then the shared Day Care flow
 @ giveegg already runs through the randomizer's gift mapping (ScriptGiveEgg). Needs a free party slot.
+@ After the gift (or a "no" / full party) he behaves as the normal old man: egg pickup and "how are they
+@ doing" come from the Four Island script (FourIsland_EventScript_DaycareMan), the same shared daycare data.
 Route34_EventScript_DayCareMan::
 	lock
 	faceplayer
-	goto_if_set FLAG_JOHTO_GOT_TOGEPI_EGG, Route34_EventScript_DayCareManAfter
+	goto_if_set FLAG_JOHTO_GOT_TOGEPI_EGG, Route34_EventScript_DayCareManNormal
 	msgbox Route34_Text_DayCareManIntro, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, Route34_EventScript_DayCareManNo
 	getpartysize
@@ -294,32 +296,35 @@ Route34_EventScript_DayCareMan::
 	waitbuttonpress
 	call EventScript_RestorePrevTextColor
 	msgbox Route34_Text_DayCareManGave, MSGBOX_DEFAULT
-	release
-	end
+	goto Route34_EventScript_DayCareManCheckEgg
 
 Route34_EventScript_DayCareManNo::
 	msgbox Route34_Text_DayCareManNo, MSGBOX_DEFAULT
-	release
-	end
+	goto Route34_EventScript_DayCareManCheckEgg
 
 Route34_EventScript_DayCareManFull::
 	msgbox Route34_Text_DayCareManFull, MSGBOX_DEFAULT
+	goto Route34_EventScript_DayCareManCheckEgg
+
+@ Never let the gift talk swallow a waiting Day Care egg: if one is waiting, go straight to the shared flow.
+Route34_EventScript_DayCareManCheckEgg::
+	specialvar VAR_RESULT, GetDaycareState
+	goto_if_eq VAR_RESULT, DAYCARE_EGG_WAITING, Route34_EventScript_DayCareManNormal
 	release
 	end
 
-Route34_EventScript_DayCareManAfter::
-	msgbox Route34_Text_DayCareManAfter, MSGBOX_DEFAULT
-	release
+Route34_EventScript_DayCareManNormal::
+	goto FourIsland_EventScript_DaycareMan
 	end
 
 Route34_Text_DayCareManIntro:
-	.string "Sorry, the DAY-CARE is closed.\n"
-	.string "My wife and I shut it down.\p"
-	.string "We were left with a pile of EGGS\n"
-	.string "that nobody ever came back for.\p"
-	.string "So we've been finding them good\n"
-	.string "homes. You look like you'd raise\l"
-	.string "one right.\p"
+	.string "Welcome to the DAY-CARE!\n"
+	.string "My wife and I raise POKéMON for\l"
+	.string "TRAINERS.\p"
+	.string "We ended up with a spare EGG that\n"
+	.string "nobody ever came back for.\p"
+	.string "You look like you'd raise one\n"
+	.string "right.\p"
 	.string "Would you take a TOGEPI EGG?$"
 
 Route34_Text_ReceivedEgg:
@@ -339,9 +344,3 @@ Route34_Text_DayCareManNo:
 Route34_Text_DayCareManFull:
 	.string "Your party is full. Come back\n"
 	.string "when there's room for an EGG.$"
-
-Route34_Text_DayCareManAfter:
-	.string "The DAY-CARE is closed, but it\n"
-	.string "was a lovely place while it\l"
-	.string "lasted.\p"
-	.string "I hope that EGG treats you well.$"

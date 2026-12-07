@@ -1,5 +1,17 @@
 Route34_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, Route34_OnTransition
 	.byte 0
+
+Route34_OnTransition:
+	call Route34_EventScript_TryMoveDayCareMan
+	end
+
+@ Same egg-waiting signal as Four Island: the Day-Care Man steps out onto the road.
+Route34_EventScript_TryMoveDayCareMan::
+	goto_if_unset FLAG_PENDING_DAYCARE_EGG, Route34_EventScript_StopMoveDayCareMan
+	setobjectxyperm LOCALID_ROUTE34_DAYCARE_MAN, 30, 34
+Route34_EventScript_StopMoveDayCareMan::
+	return
 
 Route34_EventScript_YoungsterSamuel::
 	trainerbattle_single TRAINER_JR_SAMUEL, Route34_Text_YoungsterSamuel_Seen, Route34_Text_YoungsterSamuel_Beaten
@@ -58,8 +70,8 @@ Route34_Text_YoungsterSamuel_After:
 	.string "a GYM LEADER.$"
 
 Route34_Text_PokefanBrandon_Seen:
-	.string "I used to leave my POKéMON at the\n"
-	.string "DAY-CARE before it closed.\p"
+	.string "I just got my POKéMON back from\n"
+	.string "the DAY-CARE.\p"
 	.string "Let's see how strong it got!$"
 
 Route34_Text_PokefanBrandon_Beaten:
@@ -67,8 +79,7 @@ Route34_Text_PokefanBrandon_Beaten:
 
 Route34_Text_PokefanBrandon_After:
 	.string "My POKéMON came back with new moves.\p"
-	.string "That confounded me to no end!\p"
-	.string "Now the DAY-CARE is shut for good.$"
+	.string "That confounded me to no end!$"
 
 Route34_Text_CamperTodd_Seen:
 	.string "I'm confident in my ability to\n"
@@ -79,8 +90,8 @@ Route34_Text_CamperTodd_Beaten:
 	.string "Did I screw up my training?$"
 
 Route34_Text_CamperTodd_After:
-	.string "The DAY-CARE closed, so maybe I\n"
-	.string "should just use some items...$"
+	.string "Maybe I should take one to the\n"
+	.string "DAY-CARE, or just use some items...$"
 
 Route34_Text_YoungsterIan_Seen:
 	.string "I'm the best in my class at\n"

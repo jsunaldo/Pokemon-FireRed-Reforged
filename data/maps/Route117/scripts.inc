@@ -1,5 +1,19 @@
+.set LOCALID_ROUTE117_DAYCARE_MAN, 3
+
 Route117_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, Route117_OnTransition
 	.byte 0
+
+Route117_OnTransition:
+	call Route117_EventScript_TryMoveDayCareMan
+	end
+
+@ Same egg-waiting signal as Four Island: the Day-Care Man steps out toward the road.
+Route117_EventScript_TryMoveDayCareMan::
+	goto_if_unset FLAG_PENDING_DAYCARE_EGG, Route117_EventScript_StopMoveDayCareMan
+	setobjectxyperm LOCALID_ROUTE117_DAYCARE_MAN, 47, 6
+Route117_EventScript_StopMoveDayCareMan::
+	return
 
 Route117_EventScript_Woman::
 	msgbox Route117_Text_ArentTheseFlowersPretty, MSGBOX_NPC
@@ -8,25 +22,6 @@ Route117_EventScript_Woman::
 Route117_EventScript_LittleBoy::
 	msgbox Route117_Text_AirIsTastyHere, MSGBOX_NPC
 	end
-
-Route117_EventScript_NpcStub2::
-	msgbox Route117_Text_DayCareManClosed, MSGBOX_NPC
-	end
-
-Route117_EventScript_DayCareDoorClosed::
-	msgbox Route117_Text_DayCareDoorClosed, MSGBOX_SIGN
-	end
-
-Route117_Text_DayCareManClosed:
-	.string "We've closed the DAY CARE, I'm\n"
-	.string "afraid. My wife and I are getting\l"
-	.string "on in years.\p"
-	.string "We still keep the yard, though.\n"
-	.string "That PIKACHU never did go home!$"
-
-Route117_Text_DayCareDoorClosed:
-	.string "The door is locked.\n"
-	.string "A note reads: DAY CARE CLOSED.$"
 
 Route117_EventScript_Item13::
 	finditem ITEM_GREAT_BALL
@@ -76,7 +71,7 @@ Route117_Text_RouteSignMauville:
 
 Route117_Text_DayCareSign:
 	.string "POKéMON DAY CARE\n"
-	.string "Closed. Thank you for many years!$"
+	.string "“Let us raise your POKéMON.”$"
 
 Route117_EventScript_Dylan::
 	trainerbattle_single TRAINER_HR_DYLAN_1, Route117_Text_DylanIntro, Route117_Text_DylanDefeat

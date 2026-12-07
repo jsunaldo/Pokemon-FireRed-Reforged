@@ -24,12 +24,27 @@
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
-      "script": "Route117_PokemonDayCare_EventScript_NpcStub0",
+      "script": "FourIsland_PokemonDayCare_EventScript_DaycareWoman",
       "flag": "0",
       "type": "object"
     }
   ],
   "bg_events": [],
   "coord_events": [],
-  "warp_events": []
+  "warp_events": [
+    {
+      "x": 2,
+      "y": 8,
+      "elevation": 0,
+      "dest_map": "MAP_ROUTE117",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 3,
+      "y": 8,
+      "elevation": 0,
+      "dest_map": "MAP_ROUTE117",
+      "dest_warp_id": "0"
+    }
+  ]
 }

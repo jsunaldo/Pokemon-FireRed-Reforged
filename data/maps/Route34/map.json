@@ -149,11 +149,12 @@
       "flag": "0"
     },
     {
+      "local_id": "LOCALID_ROUTE34_DAYCARE_MAN",
       "graphics_id": "OBJ_EVENT_GFX_OLD_MAN_1",
-      "x": 30,
-      "y": 30,
+      "x": 31,
+      "y": 34,
       "elevation": 0,
-      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
       "movement_range_x": 0,
       "movement_range_y": 0,
       "trainer_type": "TRAINER_TYPE_NONE",
