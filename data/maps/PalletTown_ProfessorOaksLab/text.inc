@@ -326,8 +326,10 @@ PalletTown_ProfessorOaksLab_Text_RivalJustLetMeHandleEverything::
 PalletTown_ProfessorOaksLab_Text_OakNeedYourHelpTooNeedToSeePokedexes::
     .string "OAK: I know, I know.\n"
     .string "Of course I need your help, too.\p"
-    .string "Now, I need to see both your\n"
-    .string "POKéDEXES.$"
+    .string "Your POKéDEXES can already record\n"
+    .string "POKéMON from every land.\p"
+    .string "Now it's time to put them to work\n"
+    .string "and go see those POKéMON for real!$"
 
 PalletTown_ProfessorOaksLab_Text_OakTookBothPokedexUnits::
     .string "PROF. OAK took both POKéDEX\n"
