@@ -157,12 +157,8 @@ CeruleanCity_Text_ThisIsCeruleanCave::
     .string "that title.$"
 
 CeruleanCity_Text_CaveDoorSealed::
-    .string "The cave door is sealed shut with\n"
-    .string "a heavy metal lock.\p"
-    .string "There's a keyhole, and beside it,\n"
-    .string "a tiny drawing of seven islands\l"
-    .string "in the sea.\p"
-    .string "Someone has signed it: “C.”$"
+    .string "The cave is sealed shut with a\n"
+    .string "heavy metal lock.$"
 
 CeruleanCity_Text_UsedCeruleanKey::
     .string "{PLAYER} used the CERULEAN KEY.\p"
