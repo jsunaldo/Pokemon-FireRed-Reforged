@@ -40,7 +40,9 @@ for p in sorted(glob.glob("data/maps/*/scripts.inc")):
             continue
         base.setdefault(t, m)
 # Giovanni's hideout and Silph battles run from cutscene scripts, not an object label, so the survey can't map them
-for t, m in (("TRAINER_BOSS_GIOVANNI", "RocketHideout_B4F"), ("TRAINER_BOSS_GIOVANNI_2", "SilphCo_11F")):
+# Janine (Fuchsia Gym) also battles from a script; she scales like the other gym trainers (Jason 2026-12-07)
+for t, m in (("TRAINER_BOSS_GIOVANNI", "RocketHideout_B4F"), ("TRAINER_BOSS_GIOVANNI_2", "SilphCo_11F"),
+             ("TRAINER_JANINE", "FuchsiaCity_Gym")):
     base.setdefault(t, m)
 # VS Seeker rematch variants: raise-only
 vs = open("src/vs_seeker.c").read()

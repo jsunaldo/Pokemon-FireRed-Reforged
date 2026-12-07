@@ -503,6 +503,7 @@ static const struct RoutePeak sRoutePeaks[] = {
     {TRAINER_BEAUTY_VIOLA, 53}, // K:VictoryRoad
     {TRAINER_BURGLAR_SID, 53}, // K:VictoryRoad
     {TRAINER_HIKER_BRUCE, 53}, // K:VictoryRoad
+    {TRAINER_JANINE, 40}, // K:FuchsiaCity_Gym_JANINE
     {TRAINER_JR_RICHARD, 50}, // J:Route26
     {TRAINER_JR_GAVEN, 50}, // J:Route26
     {TRAINER_JR_MEGAN, 45}, // J:Route27
