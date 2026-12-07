@@ -10323,13 +10323,13 @@ static const struct TrainerMonItemDefaultMoves sParty_CrushGirlSharon3[] = {
         .iv = 0,
         .lvl = 53,
         .species = SPECIES_MACHAMP,
-        .heldItem = ITEM_NONE,
+        .heldItem = ITEM_BLACK_BELT,
     },
     {
         .iv = 0,
         .lvl = 54,
         .species = SPECIES_PRIMEAPE,
-        .heldItem = ITEM_NONE,
+        .heldItem = ITEM_BLACK_BELT,
     },
     {
         .iv = 0,
@@ -10359,13 +10359,13 @@ static const struct TrainerMonItemDefaultMoves sParty_CrushGirlTanya3[] = {
         .iv = 0,
         .lvl = 52,
         .species = SPECIES_PRIMEAPE,
-        .heldItem = ITEM_NONE,
+        .heldItem = ITEM_BLACK_BELT,
     },
     {
         .iv = 0,
         .lvl = 54,
         .species = SPECIES_HITMONLEE,
-        .heldItem = ITEM_NONE,
+        .heldItem = ITEM_BLACK_BELT,
     },
     {
         .iv = 0,
@@ -10467,7 +10467,7 @@ static const struct TrainerMonItemDefaultMoves sParty_CrushKinMikKia3[] = {
         .iv = 0,
         .lvl = 56,
         .species = SPECIES_MACHAMP,
-        .heldItem = ITEM_NONE,
+        .heldItem = ITEM_BLACK_BELT,
     },
     {
         .iv = 0,
