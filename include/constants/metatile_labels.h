@@ -18,6 +18,8 @@
 
 // gTileset_CeruleanCity
 #define METATILE_CeruleanCity_Door  0x298
+#define METATILE_CeruleanCity_CaveMouth_Open    0x0A9  // gTileset_General cave mouth at (1,12)
+#define METATILE_CeruleanCity_CaveMouth_Sealed  0x306  // new: steel door + padlock (tiles 0x320-0x323)
 
 // gTileset_CinnabarGym
 #define METATILE_CinnabarGym_Floor                  0x281

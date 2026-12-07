@@ -1,6 +1,14 @@
 CeruleanCity_MapScripts::
 	map_script MAP_SCRIPT_ON_TRANSITION, CeruleanCity_OnTransition
+	map_script MAP_SCRIPT_ON_LOAD, CeruleanCity_OnLoad
 	.byte 0
+
+CeruleanCity_OnLoad::
+	goto_if_unset FLAG_SYS_GAME_CLEAR, CeruleanCity_OnLoad_End
+	goto_if_set FLAG_CERULEAN_CAVE_UNSEALED, CeruleanCity_OnLoad_End
+	setmetatile 1, 12, METATILE_CeruleanCity_CaveMouth_Sealed, FALSE
+CeruleanCity_OnLoad_End::
+	end
 
 CeruleanCity_OnTransition::
 	setworldmapflag FLAG_WORLD_MAP_CERULEAN_CITY
@@ -43,6 +51,8 @@ CeruleanCity_EventScript_UnlockCaveDoor::
 	removeitem ITEM_CERULEAN_KEY
 	setflag FLAG_CERULEAN_CAVE_UNSEALED
 	setvar VAR_TEMP_2, 0
+	setmetatile 1, 12, METATILE_CeruleanCity_CaveMouth_Open, FALSE
+	special DrawWholeMapView
 	releaseall
 	end
 
@@ -50,6 +60,8 @@ CeruleanCity_EventScript_UnlockCaveDoor::
 CeruleanCity_EventScript_UnsealCaveSilently::
 	setflag FLAG_CERULEAN_CAVE_UNSEALED
 	setvar VAR_TEMP_2, 0
+	setmetatile 1, 12, METATILE_CeruleanCity_CaveMouth_Open, FALSE
+	special DrawWholeMapView
 	releaseall
 	end
 
