@@ -17,6 +17,23 @@ EventScript_JohtoTicketNoRoom::
 	msgbox Text_CelioJohtoTicketNoRoom
 	return
 
+@ Celio's CERULEAN KEY (opens the sealed CERULEAN CAVE door). Skipped if already used (unsealed) or already in the bag.
+@ If the BAG is full the line is held back and Celio retries on the next talk (see CelioCheckJohtoTicket).
+EventScript_GiveCeruleanKey::
+	goto_if_set FLAG_CERULEAN_CAVE_UNSEALED, EventScript_GiveCeruleanKeyDone
+	checkitem ITEM_CERULEAN_KEY
+	goto_if_eq VAR_RESULT, TRUE, EventScript_GiveCeruleanKeyDone
+	checkitemspace ITEM_CERULEAN_KEY
+	goto_if_eq VAR_RESULT, FALSE, EventScript_CeruleanKeyNoRoom
+	msgbox Text_CelioCeruleanKey
+	giveitem ITEM_CERULEAN_KEY
+EventScript_GiveCeruleanKeyDone::
+	return
+
+EventScript_CeruleanKeyNoRoom::
+	msgbox Text_CelioCeruleanKeyNoRoom
+	return
+
 @ Called when the player beats Champion Lance (E4 round 2). The Hoenn ship (Vermilion <-> Slateport) uses the same
 @ DoSeagallopFerryScene as the S.S. AQUA; the Vermilion sailor lists SLATEPORT CITY once the HOENN TICKET is in the bag.
 EventScript_GiveHoennTicket::
@@ -129,6 +146,20 @@ Text_CelioJohtoTicketExplain::
 
 Text_CelioJohtoTicketNoRoom::
 	.string "I have a JOHTO TICKET for you,\n"
+	.string "but your BAG is full.\p"
+	.string "Make some room, then come see me.$"
+
+Text_CelioCeruleanKey::
+	.string "Oh, one more thing!\p"
+	.string "BILL and I built a lock for a cave\n"
+	.string "near CERULEAN CITY.\p"
+	.string "It keeps everyone out until a\n"
+	.string "TRAINER strong enough comes along.\p"
+	.string "I'd say that's you.\n"
+	.string "Here, take the key.$"
+
+Text_CelioCeruleanKeyNoRoom::
+	.string "I have a key for you,\n"
 	.string "but your BAG is full.\p"
 	.string "Make some room, then come see me.$"
 

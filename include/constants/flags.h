@@ -1606,6 +1606,7 @@
 // v3.0 region link (branch v3-region-link). Reserved block: FLAG_EXT_GENERAL(128) .. FLAG_EXT_GENERAL(191), VAR_EXT(96..127).
 #define FLAG_GOT_JOHTO_TICKET       FLAG_EXT_GENERAL(128) // Celio gave the JOHTO TICKET (S.S. AQUA, Vermilion <-> Olivine)
 #define FLAG_GOT_HOENN_TICKET       FLAG_EXT_GENERAL(129) // EventScript_GiveHoennTicket ran (E4 round 2 hook)
+#define FLAG_CERULEAN_CAVE_UNSEALED FLAG_EXT_GENERAL(130) // the CERULEAN KEY opened (or an older save was auto-granted) the sealed CERULEAN CAVE door
 
 // v3.0 UI (branch v3-ui). Reserved block: FLAG_EXT_GENERAL(64) .. FLAG_EXT_GENERAL(127), VAR_EXT(64) .. VAR_EXT(95).
 //   64..71   the 8 Hoenn badges (placeholders until the Hoenn gyms land), Emerald order

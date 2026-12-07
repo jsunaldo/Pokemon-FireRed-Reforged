@@ -448,8 +448,9 @@
 // v3.0 region link
 #define ITEM_JOHTO_TICKET 375
 #define ITEM_HOENN_TICKET 376
+#define ITEM_CERULEAN_KEY 377 // Celio's key to the sealed CERULEAN CAVE door
 
-#define ITEMS_COUNT 377
+#define ITEMS_COUNT 378
 
 #define ITEM_TO_BERRY(itemId)(((itemId - FIRST_BERRY_INDEX) + 1))
 #define MAIL_NONE 0xFF

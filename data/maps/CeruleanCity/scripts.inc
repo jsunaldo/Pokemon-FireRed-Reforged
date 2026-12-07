@@ -5,7 +5,57 @@ CeruleanCity_MapScripts::
 CeruleanCity_OnTransition::
 	setworldmapflag FLAG_WORLD_MAP_CERULEAN_CITY
 	call_if_unset FLAG_GOT_SS_TICKET, CeruleanCity_EventScript_BlockExits
+	call_if_set FLAG_SYS_GAME_CLEAR, CeruleanCity_EventScript_HideCeruleanCaveGuard
+	call_if_set FLAG_SYS_GAME_CLEAR, CeruleanCity_EventScript_CheckCaveSeal
 	end
+
+@ Reforged: once CHAMPION, the guard leaves and the cave door is sealed until Celio's CERULEAN KEY is used (VAR_TEMP_2 = 1 while sealed).
+CeruleanCity_EventScript_HideCeruleanCaveGuard::
+	setflag FLAG_HIDE_CERULEAN_CAVE_GUARD
+	return
+
+CeruleanCity_EventScript_CheckCaveSeal::
+	goto_if_set FLAG_CERULEAN_CAVE_UNSEALED, CeruleanCity_EventScript_CaveNotSealed
+	setvar VAR_TEMP_2, 1
+	return
+
+CeruleanCity_EventScript_CaveNotSealed::
+	setvar VAR_TEMP_2, 0
+	return
+
+CeruleanCity_EventScript_CaveSealTrigger::
+	lockall
+	checkitem ITEM_CERULEAN_KEY
+	goto_if_eq VAR_RESULT, TRUE, CeruleanCity_EventScript_UnlockCaveDoor
+	goto_if_set FLAG_SYS_CAN_LINK_WITH_RS, CeruleanCity_EventScript_UnsealCaveSilently
+	msgbox CeruleanCity_Text_CaveDoorSealed
+	closemessage
+	applymovement LOCALID_PLAYER, CeruleanCity_Movement_StepBackFromCaveDoor
+	waitmovement 0
+	releaseall
+	end
+
+CeruleanCity_EventScript_UnlockCaveDoor::
+	msgbox CeruleanCity_Text_UsedCeruleanKey
+	closemessage
+	playse SE_UNLOCK
+	waitse
+	removeitem ITEM_CERULEAN_KEY
+	setflag FLAG_CERULEAN_CAVE_UNSEALED
+	setvar VAR_TEMP_2, 0
+	releaseall
+	end
+
+@ Older saves that finished Celio's quest before the key existed: never strand them.
+CeruleanCity_EventScript_UnsealCaveSilently::
+	setflag FLAG_CERULEAN_CAVE_UNSEALED
+	setvar VAR_TEMP_2, 0
+	releaseall
+	end
+
+CeruleanCity_Movement_StepBackFromCaveDoor:
+	walk_down
+	step_end
 
 CeruleanCity_EventScript_BlockExits::
 	setobjectxyperm LOCALID_CERULEAN_POLICEMAN, 30, 12
@@ -254,14 +304,9 @@ CeruleanCity_EventScript_Youngster::
 	msgbox CeruleanCity_Text_TrainerLifeIsToughIsntIt, MSGBOX_NPC
 	end
 
-@ Reforged: the guard says plainly what opens the cave (Champion, then Celio's Network Machine on ONE ISLAND).
+@ Reforged: before the player is CHAMPION the guard only talks about becoming CHAMPION; after game clear he is gone (OnTransition).
 CeruleanCity_EventScript_CeruleanCaveGuard::
-	goto_if_set FLAG_SYS_GAME_CLEAR, CeruleanCity_EventScript_CeruleanCaveGuardChampion
 	msgbox CeruleanCity_Text_ThisIsCeruleanCave, MSGBOX_NPC
-	end
-
-CeruleanCity_EventScript_CeruleanCaveGuardChampion::
-	msgbox CeruleanCity_Text_CeruleanCaveGuardChampion, MSGBOX_NPC
 	end
 
 CeruleanCity_EventScript_Woman::

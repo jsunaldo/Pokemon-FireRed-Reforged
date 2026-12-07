@@ -218,8 +218,18 @@ OneIsland_PokemonCenter_1F_EventScript_Celio::
 
 @ v3: the JOHTO TICKET is handed over right after the Sapphire. If the BAG was full then, Celio gives it on the next talk.
 OneIsland_PokemonCenter_1F_EventScript_CelioCheckJohtoTicket::
-	goto_if_set FLAG_GOT_JOHTO_TICKET, OneIsland_PokemonCenter_1F_EventScript_CelioAfterSapphire
+	goto_if_set FLAG_GOT_JOHTO_TICKET, OneIsland_PokemonCenter_1F_EventScript_CelioCheckCeruleanKey
 	call EventScript_GiveJohtoTicket
+	call EventScript_GiveCeruleanKey
+	release
+	end
+
+@ A held-back CERULEAN KEY (BAG was full) is handed over on the next talk; otherwise the usual chat.
+OneIsland_PokemonCenter_1F_EventScript_CelioCheckCeruleanKey::
+	goto_if_set FLAG_CERULEAN_CAVE_UNSEALED, OneIsland_PokemonCenter_1F_EventScript_CelioAfterSapphire
+	checkitem ITEM_CERULEAN_KEY
+	goto_if_eq VAR_RESULT, TRUE, OneIsland_PokemonCenter_1F_EventScript_CelioAfterSapphire
+	call EventScript_GiveCeruleanKey
 	release
 	end
 
@@ -288,6 +298,7 @@ OneIsland_PokemonCenter_1F_EventScript_GiveCelioSapphire::
 	waitmovement 0
 	msgbox OneIsland_PokemonCenter_1F_Text_ManagedToLinkWithHoennThankYou
 	call EventScript_GiveJohtoTicket
+	call EventScript_GiveCeruleanKey
 	special SetPostgameFlags
 	setflag FLAG_SYS_CAN_LINK_WITH_RS
 	setflag FLAG_HIDE_CERULEAN_CAVE_GUARD
