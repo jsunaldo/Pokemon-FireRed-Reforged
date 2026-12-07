@@ -153,11 +153,22 @@ CeruleanCity_Text_ThisIsCeruleanCave::
     .string "there.\p"
     .string "It takes a very special TRAINER to\n"
     .string "be allowed inside there.\p"
-    .string "You'd have to be strong enough to\n"
-    .string "become the POKéMON LEAGUE\l"
-    .string "CHAMPION for starters.\p"
-    .string "And, you would have to have\n"
-    .string "made a great achievement.$"
+    .string "First, you'd have to become the\n"
+    .string "POKéMON LEAGUE CHAMPION.\p"
+    .string "Then, you'd have to help CELIO on\n"
+    .string "ONE ISLAND get his NETWORK\l"
+    .string "MACHINE running.\p"
+    .string "Do both, and I'll step aside.$"
+
+CeruleanCity_Text_CeruleanCaveGuardChampion::
+    .string "So you're the new CHAMPION!\p"
+    .string "Even so, CERULEAN CAVE stays shut\n"
+    .string "until CELIO's NETWORK MACHINE on\l"
+    .string "ONE ISLAND is up and running.\p"
+    .string "Go see CELIO at the POKéMON CENTER\n"
+    .string "there. He needs two gems for it.\p"
+    .string "Help him finish, and I'll step\n"
+    .string "aside for you.$"
 
 CeruleanCity_Text_CitySign::
     .string "CERULEAN CITY\n"

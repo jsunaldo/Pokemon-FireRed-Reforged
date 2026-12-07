@@ -254,8 +254,14 @@ CeruleanCity_EventScript_Youngster::
 	msgbox CeruleanCity_Text_TrainerLifeIsToughIsntIt, MSGBOX_NPC
 	end
 
+@ Reforged: the guard says plainly what opens the cave (Champion, then Celio's Network Machine on ONE ISLAND).
 CeruleanCity_EventScript_CeruleanCaveGuard::
+	goto_if_set FLAG_SYS_GAME_CLEAR, CeruleanCity_EventScript_CeruleanCaveGuardChampion
 	msgbox CeruleanCity_Text_ThisIsCeruleanCave, MSGBOX_NPC
+	end
+
+CeruleanCity_EventScript_CeruleanCaveGuardChampion::
+	msgbox CeruleanCity_Text_CeruleanCaveGuardChampion, MSGBOX_NPC
 	end
 
 CeruleanCity_EventScript_Woman::
