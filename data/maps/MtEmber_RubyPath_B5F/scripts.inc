@@ -13,5 +13,14 @@ MtEmber_RubyPath_B5F_EventScript_BrailleMessage::
 	braillemessage_wait Braille_Text_HaveDreams
 	braillemessage Braille_Text_UsePower
 	waitbuttonpress
+	msgbox MtEmber_RubyPath_B5F_Text_BrailleTranslation, MSGBOX_DEFAULT
 	releaseall
 	end
+
+MtEmber_RubyPath_B5F_Text_BrailleTranslation:
+	.string "The BRAILLE reads:\p"
+	.string "EVERYTHING HAS MEANING.\n"
+	.string "EXISTENCE HAS MEANING.\p"
+	.string "BEING ALIVE HAS MEANING.\p"
+	.string "HAVE DREAMS.\n"
+	.string "USE POWER.$"

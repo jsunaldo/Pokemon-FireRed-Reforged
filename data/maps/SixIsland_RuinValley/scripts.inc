@@ -29,6 +29,7 @@ SixIsland_RuinValley_EventScript_DottedHoleDoor::
 	msgbox SixIsland_RuinValley_Text_SeveralDotsOnTheDoor
 	braillemessage Braille_Text_Cut
 	waitbuttonpress
+	msgbox SixIsland_RuinValley_Text_BrailleCut, MSGBOX_DEFAULT
 	releaseall
 	end
 
@@ -42,3 +43,6 @@ SixIsland_RuinValley_EventScript_IgnoreDottedHoleDoor::
 	releaseall
 	end
 
+SixIsland_RuinValley_Text_BrailleCut:
+	.string "The BRAILLE reads:\n"
+	.string "CUT$"

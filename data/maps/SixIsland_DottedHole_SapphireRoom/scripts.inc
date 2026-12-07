@@ -237,5 +237,16 @@ SixIsland_DottedHole_SapphireRoom_EventScript_BrailleMessage::
 	braillemessage_wait Braille_Text_WorldWaits
 	braillemessage Braille_Text_ForYou
 	waitbuttonpress
+	msgbox SixIsland_DottedHole_SapphireRoom_Text_BrailleTranslation, MSGBOX_DEFAULT
 	releaseall
 	end
+
+SixIsland_DottedHole_SapphireRoom_Text_BrailleTranslation:
+	.string "The BRAILLE reads:\p"
+	.string "LET THE TWO GLITTERING STONES,\n"
+	.string "ONE IN RED, ONE IN BLUE,\l"
+	.string "CONNECT THE PAST.\p"
+	.string "TWO FRIENDS SHARING POWER\n"
+	.string "OPEN A WINDOW TO A NEW WORLD\l"
+	.string "THAT GLOWS.\p"
+	.string "THE NEXT WORLD WAITS FOR YOU.$"
