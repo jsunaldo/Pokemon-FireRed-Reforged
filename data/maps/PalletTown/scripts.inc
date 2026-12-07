@@ -516,7 +516,7 @@ PalletTown_EventScript_NuzlockeGiveEverything::
 	waitfanfare
 	waitmessage
 	waitbuttonpress
-	goto PalletTown_EventScript_NuzlockeHelperMenu
+	goto PalletTown_EventScript_NuzlockeHelperEnd
 	end
 
 PalletTown_EventScript_NuzlockeTopUpQuiet::
@@ -531,12 +531,18 @@ PalletTown_EventScript_NuzlockeTopUp::
 	special NuzlockeHelperTopUpAmount
 	goto_if_eq VAR_0x8001, 0, PalletTown_EventScript_NuzlockeAlreadyFull
 	callstd STD_OBTAIN_ITEM
-	goto PalletTown_EventScript_NuzlockeHelperMenu
+	goto PalletTown_EventScript_NuzlockeHelperEnd
 	end
 
 PalletTown_EventScript_NuzlockeAlreadyFull::
 	msgbox PalletTown_Text_NuzlockeHelperAlreadyFull
-	goto PalletTown_EventScript_NuzlockeHelperMenu
+	goto PalletTown_EventScript_NuzlockeHelperEnd
+	end
+
+@ Reforged: one hand-off per talk; speak to him again to see the menu again.
+PalletTown_EventScript_NuzlockeHelperEnd::
+	closemessage
+	release
 	end
 
 PalletTown_EventScript_NuzlockeHelperDone::
