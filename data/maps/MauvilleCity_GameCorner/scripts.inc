@@ -277,7 +277,7 @@ MauvilleCity_GameCorner_EventScript_ChooseTMPrize::
 
 MauvilleCity_GameCorner_EventScript_TMFlamethrower::
 	setvar VAR_TEMP_1, 3
-	bufferitemname STR_VAR_1, ITEM_TM35_FLAMETHROWER
+	bufferitemname STR_VAR_2, ITEM_TM35_FLAMETHROWER
 	setvar VAR_0x8004, ITEM_TM35_FLAMETHROWER
 	goto MauvilleCity_GameCorner_EventScript_ConfirmTMPrize
 
@@ -306,7 +306,7 @@ MauvilleCity_GameCorner_Text_OhIsThatSo:
 
 MauvilleCity_GameCorner_Text_SoYourChoiceIsTheTMX:
 	.string "So your choice is\n"
-	.string "the {STR_VAR_1} {STR_VAR_2}?$"
+	.string "the {STR_VAR_2} {STR_VAR_1}?$"
 
 MauvilleCity_GameCorner_EventScript_BuyTMThunderbolt::
 	checkcoins VAR_TEMP_2
@@ -400,25 +400,25 @@ MauvilleCity_GameCorner_EventScript_BuyTMDoubleTeam::
 
 MauvilleCity_GameCorner_EventScript_TMThunderbolt::
 	setvar VAR_TEMP_1, 4
-	bufferitemname STR_VAR_1, ITEM_TM24_THUNDERBOLT
+	bufferitemname STR_VAR_2, ITEM_TM24_THUNDERBOLT
 	setvar VAR_0x8004, ITEM_TM24_THUNDERBOLT
 	goto MauvilleCity_GameCorner_EventScript_ConfirmTMPrize
 
 MauvilleCity_GameCorner_EventScript_TMPsychic::
 	setvar VAR_TEMP_1, 2
-	bufferitemname STR_VAR_1, ITEM_TM29_PSYCHIC
+	bufferitemname STR_VAR_2, ITEM_TM29_PSYCHIC
 	setvar VAR_0x8004, ITEM_TM29_PSYCHIC
 	goto MauvilleCity_GameCorner_EventScript_ConfirmTMPrize
 
 MauvilleCity_GameCorner_EventScript_TMIceBeam::
 	setvar VAR_TEMP_1, 5
-	bufferitemname STR_VAR_1, ITEM_TM13_ICE_BEAM
+	bufferitemname STR_VAR_2, ITEM_TM13_ICE_BEAM
 	setvar VAR_0x8004, ITEM_TM13_ICE_BEAM
 	goto MauvilleCity_GameCorner_EventScript_ConfirmTMPrize
 
 MauvilleCity_GameCorner_EventScript_TMDoubleTeam::
 	setvar VAR_TEMP_1, 1
-	bufferitemname STR_VAR_1, ITEM_TM32_DOUBLE_TEAM
+	bufferitemname STR_VAR_2, ITEM_TM32_DOUBLE_TEAM
 	setvar VAR_0x8004, ITEM_TM32_DOUBLE_TEAM
 	goto MauvilleCity_GameCorner_EventScript_ConfirmTMPrize
 
