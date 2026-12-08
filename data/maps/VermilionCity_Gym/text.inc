@@ -140,11 +140,8 @@ VermilionCity_Gym_Text_OnlyTrashLocksWereReset::
 
 
 VermilionCity_Gym_Text_LtSurgeRematchAsk::
-	.string "LT. SURGE: {PLAYER}! You carry the\n"
-	.string "aura of a CHAMPION now.\p"
-	.string "I've rebuilt my team for this\n"
-	.string "moment. Will you battle me\l"
-	.string "at full strength?$"
+	.string "LT. SURGE: Hey, kid!\p"
+	.string "You up for a rematch?$"
 
 VermilionCity_Gym_Text_LtSurgeRematchDefeat::
 	.string "Magnificent!\n"

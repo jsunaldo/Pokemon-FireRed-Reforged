@@ -160,11 +160,8 @@ SaffronCity_Gym_Text_GymStatuePlayerWon::
 
 
 SaffronCity_Gym_Text_SabrinaRematchAsk::
-	.string "SABRINA: {PLAYER}! You carry the\n"
-	.string "aura of a CHAMPION now.\p"
-	.string "I've rebuilt my team for this\n"
-	.string "moment. Will you battle me\l"
-	.string "at full strength?$"
+	.string "SABRINA: I knew you would come.\p"
+	.string "You want a rematch, don't you?$"
 
 SaffronCity_Gym_Text_SabrinaRematchDefeat::
 	.string "Magnificent!\n"

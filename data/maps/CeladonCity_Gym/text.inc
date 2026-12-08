@@ -152,11 +152,8 @@ CeladonCity_Gym_Text_GymStatuePlayerWon::
 
 
 CeladonCity_Gym_Text_ErikaRematchAsk::
-	.string "ERIKA: {PLAYER}! You carry the\n"
-	.string "aura of a CHAMPION now.\p"
-	.string "I've rebuilt my team for this\n"
-	.string "moment. Will you battle me\l"
-	.string "at full strength?$"
+	.string "ERIKA: Oh, {PLAYER}, welcome back.\p"
+	.string "Would you care for a rematch?$"
 
 CeladonCity_Gym_Text_ErikaRematchDefeat::
 	.string "Magnificent!\n"

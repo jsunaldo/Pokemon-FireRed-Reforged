@@ -174,11 +174,8 @@ FuchsiaCity_Gym_Text_GymStatuePlayerWon::
 
 
 FuchsiaCity_Gym_Text_KogaRematchAsk::
-	.string "KOGA: {PLAYER}! You carry the\n"
-	.string "aura of a CHAMPION now.\p"
-	.string "I've rebuilt my team for this\n"
-	.string "moment. Will you battle me\l"
-	.string "at full strength?$"
+	.string "KOGA: Fwahahaha! {PLAYER}.\p"
+	.string "Do you seek a rematch?$"
 
 FuchsiaCity_Gym_Text_KogaRematchDefeat::
 	.string "Magnificent!\n"

@@ -92,11 +92,8 @@ CeruleanCity_Gym_Text_GymStatuePlayerWon::
 
 
 CeruleanCity_Gym_Text_MistyRematchAsk::
-	.string "MISTY: {PLAYER}! You carry the\n"
-	.string "aura of a CHAMPION now.\p"
-	.string "I've rebuilt my team for this\n"
-	.string "moment. Will you battle me\l"
-	.string "at full strength?$"
+	.string "MISTY: Hey, {PLAYER}!\p"
+	.string "Up for a rematch?$"
 
 CeruleanCity_Gym_Text_MistyRematchDefeat::
 	.string "Magnificent!\n"

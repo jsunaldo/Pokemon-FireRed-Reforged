@@ -132,11 +132,8 @@ PewterCity_Gym_Text_GymStatuePlayerWon::
 
 
 PewterCity_Gym_Text_BrockRematchAsk::
-	.string "BROCK: {PLAYER}! You carry the\n"
-	.string "aura of a CHAMPION now.\p"
-	.string "I've rebuilt my team for this\n"
-	.string "moment. Will you battle me\l"
-	.string "at full strength?$"
+	.string "BROCK: {PLAYER}! Good to see you.\p"
+	.string "How about a rematch?$"
 
 PewterCity_Gym_Text_BrockRematchDefeat::
 	.string "Magnificent!\n"
