@@ -3797,7 +3797,7 @@ u8 GetKantoNextGymAceLevel(u8 badges)
 
 // v3.0 progress ladder, mode-independent: the ace level of the NEXT boss the player is working toward.
 //   before the Elite Four        Kanto gym ladder (sBadgeLevelCaps)
-//   Champion beaten (Sevii)      66; Ruby from Mt. Ember 68; Network Machine running (Sapphire returned) 70
+//   Champion beaten (Sevii)      66; Ruby from Mt. Ember 68; Network Machine running (Sapphire returned) 71
 //                                (GetSeviiLevelCap; also the cap in Johto until the first Johto badge)
 //   Johto, 1+ badges             70 + Johto badges + 1                    -> 72 ... 78 (Falkner at 0 badges: ace 71)
 //   8 Johto badges (E4 round 2)  83 (Will 79 / Koga 80 / Bruno 81 / Karen 82), 85 once the four are beaten (Lance)
@@ -3807,11 +3807,11 @@ u8 GetKantoNextGymAceLevel(u8 badges)
 // Every rematch ace and the Hard Mode level cap read this.
 // Sevii postgame ladder (Champion beaten, no Johto badge yet). Johto cannot be reached before the Network Machine runs:
 // the JOHTO TICKET is only handed out by Celio in the same script that sets FLAG_SYS_CAN_LINK_WITH_RS, so the first
-// Johto badge always finds this at 70 and the Johto ladder (72+) never lowers the cap.
+// Johto badge always finds this at 71 and the Johto ladder (72+) never lowers the cap.
 u8 GetSeviiLevelCap(void)
 {
     if (FlagGet(FLAG_SYS_CAN_LINK_WITH_RS))
-        return 70;
+        return 71; // = Falkner's ace: the cap always equals the next leader's ace
     if (FlagGet(FLAG_GOT_RUBY))
         return 68;
     return 66;

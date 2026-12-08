@@ -224,7 +224,7 @@ u8 KantoRouteScaleLevel(u16 trainerNum, u8 lvl)
         raiseOnly = TRUE;
     }
     if (TrainerInList(sSevii47Scaled, ARRAY_COUNT(sSevii47Scaled), trainerNum))
-        target = GetSeviiLevelCap() - SEVII_TRAINER_GAP;    // Four-Seven Island: Sevii postgame ladder (66 / 68 / 70)
+        target = GetSeviiLevelCap() - SEVII_TRAINER_GAP;    // Four-Seven Island: Sevii postgame ladder (66 / 68 / 71)
     else
         target = GetKantoNextGymAceLevel(badges) - KANTO_ROUTE_TRAINER_GAP;
     if (trainerNum == TRAINER_BOSS_GIOVANNI || trainerNum == TRAINER_BOSS_GIOVANNI_2
