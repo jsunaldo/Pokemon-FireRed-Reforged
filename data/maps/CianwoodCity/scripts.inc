@@ -18,8 +18,8 @@ CianwoodCity_EventScript_Youngster::
 	end
 
 CianwoodCity_Text_Youngster:
-	.string "With a FLY WHISTLE, you can get back\n"
-	.string "to OLIVINE instantly.$"
+	.string "With a FLY WHISTLE, you can get\n"
+	.string "back to OLIVINE instantly.$"
 
 CianwoodCity_EventScript_Lass::
 	msgbox CianwoodCity_Text_Lass, MSGBOX_NPC

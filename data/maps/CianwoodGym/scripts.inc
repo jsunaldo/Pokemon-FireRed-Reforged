@@ -89,8 +89,8 @@ CianwoodGym_Text_ChuckAfter:
 	.string "24 hours a day!$"
 
 JohtoCore_Text_StormBadgeSpeech:
-	.string "That's the STORMBADGE, proof that you\n"
-	.string "beat the CIANWOOD GYM.\p"
+	.string "That's the STORMBADGE, proof that\n"
+	.string "you beat the CIANWOOD GYM.\p"
 	.string "I also want you to have this.$"
 
 JohtoCore_Text_ReceivedTMStorm:

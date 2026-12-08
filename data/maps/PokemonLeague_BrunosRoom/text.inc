@@ -36,8 +36,9 @@ PokemonLeague_BrunosRoom_Text_PostBattle::
 PokemonLeague_BrunosRoom_Text_R2Intro::
     .string "KOGA: Fwahahaha!\p"
     .string "I am KOGA of the ELITE FOUR.\p"
-    .string "My daughter JANINE keeps the FUCHSIA GYM\n"
-    .string "now. I came back to the PLATEAU.\p"
+    .string "My daughter JANINE keeps the\n"
+    .string "FUCHSIA GYM now. I came back to the\l"
+    .string "PLATEAU.\p"
     .string "A ninja's poison is patient.\n"
     .string "Your POKéMON will not outlast it!$"
 

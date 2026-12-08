@@ -78,7 +78,8 @@ Route34_Text_PokefanBrandon_Beaten:
 	.string "Why does it end this way?$"
 
 Route34_Text_PokefanBrandon_After:
-	.string "My POKéMON came back with new moves.\p"
+	.string "My POKéMON came back with new\n"
+	.string "moves.\p"
 	.string "That confounded me to no end!$"
 
 Route34_Text_CamperTodd_Seen:

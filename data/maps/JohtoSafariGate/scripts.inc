@@ -94,15 +94,17 @@ JohtoSafariGate_Text_FirstCatch:
 	.string "first POKéMON at the SAFARI ZONE.$"
 
 JohtoSafariGate_Text_SlowpokeFan:
-	.string "There are many POKéMON to choose from,\n"
-	.string "but nothing beats the cuteness of\l"
-	.string "SLOWPOKE.\p"
-	.string "People often say that I look like one!$"
+	.string "There are many POKéMON to choose\n"
+	.string "from, but nothing beats the cuteness\l"
+	.string "of SLOWPOKE.\p"
+	.string "People often say that I look like\n"
+	.string "one!$"
 
 JohtoSafariGate_Text_JigglypuffTrainer:
 	.string "This SAFARI ZONE is great!\n"
 	.string "I just kept going after POKéMON!\p"
-	.string "That made my JIGGLYPUFF upset though.$"
+	.string "That made my JIGGLYPUFF upset\n"
+	.string "though.$"
 
 JohtoSafariGate_Text_Kangaskhan:
 	.string "KANGASKHAN: Gaaah!$"

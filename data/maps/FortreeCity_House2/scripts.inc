@@ -66,7 +66,8 @@ FortreeCity_House2_Text_HiddenPowerGiverNoRoom:
 FortreeCity_House2_Text_NpcStub1Intro:
 	.string "Zzz... Oh! Hello. I study dreams for\n"
 	.string "a living.\p"
-	.string "I can teach one POKéMON DREAM EATER.\p"
+	.string "I can teach one POKéMON DREAM\n"
+	.string "EATER.\p"
 	.string "It only works on a sleeping foe,\n"
 	.string "mind you.\p"
 	.string "Interested?$"

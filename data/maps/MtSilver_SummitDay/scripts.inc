@@ -29,11 +29,13 @@ MtSilver_SummitDay_EventScript_RedDone::
 MtSilver_SummitDay_Text_RedIntro::
     .string "…\p"
     .string "RED stands at the summit, silent.\n"
-    .string "He tips his cap and pulls out a POKé BALL.$"
+    .string "He tips his cap and pulls out a POKé\l"
+    .string "BALL.$"
 
 MtSilver_SummitDay_Text_RedDefeat::
     .string "…!$"
 
 MtSilver_SummitDay_Text_RedPost::
     .string "…\p"
-    .string "RED gives a small nod, and says nothing.$"
+    .string "RED gives a small nod, and says\n"
+    .string "nothing.$"

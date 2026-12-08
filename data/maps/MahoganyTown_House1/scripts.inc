@@ -6,7 +6,7 @@ MahoganyTown_House1_EventScript_BlackBelt::
 	end
 
 MahoganyRedGyaradosHouse_Text_BlackBelt:
-    .string "I heard that a red GYARADOS appeared\n"
-    .string "at the LAKE.\p"
+    .string "I heard that a red GYARADOS\n"
+    .string "appeared at the LAKE.\p"
     .string "I wonder what's going on over\n"
     .string "there…$"

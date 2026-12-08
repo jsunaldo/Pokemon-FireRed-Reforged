@@ -47,7 +47,8 @@ GoldenrodUnderground_Text_SupernerdTeruAfterBattle:
 	.string "training.$"
 
 GoldenrodUnderground_Text_SupernerdEricSeen:
-	.string "I got booted out of the GAME CORNER.\p"
+	.string "I got booted out of the GAME\n"
+	.string "CORNER.\p"
 	.string "I was trying to cheat using my\n"
 	.string "POKéMON...$"
 

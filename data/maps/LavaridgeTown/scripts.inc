@@ -160,7 +160,7 @@ LavaridgeTown_Text_HaveEggWillYouTakeIt:
 	.string "I have here an EGG.\p"
 	.string "I'd hoped to hatch it by covering\n"
 	.string "it in hot sand by the hot springs.\l"
-	.string "But that doesn't seem to be\n"
+	.string "But that doesn't seem to be\l"
 	.string "enough…\p"
 	.string "I've heard it would be best if it\n"
 	.string "were kept together with POKéMON and\l"

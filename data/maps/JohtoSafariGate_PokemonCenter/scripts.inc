@@ -23,18 +23,21 @@ JohtoSafariGate_PokemonCenter_EventScript_Boy::
 
 JohtoSafariGate_PokemonCenter_Text_Woman:
 	.string "Those who come to a POKéMON CENTER\n"
-	.string "often take good care of their POKéMON.\p"
+	.string "often take good care of their\l"
+	.string "POKéMON.\p"
 	.string "Wouldn't you agree?$"
 
 JohtoSafariGate_PokemonCenter_Text_Hiker:
 	.string "After a long walk to find a POKéMON\n"
 	.string "CENTER, when you're just about to\l"
 	.string "fall flat.\p"
-	.string "Then it feels like you are in paradise!$"
+	.string "Then it feels like you are in\n"
+	.string "paradise!$"
 
 JohtoSafariGate_PokemonCenter_Text_SafariSong:
 	.string "Safari, safari, it is so much fun.\n"
 	.string "Safari, safari, so interesting, huh!\p"
 	.string "So many POKéMON are waiting for us!\p"
 	.string "That's a song I made up.\n"
-	.string "I sing it when I am in the SAFARI ZONE.$"
+	.string "I sing it when I am in the SAFARI\l"
+	.string "ZONE.$"

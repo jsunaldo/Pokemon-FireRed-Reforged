@@ -96,8 +96,8 @@ MahoganyTown_Gym_Text_CherishPokemon:
 	.string "Cherish your time together!$"
 
 JohtoCore_Text_GlacierBadgeSpeech:
-	.string "That's the GLACIERBADGE, proof that you\n"
-	.string "beat the MAHOGANY GYM.\p"
+	.string "That's the GLACIERBADGE, proof that\n"
+	.string "you beat the MAHOGANY GYM.\p"
 	.string "I also want you to have this.$"
 
 JohtoCore_Text_ReceivedTMGlacier:

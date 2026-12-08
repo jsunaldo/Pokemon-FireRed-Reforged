@@ -108,7 +108,7 @@ MoveTutor_Text_ExplosionWhichMon:
 MoveTutor_Text_ExplosionTaught:
 	.string "For a long time, I've taught\n"
 	.string "POKéMON how to use EXPLOSION, but\l"
-	.string "I've yet to ignite my own\n"
+	.string "I've yet to ignite my own\l"
 	.string "EXPLOSION…\p"
 	.string "Maybe it's because deep down, I\n"
 	.string "would rather stay here…$"

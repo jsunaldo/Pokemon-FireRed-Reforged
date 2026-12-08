@@ -83,7 +83,7 @@ MoveTutor_Text_SubstituteTeach:
 	.string "here on the roof…\p"
 	.string "I think about how nice it would be\n"
 	.string "if there were more than just one me\l"
-	.string "so I could enjoy all sorts of\n"
+	.string "so I could enjoy all sorts of\l"
 	.string "lives.\p"
 	.string "Of course it's not possible. Giggle…\p"
 	.string "I know! Would you be interested in\n"

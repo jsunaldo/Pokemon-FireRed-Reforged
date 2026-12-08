@@ -29,8 +29,9 @@ FourIsland_LoreleisHouse_Text_StuffedMonDollsGalore::
 
 
 FourIsland_LoreleisHouse_Text_RematchAsk::
-    .string "LORELEI: The ELITE FOUR has new faces\n"
-    .string "now, so I came home to my dolls.\p"
+    .string "LORELEI: The ELITE FOUR has new\n"
+    .string "faces now, so I came home to my\l"
+    .string "dolls.\p"
     .string "But a trainer like you makes my heart\n"
     .string "race. Would you battle me?$"
 

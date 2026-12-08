@@ -68,8 +68,8 @@ NationalPark_Normal_Text_PokefanmWilliam_Beaten:
 	.string "M-my POKéMON!$"
 
 NationalPark_Normal_Text_PokefanmWilliam_After:
-	.string "I lost the battle, but my POKéMON win\n"
-	.string "the prize for being most lovely.$"
+	.string "I lost the battle, but my POKéMON\n"
+	.string "win the prize for being most lovely.$"
 
 @ ---- v3-npc ambient NPCs (tools_hns/npc/specs) BEGIN ----
 NationalPark_Normal_EventScript_Lass::

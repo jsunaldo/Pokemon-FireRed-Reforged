@@ -52,7 +52,8 @@ PokemonLeague_LancesRoom_Text_PostBattle::
 
 
 PokemonLeague_LancesRoom_Text_R2Intro::
-    .string "KAREN: I am KAREN of the ELITE FOUR.\p"
+    .string "KAREN: I am KAREN of the ELITE\n"
+    .string "FOUR.\p"
     .string "Strong or weak, the POKéMON that win\n"
     .string "are the ones their trainers trust.\p"
     .string "Let us see whom your POKéMON trust.$"

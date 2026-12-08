@@ -96,7 +96,7 @@ OldaleTown_EventScript_BagIsFull::
 OldaleTown_Text_PotionExplanation:
 	.string "A POTION can be used anytime, so\n"
 	.string "it's even more useful than a\l"
-	.string "POKéMON CENTER in certain\n"
+	.string "POKéMON CENTER in certain\l"
 	.string "situations.$"
 
 OldaleTown_Text_ThisIsAPokemonMart:

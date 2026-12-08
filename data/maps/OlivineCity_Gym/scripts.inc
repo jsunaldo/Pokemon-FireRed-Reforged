@@ -60,8 +60,8 @@ JohtoCore_Text_JasmineIntro:
 	.string "…Um… May I begin?$"
 
 JohtoCore_Text_MineralBadgeSpeech:
-	.string "That's the MINERALBADGE, proof that you\n"
-	.string "beat the OLIVINE GYM.\p"
+	.string "That's the MINERALBADGE, proof that\n"
+	.string "you beat the OLIVINE GYM.\p"
 	.string "I also want you to have this.$"
 
 JohtoCore_Text_ReceivedTMMineral:

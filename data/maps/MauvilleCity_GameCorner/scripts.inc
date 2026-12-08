@@ -554,7 +554,7 @@ MauvilleCity_GameCorner_Text_UpgradePrize:
 	.string "special PORYGON.\p"
 	.string "While you can't have another,\n"
 	.string "there's an exclusive UPGRADE\l"
-	.string "waiting if you can muster another\n"
+	.string "waiting if you can muster another\l"
 	.string "9999 COINS.\p"
 	.string "Though, between us, I doubt you'll\n"
 	.string "ever hit that mark again…$"

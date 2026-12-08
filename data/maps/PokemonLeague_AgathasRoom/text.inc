@@ -41,18 +41,20 @@ PokemonLeague_AgathasRoom_Text_PostBattle::
 
 
 PokemonLeague_AgathasRoom_Text_R2Intro::
-    .string "BRUNO: I am BRUNO of the ELITE FOUR.\p"
+    .string "BRUNO: I am BRUNO of the ELITE\n"
+    .string "FOUR.\p"
     .string "I have kept training since you last\n"
     .string "saw me. So have my POKéMON.\p"
-    .string "Hoo hah! Show me what the road through\n"
-    .string "JOHTO has made of you!$"
+    .string "Hoo hah! Show me what the road\n"
+    .string "through JOHTO has made of you!$"
 
 PokemonLeague_AgathasRoom_Text_R2Defeat::
     .string "Why? How could I lose?$"
 
 PokemonLeague_AgathasRoom_Text_R2PostBattle::
     .string "My job is done.\n"
-    .string "KAREN is next. Do not take her lightly.$"
+    .string "KAREN is next. Do not take her\l"
+    .string "lightly.$"
 
 PokemonLeague_AgathasRoom_Text_R2Cleared::
     .string "BRUNO: Training never ends.\n"

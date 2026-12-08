@@ -125,10 +125,10 @@ PokemonLeague_ChampionsRoom_Text_R2Intro::
     .string "\p"
     .string "I am LANCE, the POKéMON LEAGUE\n"
     .string "CHAMPION.\p"
-    .string "You have climbed through KANTO and JOHTO,\n"
-    .string "and past my ELITE FOUR.\p"
-    .string "Now it comes down to just the two of us.\n"
-    .string "Show me everything you have!$"
+    .string "You have climbed through KANTO and\n"
+    .string "JOHTO, and past my ELITE FOUR.\p"
+    .string "Now it comes down to just the two of\n"
+    .string "us. Show me everything you have!$"
 
 PokemonLeague_ChampionsRoom_Text_R2Defeat::
     .string "…It's over.\n"
@@ -137,7 +137,8 @@ PokemonLeague_ChampionsRoom_Text_R2Defeat::
 PokemonLeague_ChampionsRoom_Text_R2PostBattle::
     .string "LANCE: I am proud of you.\p"
     .string "You have conquered both regions. But\n"
-    .string "there is one more land across the sea.\p"
+    .string "there is one more land across the\l"
+    .string "sea.\p"
     .string "Take this. It is a ticket for HOENN.$"
 
 PokemonLeague_ChampionsRoom_Text_R2Farewell::

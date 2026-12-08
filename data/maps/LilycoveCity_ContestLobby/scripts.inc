@@ -128,10 +128,12 @@ LilycoveCity_ContestLobby_Text_ToughContestIsExtreme:
 	.string "sweat. I miss it already!$"
 
 LilycoveCity_ContestLobby_Text_MadePokeblocksWithFamily:
-	.string "I made {POKEBLOCK}S with Mom, Dad, and\n"
-	.string "Big Sister. They turned out great!\p"
+	.string "I made {POKEBLOCK}S with Mom, Dad,\n"
+	.string "and Big Sister. They turned out\l"
+	.string "great!\p"
 	.string "I bet you can make smoother, better\n"
-	.string "{POKEBLOCK}S if you have more people.$"
+	.string "{POKEBLOCK}S if you have more\l"
+	.string "people.$"
 
 LilycoveCity_ContestLobby_Text_NpcStub2:
 	.string "The CONTEST HALL is quiet these\n"

@@ -184,11 +184,11 @@ GoldenrodCity_RadioTower_5F_Text_ArcherBefore:
 	.string "You must be quite the trainer.\p"
 	.string "We intend to take over this RADIO\n"
 	.string "STATION and announce our comeback.\l"
-	.string "That should bring our boss GIOVANNI\n"
+	.string "That should bring our boss GIOVANNI\l"
 	.string "back.\p"
 	.string "TEAM ROCKET was disbanded only\n"
 	.string "recently. We will get our glory\l"
-	.string "back. I will not allow you to\n"
+	.string "back. I will not allow you to\l"
 	.string "interfere!$"
 
 GoldenrodCity_RadioTower_5F_Text_ArcherWin:
@@ -261,7 +261,7 @@ GoldenrodCity_RadioTower_5F_Text_DirectorThanks:
 	.string "broadcasts too.\p"
 	.string "They tied me up in the UNDERGROUND\n"
 	.string "for a day, but I was never\l"
-	.string "frightened. Not with a trainer like\n"
+	.string "frightened. Not with a trainer like\l"
 	.string "you out there!$"
 
 GoldenrodCity_RadioTower_5F_Text_DirectorBell:

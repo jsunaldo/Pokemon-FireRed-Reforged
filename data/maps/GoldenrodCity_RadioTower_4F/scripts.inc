@@ -35,7 +35,7 @@ GoldenrodCity_RadioTower_4F_Text_GruntMAfter:
 GoldenrodCity_RadioTower_4F_Text_ExecutiveSeen:
 	.string "I am an EXECUTIVE of TEAM ROCKET.\n"
 	.string "Someone who beat the GYM LEADERS\l"
-	.string "and LANCE should know better than\n"
+	.string "and LANCE should know better than\l"
 	.string "to barge in here.$"
 
 GoldenrodCity_RadioTower_4F_Text_ExecutiveBeaten:

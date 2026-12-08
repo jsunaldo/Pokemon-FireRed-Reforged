@@ -172,7 +172,8 @@ Text_HoennTicketGiven::
 
 Text_HoennTicketNoRoom::
 	.string "Your BAG is full. Make some room\n"
-	.string "so you can receive the HOENN TICKET.$"
+	.string "so you can receive the HOENN\l"
+	.string "TICKET.$"
 
 Text_SSAquaDeparting::
 	.string "Ticket checked!\p"

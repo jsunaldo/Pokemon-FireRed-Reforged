@@ -86,8 +86,8 @@ GoldenrodCity_Gym_Text_WhitneyYouMeanie:
 	.string "…Snivel, hic… …You meanie!$"
 
 JohtoCore_Text_PlainBadgeSpeech:
-	.string "That's the PLAINBADGE, proof that you\n"
-	.string "beat the GOLDENROD GYM.\p"
+	.string "That's the PLAINBADGE, proof that\n"
+	.string "you beat the GOLDENROD GYM.\p"
 	.string "I also want you to have this.$"
 
 JohtoCore_Text_ReceivedTMPlain:

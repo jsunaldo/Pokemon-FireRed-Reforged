@@ -57,7 +57,8 @@ AncientTomb_EventScript_PuzzleSpot::
 	end
 
 AncientTomb_EventScript_PuzzleSpot_Text:
-	.string "Something in the middle of the room glows faintly.\p"
+	.string "Something in the middle of the room\n"
+	.string "glows faintly.\p"
 	.string "Have {STR_VAR_1} use FLASH here?$"
 
 AncientTomb_EventScript_BigHoleInWall::

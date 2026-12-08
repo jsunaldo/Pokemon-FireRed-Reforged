@@ -38,7 +38,7 @@ MahoganyTown_PokemonCenter_Text_Youngster:
     .string "before I let them evolve.$"
 
 MahoganyTown_PokemonCenter_Text_CooltrainerF:
-    .string "POKéMON do become stronger when they\n"
-    .string "evolve,\p"
+    .string "POKéMON do become stronger when\n"
+    .string "they evolve,\p"
     .string "but they also learn moves more\n"
     .string "slowly.$"

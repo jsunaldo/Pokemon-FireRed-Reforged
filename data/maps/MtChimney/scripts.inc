@@ -56,7 +56,7 @@ MtChimney_EventScript_Sawyer::
 MtChimney_Text_TabithaIntro:
 	.string "Hehehe!\p"
 	.string "So you came all the way up here!\n"
-	.string "TEAM MAGMA may have lost the big\n"
+	.string "TEAM MAGMA may have lost the big\l"
 	.string "plan, but we still hold this volcano!$"
 
 MtChimney_Text_TabithaDefeat:

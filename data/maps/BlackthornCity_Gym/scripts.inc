@@ -267,8 +267,8 @@ DragonsDen_Shrine_Text_HereRisingBadge:
 	.string "Hurry up! Take it!$"
 
 JohtoCore_Text_RisingBadgeSpeech:
-	.string "That's the RISINGBADGE, proof that you\n"
-	.string "beat the BLACKTHORN GYM.\p"
+	.string "That's the RISINGBADGE, proof that\n"
+	.string "you beat the BLACKTHORN GYM.\p"
 	.string "I also want you to have this.$"
 
 JohtoCore_Text_ReceivedTMRising:

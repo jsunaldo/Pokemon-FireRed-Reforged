@@ -58,7 +58,8 @@ DesertRuins_EventScript_PuzzleSpot::
 
 DesertRuins_EventScript_PuzzleSpot_Text:
 	.string "The wall here looks fragile.\p"
-	.string "Have {STR_VAR_1} use ROCK SMASH here?$"
+	.string "Have {STR_VAR_1} use ROCK SMASH\n"
+	.string "here?$"
 
 DesertRuins_EventScript_BigHoleInWall::
 	msgbox HLeg_Text_BigHole, MSGBOX_DEFAULT

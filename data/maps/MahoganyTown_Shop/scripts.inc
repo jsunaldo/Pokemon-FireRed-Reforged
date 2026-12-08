@@ -223,8 +223,8 @@ MahoganyTown_Shop_Text_LanceAfter:
 	.string "to cross the whirlpools.$"
 
 MahoganyTown_Shop_Text_LancePaddle:
-	.string "LANCE: With the WHIRL PADDLE you can\n"
-	.string "ride across a whirlpool.\p"
+	.string "LANCE: With the WHIRL PADDLE you\n"
+	.string "can ride across a whirlpool.\p"
 	.string "I will have the stairs here sealed\n"
 	.string "so nobody sets up again.\p"
 	.string "Head to GOLDENROD. I will follow as\n"

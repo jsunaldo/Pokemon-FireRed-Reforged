@@ -52,7 +52,8 @@ SpaceCenter_Text_LaunchNotYet:
 	.string "conquered the POKéMON LEAGUE!$"
 
 SpaceCenter_Text_LaunchIntro:
-	.string "Oh! The new CHAMPION! Perfect timing.\p"
+	.string "Oh! The new CHAMPION! Perfect\n"
+	.string "timing.\p"
 	.string "Our satellite caught a meteoroid\n"
 	.string "drifting just above the atmosphere.\p"
 	.string "It gives off the same strange waves\n"

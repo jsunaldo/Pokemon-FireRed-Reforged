@@ -198,7 +198,7 @@ ViridianCity_Gym_Text_GiovanniRematchChoice::
 
 ViridianCity_Gym_Text_BlueRematchAsk::
     .string "BLUE: Gramps' favorite ended up with\n"
-    .string "this gym. Giovanni is gone, so I\n"
+    .string "this gym. Giovanni is gone, so I\l"
     .string "look after it now.\p"
     .string "Come on, give me a real battle!$"
 

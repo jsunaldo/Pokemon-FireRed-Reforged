@@ -77,7 +77,7 @@ MauvilleCity_PokemonCenter_1F_EventScript_TradeCompleted::
 MauvilleCity_PokemonCenter_1F_Text_ThrilledToSeeNewPlaces:
 	.string "I know NIPPY will be thrilled to\n"
 	.string "see new places! With a bit of\l"
-	.string "training, I bet it'll become a real\n"
+	.string "training, I bet it'll become a real\l"
 	.string "star!$"
 
 MauvilleCity_PokemonCenter_1F_Text_MonYouTakeCare:

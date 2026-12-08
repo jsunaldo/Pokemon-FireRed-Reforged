@@ -42,8 +42,11 @@ PokemonLeague_LoreleisRoom_Text_RematchLocked::
 
 PokemonLeague_LoreleisRoom_Text_R2Intro::
     .string "WILL: I am WILL of the ELITE FOUR.\p"
-    .string "I trained in JOHTO, and now I have come\nhome to the INDIGO PLATEAU.\p"
-    .string "My POKéMON have already seen how this\nbattle ends. They saw you losing.$"
+    .string "I trained in JOHTO, and now I have\n"
+    .string "come home to the INDIGO PLATEAU.\p"
+    .string "My POKéMON have already seen how\n"
+    .string "this battle ends. They saw you\l"
+    .string "losing.$"
 
 PokemonLeague_LoreleisRoom_Text_R2Defeat::
     .string "My POKéMON saw it wrong?\n…How could that be?$"

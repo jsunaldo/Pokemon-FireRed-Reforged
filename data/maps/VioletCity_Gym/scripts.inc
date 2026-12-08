@@ -81,8 +81,8 @@ VioletGym_Text_Falkner_AfterFight:
 	.string "become the greatest bird master!$"
 
 JohtoCore_Text_ZephyrBadgeSpeech:
-	.string "That's the ZEPHYRBADGE, proof that you\n"
-	.string "beat the VIOLET GYM.\p"
+	.string "That's the ZEPHYRBADGE, proof that\n"
+	.string "you beat the VIOLET GYM.\p"
 	.string "I also want you to have this.$"
 
 JohtoCore_Text_ReceivedTMZephyr:

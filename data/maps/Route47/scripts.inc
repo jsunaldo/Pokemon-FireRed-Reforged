@@ -41,8 +41,8 @@ Route47_Text_HikerBeaten:
 	.string "Wahaha!$"
 
 Route47_Text_HikerAfter:
-	.string "After a battle you should always leave\n"
-	.string "with a parting laugh!$"
+	.string "After a battle you should always\n"
+	.string "leave with a parting laugh!$"
 
 Route47_Text_CamperSeen:
 	.string "I'm not good with large crowds, so\n"
