@@ -7,6 +7,11 @@ import jt
 from jt import *
 from consts import val
 os.chdir(WT)
+# Ladder numbers come from the game source (beta 49+ ladder: Johto 70+badges+1, Hoenn 85+badges+1), not hard-coded.
+import re as _re
+_JC = open(WT + '/src/johto_core.c').read()
+JOHTO_ACE_BASE = int(_re.search(r'#define JOHTO_ACE_BASE\s+(\d+)', _JC).group(1))
+HOENN_ACE_BASE = int(_re.search(r'#define HOENN_ACE_BASE\s+(\d+)', _JC).group(1))
 L = json.load(open(WT + '/data/layouts/layouts.json'))['layouts']
 RES = {}
 def check(name, ok, detail=''):

@@ -63,6 +63,7 @@ def approach(mapname, obj):
 def fight(mapname, script_sub, trainer, badges_k, badges_j, hard=False, clear=False, talk=False):
     """Returns (enemy levels at battle start, trigger used)."""
     o = find_obj(mapname, script_sub)
+    wait_idle(); command(1)     # fresh Lv100 party every fight: the autopilot's slot-1 move runs out of PP after ~5 battles and the 6th battle never ends
     set_badges(badges_k, badges_j)
     command(5 if not hard else 4, F_HARD); command(5 if not clear else 4, F_CLEAR)
     x, y, face, key, dist, sight = approach(mapname, o)
@@ -98,15 +99,25 @@ def fight(mapname, script_sub, trainer, badges_k, badges_j, hard=False, clear=Fa
     except Exception as e: log('post-battle not idle:', e)
     return (lv if ok else None), how
 
+# Expectations are derived from the game source (beta 51 ladder), never hard-coded:
+#   JOHTO_ACE_BASE (src/johto_core.c), sBadgeLevelCaps (src/pokemon.c), per-location route peaks (src/data/route_peak_table.h).
+# A route trainer's whole team shifts by (target - max(own team peak, location-group peak)) -- the group peak, not the team's own peak.
+_JC = open(WT + '/src/johto_core.c').read(); _PK = open(WT + '/src/pokemon.c').read()
+JOHTO_ACE_BASE = int(re.search(r'#define JOHTO_ACE_BASE\s+(\d+)', _JC).group(1))
+JOHTO_GAP = int(re.search(r'#define JOHTO_ROUTE_TRAINER_GAP\s+(\d+)', _JC).group(1))
+KANTO_GAP = int(re.search(r'#define KANTO_ROUTE_TRAINER_GAP\s+(\d+)', _JC).group(1))
+KANTO_CAPS = [int(x) for x in re.search(r'sBadgeLevelCaps\[NUM_BADGES \+ 1\] = \{([^}]*)\}', _PK).group(1).split(',')]
+PEAKS = dict((a, int(b)) for a, b in re.findall(r'\{(TRAINER_\w+), (\d+)\}', open(WT + '/src/data/route_peak_table.h').read()))
+def _shift(trainer, t):
+    lv = tr[trainer][1]; own = max(lv); pk = max(own, PEAKS.get(trainer, own))
+    return [max(2, min(100, l + t - pk)) for l in lv]
 def expect_johto(trainer, jb):
-    lv = tr[trainer][1]; peak = max(lv); t = 65 + jb + 1 - 8
-    return [max(2, t - (peak - l)) for l in lv]
+    return _shift(trainer, JOHTO_ACE_BASE + jb + 1 - JOHTO_GAP)
 def expect_kanto(trainer, kb):
     lv = tr[trainer][1]
     if kb < 2: return list(lv)
-    cap = [12, 21, 24, 35, 43, 50, 53, 55, 65][kb]
-    t = cap - 3; peak = max(lv)
-    return [max(2, t - (peak - l)) for l in lv]
+    # Kanto route mons are floored at their own data level (scaling only raises)
+    return [max(a, b) for a, b in zip(_shift(trainer, KANTO_CAPS[kb] - KANTO_GAP), lv)]
 
 def main():
     jt.start(); log('booting...'); boot()

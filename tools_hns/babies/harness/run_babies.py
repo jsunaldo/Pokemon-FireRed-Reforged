@@ -1,4 +1,4 @@
-"""v3-babies acceptance run: Sudowoodo battle on Route 36, Eevee from Bill, Tyrogue from Kiyo, Porygon prize. Evidence -> jt.log, results.json"""
+"""v3-babies acceptance run: Sudowoodo battle on Route 36, Bill (no Eevee gift since beta 34), Tyrogue from Kiyo, Porygon prize. Evidence -> jt.log, results.json"""
 import sys, time, json, os, re, struct
 H = '/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/babies'
 WT = '/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/wt-babies'
@@ -31,6 +31,13 @@ def strvar(name):
         out += jt._CM.get(c, '?')
     return out
 SEEN = []
+def sv4_long(n=700):
+    """gStringVar4 is 1000 bytes; jt.sv4() only reads 260, which cuts Bill's last page (the Route 37 EEVEE tip) off."""
+    out = ''
+    for c in peek(sym('gStringVar4'), n):
+        if c == 0xFF: break
+        out += jt._CM.get(c, '?')
+    return out
 def talk_until(done, timeout=90):
     """Mash A through a script (B at the nickname prompt) until the overworld is idle again, then evaluate done()."""
     t0 = time.time(); idle_n = 0; taps = 0
@@ -41,8 +48,8 @@ def talk_until(done, timeout=90):
             if idle_n >= 3: return done()
             time.sleep(0.3); continue
         idle_n = 0
-        txt = sv4().lower()
-        if 'obtained' in txt and txt not in SEEN: SEEN.append(txt)
+        txt = sv4_long().lower()
+        if ('obtained' in txt or 'eevee' in txt) and txt not in SEEN: SEEN.append(txt)
         tap(B if 'nickname' in txt else A, 0.15); taps += 1
     return False
 def tflag(trainer):
@@ -53,16 +60,17 @@ def main():
     jt.start(); log('booting...'); boot()
     command(1)
     try:
-        # ---- Eevee from Bill (party is full from the test setup -> goes to the PC)
+        # ---- Bill (v3 beta 34+): NO Eevee gift any more -- news only (wild Eevee tip points at Route 37); flag stays clear
         F_EEVEE = val('FLAG_JOHTO_GOT_EEVEE')
         goto('GoldenrodCity_BillsHouse', 5, 5, 'UP')
         tap(A, 0.3)
-        SEEN.clear(); ok = talk_until(lambda: flag(F_EEVEE) == 1)
-        check('bill_eevee_gift', ok and any('eevee' in t for t in SEEN), 'flag=%s message=%r' % (flag(F_EEVEE), SEEN))
+        SEEN.clear(); talk_until(lambda: True)
+        check('bill_gives_no_eevee', flag(F_EEVEE) == 0 and not any('obtained' in t for t in SEEN) and any('eevee' in t for t in SEEN),
+              'flag=%s texts=%r' % (flag(F_EEVEE), SEEN))
         # ---- Tyrogue from Kiyo (mark him defeated so the gift path runs; Lv56+ battle is covered by the Sudowoodo battle path)
         F_TY = val('FLAG_JOHTO_GOT_TYROGUE')
         command(4, tflag('TRAINER_KARATE_KING_KIYO'))
-        goto('MtMortar_B1F', 16, 5, 'UP')
+        goto('MtMortar_B1F', 14, 3, 'LEFT')   # Kiyo is object (13,3), faces left
         tap(A, 0.3)
         SEEN.clear(); ok = talk_until(lambda: flag(F_TY) == 1)
         check('kiyo_tyrogue_gift', ok and any('tyrogue' in t for t in SEEN), 'flag=%s message=%r' % (flag(F_TY), SEEN))

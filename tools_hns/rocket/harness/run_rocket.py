@@ -69,11 +69,18 @@ def boot_game():
 def end_game():
     jt.stop(); time.sleep(1)
 
+def wait_battle(timeout):
+    """wait for a trainer sight scene to reach its battle, pressing A through the 'Stop right there!' text (a bare wait never gets there)"""
+    t0 = time.time()
+    while time.time() - t0 < timeout and not S()['battle']:
+        if S()['idle']: time.sleep(0.2)
+        else: tap(A, 0.15)
+
 def phase_azalea():
     boot_game()
     goto('AzaleaTown_KurtsHouse', 4, 4, 'UP'); talk(); time.sleep(1.2)
     w = text_read(); check('azalea_kurt_text', 'GOLD' in w, w)
-    mash_until_idle()
+    mash_until_idle(key=B)   # Kurt now ends in his ball shop (pokemart): B backs out of the shop; A would buy a Net Ball and never go idle
     for nm, (x, y, face, lab) in {'gramps': (44, 15, 'UP', 'Gramps'), 'youngster': (16, 24, 'UP', 'Youngster'), 'lass': (27, 19, 'UP', 'Lass')}.items():
         goto('AzaleaTown', x, y, face); talk(); time.sleep(1.2)
         w = text_read(); check('azalea_%s_text' % nm, 'GOLD' in w or 'ROCKET' in w, w)
@@ -99,7 +106,7 @@ def phase_lake():
     check('lake_gyarados_species', s['eSp'][0] == val('SPECIES_GYARADOS') if False else s['eSp'][0] == 130, str(s['eSp'][0]))
     s = mash_until_idle()
     check('lake_gyarados_gone_state1', var(VR) == 1 and flag(val('FLAG_HIDE_LAKE_RAGE_GYARADOS')) == 1, 'VAR_ROCKET_ARC=%d' % var(VR))
-    check('lake_nugget_given', count(val('ITEM_NUGGET')) >= 1, 'nuggets %d' % count(val('ITEM_NUGGET')))
+    check('lake_red_scale_given', count(val('ITEM_RED_SCALE')) >= 1, 'red scales %d (beta 44+: RED SCALE key item replaced the Nugget)' % count(val('ITEM_RED_SCALE')))
     check('lake_lance_shown', flag(val('FLAG_HIDE_LAKE_RAGE_LANCE')) == 0 and flag(val('FLAG_HIDE_LAKE_RAGE_GIOVANNI')) == 0, 'hide flags clear')
     # refusal path: DOWN+A chooses NO at the yes/no
     goto('LakeOfRage', 30, 38, 'UP')
@@ -156,8 +163,7 @@ def phase_tower():
     VR = val('VAR_ROCKET_ARC'); setvar(VR, 3)
     goto('GoldenrodCity_RadioTower_1F', 9, 7, 'RIGHT')   # grunt at (14,7) faces west, sight 4
     hold(RIGHT, 0.6)
-    t0 = time.time()
-    while time.time() - t0 < 30 and not S()['battle']: time.sleep(0.2)
+    wait_battle(30)     # the sight scene stops at the grunt's intro text: A must be pressed to reach the battle
     time.sleep(1.5); s = S(); check('tower_1f_grunt_sight', s['battle'], 'pos %s enemy %s levels %s' % (pos(), s['eSp'][:3], s['eLv'][:3]))
     mash_until_idle()
     if not s['battle']:
@@ -178,11 +184,11 @@ def phase_tower():
     check('tower_3f_card_reader_open', pos()[0] != 'GoldenrodCity_RadioTower_3F' or pos()[2] <= 6, str(pos()))
     # Ariana sight battle (28,10) facing up sight 4
     goto('GoldenrodCity_RadioTower_5F', 28, 7, 'DOWN'); hold(DOWN, 0.2)
-    t0 = time.time()
-    while time.time() - t0 < 30 and not S()['battle']: time.sleep(0.2)
+    wait_battle(30)
     time.sleep(1.5); s = S(); check('tower_5f_ariana_battle', s['battle'] and s['eSp'][0] == 24, 'enemy %s levels %s' % (s['eSp'][:5], s['eLv'][:5]))
     mash_until_idle()
     # Archer then Giovanni then disband (battle species sampled one poll after the battle flag rises, to avoid stale data)
+    wait_idle(); command(1)   # refill the Lv100 party's PP: after the Fake Director/Ariana/grunt fights the autopilot's slot-1 move is dry and the Archer battle never ends
     goto('GoldenrodCity_RadioTower_5F', 25, 13, 'UP'); talk()
     seen = []
     t0 = time.time()

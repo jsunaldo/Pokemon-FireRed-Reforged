@@ -6,6 +6,9 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from ht import *
 import jt, atexit
 atexit.register(jt.stop)
+import re
+_la = open(WT + '/src/johto_core.c').read().split('static u8 GetHoennLeagueAce')[1]
+SIDNEY_FIRST_RUN_ACE = int(re.search(r'case TRAINER_HLEAGUE_SIDNEY:\s+return (\d+);', _la).group(1))     # fixed first-run ace (94 since beta 49; was 89)
 WHICH = sys.argv[1:] or ['reed', 'gate', 'blockers', 'rematch', 'league']
 RES_P = H + '/results.json'
 RES = {}
@@ -97,17 +100,24 @@ if 'gate' in WHICH:
     check('Safari Game early exit: back at the gate, safari mode off', where()[0] == 'Route121_SafariZoneEntrance' and not flag('FLAG_SYS_SAFARI_MODE') and var('VAR_SAFARI_WHICH') == 0, str(where()))
 
 if 'blockers' in WHICH:
-    for mp, tile, key, label in (('Route111', (29, 88), UP, 'Desert Ruins (coord trigger)'), ('Route105', (9, 21), UP, 'Island Cave (coord trigger)'),
-                                 ('Route120', (7, 56), UP, 'Ancient Tomb (coord trigger)')):
-        park(); goto(mp, tile[0], tile[1], 'UP'); tap(key, 0.4)
-        t0 = time.time(); seen = None
-        while time.time() - t0 < 12:
-            t = sv4()
-            if t and ('sealed' in t or 'hatch' in t or 'slab' in t or 'stone' in t or 'Sand' in t): seen = t
-            if S()['script'] == 0 and seen: break
-            tap(A, 0.3)
-        mash_idle(30); mp2, pos = where()
-        check('blocker %s: message shown, still on %s, pushed back to %s' % (label, mp, tile), seen is not None and mp2 == mp and pos == tile, 'now %s %s msg=%r' % (mp2, pos, (seen or '')[:40]))
+    # Desert Ruins / Island Cave / Ancient Tomb are the Regi cave entrances now (Hoenn legends): until FLAG_HLEG_DOORS_OPENED (set in
+    # the Sealed Chamber) the on-load script (RouteNNN_OnLoad_HLeg) paints a rock wall over the door, so the entrance is simply
+    # impassable -- NO message and no script runs (old closed-door coord events are gone). Once the flag is set the same step warps in.
+    DOORS = (('Route111', (29, 88), 'DesertRuins', 'Desert Ruins'), ('Route105', (9, 21), 'IslandCave', 'Island Cave'),
+             ('Route120', (7, 56), 'AncientTomb', 'Ancient Tomb'))
+    clrflag('FLAG_HLEG_DOORS_OPENED')
+    for mp, tile, inner, label in DOORS:
+        park(); goto(mp, tile[0], tile[1], 'UP'); tap(UP, 0.6)
+        time.sleep(1.5); mash_idle(10); mp2, pos = where()
+        check('blocker %s: rock wall holds before the Sealed Chamber (still on %s at %s, no script)' % (label, mp, tile), mp2 == mp and pos == tile and S()['script'] == 0, 'now %s %s' % (mp2, pos))
+    setflag('FLAG_HLEG_DOORS_OPENED')
+    for mp, tile, inner, label in DOORS:
+        park(); goto(mp, tile[0], tile[1], 'UP'); tap(UP, 0.6)
+        t0 = time.time()
+        while time.time() - t0 < 12 and not where()[0].startswith(inner): time.sleep(0.4)
+        mash_idle(10); mp2, pos = where()
+        check('blocker %s: entrance opens once FLAG_HLEG_DOORS_OPENED is set (walks into %s)' % (label, inner), mp2.startswith(inner), 'now %s %s' % (mp2, pos))
+    clrflag('FLAG_HLEG_DOORS_OPENED')
     park(); goto('FallarborTown', 8, 8, 'UP'); tap(A, 0.4)
     t = sv4(); mash_idle(20)
     check('blocker Battle Tent door sign (A at the door tile)', 'RENOVATION' in t and where()[0] == 'FallarborTown', repr(t[:50]))
@@ -141,5 +151,5 @@ if 'league' in WHICH:
     clrflag('FLAG_HOENN_LEAGUE_CLEARED'); clrflag('FLAG_E4_TIER3_CLEARED')
     command(10, val('VAR_HLEAGUE_STATE'), 1); clrflag('FLAG_HLEAGUE_SIDNEY'); command(14, val('TRAINER_HLEAGUE_SIDNEY')); command(1)
     park(); goto('EverGrandeCity_SidneysRoom', 6, 6, 'UP'); lv = run_battle(); mash_idle(60)
-    check('League first run unchanged: Sidney ace 89', bool(lv) and max(lv) == 89, str(lv))
+    check('League first run unchanged: Sidney ace %d (fixed ace, not cap-scaled)' % SIDNEY_FIRST_RUN_ACE, bool(lv) and max(lv) == SIDNEY_FIRST_RUN_ACE, str(lv))
 log('done', json.dumps({k: v['ok'] for k, v in RES.items()}))
