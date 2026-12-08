@@ -152,5 +152,5 @@ PewterCity_Gym_Text_BrockRematchNo::
 PewterCity_Gym_Text_BrockRematchChoice::
 	.string "Shall we keep this to KANTO\n"
 	.string "POKéMON only?\p"
-	.string "Say no, and I will bring my full\n"
-	.string "team.$"
+	.string "Say no, and I will bring the team\n"
+	.string "I built on my travels.$"

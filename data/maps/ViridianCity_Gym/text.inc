@@ -193,8 +193,8 @@ ViridianCity_Gym_Text_GiovanniRematchNo::
 ViridianCity_Gym_Text_GiovanniRematchChoice::
 	.string "GIOVANNI: Shall we keep this to\n"
 	.string "KANTO POKéMON only?\p"
-	.string "Say no, and I will bring my full\n"
-	.string "team to bear.$"
+	.string "Say no, and I will bring the team\n"
+	.string "I built on my travels.$"
 
 ViridianCity_Gym_Text_BlueRematchAsk::
     .string "BLUE: Gramps' favorite ended up with\n"

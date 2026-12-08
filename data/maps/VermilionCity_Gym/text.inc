@@ -160,5 +160,5 @@ VermilionCity_Gym_Text_LtSurgeRematchNo::
 VermilionCity_Gym_Text_LtSurgeRematchChoice::
 	.string "Shall we keep this to KANTO\n"
 	.string "POKéMON only?\p"
-	.string "Say no, and I will bring my full\n"
-	.string "team.$"
+	.string "Say no, and I will bring the team\n"
+	.string "I built on my travels.$"

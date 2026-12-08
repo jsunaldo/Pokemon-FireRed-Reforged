@@ -194,8 +194,8 @@ FuchsiaCity_Gym_Text_KogaRematchNo::
 FuchsiaCity_Gym_Text_KogaRematchChoice::
 	.string "Shall we keep this to KANTO\n"
 	.string "POKéMON only?\p"
-	.string "Say no, and I will bring my full\n"
-	.string "team.$"
+	.string "Say no, and I will bring the team\n"
+	.string "I built on my travels.$"
 
 FuchsiaCity_Gym_Text_JanineRematchAsk::
     .string "JANINE: My father went back to the\n"
