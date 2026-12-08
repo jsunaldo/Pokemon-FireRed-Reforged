@@ -1,4 +1,4 @@
-"""v3-dialog acceptance run: Bill news (no gift), Squirtbottle without badge, Day-Care Man Togepi egg (party-full then success). Evidence -> jt.log, results.json"""
+"""v3-dialog acceptance run: Bill news (no gift), Squirtbottle without badge, Day-Care Man Togepi egg (party-full then success) + shared Route 34 / Route 117 Day Care scripts. Evidence -> jt.log, results.json"""
 import sys, time, json, os, re, struct
 H = '/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/dialog'
 WT = '/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/wt-dialog'
@@ -45,6 +45,13 @@ def talk_until(done, timeout=90):
         if txt and txt not in SEEN: SEEN.append(txt)
         tap(B if 'nickname' in txt.lower() else A, 0.15); taps += 1
     return False
+def wait_map(prefix, timeout=8):
+    t0 = time.time(); s = S()
+    while time.time() - t0 < timeout:
+        s = S()
+        if mapname(s['group'], s['num']).startswith(prefix): break
+        time.sleep(0.3)
+    return s
 def has(word): return any(word.lower() in t.lower() for t in SEEN)
 def pcount(): return peek(sym('gPlayerPartyCount'), 1)[0]
 
@@ -70,28 +77,34 @@ def main():
         poke(GJT + 112, ITEM.to_bytes(2, 'little')); time.sleep(0.5)
         check('squirtbottle_no_badge', ok and flag(F_PLAIN) == 0 and S()['item'] == 1 and has('SQUIRTBOTTLE') and not has('WHITNEY'),
               'badge=%s can_flag=%s bag count %s->%s pages=%r' % (flag(F_PLAIN), flag(F_CAN), before, S()['item'], SEEN))
-        # ---- Day-Care Man: blocked tile + party-full branch, then egg
+        # ---- Day-Care Man (Route 34). Since c0f8f7051 the Day Care is OPEN again: he stands at (31,34) off the door approach, gives the
+        # one-time Togepi egg, then runs the shared Four Island day care script. (Older runs: closed Day Care, man blocking (30,30).)
         F_EGG = val('FLAG_JOHTO_GOT_TOGEPI_EGG')
-        goto('Route34', 30, 29)
-        tap(DOWN, 0.6); s = S()
-        check('daycare_man_blocks_path', (s['x'], s['y']) == (30, 29), 'pos after DOWN into (30,30): (%d,%d)' % (s['x'], s['y']))
-        goto('Route34', 30, 31, 'UP')
+        goto('Route34', 30, 30, 'RIGHT')       # the door at (31,30) faces west; the man used to stand on (30,30) and block it
+        tap(RIGHT, 0.5); tap(RIGHT, 0.5); s = wait_map('Route34_DayCare')   # (31,30) is MB_EAST_ARROW_WARP: step on, then press RIGHT again
+        check('daycare_door_reachable', mapname(s['group'], s['num']).startswith('Route34_DayCare'), 'RIGHT,RIGHT from (30,30): map=%s pos=(%d,%d)' % (mapname(s['group'], s['num']), s['x'], s['y']))
+        goto('Route34', 32, 34, 'LEFT')
         tap(A, 0.3)
         SEEN.clear(); talk_until(lambda: True)
-        check('egg_party_full', has('closed') and has('full') and flag(F_EGG) == 0 and pcount() == 6, 'flag=%s party=%d pages=%r' % (flag(F_EGG), pcount(), SEEN))
+        check('egg_party_full', has('TOGEPI EGG') and has('party is full') and flag(F_EGG) == 0 and pcount() == 6, 'flag=%s party=%d pages=%r' % (flag(F_EGG), pcount(), SEEN))
         command(16)
-        goto('Route34', 30, 31, 'UP')
+        goto('Route34', 32, 34, 'LEFT')
         tap(A, 0.3)
         SEEN.clear(); ok = talk_until(lambda: flag(F_EGG) == 1)
         check('egg_given', ok and has('received an EGG') and pcount() == 6, 'flag=%s party=%d pages=%r' % (flag(F_EGG), pcount(), SEEN))
-        goto('Route34', 30, 31, 'UP')
+        goto('Route34', 32, 34, 'LEFT')
         tap(A, 0.3)
         SEEN.clear(); talk_until(lambda: True)
-        check('egg_after_text', has('lovely'), 'pages=%r' % SEEN)
-        # ---- door reachability while the man stands guard (info)
-        goto('Route34', 31, 32)
-        tap(UP, 0.5); tap(UP, 1.0); s = S()
-        log('INFO after UP,UP from (31,32): map=%s pos=(%d,%d)' % (mapname(s['group'], s['num']), s['x'], s['y']))
+        check('egg_after_shared_daycare_text', has('the DAY-CARE MAN') and has('my wife') and not has('closed'), 'pages=%r' % SEEN)
+        # ---- Route 117 Day Care (Hoenn) shares the same Four Island scripts: old man outside at (47,4), door at (51,5)
+        goto('Route117', 47, 5, 'UP')
+        tap(A, 0.3)
+        SEEN.clear(); talk_until(lambda: True)
+        check('route117_daycare_man_shared_text', has('the DAY-CARE MAN') and has('my wife'), 'pages=%r' % SEEN)
+        goto('Route117', 51, 6, 'UP')
+        tap(UP, 0.6); s = wait_map('Route117_PokemonDayCare')
+        check('route117_daycare_door_open', mapname(s['group'], s['num']).startswith('Route117_PokemonDayCare'), 'map=%s pos=(%d,%d)' % (mapname(s['group'], s['num']), s['x'], s['y']))
+        goto('Route117_PokemonDayCare', 3, 8, 'DOWN') if False else None
     finally:
         jt.stop()
     bad = [k for k, v in RES.items() if not v['ok']]

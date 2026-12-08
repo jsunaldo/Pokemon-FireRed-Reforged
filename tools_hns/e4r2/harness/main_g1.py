@@ -1,4 +1,4 @@
-exec(open('/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/wt-e4r2/tools_hns/e4r2/harness/run_e4r2.py').read())
+import os as _os; exec(open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), 'run_e4r2.py')).read())   # run_e4r2.py sits next to this file
 def post(n=12):
     """Dismiss the post-battle dialogue: B until the overworld has been idle for 4 polls in a row (A only as a late fallback)."""
     idle_n = 0
@@ -19,8 +19,8 @@ def main():
     try:
         stage(johto=8, hoenn=2, e4r2=True)
         for f in ('FLAG_HIDE_TOWER_ROCKET_1', 'FLAG_HIDE_TOWER_ROCKET_2', 'FLAG_HIDE_TOWER_ROCKET_3'): setf(f, True)
-        one('C2_lorelei_r3_cap83', 'FourIsland_LoreleisHouse', 7, 5, 'TRAINER_LORELEI_HOUSE_R3', 83)
-        one('C3_agatha_r3_cap83', 'PokemonTower_7F', 12, 10, 'TRAINER_AGATHA_TOWER_R3', 83)
+        one('C2_lorelei_r3_cap%d' % (HOENN_ACE_BASE + 2 + 1), 'FourIsland_LoreleisHouse', 7, 5, 'TRAINER_LORELEI_HOUSE_R3', HOENN_ACE_BASE + 2 + 1)   # johto 8 + hoenn 2 badges, E4R2 cleared: cap 85+2+1
+        one('C3_agatha_r3_cap%d' % (HOENN_ACE_BASE + 2 + 1), 'PokemonTower_7F', 12, 10, 'TRAINER_AGATHA_TOWER_R3', HOENN_ACE_BASE + 2 + 1)
     finally:
         jt.stop()
     bad = [k for k, v in RES.items() if not v['ok']]

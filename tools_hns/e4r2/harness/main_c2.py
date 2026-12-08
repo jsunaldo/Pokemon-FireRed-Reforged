@@ -1,4 +1,4 @@
-exec(open('/Users/jsun/Library/CloudStorage/Dropbox/Claude/FireRed Legacy/wt-e4r2/tools_hns/e4r2/harness/run_e4r2.py').read())
+import os as _os; exec(open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), 'run_e4r2.py')).read())   # run_e4r2.py sits next to this file
 SCENE = {'PokemonLeague_LoreleisRoom': 1, 'PokemonLeague_BrunosRoom': 2, 'PokemonLeague_AgathasRoom': 3, 'PokemonLeague_LancesRoom': 4}
 ROOMS = [('PokemonLeague_LoreleisRoom', 'FLAG_DEFEATED_LORELEI', 'TRAINER_E4R2_WILL', 74),
          ('PokemonLeague_BrunosRoom', 'FLAG_DEFEATED_BRUNO', 'TRAINER_E4R2_KOGA', 75),

@@ -6,6 +6,26 @@ from ht import *
 import jt, atexit
 atexit.register(jt.stop)
 
+import re, glob
+# Expectations come from the game source (beta 51 ladder), not hard-coded: HOENN_ACE_BASE / gaps / League aces (src/johto_core.c),
+# the League cap ladder (src/pokemon.c), and the route-group peaks (src/data/route_peak_table.h).
+_JC = open(WT + '/src/johto_core.c').read(); _PK = open(WT + '/src/pokemon.c').read()
+HOENN_ACE_BASE = int(re.search(r'#define HOENN_ACE_BASE\s+(\d+)', _JC).group(1))
+HOENN_ROUTE_GAP = int(re.search(r'#define HOENN_ROUTE_TRAINER_GAP\s+(\d+)', _JC).group(1))
+LEAGUE_ACES = dict((k, int(v)) for k, v in re.findall(r'case TRAINER_HLEAGUE_(\w+):\s+return (\d+);', _JC.split('static u8 GetHoennLeagueAce')[1]))
+LEAGUE_ACES['STEVEN'] = int(re.search(r'default:\s+return (\d+);\s*// Champion Steven', _JC).group(1))
+_m = re.search(r'return HoennLeagueFourBeaten\(\) \? (\d+) : (\d+);', _PK)
+CAP_STEVEN_OPEN, CAP_FOUR_PENDING = int(_m.group(1)), int(_m.group(2))   # cap with 8 Hoenn badges: before the four / after the four are beaten
+_TRS = ''.join(open(p).read() for p in glob.glob(WT + '/src/data/trainers*.h')); _PTS = ''.join(open(p).read() for p in glob.glob(WT + '/src/data/trainer_parties*.h'))
+PEAKS = dict((a, int(b)) for a, b in re.findall(r'\{(TRAINER_\w+), (\d+)\}', open(WT + '/src/data/route_peak_table.h').read()))
+def data_levels(tc):
+    m = re.search(r'\[%s\]\s*=\s*\{(.*?)\n    \},' % tc, _TRS, re.S)
+    sym_ = re.search(r'\.party\s*=\s*\w+\((\w+)\)', m.group(1)).group(1)
+    return [int(x) for x in re.findall(r'\.lvl\s*=\s*(\d+)', re.search(r'%s\[\]\s*=\s*\{(.*?)\n\};' % sym_, _PTS, re.S).group(1))]
+def route_top(tc, target):
+    """route trainers shift by target - max(own peak, location-group peak): the team's top mon lands on target - max(0, groupPeak - ownPeak)"""
+    own = max(data_levels(tc)); return target - max(0, PEAKS.get(tc, own) - own)
+
 WHICH = sys.argv[1:] or ['route', 'leaders', 'mauville', 'petalburg', 'league', 'whiteout']
 
 def boot_and_setup():
@@ -50,7 +70,7 @@ def route_trainer(name, tx, ty, px, py, key, face, badges, expect_top, label):
     ok = lv is not None and max(lv) == expect_top
     check('route %s badges=%d top=%s expect=%d' % (label, badges, max(lv) if lv else None, expect_top), ok, str(lv))
 
-def formula_top(badges, gap=8): return 80 + badges + 1 - gap
+def formula_top(badges, gap=None): return HOENN_ACE_BASE + badges + 1 - (HOENN_ROUTE_GAP if gap is None else gap)
 
 if 'route' in WHICH or 'leaders' in WHICH or True:
     boot_and_setup()
@@ -60,7 +80,7 @@ if 'route' in WHICH:
     for label, const, px, py, face in ((('Calvin', 'TRAINER_HR_CALVIN_1', 33, 16, 'UP'), ('Rick', 'TRAINER_HR_RICK', 25, 13, 'UP'), ('Tiana', 'TRAINER_HR_TIANA', 8, 9, 'UP')) if not os.environ.get('ONLY') else [t for t in (('Calvin', 'TRAINER_HR_CALVIN_1', 33, 16, 'UP'), ('Rick', 'TRAINER_HR_RICK', 25, 13, 'UP'), ('Tiana', 'TRAINER_HR_TIANA', 8, 9, 'UP')) if t[0] == os.environ['ONLY']]):
         for b in (2, 6):
             park(); command(14, val(const))       # forget the previous win
-            route_trainer('Route102', 0, 0, px, py, UP, face, b, formula_top(b), label)
+            route_trainer('Route102', 0, 0, px, py, UP, face, b, route_top(const, formula_top(b)), label)
 
 GYMS = [  # name, map, stand tile, badge index (own), TM item const, badge-flag
     ('Roxanne', 'RustboroCity_Gym', (5, 3), 0, 'ITEM_TM39_ROCK_TOMB'),
@@ -81,12 +101,12 @@ if 'leaders' in WHICH:
         clrflag(BADGES[own]); clrflag('FLAG_HOENN_GOT_TM_' + 'STONE KNUCKLE DYNAMO HEAT BALANCE FEATHER MIND RAIN'.split()[own])
         goto(mp, tile[0], tile[1], 'UP')
         lv = run_battle()
-        if nm == 'Wallace' and lv and max(lv) != 80 + len(others) + 1:   # Juan intercepted first: fight him, then face Wallace
+        if nm == 'Wallace' and lv and max(lv) != HOENN_ACE_BASE + len(others) + 1:   # Juan intercepted first: fight him, then face Wallace
             log('Juan levels', lv)
-            check('gym trainer Juan peak = ace-7', max(lv) == 80 + len(others) + 1 - 7, str(lv))
+            check('gym trainer Juan peak = ace-7', max(lv) == HOENN_ACE_BASE + len(others) + 1 - 7, str(lv))
             goto(mp, tile[0], tile[1], 'UP')
             lv = run_battle()
-        expect = 80 + len(others) + 1
+        expect = HOENN_ACE_BASE + len(others) + 1
         has_badge = flag(BADGES[own])
         ntm = (lambda: (command(12, val(tm), 0, 0), None))
         check('leader %s ace=%s expect=%d badges_before=%d badge_set=%s' % (nm, max(lv) if lv else None, expect, len(others), has_badge),
@@ -120,7 +140,7 @@ if 'league' in WHICH:
     check('lobby -> Hall5', 'Hall5' in info, info)
     rooms = [('EverGrandeCity_Hall5', 'EverGrandeCity_SidneysRoom', 'SIDNEY'), ('EverGrandeCity_Hall1', 'EverGrandeCity_PhoebesRoom', 'PHOEBE'),
              ('EverGrandeCity_Hall2', 'EverGrandeCity_GlaciasRoom', 'GLACIA'), ('EverGrandeCity_Hall3', 'EverGrandeCity_DrakesRoom', 'DRAKE')]
-    aces = {'SIDNEY': 89, 'PHOEBE': 90, 'GLACIA': 91, 'DRAKE': 93}
+    aces = dict((k, LEAGUE_ACES[k]) for k in ('SIDNEY', 'PHOEBE', 'GLACIA', 'DRAKE'))
     for hall, room, key in rooms:
         ok, info = walk_to(hall, {(5, 2)})              # hall -> room warp
         check('%s -> %s' % (hall, room), room in info, info)
@@ -137,13 +157,14 @@ if 'league' in WHICH:
     command(1)
     keys_on()          # the Champion's scene and battle start by themselves while walk_to is still mashing A
     ok, info = walk_to('EverGrandeCity_Hall4', {(5, 2)})
-    check('Hall4 -> Champion room', 'Champion' in info, info)
-    check('cap ladder before Steven (8 badges, four beaten) = 95', info_cap['cap'] == 95, str(info_cap))
+    # walk_to keeps mashing A, so the Steven battle + Hall of Fame can finish inside it and info is already the lobby
+    check('Hall4 -> Champion room (or whole Steven scene already finished back in the lobby)', 'Champion' in info or 'PokemonLeague_1F' in info, info)
+    check('cap ladder before Steven (8 badges, four beaten) = %d' % CAP_STEVEN_OPEN, info_cap['cap'] == CAP_STEVEN_OPEN, str(info_cap))
     t0 = time.time()
     while time.time() - t0 < 600 and not (S()['idle'] and not S()['battle'] and mname(S()) != 'EverGrandeCity_ChampionsRoom' or mname(S()) == LG): tap(A, 0.2)
     keys_off()
     lv = [l for l in S()['eFirst'] if l]
-    check('Champion Steven ace=%s expect=95' % (max(lv) if lv else None), bool(lv) and max(lv) == 95, str(lv))
+    check('Champion Steven ace=%s expect=%d' % (max(lv) if lv else None, LEAGUE_ACES['STEVEN']), bool(lv) and max(lv) == LEAGUE_ACES['STEVEN'], str(lv))
     # Steven -> Hall of Fame scene; mash until back in the lobby
     t0 = time.time(); cleared = False
     while time.time() - t0 < 300:
