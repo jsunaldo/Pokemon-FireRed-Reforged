@@ -11,6 +11,7 @@
 #include "random.h"
 #include "trig.h"
 #include "strings.h"
+#include "help_system.h"
 #include "constants/songs.h"
 
 #define NUM_REELS 3
@@ -873,6 +874,8 @@ void PlaySlotMachine(u16 machineIdx, MainCallback savedCallback)
         sSlotMachineState->machineIdx = machineIdx;
         sSlotMachineState->savedCallback = savedCallback;
         InitSlotMachineState(sSlotMachineState);
+        // Reforged: R is the max-bet button here, so it never opens Help (L still does)
+        HelpSystem_DisableToggleWithRButton();
         SetMainCallback2(CB2_InitSlotMachine);
     }
 }
@@ -927,6 +930,7 @@ static void CB2_InitSlotMachine(void)
 
 static void CleanSupSlotMachineState(void)
 {
+    HelpSystem_EnableToggleWithRButton();
     DestroySlotMachine();
     if (sSlotMachineState != NULL)
     {
