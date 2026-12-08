@@ -1,6 +1,6 @@
 @ v3 Hoenn Jirachi side quest, "Wish Maker" (branch v3-jirachi). Gate: FLAG_HOENN_LEAGUE_CLEARED. Stage in VAR_JIRACHI_STAGE
 @ (see constants/flags_hoenn_jirachi.h):  0 -> Cozmo (Fallarbor, his house) -> 1 -> Verdanturf stagehand -> 2 -> BUTLER's show in
-@ Lavaridge Town (battle, ace at the level cap) -> 3 -> JIRACHI Lv 70 at the Route 114 nook by Meteor Falls -> 4 (won or caught).
+@ Lavaridge Town (battle, ace at the level cap) -> 3 -> JIRACHI Lv 75 at the Route 114 nook by Meteor Falls -> 4 (won or caught).
 @ Fleeing the JIRACHI battle leaves it standing there (stage stays 3). The starry feel reuses SuicuneShimmerBlend, whole screen, mode 0.
 
 @ ---------------------------------------------------------------- OnTransition: hide flags recomputed from the stage
@@ -149,7 +149,7 @@ HoennJirachi_EventScript_Jirachi::
 	delay 20
 	playbgm MUS_ENCOUNTER_GYM_LEADER, 0
 	waitbuttonpress
-	setwildbattle SPECIES_JIRACHI, 70
+	setwildbattle SPECIES_JIRACHI, 75
 	setflag FLAG_SYS_SPECIAL_WILD_BATTLE
 	special StartLegendaryBattle
 	waitstate

@@ -10,10 +10,10 @@
 
 // Johto gym order is free, so level scales with the number of Johto badges held when the fight
 // starts (the badge flag is set AFTER the leader battle, so the first gym fought sees 0).
-//   leader ace level = 65 + (badges + 1)            -> 66 for the first gym ... 73 for the eighth
+//   leader ace level = 70 + (badges + 1)            -> 71 for the first gym ... 78 for the eighth
 //   gym trainer peak = leader ace - JOHTO_GYM_TRAINER_GAP
 // Every other mon keeps its Crystal Legacy level gap below its own team's peak.
-#define JOHTO_ACE_BASE          65
+#define JOHTO_ACE_BASE          70
 #define JOHTO_GYM_TRAINER_GAP   7
 
 u8 GetJohtoBadgeCount(void)
@@ -84,7 +84,7 @@ u8 JohtoCoreScaleLevel(u16 trainerNum, u8 lvl)
 // v3.0 route trainers.
 //
 // JOHTO route/dungeon trainers (ids TRAINER_JOHTO_ROUTE_FIRST..LAST): the top mon sits JOHTO_ROUTE_TRAINER_GAP
-// levels under the NEXT Johto gym ace, so  top = (65 + JohtoBadges + 1) - 8  ->  58 with no badges ... 66 with 8.
+// levels under the NEXT Johto gym ace, so  top = (70 + JohtoBadges + 1) - 8  ->  63 with no badges ... 71 with 8.
 // "Shift the whole route": that top is for the whole LOCATION group (the highest data level of any scaled trainer on
 // the route/dungeon, route_peak_table.h); every mon = its data level + (target - routePeak), so a route keeps the
 // data's own spread. Johto and Hoenn can move a mon down as well as up; Kanto only ever raises (see below).
@@ -101,6 +101,7 @@ u8 JohtoCoreScaleLevel(u16 trainerNum, u8 lvl)
 #define KANTO_ROUTE_TRAINER_GAP   3
 #define KANTO_SCALING_MIN_BADGES  2
 #define KANTO_ROCKET_BOSS_BONUS   2   // Giovanni (Rocket Hideout, Silph Co.) top mon = next gym ace - 1
+#define SEVII_TRAINER_GAP         2   // Four-Seven Island group top = GetSeviiLevelCap() - 2 (Warehouse admins: the cap itself)
 
 bool8 IsJohtoRouteScaledTrainer(u16 trainerNum)
 {
@@ -222,7 +223,10 @@ u8 KantoRouteScaleLevel(u16 trainerNum, u8 lvl)
             return lvl;
         raiseOnly = TRUE;
     }
-    target = GetKantoNextGymAceLevel(badges) - KANTO_ROUTE_TRAINER_GAP;
+    if (TrainerInList(sSevii47Scaled, ARRAY_COUNT(sSevii47Scaled), trainerNum))
+        target = GetSeviiLevelCap() - SEVII_TRAINER_GAP;    // Four-Seven Island: Sevii postgame ladder (66 / 68 / 70)
+    else
+        target = GetKantoNextGymAceLevel(badges) - KANTO_ROUTE_TRAINER_GAP;
     if (trainerNum == TRAINER_BOSS_GIOVANNI || trainerNum == TRAINER_BOSS_GIOVANNI_2
      || trainerNum == TRAINER_TEAM_ROCKET_ADMIN || trainerNum == TRAINER_TEAM_ROCKET_ADMIN_2)
         target += KANTO_ROCKET_BOSS_BONUS;
@@ -237,8 +241,8 @@ u8 KantoRouteScaleLevel(u16 trainerNum, u8 lvl)
 // ---------------------------------------------------------------------------------------------------------
 // v3.0 Elite Four round 2 and rematches.
 //
-// Fixed aces (rest of each team keeps its Crystal Legacy gap below its own peak mon): Will 74, Koga 75,
-// Bruno 76, Karen 77, Champion Lance 80; Red (Mt. Silver superboss) 100 (everything that is not a champion is 100).
+// Fixed aces (rest of each team keeps its Crystal Legacy gap below its own peak mon): Will 79, Koga 80,
+// Bruno 81, Karen 82, Champion Lance 85; Red (Mt. Silver superboss) 100 (everything that is not a champion is 100).
 // Cap-scaled rematch trainers put their ace at GetProgressLevelCap() - the same number the Hard Mode cap
 // uses - and keep their data's gaps below it. See GetProgressLevelCap in pokemon.c for the ladder.
 
@@ -281,11 +285,11 @@ static u8 GetE4Round2Ace(u16 trainerNum)
 {
     switch (trainerNum)
     {
-    case TRAINER_E4R2_WILL:  return 74;
-    case TRAINER_E4R2_KOGA:  return 75;
-    case TRAINER_E4R2_BRUNO: return 76;
-    case TRAINER_E4R2_KAREN: return 77;
-    case TRAINER_E4R2_LANCE: return 80;
+    case TRAINER_E4R2_WILL:  return 79;
+    case TRAINER_E4R2_KOGA:  return 80;
+    case TRAINER_E4R2_BRUNO: return 81;
+    case TRAINER_E4R2_KAREN: return 82;
+    case TRAINER_E4R2_LANCE: return 85;
     default:                 return RED_ACE_LEVEL;
     }
 }
@@ -341,14 +345,14 @@ u8 E4Round2ScaleLevel(u16 trainerNum, u8 lvl)
 // v3.0 Hoenn trainers (ids TRAINER_HOENN_CORE_LEADER_FIRST .. TRAINER_HOENN_ROUTE_LAST, src/data/trainers_hoenn.h).
 //
 // Hoenn gym order is free, so level scales with the Hoenn badges held when the fight starts (the badge is set
-// AFTER the leader battle): leader ace = 80 + (badges + 1) -> 81 for the first gym ... 88 for the eighth.
+// AFTER the leader battle): leader ace = 85 + (badges + 1) -> 86 for the first gym ... 93 for the eighth.
 //   gym trainer peak   = leader ace - HOENN_GYM_TRAINER_GAP
-//   route/dungeon top  = leader ace - HOENN_ROUTE_TRAINER_GAP (same 8 as Johto): 73 with no badges ... 81 with 8
-//   Hoenn League       = fixed aces 89 / 90 / 91 / 93 (Sidney, Phoebe, Glacia, Drake), Champion Steven 95
+//   route/dungeon top  = leader ace - HOENN_ROUTE_TRAINER_GAP (same 8 as Johto): 78 with no badges ... 86 with 8
+//   Hoenn League       = fixed aces 94 / 95 / 96 / 97 (Sidney, Phoebe, Glacia, Drake), Champion Steven 99
 // Gym trainers keep their Emerald Legacy gap below their own team's top mon; route/dungeon trainers shift the whole
 // location group (data level + delta, see the Johto route note above). Hard Mode caps the route top mon
 // at the player's level cap (the whole team shifts down with it), exactly like the Johto route trainers.
-#define HOENN_ACE_BASE              80
+#define HOENN_ACE_BASE              85
 #define HOENN_GYM_TRAINER_GAP       7
 #define HOENN_ROUTE_TRAINER_GAP     8
 
@@ -404,11 +408,11 @@ static u8 GetHoennLeagueAce(u16 trainerNum)
         return GetHoennLeagueRematchAce(trainerNum);
     switch (trainerNum)
     {
-    case TRAINER_HLEAGUE_SIDNEY: return 89;
-    case TRAINER_HLEAGUE_PHOEBE: return 90;
-    case TRAINER_HLEAGUE_GLACIA: return 91;
-    case TRAINER_HLEAGUE_DRAKE:  return 93;
-    default:                     return 95; // Champion Steven
+    case TRAINER_HLEAGUE_SIDNEY: return 94;
+    case TRAINER_HLEAGUE_PHOEBE: return 95;
+    case TRAINER_HLEAGUE_GLACIA: return 96;
+    case TRAINER_HLEAGUE_DRAKE:  return 97;
+    default:                     return 99; // Champion Steven
     }
 }
 

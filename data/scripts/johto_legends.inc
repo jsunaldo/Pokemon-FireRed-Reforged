@@ -1,5 +1,5 @@
 @ v3 Johto legendaries (branch v3-legends).
-@ Ho-Oh (Tin Tower roof, Lv 60) and Lugia (Whirl Islands chamber, Lv 60) follow Crystal Legacy: each appears only for a player
+@ Ho-Oh (Tin Tower roof, Lv 65) and Lugia (Whirl Islands chamber, Lv 65; Crystal Legacy has 60, +5 for the 2026-12-07 ladder) follow Crystal Legacy: each appears only for a player
 @ holding the matching wing, is a one-time static battle, and never returns once defeated or caught. Fleeing leaves it there
 @ (same pattern as Mewtwo / Moltres). Celebi follows Heart & Soul: GS BALL -> Kurt -> Ilex Forest shrine (Lv 40).
 @ Every encounter goes through setwildbattle + StartLegendaryBattle, so the randomizer's RCAT_STATIC hook applies.

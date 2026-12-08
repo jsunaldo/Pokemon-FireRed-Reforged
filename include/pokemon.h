@@ -355,6 +355,7 @@ u8 CalculatePlayerPartyCount(void);
 u8 CalculateEnemyPartyCount(void);
 u8 GetLevelCap(void);
 u8 GetProgressLevelCap(void);
+u8 GetSeviiLevelCap(void);
 u8 GetKantoNextGymAceLevel(u8 badges);
 u8 GetMonsStateToDoubles(void);
 u8 GetAbilityBySpecies(u16 species, bool8 abilityNum);

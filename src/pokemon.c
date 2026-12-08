@@ -3797,12 +3797,26 @@ u8 GetKantoNextGymAceLevel(u8 badges)
 
 // v3.0 progress ladder, mode-independent: the ace level of the NEXT boss the player is working toward.
 //   before the Elite Four        Kanto gym ladder (sBadgeLevelCaps)
-//   after it, in Johto           65 + Johto badges + 1                    -> 66 ... 73
-//   8 Johto badges (E4 round 2)  78 (Will 74 / Koga 75 / Bruno 76 / Karen 77), 80 once the four are beaten (Lance)
-//   E4 round 2 cleared, Hoenn    80 + Hoenn badges + 1                    -> 81 ... 88
-//   8 Hoenn badges (League)      93 (Sidney 89, Phoebe 90, Glacia 91, Drake 93), 95 once the four are beaten (Steven)
+//   Champion beaten (Sevii)      66; Ruby from Mt. Ember 68; Network Machine running (Sapphire returned) 70
+//                                (GetSeviiLevelCap; also the cap in Johto until the first Johto badge)
+//   Johto, 1+ badges             70 + Johto badges + 1                    -> 72 ... 78 (Falkner at 0 badges: ace 71)
+//   8 Johto badges (E4 round 2)  83 (Will 79 / Koga 80 / Bruno 81 / Karen 82), 85 once the four are beaten (Lance)
+//   E4 round 2 cleared, Hoenn    85 + Hoenn badges + 1                    -> 86 ... 93
+//   8 Hoenn badges (League)      97 (Sidney 94, Phoebe 95, Glacia 96, Drake 97), 99 once the four are beaten (Steven)
 //   Hoenn League cleared         MAX_LEVEL (Gen 1-3 rematches at 100); beating Steven sets FLAG_E4_TIER3_CLEARED
 // Every rematch ace and the Hard Mode level cap read this.
+// Sevii postgame ladder (Champion beaten, no Johto badge yet). Johto cannot be reached before the Network Machine runs:
+// the JOHTO TICKET is only handed out by Celio in the same script that sets FLAG_SYS_CAN_LINK_WITH_RS, so the first
+// Johto badge always finds this at 70 and the Johto ladder (72+) never lowers the cap.
+u8 GetSeviiLevelCap(void)
+{
+    if (FlagGet(FLAG_SYS_CAN_LINK_WITH_RS))
+        return 70;
+    if (FlagGet(FLAG_GOT_RUBY))
+        return 68;
+    return 66;
+}
+
 u8 GetProgressLevelCap(void)
 {
     u8 johto;
@@ -3816,13 +3830,15 @@ u8 GetProgressLevelCap(void)
         u8 hoenn = GetHoennBadgeCount();
 
         if (hoenn >= NUM_HOENN_BADGES)
-            return HoennLeagueFourBeaten() ? 95 : 93;
-        return 80 + hoenn + 1;
+            return HoennLeagueFourBeaten() ? 99 : 97;
+        return 85 + hoenn + 1;
     }
     johto = GetJohtoBadgeCount();
     if (johto >= NUM_JOHTO_BADGES)
-        return E4Round2FourBeaten() ? 80 : 78;
-    return 65 + johto + 1;
+        return E4Round2FourBeaten() ? 85 : 83;
+    if (johto == 0)
+        return GetSeviiLevelCap();
+    return 70 + johto + 1;
 }
 
 static u8 GetLevelCapBase(void)
