@@ -527,10 +527,12 @@ string generate_map_constants_text(string groups_filepath, Json groups_data) {
     text << get_include_guard_start(guard_name) << get_generated_warning("data/maps/map_groups.json", false);
 
     int group_num = 0;
+    ostringstream group_sizes;
 
     for (auto &group : groups_data["group_order"].array_items()) {
         string groupName = json_to_string(group);
         text << "// " << groupName << "\n";
+        group_sizes << (group_num ? ", " : "") << groups_data[groupName].array_items().size();
         vector<string> map_ids;
         size_t max_length = 0;
 
@@ -557,6 +559,8 @@ string generate_map_constants_text(string groups_filepath, Json groups_data) {
     }
 
     text << "#define MAP_GROUPS_COUNT " << group_num << "\n\n";
+    // Reforged: number of maps in each group, so a saved location can be range-checked on load
+    text << "#define MAP_GROUP_SIZES { " << group_sizes.str() << " }\n\n";
     text << get_include_guard_end(guard_name);
 
     return text.str();

@@ -1719,11 +1719,40 @@ static void FieldCB_ShowMapNameOnContinue(void)
     FieldCB_WarpExitFadeFromBlack();
 }
 
+static bool8 IsWarpOnExistingMap(const struct WarpData *warp)
+{
+    static const u8 sMapGroupSizes[MAP_GROUPS_COUNT] = MAP_GROUP_SIZES;
+
+    return warp->mapGroup >= 0 && warp->mapGroup < MAP_GROUPS_COUNT
+        && warp->mapNum >= 0 && warp->mapNum < sMapGroupSizes[(u8)warp->mapGroup];
+}
+
+// Saves made on a map that was later removed (the Crown Isles, cut in v3) point past the end of
+// their map group, which would load an unrelated map at a random spot. Move those saves to the
+// save's own continue point (or the last Pokemon Center, or Pallet Town) with a full warp.
+static void RepairSavedLocation(void)
+{
+    struct WarpData *target = &gSaveBlock1Ptr->continueGameWarp;
+
+    if (IsWarpOnExistingMap(&gSaveBlock1Ptr->location))
+        return;
+    if (!IsWarpOnExistingMap(target))
+    {
+        if (IsWarpOnExistingMap(&gSaveBlock1Ptr->lastHealLocation))
+            *target = gSaveBlock1Ptr->lastHealLocation;
+        else
+            SetWarpData(target, MAP_GROUP(MAP_PALLET_TOWN), MAP_NUM(MAP_PALLET_TOWN), -1, 6, 8);
+    }
+    gSaveBlock1Ptr->location = *target;
+    SetContinueGameWarpStatus();
+}
+
 void CB2_ContinueSavedGame(void)
 {
     FieldClearVBlankHBlankCallbacks();
     StopMapMusic();
     ResetSafariZoneFlag_();
+    RepairSavedLocation();
     LoadSaveblockMapHeader();
     // Saves from before the HM replacement tools existed: hand over the tool for every HM already received.
     FieldTool_GrantMissing();
@@ -2368,6 +2397,7 @@ void CB2_EnterFieldFromQuestLog(void)
     StopMapMusic();
     gGlobalFieldTintMode = QL_TINT_BACKUP_GRAYSCALE;
     ResetSafariZoneFlag_();
+    RepairSavedLocation();
     LoadSaveblockMapHeader();
     LoadSaveblockObjEventScripts();
     UnfreezeObjectEvents();
