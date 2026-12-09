@@ -153,7 +153,7 @@ def body():
     MB, AC, GB = 'ITEM_MASTER_BALL', 'ITEM_ABILITY_CAPSULE', 'ITEM_GOLD_BOTTLE_CAP'
     set_letters(bits(*range(6))); talk()
     check('milestone_none_at_6', count(MB) == 0 and flag('FLAG_TANOBY_REWARD_7') == 0, 'mb=%d' % count(MB))
-    sa7 = ["It's a MASTER BALL", os.path.join(SHOTS, 'researcher_prize_7_master_ball.png'), False]
+    sa7 = ["a MASTER BALL. It", os.path.join(SHOTS, 'researcher_prize_7_master_ball.png'), False]
     set_letters(bits(*range(7))); talk(shot_at=sa7)
     check('milestone_7_master_ball', count(MB) == 1 and count(AC) == 0 and count(GB) == 0 and flag('FLAG_TANOBY_REWARD_7') == 1, 'mb=%d' % count(MB))
     check('milestone_7_text_names_item', "MASTER BALL" in LAST_TEXT[0], repr(LAST_TEXT[0][:60]))
@@ -166,13 +166,13 @@ def body():
     talk()
     check('milestone_14_full_bag_pending', count(AC) == 0 and flag('FLAG_TANOBY_REWARD_14') == 0, 'ac=%d flag14=%d' % (count(AC), flag('FLAG_TANOBY_REWARD_14')))
     emptybag(AC)
-    sa14 = ["It's an ABILITY CAPSULE", os.path.join(SHOTS, 'researcher_prize_14_ability_capsule.png'), False]
+    sa14 = ["an ABILITY CAPSULE. It", os.path.join(SHOTS, 'researcher_prize_14_ability_capsule.png'), False]
     talk(shot_at=sa14)
     check('milestone_14_ability_capsule', count(AC) == 1 and flag('FLAG_TANOBY_REWARD_14') == 1, 'ac=%d' % count(AC))
     check('milestone_14_text_names_item', "ABILITY CAPSULE" in LAST_TEXT[0], repr(LAST_TEXT[0][:60]))
     talk()
     check('milestone_14_once', count(AC) == 1 and count(MB) == 1, 'ac=%d mb=%d' % (count(AC), count(MB)))
-    sa21 = ["It's a GOLD BOTTLE CAP", os.path.join(SHOTS, 'researcher_prize_21_gold_bottle_cap.png'), False]
+    sa21 = ["a GOLD BOTTLE CAP. It", os.path.join(SHOTS, 'researcher_prize_21_gold_bottle_cap.png'), False]
     set_letters(bits(*range(21))); talk(shot_at=sa21)
     check('milestone_21_gold_bottle_cap', count(GB) == 1 and flag('FLAG_TANOBY_REWARD_21') == 1, 'gb=%d' % count(GB))
     check('milestone_21_text_names_item', "GOLD BOTTLE CAP" in LAST_TEXT[0], repr(LAST_TEXT[0][:60]))
@@ -275,8 +275,10 @@ def body():
     t0 = time.time(); shotted = False                     # mash through the win text; screenshot the SHINY CHARM explanation
     while time.time() - t0 < 120:
         s = S()
-        if s['magic'] == 0x4A545354 and s['idle'] and not s['battle'] and time.time() - t0 > 3: break
-        if not shotted and "It's a SHINY CHARM" in sv4():
+        if s['magic'] == 0x4A545354 and s['idle'] and not s['battle']:
+            if time.time() - t0 > 3: break
+            time.sleep(0.2); continue            # idle blip right after the battle: do NOT press A (the ash ball is in front of the player)
+        if not shotted and "a SHINY CHARM. While" in sv4():
             time.sleep(0.5); shot(os.path.join(SHOTS, 'phantom_won_shiny_charm.png')); shotted = True
         tap(A, 0.2)
     settle()
