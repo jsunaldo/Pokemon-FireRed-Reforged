@@ -1,5 +1,5 @@
 """Hoenn-trainers emulator tests on top of jt.py (mGBA GDB stub, port 2351)."""
-import sys, time, json, struct, os, collections
+import sys, time, json, struct, os, collections, subprocess, re
 H = '/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/rocket2'
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import jt
@@ -86,6 +86,8 @@ def bfs(g, start, goal, blocked=(), extra=None, limit=200000):
         for d in KEY:
             n = (c[0] + d[0], c[1] + d[1])
             if n in par or n in blocked: continue
+            ea, eb = blk(g, c[0], c[1]) >> 12, blk(g, n[0], n[1]) >> 12
+            if ea != eb and ea not in (0, 15) and eb not in (0, 15) and n not in goals: continue    # elevation mismatch blocks a step (water/ledge levels)
             if n in goals or passable(g, n[0], n[1]):
                 par[n] = (c, d); q.append(n)
     return None
@@ -97,7 +99,9 @@ def walk_to(name, goal, blocked=(), maxsteps=400, stop_on_map_change=True):
     gm = mapid(name); steps = 0; stuck = 0
     command(10, val('VAR_REPEL_STEP_COUNT'), 250)
     goals = set(goal) if not isinstance(goal, tuple) else {goal}
+    t_start = time.time()
     while steps < maxsteps:
+        if time.time() - t_start > 420: return False, 'time limit at %s' % ((S()['x'], S()['y']),)
         s = S()
         if (s['group'], s['num']) != gm:
             return True, 'left map -> %s' % mname(s)
@@ -148,12 +152,22 @@ def live_objs():
     return out
 
 # ---- screenshots rendered from live IO/PAL/VRAM/OAM (+ the scanline-effect WIN0H buffer for flash darkness)
+_GPUBUF = None
+def gpubuf():
+    global _GPUBUF
+    if _GPUBUF is None:
+        out = subprocess.run(['arm-none-eabi-nm', jt.CL + '/pokefirered_modern.elf'], capture_output=True, text=True).stdout
+        _GPUBUF = int(re.search(r'^([0-9a-f]+) b sGpuRegBuffer$', out, re.M).group(1), 16)
+    return _GPUBUF
 def shot(path):
     import ppu2
     from PIL import Image
     g = jt.g; g.halt()
     try:
-        io = g.read(0x04000000, 0x60); pal = g.read(0x05000000, 0x400); vram = g.read(0x06000000, 0x18000); oam = g.read(0x07000000, 0x400)
+        io = bytearray(g.read(0x04000000, 0x60)); pal = g.read(0x05000000, 0x400); vram = g.read(0x06000000, 0x18000); oam = g.read(0x07000000, 0x400)
+        # the BG scroll registers are write-only (a debugger read is stale): take them from the game's own shadow buffer (sGpuRegBuffer, same layout)
+        buf = g.read(gpubuf(), 0x60)
+        io[0x10:0x20] = buf[0x10:0x20]
         try:
             se = sym('gScanlineEffect'); sb = sym('gScanlineEffectRegBuffers')
             st = g.read(se, 24)    # struct ScanlineEffect: srcBuffers(8) dmaDest(4) dmaControl(4) setFirst(4) srcBuffer(1)

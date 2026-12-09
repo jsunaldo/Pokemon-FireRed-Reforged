@@ -1,6 +1,6 @@
 """Resolve FLAG_/VAR_/ITEM_ constants from the worktree headers via the C preprocessor."""
 import re, subprocess, os
-WT = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'clone')  # make_clone.sh builds ./clone
+WT = '/private/tmp/claude-501/-Users-jsun-Library-CloudStorage-Dropbox-Claude/8057a47b-98a9-4ded-a7e7-bc7717d74870/scratchpad/rocket2/clone'  # make_clone.sh builds the clone here
 _cache = {}
 def val(*names):
     todo = [n for n in names if n not in _cache]

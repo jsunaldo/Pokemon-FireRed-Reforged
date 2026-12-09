@@ -45,6 +45,9 @@ struct JT
 };
 struct JT gJT;
 u16 gJTKeys, gJTTap;
+u8 gJTHold[12];   // test hook: while the battle text box starts with these (charmap) bytes + 0xFF, autopilot stops pressing A
+u8 gJTHeld;
+extern u8 gDisplayedStringBattle[300];
 static u8 sWasBattle;
 
 static void Setup(void)
@@ -175,6 +178,10 @@ void FrlTest_OverworldFrame(void)
         for (i = 0; i < PARTY_SIZE; i++) gJT.res[i] = GetMonData(&gEnemyParty[i], MON_DATA_LEVEL);
         gJT.res[7] = GetMonData(&gEnemyParty[0], MON_DATA_SPECIES);
         break;
+    case 63: // enemy party species -> res[0..5], enemy count res[6], res[7] = Randomizer_IsActive
+        for (i = 0; i < PARTY_SIZE; i++) gJT.res[i] = GetMonData(&gEnemyParty[i], MON_DATA_SPECIES);
+        gJT.res[6] = CalculateEnemyPartyCount();
+        break;
     case 61: // slot args[0] -> level args[1], exp = table[level] - args[2]
     {
         u16 sp = GetMonData(&gPlayerParty[gJT.args[0]], MON_DATA_SPECIES);
@@ -242,6 +249,15 @@ u16 FrlTest_FilterKeys(u16 keyInput)
         if (b & 1) { if (gBattleMons[b].hp > 1) gBattleMons[b].hp = 1; }
         else { gBattleMons[b].hp = gBattleMons[b].maxHP; gBattleMons[b].status1 = 0; }
     }
+    gJTHeld = 0;
+    if (gJTHold[0] != 0)   // gJTHold = charmap bytes of the text start, 0xFF-terminated (a space is 0x00 in the charmap)
+    {
+        for (i = 0; i < 11 && gJTHold[i] != 0xFF && gJTHold[i] == gDisplayedStringBattle[i]; i++);
+        if (i == 11 || gJTHold[i] == 0xFF)
+            gJTHeld = 1;
+    }
+    if (gJTHeld)
+        return keyInput;
     if (++sTick & 4)
         keyInput |= A_BUTTON;
     return keyInput;

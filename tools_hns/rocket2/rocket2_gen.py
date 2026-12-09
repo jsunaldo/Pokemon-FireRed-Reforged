@@ -31,7 +31,7 @@ T = [
       seen="The WAREHOUSE was only the\\nstart. We never believed TEAM\\pROCKET was finished.\\nNot for a second!",
       beaten="The ADMIN will hear about this!",
       after="Brag all you like. The ADMIN\\ndown the WELL is far tougher."),
- dict(k='WELL_LEADER', map='SlowpokeWell_B2F', x=17, y=19, face='UP', sight=4, sex=F, leader=True, name='ADMIN',
+ dict(k='WELL_LEADER', map='SlowpokeWell_B2F', x=18, y=17, face='LEFT', sight=3, sex=F, leader=True, name='ADMIN',
       party=[('WEEZING', 36, ['SLUDGE_BOMB', 'SMOKESCREEN', 'EXPLOSION', 'HAZE']),
              ('GOLBAT', 36, ['WING_ATTACK', 'CONFUSE_RAY', 'BITE', 'LEECH_LIFE']),
              ('ARBOK', 37, ['SLUDGE_BOMB', 'GLARE', 'BITE', 'SCREECH']),
@@ -196,10 +196,9 @@ for t in T:
 for m, ts in by_map.items():
     p = 'data/maps/%s/map.json' % m
     d = json.load(open(p))
-    have = {o.get('script') for o in d['object_events']}
+    mine = {t['script'] for t in ts}
+    d['object_events'] = [o for o in d['object_events'] if o.get('script') not in mine]   # regenerate our own entries in place
     for t in ts:
-        if t['script'] in have:
-            continue
         mt = 'MOVEMENT_TYPE_FACE_' + t['face']
         d['object_events'].append({
             'graphics_id': PIC[t['sex']][2], 'x': t['x'], 'y': t['y'], 'elevation': 0, 'movement_type': mt,
