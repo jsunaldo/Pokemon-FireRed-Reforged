@@ -10,7 +10,10 @@ for kind in ('FLAG_EXT_GENERAL', 'VAR_EXT'):
     for f in glob.glob('include/constants/*.h'):
         for name, n in re.findall(r'#define\s+(\w+)\s+' + kind + r'\(\s*(\d+)\s*\)', open(f).read()):
             m[int(n)].add(name)
+    lim = {'FLAG_EXT_GENERAL': 2047, 'VAR_EXT': 255}[kind]  # FLAGS_EXT_GENERAL_COUNT 2048; VAR_EXT n = 0..255
     for n, names in sorted(m.items()):
+        if n > lim:
+            print('OUT OF RANGE %s(%d) > %d: %s' % (kind, n, lim, ', '.join(sorted(names)))); bad += 1
         if len(names) > 1 and (kind, n) not in ALLOWED:
             print('COLLISION %s(%d): %s' % (kind, n, ', '.join(sorted(names)))); bad += 1
 print('OK' if not bad else '%d collisions' % bad)
