@@ -93,8 +93,8 @@ def region_bonus(mid, group):
 def expect(kind, lv):
     if kind == 'johto': return min(84, rhu(52 + 0.52 * lv))
     if kind == 'hoenn': return min(94, rhu(70 + 0.5 * lv))
-    if kind == 'sevii11': return lv + 11
-    if kind == 'sevii14': return lv + 14
+    if kind == 'sevii11': return max(56, lv + 11)
+    if kind == 'sevii14': return max(56, lv + 14)
     return lv
 def kind_of_folder(folder): return region_bonus(MAPS[folder], group_of(folder))
 

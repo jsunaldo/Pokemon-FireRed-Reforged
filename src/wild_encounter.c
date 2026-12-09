@@ -166,6 +166,7 @@ static u8 ChooseWildMonIndex_Fishing(u8 rod)
 #define WILD_SCALE_HOENN_CAP         94
 #define WILD_SEVII_BONUS_EARLY       11
 #define WILD_SEVII_BONUS_LATE        14
+#define WILD_SEVII_FLOOR             56  // every Four-Seven Island wild level is at least this (Lv5 fishing/surf slots)
 
 struct WildSeviiRule
 {
@@ -248,11 +249,15 @@ u8 ScaleWildLevel(u8 level)
             if (sWildSeviiRules[i].mapsec == gMapHeader.regionMapSectionId)
             {
                 scaled = level + sWildSeviiRules[i].bonus;
+                if (scaled < WILD_SEVII_FLOOR)
+                    scaled = WILD_SEVII_FLOOR;
                 // deep Icefall Cave floors count as a late cave
                 if (gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_FOUR_ISLAND_ICEFALL_CAVE_B1F)
                  && (gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_FOUR_ISLAND_ICEFALL_CAVE_B1F)
                   || gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_FOUR_ISLAND_ICEFALL_CAVE_BACK)))
                     scaled = level + WILD_SEVII_BONUS_LATE;
+                if (scaled < WILD_SEVII_FLOOR)
+                    scaled = WILD_SEVII_FLOOR;
                 break;
             }
         }
