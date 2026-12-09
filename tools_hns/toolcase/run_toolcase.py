@@ -161,7 +161,7 @@ def section_pocket():
     command(9); time.sleep(3); jt.stop(); time.sleep(2); jt.start(PORT, keep=True); boot()
     check('pocket_80_survive_reload', slots()['used'] == 80, str(slots()))
     # brand-new game state
-    command(112); sl = slots(); command(101)
+    command(112); command(1); sl = slots(); command(101)   # NewGameInitData wipes the party: re-run Setup so later sections have one
     check('new_game_key_pocket_empty', S()['res'][1] == 0 and S()['res'][3] == 0 and count(CASE) == 0, str(S()['res'][:4]))
 
 # ---------------------------------------------------------------- fresh game givefieldtool
