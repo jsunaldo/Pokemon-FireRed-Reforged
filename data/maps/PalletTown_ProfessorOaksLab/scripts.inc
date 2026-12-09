@@ -593,6 +593,14 @@ PalletTown_ProfessorOaksLab_EventScript_RivalChoseStarter::
 PalletTown_ProfessorOaksLab_EventScript_ProfOak::
 	lock
 	faceplayer
+	@ Mew quest first: the National Dex scene (var 9) and the dex-complete branch below used to answer before
+	@ PostGameOak ever ran, so a full Kanto dex only got the rating (Jason 2026-12-09).
+	goto_if_unset FLAG_SYS_GAME_CLEAR, PalletTown_ProfessorOaksLab_EventScript_ProfOakDispatch
+	goto_if_set FLAG_DEFEATED_MANSION_OAK, PalletTown_ProfessorOaksLab_EventScript_ProfOakDispatch
+	goto_if_unset FLAG_HIDE_MANSION_OAK, PalletTown_ProfessorOaksLab_EventScript_OakWaitingAtMansion
+	specialvar VAR_RESULT, HasAllKantoMons
+	goto_if_eq VAR_RESULT, TRUE, PalletTown_ProfessorOaksLab_EventScript_StartMewQuest
+PalletTown_ProfessorOaksLab_EventScript_ProfOakDispatch::
 	goto_if_set SHOWED_OAK_COMPLETE_DEX, PalletTown_ProfessorOaksLab_EventScript_OakJustShownCompleteDex
 	goto_if_eq VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB, 9, PalletTown_ProfessorOaksLab_EventScript_RatePokedex
 	goto_if_eq VAR_MAP_SCENE_PALLET_TOWN_PROFESSOR_OAKS_LAB, 8, PalletTown_ProfessorOaksLab_EventScript_MonsAroundWorldWait
