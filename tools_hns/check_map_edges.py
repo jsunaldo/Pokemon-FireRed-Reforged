@@ -30,7 +30,6 @@ SURF_BEHAVIORS = {0x10, 0x11, 0x12, 0x13, 0x15, 0x1A, 0x1B}
 # WARN instead of failing.  Port agents: delete the entry once the connection is restored in the map.json.
 PENDING_PORT = {
     ("Route40", "up"),   # HnS: up -> MAP_TRAINER_HILL_COURTYARD (offset -2)
-    ("Route48", "up"),   # HnS: up -> MAP_SAFARI_ZONE_GATE (offset 7); ours points at the Johto Safari gate port
 }
 OPP = {"up": "down", "down": "up", "left": "right", "right": "left"}
 
