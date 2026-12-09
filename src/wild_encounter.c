@@ -15,6 +15,7 @@
 #include "link.h"
 #include "quest_log.h"
 #include "constants/maps.h"
+#include "constants/region_map_sections.h"
 #include "constants/abilities.h"
 #include "constants/items.h"
 
@@ -153,6 +154,116 @@ static u8 ChooseWildMonIndex_Fishing(u8 rod)
     return wildMonIndex;
 }
 
+// WILD LEVELS = SCALED (intro RANDOMIZER page 5): every wild-table level roll is
+// remapped by the region of the current map. One place to adjust the numbers.
+//   Johto : min(84, round(52 + 0.52 * old))      Hoenn : min(94, round(70 + 0.5 * old))
+//   Sevii : Four..Seven Island areas, old + bonus (maps listed below by map section)
+//   Kanto, One/Two/Three Island and everything else: unchanged.
+#define WILD_SCALE_JOHTO_BASE_X100   5200
+#define WILD_SCALE_JOHTO_SLOPE_X100  52
+#define WILD_SCALE_JOHTO_CAP         84
+#define WILD_SCALE_HOENN_BASE_X2     140   // 70 * 2
+#define WILD_SCALE_HOENN_CAP         94
+#define WILD_SEVII_BONUS_EARLY       11
+#define WILD_SEVII_BONUS_LATE        14
+
+struct WildSeviiRule
+{
+    u8 mapsec;
+    u8 bonus;
+};
+
+static const struct WildSeviiRule sWildSeviiRules[] =
+{
+    { MAPSEC_FOUR_ISLAND,       WILD_SEVII_BONUS_EARLY },
+    { MAPSEC_ICEFALL_CAVE,      WILD_SEVII_BONUS_EARLY }, // B1F + Back floors bumped below
+    { MAPSEC_FIVE_ISLAND,       WILD_SEVII_BONUS_EARLY },
+    { MAPSEC_RESORT_GORGEOUS,   WILD_SEVII_BONUS_EARLY },
+    { MAPSEC_WATER_LABYRINTH,   WILD_SEVII_BONUS_EARLY },
+    { MAPSEC_FIVE_ISLE_MEADOW,  WILD_SEVII_BONUS_EARLY },
+    { MAPSEC_MEMORIAL_PILLAR,   WILD_SEVII_BONUS_EARLY },
+    { MAPSEC_LOST_CAVE,         WILD_SEVII_BONUS_LATE },
+    { MAPSEC_SIX_ISLAND,        WILD_SEVII_BONUS_EARLY },
+    { MAPSEC_OUTCAST_ISLAND,    WILD_SEVII_BONUS_EARLY },
+    { MAPSEC_GREEN_PATH,        WILD_SEVII_BONUS_EARLY },
+    { MAPSEC_WATER_PATH,        WILD_SEVII_BONUS_EARLY },
+    { MAPSEC_RUIN_VALLEY,       WILD_SEVII_BONUS_EARLY },
+    { MAPSEC_PATTERN_BUSH,      WILD_SEVII_BONUS_EARLY },
+    { MAPSEC_ALTERING_CAVE,     WILD_SEVII_BONUS_LATE },
+    { MAPSEC_SEVEN_ISLAND,      WILD_SEVII_BONUS_EARLY },
+    { MAPSEC_TRAINER_TOWER,     WILD_SEVII_BONUS_EARLY },
+    { MAPSEC_TRAINER_TOWER_2,   WILD_SEVII_BONUS_EARLY },
+    { MAPSEC_CANYON_ENTRANCE,   WILD_SEVII_BONUS_EARLY },
+    { MAPSEC_SEVAULT_CANYON,    WILD_SEVII_BONUS_LATE },
+    { MAPSEC_TANOBY_RUINS,      WILD_SEVII_BONUS_EARLY },
+    { MAPSEC_TANOBY_CHAMBERS,   WILD_SEVII_BONUS_LATE },
+    { MAPSEC_MONEAN_CHAMBER,    WILD_SEVII_BONUS_LATE },
+    { MAPSEC_LIPTOO_CHAMBER,    WILD_SEVII_BONUS_LATE },
+    { MAPSEC_WEEPTH_CHAMBER,    WILD_SEVII_BONUS_LATE },
+    { MAPSEC_DILFORD_CHAMBER,   WILD_SEVII_BONUS_LATE },
+    { MAPSEC_SCUFIB_CHAMBER,    WILD_SEVII_BONUS_LATE },
+    { MAPSEC_RIXY_CHAMBER,      WILD_SEVII_BONUS_LATE },
+    { MAPSEC_VIAPOIS_CHAMBER,   WILD_SEVII_BONUS_LATE },
+};
+
+enum { WILD_REGION_OTHER, WILD_REGION_JOHTO, WILD_REGION_HOENN };
+
+// Johto/Hoenn are whole map groups; Sevii is told apart by map section.
+static u8 GetWildLevelRegion(u8 group)
+{
+    if (group == MAP_GROUP(MAP_ROUTE26) || group == MAP_GROUP(MAP_BURNED_TOWER_1F)
+     || group == MAP_GROUP(MAP_MT_SILVER_2F) || group == MAP_GROUP(MAP_JOHTO_SAFARI_TOP_LEFT))
+        return WILD_REGION_JOHTO;
+    if (group == MAP_GROUP(MAP_ROUTE101) || group == MAP_GROUP(MAP_JAGGED_PASS)
+     || group == MAP_GROUP(MAP_MT_PYRE_1F) || group == MAP_GROUP(MAP_HOENN_VICTORY_ROAD_1F))
+        return WILD_REGION_HOENN;
+    return WILD_REGION_OTHER;
+}
+
+u8 ScaleWildLevel(u8 level)
+{
+    u32 scaled = level;
+    u8 region;
+    u32 i;
+
+    if (!(VarGet(VAR_RANDOMIZER_SETTINGS) & RANDO_F_SCALED_WILD))
+        return level;
+    region = GetWildLevelRegion(gSaveBlock1Ptr->location.mapGroup);
+    if (region == WILD_REGION_JOHTO)
+    {
+        scaled = (WILD_SCALE_JOHTO_BASE_X100 + WILD_SCALE_JOHTO_SLOPE_X100 * level + 50) / 100;
+        if (scaled > WILD_SCALE_JOHTO_CAP)
+            scaled = WILD_SCALE_JOHTO_CAP;
+    }
+    else if (region == WILD_REGION_HOENN)
+    {
+        scaled = (WILD_SCALE_HOENN_BASE_X2 + level + 1) / 2;
+        if (scaled > WILD_SCALE_HOENN_CAP)
+            scaled = WILD_SCALE_HOENN_CAP;
+    }
+    else
+    {
+        for (i = 0; i < ARRAY_COUNT(sWildSeviiRules); i++)
+        {
+            if (sWildSeviiRules[i].mapsec == gMapHeader.regionMapSectionId)
+            {
+                scaled = level + sWildSeviiRules[i].bonus;
+                // deep Icefall Cave floors count as a late cave
+                if (gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_FOUR_ISLAND_ICEFALL_CAVE_B1F)
+                 && (gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_FOUR_ISLAND_ICEFALL_CAVE_B1F)
+                  || gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_FOUR_ISLAND_ICEFALL_CAVE_BACK)))
+                    scaled = level + WILD_SEVII_BONUS_LATE;
+                break;
+            }
+        }
+    }
+    if (scaled < 1)
+        scaled = 1;
+    if (scaled > MAX_LEVEL)
+        scaled = MAX_LEVEL;
+    return scaled;
+}
+
 static u8 ChooseWildMonLevel(const struct WildPokemon * info)
 {
     u8 lo;
@@ -171,7 +282,7 @@ static u8 ChooseWildMonLevel(const struct WildPokemon * info)
     }
     mod = hi - lo + 1;
     res = Random() % mod;
-    return lo + res;
+    return ScaleWildLevel(lo + res);
 }
 
 static u16 GetCurrentMapWildMonHeaderId(void)

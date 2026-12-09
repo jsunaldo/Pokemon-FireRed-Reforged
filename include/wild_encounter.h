@@ -45,6 +45,7 @@ u16 GetLocalWaterMon(void);
 bool8 UpdateRepelCounter(void);
 void DisableWildEncounters(bool8 state);
 u8 GetUnownLetterByPersonalityLoByte(u32 personality);
+u8 ScaleWildLevel(u8 level); // WILD LEVELS = SCALED setting; identity when AS IS
 bool8 SweetScentWildEncounter(void);
 void SeedWildEncounterRng(u16 randVal);
 void ResetEncounterRateModifiers(void);
