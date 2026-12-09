@@ -135,3 +135,20 @@ FiveIsland_RocketWarehouse_Text_GiovannisKidHasRedHair::
     .string "You don't have any reasons for\n"
     .string "bugging me. Leave me alone!$"
 
+FiveIsland_RocketWarehouse_Text_ShippingPapersGuarded::
+    .string "Shipping papers are piled on the\n"
+    .string "desk.\p"
+    .string "Better not touch them while the\n"
+    .string "ROCKETS are watching.$"
+
+FiveIsland_RocketWarehouse_Text_ShippingLog::
+    .string "A SHIPPING LOG lies open on the\n"
+    .string "desk. The last entries read:\p"
+    .string "“CRATES 14 TO 20: GOLDENROD CITY.\n"
+    .string "Hold in the UNDERGROUND STORAGE.”\p"
+    .string "“CRATES 21 TO 26: MAHOGANY TOWN.\n"
+    .string "Hide in the back of the SHOP.”\p"
+    .string "“Keep everything hidden. The BOSS\n"
+    .string "will send for it himself.”\p"
+    .string "The trail leads to GOLDENROD and\n"
+    .string "MAHOGANY.$"

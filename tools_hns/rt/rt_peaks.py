@@ -22,7 +22,7 @@ def load_defs():
     return d
 D = load_defs()
 # Johto route/dungeon trainers (IsJohtoRouteScaledTrainer in src/johto_core.c) and Hoenn route + Trick House (IsHoennScaledTrainer)
-JOHTO_RANGES = [(1000, 1151), (1152, 1163), (1500, 1500), (1520, 1524), (1550, 1559), (1560, 1561)]
+JOHTO_RANGES = [(1000, 1151), (1152, 1163), (1500, 1500), (1520, 1524), (1550, 1559), (1560, 1561), (2539, 2549)]  # + rocket2 fled Rockets (Slowpoke Well + Goldenrod Underground)
 HOENN_RANGES = [(1672, 2021), (2510, 2513), (2517, 2517)]  # + np1 ex-grunts, np2 secret-base owner ELI (route-style; admins 2514-2516 and contest stars 2518-2522 are not)
 TRICK_RANGE = (2160, 2180)
 KANTO_MAX = 999
@@ -50,8 +50,9 @@ def load_locations():
         for m in re.finditer(r"trainerbattle_\w+\s+(TRAINER_\w+)", open(p).read()):
             mp[m.group(1)].add(mn)
     lab = {}
-    for m in re.finditer(r"^(\w+)::\n\s*trainerbattle_\w+\s+(TRAINER_\w+)", open("data/scripts/trainers.inc").read(), re.M):
-        lab[m.group(1)] = m.group(2)
+    for f in ("data/scripts/trainers.inc", "data/scripts/rocket2.inc"):
+        for m in re.finditer(r"^(\w+)::\n\s*trainerbattle_\w+\s+(TRAINER_\w+)", open(f).read(), re.M):
+            lab[m.group(1)] = m.group(2)
     for p in glob.glob("data/maps/*/map.json"):
         d = json.load(open(p))
         for o in d.get("object_events", []):
@@ -120,6 +121,8 @@ def build():
         i["group"] = group_of(i["region"], i["maps"][0])
         # Rocket: the Tower 7F grunts are their own group (not shifted by the Channelers' peak); Giovanni is his own
         # group (his top mon gets KANTO_ROCKET_BOSS_BONUS on the C side, so he must not set the grunts' peak).
+        if t.startswith("TRAINER_ROCKET2_"):   # fled Rockets: one group per area (Slowpoke Well / Goldenrod Underground), the ADMIN's top mon is the peak
+            i["group"] = "J:RocketFledWell" if i["maps"][0].startswith("SlowpokeWell") else "J:RocketFledUnderground"
         if t.startswith("TRAINER_TEAM_ROCKET_GRUNT") and i["maps"][0] == "PokemonTower_7F":
             i["group"] = "K:PokemonTower_Rocket"
         if t in ("TRAINER_TEAM_ROCKET_ADMIN", "TRAINER_TEAM_ROCKET_ADMIN_2"):   # Warehouse admins: + boss bonus, own group
