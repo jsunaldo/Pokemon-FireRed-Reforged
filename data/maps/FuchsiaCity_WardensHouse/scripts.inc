@@ -78,6 +78,7 @@ FuchsiaCity_WardensHouse_EventScript_WardenDecline::
 	end
 
 FuchsiaCity_WardensHouse_EventScript_WardenStamped::
+	call EventScript_RegiveRangerPass   @ stamp set but pass missing (interrupted gift): hand it over again
 	msgbox FuchsiaCity_WardensHouse_Text_WardenStamped, MSGBOX_DEFAULT
 	release
 	end

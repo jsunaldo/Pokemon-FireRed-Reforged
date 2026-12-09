@@ -213,3 +213,11 @@ OlivineCity_PortOutside_Text_NeedTicket::
 OlivineCity_PortOutside_Text_StayAWhile::
 	.string "Take your time. The S.S. AQUA\n"
 	.string "sails whenever you're ready.$"
+
+@ Shared: a Ranger stamp flag is set before the RANGER PASS is given, so an interrupted gift would lose the pass for good.
+EventScript_RegiveRangerPass::
+	checkitem ITEM_RANGER_PASS
+	goto_if_eq VAR_RESULT, TRUE, EventScript_RegiveRangerPassDone
+	giveitem ITEM_RANGER_PASS
+EventScript_RegiveRangerPassDone::
+	return

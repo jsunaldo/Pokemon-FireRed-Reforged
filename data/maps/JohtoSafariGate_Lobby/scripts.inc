@@ -244,6 +244,7 @@ JohtoSafariGate_Lobby_EventScript_BaobaDecline::
 	end
 
 JohtoSafariGate_Lobby_EventScript_BaobaDone::
+	call EventScript_RegiveRangerPass   @ stamp set but pass missing (interrupted gift): hand it over again
 	msgbox JohtoSafariGate_Lobby_Text_BaobaDone, MSGBOX_DEFAULT
 	release
 	end

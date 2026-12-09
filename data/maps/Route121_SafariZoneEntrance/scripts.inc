@@ -234,6 +234,7 @@ Route121_SafariZoneEntrance_EventScript_ReedDecline::
 	end
 
 Route121_SafariZoneEntrance_EventScript_ReedDone::
+	call EventScript_RegiveRangerPass   @ stamp set but pass missing (interrupted gift): hand it over again
 	msgbox Route121_SafariZoneEntrance_Text_ReedDone, MSGBOX_DEFAULT
 	release
 	end
