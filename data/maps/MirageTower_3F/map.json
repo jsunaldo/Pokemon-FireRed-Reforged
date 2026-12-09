@@ -1,0 +1,35 @@
+{
+  "id": "MAP_MIRAGE_TOWER_3F",
+  "name": "MirageTower_3F",
+  "layout": "LAYOUT_MIRAGE_TOWER_3F",
+  "music": "MUS_HOENN_MT_CHIMNEY",
+  "region_map_section": "MAPSEC_ROUTE_111",
+  "requires_flash": false,
+  "map_type": "MAP_TYPE_UNDERGROUND",
+  "allow_cycling": false,
+  "allow_escaping": false,
+  "allow_running": true,
+  "show_map_name": true,
+  "weather": "WEATHER_NONE",
+  "floor_number": 0,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "object_events": [],
+  "warp_events": [
+    {
+      "x": 2,
+      "y": 3,
+      "elevation": 0,
+      "dest_map": "MAP_MIRAGE_TOWER_2F",
+      "dest_warp_id": "1"
+    },
+    {
+      "x": 14,
+      "y": 13,
+      "elevation": 0,
+      "dest_map": "MAP_MIRAGE_TOWER_4F",
+      "dest_warp_id": "0"
+    }
+  ],
+  "coord_events": [],
+  "bg_events": []
+}

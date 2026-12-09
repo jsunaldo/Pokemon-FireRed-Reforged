@@ -233,3 +233,7 @@
 	.include "data/maps/VictoryRoad_B1F/scripts.inc"
 	.include "data/maps/VictoryRoad_B2F/scripts.inc"
 	.include "data/maps/HoennOutOfRegionStub/scripts.inc"
+	.include "data/maps/MirageTower_1F/scripts.inc"
+	.include "data/maps/MirageTower_2F/scripts.inc"
+	.include "data/maps/MirageTower_3F/scripts.inc"
+	.include "data/maps/MirageTower_4F/scripts.inc"

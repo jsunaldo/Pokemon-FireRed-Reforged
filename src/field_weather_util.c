@@ -65,6 +65,12 @@ static const u8 sWeatherCycleRoute123[] = {
     WEATHER_SUNNY,
 };
 
+// No RTC in FRLG: the route rain cycles advance every 30 minutes of play time.
+static u8 GetWeatherCycleStage(void)
+{
+    return (gSaveBlock1Ptr->weatherCycleStage + gSaveBlock2Ptr->playTimeHours * 2 + gSaveBlock2Ptr->playTimeMinutes / 30) & 3;
+}
+
 static u8 TranslateWeatherNum(u8 weather)
 {
     switch (weather)
@@ -84,8 +90,8 @@ static u8 TranslateWeatherNum(u8 weather)
     case WEATHER_DROUGHT:            return WEATHER_DROUGHT;
     case WEATHER_DOWNPOUR:           return WEATHER_DOWNPOUR;
     case WEATHER_UNDERWATER_BUBBLES: return WEATHER_UNDERWATER_BUBBLES;
-    case WEATHER_ROUTE119_CYCLE:     return sWeatherCycleRoute119[gSaveBlock1Ptr->weatherCycleStage];
-    case WEATHER_ROUTE123_CYCLE:     return sWeatherCycleRoute123[gSaveBlock1Ptr->weatherCycleStage];
+    case WEATHER_ROUTE119_CYCLE:     return sWeatherCycleRoute119[GetWeatherCycleStage()];
+    case WEATHER_ROUTE123_CYCLE:     return sWeatherCycleRoute123[GetWeatherCycleStage()];
     default:                         return WEATHER_NONE;
     }
 }
