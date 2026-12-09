@@ -115,6 +115,8 @@
 #define MULTICHOICE_NP2_BRINEY_DEWFORD                        141 // at Dewford: Route 104 / Route 109 / Cancel
 #define MULTICHOICE_NP2_BRINEY_R109                           142 // at Route 109: Route 104 / Dewford / Cancel
 
+#define MULTICHOICE_JOHTO_TUTOR                               143 // Goldenrod City move tutor: Flamethrower / Thunderbolt / Ice Beam / Cancel
+
 #define MULTICHOICE_NONE                                      255
 
 #define LISTMENU_BADGES                    0

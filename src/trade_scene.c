@@ -69,6 +69,7 @@ struct InGameTrade {
     /*0x36*/ u8 otGender;
     /*0x37*/ u8 sheen;
     /*0x38*/ u16 requestedSpecies;
+    /*0x3A*/ u8 requestedGender; // 0 = any, else GetMonGender() + 1 (Johto: Crystal Legacy's gender-locked request)
 };
 
 struct {
@@ -2521,6 +2522,27 @@ u16 GetTradeSpecies(void)
         return SPECIES_NONE;
     else
         return GetMonData(&gPlayerParty[gSpecialVar_0x8005], MON_DATA_SPECIES);
+}
+
+// v3 Johto trades (Crystal Legacy). 0x8008 = trade idx, 0x800A = chosen party slot.
+// TRUE if the trade does not ask for a gender or the chosen mon has the requested one.
+bool8 CheckInGameTradeGender(void)
+{
+    u8 want = sInGameTrades[gSpecialVar_0x8008].requestedGender;
+    if (want == 0)
+        return TRUE;
+    return (u8)(GetMonGender(&gPlayerParty[gSpecialVar_0x800A]) + 1) == want;
+}
+
+// Johto trades are tracked in bits of VAR_JOHTO_TRADES_DONE (no flag space needed). 0x8008 = trade idx.
+bool8 IsJohtoTradeDone(void)
+{
+    return (VarGet(VAR_JOHTO_TRADES_DONE) >> (gSpecialVar_0x8008 - INGAME_TRADE_JOHTO_FIRST)) & 1;
+}
+
+void SetJohtoTradeDone(void)
+{
+    VarSet(VAR_JOHTO_TRADES_DONE, VarGet(VAR_JOHTO_TRADES_DONE) | (1 << (gSpecialVar_0x8008 - INGAME_TRADE_JOHTO_FIRST)));
 }
 
 void CreateInGameTradePokemon(void)

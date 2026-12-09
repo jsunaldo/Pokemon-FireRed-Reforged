@@ -493,4 +493,8 @@ gSpecials::
 	def_special Tanoby_UpdateLetters
 	def_special Tanoby_CountLetters
 	def_special Tanoby_ChamberComplete
+	def_special CheckInGameTradeGender
+	def_special IsJohtoTradeDone
+	def_special SetJohtoTradeDone
+	def_special JohtoBadgeCountSpecial
 gSpecialsEnd::

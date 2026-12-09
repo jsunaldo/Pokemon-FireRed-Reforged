@@ -1,5 +1,97 @@
 GoldenrodCity_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, GoldenrodCity_OnTransition
 	.byte 0
+
+@ v3 Johto move tutor (Crystal Legacy): needs 7 JOHTO badges and the COIN CASE (else hidden via FLAG_TEMP_5); 1000 coins a lesson.
+@ Crystal's once-a-day limit is dropped (no clock); the coin price is the limiter.
+GoldenrodCity_OnTransition::
+	specialvar VAR_RESULT, JohtoBadgeCountSpecial
+	goto_if_lt VAR_RESULT, 7, GoldenrodCity_EventScript_HideMoveTutor
+	checkitem ITEM_COIN_CASE
+	goto_if_eq VAR_RESULT, FALSE, GoldenrodCity_EventScript_HideMoveTutor
+	end
+
+GoldenrodCity_EventScript_HideMoveTutor::
+	setflag FLAG_TEMP_5
+	end
+
+GoldenrodCity_EventScript_MoveTutor::
+	lock
+	faceplayer
+	msgbox GoldenrodCity_Text_MoveTutorIntro, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, GoldenrodCity_EventScript_MoveTutorRefused
+	checkcoins VAR_RESULT
+	goto_if_lt VAR_RESULT, 1000, GoldenrodCity_EventScript_MoveTutorNoCoins
+	message GoldenrodCity_Text_MoveTutorWhich
+	waitmessage
+	multichoice 0, 0, MULTICHOICE_JOHTO_TUTOR, FALSE
+	switch VAR_RESULT
+	case 0, GoldenrodCity_EventScript_MoveTutorFlamethrower
+	case 1, GoldenrodCity_EventScript_MoveTutorThunderbolt
+	case 2, GoldenrodCity_EventScript_MoveTutorIceBeam
+	goto GoldenrodCity_EventScript_MoveTutorRefused
+	end
+
+GoldenrodCity_EventScript_MoveTutorFlamethrower::
+	setvar VAR_0x8005, MOVETUTOR_FLAMETHROWER
+	goto GoldenrodCity_EventScript_MoveTutorTeach
+	end
+
+GoldenrodCity_EventScript_MoveTutorThunderbolt::
+	setvar VAR_0x8005, MOVETUTOR_THUNDERBOLT
+	goto GoldenrodCity_EventScript_MoveTutorTeach
+	end
+
+GoldenrodCity_EventScript_MoveTutorIceBeam::
+	setvar VAR_0x8005, MOVETUTOR_ICE_BEAM
+	goto GoldenrodCity_EventScript_MoveTutorTeach
+	end
+
+GoldenrodCity_EventScript_MoveTutorTeach::
+	call EventScript_ChooseMoveTutorMon
+	goto_if_eq VAR_RESULT, FALSE, GoldenrodCity_EventScript_MoveTutorNoLesson
+	removecoins 1000
+	playse SE_SHOP
+	msgbox GoldenrodCity_Text_MoveTutorTaught, MSGBOX_DEFAULT
+	release
+	end
+
+GoldenrodCity_EventScript_MoveTutorNoLesson::
+	msgbox GoldenrodCity_Text_MoveTutorNoLesson, MSGBOX_DEFAULT
+	release
+	end
+
+GoldenrodCity_EventScript_MoveTutorRefused::
+	msgbox GoldenrodCity_Text_MoveTutorRefused, MSGBOX_DEFAULT
+	release
+	end
+
+GoldenrodCity_EventScript_MoveTutorNoCoins::
+	msgbox GoldenrodCity_Text_MoveTutorNoCoins, MSGBOX_DEFAULT
+	release
+	end
+
+GoldenrodCity_Text_MoveTutorIntro:
+	.string "Wahahah! I teach amazing moves,\n"
+	.string "1,000 coins a lesson.\p"
+	.string "Care to learn one?$"
+
+GoldenrodCity_Text_MoveTutorWhich:
+	.string "Which move should I teach?$"
+
+GoldenrodCity_Text_MoveTutorTaught:
+	.string "That's a move worth every coin.\n"
+	.string "Use it well, kid!$"
+
+GoldenrodCity_Text_MoveTutorNoLesson:
+	.string "No lesson, no charge.$"
+
+GoldenrodCity_Text_MoveTutorRefused:
+	.string "Aww… But they're amazing.$"
+
+GoldenrodCity_Text_MoveTutorNoCoins:
+	.string "…You don't have 1,000 coins\n"
+	.string "on you.$"
 
 GoldenrodCity_EventScript_NameRaterSign::
 	msgbox GoldenrodCity_Text_NameRaterSign, MSGBOX_SIGN

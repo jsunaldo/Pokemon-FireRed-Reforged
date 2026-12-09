@@ -262,6 +262,12 @@ u8 GetHoennBadgeCount(void)
     return count;
 }
 
+// v3 Johto trades/tutor: specialvar VAR_RESULT, JohtoBadgeCountSpecial
+u16 JohtoBadgeCountSpecial(void)
+{
+    return GetJohtoBadgeCount();
+}
+
 // v3 Hoenn cast: Steven's Skarmory flight checks "7 Hoenn badges" with specialvar VAR_RESULT, HoennBadgeCountSpecial
 u16 HoennBadgeCountSpecial(void)
 {
