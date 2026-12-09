@@ -5543,5 +5543,325 @@
     ]
    }
   }
+ },
+ "secondary/battle_frontier": {
+  "kind": "secondary",
+  "dir": "battle_frontier",
+  "sym": "BattleFrontier",
+  "hns_sym": "gTileset_BattleFrontier",
+  "info": {
+   "palette_relocated": {},
+   "palette_above_12_original": [],
+   "palette_merged_into_nearest": {},
+   "tiles_in": 320,
+   "metatiles": 384,
+   "palettes_referenced": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "palette_entries_above_12": [],
+   "limit_ok": true,
+   "entries_using_unsupported_tile_index": 0,
+   "tiles_out": 320,
+   "behaviours": {
+    "MB_NORMAL": [
+     "0x0",
+     "SAME"
+    ],
+    "MB_OCEAN_WATER": [
+     "0x15",
+     "SAME"
+    ],
+    "MB_NON_ANIMATED_DOOR": [
+     "0x60",
+     "REMAP"
+    ],
+    "MB_SOUTH_ARROW_WARP": [
+     "0x65",
+     "SAME"
+    ],
+    "MB_ANIMATED_DOOR": [
+     "0x69",
+     "REMAP"
+    ],
+    "MB_COUNTER": [
+     "0x80",
+     "SAME"
+    ],
+    "MB_TELEVISION": [
+     "0x86",
+     "SAME"
+    ]
+   }
+  }
+ },
+ "primary/building_frontier": {
+  "kind": "primary",
+  "dir": "building_frontier",
+  "sym": "BuildingFrontier",
+  "hns_sym": "gTileset_Building_Frontier",
+  "info": {
+   "palette_relocated": {},
+   "palette_above_12_original": [],
+   "palette_merged_into_nearest": {},
+   "tiles_in": 640,
+   "metatiles": 8,
+   "palettes_referenced": [
+    0,
+    1,
+    5
+   ],
+   "palette_entries_above_12": [],
+   "primary_entries_using_sec_palette": 0,
+   "limit_ok": true,
+   "behaviours": {
+    "MB_NORMAL": [
+     "0x0",
+     "SAME"
+    ],
+    "MB_SOUTH_ARROW_WARP": [
+     "0x65",
+     "SAME"
+    ],
+    "MB_PC": [
+     "0x83",
+     "SAME"
+    ],
+    "MB_TELEVISION": [
+     "0x86",
+     "SAME"
+    ]
+   }
+  }
+ },
+ "primary/building_Trainerhill": {
+  "kind": "primary",
+  "dir": "building_Trainerhill",
+  "sym": "BuildingTrainerhill",
+  "hns_sym": "gTileset_Building_TrainerHill",
+  "info": {
+   "palette_relocated": {},
+   "palette_above_12_original": [],
+   "palette_merged_into_nearest": {},
+   "tiles_in": 640,
+   "metatiles": 128,
+   "palettes_referenced": [
+    0,
+    7,
+    8,
+    9,
+    11
+   ],
+   "palette_entries_above_12": [],
+   "primary_entries_using_sec_palette": 425,
+   "limit_ok": true,
+   "behaviours": {
+    "MB_NORMAL": [
+     "0x0",
+     "SAME"
+    ],
+    "MB_SOUTH_ARROW_WARP": [
+     "0x65",
+     "SAME"
+    ],
+    "MB_ANIMATED_DOOR": [
+     "0x69",
+     "REMAP"
+    ],
+    "MB_PC": [
+     "0x83",
+     "SAME"
+    ],
+    "MB_TELEVISION": [
+     "0x86",
+     "SAME"
+    ]
+   }
+  }
+ },
+ "secondary/trainer_hill": {
+  "kind": "secondary",
+  "dir": "trainer_hill",
+  "sym": "TrainerHill",
+  "hns_sym": "gTileset_TrainerHill",
+  "info": {
+   "palette_relocated": {},
+   "palette_above_12_original": [],
+   "palette_merged_into_nearest": {},
+   "tiles_in": 384,
+   "metatiles": 384,
+   "palettes_referenced": [
+    0,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "palette_entries_above_12": [],
+   "limit_ok": true,
+   "entries_using_unsupported_tile_index": 0,
+   "tiles_out": 384,
+   "behaviours": {
+    "MB_NORMAL": [
+     "0x0",
+     "SAME"
+    ],
+    "MB_JUMP_EAST": [
+     "0x38",
+     "SAME"
+    ],
+    "MB_JUMP_WEST": [
+     "0x39",
+     "SAME"
+    ],
+    "MB_JUMP_SOUTH": [
+     "0x3b",
+     "SAME"
+    ],
+    "MB_SLIDE_EAST": [
+     "0x44",
+     "SAME"
+    ],
+    "MB_SLIDE_WEST": [
+     "0x45",
+     "SAME"
+    ],
+    "MB_SLIDE_NORTH": [
+     "0x46",
+     "SAME"
+    ],
+    "MB_SLIDE_SOUTH": [
+     "0x47",
+     "SAME"
+    ],
+    "MB_TRICK_HOUSE_PUZZLE_8_FLOOR": [
+     "0x48",
+     "SAME"
+    ],
+    "MB_NON_ANIMATED_DOOR": [
+     "0x60",
+     "REMAP"
+    ],
+    "MB_ANIMATED_DOOR": [
+     "0x69",
+     "REMAP"
+    ],
+    "MB_COUNTER": [
+     "0x80",
+     "SAME"
+    ],
+    "MB_SECRET_BASE_GLITTER_MAT": [
+     "0x0",
+     "NONE"
+    ],
+    "MB_SECRET_BASE_JUMP_MAT": [
+     "0x0",
+     "NONE"
+    ],
+    "MB_SECRET_BASE_SPIN_MAT": [
+     "0x0",
+     "NONE"
+    ],
+    "MB_SECRET_BASE_SOUND_MAT": [
+     "0x0",
+     "NONE"
+    ],
+    "MB_TRAINER_HILL_TIMER": [
+     "0x0",
+     "NONE"
+    ]
+   },
+   "metatiles_truncated_from": 486
+  }
+ },
+ "secondary/battle_tower_outer": {
+  "kind": "secondary",
+  "dir": "battle_tower_outer",
+  "sym": "BattleTowerOuter",
+  "hns_sym": "gTileset_TrainerHill_Courtyard",
+  "info": {
+   "palette_relocated": {},
+   "palette_above_12_original": [],
+   "palette_merged_into_nearest": {},
+   "tiles_in": 384,
+   "metatiles": 384,
+   "palettes_referenced": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "palette_entries_above_12": [],
+   "limit_ok": true,
+   "entries_using_unsupported_tile_index": 0,
+   "tiles_out": 384,
+   "behaviours": {
+    "MB_NORMAL": [
+     "0x0",
+     "SAME"
+    ],
+    "MB_MOUNTAIN_TOP": [
+     "0xc",
+     "SAME"
+    ],
+    "MB_POND_WATER": [
+     "0x10",
+     "SAME"
+    ],
+    "MB_OCEAN_WATER": [
+     "0x15",
+     "SAME"
+    ],
+    "MB_PUDDLE": [
+     "0x16",
+     "SAME"
+    ],
+    "MB_SHALLOW_WATER": [
+     "0x17",
+     "SAME"
+    ],
+    "MB_JUMP_SOUTH": [
+     "0x3b",
+     "SAME"
+    ],
+    "MB_NON_ANIMATED_DOOR": [
+     "0x60",
+     "REMAP"
+    ],
+    "MB_NORTH_ARROW_WARP": [
+     "0x64",
+     "SAME"
+    ],
+    "MB_SOUTH_ARROW_WARP": [
+     "0x65",
+     "SAME"
+    ],
+    "MB_ANIMATED_DOOR": [
+     "0x69",
+     "REMAP"
+    ]
+   }
+  }
  }
 }

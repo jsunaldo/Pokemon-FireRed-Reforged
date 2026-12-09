@@ -6074,7 +6074,8 @@ static u8 GetMusicRegion(void)
 
     // Map groups by a member map, so the switch survives new groups being added.
     if (group == MAP_GROUP(MAP_NEW_BARK_TOWN) || group == MAP_GROUP(MAP_AZALEA_TOWN_GYM)
-     || group == MAP_GROUP(MAP_MT_SILVER_1F_WATERFALL_ROOM) || group == MAP_GROUP(MAP_JOHTO_SAFARI_GATE))
+     || group == MAP_GROUP(MAP_MT_SILVER_1F_WATERFALL_ROOM) || group == MAP_GROUP(MAP_JOHTO_SAFARI_GATE)
+     || group == MAP_GROUP(MAP_TRAINER_HILL_COURTYARD))
         return 1;
     if (group == MAP_GROUP(MAP_LITTLEROOT_TOWN) || group == MAP_GROUP(MAP_CAVE_OF_ORIGIN_ENTRANCE)
      || group == MAP_GROUP(MAP_MOSSDEEP_CITY_SPACE_CENTER_1F) || group == MAP_GROUP(MAP_SLATEPORT_CITY_STERNS_SHIPYARD_1F))

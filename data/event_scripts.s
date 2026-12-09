@@ -282,6 +282,7 @@ gStdScriptsEnd::
 	.include "data/maps/hoenn_legend_map_scripts.inc"
 	.include "data/maps/hns_map_scripts.inc"
 	.include "data/maps/johto_safari_map_scripts.inc"
+	.include "data/maps/trainer_hill_map_scripts.inc"
 	.include "data/maps/hns_interior_map_scripts.inc"
 	.include "data/maps/PalletTown/scripts.inc"
 	.include "data/maps/ViridianCity/scripts.inc"
@@ -1105,6 +1106,7 @@ EventScript_ResetAllMapFlags::
 	.include "data/scripts/np1_nostalgia.inc"
 	.include "data/scripts/np2.inc"
 	.include "data/scripts/rocket2.inc"
+	.include "data/scripts/thill.inc"
 	.include "data/scripts/obtain_item.inc"
 	.include "data/scripts/pc.inc"
 

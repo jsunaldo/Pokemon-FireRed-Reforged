@@ -1,0 +1,74 @@
+{
+ "0": {
+  "trainers": [
+   [
+    11,
+    6,
+    "DOWN",
+    1
+   ],
+   [
+    13,
+    7,
+    "LEFT",
+    2
+   ]
+  ],
+  "stairs_reachable": true,
+  "bypass_without_sight": false
+ },
+ "1": {
+  "trainers": [
+   [
+    4,
+    16,
+    "RIGHT",
+    5
+   ],
+   [
+    9,
+    19,
+    "UP",
+    3
+   ]
+  ],
+  "stairs_reachable": true,
+  "bypass_without_sight": false
+ },
+ "2": {
+  "trainers": [
+   [
+    5,
+    7,
+    "RIGHT",
+    3
+   ],
+   [
+    9,
+    7,
+    "LEFT",
+    3
+   ]
+  ],
+  "stairs_reachable": true,
+  "bypass_without_sight": true
+ },
+ "3": {
+  "trainers": [
+   [
+    7,
+    9,
+    "DOWN",
+    3
+   ],
+   [
+    7,
+    15,
+    "UP",
+    3
+   ]
+  ],
+  "stairs_reachable": true,
+  "bypass_without_sight": true
+ }
+}

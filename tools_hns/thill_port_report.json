@@ -1,0 +1,116 @@
+{
+ "tilesets": {},
+ "dropped_warps": [
+  {
+   "map": "TrainerHill_Courtyard",
+   "hns_index": 1,
+   "x": 27,
+   "y": 19,
+   "hns_dest": "MAP_FALLARBOR_TOWN_BATTLE_TENT_LOBBY"
+  },
+  {
+   "map": "TrainerHill_Courtyard",
+   "hns_index": 2,
+   "x": 20,
+   "y": 28,
+   "hns_dest": "MAP_VERDANTURF_TOWN_BATTLE_TENT_LOBBY"
+  },
+  {
+   "map": "TrainerHill_Courtyard",
+   "hns_index": 3,
+   "x": 34,
+   "y": 28,
+   "hns_dest": "MAP_SLATEPORT_CITY_BATTLE_TENT_LOBBY"
+  }
+ ],
+ "maps": {
+  "TrainerHill_Courtyard": {
+   "size": [
+    46,
+    46
+   ],
+   "hns_music": "MUS_PL_FIGHT_AREA_DAY",
+   "music": "MUS_HG_ROUTE38",
+   "hns_mapsec": "MAPSEC_TRAINER_HILL",
+   "mapsec": "MAPSEC_ROUTE_40",
+   "layout": "LAYOUT_TRAINER_HILL_COURTYARD"
+  },
+  "TrainerHill_Entrance": {
+   "size": [
+    19,
+    17
+   ],
+   "hns_music": "MUS_HG_POKEATHLON_LOBBY",
+   "music": "MUS_TRAINER_TOWER",
+   "hns_mapsec": "MAPSEC_TRAINER_HILL",
+   "mapsec": "MAPSEC_ROUTE_40",
+   "layout": "LAYOUT_TRAINER_HILL_ENTRANCE"
+  },
+  "TrainerHill_1F": {
+   "size": [
+    16,
+    21
+   ],
+   "hns_music": "MUS_HG_POKEATHLON_START",
+   "music": "MUS_TRAINER_TOWER",
+   "hns_mapsec": "MAPSEC_TRAINER_HILL",
+   "mapsec": "MAPSEC_ROUTE_40",
+   "layout": "LAYOUT_TRAINER_HILL_1F"
+  },
+  "TrainerHill_2F": {
+   "size": [
+    16,
+    21
+   ],
+   "hns_music": "MUS_HG_POKEATHLON_START",
+   "music": "MUS_TRAINER_TOWER",
+   "hns_mapsec": "MAPSEC_TRAINER_HILL",
+   "mapsec": "MAPSEC_ROUTE_40",
+   "layout": "LAYOUT_TRAINER_HILL_2F"
+  },
+  "TrainerHill_3F": {
+   "size": [
+    16,
+    21
+   ],
+   "hns_music": "MUS_HG_POKEATHLON_FINALS",
+   "music": "MUS_TRAINER_TOWER",
+   "hns_mapsec": "MAPSEC_TRAINER_HILL",
+   "mapsec": "MAPSEC_ROUTE_40",
+   "layout": "LAYOUT_TRAINER_HILL_3F"
+  },
+  "TrainerHill_4F": {
+   "size": [
+    16,
+    21
+   ],
+   "hns_music": "MUS_HG_POKEATHLON_FINALS",
+   "music": "MUS_TRAINER_TOWER",
+   "hns_mapsec": "MAPSEC_TRAINER_HILL",
+   "mapsec": "MAPSEC_ROUTE_40",
+   "layout": "LAYOUT_TRAINER_HILL_4F"
+  },
+  "TrainerHill_Roof": {
+   "size": [
+    25,
+    16
+   ],
+   "hns_music": "MUS_HG_POKEATHLON_WINNER",
+   "music": "MUS_TRAINER_TOWER",
+   "hns_mapsec": "MAPSEC_TRAINER_HILL",
+   "mapsec": "MAPSEC_ROUTE_40",
+   "layout": "LAYOUT_TRAINER_HILL_ROOF"
+  },
+  "TrainerHill_Elevator": {
+   "size": [
+    5,
+    7
+   ],
+   "hns_music": "MUS_HG_POKEATHLON_LOBBY",
+   "music": "MUS_TRAINER_TOWER",
+   "hns_mapsec": "MAPSEC_TRAINER_HILL",
+   "mapsec": "MAPSEC_ROUTE_40",
+   "layout": "LAYOUT_TRAINER_HILL_ELEVATOR"
+  }
+ }
+}

@@ -176,6 +176,7 @@
 - **K:ViridianCity_Gym_TAMER_JASON** peak 55: TAMER_JASON L55
 - **J:RocketFledUnderground** peak 38: ROCKET2_UG_STORAGE_A L34, ROCKET2_UG_STORAGE_B L34, ROCKET2_UG_SWITCH_A L35, ROCKET2_UG_SWITCH_B L34, ROCKET2_UG_TUNNEL_A L35, ROCKET2_UG_TUNNEL_B L35, ROCKET2_UG_LEADER L38 (hand-added; rocket2 pack)
 - **J:RocketFledWell** peak 38: ROCKET2_WELL_GRUNT_A L33, ROCKET2_WELL_GRUNT_B L34, ROCKET2_WELL_GRUNT_C L34, ROCKET2_WELL_LEADER L38 (hand-added; rocket2 pack)
+- **J:TrainerHill** peak 64: THILL_AMOS L51, THILL_BETH L51, THILL_CARL L54, THILL_DORA L54, THILL_EMIL L57, THILL_FAYE L58, THILL_GUS L63, THILL_HANA L64 (hand-added; Trainer Hill pack, data levels)
 
 Outlier peaks dropped from routePeak (more than 5 above the next trainer): H:Route103 [29, 29], J:MtMortar [39, 26, 26], J:Route43 [34], J:Route45 [48], J:RuinsOfAlph [26], K:OneIsland_KindleRoad [52], K:Route10 [43], K:ThreeIsland [39]
 

@@ -714,3 +714,58 @@ const struct Tileset gTileset_HnsSafariZoneEntrance =
     .callback = NULL,
 };
 
+const struct Tileset gTileset_HnsBattleFrontier =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_HnsBattleFrontier,
+    .palettes = gTilesetPalettes_HnsBattleFrontier,
+    .metatiles = gMetatiles_HnsBattleFrontier,
+    .metatileAttributes = gMetatileAttributes_HnsBattleFrontier,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_HnsBuildingFrontier =
+{
+    .isCompressed = TRUE,
+    .isSecondary = FALSE,
+    .tiles = gTilesetTiles_HnsBuildingFrontier,
+    .palettes = gTilesetPalettes_HnsBuildingFrontier,
+    .metatiles = gMetatiles_HnsBuildingFrontier,
+    .metatileAttributes = gMetatileAttributes_HnsBuildingFrontier,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_HnsBuildingTrainerhill =
+{
+    .isCompressed = TRUE,
+    .isSecondary = FALSE,
+    .tiles = gTilesetTiles_HnsBuildingTrainerhill,
+    .palettes = gTilesetPalettes_HnsBuildingTrainerhill,
+    .metatiles = gMetatiles_HnsBuildingTrainerhill,
+    .metatileAttributes = gMetatileAttributes_HnsBuildingTrainerhill,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_HnsTrainerHill =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_HnsTrainerHill,
+    .palettes = gTilesetPalettes_HnsTrainerHill,
+    .metatiles = gMetatiles_HnsTrainerHill,
+    .metatileAttributes = gMetatileAttributes_HnsTrainerHill,
+    .callback = NULL,
+};
+
+const struct Tileset gTileset_HnsBattleTowerOuter =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_HnsBattleTowerOuter,
+    .palettes = gTilesetPalettes_HnsBattleTowerOuter,
+    .metatiles = gMetatiles_HnsBattleTowerOuter,
+    .metatileAttributes = gMetatileAttributes_HnsBattleTowerOuter,
+    .callback = NULL,
+};
+
