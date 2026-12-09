@@ -18,6 +18,7 @@ JC = open(WTR + '/src/johto_core.c').read(); PK = open(WTR + '/src/pokemon.c').r
 def defn(name, text=JC): return int(re.search(r'#define %s\s+(\d+)' % name, text).group(1))
 JOHTO_BASE, HOENN_BASE = defn('JOHTO_ACE_BASE'), defn('HOENN_ACE_BASE')
 JOHTO_ROUTE_GAP, HOENN_ROUTE_GAP, KANTO_GAP = defn('JOHTO_ROUTE_TRAINER_GAP'), defn('HOENN_ROUTE_TRAINER_GAP'), defn('KANTO_ROUTE_TRAINER_GAP')
+HOENN_ROUTE_GAP8, HOENN_VR_GAP8 = defn('HOENN_ROUTE_TRAINER_GAP_8'), defn('HOENN_VR_TRAINER_GAP_8')   # 2026-12-09: 8 Hoenn badges
 SEVII_GAP, GYM_GAP_H = defn('SEVII_TRAINER_GAP'), defn('HOENN_GYM_TRAINER_GAP')
 _sev = PK.split('u8 GetSeviiLevelCap(void)')[1].split('u8 GetProgressLevelCap')[0]
 SEVII_NET, SEVII_RUBY, SEVII_CLEAR = [int(x) for x in re.findall(r'return (\d+);', _sev)]        # order in the function: network, ruby, default
@@ -158,6 +159,24 @@ if 'parties' in WHICH:
             sh('Johto route trainer %s @%d badges: levels == data shifted, group peak(%s) lands on ace-%d = %d' % (tc[8:], b, PEAKS.get(tc), JOHTO_ROUTE_GAP, JOHTO_BASE + b + 1 - JOHTO_ROUTE_GAP), lv == exp, 'got %s exp %s' % (lv, exp))
     stage(jb=8, e4r2=True, hb=2, **NET); lv, _ = party('TRAINER_HR_CALVIN_1'); exp = route_exp('TRAINER_HR_CALVIN_1', HOENN_BASE + 2 + 1 - HOENN_ROUTE_GAP)
     sh('Hoenn route trainer (Calvin) @2 badges: levels == data shifted, top == %d' % (HOENN_BASE + 2 + 1 - HOENN_ROUTE_GAP), lv == exp, 'got %s exp %s' % (lv, exp))
+
+    # 2026-12-09: Hoenn route trainers (top == ace94 - 3 = 91) and Victory Road trainers (92) once all 8 Hoenn badges are held;
+    # unchanged (ace - 8) at 7 badges. Kanto / Johto trainers and Hoenn gym trainers are untouched.
+    ROUTE_H = ['TRAINER_HR_CALVIN_1', 'TRAINER_HR_ALBERTO', 'TRAINER_HR_ROBIN']
+    VR_H = ['TRAINER_HR_EDGAR', 'TRAINER_HR_FELIX']
+    for hb in (7, 8):
+        ace = HOENN_BASE + hb + 1
+        for tc in ROUTE_H + VR_H:
+            vr = tc in VR_H
+            g = HOENN_ROUTE_GAP if hb < 8 else (HOENN_VR_GAP8 if vr else HOENN_ROUTE_GAP8)
+            stage(jb=8, e4r2=True, hb=hb, **NET); lv, _ = party(tc); exp = route_exp(tc, ace - g)
+            sh('Hoenn %s %s @%d badges: levels == data shifted, group top %d (ace %d - %d)' % ('Victory Road' if vr else 'route', tc[8:], hb, ace - g, ace, g), lv == exp, 'got %s exp %s' % (lv, exp))
+    stage(jb=8, e4r2=True, hb=8, **NET)
+    sh('8 badges: route target %d, Victory Road target %d' % (HOENN_BASE + 9 - HOENN_ROUTE_GAP8, HOENN_BASE + 9 - HOENN_VR_GAP8), HOENN_BASE + 9 - HOENN_ROUTE_GAP8 == 91 and HOENN_BASE + 9 - HOENN_VR_GAP8 == 92, '')
+    for tc in ('TRAINER_COOLTRAINER_LEROY', 'TRAINER_JR_GAVEN', 'TRAINER_CRUSH_GIRL_SHARON'):   # Sevii 5, Johto, Kanto: unchanged at 8 Hoenn badges
+        stage(jb=8, e4r2=True, hb=7, **NET); a, _ = party(tc)
+        stage(jb=8, e4r2=True, hb=8, **NET); b, _ = party(tc)
+        sh('%s identical at 7 and 8 Hoenn badges' % tc[8:], a == b and bool(a), '7: %s 8: %s' % (a, b))
 
 # ---- 3. Hard Mode exp block in a real battle -------------------------------------------------
 if 'battle' in WHICH:

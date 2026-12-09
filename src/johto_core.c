@@ -355,6 +355,10 @@ u8 E4Round2ScaleLevel(u16 trainerNum, u8 lvl)
 #define HOENN_ACE_BASE              85
 #define HOENN_GYM_TRAINER_GAP       7
 #define HOENN_ROUTE_TRAINER_GAP     8
+// Jason 2026-12-09: with all 8 Hoenn badges the ladder ace reads 94 (the League opens at 94-99), so route/cave trainers
+// sit 3 below it (91) and the Hoenn Victory Road trainers (TRAINER_HR_EDGAR..FELIX, Victory Road 1F, B1F, B2F) 2 below it (92). Before 8 badges: unchanged.
+#define HOENN_ROUTE_TRAINER_GAP_8   3
+#define HOENN_VR_TRAINER_GAP_8      2
 
 bool8 IsHoennScaledTrainer(u16 trainerNum)
 {
@@ -427,7 +431,13 @@ u8 HoennScaleLevel(u16 trainerNum, u8 lvl)
     else if (trainerNum >= TRAINER_NP2_STAR_FIRST && trainerNum <= TRAINER_NP2_LAST)
         target -= HOENN_GYM_TRAINER_GAP; // Contest Hall Spectacular stars: like Hoenn gym trainers
     else if (trainerNum > TRAINER_HOENN_CORE_GYM_LAST)
-        return FinishRouteLevel(target - HOENN_ROUTE_TRAINER_GAP, trainerNum, lvl);
+    {
+        s32 routeGap = HOENN_ROUTE_TRAINER_GAP;
+
+        if (GetHoennBadgeCount() >= NUM_HOENN_BADGES)
+            routeGap = (trainerNum >= TRAINER_HR_EDGAR && trainerNum <= TRAINER_HR_FELIX) ? HOENN_VR_TRAINER_GAP_8 : HOENN_ROUTE_TRAINER_GAP_8;
+        return FinishRouteLevel(target - routeGap, trainerNum, lvl);
+    }
     else if (trainerNum > TRAINER_HOENN_CORE_LEADER_LAST)
         target -= HOENN_GYM_TRAINER_GAP;
     result = target - gap;
