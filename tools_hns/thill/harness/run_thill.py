@@ -13,11 +13,20 @@ ST, LO, HI, BEST, LAST, FROMEL = [V(n) for n in ('VAR_THILL_STATE', 'VAR_THILL_S
 def var(v): command(11, 0, v); return S()['res'][1]
 def setvar(v, x): command(10, v, x)
 def bag(item):
-    poke(GJT + 114, item.to_bytes(2, 'little')); time.sleep(0.4); return S()['item']
+    poke(GJT + 112, item.to_bytes(2, 'little')); time.sleep(0.4); return S()['item']
 FIRST = V('TRAINER_THILL_FIRST'); IDS = list(range(FIRST, V('TRAINER_THILL_LAST') + 1))
 def clear_trainers():
     for t in IDS: command(14, t)
-def shot_(name): time.sleep(0.5); return shot(SHOTS + '/' + name + '.png')
+def shot_(name):
+    """screenshot; retried (up to 8x, 0.7 s apart) while the frame is still a black fade"""
+    from PIL import Image
+    import numpy as np
+    time.sleep(0.5)
+    for _ in range(8):
+        p = shot(SHOTS + '/' + name + '.png')
+        if np.asarray(Image.open(p).convert('L')).mean() > 25: return p
+        time.sleep(0.7)
+    return p
 def texts_during(secs=20, done=None):
     seen = []; t0 = time.time()
     while time.time() - t0 < secs:
@@ -32,7 +41,11 @@ def face_and_talk(name, npc, secs=25):
     """walk next to npc tile, face it, press A, return seen texts"""
     nx, ny = npc
     cands = {(nx, ny + 1): 'UP', (nx, ny - 1): 'DOWN', (nx - 1, ny): 'RIGHT', (nx + 1, ny): 'LEFT'}
-    ok, info = walk_to(name, set(cands), blocked={npc} | live_objs())
+    if name.startswith('TrainerHill_') and name[12:13].isdigit():
+        ok, info = walk_floor(name, set(cands), maxsteps=120)       # (same slide-aware walker, but stop next to the npc)
+        log('face_and_talk walk', name, npc, ok, info, (S()['x'], S()['y']))
+    else:
+        ok, info = walk_to(name, set(cands), blocked={npc} | live_objs())
     s = S(); f = cands[(s['x'], s['y'])]
     command(3, FACE[f]); time.sleep(0.3); tap(A, 0.2)
     return texts_during(secs, lambda: S()['idle'] and not S()['script'])
@@ -65,6 +78,19 @@ if 'walk' in WHICH:
     ok, info = walk_to('TrainerHill_Courtyard', {(x, 45) for x in range(46)}); tap(DOWN, 0.6); settle()
     check('walk: courtyard south -> Route40', mname(S()) == 'Route40', mname(S()))
 
+def board(shotname):
+    """read the TIME BOARD (bg event at 8,10 facing north); returns the raw message and takes a screenshot of the page with the time"""
+    goto('TrainerHill_Entrance', 8, 11, face='UP'); settle(); tap(A, 0.2)
+    t0 = time.time(); tx = ''
+    while time.time() - t0 < 30:
+        try: tx = text_read()
+        except Exception: tx = ''
+        if 'TIME BOARD' in tx and S()['script']: break
+        time.sleep(0.3)
+    time.sleep(7); tap(A, 0.3); time.sleep(8)      # page 1 -> page 2 (the time / nobody-yet line)
+    shot_(shotname)
+    tap(A, 0.3); settle()
+    return tx
 def start_run():
     goto('TrainerHill_Entrance', 9, 10); settle()
     ok, info = walk_to('TrainerHill_Entrance', {(9, 6)}, blocked=live_objs())
@@ -94,6 +120,18 @@ def fbfs(g_, start, goals, blocked):
             if n in par or n in blocked: continue
             if n in goals or passable(g_, n[0], n[1]): par[n] = (c, d); q.append(n)
     return None
+sys.path.insert(0, SRC + '/tools_hns/thill'); import slide_solver as SS
+def hill_objs():
+    """collidable object tiles: live objects without the follower Pokemon (localId 0xD0), which the player passes through/swaps with"""
+    out = set()
+    for i in range(1, 16):
+        b = peek(GOBJ + i * 0x24, 0x24)
+        if (b[0] & 1) and b[8] != 0xD0:
+            x, y = struct.unpack_from('<hh', b, 0x10); out.add((x - 7, y - 7))
+    return out
+def slide_plan(name, here, goals, objs):
+    # floors 1F..4F: ice / slide arrows / south-jump ledges handled with the game's own forced-movement rules
+    return SS.reach(name.split('_')[1], objs, start=here, goals=set(goals))
 def walk_floor(name, goal, maxsteps=300):
     gm = mapid(name); steps = 0; stuck = 0; goals = set(goal)
     command(10, val('VAR_REPEL_STEP_COUNT'), 250)
@@ -102,7 +140,8 @@ def walk_floor(name, goal, maxsteps=300):
         s = S()
         if (s['group'], s['num']) != gm: return True, 'left map -> %s' % mname(s)
         here = (s['x'], s['y'])
-        p = fbfs(grid(), here, goals, live_objs() - {here})
+        if here in goals: return True, 'on goal %s' % (here,)
+        p = slide_plan(name, here, goals, hill_objs() - {here})
         if not p: return False, 'no path from %s' % (here,)
         tap(KEY[p[0]], 0.4); steps += 1
         t1 = time.time()
@@ -118,10 +157,20 @@ def walk_floor(name, goal, maxsteps=300):
         else: stuck = 0
     return False, 'step limit'
 
+FLOORREP = json.load(open(SRC + '/tools_hns/thill/thill_floor_report.json'))
 def climb(floor):
-    """walk the current floor to the up stairs at (12,1) with forced wins; returns map after"""
+    """walk the current floor to the up stairs at (12,1) with forced wins; a trainer who never sights the player (the gate
+    blocks the stairs) is walked up to and spoken to, like a player would.  Returns map after"""
     nm = 'TrainerHill_%dF' % floor
-    for attempt in range(4):
+    trs = FLOORREP[str(floor - 1)]['trainers']
+    for attempt in range(3):
+        command(64)      # test only: restore PP so the move-1 autopilot never runs a move dry
+        for i, t in enumerate(trs):                       # beat whoever is still standing first (the gate blocks the stairs)
+            tid = FIRST + (floor - 1) * 2 + i
+            if not (command(17, tid) or S()['res'][2]):
+                log('climb: talking to unbeaten trainer %d at (%d,%d)' % (tid, t[0], t[1]))
+                face_and_talk(nm, (t[0], t[1]), secs=90); settle()
+                if mname(S()) != nm: return mname(S())
         ok, info = walk_floor(nm, {(12, 1)})
         settle()
         if mname(S()) != nm: return mname(S())
@@ -130,18 +179,22 @@ def climb(floor):
 if 'run' in WHICH:
     clear_trainers(); setvar(ST, 0); setvar(BEST, 0); setvar(LAST, 0)
     for f in ('FLAG_THILL_PRIZE_DONE', 'FLAG_THILL_PRIZE_RARE_CANDY', 'FLAG_THILL_PRIZE_PP_MAX', 'FLAG_THILL_PRIZE_SUN_STONE'): clrflag(f)
-    # decline first
+    tx = board('board_none'); check('run: time board before any clear says nobody has reached the roof', 'Nobody' in tx, tx)
+    # decline first (walk_to would A-mash the dialogue and accept, so stop one tile short and step on by hand)
     goto('TrainerHill_Entrance', 9, 10); settle()
-    ok, info = walk_to('TrainerHill_Entrance', {(9, 6)}, blocked=live_objs())
-    time.sleep(1.0)
-    for _ in range(60):
+    ok, info = walk_to('TrainerHill_Entrance', {(9, 7)}, blocked=live_objs()); settle()
+    tap(UP, 0.5)
+    for _ in range(80):
         tx = ''
         try: tx = text_read()
         except Exception: pass
-        if 'fully healed' in tx.lower(): break
-        tap(A, 0.3)
-    time.sleep(1.5); tap(A, 0.3); time.sleep(2.5)
-    time.sleep(0.5); tap(DOWN, 0.4); tap(A, 0.4)    # cursor to NO
+        if 'challenge the' in tx.lower() and S()['script']: break
+        if 'welcome' in tx.lower() or not tx: tap(A, 0.25)
+        time.sleep(0.3)
+    time.sleep(8); tap(A, 0.3)     # page 1 of the prompt waits for A; the yes/no box only takes input once page 2 has finished printing (slow text)
+    time.sleep(9)
+    shot_('entrance_yesno')
+    tap(DOWN, 0.4); tap(A, 0.4)    # cursor to NO
     settle(); s = S()
     check('run: declining leaves no run active', var(ST) == 0, 'state=%d pos=(%d,%d)' % (var(ST), s['x'], s['y']))
     texts = start_run(); st = var(ST)
@@ -155,7 +208,7 @@ if 'run' in WHICH:
         if mname(S()) != nm: check('run: arrived on %s' % nm, False, mname(S())); break
         shot_('floor%d_arrive' % f)
         # gate test: stand on the gate tile with trainers undefeated
-        if f in (3, 4):
+        if f in (1, 2, 3, 4):
             goto(nm, 12, 3); settle()
             before = tuple(command(17, t) or S()['res'][2] for t in IDS if (t - FIRST) // 2 == f - 1)
             if not any(before):
@@ -176,6 +229,7 @@ if 'run' in WHICH:
         for t in seen: log('  roof text:', t)
         shot_('roof_prize')
         best, last = var(BEST), var(LAST)
+        saved_roof = (S()['x'], S()['y'])
         check('run: roof owner stops clock + records time', var(ST) == 0 and best > 0 and last == best, 'best=%ds last=%ds' % (best, last))
         counts = {n: (command(11, V(n), 0) or S()['res'][0]) for n in ('FLAG_THILL_PRIZE_RARE_CANDY', 'FLAG_THILL_PRIZE_PP_MAX', 'FLAG_THILL_PRIZE_SUN_STONE', 'FLAG_THILL_PRIZE_DONE')}
         items = (bag(V('ITEM_RARE_CANDY')), bag(V('ITEM_PP_MAX')), bag(V('ITEM_SUN_STONE')))
@@ -186,6 +240,7 @@ if 'run' in WHICH:
         seen = face_and_talk('TrainerHill_Roof', (12, 7), secs=30)
         items2 = (bag(V('ITEM_RARE_CANDY')), bag(V('ITEM_PP_MAX')), bag(V('ITEM_SUN_STONE')))
         check('run: prize only once (talk again)', items2 == before, '%s -> %s texts=%s' % (before, items2, seen[:2]))
+        tx = board('board_best'); check('run: time board shows the recorded best time (best=%ds)' % best, 'Fastest' in tx, tx)
         # leave & return, run again to the roof (teleport), slower time must not replace the best
         setvar(BEST, 1)
         goto('TrainerHill_Entrance', 9, 10); settle(); clear_trainers()
@@ -197,31 +252,43 @@ if 'run' in WHICH:
               'best=%d last=%d state=%d items=%s' % (var(BEST), var(LAST), var(ST), items3))
         log('second-run texts', seen)
 
+def enter_elevator():
+    """stand below the roof's elevator door and step in by hand (walk_to would A-mash the attendant's question and answer YES)"""
+    goto('TrainerHill_Roof', 15, 6); settle(); tap(UP, 0.5)
+    t0 = time.time()
+    while mname(S()) != 'TrainerHill_Elevator' and time.time() - t0 < 15: time.sleep(0.3)
+    return mname(S())
+def answer_no():
+    for _ in range(80):
+        try:
+            if 'return' in text_read().lower() and S()['script']: break
+        except Exception: pass
+        time.sleep(0.3)
+    time.sleep(8)
+    for _ in range(3):         # a two-page question: A advances the first page, DOWN+A on the yes/no box picks NO
+        if 'end your' in text_read().lower(): tap(A, 0.3); time.sleep(8)
+        break
+    tap(DOWN, 0.4); tap(A, 0.5)
+
 if 'elev' in WHICH:
     setvar(ST, 0)
-    goto('TrainerHill_Roof', 15, 6); settle()
-    ok, info = walk_to('TrainerHill_Roof', {(15, 5)}, blocked=live_objs()); time.sleep(1.5)
-    check('elev: roof door -> Elevator', mname(S()) == 'TrainerHill_Elevator', mname(S()))
-    shot_('elevator')
-    texts = texts_during(25, lambda: mname(S()) == 'TrainerHill_Entrance' and S()['idle'])
+    check('elev: roof door -> Elevator', enter_elevator() == 'TrainerHill_Elevator', mname(S()))
+    time.sleep(1.0); shot_('elevator')
+    texts = texts_during(40, lambda: mname(S()) == 'TrainerHill_Entrance' and S()['idle'])
     settle(); s = S()
-    check('elev: ride down arrives at reception hall and walks out of the counter door', mname(s) == 'TrainerHill_Entrance' and var(FROMEL) == 0, '%s (%d,%d) %s' % (mname(s), s['x'], s['y'], texts[:2]))
+    check('elev: ride down arrives at reception hall and walks out of the counter door', mname(s) == 'TrainerHill_Entrance' and var(FROMEL) == 0 and var(ST) == 0, '%s (%d,%d) %s' % (mname(s), s['x'], s['y'], texts[:2]))
+    shot_('entrance_after_elevator')
     # decline: stays on the roof
-    goto('TrainerHill_Roof', 15, 6); settle(); walk_to('TrainerHill_Roof', {(15, 5)}, blocked=live_objs()); time.sleep(1.5)
-    for _ in range(12):
-        try:
-            if 'return' in text_read().lower(): break
-        except Exception: pass
-        tap(A, 0.3)
-    time.sleep(0.5); tap(DOWN, 0.4); tap(A, 0.5); settle(); time.sleep(1)
+    enter_elevator(); answer_no(); settle(); time.sleep(1)
     check('elev: answering No returns to the roof', mname(S()) == 'TrainerHill_Roof', mname(S()))
-    # early elevator during a run ends the run
+    # early elevator during a run ends the run with no time recorded
     goto('TrainerHill_Entrance', 9, 10); settle(); clear_trainers(); start_run()
     check('elev: run active before early ride', var(ST) == 1, str(var(ST)))
-    goto('TrainerHill_Roof', 15, 6); settle(); walk_to('TrainerHill_Roof', {(15, 5)}, blocked=live_objs()); time.sleep(1.5)
-    tx = texts_during(40, lambda: mname(S()) == 'TrainerHill_Entrance' and S()['idle'] and not S()['script'] and var(ST) == 0)
+    best0, last0 = var(BEST), var(LAST)
+    enter_elevator()
+    tx = texts_during(60, lambda: mname(S()) == 'TrainerHill_Entrance' and S()['idle'] and not S()['script'] and var(ST) == 0)
     settle()
-    check('elev: early ride ends the run (state 0, no record)', var(ST) == 0 and mname(S()) == 'TrainerHill_Entrance', '%s state=%d texts=%s' % (mname(S()), var(ST), tx[-2:]))
+    check('elev: early ride ends the run (state 0, no record)', var(ST) == 0 and mname(S()) == 'TrainerHill_Entrance' and (var(BEST), var(LAST)) == (best0, last0), '%s state=%d best %d->%d last %d->%d texts=%s' % (mname(S()), var(ST), best0, var(BEST), last0, var(LAST), tx[-2:]))
 
 if 'lose' in WHICH:
     goto('TrainerHill_Entrance', 9, 10); settle(); clear_trainers(); setvar(ST, 0); start_run()
@@ -274,7 +341,74 @@ if 'levels' in WHICH:
     for r_ in rows: log('levels', r_)
     check('levels: every Thill trainer matches the Johto route rule at 0/3/8 badges', allok, '%d checks' % len(rows))
 
-json.dump(RES, open(SRC + '/tools_hns/thill/thill_test_results.json', 'w'), indent=1)
+if 'shots' in WHICH:
+    clear_trainers(); setvar(ST, 0); keys_on()
+    for f in (1, 2, 3, 4):
+        goto('TrainerHill_%dF' % f, 2, 3); settle(); time.sleep(1.5); shot_('floor%d_arrive' % f)
+    for f_ in ('FLAG_THILL_PRIZE_DONE', 'FLAG_THILL_PRIZE_RARE_CANDY', 'FLAG_THILL_PRIZE_PP_MAX', 'FLAG_THILL_PRIZE_SUN_STONE'): clrflag(f_)
+    start_run(); time.sleep(3)
+    goto('TrainerHill_Roof', 12, 9); settle(); time.sleep(1.0); shot_('roof_arrive')
+    goto('TrainerHill_Roof', 12, 8, face='UP'); settle(); tap(A, 0.2)
+    n = 0; seen = ''; t0 = time.time()
+    while time.time() - t0 < 90:
+        try: tx = text_read()
+        except Exception: tx = ''
+        if tx and tx != seen and S()['script']:
+            seen = tx; n += 1; time.sleep(6); shot_('roof_msg%d' % n); log('roof msg', n, tx)
+        if S()['idle'] and not S()['script'] and n: break
+        tap(A, 0.3); time.sleep(0.3)
+    settle()
+    log('best/last', var(BEST), var(LAST))
+    enter_elevator(); time.sleep(2.0); shot_('elevator'); time.sleep(10); shot_('elevator_question')
+    answer_no(); settle()
+if 'probe' in WHICH:
+    clear_trainers(); setvar(ST, 0)
+    enter_elevator(); time.sleep(2.0)
+    pal = peek(0x05000000, 64); io = peek(0x04000000, 0x20)
+    buf = peek(gpubuf(), 0x60)
+    log('probe elevator pal0..7', [hex(struct.unpack_from('<H', pal, i * 2)[0]) for i in range(8)], 'dispcnt', hex(struct.unpack_from('<H', io, 0)[0]), 'bldcnt', hex(struct.unpack_from('<H', buf, 0x50)[0]), 'bldalpha', hex(struct.unpack_from('<H', buf, 0x52)[0]))
+    shot_('probe_elevator')
+    g = jt.g; g.halt()
+    try:
+        io = bytearray(g.read(0x04000000, 0x60)); buf = g.read(gpubuf(), 0x60); io[0x10:0x20] = buf[0x10:0x20]; io[0:2] = buf[0:2]
+        vram = g.read(0x06000000, 0x10000); pal = g.read(0x05000000, 0x400)
+    finally: g.go()
+    r16 = lambda b, o: struct.unpack_from('<H', b, o)[0]
+    for bg in range(4):
+        cnt = r16(io, 8 + 2 * bg); cb = ((cnt >> 2) & 3) * 0x4000; sb = ((cnt >> 8) & 31) * 0x800
+        hs, vs = r16(io, 0x10 + 4 * bg) & 511, r16(io, 0x12 + 4 * bg) & 511
+        X, Y = 200, 120   # a pixel in the magenta area
+        tx, ty = ((X + hs) % 256) // 8, ((Y + vs) % 256) // 8
+        e = r16(vram, sb + (ty * 32 + tx) * 2); t = e & 0x3FF
+        tb = vram[cb + t * 32: cb + t * 32 + 32]
+        log('probe BG%d cnt=%s hs=%d vs=%d entry=%s tile=%d pal=%d tilebytes=%s' % (bg, hex(cnt), hs, vs, hex(e), t, e >> 12, tb.hex()[:32]))
+if 'bshot' in WHICH:
+    clear_trainers(); setvar(ST, 0); keys_off()
+    goto('TrainerHill_1F', 11, 7)
+    t0 = time.time()
+    while time.time() - t0 < 60 and not S()['battle']: tap(A, 0.3)
+    time.sleep(12); shot_('trainer_battle'); time.sleep(3); shot_('trainer_battle_menu')
+    keys_on(); settle(timeout=150)
+if 'f3' in WHICH:
+    clear_trainers(); goto('TrainerHill_3F', 2, 2); settle()
+    log('f3 trainers', FLOORREP['2']['trainers'])
+    log('climb result', climb(3))
+if 'f3t' in WHICH:
+    clear_trainers(); goto('TrainerHill_3F', 2, 2); settle()
+    for i in range(45):
+        s = S(); here = (s['x'], s['y']); objs = hill_objs() - {here}
+        p = slide_plan('TrainerHill_3F', here, {(6, 7), (4, 7), (5, 8)}, objs)
+        if not p: log('f3t no path', here, objs); break
+        tap(KEY[p[0]], 0.4)
+        t1 = time.time()
+        while time.time() - t1 < 60:
+            s3 = S()
+            if s3['idle'] and not s3['battle']: break
+            tap(A, 0.15)
+        time.sleep(0.25); s2 = S()
+        log('f3t', i, here, 'key', p[0], '->', (s2['x'], s2['y']), 'planned', len(p), 'objs', sorted(objs), 'battle', s2['battle'])
+
+if RES: json.dump(RES, open(SRC + '/tools_hns/thill/thill_test_results.json', 'w'), indent=1)
 print('PASS %d / %d' % (sum(1 for v in RES.values() if v['ok']), len(RES)))
 for k, v in RES.items():
     if not v['ok']: print('FAIL', k, v['detail'])

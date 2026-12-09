@@ -168,6 +168,8 @@ def shot(path):
         # the BG scroll registers are write-only (a debugger read is stale): take them from the game's own shadow buffer (sGpuRegBuffer, same layout)
         buf = g.read(gpubuf(), 0x60)
         io[0x10:0x20] = buf[0x10:0x20]
+        io[0x40:0x50] = buf[0x40:0x50]      # window regs (WIN0H/1H/0V/1V, WININ, WINOUT) are write-only too: use the shadow copy
+        io[0x00:0x02] = buf[0x00:0x02]      # DISPCNT
         try:
             se = sym('gScanlineEffect'); sb = sym('gScanlineEffectRegBuffers')
             st = g.read(se, 24)    # struct ScanlineEffect: srcBuffers(8) dmaDest(4) dmaControl(4) setFirst(4) srcBuffer(1)

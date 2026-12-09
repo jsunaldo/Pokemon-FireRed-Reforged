@@ -170,6 +170,7 @@ void FrlTest_OverworldFrame(void)
     }
     case 46: gJT.res[0] = GetCoins(); gJT.res[1] = gSaveBlock1Ptr->money & 0xFFFF; break;
     case 47: SetCoins(gJT.args[0]); break;
+    case 64: { extern void HealPlayerParty(void); HealPlayerParty(); break; }   // full heal incl. PP: the forced-win autopilot always uses move 1
     case 60: // build trainer args[0]'s party exactly like battle start; levels -> res[0..5], count res[6], first species res[7]
         { u32 sv = gBattleTypeFlags; gBattleTypeFlags = BATTLE_TYPE_TRAINER;
         ZeroEnemyPartyMons();

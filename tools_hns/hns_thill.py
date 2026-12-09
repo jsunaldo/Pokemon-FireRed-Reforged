@@ -10,7 +10,7 @@ NOT ported from HnS (HnS spawns the hill trainers from Emerald's e-Reader traine
   * Route 40 gets back its HnS `up` connection (offset -2) to the courtyard
 Env: HOENN_FR defaults to this worktree.  Idempotent.   Usage: python3 tools_hns/hns_thill.py
 """
-import json, os, sys
+import json, os, struct, sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -28,6 +28,10 @@ MAPS = ["TrainerHill_Courtyard", "TrainerHill_Entrance", "TrainerHill_1F", "Trai
 # HnS layout / music -> ours.  HnS music (Platinum fight area, HG Pokeathlon) is not in this build -> existing tracks.
 LAYOUT_RENAME = {"LAYOUT_BATTLE_ELEVATOR": ("LAYOUT_TRAINER_HILL_ELEVATOR", "TrainerHill_Elevator", "TrainerHill_Elevator_Layout")}
 MUSIC = {"TrainerHill_Courtyard": "MUS_HG_ROUTE38"}      # Route 40's own track; indoors: Seven Island's Trainer Tower track
+# pokefirered draws a garbage tile (0x3014) on BG3 under every NORMAL-layer metatile and relies on the bottom layer being opaque.  The HnS
+# elevator border is metatile 0 of BuildingFrontier (fully transparent, NORMAL) -> the garbage tile showed as a magenta field around the room.
+# Metatile 856 of the BattleFrontier secondary is fully transparent with layer type COVERED (no garbage layer): a clean black border.
+BORDER_FIX = {"TrainerHill_Elevator": 856}
 INDOOR_MUSIC = "MUS_TRAINER_TOWER"
 MAPSEC = "MAPSEC_ROUTE_40"                                # Johto section (Route 40); a new section would need region-map art/layout
 TENT_DEST = ("MAP_FALLARBOR_TOWN_BATTLE_TENT_LOBBY", "MAP_VERDANTURF_TOWN_BATTLE_TENT_LOBBY", "MAP_SLATEPORT_CITY_BATTLE_TENT_LOBBY")
@@ -99,6 +103,8 @@ def main():
         d.mkdir(parents=True, exist_ok=True)
         (d / "map.bin").write_bytes((HNS / l["blockdata_filepath"]).read_bytes())
         (d / "border.bin").write_bytes((HNS / l["border_filepath"]).read_bytes())
+        if n in BORDER_FIX:
+            (d / "border.bin").write_bytes(struct.pack("<4H", *([BORDER_FIX[n]] * 4)))
         assert (l["width"] + 15) * (l["height"] + 14) <= 0x2800
         lay_out[lid] = {"id": lid, "name": lname, "width": l["width"], "height": l["height"], "border_width": 2, "border_height": 2,
                         "primary_tileset": ts_sym[l["primary_tileset"]], "secondary_tileset": ts_sym[l["secondary_tileset"]],

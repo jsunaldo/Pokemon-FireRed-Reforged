@@ -1,30 +1,162 @@
 {
+ "walk: Route40 south gate door -> gate": {
+  "ok": true,
+  "detail": "Gate_Route40_TrainerHill_Courtyard"
+ },
+ "walk: gate north door -> Route40 north part": {
+  "ok": true,
+  "detail": "Route40 (11,5)"
+ },
+ "walk: reach Route40 north edge": {
+  "ok": true,
+  "detail": "on goal (11, 0)"
+ },
+ "walk: Route40 up connection -> courtyard": {
+  "ok": true,
+  "detail": "TrainerHill_Courtyard (13,45)"
+ },
+ "walk: courtyard door -> Entrance": {
+  "ok": true,
+  "detail": "TrainerHill_Entrance"
+ },
+ "walk: Entrance exit -> courtyard": {
+  "ok": true,
+  "detail": "TrainerHill_Courtyard on goal (9, 16) (12,11)"
+ },
+ "walk: courtyard south -> Route40": {
+  "ok": true,
+  "detail": "Route40"
+ },
+ "run: time board before any clear says nobody has reached the roof": {
+  "ok": true,
+  "detail": "TIME BOARD//Nobody has reached the roof yet."
+ },
  "run: declining leaves no run active": {
-  "ok": false,
-  "detail": "state=1 pos=(9,6)"
+  "ok": true,
+  "detail": "state=0 pos=(9,7)"
  },
  "run: entrance counter starts clock": {
   "ok": true,
-  "detail": "state=1 start=18883"
+  "detail": "state=1 start=27410"
  },
  "run: party healed at start": {
   "ok": true,
-  "detail": "[353, 293, 319, 389, 300, 230]"
+  "detail": "[329, 306, 335, 387, 308, 229]"
  },
  "run: Entrance -> 1F": {
   "ok": true,
   "detail": "TrainerHill_1F"
+ },
+ "run: TrainerHill_1F stair gate blocks until both trainers beaten": {
+  "ok": true,
+  "detail": "texts=['A TRAINER on this floor still/stands in your way!'] pos=(12,3)"
  },
  "run: TrainerHill_1F both trainers beaten": {
   "ok": true,
   "detail": "[True, True]"
  },
  "run: TrainerHill_1F stairs -> TrainerHill_2F": {
-  "ok": false,
-  "detail": "TrainerHill_1F"
+  "ok": true,
+  "detail": "TrainerHill_2F"
  },
- "run: arrived on TrainerHill_2F": {
-  "ok": false,
-  "detail": "TrainerHill_1F"
+ "run: TrainerHill_2F stair gate blocks until both trainers beaten": {
+  "ok": true,
+  "detail": "texts=['A TRAINER on this floor still/stands in your way!'] pos=(12,3)"
+ },
+ "run: TrainerHill_2F both trainers beaten": {
+  "ok": true,
+  "detail": "[True, True]"
+ },
+ "run: TrainerHill_2F stairs -> TrainerHill_3F": {
+  "ok": true,
+  "detail": "TrainerHill_3F"
+ },
+ "run: TrainerHill_3F stair gate blocks until both trainers beaten": {
+  "ok": true,
+  "detail": "texts=['A TRAINER on this floor still/stands in your way!'] pos=(12,3)"
+ },
+ "run: TrainerHill_3F both trainers beaten": {
+  "ok": true,
+  "detail": "[True, True]"
+ },
+ "run: TrainerHill_3F stairs -> TrainerHill_4F": {
+  "ok": true,
+  "detail": "TrainerHill_4F"
+ },
+ "run: TrainerHill_4F stair gate blocks until both trainers beaten": {
+  "ok": true,
+  "detail": "texts=['A TRAINER on this floor still/stands in your way!'] pos=(12,3)"
+ },
+ "run: TrainerHill_4F both trainers beaten": {
+  "ok": true,
+  "detail": "[True, True]"
+ },
+ "run: TrainerHill_4F stairs -> TrainerHill_Roof": {
+  "ok": true,
+  "detail": "TrainerHill_Roof"
+ },
+ "run: roof owner stops clock + records time": {
+  "ok": true,
+  "detail": "best=1477s last=1477s"
+ },
+ "run: prize given (3 Rare Candy, 2 PP Max, 1 Sun Stone)": {
+  "ok": true,
+  "detail": "{'FLAG_THILL_PRIZE_RARE_CANDY': 1, 'FLAG_THILL_PRIZE_PP_MAX': 1, 'FLAG_THILL_PRIZE_SUN_STONE': 1, 'FLAG_THILL_PRIZE_DONE': 1} (3, 2, 1)"
+ },
+ "run: prize only once (talk again)": {
+  "ok": true,
+  "detail": "(3, 2, 1) -> (3, 2, 1) texts=['Fancy a climb? The reception counter/is down the elevator.//I shall be right here, amigo!']"
+ },
+ "run: time board shows the recorded best time (best=1477s)": {
+  "ok": true,
+  "detail": "TIME BOARD//Fastest climb:/?\u00c1 min. ?\u00c2 sec."
+ },
+ "run: second run records, prize not repeated, slower time keeps best": {
+  "ok": true,
+  "detail": "best=1 last=31 state=0 items=(3, 2, 1)"
+ },
+ "elev: roof door -> Elevator": {
+  "ok": true,
+  "detail": "TrainerHill_Elevator"
+ },
+ "elev: ride down arrives at reception hall and walks out of the counter door": {
+  "ok": true,
+  "detail": "TrainerHill_Entrance (17,11) ['Would you like to return to/the reception counter?', '\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq\u00c1F\u30bbq']"
+ },
+ "elev: answering No returns to the roof": {
+  "ok": true,
+  "detail": "TrainerHill_Roof"
+ },
+ "elev: run active before early ride": {
+  "ok": true,
+  "detail": "1"
+ },
+ "elev: early ride ends the run (state 0, no record)": {
+  "ok": true,
+  "detail": "TrainerHill_Entrance state=0 best 1->1 last 31->31 texts=['\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o\u00c7\u00ee\u30c3o', 'Your challenge here has ended.//Your POK\u00e9MON are fully healed./Please come back and try again!']"
+ },
+ "lose: run active": {
+  "ok": true,
+  "detail": ""
+ },
+ "lose: walking out to the courtyard keeps run flagged until return": {
+  "ok": true,
+  "detail": "TrainerHill_Courtyard state=1"
+ },
+ "lose: coming back to reception ends the run": {
+  "ok": true,
+  "detail": "state=0 texts=['Your challenge here has ended.//Your POK\u00e9MON are fully healed./Please come back and try again!']"
+ },
+ "lose: whiteout moves player out of the hill, run still flagged": {
+  "ok": true,
+  "detail": "PalletTown_PlayersHouse_1F state=1"
+ },
+ "lose: next arrival at reception resets the run and trainers can be fought again": {
+  "ok": true,
+  "detail": "state=0"
+ },
+ "levels: every Thill trainer matches the Johto route rule at 0/3/8 badges": {
+  "ok": true,
+  "detail": "24 checks"
  }
 }
