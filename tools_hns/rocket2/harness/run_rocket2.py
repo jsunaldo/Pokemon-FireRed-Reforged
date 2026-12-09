@@ -251,6 +251,9 @@ def phase_battles():
         check('battle_team_%s' % key, o['sp'] == exs and o['lv'] == exl, 'species %s levels %s (expect %s %s)' % (o['sp'], o['lv'], exs, exl))
         check('battle_intro_%s' % key, o['intro'], 'sight-scene intro text matched')
         if prefix: check('battle_defeat_text_%s' % key, o['defeat'], 'defeat speech seen in battle')
+        for _ in range(6):      # a pre-existing scientist may spot the player where the fight ended: let that scene finish first
+            if S()['idle'] and not S()['battle'] and not S()['script']: break
+            settle_scene()
         check('battle_flag_%s' % key, tflag(t['id']) == 1, 'trainer defeated flag set')
         # post-battle: talk from the front, and no second battle from the sight tile
         hx, hy = t['x'] + t['dx'], t['y'] + t['dy']
