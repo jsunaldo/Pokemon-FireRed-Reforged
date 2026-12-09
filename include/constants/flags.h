@@ -2229,4 +2229,22 @@
 #define FLAG_LSCENE_CELEBI                           FLAG_EXT_GENERAL(2005)
 #define FLAG_LSCENE_JIRACHI                          FLAG_EXT_GENERAL(2006)
 
+// ---- v3-jmisc (FLAG_EXT_GENERAL 2080..2099): hidden items, Root/Claw fossil pick ----
+#define FLAG_JHID_LAKEOFRAGE_01                      FLAG_EXT_GENERAL(2080) // hidden FULL_RESTORE
+#define FLAG_JHID_LAKEOFRAGE_02                      FLAG_EXT_GENERAL(2081) // hidden RARE_CANDY
+#define FLAG_JHID_LAKEOFRAGE_03                      FLAG_EXT_GENERAL(2082) // hidden MAX_POTION
+#define FLAG_JHID_DRAGONSDEN_CAVERN_01               FLAG_EXT_GENERAL(2083) // hidden REVIVE
+#define FLAG_JHID_DRAGONSDEN_CAVERN_02               FLAG_EXT_GENERAL(2084) // hidden MAX_ELIXIR
+#define FLAG_JHID_DRAGONSDEN_CAVERN_03               FLAG_EXT_GENERAL(2085) // hidden CALCIUM
+#define FLAG_JFOSSIL_CHOSE_ROOT                      FLAG_EXT_GENERAL(2086) // Mirage Tower 4F: took the ROOT FOSSIL
+#define FLAG_JFOSSIL_CHOSE_CLAW                      FLAG_EXT_GENERAL(2087) // Mirage Tower 4F: took the CLAW FOSSIL
+#define FLAG_JFOSSIL_MIRAGE_GONE                     FLAG_EXT_GENERAL(2088) // the Mirage Tower has sunk into the sand for good
+#define FLAG_HIDE_JFOSSIL_4F_ROOT                    FLAG_EXT_GENERAL(2089) // object hide: 4F ROOT FOSSIL
+#define FLAG_HIDE_JFOSSIL_4F_CLAW                    FLAG_EXT_GENERAL(2090) // object hide: 4F CLAW FOSSIL
+#define FLAG_HIDE_JFOSSIL_UNDERPASS                  FLAG_EXT_GENERAL(2091) // object hide: Desert Underpass fossil (shown once a 4F fossil was taken)
+#define FLAG_JFOSSIL_UNDERPASS_TAKEN                 FLAG_EXT_GENERAL(2092) // the Desert Underpass fossil was picked up
+#define FLAG_JFOSSIL_DEVON_WAIT                      FLAG_EXT_GENERAL(2093) // Devon Corp 2F: fossil handed over, regenerating
+#define FLAG_JFOSSIL_DEVON_READY                     FLAG_EXT_GENERAL(2094) // Devon Corp 2F: fossil #Pokemon is ready to collect
+#define FLAG_JFOSSIL_DEVON_CLAW                      FLAG_EXT_GENERAL(2095) // Devon Corp 2F: the fossil being revived is CLAW (clear = ROOT)
+
 #endif // GUARD_CONSTANTS_FLAGS_H

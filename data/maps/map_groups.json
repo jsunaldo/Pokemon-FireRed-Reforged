@@ -1113,7 +1113,11 @@
     "MossdeepCity_House4",
     "MossdeepCity_Mart",
     "MossdeepCity_PokemonCenter_1F",
-    "MossdeepCity_PokemonCenter_2F"
+    "MossdeepCity_PokemonCenter_2F",
+    "MirageTower_1F",
+    "MirageTower_2F",
+    "MirageTower_3F",
+    "MirageTower_4F"
   ],
   "gMapGroup_HoennInterior2": [
     "MossdeepCity_SpaceCenter_1F",

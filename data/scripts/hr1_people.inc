@@ -1252,6 +1252,7 @@ VerdanturfTown_WandasHouse_EventScript_Wanda::
 HR1_Route111_OnTransition::
 	call HR1_GabbyTy_UpdateLocation
 	call HR1_Route111_WinstrateReset
+	call Route111_EventScript_CheckSetSandstorm
 	end
 
 HR1_Route118_OnTransition::

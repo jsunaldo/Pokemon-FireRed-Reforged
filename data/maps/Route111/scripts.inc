@@ -3,6 +3,29 @@ Route111_MapScripts::
 	map_script MAP_SCRIPT_ON_TRANSITION, HR1_Route111_OnTransition
 	.byte 0
 
+@ Desert sandstorm (Emerald Legacy: CheckSetSandstorm on transition + Sand/Sun trigger tiles). No goggles gate.
+Route111_EventScript_CheckSetSandstorm::
+	getplayerxy VAR_TEMP_0, VAR_TEMP_1
+	goto_if_lt VAR_TEMP_1, 34, Route111_EventScript_EndCheckSetSandstorm
+	goto_if_gt VAR_TEMP_1, 107, Route111_EventScript_EndCheckSetSandstorm
+	goto_if_gt VAR_TEMP_1, 72, Route111_EventScript_SetSandstorm
+	goto_if_gt VAR_TEMP_0, 2000, Route111_EventScript_EndCheckSetSandstorm
+	goto_if_lt VAR_TEMP_0, 8, Route111_EventScript_EndCheckSetSandstorm
+Route111_EventScript_SetSandstorm::
+	setweather WEATHER_SANDSTORM
+Route111_EventScript_EndCheckSetSandstorm::
+	return
+
+Route111_EventScript_SunTrigger::
+	setweather WEATHER_SUNNY
+	doweather
+	end
+
+Route111_EventScript_SandstormTrigger::
+	setweather WEATHER_SANDSTORM
+	doweather
+	end
+
 Route111_EventScript_Man1::
 	msgbox Route111_Text_ToughToKeepWinningUpTheRanks, MSGBOX_NPC
 	end
@@ -454,7 +477,41 @@ Route111_Text_Hiker:
 
 Route111_OnLoad_HLeg::
 	call_if_unset FLAG_HLEG_DOORS_OPENED, Route111_EventScript_HLegCloseRegiEntrance
+	call_if_set FLAG_JFOSSIL_MIRAGE_GONE, Route111_EventScript_RemoveMirageTower
 	end
+
+@ The MIRAGE TOWER stands until a 4F fossil is taken; then it is plain sand for good.
+Route111_EventScript_MirageTowerEntrance::
+	lockall
+	goto_if_set FLAG_JFOSSIL_MIRAGE_GONE, Route111_EventScript_MirageTowerGone
+	warp MAP_MIRAGE_TOWER_1F, 0
+	waitstate
+	end
+
+Route111_EventScript_MirageTowerGone::
+	releaseall
+	end
+
+Route111_EventScript_RemoveMirageTower::
+	setmetatile 18, 53, 0x299, FALSE
+	setmetatile 19, 53, 0x299, FALSE
+	setmetatile 20, 53, 0x299, FALSE
+	setmetatile 18, 54, 0x299, FALSE
+	setmetatile 19, 54, 0x299, FALSE
+	setmetatile 20, 54, 0x299, FALSE
+	setmetatile 18, 55, 0x299, FALSE
+	setmetatile 19, 55, 0x299, FALSE
+	setmetatile 20, 55, 0x299, FALSE
+	setmetatile 18, 56, 0x299, FALSE
+	setmetatile 19, 56, 0x299, FALSE
+	setmetatile 20, 56, 0x299, FALSE
+	setmetatile 18, 57, 0x29c, FALSE
+	setmetatile 19, 57, 0x29c, FALSE
+	setmetatile 20, 57, 0x29c, FALSE
+	setmetatile 18, 58, 0x121, FALSE
+	setmetatile 19, 58, 0x121, FALSE
+	setmetatile 20, 58, 0x121, FALSE
+	return
 
 Route111_EventScript_HLegCloseRegiEntrance::
 	setmetatile 29, 86, METATILE_Hoenn_General_RockWall_RockBase, TRUE
