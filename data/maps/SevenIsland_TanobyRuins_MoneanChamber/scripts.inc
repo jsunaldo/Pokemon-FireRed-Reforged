@@ -6,3 +6,9 @@ SevenIsland_TanobyRuins_MoneanChamber_OnTransition::
 	setworldmapflag FLAG_WORLD_MAP_SEVEN_ISLAND_TANOBY_RUINS_MONEAN_CHAMBER
 	call EventScript_TryDarkenRuins
 	end
+
+SevenIsland_TanobyRuins_MoneanChamber_EventScript_Wall::
+	goto_if_unset FLAG_SYS_UNLOCKED_TANOBY_RUINS, Tanoby_EventScript_WallDark
+	setvar VAR_0x8004, 0
+	goto Tanoby_EventScript_WallMonean
+	end

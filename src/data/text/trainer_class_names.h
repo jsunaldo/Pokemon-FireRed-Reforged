@@ -108,4 +108,5 @@ const u8 gTrainerClassNames[][13] = {
     [TRAINER_CLASS_PAINTER]             = _("PAINTER"),
     [TRAINER_CLASS_NURSE]               = _("NURSE"),
     [TRAINER_CLASS_OFFICER]             = _("OFFICER"),
+    [TRAINER_CLASS_UNOWN]               = _("UNOWN"),
 };

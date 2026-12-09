@@ -6,3 +6,9 @@ SevenIsland_TanobyRuins_WeepthChamber_OnTransition::
 	call EventScript_TryDarkenRuins
 	end
 
+
+SevenIsland_TanobyRuins_WeepthChamber_EventScript_Wall::
+	goto_if_unset FLAG_SYS_UNLOCKED_TANOBY_RUINS, Tanoby_EventScript_WallDark
+	setvar VAR_0x8004, 2
+	goto Tanoby_EventScript_WallWeepth
+	end

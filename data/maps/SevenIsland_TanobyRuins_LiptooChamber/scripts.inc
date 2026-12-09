@@ -5,3 +5,9 @@ SevenIsland_TanobyRuins_LiptooChamber_MapScripts::
 SevenIsland_TanobyRuins_LiptooChamber_OnTransition::
 	call EventScript_TryDarkenRuins
 	end
+
+SevenIsland_TanobyRuins_LiptooChamber_EventScript_Wall::
+	goto_if_unset FLAG_SYS_UNLOCKED_TANOBY_RUINS, Tanoby_EventScript_WallDark
+	setvar VAR_0x8004, 1
+	goto Tanoby_EventScript_WallLiptoo
+	end

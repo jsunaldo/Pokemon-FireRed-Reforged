@@ -3698,9 +3698,14 @@ void CopyMon(void *dest, void *src, size_t size)
     memcpy(dest, src, size);
 }
 
+extern void Tanoby_RecordUnownByPersonality(u32 personality);
+
 u8 GiveMonToPlayer(struct Pokemon *mon)
 {
     s32 i;
+
+    if (GetMonData(mon, MON_DATA_SPECIES, NULL) == SPECIES_UNOWN) // v3 Tanoby: every obtained Unown form is remembered
+        Tanoby_RecordUnownByPersonality(GetMonData(mon, MON_DATA_PERSONALITY, NULL));
 
     SetMonData(mon, MON_DATA_OT_NAME, gSaveBlock2Ptr->playerName);
     SetMonData(mon, MON_DATA_OT_GENDER, &gSaveBlock2Ptr->playerGender);

@@ -317,6 +317,7 @@
 #define TRAINER_CLASS_KIMONO_GIRL         TRAINER_CLASS_RS_AROMA_LADY // Reforged: repurposed unused RSE class, prints "KIMONO GIRL"
 #define TRAINER_CLASS_NURSE               107 // FRLG Legacy: secret NURSE JOY fight
 #define TRAINER_CLASS_OFFICER             108 // FRLG Legacy: secret OFFICER JENNY fight
+#define TRAINER_CLASS_UNOWN               109 // v3 Tanoby: the phantom ENTEI formed from UNOWN
 
 #define FACILITY_CLASS_AQUA_LEADER_ARCHIE     0
 #define FACILITY_CLASS_AQUA_GRUNT_M           1

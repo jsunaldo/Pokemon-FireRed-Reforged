@@ -1089,6 +1089,7 @@ EventScript_ResetAllMapFlags::
 	.include "data/scripts/hoenn_closed.inc"
 	.include "data/scripts/hoenn_rematch.inc"
 	.include "data/scripts/hoenn_jirachi.inc"
+	.include "data/scripts/tanoby_unown.inc"
 	.include "data/scripts/johto_babies.inc"
 	.include "data/scripts/rocket_arc.inc"
 	.include "data/scripts/johto_reach.inc"
