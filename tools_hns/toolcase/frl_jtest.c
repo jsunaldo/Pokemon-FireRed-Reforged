@@ -31,6 +31,9 @@
 #include "party_menu.h"
 #include "field_tools.h"
 #include "field_camera.h"
+#include "new_game.h"
+extern u16 GetBagItemQuantity(u16 *ptr);
+extern void SetBagItemQuantity(u16 *ptr, u16 value);
 #include "metatile_behavior.h"
 #include "field_player_avatar.h"
 
@@ -244,14 +247,32 @@ void FrlTest_OverworldFrame(void)
     }
     // ---- TOOL CASE tests (cmds 100-107)
     case 100: FieldTool_GrantMissing(); break; // same function Continue runs
-    case 101: // res[0] = empty key item slots, res[1] = used, res[2] = registeredItem
+    case 101: // res[0] = empty key item slots (80-slot pocket), res[1] = used, res[2] = registeredItem, res[3] = non-empty slots left in the OLD 30-slot array
     {
-        u16 e = 0;
+        u16 e = 0, o = 0;
         for (i = 0; i < BAG_KEYITEMS_COUNT; i++)
-            if (gSaveBlock1Ptr->bagPocket_KeyItems[i].itemId == 0) e++;
-        gJT.res[0] = e; gJT.res[1] = BAG_KEYITEMS_COUNT - e; gJT.res[2] = gSaveBlock1Ptr->registeredItem;
+            if (gSaveBlock1Ptr->bagPocket_KeyItemsExt[i].itemId == 0) e++;
+        for (i = 0; i < BAG_KEYITEMS_OLD_COUNT; i++)
+            if (gSaveBlock1Ptr->bagPocket_KeyItemsOld[i].itemId != 0) o++;
+        gJT.res[0] = e; gJT.res[1] = BAG_KEYITEMS_COUNT - e; gJT.res[2] = gSaveBlock1Ptr->registeredItem; gJT.res[3] = o;
         break;
     }
+    case 108: // old-format injection: OLD array slot args[0] = item args[1] (qty args[2], encrypted like the old ROM did); item 0 clears it
+        gSaveBlock1Ptr->bagPocket_KeyItemsOld[gJT.args[0]].itemId = gJT.args[1];
+        SetBagItemQuantity(&gSaveBlock1Ptr->bagPocket_KeyItemsOld[gJT.args[0]].quantity, gJT.args[1] ? gJT.args[2] : 0);
+        break;
+    case 109: // Ext slot args[0]: item -> res[0], decoded qty -> res[1]; res[2] = old slot args[0] item
+        gJT.res[0] = gSaveBlock1Ptr->bagPocket_KeyItemsExt[gJT.args[0]].itemId;
+        gJT.res[1] = GetBagItemQuantity(&gSaveBlock1Ptr->bagPocket_KeyItemsExt[gJT.args[0]].quantity);
+        gJT.res[2] = gSaveBlock1Ptr->bagPocket_KeyItemsOld[gJT.args[0] % BAG_KEYITEMS_OLD_COUNT].itemId;
+        break;
+    case 110: // direct-fill Ext slot args[0] with item args[1] (duplicates allowed: capacity / scroll tests)
+        gSaveBlock1Ptr->bagPocket_KeyItemsExt[gJT.args[0]].itemId = gJT.args[1];
+        SetBagItemQuantity(&gSaveBlock1Ptr->bagPocket_KeyItemsExt[gJT.args[0]].quantity, 1);
+        break;
+    case 111: gJT.res[0] = AddBagItem(gJT.args[0], 1); break; // res[0] = success
+    case 112: NewGameInitData(); break;
+    case 113: Item_MigrateKeyPocket(); break; // the same function Continue runs
     case 102: gJT.res[0] = CheckBagHasSpace(gJT.args[0], 1); break;
     case 103: // find a shore tile: land (x,y) with 3 surfable tiles straight north. res[0..1] = x,y (0xFFFF none)
     {

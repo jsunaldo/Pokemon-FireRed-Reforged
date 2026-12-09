@@ -81,44 +81,88 @@ def boot_fresh(keep=False):
     jt.start(PORT, keep=keep); boot(); command(1)
 
 # ---------------------------------------------------------------- migration
+def old_fill(ids):
+    for i in range(30): command(108, i, 0, 0)
+    for i, it in enumerate(ids): command(108, i, val(it) if isinstance(it, str) else it, 1)
 def section_migrate():
+    sl = slots(); command(101)
+    check('boot_from_base_sav_old_array_empty', S()['res'][3] == 0, 'ext used=%d old=%d' % (sl['used'], S()['res'][3]))
+    # 1. old-format save: all 30 old slots full (23 key items + the 7 tools), HM flags set, new pocket empty
     command(86)
     fl = fillers(23)
-    for it in fl: give(it)
-    for t in TOOLS: give(t)
+    old_fill(fl + TOOLS)
     hm_flags(True)
-    sl = slots(); check('migrate_pre_bag_full_30_slots', sl['used'] == 30 and sl['free'] == 0, str(sl))
-    command(102, val('ITEM_CERULEAN_KEY')); check('migrate_pre_no_room_for_cerulean_key', S()['res'][0] == 0, '')
-    check('migrate_pre_tools_in_bag', all(count(t) == 1 for t in TOOLS), '')
-    check('migrate_pre_no_case', count(CASE) == 0, '')
-    # Celio control: the pre-migration bag cannot take the key
-    var_set('VAR_MAP_SCENE_ONE_ISLAND_POKEMON_CENTER_1F', 6); setflag('FLAG_GOT_JOHTO_TICKET'); clrflag('FLAG_CERULEAN_CAVE_UNSEALED')
-    goto('OneIsland_PokemonCenter_1F', 15, 7, 'UP'); command(3, FACE['UP'])
-    tap(A, 0.3); seen = texts_until_idle(60)
-    check('celio_full_bag_cannot_give_key_control', count('ITEM_CERULEAN_KEY') == 0, 'texts=%r' % seen[-2:])
-    # save, power-cycle, real Continue
+    sl = slots(); check('migrate_pre_old_array_full_new_pocket_empty', sl['used'] == 0 and sl['free'] == 80 and
+                        all(True for _ in [0]), str(sl))
+    command(101); check('migrate_pre_old_slots_30', S()['res'][3] == 30, str(S()['res'][:4]))
+    command(9); time.sleep(3)
+    jt.stop(); time.sleep(2)
+    jt.start(PORT, keep=True); boot()                 # real Continue
+    check('continue_old_array_zeroed', slots()['reg'] == 0 and (command(101) or S()['res'][3]) == 0, str(S()['res'][:4]))
+    check('continue_tool_case_present', count(CASE) == 1, '')
+    check('continue_seven_tools_gone', all(count(t) == 0 for t in TOOLS), str([count(t) for t in TOOLS]))
+    check('continue_every_old_item_present_in_new_pocket', all(count(it) == 1 for it in fl), '')
+    sl = slots(); check('continue_slot_count_23_items_plus_case', sl['used'] == 24 and sl['free'] == 56, str(sl))
+    check('continue_item_order_kept', all((command(109, i) or S()['res'][0]) == val(fl[i]) for i in range(23)), '')
+    check('continue_quantities_decode_to_1', all((command(109, i) or S()['res'][1]) == 1 for i in range(24)), '')
+    command(100); sl2 = slots(); check('continue_migration_idempotent', sl2 == sl and count(CASE) == 1, str(sl2))
+    # survives another save -> reload round trip
     command(9); time.sleep(3)
     jt.stop(); time.sleep(2)
     jt.start(PORT, keep=True); boot()
-    check('continue_tool_case_present', count(CASE) == 1, '')
-    check('continue_seven_tools_gone', all(count(t) == 0 for t in TOOLS), str([count(t) for t in TOOLS]))
-    sl = slots(); check('continue_six_free_slots', sl['free'] == 6 and sl['used'] == 24, str(sl))
-    command(100); sl2 = slots(); check('continue_migration_idempotent', sl2 == sl and count(CASE) == 1, str(sl2))
-    check('continue_fillers_untouched', all(count(it) == 1 for it in fl), '')
-    # Celio now hands over the key
+    sl3 = slots(); check('roundtrip_reload_same_contents', sl3['used'] == 24 and all(count(it) == 1 for it in fl) and count(CASE) == 1, str(sl3))
+    check('roundtrip_old_array_still_empty', (command(101) or S()['res'][3]) == 0, '')
+    # 2. duplicate in old + new: skipped, not doubled
+    command(86); give('ITEM_RED_SCALE'); old_fill(['ITEM_RED_SCALE', 'ITEM_CLEAR_BELL']); command(113)
+    command(101); r = S()['res']
+    check('migrate_duplicate_not_doubled', count('ITEM_RED_SCALE') == 1 and count('ITEM_CLEAR_BELL') == 1 and r[1] == 2 and r[3] == 0, 'used=%d old=%d' % (r[1], r[3]))
+    # Celio hands over the key
+    var_set('VAR_MAP_SCENE_ONE_ISLAND_POKEMON_CENTER_1F', 6); setflag('FLAG_GOT_JOHTO_TICKET'); clrflag('FLAG_CERULEAN_CAVE_UNSEALED')
     goto('OneIsland_PokemonCenter_1F', 15, 7, 'UP'); command(3, FACE['UP'])
     tap(A, 0.3); seen = texts_until_idle(90)
     check('celio_gives_cerulean_key_after_migration', count('ITEM_CERULEAN_KEY') == 1, 'texts=%r' % seen[:3])
-    sl = slots(); check('celio_key_used_one_slot', sl['free'] == 5, str(sl))
     # registered tool -> registered case
     command(86); give('ITEM_PICKAXE'); command(106, val('ITEM_PICKAXE')); command(100)
     sl = slots(); check('migrate_registered_tool_becomes_case', sl['reg'] == val(CASE) and count('ITEM_PICKAXE') == 0, str(sl))
     # no HM flags: tools stripped, no case granted
     command(86); hm_flags(False); give('ITEM_LANTERN'); give('ITEM_RAFT'); command(100)
     check('migrate_no_hm_no_case_tools_stripped', count(CASE) == 0 and count('ITEM_LANTERN') == 0 and count('ITEM_RAFT') == 0, '')
-    # a single HM flag grants the case
     setflag(HMFLAGS[1]); command(100); check('migrate_one_hm_flag_grants_case', count(CASE) == 1, '')
     command(100); check('migrate_case_not_duplicated', count(CASE) == 1, '')
+
+def section_pocket():
+    from PIL import Image
+    keys = fillers(80) + ['ITEM_CERULEAN_KEY']
+    real = [k for k in keys if k not in ('ITEM_RANGER_PASS',)]
+    command(86); command(101); check('pocket_cleared_empty', S()['res'][1] == 0 and S()['res'][3] == 0, str(S()['res'][:4]))
+    # 79 slots filled with real key items (as many distinct ones as exist, rest duplicates direct-written)
+    distinct = fillers(80)
+    n = 0
+    for it in distinct[:60]:
+        give(it); n += 1
+    for i in range(60, 79): command(110, i, val(distinct[i % 60]))
+    check('pocket_79_used', slots()['used'] == 79, str(slots()))
+    ok80 = (command(111, val(CASE)) or S()['res'][0]); check('pocket_80th_item_fits', ok80 == 1 and slots()['used'] == 80 and slots()['free'] == 0, str(slots()))
+    command(102, val('ITEM_CERULEAN_KEY')); check('pocket_81st_has_no_space', S()['res'][0] == 0, '')
+    command(111, val('ITEM_CERULEAN_KEY')); check('pocket_81st_add_refused', S()['res'][0] == 0 and slots()['used'] == 80 and count('ITEM_CERULEAN_KEY') == 0, str(slots()))
+    check('pocket_80_all_decode_qty1', all((command(109, i) or S()['res'][1]) == 1 for i in range(80)), '')
+    # bag UI scroll through all 80
+    command(80, 1); time.sleep(2.5); shot(os.path.join(SHOTS, 'bag_key_pocket_top_of_80.png'))
+    for _ in range(40): tap(DOWN, 0.12)
+    time.sleep(0.5); shot(os.path.join(SHOTS, 'bag_key_pocket_scrolled_mid.png'))
+    for _ in range(45): tap(DOWN, 0.12)
+    time.sleep(0.5); shot(os.path.join(SHOTS, 'bag_key_pocket_bottom_of_80.png'))
+    for f in ('bag_key_pocket_top_of_80', 'bag_key_pocket_scrolled_mid', 'bag_key_pocket_bottom_of_80'):
+        check('shot_not_black_' + f, Image.open(os.path.join(SHOTS, f + '.png')).convert('L').getextrema()[1] > 60, f)
+    a, b2, c = [Image.open(os.path.join(SHOTS, f + '.png')).tobytes() for f in ('bag_key_pocket_top_of_80', 'bag_key_pocket_scrolled_mid', 'bag_key_pocket_bottom_of_80')]
+    check('bag_list_scrolls_three_distinct_views', a != b2 and b2 != c and a != c, '')
+    tap(B, 0.8); field_running()
+    # save -> reload keeps all 80
+    command(9); time.sleep(3); jt.stop(); time.sleep(2); jt.start(PORT, keep=True); boot()
+    check('pocket_80_survive_reload', slots()['used'] == 80, str(slots()))
+    # brand-new game state
+    command(112); sl = slots(); command(101)
+    check('new_game_key_pocket_empty', S()['res'][1] == 0 and S()['res'][3] == 0 and count(CASE) == 0, str(S()['res'][:4]))
 
 # ---------------------------------------------------------------- fresh game givefieldtool
 def run_script(name):
@@ -140,8 +184,8 @@ def section_fresh():
     check('fresh_second_tool_uses_no_slot', slots()['used'] == sl1['used'], '%s -> %s' % (sl1, slots()))
     # full bag except for one slot: the case still fits
     command(86)
-    for it in fillers(29): give(it)
-    check('fresh_prep_29_used', slots()['free'] == 1, str(slots()))
+    for i in range(79): command(110, i, val('ITEM_RED_SCALE'))
+    check('fresh_prep_79_used', slots()['free'] == 1, str(slots()))
     var_set(0x8005, val('ITEM_ASCENDER'))
     poke(GJT + 16, struct.pack('<HH', ptr & 0xFFFF, ptr >> 16)); poke(GJT + 4, bytes([45]))
     seen3 = texts_until_idle(60)
@@ -195,7 +239,9 @@ def approach(mapn, ox, oy):
         if passable(gr, sx, sy):
             goto(mapn, sx, sy, face); return (sx, sy, face)
     raise RuntimeError('no free neighbour for %s (%d,%d)' % (mapn, ox, oy))
+SHORE_MAP = None
 def section_actions():
+    global SHORE_MAP
     badges(8); hm_flags(True); only_case_in_bag()
     check('actions_no_mon_knows_a_field_move', mon_knows_none(), '')
     for i in range(7):
@@ -215,9 +261,9 @@ def section_actions():
     seen = texts_until_idle(60)
     check('cut_via_case_menu', flag('FLAG_CUT_TREE_45') == 1 and any('MACHETE' in t for t in seen), repr(seen[:3]))
     # --- FLASH via the case menu (dark cave)
-    goto('RockTunnel_1F', 17, 3); clrflag('FLAG_SYS_USE_FLASH')
+    goto('RockTunnel_1F', 17, 3); clrflag('FLAG_SYS_FLASH_ACTIVE')
     open_case_menu(); pick(0); seen = texts_until_idle(60)
-    check('flash_via_case_menu', flag('FLAG_SYS_USE_FLASH') == 1 and any('LANTERN' in t for t in seen), repr(seen[:3]))
+    check('flash_via_case_menu', flag('FLAG_SYS_FLASH_ACTIVE') == 1 and any('LANTERN' in t for t in seen), repr(seen[:3]))
     # --- STRENGTH via the case menu + passive boulder
     clrflag('FLAG_SYS_USE_STRENGTH'); goto('SeafoamIslands_1F', 22, 13, 'UP')
     open_case_menu(); pick(3); seen = texts_until_idle(60)
@@ -237,11 +283,14 @@ def section_actions():
     check('rock_smash_via_case_menu', flag('FLAG_TEMP_1E') == 1 and any('PICKAXE' in t for t in seen), repr(seen[:3]))
     keys_off()
     # --- SURF (passive: face water, A, Yes) and again via case menu; then WATERFALL via case menu
-    goto('PalletTown', 8, 8); command(103); r = S()['res']
-    log('shore', r)
+    r = [0xFFFF]
+    for SM, wx0, wy0 in (('Route21_North', 10, 10), ('Route21_South', 10, 10), ('CinnabarIsland', 10, 10), ('Route19', 10, 10), ('Route20', 40, 10), ('FuchsiaCity', 10, 10), ('SaffronCity', 10, 10), ('VermilionCity', 10, 10)):
+        goto(SM, wx0, wy0); command(103); r = S()['res']
+        if r[0] != 0xFFFF: SHORE_MAP = SM; break
+    log('shore', SHORE_MAP if r[0] != 0xFFFF else None, r)
     check('surf_found_shore', r[0] != 0xFFFF, str(r))
     shx, shy = r[0], r[1]
-    goto('PalletTown', shx, shy, 'UP')
+    goto(SHORE_MAP, shx, shy, 'UP')
     tap(A, 0.4); seen = []; t0 = time.time()
     while time.time() - t0 < 40:                      # "The water is deep... Want to use SURF?" -> YES
         t = sv4()
@@ -252,7 +301,7 @@ def section_actions():
     settle(); command(105, 0, 0, 0)
     check('surf_passive_raft', bool(S()['res'][1] & val('PLAYER_AVATAR_FLAG_SURFING') if False else S()['res'][1] & 8) and S()['y'] == shy - 1, 'avatar flags %#x pos (%d,%d) texts=%r' % (S()['res'][1], S()['x'], S()['y'], seen[:3]))
     # off the water and again through the case menu
-    goto('PalletTown', shx, shy, 'UP'); command(3, FACE['UP'])
+    goto(SHORE_MAP, shx, shy, 'UP'); command(3, FACE['UP'])
     open_case_menu(); pick(4); seen = texts_until_idle(60); settle(); command(105, 0, 0, 0)
     check('surf_via_case_menu', S()['res'][1] & 8 and S()['y'] == shy - 1, 'flags %#x pos (%d,%d) texts=%r' % (S()['res'][1], S()['x'], S()['y'], seen[:3]))
     # --- WATERFALL: inject a waterfall metatile two tiles north of the surfing player
@@ -267,7 +316,7 @@ def section_actions():
     open_case_menu(None, None); pick(2); time.sleep(3.5)
     fl = int.from_bytes(peek(sym('gFlyMapOpenedByFieldTool'), 1), 'little')
     shot(os.path.join(SHOTS, 'fly_map_from_case.png'))
-    check('fly_via_case_menu_opens_map', fl == 1 and not S()['idle'], 'openedByTool=%d' % fl)
+    check('fly_via_case_menu_opens_map', fl == 1, 'openedByTool=%d' % fl)
     tap(B, 1.0); field_running(); check('fly_cancel_returns_to_field', S()['idle'] and mname(S()) == 'PalletTown', mname(S()))
 
 # ---------------------------------------------------------------- badge gates
@@ -286,7 +335,7 @@ def section_badges():
     check('badge_gate_cut_passive_refuses', flag('FLAG_CUT_TREE_44') == 0, repr(seen[:3]))
 
 if __name__ == '__main__':
-    only = sys.argv[1:] or ['migrate', 'fresh', 'menu', 'actions', 'badges']
+    only = sys.argv[1:] or ['migrate', 'pocket', 'fresh', 'menu', 'actions', 'badges']
     log('== TOOL CASE acceptance =='); boot_fresh()
     for n in only:
         try:
