@@ -1755,6 +1755,64 @@ void ZeroEnemyPartyMons(void)
         ZeroMonData(&gEnemyParty[i]);
 }
 
+// v3 Tanoby: SHINY CHARM (key item). While it is in the bag every newly generated Pokemon the player owns (wild, gift, egg)
+// gets SHINY_CHARM_REROLLS extra personality rolls and keeps the first shiny one: odds go from p to 1-(1-p)^3, about 3p
+// (1/8192 -> about 1/2731), exactly like the Gen 5+ charm. Trainers' Pokemon (OT_ID_RANDOM_NO_SHINY) never reroll.
+#define SHINY_CHARM_REROLLS 2
+
+static u32 GetPlayerOtId(void)
+{
+    return gSaveBlock2Ptr->playerTrainerId[0]
+         | (gSaveBlock2Ptr->playerTrainerId[1] << 8)
+         | (gSaveBlock2Ptr->playerTrainerId[2] << 16)
+         | ((u32)gSaveBlock2Ptr->playerTrainerId[3] << 24);
+}
+
+u8 GetShinyCharmExtraRolls(void)
+{
+    return CheckBagHasItem(ITEM_SHINY_CHARM, 1) ? SHINY_CHARM_REROLLS : 0;
+}
+
+bool8 IsPersonalityShinyForPlayer(u32 personality)
+{
+    return GET_SHINY_VALUE(GetPlayerOtId(), personality) < SHINY_ODDS;
+}
+
+// A random personality for a Pokemon the player will own. Without the charm this is exactly one Random32().
+u32 RollPlayerPersonality(void)
+{
+    u8 extra = GetShinyCharmExtraRolls();
+    u32 personality = Random32();
+
+    while (extra != 0 && !IsPersonalityShinyForPlayer(personality))
+    {
+        personality = Random32();
+        extra--;
+    }
+    return personality;
+}
+
+// Same, with the constraints the callers need. nature/gender/unownLetter of 0xFF = unconstrained.
+static u32 RollConstrainedPlayerPersonality(u16 species, u8 nature, u8 gender, u8 unownLetter)
+{
+    u8 extra = GetShinyCharmExtraRolls();
+    u32 personality;
+
+    for (;;)
+    {
+        do
+        {
+            personality = Random32();
+        }
+        while ((nature != 0xFF && nature != GetNatureFromPersonality(personality))
+            || (gender != 0xFF && gender != GetGenderFromSpeciesAndPersonality(species, personality))
+            || (unownLetter != 0xFF && unownLetter != GET_UNOWN_LETTER(personality)));
+        if (extra == 0 || IsPersonalityShinyForPlayer(personality))
+            return personality;
+        extra--;
+    }
+}
+
 void CreateMon(struct Pokemon *mon, u16 species, u8 level, u8 fixedIV, u8 hasFixedPersonality, u32 fixedPersonality, u8 otIdType, u32 fixedOtId)
 {
     u32 arg;
@@ -1777,6 +1835,8 @@ void CreateBoxMon(struct BoxPokemon *boxMon, u16 species, u8 level, u8 fixedIV, 
 
     if (hasFixedPersonality)
         personality = fixedPersonality;
+    else if (otIdType == OT_ID_PLAYER_ID)
+        personality = RollPlayerPersonality();
     else
         personality = Random32();
 
@@ -1866,13 +1926,7 @@ void CreateBoxMon(struct BoxPokemon *boxMon, u16 species, u8 level, u8 fixedIV, 
 
 void CreateMonWithNature(struct Pokemon *mon, u16 species, u8 level, u8 fixedIV, u8 nature)
 {
-    u32 personality;
-
-    do
-    {
-        personality = Random32();
-    }
-    while (nature != GetNatureFromPersonality(personality));
+    u32 personality = RollConstrainedPlayerPersonality(species, nature, 0xFF, 0xFF);
 
     CreateMon(mon, species, level, fixedIV, TRUE, personality, OT_ID_PLAYER_ID, 0);
 }
@@ -1882,27 +1936,9 @@ void CreateMonWithGenderNatureLetter(struct Pokemon *mon, u16 species, u8 level,
     u32 personality;
 
     if ((u8)(unownLetter - 1) < NUM_UNOWN_FORMS)
-    {
-        u16 actualLetter;
-
-        do
-        {
-            personality = Random32();
-            actualLetter = GET_UNOWN_LETTER(personality);
-        }
-        while (nature != GetNatureFromPersonality(personality)
-            || gender != GetGenderFromSpeciesAndPersonality(species, personality)
-            || actualLetter != unownLetter - 1);
-    }
+        personality = RollConstrainedPlayerPersonality(species, nature, gender, unownLetter - 1);
     else
-    {
-        do
-        {
-            personality = Random32();
-        }
-        while (nature != GetNatureFromPersonality(personality)
-            || gender != GetGenderFromSpeciesAndPersonality(species, personality));
-    }
+        personality = RollConstrainedPlayerPersonality(species, nature, gender, 0xFF);
 
     CreateMon(mon, species, level, fixedIV, TRUE, personality, OT_ID_PLAYER_ID, 0);
 }
@@ -3888,6 +3924,64 @@ u8 GetAbilityBySpecies(u16 species, bool8 abilityNum)
         gLastUsedAbility = gSpeciesInfo[species].abilities[0];
 
     return gLastUsedAbility;
+}
+
+// v3 Tanoby: ABILITY CAPSULE. Switches abilityNum 0 <-> 1 on a Pokemon whose species has two different abilities.
+bool8 TryAbilityCapsule(struct Pokemon *mon)
+{
+    u16 species = GetMonData(mon, MON_DATA_SPECIES, NULL);
+    u8 num;
+
+    if (species == SPECIES_NONE || GetMonData(mon, MON_DATA_IS_EGG))
+        return FALSE;
+    if (gSpeciesInfo[species].abilities[1] == ABILITY_NONE || gSpeciesInfo[species].abilities[1] == gSpeciesInfo[species].abilities[0])
+        return FALSE;
+    num = GetMonData(mon, MON_DATA_ABILITY_NUM, NULL) ^ 1;
+    SetMonData(mon, MON_DATA_ABILITY_NUM, &num);
+    return TRUE;
+}
+
+// v3 Tanoby: BOTTLE CAP. One IV becomes 31; stats recalculated. FALSE if it was already 31.
+bool8 TryBottleCap(struct Pokemon *mon, u8 stat)
+{
+    static const u8 sIvField[NUM_BOTTLE_CAP_STATS] =
+    {
+        [BOTTLE_CAP_HP]    = MON_DATA_HP_IV,
+        [BOTTLE_CAP_ATK]   = MON_DATA_ATK_IV,
+        [BOTTLE_CAP_DEF]   = MON_DATA_DEF_IV,
+        [BOTTLE_CAP_SPATK] = MON_DATA_SPATK_IV,
+        [BOTTLE_CAP_SPDEF] = MON_DATA_SPDEF_IV,
+        [BOTTLE_CAP_SPEED] = MON_DATA_SPEED_IV,
+    };
+    u32 iv = MAX_PER_STAT_IVS;
+
+    if (stat >= NUM_BOTTLE_CAP_STATS || GetMonData(mon, MON_DATA_IS_EGG))
+        return FALSE;
+    if (GetMonData(mon, sIvField[stat], NULL) >= MAX_PER_STAT_IVS)
+        return FALSE;
+    SetMonData(mon, sIvField[stat], &iv);
+    CalculateMonStats(mon);
+    return TRUE;
+}
+
+// v3 Tanoby: GOLD BOTTLE CAP. All six IVs become 31; stats recalculated. FALSE if they all were already 31.
+bool8 TryGoldBottleCap(struct Pokemon *mon)
+{
+    u8 i;
+    bool8 changed = FALSE;
+    u32 iv = MAX_PER_STAT_IVS;
+
+    if (GetMonData(mon, MON_DATA_IS_EGG))
+        return FALSE;
+    for (i = 0; i < NUM_STATS; i++)
+        if (GetMonData(mon, MON_DATA_HP_IV + i, NULL) < MAX_PER_STAT_IVS)
+            changed = TRUE;
+    if (!changed)
+        return FALSE;
+    for (i = 0; i < NUM_STATS; i++)
+        SetMonData(mon, MON_DATA_HP_IV + i, &iv);
+    CalculateMonStats(mon);
+    return TRUE;
 }
 
 u8 GetMonAbility(struct Pokemon *mon)

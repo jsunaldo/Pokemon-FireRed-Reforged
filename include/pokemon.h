@@ -419,6 +419,13 @@ void BoxMonRestorePP(struct BoxPokemon *boxMon);
 void SetMonPreventsSwitchingString(void);
 void SetWildMonHeldItem(void);
 bool8 IsMonShiny(struct Pokemon *mon);
+u8 GetShinyCharmExtraRolls(void);
+bool8 IsPersonalityShinyForPlayer(u32 personality);
+u32 RollPlayerPersonality(void);
+// v3 Tanoby items. Each returns TRUE if it changed something (FALSE = "It won't have any effect").
+bool8 TryAbilityCapsule(struct Pokemon *mon);
+bool8 TryBottleCap(struct Pokemon *mon, u8 stat); // stat: BOTTLE_CAP_HP .. BOTTLE_CAP_SPEED
+bool8 TryGoldBottleCap(struct Pokemon *mon);
 u8 *GetTrainerPartnerName(void);
 u8 GetPlayerPartyHighestLevel(void);
 u16 FacilityClassToPicIndex(u16 facilityClass);

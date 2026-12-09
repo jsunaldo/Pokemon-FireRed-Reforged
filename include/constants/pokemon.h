@@ -182,6 +182,15 @@
 #define MAX_STAT_STAGE    12
 
 // Shiny odds
+// Stat choices for the BOTTLE CAP menu (menu row order)
+#define BOTTLE_CAP_HP     0
+#define BOTTLE_CAP_ATK    1
+#define BOTTLE_CAP_DEF    2
+#define BOTTLE_CAP_SPATK  3
+#define BOTTLE_CAP_SPDEF  4
+#define BOTTLE_CAP_SPEED  5
+#define NUM_BOTTLE_CAP_STATS 6
+
 #define SHINY_ODDS 8 // Actual probability is SHINY_ODDS/65536
 
 #define MAX_LEVEL 100

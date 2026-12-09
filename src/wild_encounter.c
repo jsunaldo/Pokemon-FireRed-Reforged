@@ -269,11 +269,17 @@ u32 GetTanobyChamberLetterMask(u8 chamber)
 static u32 GenerateUnownPersonalityByLetter(u8 letter)
 {
     u32 personality;
-    do
+    u8 extra = GetShinyCharmExtraRolls(); // SHINY CHARM: up to 2 more tries for a shiny of this letter
+    for (;;)
     {
-        personality = (Random() << 16) | Random();
-    } while (GetUnownLetterByPersonalityLoByte(personality) != letter);
-    return personality;
+        do
+        {
+            personality = (Random() << 16) | Random();
+        } while (GetUnownLetterByPersonalityLoByte(personality) != letter);
+        if (extra == 0 || IsPersonalityShinyForPlayer(personality))
+            return personality;
+        extra--;
+    }
 }
 
 u8 GetUnownLetterByPersonalityLoByte(u32 personality)
