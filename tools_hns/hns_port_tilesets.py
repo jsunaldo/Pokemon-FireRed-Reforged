@@ -41,7 +41,10 @@ HNS_EXTRA = {
     "MB_ROCK_STAIRS": "MB_NORMAL", "MB_HEADBUTT_TREE": "MB_NORMAL",
     "MB_FALL_WARP": "MB_FALL_WARP",
     "MB_CYCLING_ROAD_PULL_DOWN": "MB_NORMAL", "MB_CYCLING_ROAD_PULL_DOWN_GRASS": "MB_TALL_GRASS",
-    "MB_WATER_NORTH_ARROW_WARP": "MB_NORMAL",
+    # water arrow warps are the surf-into-warp seams (Route 40 south edge <-> Route 41, HnS metatile behaviours 0x6D / 0xEF); the warp must keep the player surfing on arrival (GetAdjustedInitialTransitionFlags checks
+    # MetatileBehavior_IsSurfable), so they get their own FR behaviours instead of collapsing to MB_NORMAL or a plain (non-surfable) arrow warp
+    "MB_WATER_NORTH_ARROW_WARP": "MB_WATER_NORTH_ARROW_WARP",   # new FR behaviours 0x73 / 0x72: surfable AND arrow warps
+    "MB_WATER_SOUTH_ARROW_WARP": "MB_WATER_SOUTH_ARROW_WARP",
 }
 EXTRA_NO_EQUIV = {k for k, v in HNS_EXTRA.items() if v == "MB_NORMAL"}
 
