@@ -28,9 +28,7 @@ NUM_PRIMARY = 640
 SURF_BEHAVIORS = {0x10, 0x11, 0x12, 0x13, 0x15, 0x1A, 0x1B, 0x72, 0x73}   # 0x72 / 0x73 = water arrow warps (surfable)
 # (map, side) pairs whose HnS connection is not ported yet (the target map is being ported by another agent).  Hits on these sides print a
 # WARN instead of failing.  Port agents: delete the entry once the connection is restored in the map.json.
-PENDING_PORT = {
-    ("Route40", "up"),   # HnS: up -> MAP_TRAINER_HILL_COURTYARD (offset -2)
-}
+PENDING_PORT = set()   # Route40 up -> Trainer Hill ported in beta 62
 OPP = {"up": "down", "down": "up", "left": "right", "right": "left"}
 
 
