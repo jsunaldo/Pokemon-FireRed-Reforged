@@ -31,6 +31,25 @@ u16 FieldTool_GetItem(u8 fieldMove)
     return ITEM_LANTERN + fieldMove;
 }
 
+bool8 FieldTool_IsOwned(u8 fieldMove)
+{
+    return fieldMove < NUM_FIELD_TOOLS
+        && FlagGet(sFieldToolHmFlags[fieldMove])
+        && CheckBagHasItem(ITEM_TOOL_CASE, 1);
+}
+
+u8 FieldTool_GetOwnedList(u16 *items)
+{
+    u8 i, n = 0;
+
+    for (i = 0; i < NUM_FIELD_TOOLS; i++)
+    {
+        if (FieldTool_IsOwned(i))
+            items[n++] = FieldTool_GetItem(i);
+    }
+    return n;
+}
+
 bool8 FieldTool_HasForMove(u16 move)
 {
     u8 i;
@@ -38,7 +57,7 @@ bool8 FieldTool_HasForMove(u16 move)
     for (i = 0; i < NUM_FIELD_TOOLS; i++)
     {
         if (sFieldToolMoves[i] == move)
-            return CheckBagHasItem(FieldTool_GetItem(i), 1);
+            return FieldTool_IsOwned(i);
     }
     return FALSE;
 }
@@ -59,17 +78,25 @@ u8 FieldTool_GetLeadMon(void)
     return PARTY_SIZE;
 }
 
-// Called on every Continue: saves from before the tools existed (or a bag that was
-// full when the tool was handed over) get the tool for every HM already received.
+// Called on every Continue. Saves from before the TOOL CASE hold the seven tools as separate key
+// items: take them all out (frees up to six slots, so the one-slot case always fits), then make
+// sure anyone who has received an HM has the case. A registered tool moves to the case.
 void FieldTool_GrantMissing(void)
 {
     u8 i;
+    bool8 anyHm = FALSE;
 
     for (i = 0; i < NUM_FIELD_TOOLS; i++)
     {
-        if (FlagGet(sFieldToolHmFlags[i]) && !CheckBagHasItem(FieldTool_GetItem(i), 1))
-            AddBagItem(FieldTool_GetItem(i), 1);
+        if (CheckBagHasItem(FieldTool_GetItem(i), 1))
+            RemoveBagItem(FieldTool_GetItem(i), 1);
+        if (FlagGet(sFieldToolHmFlags[i]))
+            anyHm = TRUE;
     }
+    if (anyHm && !CheckBagHasItem(ITEM_TOOL_CASE, 1))
+        AddBagItem(ITEM_TOOL_CASE, 1);
+    if (gSaveBlock1Ptr->registeredItem >= ITEM_LANTERN && gSaveBlock1Ptr->registeredItem <= ITEM_ASCENDER)
+        gSaveBlock1Ptr->registeredItem = CheckBagHasItem(ITEM_TOOL_CASE, 1) ? ITEM_TOOL_CASE : ITEM_NONE;
 }
 
 // The tool item that would do this move, or 0.

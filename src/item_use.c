@@ -12,6 +12,7 @@
 #include "field_player_avatar.h"
 #include "field_specials.h"
 #include "field_tools.h"
+#include "event_scripts.h"
 #include "script_pokemon_util.h"
 #include "field_weather.h"
 #include "fieldmap.h"
@@ -757,6 +758,28 @@ void FieldUseFunc_FieldTool(u8 taskId)
         PartyMenu_RunPostMenuFieldCallback();
         DestroyTask(taskId);
     }
+}
+
+// TOOL CASE: a list of the owned tools. Bag use leaves the bag first (like the rod/itemfinder);
+// SELECT use is already in the field. The menu script then calls ToolCase_UseSelected, which hands
+// the chosen tool to FieldUseFunc_FieldTool above, so badge checks and messages are unchanged.
+static void ItemUseOnFieldCB_ToolCase(u8 taskId)
+{
+    ScriptContext_SetupScript(EventScript_ToolCaseMenu);
+    DestroyTask(taskId);
+}
+
+void FieldUseFunc_ToolCase(u8 taskId)
+{
+    u16 tools[NUM_FIELD_TOOLS];
+
+    if (FieldTool_GetOwnedList(tools) == 0)
+    {
+        DisplayItemMessageInCurrentContext(taskId, gTasks[taskId].data[3], FONT_NORMAL, gText_ToolCaseEmpty);
+        return;
+    }
+    sItemUseOnFieldCB = ItemUseOnFieldCB_ToolCase;
+    SetUpItemUseOnFieldCallback(taskId);
 }
 
 static void CB2_OpenFlyMapFromFieldTool(void)

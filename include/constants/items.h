@@ -456,7 +456,10 @@
 #define ITEM_GOLD_BOTTLE_CAP 380 // one use: all six IVs become 31
 #define ITEM_SHINY_CHARM 381     // key item: triples shiny odds while owned
 
-#define ITEMS_COUNT 382
+// One key item that holds all seven HM field tools (ITEM_LANTERN..ITEM_ASCENDER stay defined for old saves; migrated away on Continue)
+#define ITEM_TOOL_CASE 382
+
+#define ITEMS_COUNT 383
 
 #define ITEM_TO_BERRY(itemId)(((itemId - FIRST_BERRY_INDEX) + 1))
 #define MAIL_NONE 0xFF

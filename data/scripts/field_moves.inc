@@ -341,15 +341,49 @@ EventScript_FailSweetScent::
 Text_LooksLikeNothingHere::
 	.string "Looks like there's nothing here…$"
 
-@ The KEY ITEMS pocket was full when an HM replacement tool was handed over (VAR_0x8000 = item).
-@ The tool is not lost: every Continue hands over the tool for each HM already received.
+@ givefieldtool (VAR_0x8005 = tool item). No case yet: hand over the TOOL CASE with the normal key item
+@ fanfare. Case already owned: just the fanfare. Either way then "The <TOOL> was added to the TOOL CASE."
+@ The case is one slot and FieldTool_GrantMissing frees six on Continue, so the bag is never full for it.
+EventScript_GiveFieldTool::
+	checkitem ITEM_TOOL_CASE
+	goto_if_eq VAR_RESULT, TRUE, EventScript_FieldToolCaseOwned
+	giveitem ITEM_TOOL_CASE
+	goto_if_eq VAR_RESULT, FALSE, EventScript_FieldToolNoRoom
+	bufferitemname STR_VAR_1, VAR_0x8005
+	msgbox Text_FieldToolAddedToCase
+	return
+
+EventScript_FieldToolCaseOwned::
+	bufferitemname STR_VAR_1, VAR_0x8005
+	playfanfare MUS_OBTAIN_KEY_ITEM
+	msgbox Text_FieldToolAddedToCase
+	waitfanfare
+	return
+
+Text_FieldToolAddedToCase::
+	.string "The {STR_VAR_1} was added to\n"
+	.string "the TOOL CASE.$"
+
+@ The KEY ITEMS pocket was full when the TOOL CASE was handed over. The case is not lost: every
+@ Continue hands it over once any HM has been received.
 EventScript_FieldToolNoRoom::
-	bufferitemname STR_VAR_1, VAR_0x8000
 	msgbox Text_FieldToolNoRoom
 	return
 
 Text_FieldToolNoRoom::
 	.string "Your KEY ITEMS pocket is full, so\n"
-	.string "the {STR_VAR_1} could not be given.\p"
+	.string "the TOOL CASE could not be given.\p"
 	.string "It is handed over the next time you\n"
 	.string "load your save, once there is room.$"
+
+@ Using the TOOL CASE (bag or SELECT): pick an owned tool, then FieldUseFunc_FieldTool runs it.
+EventScript_ToolCaseMenu::
+	special ToolCase_DrawMenu
+	waitstate
+	specialvar VAR_RESULT, ToolCase_UseSelected
+	goto_if_eq VAR_RESULT, FALSE, EventScript_ToolCaseMenuCancel
+	end
+
+EventScript_ToolCaseMenuCancel::
+	releaseall
+	end
