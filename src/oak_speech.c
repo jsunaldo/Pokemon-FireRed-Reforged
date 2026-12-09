@@ -53,7 +53,7 @@ EWRAM_DATA bool8 gOakSpeechHardMode = FALSE;
 
 // FireRed Legacy: randomizer toggle states while the intro menu is open
 // (rows 0-6; committed to gOakSpeechRandoSettings when START! is chosen).
-static EWRAM_DATA u8 sRandoToggles[13] = {};
+static EWRAM_DATA u8 sRandoToggles[14] = {};
 // GENS row: allowed-generation bitmask (bit0 Gen 1, bit1 Gen 2, bit2 Gen 3).
 static EWRAM_DATA u8 sRandoGens = 7;
 
@@ -1424,7 +1424,7 @@ static void Task_OakSpeechLegacy_ClearDifficultyWindows(u8 taskId)
 // FireRed Legacy: save-based randomizer chosen during the intro. A NO/YES
 // prompt, then a granular toggle screen; the result rides EWRAM globals and is
 // committed to save vars in NewGameInitData (after ClearSav1), like Hard Mode.
-static const u8 sText_Legacy_AskRandomizer[] = _("One more thing!\pI can shuffle which POKéMON\nappear across the world!\pEvery journey becomes unique\nto its save file.\pCare to try the RANDOMIZER?");
+static const u8 sText_Legacy_AskRandomizer[] = _("One more thing!\pYou can customize your\njourney: shuffle POKéMON,\pwild levels and more.\pCare to set up\nJOURNEY OPTIONS?");
 static const u8 sText_Legacy_RandoNo[] = _("NO");
 static const u8 sText_Legacy_RandoYes[] = _("YES");
 static const u8 sText_Legacy_RandoRandom[] = _("RANDOM");
@@ -1445,6 +1445,7 @@ enum
     RANDO_ROW_GENS,
     RANDO_ROW_SUPPLY,
     RANDO_ROW_TMS,
+    RANDO_ROW_WILDLVL,
     RANDO_ROW_START,
     NUM_RANDO_ROWS
 };
@@ -1461,6 +1462,9 @@ static const u8 sText_Legacy_RandoLegendPool[] = _("WILD LEGENDS");
 static const u8 sText_Legacy_RandoGens[] = _("GENS");
 static const u8 sText_Legacy_RandoSupply[] = _("SUPPLY MAN");
 static const u8 sText_Legacy_RandoTms[] = _("REUSABLE TMS");
+static const u8 sText_Legacy_RandoWildLvl[] = _("WILD LEVELS");
+static const u8 sText_Legacy_RandoAsIs[] = _("AS IS");
+static const u8 sText_Legacy_RandoScaled[] = _("SCALED");
 static const u8 sText_Legacy_RandoStart[] = _("START!");
 // Cycle order for the GENS row (bitmask values) and their labels.
 static const u8 sRandoGenCycle[] = {7, 1, 2, 4, 3, 5, 6};
@@ -1490,6 +1494,7 @@ static const u8 *const sRandoRowLabels[NUM_RANDO_ROWS] =
     [RANDO_ROW_GENS]     = sText_Legacy_RandoGens,
     [RANDO_ROW_SUPPLY]   = sText_Legacy_RandoSupply,
     [RANDO_ROW_TMS]      = sText_Legacy_RandoTms,
+    [RANDO_ROW_WILDLVL]  = sText_Legacy_RandoWildLvl,
     [RANDO_ROW_START]    = sText_Legacy_RandoStart,
 };
 
@@ -1530,7 +1535,7 @@ static const struct WindowTemplate sLegacyRandomizerWinTemplate =
 #define RANDO_VALUE_X        84   // start of the cleared value area (values are right-aligned to x=126)
 #define RANDO_NONE           0xFF
 
-static const u8 sText_Legacy_RandoPagePokemon[] = _("POKéMON");
+static const u8 sText_Legacy_RandoPagePokemon[] = _("RANDOM POKéMON");
 static const u8 sText_Legacy_RandoPageTrainers[] = _("TRAINERS");
 static const u8 sText_Legacy_RandoPageItems[] = _("FIELD ITEMS");
 static const u8 sText_Legacy_RandoPageRules[] = _("OPTIONS");
@@ -1555,7 +1560,7 @@ static const u8 sRandoPageRows[RANDO_NUM_PAGES][RANDO_PAGE_MAX_ROWS] = {
     {RANDO_ROW_TRAINERS, RANDO_ROW_BOSSES, RANDO_NONE, RANDO_NONE},
     {RANDO_ROW_ITEMS, RANDO_NONE, RANDO_NONE, RANDO_NONE},
     {RANDO_ROW_PER_SLOT, RANDO_ROW_SIMILAR, RANDO_ROW_LEGENDS, RANDO_ROW_GENS},
-    {RANDO_ROW_SUPPLY, RANDO_ROW_TMS, RANDO_NONE, RANDO_NONE},
+    {RANDO_ROW_SUPPLY, RANDO_ROW_TMS, RANDO_ROW_WILDLVL, RANDO_NONE},
 };
 static EWRAM_DATA u8 sRandoPage = 0;
 
@@ -1586,6 +1591,8 @@ static const u8 *RandoValueText(u8 row)
         return sRandoGenLabels[sRandoGens];
     case RANDO_ROW_PER_SLOT:
         return on ? sText_Legacy_RandoRandom : sText_Legacy_RandoOneToOne;
+    case RANDO_ROW_WILDLVL:
+        return on ? sText_Legacy_RandoScaled : sText_Legacy_RandoAsIs;
     case RANDO_ROW_SIMILAR:
     case RANDO_ROW_LEGENDS:
     case RANDO_ROW_SUPPLY:
@@ -1682,6 +1689,7 @@ static void Task_OakSpeechLegacy_HandleRandomizerYesNoInput(u8 taskId)
         sRandoToggles[RANDO_ROW_LEGENDS] = FALSE;
         sRandoToggles[RANDO_ROW_SUPPLY] = TRUE;
         sRandoToggles[RANDO_ROW_TMS] = TRUE;
+        sRandoToggles[RANDO_ROW_WILDLVL] = FALSE; // default AS IS
         sRandoGens = 7;
         gTasks[taskId].tRandoAccept = TRUE;
         break;
@@ -1792,6 +1800,8 @@ static void Task_OakSpeechLegacy_HandleRandomizerToggleInput(u8 taskId)
             settings |= RANDO_F_NO_SUPPLY;
         if (!sRandoToggles[RANDO_ROW_TMS])
             settings |= RANDO_F_SINGLE_USE_TMS;
+        if (sRandoToggles[RANDO_ROW_WILDLVL])
+            settings |= RANDO_F_SCALED_WILD;
         gOakSpeechRandoSettings = settings;
         gOakSpeechRandoSeed = ((u32)Random() << 16) | Random();
         gTasks[taskId].tRandoAccept = FALSE;

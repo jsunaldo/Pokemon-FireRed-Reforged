@@ -30,6 +30,9 @@
 // REUSABLE TMS row OFF: TMs are used up when taught, as in vanilla (exclude bit,
 // so old saves keep reusable TMs).
 #define RANDO_F_SINGLE_USE_TMS (1 << 13)
+// WILD LEVELS row set to SCALED: wild encounter levels are rescaled per region (see wild_encounter.c).
+// Not a content bit (not in RANDO_ACTIVE_MASK); clear = AS IS, so old saves are unchanged.
+#define RANDO_F_SCALED_WILD (1 << 14)
 #define RANDO_GEN_MASK      (RANDO_F_NO_GEN1 | RANDO_F_NO_GEN2 | RANDO_F_NO_GEN3)
 // Species-changing categories (items don't count for gens / National Dex).
 #define RANDO_SPECIES_MASK  (RANDO_F_WILD | RANDO_F_TRAINERS | RANDO_F_BOSSES | RANDO_F_GIFTS | RANDO_F_STATICS)
