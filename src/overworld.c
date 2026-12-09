@@ -2402,6 +2402,10 @@ void CB2_EnterFieldFromQuestLog(void)
     ResetSafariZoneFlag_();
     RepairSavedLocation();
     LoadSaveblockMapHeader();
+    // Continue with quest-log scenes ends here, not in CB2_ContinueSavedGame (QuestLog_StartFinalScene just
+    // re-read the save): run the same old-save upgrades. Both are idempotent.
+    Item_MigrateKeyPocket();
+    FieldTool_GrantMissing();
     LoadSaveblockObjEventScripts();
     UnfreezeObjectEvents();
     Overworld_ResetStateOnContinue();
