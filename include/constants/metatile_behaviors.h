@@ -87,6 +87,8 @@
 #define MB_DOWN_LEFT_STAIR_WARP 0x6F
 //
 #define MB_UNION_ROOM_WARP 0x71
+#define MB_WATER_SOUTH_ARROW_WARP 0x72 // HnS 0x6D: surfable, south arrow warp (Route 40 -> Route 41)
+#define MB_WATER_NORTH_ARROW_WARP 0x73 // HnS 0xEF: surfable, north arrow warp (Route 41 -> Route 40)
 //
 #define MB_COUNTER 0x80
 #define MB_BOOKSHELF 0x81

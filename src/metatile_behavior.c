@@ -10,6 +10,8 @@ static const bool8 sBehaviorSurfable[NUM_METATILE_BEHAVIORS] = {
     [MB_OCEAN_WATER]        = TRUE,
     [MB_UNUSED_WATER]       = TRUE,
     [MB_CYCLING_ROAD_WATER] = TRUE,
+    [MB_WATER_SOUTH_ARROW_WARP] = TRUE,
+    [MB_WATER_NORTH_ARROW_WARP] = TRUE,
     [MB_EASTWARD_CURRENT]   = TRUE,
     [MB_WESTWARD_CURRENT]   = TRUE,
     [MB_NORTHWARD_CURRENT]  = TRUE,
@@ -236,7 +238,7 @@ bool8 MetatileBehavior_IsWestArrowWarp(u8 metatileBehavior)
 
 bool8 MetatileBehavior_IsNorthArrowWarp(u8 metatileBehavior)
 {
-    if (metatileBehavior == MB_NORTH_ARROW_WARP)
+    if (metatileBehavior == MB_NORTH_ARROW_WARP || metatileBehavior == MB_WATER_NORTH_ARROW_WARP)
         return TRUE;
     else
         return FALSE;
@@ -244,7 +246,7 @@ bool8 MetatileBehavior_IsNorthArrowWarp(u8 metatileBehavior)
 
 bool8 MetatileBehavior_IsSouthArrowWarp(u8 metatileBehavior)
 {
-    if (metatileBehavior == MB_SOUTH_ARROW_WARP)
+    if (metatileBehavior == MB_SOUTH_ARROW_WARP || metatileBehavior == MB_WATER_SOUTH_ARROW_WARP)
         return TRUE;
     else
         return FALSE;

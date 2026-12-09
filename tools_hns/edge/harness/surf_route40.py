@@ -85,14 +85,18 @@ def run(mode):
     goal = lambda c: c[0] == 'CianwoodCity' and info(*c) == (0, False)
     path = plan(cur, goal)
     check('%s: static water path Route 40 -> Route 41 -> Cianwood exists (%s steps)' % (mode, len(path) if path else None), path is not None, '')
-    keys_on(); seen41 = False; ok = False; blocked = 0
+    keys_on(); same = 0; last = None; seen41 = False; ok = False; blocked = 0
     for i in range(600):
         s = S(); cur = (mname(s), s['x'], s['y'])
         if cur[0] == 'Route41' and not seen41:
             seen41 = True; shot(SH + '/route41_surfing_%s.png' % mode)
         if goal(cur): ok = True; break
+        same = same + 1 if cur == last else 0; last = cur
+        if same == 12:
+            t0_ = S()['tick']; time.sleep(1.0); log('STUCK diag', cur, 'tick', t0_, '->', S()['tick'], 'avatar flags', hex(peek(sym('gPlayerAvatar'), 8)[0]), 'raw', peek(sym('gPlayerAvatar'), 8).hex(), 'loc', jt.loc()); shot(SH + '/stuck_%s.png' % mode)
+        if same >= 20: break
         p = plan(cur, goal)
-        if i % 5 == 0: log('step', i, cur, 'remaining', len(p) if p else None, 'idle', s['idle'], 'battle', s['battle'], 'script', s['script'])
+        if i % 5 == 0 or (cur[0] == 'Route41' and i < 80): log('step', i, cur, 'remaining', len(p) if p else None, 'idle', s['idle'], 'battle', s['battle'], 'script', s['script'], 'surfing', surfing())
         if not p: log('replan failed at', cur); break
         d = p[0]
         if cur[0] == 'Route40' and cur[2] == 60: d = (0, 1)   # standing on the south water-arrow warp tile: press DOWN again to warp
