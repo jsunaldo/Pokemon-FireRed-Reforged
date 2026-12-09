@@ -1424,7 +1424,7 @@ static void Task_OakSpeechLegacy_ClearDifficultyWindows(u8 taskId)
 // FireRed Legacy: save-based randomizer chosen during the intro. A NO/YES
 // prompt, then a granular toggle screen; the result rides EWRAM globals and is
 // committed to save vars in NewGameInitData (after ClearSav1), like Hard Mode.
-static const u8 sText_Legacy_AskRandomizer[] = _("One more thing!\pI can shuffle which POKéMON\nappear across the world!\pEvery journey becomes unique\nto its save file.\pCare to try the RANDOMIZER?");
+static const u8 sText_Legacy_AskRandomizer[] = _("One more thing!\pYou can customize your\njourney: shuffle POKéMON,\pwild levels and more.\pCare to set up\nJOURNEY OPTIONS?");
 static const u8 sText_Legacy_RandoNo[] = _("NO");
 static const u8 sText_Legacy_RandoYes[] = _("YES");
 static const u8 sText_Legacy_RandoRandom[] = _("RANDOM");
@@ -1535,7 +1535,7 @@ static const struct WindowTemplate sLegacyRandomizerWinTemplate =
 #define RANDO_VALUE_X        84   // start of the cleared value area (values are right-aligned to x=126)
 #define RANDO_NONE           0xFF
 
-static const u8 sText_Legacy_RandoPagePokemon[] = _("POKéMON");
+static const u8 sText_Legacy_RandoPagePokemon[] = _("RANDOM POKéMON");
 static const u8 sText_Legacy_RandoPageTrainers[] = _("TRAINERS");
 static const u8 sText_Legacy_RandoPageItems[] = _("FIELD ITEMS");
 static const u8 sText_Legacy_RandoPageRules[] = _("OPTIONS");

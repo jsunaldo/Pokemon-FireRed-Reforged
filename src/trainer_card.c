@@ -1300,7 +1300,7 @@ static void PrintHardModeOnCard(void)
 // then the allowed gens (e.g. "13") when the gen filter excludes any.
 static void PrintRandomizerOnCard(void)
 {
-    static const u8 sText_Random[] = _("RANDOMIZER");
+    static const u8 sText_Random[] = _("JOURNEY");
     static const u8 sSettingLetters[] = _("WTBGLIESA");
     static const u16 sSettingBits[] =
     {
