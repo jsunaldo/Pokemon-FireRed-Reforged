@@ -879,8 +879,10 @@
 #include "constants/opponents_hoenn_people.h"
 #include "constants/opponents_np1.h"
 #include "constants/opponents_np2.h"
+// ids 2523..2538 are RESERVED for rematches (padded empty in gTrainers until used); the fled-Rockets pack starts at 2539
+#include "constants/opponents_rocket2.h"
 
 #define NUM_TRAINERS                             TRAINER_JOHTO_CORE_COUNT_END
-#define MAX_TRAINERS_COUNT                       (TRAINER_NP2_COUNT_END + 1) // gTrainers is padded to this; the pad entry sits at MAX-1, so it must be ONE PAST the last real id (np1 fix: with MAX == last id + 1 the pad entry overwrote the last trainer). Flag room exists to 2816 (ids 1792+ use ext.trainerFlags2)
+#define MAX_TRAINERS_COUNT                       (TRAINER_ROCKET2_COUNT_END + 1) // gTrainers is padded to this; the pad entry sits at MAX-1, so it must be ONE PAST the last real id (np1 fix: with MAX == last id + 1 the pad entry overwrote the last trainer). Flag room exists to 2816 (ids 1792+ use ext.trainerFlags2)
 
 #endif  // GUARD_CONSTANTS_OPPONENTS_H

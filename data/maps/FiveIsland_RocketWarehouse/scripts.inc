@@ -35,6 +35,16 @@ FiveIsland_RocketWarehouse_EventScript_Computer::
 	msgbox FiveIsland_RocketWarehouse_Text_ReportWithGraphsAndText, MSGBOX_SIGN
 	end
 
+@ v3 fled-Rockets pack: the desk beside the PC holds the shipping log. Once the warehouse is cleared it points at GOLDENROD and MAHOGANY.
+FiveIsland_RocketWarehouse_EventScript_ShippingLog::
+	goto_if_set FLAG_DEFEATED_ROCKETS_IN_WAREHOUSE, FiveIsland_RocketWarehouse_EventScript_ShippingLogRead
+	msgbox FiveIsland_RocketWarehouse_Text_ShippingPapersGuarded, MSGBOX_SIGN
+	end
+
+FiveIsland_RocketWarehouse_EventScript_ShippingLogRead::
+	msgbox FiveIsland_RocketWarehouse_Text_ShippingLog, MSGBOX_SIGN
+	end
+
 FiveIsland_RocketWarehouse_EventScript_Admin2Trigger::
 	lockall
 	applymovement LOCALID_WAREHOUSE_ADMIN2, Common_Movement_WalkInPlaceFasterLeft

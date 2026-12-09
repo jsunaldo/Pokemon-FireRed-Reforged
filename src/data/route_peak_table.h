@@ -1054,4 +1054,15 @@ static const struct RoutePeak sRoutePeaks[] = {
     {TRAINER_NP1_GRUNT_MAGMA_1, 26}, // H:UNMAPPED_TRAINER_NP1_GRUNT_MAGMA_1
     {TRAINER_NP1_GRUNT_MAGMA_2, 41}, // H:UNMAPPED_TRAINER_NP1_GRUNT_MAGMA_2
     {TRAINER_NP2_BASE_OWNER, 38}, // H:UNMAPPED_TRAINER_NP2_BASE_OWNER
+    {TRAINER_ROCKET2_WELL_GRUNT_A, 38}, // J:RocketFledWell
+    {TRAINER_ROCKET2_WELL_GRUNT_B, 38}, // J:RocketFledWell
+    {TRAINER_ROCKET2_WELL_GRUNT_C, 38}, // J:RocketFledWell
+    {TRAINER_ROCKET2_WELL_LEADER, 38}, // J:RocketFledWell
+    {TRAINER_ROCKET2_UG_STORAGE_A, 38}, // J:RocketFledUnderground
+    {TRAINER_ROCKET2_UG_STORAGE_B, 38}, // J:RocketFledUnderground
+    {TRAINER_ROCKET2_UG_SWITCH_A, 38}, // J:RocketFledUnderground
+    {TRAINER_ROCKET2_UG_SWITCH_B, 38}, // J:RocketFledUnderground
+    {TRAINER_ROCKET2_UG_TUNNEL_A, 38}, // J:RocketFledUnderground
+    {TRAINER_ROCKET2_UG_TUNNEL_B, 38}, // J:RocketFledUnderground
+    {TRAINER_ROCKET2_UG_LEADER, 38}, // J:RocketFledUnderground
 };
