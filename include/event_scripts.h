@@ -1192,6 +1192,7 @@ extern const u8 CableClub_Text_PleaseWaitBCancel[];
 // fldeff_flash
 extern const u8 EventScript_FldEffFlash[];
 extern const u8 EventScript_FieldToolAnnounce[];
+extern const u8 EventScript_ToolCaseMenu[];
 extern const u8 EventScript_FlyToolAnnounce[];
 
 // field_control_avatar

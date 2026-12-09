@@ -1323,11 +1323,11 @@ void Pokedude_InitTMCase(void)
 {
     sPokedudeBagBackup = AllocZeroed(sizeof(*sPokedudeBagBackup));
     memcpy(sPokedudeBagBackup->bagPocket_TMHM, gSaveBlock1Ptr->bagPocket_TMHM, sizeof(gSaveBlock1Ptr->bagPocket_TMHM));
-    memcpy(sPokedudeBagBackup->bagPocket_KeyItems, gSaveBlock1Ptr->bagPocket_KeyItems, sizeof(gSaveBlock1Ptr->bagPocket_KeyItems));
+    memcpy(sPokedudeBagBackup->bagPocket_KeyItems, gSaveBlock1Ptr->bagPocket_KeyItemsExt, sizeof(gSaveBlock1Ptr->bagPocket_KeyItemsExt));
     sPokedudeBagBackup->selectedRow = sTMCaseStaticResources.selectedRow;
     sPokedudeBagBackup->scrollOffset = sTMCaseStaticResources.scrollOffset;
     ClearItemSlots(gSaveBlock1Ptr->bagPocket_TMHM, ARRAY_COUNT(gSaveBlock1Ptr->bagPocket_TMHM));
-    ClearItemSlots(gSaveBlock1Ptr->bagPocket_KeyItems, ARRAY_COUNT(gSaveBlock1Ptr->bagPocket_KeyItems));
+    ClearItemSlots(gSaveBlock1Ptr->bagPocket_KeyItemsExt, ARRAY_COUNT(gSaveBlock1Ptr->bagPocket_KeyItemsExt));
     ResetTMCaseCursorPos();
     AddBagItem(ITEM_TM01, 1);
     AddBagItem(ITEM_TM03, 1);
@@ -1454,7 +1454,7 @@ static void Task_Pokedude_Run(u8 taskId)
         {
             // Restore the player's bag
             memcpy(gSaveBlock1Ptr->bagPocket_TMHM, sPokedudeBagBackup->bagPocket_TMHM, sizeof(gSaveBlock1Ptr->bagPocket_TMHM));
-            memcpy(gSaveBlock1Ptr->bagPocket_KeyItems, sPokedudeBagBackup->bagPocket_KeyItems, sizeof(gSaveBlock1Ptr->bagPocket_KeyItems));
+            memcpy(gSaveBlock1Ptr->bagPocket_KeyItemsExt, sPokedudeBagBackup->bagPocket_KeyItems, sizeof(gSaveBlock1Ptr->bagPocket_KeyItemsExt));
             DestroyListMenuTask(tListTaskId, NULL, NULL);
             sTMCaseStaticResources.selectedRow = sPokedudeBagBackup->selectedRow;
             sTMCaseStaticResources.scrollOffset = sPokedudeBagBackup->scrollOffset;

@@ -11,6 +11,9 @@
 #include "field_effect.h"
 #include "event_scripts.h"
 #include "item.h"
+#include "field_tools.h"
+#include "item_use.h"
+#include "item_menu.h"
 #include "constants/items.h"
 #include "constants/flags.h"
 #include "constants/songs.h"
@@ -1760,4 +1763,64 @@ u16 GetSelectedSeagallopListItem(void)
     if (gSpecialVar_Result >= numItems)
         return SCR_MENU_CANCEL;
     return items[gSpecialVar_Result];
+}
+
+// ---- TOOL CASE menu: the owned HM field tools (FIELD_MOVE order) + CANCEL.
+static EWRAM_DATA u16 sToolCaseItem = 0;
+
+void ToolCase_DrawMenu(void)
+{
+    u16 tools[NUM_FIELD_TOOLS];
+    u8 numTools, numItems, cursorWidth, windowId, width, i;
+    u16 textWidth, maxWidth;
+
+    gSpecialVar_Result = SCR_MENU_UNSET;
+    if (QL_AvoidDisplay(QL_DestroyAbortedDisplay) == TRUE)
+        return;
+
+    numTools = FieldTool_GetOwnedList(tools);
+    numItems = numTools + 1;
+    cursorWidth = GetMenuCursorDimensionByFont(FONT_NORMAL, 0);
+    maxWidth = GetStringWidth(FONT_NORMAL, gFameCheckerText_Cancel, 0);
+    for (i = 0; i < numTools; i++)
+    {
+        textWidth = GetStringWidth(FONT_NORMAL, ItemId_GetName(tools[i]), 0);
+        if (textWidth > maxWidth)
+            maxWidth = textWidth;
+    }
+    width = (cursorWidth + maxWidth + 7) / 8 + 1;
+    if (width < 9)
+        width = 9;
+    windowId = CreateWindowFromRect(28 - width, (NUM_FIELD_TOOLS + 1 - numItems) * 2, width, numItems * 2);
+    SetStdWindowBorderStyle(windowId, FALSE);
+    for (i = 0; i < numTools; i++)
+        AddTextPrinterParameterized(windowId, FONT_NORMAL, ItemId_GetName(tools[i]), cursorWidth, i * 16 + 2, TEXT_SKIP_DRAW, NULL);
+    AddTextPrinterParameterized(windowId, FONT_NORMAL, gFameCheckerText_Cancel, cursorWidth, numTools * 16 + 2, TEXT_SKIP_DRAW, NULL);
+    Menu_InitCursor(windowId, FONT_NORMAL, 0, 2, 16, numItems, 0);
+    CreateMCMenuInputHandlerTask(FALSE, numItems, windowId, MULTICHOICE_NONE);
+    ScheduleBgCopyTilemapToVram(0);
+}
+
+// Waits for the menu script to end, then runs the chosen tool through FieldUseFunc_FieldTool
+// (in-field mode: data[3] = 1), exactly like a registered key item.
+static void Task_ToolCaseUse(u8 taskId)
+{
+    if (ScriptContext_IsEnabled())
+        return;
+    gSpecialVar_ItemId = sToolCaseItem;
+    gTasks[taskId].data[3] = 1;
+    FieldUseFunc_FieldTool(taskId);
+}
+
+// VAR_RESULT = TRUE when a tool was picked (the script then just ends), FALSE for CANCEL / B.
+bool8 ToolCase_UseSelected(void)
+{
+    u16 tools[NUM_FIELD_TOOLS];
+    u8 numTools = FieldTool_GetOwnedList(tools);
+
+    if (gSpecialVar_Result >= numTools)
+        return FALSE;
+    sToolCaseItem = tools[gSpecialVar_Result];
+    CreateTask(Task_ToolCaseUse, 8);
+    return TRUE;
 }

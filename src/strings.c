@@ -187,6 +187,7 @@ const u8 gText_CrushHowManyStrVar1s[] = _("Crush how many\n{STR_VAR_1}(s)?");
 const u8 gText_ThrewAwayStrVar2StrVar1s[] = _("Threw away {STR_VAR_2}\n{STR_VAR_1}(s).");
 const u8 gText_ThrowAwayStrVar2OfThisItemQM[] = _("Throw away {STR_VAR_2} of\nthis item?");
 const u8 gText_OakForbidsUseOfItemHere[] = _("OAK: {PLAYER}!\nThis isn't the time to use that!{PAUSE_UNTIL_PRESS}");
+const u8 gText_ToolCaseEmpty[] = _("The case is empty.{PAUSE_UNTIL_PRESS}");
 const u8 gText_FieldToolCantUseHere[] = _("The {STR_VAR_1} can't be used here.{PAUSE_UNTIL_PRESS}");
 const u8 gText_FieldToolNeedsBadge[] = _("A new BADGE is needed before the\n{STR_VAR_1} can be used.{PAUSE_UNTIL_PRESS}");
 const u8 gText_CantDismountBike[] = _("You can't dismount your BIKE here.{PAUSE_UNTIL_PRESS}");

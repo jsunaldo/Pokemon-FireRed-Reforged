@@ -1824,10 +1824,12 @@
 	callstd STD_PUT_ITEM_AWAY
 	.endm
 
-	@ HM replacement key item (LANTERN, MACHETE, ...), handed over together with its HM.
+	@ HM replacement tool (LANTERN, MACHETE, ...), handed over together with its HM. Tools live in the
+	@ TOOL CASE key item: the case is given first if the player has none, then the tool is "added" to it
+	@ (owning a tool = its HM flag is set + owning the case). Clobbers VAR_0x8000/0x8001/0x8005/0x8007.
 	.macro givefieldtool item:req
-	giveitem \item
-	call_if_eq VAR_RESULT, FALSE, EventScript_FieldToolNoRoom
+	setorcopyvar VAR_0x8005, \item
+	call EventScript_GiveFieldTool
 	.endm
 
 	@ Prints the provided message after playing the fanfare music (can only be MUS_LEVEL_UP or MUS_OBTAIN_KEY_ITEM).

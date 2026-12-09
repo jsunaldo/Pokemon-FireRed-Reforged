@@ -74,6 +74,13 @@ struct
 // These will produce an error if a save struct is larger than the space
 // alloted for it in the flash.
 STATIC_ASSERT(sizeof(struct SaveBlock2) <= SECTOR_DATA_SIZE, SaveBlock2FreeSpace);
+// The 80-slot key pocket sits in the old unused_348C[400]: everything after it must not move.
+STATIC_ASSERT(offsetof(struct SaveBlock1, bagPocket_KeyItemsOld) == 0x3B8, KeyItemsOldOffset);
+STATIC_ASSERT(offsetof(struct SaveBlock1, bagPocket_KeyItemsExt) == 0x348C, KeyItemsExtOffset);
+STATIC_ASSERT(offsetof(struct SaveBlock1, unused_35CC) == 0x35CC, KeyItemsExtSize);
+STATIC_ASSERT(offsetof(struct SaveBlock1, ramScript) == 0x361C, RamScriptOffset);
+STATIC_ASSERT(offsetof(struct SaveBlock1, seen2) == 0x3A18, Seen2Offset);
+STATIC_ASSERT(sizeof(struct SaveBlock1) == 0x3D68, SaveBlock1Size);
 STATIC_ASSERT(sizeof(struct SaveBlock1) <= SECTOR_DATA_SIZE * (SECTOR_ID_SAVEBLOCK1_END - SECTOR_ID_SAVEBLOCK1_START + 1), SaveBlock1FreeSpace);
 STATIC_ASSERT(sizeof(struct PokemonStorage) <= SECTOR_DATA_SIZE * (SECTOR_ID_PKMN_STORAGE_END - SECTOR_ID_PKMN_STORAGE_START + 1), PokemonStorageFreeSpace);
 

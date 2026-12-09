@@ -489,6 +489,8 @@ gSpecials::
 	def_special FieldTool_BufferUsedMessage
 	def_special FieldTool_RunPostMenuCallback
 	def_special FieldTool_ClearAnnounce
+	def_special ToolCase_DrawMenu
+	def_special ToolCase_UseSelected
 	def_special IsGrassTypeInParty
 	def_special Tanoby_UpdateLetters
 	def_special Tanoby_CountLetters

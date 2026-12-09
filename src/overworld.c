@@ -5,6 +5,7 @@
 #include "credits.h"
 #include "event_data.h"
 #include "field_tools.h"
+#include "item.h"
 #include "event_object_movement.h"
 #include "event_scripts.h"
 #include "field_camera.h"
@@ -1754,6 +1755,8 @@ void CB2_ContinueSavedGame(void)
     ResetSafariZoneFlag_();
     RepairSavedLocation();
     LoadSaveblockMapHeader();
+    // Saves from before the 80-slot key pocket: move the old 30 slots over first (the tool case below needs room).
+    Item_MigrateKeyPocket();
     // Saves from before the HM replacement tools existed: hand over the tool for every HM already received.
     FieldTool_GrantMissing();
     // EWRAM is volatile: rebuild the randomizer permutation from the saved seed
