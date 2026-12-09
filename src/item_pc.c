@@ -550,6 +550,9 @@ static void ItemPc_ItemPrintFunc(u8 windowId, u32 itemId, u8 y)
     if (itemId != -2)
     {
         u16 quantity = ItemPc_GetItemQuantityBySlotId(itemId);
+        // 15-letter names (ABILITY CAPSULE, GOLD BOTTLE CAP) run into the "x1" column; a single one needs no count.
+        if (quantity == 1 && StringLength(ItemId_GetName(ItemPc_GetItemIdBySlotId(itemId))) > 13)
+            return;
         ConvertIntToDecimalStringN(gStringVar1, quantity, STR_CONV_MODE_RIGHT_ALIGN, 3);
         StringExpandPlaceholders(gStringVar4, gText_TimesStrVar1);
         ItemPc_AddTextPrinterParameterized(windowId, FONT_SMALL, gStringVar4, 110, y, 0, 0, 0xFF, 1);

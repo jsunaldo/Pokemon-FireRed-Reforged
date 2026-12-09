@@ -2494,6 +2494,7 @@ void DisplayPartyMenuStdMessage(u32 stringId)
             break;
         case PARTY_MSG_RESTORE_WHICH_MOVE:
         case PARTY_MSG_BOOST_PP_WHICH_MOVE:
+        case PARTY_MSG_BOTTLE_CAP_WHICH_STAT:
             *windowPtr = AddWindow(&sWhichMoveMsgWindowTemplate);
             break;
         default:
@@ -4764,6 +4765,109 @@ void ItemUseCB_PPUp(u8 taskId, TaskFunc func)
     DisplayPartyMenuStdMessage(PARTY_MSG_BOOST_PP_WHICH_MOVE);
     ShowMoveSelectWindow(gPartyMenu.slotId);
     gTasks[taskId].func = Task_HandleRestoreWhichMoveInput;
+}
+
+// ---- v3 Tanoby prize items ----------------------------------------------------------------------------------------------
+// ABILITY CAPSULE (reusable), BOTTLE CAP (one stat's IV -> 31), GOLD BOTTLE CAP (all IVs -> 31). Out of battle only.
+
+static void Tanoby_ItemWontHaveEffect(u8 taskId)
+{
+    gPartyMenuUseExitCallback = FALSE;
+    PlaySE(SE_SELECT);
+    DisplayPartyMenuMessage(gText_WontHaveEffect, TRUE);
+    ScheduleBgCopyTilemapToVram(2);
+    gTasks[taskId].func = Task_ClosePartyMenuAfterText;
+}
+
+static void Tanoby_ItemDone(u8 taskId, struct Pokemon *mon, bool8 consume, const u8 *text)
+{
+    gPartyMenuUseExitCallback = TRUE;
+    ItemUse_SetQuestLogEvent(QL_EVENT_USED_ITEM, mon, gSpecialVar_ItemId, 0xFFFF);
+    PlaySE(SE_USE_ITEM);
+    if (consume)
+        RemoveBagItem(gSpecialVar_ItemId, 1);
+    GetMonNickname(mon, gStringVar1);
+    StringExpandPlaceholders(gStringVar4, text);
+    DisplayPartyMenuMessage(gStringVar4, TRUE);
+    ScheduleBgCopyTilemapToVram(2);
+    gTasks[taskId].func = Task_ClosePartyMenuAfterText;
+}
+
+void ItemUseCB_AbilityCapsule(u8 taskId, TaskFunc func)
+{
+    struct Pokemon *mon = &gPlayerParty[gPartyMenu.slotId];
+
+    if (!TryAbilityCapsule(mon))
+    {
+        Tanoby_ItemWontHaveEffect(taskId);
+        return;
+    }
+    StringCopy(gStringVar2, gAbilityNames[GetMonAbility(mon)]);
+    Tanoby_ItemDone(taskId, mon, FALSE, gText_AbilityCapsuleDone); // reusable: never consumed
+}
+
+void ItemUseCB_GoldBottleCap(u8 taskId, TaskFunc func)
+{
+    struct Pokemon *mon = &gPlayerParty[gPartyMenu.slotId];
+
+    if (!TryGoldBottleCap(mon))
+    {
+        Tanoby_ItemWontHaveEffect(taskId);
+        return;
+    }
+    Tanoby_ItemDone(taskId, mon, TRUE, gText_GoldBottleCapDone);
+}
+
+static const u8 sBottleCapStatNames[NUM_BOTTLE_CAP_STATS][8] =
+{
+    [BOTTLE_CAP_HP]    = _("HP"),
+    [BOTTLE_CAP_ATK]   = _("ATTACK"),
+    [BOTTLE_CAP_DEF]   = _("DEFENSE"),
+    [BOTTLE_CAP_SPATK] = _("SP. ATK"),
+    [BOTTLE_CAP_SPDEF] = _("SP. DEF"),
+    [BOTTLE_CAP_SPEED] = _("SPEED"),
+};
+
+static void Task_HandleBottleCapStatInput(u8 taskId)
+{
+    s8 input = Menu_ProcessInput();
+    struct Pokemon *mon;
+
+    if (input == MENU_NOTHING_CHOSEN)
+        return;
+    if (input == MENU_B_PRESSED)
+    {
+        PlaySE(SE_SELECT);
+        ReturnToUseOnWhichMon(taskId);
+        return;
+    }
+    PartyMenuRemoveWindow(&sPartyMenuInternal->windowId[0]);
+    mon = &gPlayerParty[gPartyMenu.slotId];
+    if (!TryBottleCap(mon, input))
+    {
+        Tanoby_ItemWontHaveEffect(taskId);
+        return;
+    }
+    StringCopy(gStringVar2, sBottleCapStatNames[input]);
+    Tanoby_ItemDone(taskId, mon, TRUE, gText_BottleCapDone);
+}
+
+void ItemUseCB_BottleCap(u8 taskId, TaskFunc func)
+{
+    u8 i;
+    u8 windowId;
+
+    PlaySE(SE_SELECT);
+    DisplayPartyMenuStdMessage(PARTY_MSG_BOTTLE_CAP_WHICH_STAT);
+    sPartyMenuInternal->windowId[0] = windowId = AddWindow(&sBottleCapStatWindowTemplate);
+    DrawStdFrameWithCustomTileAndPalette(windowId, FALSE, 0x4F, 13);
+    for (i = 0; i < NUM_BOTTLE_CAP_STATS; i++)
+        AddTextPrinterParameterized(windowId, FONT_NORMAL, sBottleCapStatNames[i],
+                                    GetFontAttribute(FONT_NORMAL, FONTATTR_MAX_LETTER_WIDTH) + GetFontAttribute(FONT_NORMAL, FONTATTR_LETTER_SPACING),
+                                    (i * 16) + 2, TEXT_SKIP_DRAW, NULL);
+    Menu_InitCursor(windowId, FONT_NORMAL, 0, 2, 16, NUM_BOTTLE_CAP_STATS, FALSE);
+    ScheduleBgCopyTilemapToVram(2);
+    gTasks[taskId].func = Task_HandleBottleCapStatInput;
 }
 
 u16 ItemIdToBattleMoveId(u16 item)

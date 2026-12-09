@@ -435,6 +435,24 @@ void FieldUseFunc_RareCandy(u8 taskId)
     DoSetUpItemUseCallback(taskId);
 }
 
+void FieldUseFunc_AbilityCapsule(u8 taskId)
+{
+    gItemUseCB = ItemUseCB_AbilityCapsule;
+    DoSetUpItemUseCallback(taskId);
+}
+
+void FieldUseFunc_BottleCap(u8 taskId)
+{
+    gItemUseCB = ItemUseCB_BottleCap;
+    DoSetUpItemUseCallback(taskId);
+}
+
+void FieldUseFunc_GoldBottleCap(u8 taskId)
+{
+    gItemUseCB = ItemUseCB_GoldBottleCap;
+    DoSetUpItemUseCallback(taskId);
+}
+
 void FieldUseFunc_EvoItem(u8 taskId)
 {
     gItemUseCB = ItemUseCB_EvolutionStone;

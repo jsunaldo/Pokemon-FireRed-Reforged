@@ -450,7 +450,13 @@
 #define ITEM_HOENN_TICKET 376
 #define ITEM_CERULEAN_KEY 377 // Celio's key to the sealed CERULEAN CAVE door
 
-#define ITEMS_COUNT 378
+// v3 Tanoby Chambers prizes (Tanoby is their only source: not in any shop, item ball, or randomizer pool)
+#define ITEM_ABILITY_CAPSULE 378 // reusable: swaps a POKeMON between its two abilities
+#define ITEM_BOTTLE_CAP 379      // one use: one chosen IV becomes 31
+#define ITEM_GOLD_BOTTLE_CAP 380 // one use: all six IVs become 31
+#define ITEM_SHINY_CHARM 381     // key item: triples shiny odds while owned
+
+#define ITEMS_COUNT 382
 
 #define ITEM_TO_BERRY(itemId)(((itemId - FIRST_BERRY_INDEX) + 1))
 #define MAIL_NONE 0xFF

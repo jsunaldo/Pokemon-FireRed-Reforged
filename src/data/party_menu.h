@@ -494,6 +494,18 @@ static const struct WindowTemplate sMailReadTakeWindowTemplate =
     .baseBlock = 0x373,
 };
 
+// v3 Tanoby: BOTTLE CAP stat menu (6 rows)
+static const struct WindowTemplate sBottleCapStatWindowTemplate =
+{
+    .bg = 2,
+    .tilemapLeft = 18,
+    .tilemapTop = 3,
+    .width = 11,
+    .height = 13,
+    .paletteNum = 14,
+    .baseBlock = 0x2BF,
+};
+
 static const struct WindowTemplate sMoveSelectWindowTemplate =
 {
     .bg = 2,
@@ -629,6 +641,7 @@ static const u8 *const sActionStringTable[] =
     [PARTY_MSG_BOOST_PP_WHICH_MOVE]    = gText_BoostPp,
     [PARTY_MSG_DO_WHAT_WITH_ITEM]      = gText_DoWhatWithItem,
     [PARTY_MSG_DO_WHAT_WITH_MAIL]      = gText_DoWhatWithMail,
+    [PARTY_MSG_BOTTLE_CAP_WHICH_STAT]  = gText_BottleCapWhichStat,
 };
 
 static const u8 *const sDescriptionStringTable[] =

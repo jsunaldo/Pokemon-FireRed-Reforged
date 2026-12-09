@@ -5,3 +5,9 @@ SevenIsland_TanobyRuins_ScufibChamber_MapScripts::
 SevenIsland_TanobyRuins_ScufibChamber_OnTransition::
 	call EventScript_TryDarkenRuins
 	end
+
+SevenIsland_TanobyRuins_ScufibChamber_EventScript_Wall::
+	goto_if_unset FLAG_SYS_UNLOCKED_TANOBY_RUINS, Tanoby_EventScript_WallDark
+	setvar VAR_0x8004, 4
+	goto Tanoby_EventScript_WallScufib
+	end

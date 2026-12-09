@@ -255,14 +255,31 @@ static void GenerateWildMon(u16 species, u8 level, u8 slot, u8 area)
     }
 }
 
+// v3 Tanoby upgrade: bitmask (bit = letter index) of the Unown forms that live in chamber 0 (Monean) .. 6 (Viapois).
+u32 GetTanobyChamberLetterMask(u8 chamber)
+{
+    u32 mask = 0;
+    u8 slot;
+
+    for (slot = 0; slot < LAND_WILD_COUNT; slot++)
+        mask |= 1u << sUnownLetterSlots[chamber][slot];
+    return mask;
+}
+
 static u32 GenerateUnownPersonalityByLetter(u8 letter)
 {
     u32 personality;
-    do
+    u8 extra = GetShinyCharmExtraRolls(); // SHINY CHARM: up to 2 more tries for a shiny of this letter
+    for (;;)
     {
-        personality = (Random() << 16) | Random();
-    } while (GetUnownLetterByPersonalityLoByte(personality) != letter);
-    return personality;
+        do
+        {
+            personality = (Random() << 16) | Random();
+        } while (GetUnownLetterByPersonalityLoByte(personality) != letter);
+        if (extra == 0 || IsPersonalityShinyForPlayer(personality))
+            return personality;
+        extra--;
+    }
 }
 
 u8 GetUnownLetterByPersonalityLoByte(u32 personality)

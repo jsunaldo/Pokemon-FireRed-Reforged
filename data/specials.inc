@@ -490,4 +490,7 @@ gSpecials::
 	def_special FieldTool_RunPostMenuCallback
 	def_special FieldTool_ClearAnnounce
 	def_special IsGrassTypeInParty
+	def_special Tanoby_UpdateLetters
+	def_special Tanoby_CountLetters
+	def_special Tanoby_ChamberComplete
 gSpecialsEnd::

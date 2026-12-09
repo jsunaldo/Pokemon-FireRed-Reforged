@@ -1119,6 +1119,14 @@ static void SetInitialEggData(struct Pokemon *mon, u16 species, struct DayCare *
     u8 language;
 
     personality = daycare->offspringPersonality | (Random() << 16);
+    {
+        u8 extra = GetShinyCharmExtraRolls(); // SHINY CHARM: re-roll the free upper half (low half carries gender/ability)
+        while (extra != 0 && !IsPersonalityShinyForPlayer(personality))
+        {
+            personality = daycare->offspringPersonality | (Random() << 16);
+            extra--;
+        }
+    }
     CreateMon(mon, species, EGG_HATCH_LEVEL, USE_RANDOM_IVS, TRUE, personality, OT_ID_PLAYER_ID, 0);
     metLevel = 0;
     ball = ITEM_POKE_BALL;

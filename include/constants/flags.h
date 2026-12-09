@@ -2028,6 +2028,7 @@
 #include "constants/flags_hoenn_trainers.h"
 #include "constants/flags_hoenn_npcs.h"
 #include "constants/flags_hoenn_jirachi.h"
+#include "constants/flags_tanoby.h"
 #include "constants/flags_hoenn_legends.h"
 #include "constants/flags_np1.h"
 #include "constants/flags_np2.h"

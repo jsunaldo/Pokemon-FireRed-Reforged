@@ -121,6 +121,12 @@ BattleScript_TrainerBallBlock::
 	waitmessage B_WAIT_TIME_LONG
 	finishaction
 
+BattleScript_PhantomBallPass::
+	waitmessage B_WAIT_TIME_LONG
+	printstring STRINGID_PHANTOMBALLPASSED
+	waitmessage B_WAIT_TIME_LONG
+	finishaction
+
 BattleScript_GhostBallDodge::
 	waitmessage B_WAIT_TIME_LONG
 	printstring STRINGID_ITDODGEDBALL

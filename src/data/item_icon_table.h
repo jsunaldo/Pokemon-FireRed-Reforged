@@ -401,6 +401,10 @@ static const u32 *const sItemIconTable[ITEMS_COUNT + 1][2] =
     [ITEM_JOHTO_TICKET]   = {gItemIcon_SSTicket, gItemIconPalette_SSTicket},
     [ITEM_HOENN_TICKET]   = {gItemIcon_EonTicket, gItemIconPalette_EonTicket},
     [ITEM_CERULEAN_KEY]   = {gItemIcon_LiftKey, gItemIconPalette_Key},
+    [ITEM_ABILITY_CAPSULE]  = {gItemIcon_FullHeal, gItemIconPalette_AbilityCapsule},
+    [ITEM_BOTTLE_CAP]       = {gItemIcon_Nugget, gItemIconPalette_BottleCap},
+    [ITEM_GOLD_BOTTLE_CAP]  = {gItemIcon_Nugget, gItemIconPalette_GoldBottleCap},
+    [ITEM_SHINY_CHARM]      = {gItemIcon_StarPiece, gItemIconPalette_ShinyCharm},
     // Return to field arrow
     [ITEMS_COUNT]         = {gItemIcon_ReturnToFieldArrow, gItemIconPalette_ReturnToFieldArrow},
 };

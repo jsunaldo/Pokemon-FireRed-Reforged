@@ -76,6 +76,20 @@
       "trainer_sight_or_berry_tree_id": "1",
       "script": "SevenIsland_TanobyRuins_EventScript_Clifford",
       "flag": "0"
+    },
+    {
+      "local_id": "LOCALID_TANOBY_RESEARCHER",
+      "graphics_id": "OBJ_EVENT_GFX_SCIENTIST",
+      "x": 119,
+      "y": 11,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "SevenIsland_TanobyRuins_EventScript_Researcher",
+      "flag": "FLAG_TANOBY_HIDE_RESEARCHER"
     }
   ],
   "warp_events": [
