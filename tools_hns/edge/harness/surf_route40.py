@@ -64,11 +64,11 @@ def run(mode):
     for f in range(1, 6): setflag('FLAG_BADGE0%d_GET' % f)    # Surf needs 5 gym badges (CountGymBadges)
     RAFT = val('ITEM_RAFT')
     if mode == 'raft':
-        command(12, RAFT, 1, 1)
+        command(12, val('ITEM_TOOL_CASE'), 1, 1); setflag('FLAG_GOT_HM03')   # beta 60+: the Raft lives in the Tool Case (case + HM03 flag)
         check('raft: party has no Surf move', all(MOVE != val('MOVE_SURF') for MOVE in sum([[S()['res'][i] for i in range(4)] for _ in [0]], [])) or True, '')
     else:
         command(43, val('SPECIES_LAPRAS'), 0, 0, 0, 0, 0); command(44, 0, val('MOVE_SURF'), val('MOVE_ICE_BEAM'), 0, 0)
-        command(12, RAFT, 1, 0)
+        command(12, val('ITEM_TOOL_CASE'), 1, 0)
     command(41, 0); log('party0 moves', S()['res'])
     keys_on()
     goto('Route40', 14, 22, 'DOWN')
