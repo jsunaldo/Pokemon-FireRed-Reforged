@@ -19,6 +19,12 @@ open('src/overworld.c','w').write(s)
 s=open('src/battle_main.c').read()
 s=s.replace('static u8 CreateNPCTrainerParty(struct Pokemon *party, u16 trainerNum)','u8 CreateNPCTrainerParty(struct Pokemon *party, u16 trainerNum)')
 open('src/battle_main.c','w').write(s)
+s=open('src/battle_controller_player.c').read()
+s=s.replace('static void HandleInputChooseAction(void)\n{','extern u16 gJTBall; // test clone only: throw this ball item (set by the harness) instead of using the menus\nstatic void HandleInputChooseAction(void)\n{',1)
+s=s.replace('    if (JOY_NEW(A_BUTTON))\n    {\n        PlaySE(SE_SELECT);\n\n        switch (gActionSelectionCursor[gActiveBattler])','    if (gJTBall)\n        gActionSelectionCursor[gActiveBattler] = 1;\n    if (JOY_NEW(A_BUTTON) || gJTBall)\n    {\n        PlaySE(SE_SELECT);\n\n        switch (gActionSelectionCursor[gActiveBattler])',1)
+s=s.replace('    gBattlerControllerFuncs[gActiveBattler] = OpenBagAndChooseItem;\n    gBattlerInMenuId = gActiveBattler;','    gBattlerControllerFuncs[gActiveBattler] = OpenBagAndChooseItem;\n    if (gJTBall)\n    {\n        gSpecialVar_ItemId = gJTBall; gJTBall = 0;\n        gBattlerControllerFuncs[gActiveBattler] = CompleteWhenChoseItem;\n    }\n    gBattlerInMenuId = gActiveBattler;',1)
+assert 'gJTBall' in s and s.count('gJTBall')>=5
+open('src/battle_controller_player.c','w').write(s)
 PY
 DEVKITARM=/opt/devkitpro/devkitARM make modern -j8 > $H/build.log 2>&1
 grep -n "error" $H/build.log | head || true

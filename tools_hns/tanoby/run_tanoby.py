@@ -65,10 +65,50 @@ def reset_state():
     command(73); command(1); setflag('FLAG_SYS_UNLOCKED_TANOBY_RUINS') if False else None
 def fillbag(target): command(75, val(target)); return S()['res'][0]
 def emptybag(target): command(76, val(target)); return S()['res'][0]
-def tr_flag(): command(17, val('TRAINER_TANOBY_PHANTOM_ENTEI')); return S()['res'][2]
+_SYMN = {}
+def esym(n):
+    if n not in _SYMN: _SYMN[n] = jt.sym(n)
+    return _SYMN[n]
+def pcount(): return peek(esym('gPlayerPartyCount'), 1)[0]
+def battle_type():
+    lv = peek(GJT + 120, 8); return lv[0] | lv[1] << 8 | lv[2] << 16 | lv[3] << 24
+def trainer_opp():
+    lv = peek(GJT + 120, 8); return lv[4] | lv[5] << 8
+def btext():
+    out = ''
+    for c in peek(esym('gDisplayedStringBattle'), 200):
+        if c == 0xFF: break
+        out += jt._CM.get(c, '?')
+    return out
+def wait_text(sub, timeout=30):
+    t0 = time.time()
+    while time.time() - t0 < timeout:
+        if sub in btext(): return True
+        time.sleep(0.25)
+    return False
+def throw(item):
+    """Wait for the action menu, then make the (clone-only) battle controller throw `item` through the real Cmd_handleballthrow path."""
+    t0 = time.time()
+    while 'What will' not in btext() and time.time() - t0 < 90:
+        tap(A, 0.15); time.sleep(0.4)
+    time.sleep(0.3)
+    poke(esym('gJTBall'), val(item).to_bytes(2, 'little'))
+def run_away():
+    t0 = time.time(); ok = 0; time.sleep(2)
+    while time.time() - t0 < 120:
+        s = S()
+        if s['idle'] and not s['battle']:
+            ok += 1
+            if ok >= 4: break
+            time.sleep(0.4); continue
+        ok = 0
+        tap(DOWN, 0.15); tap(RIGHT, 0.15); tap(A, 0.5); time.sleep(0.5)
+    return S()
 
 def body():
     story0 = [flag(f) for f in STORY]
+    for t in ['TRAINER_RUIN_MANIAC_BRANDON', 'TRAINER_RUIN_MANIAC_BENJAMIN', 'TRAINER_PAINTER_EDNA', 'TRAINER_GENTLEMAN_CLIFFORD']:
+        command(18, val(t))      # the exterior's trainers would otherwise spot the player at (120,11) and start a battle mid-test
     # ---- 0. static facts
     reset_state()
     # ---- 1. before the Tanoby Key
@@ -169,18 +209,37 @@ def body():
     ok, info = walk_to(VIA, {(11, 9)}, maxsteps=120)
     s = S(); check('phantom_reachable_on_foot', ok and (s['x'], s['y']) == (11, 9), '%s at (%d,%d)' % (info, s['x'], s['y']))
     command(3, FACE['UP']); time.sleep(0.5); shot(os.path.join(SHOTS, 'phantom_entei_on_map.png'))
-    # lose first: phantom stays, no ash
-    poke(GKEYS, (0x4000).to_bytes(2, 'little'))
+    # battle 1: wild Entei Lv 70, every ball (Master Ball too) passes through, then run away: the phantom stays
+    give('ITEM_MASTER_BALL', 2); give('ITEM_POKE_BALL', 2)
     tap(A, 0.2); t0 = time.time(); s = S()
     while not s['battle'] and time.time() - t0 < 60:
         tap(A, 0.2); s = S()
     check('phantom_battle_starts', s['battle'] == 1, '')
-    time.sleep(3.0); s = S(); lv = peek(GJT + 120, 8); btf = lv[0] | lv[1] << 8 | lv[2] << 16 | lv[3] << 24; opp = lv[4] | lv[5] << 8
-    check('phantom_is_trainer_battle', bool(btf & 8) and opp == val('TRAINER_TANOBY_PHANTOM_ENTEI'), 'battleType=%#x opponent=%d' % (btf, opp))
+    time.sleep(3.0); s = S(); btf = battle_type(); 
+    check('phantom_is_wild_battle', not (btf & 8), 'battleType=%#x opponent=%d' % (btf, trainer_opp()))
     check('phantom_species_level', s['eSp'][0] == val('SPECIES_ENTEI') and s['eFirst'][0] == 70 and s['eSp'][1] == 0, 'sp=%s lv=%s' % (s['eSp'][:2], s['eFirst'][:2]))
-    poke(GKEYS, (0).to_bytes(2, 'little'))
     shot(os.path.join(SHOTS, 'phantom_battle_start.png'))
+    pc0 = pcount()
+    for k, ball in enumerate(['ITEM_MASTER_BALL', 'ITEM_POKE_BALL']):
+        throw(ball)
+        okmsg = wait_text('passed right through', 25)
+        if k == 0:
+            for _ in range(8):
+                time.sleep(0.4); shot(os.path.join(SHOTS, 'phantom_ball_passed_through.png'))
+                from PIL import Image
+                if Image.open(os.path.join(SHOTS, 'phantom_ball_passed_through.png')).convert('L').getextrema()[1] > 60 and 'passed right' in btext(): break
+        s = S()
+        check('phantom_%s_fails' % ball.split('_')[1].lower(), okmsg and s['battle'] == 1 and s['eSp'][0] == val('SPECIES_ENTEI'), 'text %r battle=%d enemy=%d' % (okmsg, s['battle'], s['eSp'][0]))
+    check('phantom_not_caught_party_unchanged', pcount() == pc0, 'party %d -> %d' % (pc0, pcount()))
+    run_away()
+    check('phantom_run_allowed_phantom_stays', flag('FLAG_TANOBY_HIDE_PHANTOM') == 0 and flag('FLAG_TANOBY_PHANTOM_DEFEATED') == 0, '')
+    check('phantom_battle_flag_cleared_after_run', flag('FLAG_TANOBY_PHANTOM_BATTLE') == 0, '')
+    # battle 2: lose -> whiteout, phantom stays, no ash
+    goto(VIA, 11, 9, 'UP')
     poke(GKEYS, (0x4000).to_bytes(2, 'little'))
+    tap(A, 0.2); t0 = time.time(); s = S()
+    while not s['battle'] and time.time() - t0 < 60:
+        tap(A, 0.2); s = S()
     t0 = time.time()
     while time.time() - t0 < 120:
         s = S()
@@ -189,10 +248,11 @@ def body():
     poke(GKEYS, (0).to_bytes(2, 'little')); settle()
     s = S()
     check('lose_whiteout_leaves_chamber', mapname(s['group'], s['num']) != VIA, mapname(s['group'], s['num']))
-    check('lose_phantom_stays', flag('FLAG_TANOBY_PHANTOM_DEFEATED') == 0 and tr_flag() == 0 and count('ITEM_SACRED_ASH') == 0, '')
+    check('lose_phantom_stays', flag('FLAG_TANOBY_PHANTOM_DEFEATED') == 0 and count('ITEM_SACRED_ASH') == 0, '')
     command(1); setflag('FLAG_SYS_UNLOCKED_TANOBY_RUINS')   # restore full-health party after the white-out
     goto(VIA, 11, 14)
     check('lose_phantom_still_visible', flag('FLAG_TANOBY_HIDE_PHANTOM') == 0, '')
+    check('lose_stale_battle_flag_cleared_on_reentry', flag('FLAG_TANOBY_PHANTOM_BATTLE') == 0, '')
     # win
     goto(VIA, 11, 9, 'UP')
     talk_to_battle = talk()
@@ -203,7 +263,7 @@ def body():
         if s['idle'] and not s['battle'] and s['magic'] == 0x4A545354: break
         time.sleep(0.4)
     autopilot(False); settle()
-    check('win_defeated_flag', flag('FLAG_TANOBY_PHANTOM_DEFEATED') == 1 and tr_flag() == 1, '')
+    check('win_defeated_flag', flag('FLAG_TANOBY_PHANTOM_DEFEATED') == 1 and flag('FLAG_TANOBY_PHANTOM_BATTLE') == 0, '')
     check('win_phantom_removed', flag('FLAG_TANOBY_HIDE_PHANTOM') == 1, '')
     check('win_ash_ball_visible_not_given', flag('FLAG_TANOBY_HIDE_ASH') == 0 and count('ITEM_SACRED_ASH') == 0, 'hide_ash=%d ash=%d' % (flag('FLAG_TANOBY_HIDE_ASH'), count('ITEM_SACRED_ASH')))
     shot(os.path.join(SHOTS, 'phantom_won_ash_ball.png'))
@@ -215,6 +275,18 @@ def body():
     goto(EXT, 120, 12); goto(VIA, 11, 14)
     check('reenter_phantom_gone_ash_gone', flag('FLAG_TANOBY_HIDE_PHANTOM') == 1 and flag('FLAG_TANOBY_HIDE_ASH') == 1, '')
     check('story_flags_untouched', [flag(f) for f in STORY] == story0, '%s -> %s' % (story0, [flag(f) for f in STORY]))
+    # a normal wild battle afterwards can still catch (flag cleared): real ball throw at a wild Unown hits the catch hook
+    set_letters(0); give('ITEM_MASTER_BALL', 2); goto(EXT, 120, 12, 'UP')
+    command(74, L['J'], 45); t0 = time.time()
+    while not S()['battle'] and time.time() - t0 < 30: time.sleep(0.3)
+    throw('ITEM_MASTER_BALL')
+    t0 = time.time()
+    while time.time() - t0 < 90:
+        s = S()
+        if s['idle'] and not s['battle'] and s['magic'] == 0x4A545354: break
+        tap(B, 0.3)
+    settle()
+    check('normal_wild_battle_catch_works', letters() == bits(L['J']), 'letters=%#x (expect %#x)' % (letters(), bits(L['J'])))
     # ---- 7. save / reload
     set_letters(bits(*range(28)) & ~bits(5, 17)); setflag('FLAG_TANOBY_REWARD_7'); setflag('FLAG_TANOBY_REWARD_14'); setflag('FLAG_TANOBY_PRIZE_RIXY')
     before = {f: flag(f) for f in ALLFLAGS}; fld = letters(); sash = count('ITEM_SACRED_ASH')

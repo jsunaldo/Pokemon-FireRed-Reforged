@@ -1,4 +1,4 @@
-// v3 Tanoby Chambers upgrade (branch v3-tanoby). FLAG_EXT_GENERAL(2007..2030) and VAR_EXT(234..235) only.
+// v3 Tanoby Chambers upgrade (branch v3-tanoby). FLAG_EXT_GENERAL(2007..2022) and VAR_EXT(234..235) only.
 // Unown letters obtained: a 28-bit field, bit n = letter n (A=0 .. Z=25, !=26, ?=27, the same index as GET_UNOWN_LETTER).
 //   VAR_TANOBY_LETTERS_LO = letters 0-15 (bits 0-15), VAR_TANOBY_LETTERS_HI = letters 16-27 (bits 0-11).
 #define VAR_TANOBY_LETTERS_LO         VAR_EXT(234)
@@ -24,3 +24,4 @@
 #define FLAG_TANOBY_HIDE_PHANTOM      FLAG_EXT_GENERAL(2019) // set = hidden (recomputed by the chamber's OnTransition)
 #define FLAG_TANOBY_PHANTOM_DEFEATED  FLAG_EXT_GENERAL(2020) // battle won; the SACRED ASH ball appears
 #define FLAG_TANOBY_HIDE_ASH          FLAG_EXT_GENERAL(2021) // set = SACRED ASH ball hidden / already picked up
+#define FLAG_TANOBY_PHANTOM_BATTLE    FLAG_EXT_GENERAL(2022) // set only while the phantom battle runs: every ball throw fails (no catch)

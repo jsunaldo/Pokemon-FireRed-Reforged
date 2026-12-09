@@ -9503,7 +9503,18 @@ static void Cmd_handleballthrow(void)
     gActiveBattler = gBattlerAttacker;
     gBattlerTarget = gBattlerAttacker ^ BIT_SIDE;
 
-    if (gBattleTypeFlags & BATTLE_TYPE_GHOST)
+    // v3 Tanoby phantom Entei: every ball (Master Ball too) passes through. The flag is set only around the scripted battle; a white-out
+    // never returns to the script to clear it, so the guard also needs the Viapois Chamber + a wild Entei (and the chamber clears it on entry).
+    if (FlagGet(FLAG_TANOBY_PHANTOM_BATTLE)
+     && gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_SEVEN_ISLAND_TANOBY_RUINS_VIAPOIS_CHAMBER)
+     && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_SEVEN_ISLAND_TANOBY_RUINS_VIAPOIS_CHAMBER)
+     && gBattleMons[gBattlerTarget].species == SPECIES_ENTEI)
+    {
+        BtlController_EmitBallThrowAnim(BUFFER_A, BALL_GHOST_DODGE);
+        MarkBattlerForControllerExec(gActiveBattler);
+        gBattlescriptCurrInstr = BattleScript_PhantomBallPass;
+    }
+    else if (gBattleTypeFlags & BATTLE_TYPE_GHOST)
     {
         BtlController_EmitBallThrowAnim(BUFFER_A, BALL_GHOST_DODGE);
         MarkBattlerForControllerExec(gActiveBattler);

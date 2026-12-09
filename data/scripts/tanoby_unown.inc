@@ -244,15 +244,30 @@ SevenIsland_TanobyRuins_ViapoisChamber_EventScript_Phantom::
 	lock
 	faceplayer
 	msgbox Tanoby_Text_PhantomGathered
-	playmoncry SPECIES_ENTEI, CRY_MODE_NORMAL
+	setwildbattle SPECIES_ENTEI, 70
+	waitse
+	playmoncry SPECIES_ENTEI, CRY_MODE_ENCOUNTER
 	waitmoncry
-	trainerbattle_no_intro TRAINER_TANOBY_PHANTOM_ENTEI, Tanoby_Text_PhantomDefeat
+	delay 20
+	setflag FLAG_TANOBY_PHANTOM_BATTLE
+	setflag FLAG_SYS_SPECIAL_WILD_BATTLE
+	special StartLegendaryBattle
+	waitstate
+	clearflag FLAG_SYS_SPECIAL_WILD_BATTLE
+	clearflag FLAG_TANOBY_PHANTOM_BATTLE
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_ne VAR_RESULT, B_OUTCOME_WON, SevenIsland_TanobyRuins_ViapoisChamber_EventScript_PhantomStays
 	setflag FLAG_TANOBY_PHANTOM_DEFEATED
 	msgbox Tanoby_Text_PhantomGone
 	removeobject LOCALID_TANOBY_PHANTOM
 	clearflag FLAG_TANOBY_HIDE_ASH
 	addobject LOCALID_TANOBY_ASH
 	msgbox Tanoby_Text_PhantomLeftSomething
+	release
+	end
+
+@ Ran away or teleported out: the phantom stays. (A loss never returns here: the party whites out.)
+SevenIsland_TanobyRuins_ViapoisChamber_EventScript_PhantomStays::
 	release
 	end
 
@@ -399,9 +414,6 @@ Tanoby_Text_WallNoRoom::
 Tanoby_Text_PhantomGathered::
 	.string "The UNOWN gathered...\p"
 	.string "and formed the shape of ENTEI!$"
-
-Tanoby_Text_PhantomDefeat::
-	.string "...$"
 
 Tanoby_Text_PhantomGone::
 	.string "The phantom ENTEI dissolved into\n"

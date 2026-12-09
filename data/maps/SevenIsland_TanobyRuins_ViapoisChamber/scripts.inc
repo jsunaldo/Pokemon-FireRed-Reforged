@@ -9,6 +9,7 @@ SevenIsland_TanobyRuins_ViapoisChamber_OnTransition::
 	end
 
 SevenIsland_TanobyRuins_ViapoisChamber_EventScript_SetPhantomFlags::
+	clearflag FLAG_TANOBY_PHANTOM_BATTLE @ stale after a white-out mid-battle
 	goto_if_unset FLAG_SYS_UNLOCKED_TANOBY_RUINS, SevenIsland_TanobyRuins_ViapoisChamber_EventScript_HidePhantom
 	goto_if_unset FLAG_TANOBY_ALL_LETTERS, SevenIsland_TanobyRuins_ViapoisChamber_EventScript_HidePhantom
 	goto_if_set FLAG_TANOBY_PHANTOM_DEFEATED, SevenIsland_TanobyRuins_ViapoisChamber_EventScript_PhantomBeaten

@@ -98,7 +98,6 @@ static bool8 IsBossTrainerClass(u8 trainerClass)
     case TRAINER_CLASS_AQUA_LEADER: // repurposed as Janine's NINJA class
     case TRAINER_CLASS_NURSE:       // secret postgame boss Nurse Joy
     case TRAINER_CLASS_OFFICER:     // secret postgame boss Officer Jenny
-    case TRAINER_CLASS_UNOWN:       // Tanoby phantom Entei
     case TRAINER_CLASS_NAVEL_MAXIE_ARCHIE: // Navel Rock summit double battle
     case TRAINER_CLASS_BRENDAN_MAY:        // Birch lab tag battle
         return TRUE;

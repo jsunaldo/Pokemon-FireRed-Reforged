@@ -50,6 +50,7 @@ struct JT
 };
 struct JT gJT;
 u16 gJTKeys, gJTTap;
+u16 gJTBall; // clone-only: ball item to throw at the next action selection (0 = off)
 static u8 sWasBattle;
 
 static void Setup(void)

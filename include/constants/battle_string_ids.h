@@ -386,7 +386,9 @@
 #define STRINGID_TRAINER1MON1AND2COMEBACK 385
 #define STRINGID_MAGMAARMORACTIVATED 386 // FRLG Legacy: Magma Armor water-resist message
 
-#define BATTLESTRINGS_COUNT     387
+#define STRINGID_PHANTOMBALLPASSED 387 // v3 Tanoby phantom Entei
+
+#define BATTLESTRINGS_COUNT     388
 
 // This is the string id that gBattleStringsTable starts with.
 // String ids before this (e.g. STRINGID_INTROMSG) are not in the table,
