@@ -25,7 +25,7 @@ ROOT = Path(__file__).resolve().parent.parent
 OUTDOOR = {"MAP_TYPE_ROUTE", "MAP_TYPE_TOWN", "MAP_TYPE_CITY", "MAP_TYPE_OCEAN_ROUTE"}
 VANILLA_PRIMARY = {"gTileset_General", "gTileset_Building", "gTileset_GeneralSpace"}
 NUM_PRIMARY = 640
-SURF_BEHAVIORS = {0x10, 0x11, 0x12, 0x13, 0x15, 0x1A, 0x1B}
+SURF_BEHAVIORS = {0x10, 0x11, 0x12, 0x13, 0x15, 0x1A, 0x1B, 0x72, 0x73}   # 0x72 / 0x73 = water arrow warps (surfable)
 # (map, side) pairs whose HnS connection is not ported yet (the target map is being ported by another agent).  Hits on these sides print a
 # WARN instead of failing.  Port agents: delete the entry once the connection is restored in the map.json.
 PENDING_PORT = {

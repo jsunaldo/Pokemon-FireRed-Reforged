@@ -1,0 +1,64 @@
+09:45:12 mGBA pid 21549 port 2362
+09:45:41 PASS raft: party has no Surf move 
+09:45:41 party0 moves [58, 58, 58, 58, 150, 100, 6, 0]
+09:45:44 PASS raft: standing on Route 40 beach (14,22) facing water 
+09:45:47 PASS raft: Surf starts from the beach (gPlayerAvatar SURFING) pos (14, 23)
+09:45:48 PASS raft: static water path Route 40 -> Route 41 -> Cianwood exists (116 steps) 
+09:45:49 step 0 ('Route40', 14, 23) remaining 116 idle 0 battle 0 script 1 surfing True
+09:46:06 step 5 ('Route40', 12, 23) remaining 114 idle 1 battle 0 script 0 surfing True
+09:46:10 step 10 ('Route40', 12, 28) remaining 109 idle 1 battle 0 script 0 surfing True
+09:46:19 step 15 ('Route40', 12, 33) remaining 104 idle 1 battle 0 script 0 surfing True
+09:46:32 step 20 ('Route40', 12, 38) remaining 99 idle 1 battle 0 script 0 surfing True
+09:46:36 step 25 ('Route40', 12, 43) remaining 94 idle 1 battle 0 script 0 surfing True
+09:46:53 step 30 ('Route40', 12, 48) remaining 89 idle 1 battle 0 script 0 surfing True
+09:46:57 step 35 ('Route40', 12, 53) remaining 84 idle 1 battle 0 script 0 surfing True
+09:47:02 step 40 ('Route40', 12, 58) remaining 79 idle 1 battle 0 script 0 surfing True
+09:47:04 step 43 ('Route41', 37, 12) remaining 77 idle 1 battle 0 script 0 surfing True
+09:47:05 step 44 ('Route41', 37, 13) remaining 76 idle 1 battle 0 script 0 surfing True
+09:47:06 step 45 ('Route41', 37, 13) remaining 76 idle 1 battle 0 script 0 surfing True
+09:47:07 step 46 ('Route41', 36, 13) remaining 75 idle 1 battle 0 script 0 surfing True
+09:47:07 step 47 ('Route41', 35, 13) remaining 74 idle 1 battle 0 script 0 surfing True
+09:47:08 step 48 ('Route41', 35, 13) remaining 74 idle 1 battle 0 script 0 surfing True
+09:47:09 step 49 ('Route41', 35, 14) remaining 73 idle 1 battle 0 script 0 surfing True
+09:47:10 step 50 ('Route41', 35, 15) remaining 72 idle 1 battle 0 script 0 surfing True
+09:47:11 step 51 ('Route41', 35, 15) remaining 72 idle 1 battle 0 script 0 surfing True
+09:47:11 step 52 ('Route41', 34, 15) remaining 71 idle 1 battle 0 script 0 surfing True
+09:47:12 step 53 ('Route41', 33, 15) remaining 70 idle 1 battle 0 script 0 surfing True
+09:47:13 step 54 ('Route41', 33, 15) remaining 70 idle 1 battle 0 script 0 surfing True
+09:47:14 step 55 ('Route41', 33, 16) remaining 69 idle 1 battle 0 script 0 surfing True
+09:47:15 step 56 ('Route41', 33, 16) remaining 69 idle 1 battle 0 script 0 surfing True
+09:47:16 step 57 ('Route41', 32, 16) remaining 68 idle 1 battle 0 script 0 surfing True
+09:47:16 step 58 ('Route41', 31, 16) remaining 67 idle 1 battle 0 script 0 surfing True
+09:47:17 step 59 ('Route41', 30, 16) remaining 66 idle 1 battle 0 script 0 surfing True
+09:47:18 step 60 ('Route41', 29, 16) remaining 65 idle 1 battle 0 script 0 surfing True
+09:47:19 step 61 ('Route41', 28, 16) remaining 64 idle 1 battle 0 script 0 surfing True
+09:47:20 step 62 ('Route41', 27, 16) remaining 63 idle 1 battle 0 script 0 surfing True
+09:47:20 step 63 ('Route41', 26, 16) remaining 62 idle 1 battle 0 script 0 surfing True
+09:47:21 step 64 ('Route41', 25, 16) remaining 61 idle 1 battle 0 script 0 surfing True
+09:47:22 step 65 ('Route41', 24, 16) remaining 60 idle 1 battle 0 script 0 surfing True
+09:47:23 step 66 ('Route41', 23, 16) remaining 59 idle 1 battle 0 script 0 surfing True
+09:47:28 step 67 ('Route41', 22, 16) remaining 58 idle 1 battle 0 script 0 surfing True
+09:47:29 step 68 ('Route41', 22, 16) remaining 58 idle 1 battle 0 script 0 surfing True
+09:47:30 step 69 ('Route41', 22, 17) remaining 57 idle 1 battle 0 script 0 surfing True
+09:47:30 step 70 ('Route41', 22, 17) remaining 57 idle 1 battle 0 script 0 surfing True
+09:47:31 step 71 ('Route41', 21, 17) remaining 56 idle 1 battle 0 script 0 surfing True
+09:47:32 step 72 ('Route41', 20, 17) remaining 55 idle 1 battle 0 script 0 surfing True
+09:47:32 step 73 ('Route41', 19, 17) remaining 54 idle 1 battle 0 script 0 surfing True
+09:47:33 step 74 ('Route41', 18, 17) remaining 53 idle 1 battle 0 script 0 surfing True
+09:47:34 step 75 ('Route41', 17, 17) remaining 52 idle 1 battle 0 script 0 surfing True
+09:47:35 step 76 ('Route41', 16, 17) remaining 51 idle 1 battle 0 script 0 surfing True
+09:47:35 step 77 ('Route41', 15, 17) remaining 50 idle 1 battle 0 script 0 surfing True
+09:47:36 step 78 ('Route41', 14, 17) remaining 49 idle 1 battle 0 script 0 surfing True
+09:47:37 step 79 ('Route41', 13, 17) remaining 48 idle 1 battle 0 script 0 surfing True
+09:47:37 step 80 ('Route41', 12, 17) remaining 47 idle 1 battle 0 script 0 surfing True
+09:47:41 step 85 ('Route41', 7, 17) remaining 42 idle 1 battle 0 script 0 surfing True
+09:47:49 step 90 ('Route41', 3, 17) remaining 38 idle 1 battle 0 script 0 surfing True
+09:47:52 step 95 ('CianwoodCity', 36, 7) remaining 34 idle 1 battle 0 script 0 surfing True
+09:47:55 step 100 ('CianwoodCity', 36, 12) remaining 29 idle 1 battle 0 script 0 surfing True
+09:47:58 step 105 ('CianwoodCity', 35, 14) remaining 26 idle 1 battle 0 script 0 surfing True
+09:48:01 step 110 ('CianwoodCity', 33, 15) remaining 23 idle 1 battle 0 script 0 surfing True
+09:48:04 step 115 ('CianwoodCity', 32, 17) remaining 20 idle 1 battle 0 script 0 surfing True
+09:48:07 step 120 ('CianwoodCity', 32, 22) remaining 15 idle 1 battle 0 script 0 surfing True
+09:48:10 step 125 ('CianwoodCity', 32, 27) remaining 10 idle 1 battle 0 script 0 surfing True
+09:48:13 step 130 ('CianwoodCity', 32, 32) remaining 5 idle 1 battle 0 script 0 surfing True
+09:48:16 PASS raft: surfed Route 40 -> Route 41 and reached Cianwood City land (('CianwoodCity', 32, 37)) seen Route41=True
