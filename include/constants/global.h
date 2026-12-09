@@ -34,7 +34,8 @@
 #define DAYCARE_MON_COUNT   2
 #define PC_ITEMS_COUNT      30
 #define BAG_ITEMS_COUNT     42
-#define BAG_KEYITEMS_COUNT  30
+#define BAG_KEYITEMS_COUNT  80 // was 30: the live pocket is bagPocket_KeyItemsExt; the old 30-slot array is migrated away on load
+#define BAG_KEYITEMS_OLD_COUNT 30
 #define BAG_POKEBALLS_COUNT 13
 #define BAG_TMHM_COUNT      58
 #define BAG_BERRIES_COUNT   43

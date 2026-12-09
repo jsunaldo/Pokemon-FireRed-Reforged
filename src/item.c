@@ -60,7 +60,7 @@ void SetBagPocketsPointers(void)
 {
     gBagPockets[POCKET_ITEMS - 1].itemSlots = gSaveBlock1Ptr->bagPocket_Items;
     gBagPockets[POCKET_ITEMS - 1].capacity = BAG_ITEMS_COUNT;
-    gBagPockets[POCKET_KEY_ITEMS - 1].itemSlots = gSaveBlock1Ptr->bagPocket_KeyItems;
+    gBagPockets[POCKET_KEY_ITEMS - 1].itemSlots = gSaveBlock1Ptr->bagPocket_KeyItemsExt;
     gBagPockets[POCKET_KEY_ITEMS - 1].capacity = BAG_KEYITEMS_COUNT;
     gBagPockets[POCKET_POKE_BALLS - 1].itemSlots = gSaveBlock1Ptr->bagPocket_PokeBalls;
     gBagPockets[POCKET_POKE_BALLS - 1].capacity = BAG_POKEBALLS_COUNT;
@@ -68,6 +68,33 @@ void SetBagPocketsPointers(void)
     gBagPockets[POCKET_TM_CASE - 1].capacity = BAG_TMHM_COUNT;
     gBagPockets[POCKET_BERRY_POUCH - 1].itemSlots = gSaveBlock1Ptr->bagPocket_Berries;
     gBagPockets[POCKET_BERRY_POUCH - 1].capacity = BAG_BERRIES_COUNT;
+}
+
+// Old saves keep their key items in the retired 30-slot bagPocket_KeyItemsOld. Move them into the
+// 80-slot pocket (skipping any already there), then clear the old slot. Idempotent: an empty old
+// array does nothing. Run on every Continue, before anything reads the key pocket.
+void Item_MigrateKeyPocket(void)
+{
+    u8 i;
+    struct ItemSlot *old = gSaveBlock1Ptr->bagPocket_KeyItemsOld;
+
+    SetBagPocketsPointers();
+    for (i = 0; i < BAG_KEYITEMS_OLD_COUNT; i++)
+    {
+        u16 id = old[i].itemId;
+        u16 qty;
+
+        if (id == ITEM_NONE)
+            continue;
+        qty = GetBagItemQuantity(&old[i].quantity);
+        if (qty == 0)
+            qty = 1;
+        if (CheckBagHasItem(id, 1) || AddBagItem(id, qty))
+        {
+            old[i].itemId = ITEM_NONE;
+            SetBagItemQuantity(&old[i].quantity, 0);
+        }
+    }
 }
 
 void CopyItemName(u16 itemId, u8 * dest)
