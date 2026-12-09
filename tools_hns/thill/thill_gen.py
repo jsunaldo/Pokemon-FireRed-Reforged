@@ -361,6 +361,7 @@ Thill_Entrance_CheckRun::
 	end
 
 Thill_EndScript::
+	releaseall
 	end
 
 Thill_Entrance_EntryTrigger::

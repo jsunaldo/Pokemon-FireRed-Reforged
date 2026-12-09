@@ -1,0 +1,30 @@
+{
+ "run: declining leaves no run active": {
+  "ok": false,
+  "detail": "state=1 pos=(9,6)"
+ },
+ "run: entrance counter starts clock": {
+  "ok": true,
+  "detail": "state=1 start=18883"
+ },
+ "run: party healed at start": {
+  "ok": true,
+  "detail": "[353, 293, 319, 389, 300, 230]"
+ },
+ "run: Entrance -> 1F": {
+  "ok": true,
+  "detail": "TrainerHill_1F"
+ },
+ "run: TrainerHill_1F both trainers beaten": {
+  "ok": true,
+  "detail": "[True, True]"
+ },
+ "run: TrainerHill_1F stairs -> TrainerHill_2F": {
+  "ok": false,
+  "detail": "TrainerHill_1F"
+ },
+ "run: arrived on TrainerHill_2F": {
+  "ok": false,
+  "detail": "TrainerHill_1F"
+ }
+}
