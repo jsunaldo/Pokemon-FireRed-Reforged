@@ -25,6 +25,10 @@
 #include "battle_setup.h"
 #include "random.h"
 #include "pokemon_storage_system.h"
+#include "item_menu.h"
+#include "constants/item_menu.h"
+#include "pokemon_summary_screen.h"
+#include "party_menu.h"
 
 #include "battle_setup.h"
 #include "random.h"
@@ -154,6 +158,86 @@ void FrlTest_OverworldFrame(void)
             if (i != gJT.args[0]) RemoveBagItem(i, 1);
         gJT.res[0] = CheckBagHasSpace(gJT.args[0], 1);
         break;
+    // ---- Tanoby prize items (cmds 80-92)
+    case 80: GoToBagMenu(ITEMMENULOCATION_FIELD, gJT.args[0], CB2_ReturnToField); break; // open the bag at pocket args[0]
+    case 81: // slot args[0]: abilityNum res[0], ability res[1], IVs (HP ATK DEF SPEED SPATK SPDEF) res[2..7]
+    {
+        struct Pokemon *m = &gPlayerParty[gJT.args[0]];
+        gJT.res[0] = GetMonData(m, MON_DATA_ABILITY_NUM);
+        gJT.res[1] = GetMonAbility(m);
+        for (i = 0; i < 6; i++) gJT.res[2 + i] = GetMonData(m, MON_DATA_HP_IV + i);
+        break;
+    }
+    case 82: // slot args[0]: every IV = args[1]
+    {
+        u32 v = gJT.args[1];
+        for (i = 0; i < 6; i++) SetMonData(&gPlayerParty[gJT.args[0]], MON_DATA_HP_IV + i, &v);
+        CalculateMonStats(&gPlayerParty[gJT.args[0]]);
+        break;
+    }
+    case 83: // slot args[0]: IV field args[1] (0 HP,1 ATK,2 DEF,3 SPEED,4 SPATK,5 SPDEF) = args[2]
+    {
+        u32 v = gJT.args[2];
+        SetMonData(&gPlayerParty[gJT.args[0]], MON_DATA_HP_IV + gJT.args[1], &v);
+        CalculateMonStats(&gPlayerParty[gJT.args[0]]);
+        break;
+    }
+    case 84: // slot args[0]: max HP, ATK, DEF, SPEED, SPATK, SPDEF -> res[0..5]
+        gJT.res[0] = GetMonData(&gPlayerParty[gJT.args[0]], MON_DATA_MAX_HP);
+        for (i = 1; i < 6; i++) gJT.res[i] = GetMonData(&gPlayerParty[gJT.args[0]], MON_DATA_ATK + i - 1);
+        break;
+    case 85: gJT.res[0] = gSpeciesInfo[gJT.args[0]].abilities[0]; gJT.res[1] = gSpeciesInfo[gJT.args[0]].abilities[1]; break;
+    case 86: ClearBag(); break;
+    case 87: ShowPokemonSummaryScreen(gPlayerParty, gJT.args[0], CalculatePlayerPartyCount() - 1, CB2_ReturnToField, PSS_MODE_NORMAL); break;
+    case 88: // args[0] x1000 trials of RollPlayerPersonality: res[0] = shiny count, res[1] = charm extra rolls
+    {
+        u32 n, k = 0, trials = gJT.args[0] * 1000u;
+        for (n = 0; n < trials; n++)
+            if (IsPersonalityShinyForPlayer(RollPlayerPersonality())) k++;
+        gJT.res[0] = k; gJT.res[1] = GetShinyCharmExtraRolls();
+        break;
+    }
+    case 89: // find the first seed whose Random32 draws are: non-shiny x (args[0]-1), then shiny (args[0] = 1..4); args[0]=0: none of the first 4 shiny
+    {
+        u32 sv = gRngValue, seed, d, k, ok;
+        gJT.res[2] = 0;
+        for (seed = 1; seed < 900000; seed++)
+        {
+            gRngValue = seed; ok = 1;
+            for (k = 1; k <= 4; k++)
+            {
+                d = Random32();
+                if (gJT.args[0] != 0 && k == gJT.args[0]) { if (!IsPersonalityShinyForPlayer(d)) { ok = 0; break; } else break; }
+                if (IsPersonalityShinyForPlayer(d)) { ok = 0; break; }
+            }
+            if (ok) { gJT.res[0] = seed; gJT.res[1] = seed >> 16; gJT.res[2] = 1; break; }
+        }
+        gRngValue = sv;
+        break;
+    }
+    case 90: // replay seed args[0..1]: draws d1..d3; then RollPlayerPersonality from the same seed. res[0] = result shiny, res[1] = which draw it equals (0 none), res[2] = extra rolls
+    {
+        u32 sv = gRngValue, seed = gJT.args[0] | ((u32)gJT.args[1] << 16), d[3], r, k;
+        gRngValue = seed; for (k = 0; k < 3; k++) d[k] = Random32();
+        gRngValue = seed; r = RollPlayerPersonality();
+        gJT.res[0] = IsPersonalityShinyForPlayer(r); gJT.res[1] = 0;
+        for (k = 0; k < 3; k++) if (r == d[k]) { gJT.res[1] = k + 1; break; }
+        gJT.res[2] = GetShinyCharmExtraRolls();
+        gRngValue = sv;
+        break;
+    }
+    case 91: { u32 v = gJT.args[1]; SetMonData(&gPlayerParty[gJT.args[0]], MON_DATA_ABILITY_NUM, &v); break; }
+    case 92: // 300 CreateMonWithNature calls with whatever is in the bag: res[0] = how many came out with the requested nature (must be 300)
+    {
+        struct Pokemon tmp; u16 n, ok = 0;
+        for (n = 0; n < 300; n++)
+        {
+            CreateMonWithNature(&tmp, SPECIES_PIDGEY, 5, USE_RANDOM_IVS, n % NUM_NATURES);
+            if (GetNature(&tmp) == n % NUM_NATURES) ok++;
+        }
+        gJT.res[0] = ok;
+        break;
+    }
     case 1: Setup(); break;
     case 2:
         VarSet(VAR_TEMP_1, 0);
