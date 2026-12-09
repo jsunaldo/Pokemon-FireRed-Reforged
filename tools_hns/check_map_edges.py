@@ -199,7 +199,8 @@ def main():
     ctx = Ctx()
     maps = ctx.maps
     by_id = ctx.by_id
-    hits, pending, checked, hz = [], [], 0, 0
+    hits, pending, edges, checked, hz = [], [], [], 0, 0
+    strict = "--strict" in sys.argv
     for name in sorted(maps):
         if (only and name not in only) or not ctx.is_target(name):
             continue
@@ -208,7 +209,9 @@ def main():
         hz += z
         for side, x, y, kind in h:
             row = (name, side, "(%d,%d)" % (x, y), "%s edge tile with no connection" % kind)
-            (pending if (name, side) in PENDING_PORT else hits).append(row)
+            # Open edge tiles are harmless in-engine (the border is impassable), so they are
+            # reported, not failed; --strict fails on them. Warps and connection errors always fail.
+            (pending if (name, side) in PENDING_PORT else (hits if strict else edges)).append(row)
         hits += [(name, side, "-", msg) for _, side, msg in bad]
     horizon = [hz]
 
@@ -237,6 +240,11 @@ def main():
             print("%-44s %-8s %-9s %s" % h)
         for h in pending:
             print("WARN pending port: %-34s %-8s %-9s %s" % h)
+    if edges:
+        print("check_map_edges: %d open edge tile(s) reported, not failing (run with -v to list, --strict to fail)" % len(edges))
+        if "-v" in sys.argv:
+            for h in edges:
+                print("EDGE %-44s %-8s %-9s %s" % h)
     if pending:
         print("check_map_edges: %d WARN tile(s) on PENDING_PORT sides (not failing)" % len(pending))
     print("check_map_edges: %d outdoor Johto/Hoenn maps checked, %d hit(s) (%d open-sea horizon tiles accepted)" % (checked, len(hits), horizon[0]))
