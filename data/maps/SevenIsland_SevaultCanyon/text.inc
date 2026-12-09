@@ -128,3 +128,15 @@ SevenIsland_SevaultCanyon_Text_BrunoTrainedWithBrawly::
     .string "Even BRUNO…\n"
     .string "He trained with a fellow by the\l"
     .string "name of BRAWLY before.$"
+
+SevenIsland_SevaultCanyon_Text_SmithIntro::
+	.string "SMITH: Shh… something incredible\n"
+	.string "sleeps in the ruins beyond here.\p"
+	.string "Only the strongest may pass me!$"
+
+SevenIsland_SevaultCanyon_Text_SmithDefeat::
+	.string "Legacy secured…!$"
+
+SevenIsland_SevaultCanyon_Text_SmithPostBattle::
+	.string "The TANOBY RUINS are just ahead.\n"
+	.string "Bring your best POKé BALLS.$"

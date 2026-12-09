@@ -4,3 +4,8 @@ SevenIsland_SevaultCanyon_MapScripts::
 SevenIsland_SevaultCanyon_EventScript_RouteSign::
 	msgbox SevenIsland_SevaultCanyon_Text_RouteSign, MSGBOX_SIGN
 	end
+
+SevenIsland_SevaultCanyon_EventScript_Smith::
+	trainerbattle_single TRAINER_COOLTRAINER_SMITH, SevenIsland_SevaultCanyon_Text_SmithIntro, SevenIsland_SevaultCanyon_Text_SmithDefeat
+	msgbox SevenIsland_SevaultCanyon_Text_SmithPostBattle, MSGBOX_AUTOCLOSE
+	end
