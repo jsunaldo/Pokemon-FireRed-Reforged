@@ -5,34 +5,59 @@ IndigoPlateau_PokemonCenter_1F_MapScripts::
 
 IndigoPlateau_PokemonCenter_1F_OnTransition::
 	setrespawn HEAL_LOCATION_INDIGO_PLATEAU
-	specialvar VAR_RESULT, IsNationalDexPostgame
-	call_if_eq VAR_RESULT, TRUE, IndigoPlateau_PokemonCenter_1F_EventScript_CheckBlockDoor
+	call IndigoPlateau_PokemonCenter_1F_EventScript_LeagueOpen
+	call_if_eq VAR_RESULT, FALSE, IndigoPlateau_PokemonCenter_1F_EventScript_BlockDoor
 	end
 
-IndigoPlateau_PokemonCenter_1F_EventScript_CheckBlockDoor::
-	goto_if_set FLAG_SYS_CAN_LINK_WITH_RS, EventScript_Return
+IndigoPlateau_PokemonCenter_1F_EventScript_BlockDoor::
 	setobjectxyperm LOCALID_LEAGUE_DOOR_GUARD, 4, 2
+	return
+
+@ VAR_RESULT = TRUE when walking into Lorelei's room leads to a battle. The rooms seal behind you, so the guard
+@ must stand in the doorway whenever they would not (Jason walked in, Lorelei refused, no way out: 2026-12-09).
+IndigoPlateau_PokemonCenter_1F_EventScript_LeagueOpen::
+	setvar VAR_RESULT, TRUE
+	goto_if_unset FLAG_SYS_GAME_CLEAR, EventScript_Return
+	setvar VAR_RESULT, FALSE
+	goto_if_set FLAG_E4_ROUND2_CLEARED, EventScript_Return          @ both rounds done: nothing left inside
+	special CheckE4Round2Unlocked                                     @ 8 Johto badges: round 2 is open
+	goto_if_eq VAR_RESULT, TRUE, EventScript_Return
+	specialvar VAR_RESULT, IsNationalDexPostgame
+	goto_if_eq VAR_RESULT, FALSE, IndigoPlateau_PokemonCenter_1F_EventScript_LeagueOpenRematch
+	setvar VAR_RESULT, FALSE
+	goto_if_unset FLAG_SYS_CAN_LINK_WITH_RS, EventScript_Return       @ Lorelei still away on the Sevii Islands
+IndigoPlateau_PokemonCenter_1F_EventScript_LeagueOpenRematch::
+	special CheckAllKantoGymsRematched                                @ Kanto Elite Four rematch
 	return
 
 IndigoPlateau_PokemonCenter_1F_EventScript_DoorGuard::
 	lock
 	faceplayer
+	goto_if_unset FLAG_SYS_GAME_CLEAR, IndigoPlateau_PokemonCenter_1F_EventScript_GoodLuck
+	goto_if_set FLAG_E4_ROUND2_CLEARED, IndigoPlateau_PokemonCenter_1F_EventScript_AllRoundsDone
+	special CheckE4Round2Unlocked
+	goto_if_eq VAR_RESULT, TRUE, IndigoPlateau_PokemonCenter_1F_EventScript_Round2Open
 	specialvar VAR_RESULT, IsNationalDexPostgame
-	goto_if_eq VAR_RESULT, TRUE, IndigoPlateau_PokemonCenter_1F_EventScript_CheckSeviiIslandComplete
-	goto IndigoPlateau_PokemonCenter_1F_EventScript_SeviiIslandComplete
-	end
-
-IndigoPlateau_PokemonCenter_1F_EventScript_CheckSeviiIslandComplete::
-	goto_if_set FLAG_SYS_CAN_LINK_WITH_RS, IndigoPlateau_PokemonCenter_1F_EventScript_SeviiIslandComplete
+	goto_if_eq VAR_RESULT, FALSE, IndigoPlateau_PokemonCenter_1F_EventScript_CountGyms
+	goto_if_set FLAG_SYS_CAN_LINK_WITH_RS, IndigoPlateau_PokemonCenter_1F_EventScript_CountGyms
 	msgbox IndigoPlateau_PokemonCenter_1F_Text_LoreleiIsAbsentClosedForTimeBeing
 	release
 	end
 
-@ Reforged: after you're CHAMPION, the ELITE FOUR rematch only opens once all
-@ eight KANTO GYM LEADERS are re-beaten (Lorelei's RematchGate). Say so here,
-@ with a count, so nobody walks to Lorelei's room to find out.
-IndigoPlateau_PokemonCenter_1F_EventScript_SeviiIslandComplete::
-	goto_if_unset FLAG_SYS_GAME_CLEAR, IndigoPlateau_PokemonCenter_1F_EventScript_GoodLuck
+IndigoPlateau_PokemonCenter_1F_EventScript_Round2Open::
+	msgbox IndigoPlateau_PokemonCenter_1F_Text_Round2Open
+	release
+	end
+
+IndigoPlateau_PokemonCenter_1F_EventScript_AllRoundsDone::
+	msgbox IndigoPlateau_PokemonCenter_1F_Text_AllRoundsDone
+	call EventScript_GiveHoennTicket   @ retry for a ticket lost to a full pocket or a reset
+	release
+	end
+
+@ After you're CHAMPION: a rematch with the KANTO ELITE FOUR needs all eight KANTO GYM LEADERS re-beaten;
+@ the new ELITE FOUR (round 2) needs all eight JOHTO badges instead. Say both, with a count.
+IndigoPlateau_PokemonCenter_1F_EventScript_CountGyms::
 	setvar VAR_0x8004, 0
 	call_if_set FLAG_KANTO_REMATCH_BROCK, IndigoPlateau_PokemonCenter_1F_EventScript_AddGym
 	call_if_set FLAG_KANTO_REMATCH_MISTY, IndigoPlateau_PokemonCenter_1F_EventScript_AddGym

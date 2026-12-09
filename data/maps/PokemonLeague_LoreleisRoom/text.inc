@@ -38,7 +38,9 @@ PokemonLeague_LoreleisRoom_Text_RematchLocked::
 	.string "You must first prove you still\n"
 	.string "command KANTO.\p"
 	.string "Defeat all eight GYM LEADERS in\n"
-	.string "rematch, then return to us.$"
+	.string "rematch, then return to us.\p"
+	.string "Or earn all eight JOHTO badges,\n"
+	.string "and a new ELITE FOUR awaits.$"
 
 PokemonLeague_LoreleisRoom_Text_R2Intro::
     .string "WILL: I am WILL of the ELITE FOUR.\p"

@@ -26,12 +26,24 @@ IndigoPlateau_PokemonCenter_1F_Text_LoreleiIsAbsentClosedForTimeBeing::
     .string "again in a rematch.$"
 
 IndigoPlateau_PokemonCenter_1F_Text_RematchGymsFirst::
-    .string "The ELITE FOUR are ready for a\n"
-    .string "rematch, but they only face a\l"
-    .string "CHAMPION who still rules KANTO.\p"
-    .string "Beat all eight GYM LEADERS again\n"
-    .string "in a rematch first.\p"
-    .string "So far you've beaten {STR_VAR_1} of 8.$"
+    .string "The LEAGUE is closed to you for now.\p"
+    .string "To face this ELITE FOUR again, beat\n"
+    .string "all eight KANTO GYM LEADERS in\l"
+    .string "a rematch. So far: {STR_VAR_1} of 8.\p"
+    .string "Or win all eight JOHTO badges, and\n"
+    .string "a new ELITE FOUR will await you!$"
+
+IndigoPlateau_PokemonCenter_1F_Text_Round2Open::
+    .string "All eight JOHTO badges!\n"
+    .string "A new ELITE FOUR awaits you,\l"
+    .string "with LANCE as CHAMPION.\p"
+    .string "If you win, a door opens to the\n"
+    .string "next TRAINER. Good luck!$"
+
+IndigoPlateau_PokemonCenter_1F_Text_AllRoundsDone::
+    .string "You've beaten the new ELITE FOUR\n"
+    .string "and LANCE. Nobody left to face here!\p"
+    .string "Your next challenge lies in HOENN.$"
 
 IndigoPlateau_PokemonCenter_1F_Text_AgathaWhuppedUs::
     .string "AGATHA's GHOST-type POKéMON are\n"

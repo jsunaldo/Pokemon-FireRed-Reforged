@@ -89,6 +89,10 @@ PokemonLeague_LoreleisRoom_EventScript_RematchGate::
 
 PokemonLeague_LoreleisRoom_EventScript_RematchLocked::
 	msgbox PokemonLeague_LoreleisRoom_Text_RematchLocked
+	closemessage
+	fadescreen FADE_TO_BLACK
+	warp MAP_INDIGO_PLATEAU_POKEMON_CENTER_1F, 4, 3   @ the room seals behind you: never leave the player stuck here
+	waitstate
 	release
 	end
 
@@ -152,5 +156,9 @@ PokemonLeague_LoreleisRoom_EventScript_R2PostBattle::
 
 PokemonLeague_LoreleisRoom_EventScript_R2Cleared::
 	msgbox PokemonLeague_LoreleisRoom_Text_R2Cleared
+	closemessage
+	fadescreen FADE_TO_BLACK
+	warp MAP_INDIGO_PLATEAU_POKEMON_CENTER_1F, 4, 3   @ the room seals behind you: never leave the player stuck here
+	waitstate
 	release
 	end
