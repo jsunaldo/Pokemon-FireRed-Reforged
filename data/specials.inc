@@ -499,4 +499,8 @@ gSpecials::
 	def_special IsJohtoTradeDone
 	def_special SetJohtoTradeDone
 	def_special JohtoBadgeCountSpecial
+	def_special ThillStartRun
+	def_special ThillAbortRun
+	def_special ThillFinishRun
+	def_special ThillBufferBest
 gSpecialsEnd::

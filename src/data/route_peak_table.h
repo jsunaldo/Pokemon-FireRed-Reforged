@@ -1065,4 +1065,12 @@ static const struct RoutePeak sRoutePeaks[] = {
     {TRAINER_ROCKET2_UG_TUNNEL_A, 38}, // J:RocketFledUnderground
     {TRAINER_ROCKET2_UG_TUNNEL_B, 38}, // J:RocketFledUnderground
     {TRAINER_ROCKET2_UG_LEADER, 38}, // J:RocketFledUnderground
+    {TRAINER_THILL_AMOS, 64}, // J:TrainerHill
+    {TRAINER_THILL_BETH, 64}, // J:TrainerHill
+    {TRAINER_THILL_CARL, 64}, // J:TrainerHill
+    {TRAINER_THILL_DORA, 64}, // J:TrainerHill
+    {TRAINER_THILL_EMIL, 64}, // J:TrainerHill
+    {TRAINER_THILL_FAYE, 64}, // J:TrainerHill
+    {TRAINER_THILL_GUS, 64}, // J:TrainerHill
+    {TRAINER_THILL_HANA, 64}, // J:TrainerHill
 };

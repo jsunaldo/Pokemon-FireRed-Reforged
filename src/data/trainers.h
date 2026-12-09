@@ -7692,6 +7692,7 @@ const struct Trainer gTrainers[] = {
     #include "trainers_np1.h"
     #include "trainers_np2.h"
     #include "trainers_rocket2.h"
+    #include "trainers_thill.h"
     [MAX_TRAINERS_COUNT - 1] = { // pad the table so any valid trainer id indexes real (empty) data
         .trainerName = _(""),
     },

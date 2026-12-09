@@ -213,7 +213,8 @@ enum { WILD_REGION_OTHER, WILD_REGION_JOHTO, WILD_REGION_HOENN };
 static u8 GetWildLevelRegion(u8 group)
 {
     if (group == MAP_GROUP(MAP_ROUTE26) || group == MAP_GROUP(MAP_BURNED_TOWER_1F)
-     || group == MAP_GROUP(MAP_MT_SILVER_2F) || group == MAP_GROUP(MAP_JOHTO_SAFARI_TOP_LEFT))
+     || group == MAP_GROUP(MAP_MT_SILVER_2F) || group == MAP_GROUP(MAP_JOHTO_SAFARI_TOP_LEFT)
+     || group == MAP_GROUP(MAP_TRAINER_HILL_COURTYARD))
         return WILD_REGION_JOHTO;
     if (group == MAP_GROUP(MAP_ROUTE101) || group == MAP_GROUP(MAP_JAGGED_PASS)
      || group == MAP_GROUP(MAP_MT_PYRE_1F) || group == MAP_GROUP(MAP_HOENN_VICTORY_ROAD_1F))

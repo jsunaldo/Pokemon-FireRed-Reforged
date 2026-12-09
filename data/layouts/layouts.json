@@ -9894,6 +9894,102 @@
       "secondary_tileset": "gTileset_HoennIntCave",
       "border_filepath": "data/layouts/MirageTower_4F/border.bin",
       "blockdata_filepath": "data/layouts/MirageTower_4F/map.bin"
+    },
+    {
+      "id": "LAYOUT_TRAINER_HILL_COURTYARD",
+      "name": "TrainerHill_Courtyard_Layout",
+      "width": 46,
+      "height": 46,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_HnsJohtoGeneral",
+      "secondary_tileset": "gTileset_HnsBattleTowerOuter",
+      "border_filepath": "data/layouts/TrainerHill_Courtyard/border.bin",
+      "blockdata_filepath": "data/layouts/TrainerHill_Courtyard/map.bin"
+    },
+    {
+      "id": "LAYOUT_TRAINER_HILL_ENTRANCE",
+      "name": "TrainerHill_Entrance_Layout",
+      "width": 19,
+      "height": 17,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_HnsBuildingTrainerhill",
+      "secondary_tileset": "gTileset_HnsTrainerHill",
+      "border_filepath": "data/layouts/TrainerHill_Entrance/border.bin",
+      "blockdata_filepath": "data/layouts/TrainerHill_Entrance/map.bin"
+    },
+    {
+      "id": "LAYOUT_TRAINER_HILL_1F",
+      "name": "TrainerHill_1F_Layout",
+      "width": 16,
+      "height": 21,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_HnsBuildingTrainerhill",
+      "secondary_tileset": "gTileset_HnsTrainerHill",
+      "border_filepath": "data/layouts/TrainerHill_1F/border.bin",
+      "blockdata_filepath": "data/layouts/TrainerHill_1F/map.bin"
+    },
+    {
+      "id": "LAYOUT_TRAINER_HILL_2F",
+      "name": "TrainerHill_2F_Layout",
+      "width": 16,
+      "height": 21,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_HnsBuildingTrainerhill",
+      "secondary_tileset": "gTileset_HnsTrainerHill",
+      "border_filepath": "data/layouts/TrainerHill_2F/border.bin",
+      "blockdata_filepath": "data/layouts/TrainerHill_2F/map.bin"
+    },
+    {
+      "id": "LAYOUT_TRAINER_HILL_3F",
+      "name": "TrainerHill_3F_Layout",
+      "width": 16,
+      "height": 21,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_HnsBuildingTrainerhill",
+      "secondary_tileset": "gTileset_HnsTrainerHill",
+      "border_filepath": "data/layouts/TrainerHill_3F/border.bin",
+      "blockdata_filepath": "data/layouts/TrainerHill_3F/map.bin"
+    },
+    {
+      "id": "LAYOUT_TRAINER_HILL_4F",
+      "name": "TrainerHill_4F_Layout",
+      "width": 16,
+      "height": 21,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_HnsBuildingTrainerhill",
+      "secondary_tileset": "gTileset_HnsTrainerHill",
+      "border_filepath": "data/layouts/TrainerHill_4F/border.bin",
+      "blockdata_filepath": "data/layouts/TrainerHill_4F/map.bin"
+    },
+    {
+      "id": "LAYOUT_TRAINER_HILL_ROOF",
+      "name": "TrainerHill_Roof_Layout",
+      "width": 25,
+      "height": 16,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_HnsBuildingTrainerhill",
+      "secondary_tileset": "gTileset_HnsTrainerHill",
+      "border_filepath": "data/layouts/TrainerHill_Roof/border.bin",
+      "blockdata_filepath": "data/layouts/TrainerHill_Roof/map.bin"
+    },
+    {
+      "id": "LAYOUT_TRAINER_HILL_ELEVATOR",
+      "name": "TrainerHill_Elevator_Layout",
+      "width": 5,
+      "height": 7,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_HnsBuildingFrontier",
+      "secondary_tileset": "gTileset_HnsBattleFrontier",
+      "border_filepath": "data/layouts/TrainerHill_Elevator/border.bin",
+      "blockdata_filepath": "data/layouts/TrainerHill_Elevator/map.bin"
     }
   ]
 }

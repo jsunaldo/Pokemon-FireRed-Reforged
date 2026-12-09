@@ -194,3 +194,18 @@ const u32 gMetatileAttributes_HnsSafariZoneJohto[] = INCBIN_U32("data/tilesets/s
 const u16 gMetatiles_HnsSafariZoneEntrance[] = INCBIN_U16("data/tilesets/secondary/hns_safari_zone_entrance/metatiles.bin");
 const u32 gMetatileAttributes_HnsSafariZoneEntrance[] = INCBIN_U32("data/tilesets/secondary/hns_safari_zone_entrance/metatile_attributes.bin");
 
+const u16 gMetatiles_HnsBattleFrontier[] = INCBIN_U16("data/tilesets/secondary/hns_battle_frontier/metatiles.bin");
+const u32 gMetatileAttributes_HnsBattleFrontier[] = INCBIN_U32("data/tilesets/secondary/hns_battle_frontier/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsBuildingFrontier[] = INCBIN_U16("data/tilesets/primary/hns_building_frontier/metatiles.bin");
+const u32 gMetatileAttributes_HnsBuildingFrontier[] = INCBIN_U32("data/tilesets/primary/hns_building_frontier/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsBuildingTrainerhill[] = INCBIN_U16("data/tilesets/primary/hns_building_Trainerhill/metatiles.bin");
+const u32 gMetatileAttributes_HnsBuildingTrainerhill[] = INCBIN_U32("data/tilesets/primary/hns_building_Trainerhill/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsTrainerHill[] = INCBIN_U16("data/tilesets/secondary/hns_trainer_hill/metatiles.bin");
+const u32 gMetatileAttributes_HnsTrainerHill[] = INCBIN_U32("data/tilesets/secondary/hns_trainer_hill/metatile_attributes.bin");
+
+const u16 gMetatiles_HnsBattleTowerOuter[] = INCBIN_U16("data/tilesets/secondary/hns_battle_tower_outer/metatiles.bin");
+const u32 gMetatileAttributes_HnsBattleTowerOuter[] = INCBIN_U32("data/tilesets/secondary/hns_battle_tower_outer/metatile_attributes.bin");
+
