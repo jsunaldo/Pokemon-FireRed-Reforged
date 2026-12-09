@@ -16,15 +16,15 @@
   "object_events": [],
   "warp_events": [
     {
-      "x": 7,
-      "y": 11,
+      "x": 8,
+      "y": 13,
       "elevation": 0,
       "dest_map": "MAP_ROUTE111",
       "dest_warp_id": "3"
     },
     {
-      "x": 11,
-      "y": 3,
+      "x": 2,
+      "y": 2,
       "elevation": 0,
       "dest_map": "MAP_MIRAGE_TOWER_2F",
       "dest_warp_id": "0"

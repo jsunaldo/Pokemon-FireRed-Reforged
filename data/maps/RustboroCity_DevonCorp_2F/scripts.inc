@@ -87,7 +87,7 @@ RustboroCity_DevonCorp_2F_EventScript_FossilMonReady::
 	special Randomizer_PreviewGift
 	bufferspeciesname STR_VAR_2, SPECIES_LILEEP
 	msgbox RustboroCity_DevonCorp_2F_Text_FossilizedMonBroughtBackToLife, MSGBOX_DEFAULT
-	givemon SPECIES_LILEEP, 30
+	givemon SPECIES_LILEEP, 5
 	goto RustboroCity_DevonCorp_2F_EventScript_FossilMonGiven
 	end
 
@@ -97,7 +97,7 @@ RustboroCity_DevonCorp_2F_EventScript_AnorithReady::
 	special Randomizer_PreviewGift
 	bufferspeciesname STR_VAR_2, SPECIES_ANORITH
 	msgbox RustboroCity_DevonCorp_2F_Text_FossilizedMonBroughtBackToLife, MSGBOX_DEFAULT
-	givemon SPECIES_ANORITH, 30
+	givemon SPECIES_ANORITH, 5
 	goto RustboroCity_DevonCorp_2F_EventScript_FossilMonGiven
 	end
 
