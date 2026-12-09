@@ -23,6 +23,13 @@
 #define INGAME_TRADE_SNORUNT   10  // Hoenn: Mauville
 #define INGAME_TRADE_BAGON     11  // Hoenn: Pacifidlog
 #define INGAME_TRADE_NUMEL     12  // Hoenn: Rustboro
+#define INGAME_TRADE_MACHOP    13  // Johto (Crystal Legacy): Goldenrod Dept Store 5F, Mike
+#define INGAME_TRADE_ONIX      14  // Johto: Violet City, Kyle's house
+#define INGAME_TRADE_VOLTORB   15  // Johto: Olivine City, Tim's house
+#define INGAME_TRADE_MR_MIME_J 16  // Johto: Blackthorn City, Emy's house (wants a female DODRIO)
+#define INGAME_TRADE_JOHTO_FIRST INGAME_TRADE_MACHOP
+
+// Johto trades are marked done in bits of VAR_JOHTO_TRADES_DONE (bit = idx - INGAME_TRADE_JOHTO_FIRST)
 
 // Return values for CanTradeSelectedMon and CanSpinTradeMon
 #define CAN_TRADE_MON              0

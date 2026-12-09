@@ -490,4 +490,8 @@ gSpecials::
 	def_special FieldTool_RunPostMenuCallback
 	def_special FieldTool_ClearAnnounce
 	def_special IsGrassTypeInParty
+	def_special CheckInGameTradeGender
+	def_special IsJohtoTradeDone
+	def_special SetJohtoTradeDone
+	def_special JohtoBadgeCountSpecial
 gSpecialsEnd::

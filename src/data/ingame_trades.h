@@ -242,8 +242,78 @@ static const struct InGameTrade sInGameTrades[] = {
         .otGender = FEMALE,
         .sheen = 10,
         .requestedSpecies = SPECIES_SHROOMISH
+    },
+    [INGAME_TRADE_MACHOP] =
+    {
+        // Crystal Legacy: Mike (Goldenrod Dept Store 5F) trades MUSCLE the Machop for an Abra. DVs $37/$66 -> IV = 2*DV+1, HP DV 12.
+        .nickname = _("MUSCLE"),
+        .species = SPECIES_MACHOP,
+        .ivs = {25, 7, 15, 13, 13, 13},
+        .abilityNum = 0,
+        .otId = 37460,
+        .conditions = {0, 0, 0, 0, 0},
+        .personality = 0x5A310021, // female (Gen 2 DVs: Atk 3 / Spd 6 -> female)
+        .heldItem = ITEM_SITRUS_BERRY, // GOLD BERRY
+        .mailNum = 255,
+        .otName = _("MIKE"),
+        .otGender = MALE,
+        .sheen = 0,
+        .requestedSpecies = SPECIES_ABRA
+    },
+    [INGAME_TRADE_ONIX] =
+    {
+        // Crystal Legacy: Kyle (Violet City) trades ROCKY the Onix for a Bellsprout. DVs $96/$66, HP DV 8.
+        .nickname = _("ROCKY"),
+        .species = SPECIES_ONIX,
+        .ivs = {17, 19, 13, 13, 13, 13},
+        .abilityNum = 0,
+        .otId = 48926,
+        .conditions = {0, 0, 0, 0, 0},
+        .personality = 0x3C7E00B4, // male
+        .heldItem = ITEM_HARD_STONE,
+        .mailNum = 255,
+        .otName = _("KYLE"),
+        .otGender = MALE,
+        .sheen = 0,
+        .requestedSpecies = SPECIES_BELLSPROUT
+    },
+    [INGAME_TRADE_VOLTORB] =
+    {
+        // Crystal Legacy: Tim (Olivine City) trades VOLTY the Voltorb for a Krabby. DVs $98/$88, HP DV 8.
+        .nickname = _("VOLTY"),
+        .species = SPECIES_VOLTORB,
+        .ivs = {17, 19, 17, 17, 17, 17},
+        .abilityNum = 0,
+        .otId = 29189,
+        .conditions = {0, 0, 0, 0, 0},
+        .personality = 0x61D20079,
+        .heldItem = ITEM_MAGNET,
+        .mailNum = 255,
+        .otName = _("TIM"),
+        .otGender = MALE,
+        .sheen = 0,
+        .requestedSpecies = SPECIES_KRABBY
+    },
+    [INGAME_TRADE_MR_MIME_J] =
+    {
+        // Crystal Legacy: Emy (Blackthorn City) trades DORIS the Mr. Mime for a FEMALE Dodrio. DVs $77/$66, HP DV 12.
+        .nickname = _("DORIS"),
+        .species = SPECIES_MR_MIME,
+        .ivs = {25, 15, 15, 13, 13, 13},
+        .abilityNum = 0,
+        .otId = 283,
+        .conditions = {0, 0, 0, 0, 0},
+        .personality = 0x2F5C0037, // female
+        .heldItem = ITEM_TWISTED_SPOON,
+        .mailNum = 255,
+        .otName = _("EMY"),
+        .otGender = FEMALE,
+        .sheen = 0,
+        .requestedSpecies = SPECIES_DODRIO,
+        .requestedGender = MON_FEMALE + 1
     }
 };
+
 
 static const u16 sInGameTradeMailMessages[][10] = {
     {
