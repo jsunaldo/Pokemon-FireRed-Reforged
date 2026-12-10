@@ -60,5 +60,4 @@ Route37_EventScript_Sign::
 	end
 
 Route37_Text_Sign:
-	.string "ROUTE 37\n"
-	.string "ECRUTEAK CITY AHEAD$"
+	.string "ROUTE 37$"

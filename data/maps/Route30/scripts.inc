@@ -6,7 +6,7 @@ Route30_EventScript_Mailbox::
 	end
 
 Route30_Text_Mailbox:
-	.string "MR.POKéMON's House$"
+	.string "MR.POKéMON'S HOUSE$"
 
 Route30_EventScript_Youngster_Joey::
 	trainerbattle_single TRAINER_JR_JOEY, Route30_Text_YoungsterJoey1Seen, Route30_Text_YoungsterJoey1Beaten

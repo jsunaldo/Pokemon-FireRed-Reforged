@@ -6,9 +6,11 @@ VioletCity_EventScript_GymSign::
 	end
 
 VioletCity_Text_GymSign:
-	.string "VIOLET CITY POKéMON GYM\p"
-	.string "LEADER: FALKNER, The Elegant\n"
-	.string "Master of Flying POKéMON$"
+	.string "VIOLET CITY\n"
+	.string "POKéMON GYM\l"
+	.string "LEADER: FALKNER\p"
+	.string "The Elegant Master of Flying\n"
+	.string "POKéMON$"
 
 @ ---- v3-npc ambient NPCs (tools_hns/npc/specs) BEGIN ----
 VioletCity_EventScript_Lass::

@@ -170,9 +170,9 @@ Route34_EventScript_Sign3::
 Route34_Text_TrainerTips:
 	.string "TRAINER TIPS\p"
 	.string "BERRY trees grow new BERRIES\n"
-	.string "several times a day.\p"
-	.string "Note which trees bear which\n"
-	.string "BERRIES.$"
+	.string "every day.\p"
+	.string "Make a note of which trees bear\n"
+	.string "which BERRIES.$"
 
 Route34_EventScript_Sign2::
 	lock
@@ -193,6 +193,6 @@ Route34_EventScript_Sign1::
 	end
 
 Route34_Text_Sign_Route34:
-	.string "ROUTE 34\n"
+	.string "ROUTE 34\p"
 	.string "GOLDENROD CITY - AZALEA TOWN\p"
 	.string "ILEX FOREST SOMEWHERE BETWEEN$"
