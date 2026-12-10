@@ -33,6 +33,6 @@ NationalPark_BugContest_EventScript_TrainerTips::
 	end
 
 NationalParkBugContest_Text_TrainerTips:
-	.string "The NATIONAL PARK has different\n"
-	.string "POKéMON during the BUG-CATCHING\l"
-	.string "CONTEST.$"
+	.string "NATIONAL PARK\p"
+	.string "A place of rest for people\n"
+	.string "and POKéMON.$"
