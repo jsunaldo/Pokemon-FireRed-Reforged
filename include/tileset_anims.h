@@ -17,6 +17,7 @@ void InitTilesetAnim_MtEmber(void);
 void InitTilesetAnim_HnsAzaleaTownGym(void);
 void InitTilesetAnim_HnsBikeShop(void);
 void InitTilesetAnim_HnsBlackthornGym(void);
+void InitTilesetAnim_MtMortarEntei(void);
 void InitTilesetAnim_HnsEcruteakTheater(void);
 void InitTilesetAnim_HnsJohtoGeneral(void);
 void InitTilesetAnim_HnsJohtoNorthEast(void);
