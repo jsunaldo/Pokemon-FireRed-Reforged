@@ -1698,6 +1698,12 @@
 #define FLAG_RANGER_STAMP_JOHTO     FLAG_EXT_GENERAL(913) // Johto stamp on the RANGER PASS: found in the Embedded Tower (Route 47) after Baoba's promo; the Johto gate then offers FREE ROAM
 #define FLAG_JOHTO_STAMP_HIDDEN     FLAG_EXT_GENERAL(1695) // Baoba has told you the JOHTO STAMP is hidden in the Embedded Tower (shows the ball there)
 #define FLAG_HIDE_JOHTO_STAMP_BALL  FLAG_EXT_GENERAL(1696) // hides the JOHTO STAMP ball in the Embedded Tower; EmbeddedTower's OnTransition clears it once Baoba has spoken, picking the ball up sets it
+// v3 scene restores (sceneA): FLAG_EXT_GENERAL(1710)..(1729) are ours
+#define FLAG_HIDE_MAHOGANY_MERCHANT    FLAG_EXT_GENERAL(1710) // RAGECANDYBAR merchant gone (set on entering Mahogany once the Rocket hideout is cleared)
+#define FLAG_MAHOGANY_MERCHANT_MET     FLAG_EXT_GENERAL(1711) // the merchant has already stopped the player once (the walk-by trigger is one-time)
+#define FLAG_WHITNEY_CRYING            FLAG_EXT_GENERAL(1712) // Whitney was beaten and is crying; talk to her again to get the badge
+#define FLAG_HIDE_LAKE_LOIS_PRE        FLAG_EXT_GENERAL(1713) // Lake of Rage: LOIS before the red GYARADOS is gone (set by OnTransition once VAR_ROCKET_ARC >= 1)
+#define FLAG_HIDE_LAKE_LOIS_POST       FLAG_EXT_GENERAL(1714) // Lake of Rage: LOIS after the red GYARADOS is gone ("what happened to the red GYARADOS?")
 #define FLAG_RANGER_STAMP_HOENN     FLAG_EXT_GENERAL(914) // Hoenn stamp (flag only for now; the Hoenn safari comes later)
 
 // Region tickets. The region-link agent (branch v3-region-link) owns these; the placeholders below are used only if

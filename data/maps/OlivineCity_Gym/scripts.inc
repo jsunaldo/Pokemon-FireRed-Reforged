@@ -87,3 +87,49 @@ OlivineCity_Gym_Text_Gent:
 	.string "is battle, even for a CHAMPION.\p"
 	.string "Go for it!$"
 @ ---- v3-npc END ----
+
+@ ---- sceneA: gym statues + guide (Crystal) ----
+OlivineCity_Gym_EventScript_Statue::
+	goto_if_set FLAG_BADGE_JOHTO_MINERAL, OlivineCity_Gym_EventScript_StatueWinner
+	msgbox OlivineCity_Gym_Text_Statue, MSGBOX_SIGN
+	end
+
+OlivineCity_Gym_EventScript_StatueWinner::
+	msgbox OlivineCity_Gym_Text_StatueWinner, MSGBOX_SIGN
+	end
+
+OlivineCity_Gym_Text_Statue:
+	.string "OLIVINE CITY\n"
+	.string "POKéMON GYM$"
+
+OlivineCity_Gym_Text_StatueWinner:
+	.string "OLIVINE CITY\n"
+	.string "POKéMON GYM\l"
+	.string "LEADER: JASMINE\p"
+	.string "WINNING TRAINERS:\n"
+	.string "{PLAYER}$"
+
+OlivineCity_Gym_EventScript_GymGuide::
+	lock
+	faceplayer
+	goto_if_set FLAG_BADGE_JOHTO_MINERAL, OlivineCity_Gym_EventScript_GymGuideWin
+	msgbox OlivineCity_Gym_Text_GymGuideAdvice, MSGBOX_DEFAULT
+	release
+	end
+
+OlivineCity_Gym_EventScript_GymGuideWin::
+	msgbox OlivineCity_Gym_Text_GymGuideWin, MSGBOX_DEFAULT
+	release
+	end
+
+OlivineCity_Gym_Text_GymGuideAdvice:
+	.string "JASMINE uses the newly discovered\n"
+	.string "steel-type.\p"
+	.string "I don't know very much about it.$"
+
+OlivineCity_Gym_Text_GymGuideWin:
+	.string "That was awesome.\p"
+	.string "The steel-type, huh?\p"
+	.string "That was a close encounter of an\n"
+	.string "unknown kind!$"
+

@@ -112,3 +112,52 @@ VioletGym_Text_BirdKeeperRod_After:
 	.string "FALKNER's skills are for real!\p"
 	.string "Don't get cocky just because\n"
 	.string "you beat me!$"
+
+@ ---- sceneA: gym statues + guide (Crystal) ----
+VioletCity_Gym_EventScript_Statue::
+	goto_if_set FLAG_BADGE_JOHTO_ZEPHYR, VioletCity_Gym_EventScript_StatueWinner
+	msgbox VioletCity_Gym_Text_Statue, MSGBOX_SIGN
+	end
+
+VioletCity_Gym_EventScript_StatueWinner::
+	msgbox VioletCity_Gym_Text_StatueWinner, MSGBOX_SIGN
+	end
+
+VioletCity_Gym_Text_Statue:
+	.string "VIOLET CITY\n"
+	.string "POKéMON GYM$"
+
+VioletCity_Gym_Text_StatueWinner:
+	.string "VIOLET CITY\n"
+	.string "POKéMON GYM\l"
+	.string "LEADER: FALKNER\p"
+	.string "WINNING TRAINERS:\n"
+	.string "{PLAYER}$"
+
+VioletCity_Gym_EventScript_GymGuide::
+	lock
+	faceplayer
+	goto_if_set FLAG_BADGE_JOHTO_ZEPHYR, VioletCity_Gym_EventScript_GymGuideWin
+	msgbox VioletCity_Gym_Text_GymGuideAdvice, MSGBOX_DEFAULT
+	release
+	end
+
+VioletCity_Gym_EventScript_GymGuideWin::
+	msgbox VioletCity_Gym_Text_GymGuideWin, MSGBOX_DEFAULT
+	release
+	end
+
+VioletCity_Gym_Text_GymGuideAdvice:
+	.string "Hey! I'm no trainer but I can give\n"
+	.string "some advice!\p"
+	.string "Believe me! If you believe, a\n"
+	.string "championship dream can come true.\p"
+	.string "You believe? Then listen.\p"
+	.string "The grass-type is weak against the\n"
+	.string "flying-type. Keep this in mind.$"
+
+VioletCity_Gym_Text_GymGuideWin:
+	.string "Nice battle! Keep it up, and\n"
+	.string "you'll be the CHAMP in no time at\l"
+	.string "all!$"
+

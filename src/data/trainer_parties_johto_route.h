@@ -792,3 +792,9 @@ static const struct TrainerMonItemDefaultMoves sParty_JohtoRouteGwen[] = {
 static const struct TrainerMonItemDefaultMoves sParty_JohtoRouteEmma[] = {
     { .iv = 100, .lvl = 28, .species = SPECIES_POLIWHIRL, .heldItem = ITEM_NONE },
 };
+
+static const struct TrainerMonItemDefaultMoves sParty_JohtoRouteSageLi[] = {
+    { .iv = 100, .lvl = 7, .species = SPECIES_BELLSPROUT, .heldItem = ITEM_NONE },
+    { .iv = 100, .lvl = 7, .species = SPECIES_BELLSPROUT, .heldItem = ITEM_NONE },
+    { .iv = 100, .lvl = 10, .species = SPECIES_HOOTHOOT, .heldItem = ITEM_NONE },
+};

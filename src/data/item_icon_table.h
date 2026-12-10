@@ -57,7 +57,7 @@ static const u32 *const sItemIconTable[ITEMS_COUNT + 1][2] =
     [ITEM_GREEN_SHARD]    = {gItemIcon_Shard, gItemIconPalette_GreenShard},
     // ????????
     [ITEM_BRICK_PIECE]            = {gItemIcon_HardStone, gItemIconPalette_HardStone},
-    [ITEM_035]            = {gItemIcon_QuestionMark, gItemIconPalette_QuestionMark},
+    [ITEM_RAGE_CANDY_BAR] = {gItemIcon_LavaCookie, gItemIconPalette_LavaCookieAndLetter},
     [ITEM_036]            = {gItemIcon_QuestionMark, gItemIconPalette_QuestionMark},
     [ITEM_037]            = {gItemIcon_QuestionMark, gItemIconPalette_QuestionMark},
     [ITEM_038]            = {gItemIcon_QuestionMark, gItemIconPalette_QuestionMark},

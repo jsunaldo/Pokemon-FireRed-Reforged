@@ -870,6 +870,7 @@
 #include "constants/opponents_beast_story.h"
 #include "constants/opponents_johto_cast.h"
 #include "constants/opponents_storm_plateau.h"
+#include "constants/opponents_sceneA.h"
 #include "constants/opponents_hoenn.h"
 #include "constants/opponents_safari.h"
 #include "constants/opponents_hoenn_cast.h"

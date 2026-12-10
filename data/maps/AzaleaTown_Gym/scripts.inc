@@ -432,3 +432,55 @@ AzaleaTown_Gym_Text_BugCatcherAlAfter:
 	.string "They're so cool, but most girls\n"
 	.string "don't like bug POKéMON.\p"
 	.string "I don't know why…$"
+
+@ ---- sceneA: gym statues + guide (Crystal) ----
+AzaleaTown_Gym_EventScript_Statue::
+	goto_if_set FLAG_BADGE_JOHTO_HIVE, AzaleaTown_Gym_EventScript_StatueWinner
+	msgbox AzaleaTown_Gym_Text_Statue, MSGBOX_SIGN
+	end
+
+AzaleaTown_Gym_EventScript_StatueWinner::
+	msgbox AzaleaTown_Gym_Text_StatueWinner, MSGBOX_SIGN
+	end
+
+AzaleaTown_Gym_Text_Statue:
+	.string "AZALEA TOWN\n"
+	.string "POKéMON GYM$"
+
+AzaleaTown_Gym_Text_StatueWinner:
+	.string "AZALEA TOWN\n"
+	.string "POKéMON GYM\l"
+	.string "LEADER: BUGSY\p"
+	.string "WINNING TRAINERS:\n"
+	.string "{PLAYER}$"
+
+AzaleaTown_Gym_EventScript_GymGuide::
+	lock
+	faceplayer
+	goto_if_set FLAG_BADGE_JOHTO_HIVE, AzaleaTown_Gym_EventScript_GymGuideWin
+	msgbox AzaleaTown_Gym_Text_GymGuideAdvice, MSGBOX_DEFAULT
+	release
+	end
+
+AzaleaTown_Gym_EventScript_GymGuideWin::
+	msgbox AzaleaTown_Gym_Text_GymGuideWin, MSGBOX_DEFAULT
+	release
+	end
+
+AzaleaTown_Gym_Text_GymGuideAdvice:
+	.string "Yo, challenger!\p"
+	.string "BUGSY's young, but his knowledge\n"
+	.string "of bug POKéMON is for real.\p"
+	.string "It's going to be tough without my\n"
+	.string "advice.\p"
+	.string "Let's see... Bug POKéMON don't\n"
+	.string "like fire.\p"
+	.string "Flying-type moves are\n"
+	.string "super-effective too.$"
+
+AzaleaTown_Gym_Text_GymGuideWin:
+	.string "Well done! That was a great clash\n"
+	.string "of talented young trainers.\p"
+	.string "With people like you, the future\n"
+	.string "of POKéMON is bright!$"
+

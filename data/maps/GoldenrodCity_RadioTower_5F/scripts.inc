@@ -259,7 +259,7 @@ GoldenrodCity_RadioTower_5F_Text_DirectorThanks:
 	.string "DIRECTOR: {PLAYER}, thank you! You\n"
 	.string "saved the RADIO TOWER, and the\l"
 	.string "broadcasts too.\p"
-	.string "They tied me up in the UNDERGROUND\n"
+	.string "They shut me in a back office\n"
 	.string "for a day, but I was never\l"
 	.string "frightened. Not with a trainer like\l"
 	.string "you out there!$"

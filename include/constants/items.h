@@ -54,7 +54,7 @@
 #define ITEM_YELLOW_SHARD 50
 #define ITEM_GREEN_SHARD 51
 #define ITEM_BRICK_PIECE 52
-#define ITEM_035 53
+#define ITEM_RAGE_CANDY_BAR 53 // v3: Mahogany merchant medicine (status heal, like LAVA COOKIE); formerly unused ITEM_035
 #define ITEM_036 54
 #define ITEM_037 55
 #define ITEM_038 56
