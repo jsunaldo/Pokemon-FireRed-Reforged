@@ -1,0 +1,17 @@
+{
+ "map": "Route26_House2",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_OLD_WOMAN",
+   "x": 3,
+   "y": 4,
+   "movement": "MOVEMENT_TYPE_FACE_DOWN",
+   "rx": 0,
+   "ry": 0,
+   "script": "Route26_House2_EventScript_Resident"
+  }
+ ],
+ "asm": "\n@ emptysweep BEGIN\n\nRoute26_House2_EventScript_Resident::\n\tmsgbox Route26_House2_Text_Resident, MSGBOX_NPC\n\tend\n\nRoute26_House2_Text_Resident:\n\t.string \"Trainers heading for VICTORY ROAD\\n\"\n\t.string \"stop in here to rest.\\p\"\n\t.string \"Please, take your time and put your\\n\"\n\t.string \"feet up.$\"\n@ emptysweep END\n",
+ "gifts": [],
+ "skips": []
+}

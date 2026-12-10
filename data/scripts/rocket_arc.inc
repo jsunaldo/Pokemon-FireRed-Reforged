@@ -87,17 +87,21 @@ Text_UseWhirlPaddle:
 	.string "PADDLE?$"
 
 @ ---------------------------------------------------------------- Radio Tower takeover
-@ Called from every tower map's OnTransition: Rocket objects exist only while 3 <= VAR_ROCKET_ARC <= 5.
+@ Called from every tower map's OnTransition: Rocket objects exist only while 3 <= VAR_ROCKET_ARC <= 5; the civilians (v3-emptysweep) are there the rest of the time,
+@ and the real DIRECTOR sits in his office before the arc (arc < 3) and after it (arc >= 6).
 EventScript_RadioTowerTakeoverFlags::
 	setflag FLAG_HIDE_RADIO_TOWER_ROCKETS
 	setflag FLAG_HIDE_RADIO_TOWER_GIOVANNI
 	setflag FLAG_HIDE_RADIO_TOWER_DIRECTOR
+	clearflag FLAG_HIDE_RADIO_TOWER_CIVILIANS
 	goto_if_ge VAR_ROCKET_ARC, ROCKET_ARC_DISBANDED, EventScript_RadioTowerTakeoverFlags_Disbanded
 	goto_if_ge VAR_ROCKET_ARC, ROCKET_ARC_MAHOGANY_DONE, EventScript_RadioTowerTakeoverFlags_Active
+	clearflag FLAG_HIDE_RADIO_TOWER_DIRECTOR
 	return
 
 EventScript_RadioTowerTakeoverFlags_Active::
 	clearflag FLAG_HIDE_RADIO_TOWER_ROCKETS
+	setflag FLAG_HIDE_RADIO_TOWER_CIVILIANS
 	goto_if_eq VAR_ROCKET_ARC, ROCKET_ARC_ARCHER_DOWN, EventScript_RadioTowerTakeoverFlags_ShowGiovanni
 	return
 

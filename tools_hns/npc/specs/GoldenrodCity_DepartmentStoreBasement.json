@@ -27,9 +27,18 @@
    "rx": 0,
    "ry": 0,
    "script": "GoldenrodCity_DepartmentStoreBasement_EventScript_BlackBelt3"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_MACHOP",
+   "x": 7,
+   "y": 8,
+   "movement": "MOVEMENT_TYPE_FACE_DOWN",
+   "rx": 0,
+   "ry": 0,
+   "script": "GoldenrodCity_DepartmentStoreBasement_EventScript_Machop"
   }
  ],
- "asm": "GoldenrodCity_DepartmentStoreBasement_EventScript_BlackBelt2::\n\tmsgbox GoldenrodCity_DepartmentStoreBasement_Text_BlackBelt2, MSGBOX_NPC\n\tend\n\nGoldenrodCity_DepartmentStoreBasement_Text_BlackBelt2:\n\t.string \"I lose my passion for work if\\n\"\n\t.string \"someone's watching.\\p\"\n\t.string \"Come on, kid, scoot!$\"\n\nGoldenrodCity_DepartmentStoreBasement_EventScript_BlackBelt1::\n\tmsgbox GoldenrodCity_DepartmentStoreBasement_Text_BlackBelt1, MSGBOX_NPC\n\tend\n\nGoldenrodCity_DepartmentStoreBasement_Text_BlackBelt1:\n\t.string \"Hey, kid! You're holding us up!\\p\"\n\t.string \"Our policy is to work behind the\\n\"\n\t.string \"scenes where no one can see us!$\"\n\nGoldenrodCity_DepartmentStoreBasement_EventScript_BlackBelt3::\n\tmsgbox GoldenrodCity_DepartmentStoreBasement_Text_BlackBelt3, MSGBOX_NPC\n\tend\n\nGoldenrodCity_DepartmentStoreBasement_Text_BlackBelt3:\n\t.string \"Oohah! Oohah!\\p\"\n\t.string \"The stuff on the ground's junk.\\n\"\n\t.string \"Take it if you want it!$\"\n",
+ "asm": "GoldenrodCity_DepartmentStoreBasement_EventScript_BlackBelt2::\n\tmsgbox GoldenrodCity_DepartmentStoreBasement_Text_BlackBelt2, MSGBOX_NPC\n\tend\n\nGoldenrodCity_DepartmentStoreBasement_Text_BlackBelt2:\n\t.string \"I lose my passion for work if\\n\"\n\t.string \"someone's watching.\\p\"\n\t.string \"Come on, kid, scoot!$\"\n\nGoldenrodCity_DepartmentStoreBasement_EventScript_BlackBelt1::\n\tmsgbox GoldenrodCity_DepartmentStoreBasement_Text_BlackBelt1, MSGBOX_NPC\n\tend\n\nGoldenrodCity_DepartmentStoreBasement_Text_BlackBelt1:\n\t.string \"Hey, kid! You're holding us up!\\p\"\n\t.string \"Our policy is to work behind the\\n\"\n\t.string \"scenes where no one can see us!$\"\n\nGoldenrodCity_DepartmentStoreBasement_EventScript_BlackBelt3::\n\tmsgbox GoldenrodCity_DepartmentStoreBasement_Text_BlackBelt3, MSGBOX_NPC\n\tend\n\nGoldenrodCity_DepartmentStoreBasement_Text_BlackBelt3:\n\t.string \"Oohah! Oohah!\\p\"\n\t.string \"The stuff on the ground's junk.\\n\"\n\t.string \"Take it if you want it!$\"\n\n@ emptysweep BEGIN\n\nGoldenrodCity_DepartmentStoreBasement_EventScript_Machop::\n\tlock\n\tfaceplayer\n\twaitse\n\tplaymoncry SPECIES_MACHOP, CRY_MODE_NORMAL\n\tmsgbox GoldenrodCity_DepartmentStoreBasement_Text_Machop, MSGBOX_DEFAULT\n\twaitmoncry\n\trelease\n\tend\n\nGoldenrodCity_DepartmentStoreBasement_Text_Machop:\n\t.string \"MACHOP: Gugooh!$\"\n@ emptysweep END\n",
  "gifts": [],
  "skips": []
 }

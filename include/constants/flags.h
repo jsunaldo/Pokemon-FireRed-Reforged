@@ -1758,17 +1758,6 @@
 #define FLAG_JOHTO_GOT_SHUCKLE      FLAG_EXT_GENERAL(1790) // Cianwood Mania's house: he left his SHUCKLE with you (pcnpc)
 #define FLAG_JOHTO_MANIA_DONE       FLAG_EXT_GENERAL(1791) // Mania told you to keep the SHUCKLE (simplified: no return/OT check)
 
-// ---- v3-npc flags (FLAG_EXT_GENERAL 256..383) BEGIN ----
-#define FLAG_JNPC_AZALEATOWN_HOUSE1_APPRENTICE       FLAG_EXT_GENERAL(256)
-#define FLAG_JNPC_CHERRYGROVE_FISHERMAN              FLAG_EXT_GENERAL(257)
-#define FLAG_JNPC_OLIVINEHOUSE3_FISHER               FLAG_EXT_GENERAL(258)
-#define FLAG_JNPC_ROUTE27_WOMAN                      FLAG_EXT_GENERAL(259)
-#define FLAG_JNPC_ROUTE28_CELEBRITY                  FLAG_EXT_GENERAL(260)
-#define FLAG_JNPC_ROUTE30_BERRYMAN                   FLAG_EXT_GENERAL(261)
-#define FLAG_JNPC_ROUTE32_ROAR                       FLAG_EXT_GENERAL(262)
-#define FLAG_JNPC_ROUTE39FARM_FARMERF                FLAG_EXT_GENERAL(263)
-// ---- v3-npc flags END ----
-
 // ---- v3-johto-items flags (FLAG_EXT_GENERAL 384..767) BEGIN ----
 #define FLAG_JITEM_VIOLETCITY_01                     FLAG_EXT_GENERAL(384)
 #define FLAG_JITEM_VIOLETCITY_02                     FLAG_EXT_GENERAL(385)
@@ -2237,6 +2226,8 @@
 
 #define FLAG_HIDE_PALLET_MOM                         FLAG_EXT_GENERAL(1860) // Mom's outdoor object for the RUNNING SHOES scene in Pallet Town (hidden except during it)
 #define FLAG_KURT_TOLD_STORY                         FLAG_EXT_GENERAL(1861) // Kurt has told the SLOWPOKE WELL story once; later talks go straight to his BALL shop
+#define FLAG_HIDE_RADIO_TOWER_CIVILIANS              FLAG_EXT_GENERAL(1862) // v3-emptysweep: Radio Tower civilians (hidden only while Team Rocket holds the tower, VAR_ROCKET_ARC 3..5)
+#define FLAG_GOT_ROUTE43_GATE_TM                     FLAG_EXT_GENERAL(1863) // v3-emptysweep: the Route 43 gate officer's TM36 (Crystal's SLUDGE BOMB gift), once
 
 // ---- v3-legend-scenes flags (FLAG_EXT_GENERAL 2000..2047): "this legendary's full entrance scene has played once"; later tries get the short version ----
 #define FLAG_LSCENE_RAIKOU                           FLAG_EXT_GENERAL(2000)
@@ -2280,5 +2271,16 @@
 #define FLAG_GOT_HIDDEN_POWER_TM           FLAG_EXT_GENERAL(1737) // Lake of Rage meditating man gave TM10
 #define FLAG_LAKE_GURU_TOLD_HISTORY        FLAG_EXT_GENERAL(1738) // Lake of Rage Fishing Guru gave his lake history speech once
 #define FLAG_HIDE_LAKE_RAGE_GIOVANNI_REVEAL FLAG_EXT_GENERAL(1739) // Giovanni without the disguise (Lake of Rage reveal)
+
+// ---- v3-npc flags (FLAG_EXT_GENERAL 256..383) BEGIN ----
+#define FLAG_JNPC_AZALEATOWN_HOUSE1_APPRENTICE       FLAG_EXT_GENERAL(256)
+#define FLAG_JNPC_CHERRYGROVE_FISHERMAN              FLAG_EXT_GENERAL(257)
+#define FLAG_JNPC_OLIVINEHOUSE3_FISHER               FLAG_EXT_GENERAL(258)
+#define FLAG_JNPC_ROUTE27_WOMAN                      FLAG_EXT_GENERAL(259)
+#define FLAG_JNPC_ROUTE28_CELEBRITY                  FLAG_EXT_GENERAL(260)
+#define FLAG_JNPC_ROUTE30_BERRYMAN                   FLAG_EXT_GENERAL(261)
+#define FLAG_JNPC_ROUTE32_ROAR                       FLAG_EXT_GENERAL(262)
+#define FLAG_JNPC_ROUTE39FARM_FARMERF                FLAG_EXT_GENERAL(263)
+// ---- v3-npc flags END ----
 
 #endif // GUARD_CONSTANTS_FLAGS_H

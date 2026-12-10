@@ -1,0 +1,38 @@
+{
+ "map": "GoldenrodCity_RadioTower_2F",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_BALDING_MAN",
+   "x": 8,
+   "y": 10,
+   "movement": "MOVEMENT_TYPE_FACE_RIGHT",
+   "rx": 0,
+   "ry": 0,
+   "script": "GoldenrodCity_RadioTower_2F_EventScript_SuperNerd",
+   "hide_flag": "FLAG_HIDE_RADIO_TOWER_CIVILIANS"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_WOMAN_3",
+   "x": 16,
+   "y": 10,
+   "movement": "MOVEMENT_TYPE_WALK_LEFT_AND_RIGHT",
+   "rx": 1,
+   "ry": 0,
+   "script": "GoldenrodCity_RadioTower_2F_EventScript_Teacher",
+   "hide_flag": "FLAG_HIDE_RADIO_TOWER_CIVILIANS"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_JIGGLYPUFF",
+   "x": 20,
+   "y": 6,
+   "movement": "MOVEMENT_TYPE_FACE_DOWN",
+   "rx": 0,
+   "ry": 0,
+   "script": "GoldenrodCity_RadioTower_2F_EventScript_Jigglypuff",
+   "hide_flag": "FLAG_HIDE_RADIO_TOWER_CIVILIANS"
+  }
+ ],
+ "asm": "\n@ emptysweep BEGIN\n\nGoldenrodCity_RadioTower_2F_EventScript_SuperNerd::\n\tmsgbox GoldenrodCity_RadioTower_2F_Text_SuperNerd, MSGBOX_NPC\n\tend\n\nGoldenrodCity_RadioTower_2F_Text_SuperNerd:\n\t.string \"Radio waves from this tower reach\\n\"\n\t.string \"all of JOHTO.\\p\"\n\t.string \"Tune in!$\"\n\nGoldenrodCity_RadioTower_2F_EventScript_Teacher::\n\tmsgbox GoldenrodCity_RadioTower_2F_Text_Teacher, MSGBOX_NPC\n\tend\n\nGoldenrodCity_RadioTower_2F_Text_Teacher:\n\t.string \"Lullabies on the radio may make\\n\"\n\t.string \"POKéMON sleep.$\"\n\nGoldenrodCity_RadioTower_2F_EventScript_Jigglypuff::\n\tlock\n\tfaceplayer\n\twaitse\n\tplaymoncry SPECIES_JIGGLYPUFF, CRY_MODE_NORMAL\n\tmsgbox GoldenrodCity_RadioTower_2F_Text_Jigglypuff, MSGBOX_DEFAULT\n\twaitmoncry\n\trelease\n\tend\n\nGoldenrodCity_RadioTower_2F_Text_Jigglypuff:\n\t.string \"JIGGLYPUFF: Jiggly...$\"\n@ emptysweep END\n",
+ "gifts": [],
+ "skips": []
+}

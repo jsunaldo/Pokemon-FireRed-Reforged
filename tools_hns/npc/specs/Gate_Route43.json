@@ -1,7 +1,17 @@
 {
  "map": "Gate_Route43",
- "objects": [],
- "asm": "",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_POLICEMAN",
+   "x": 5,
+   "y": 5,
+   "movement": "MOVEMENT_TYPE_FACE_RIGHT",
+   "rx": 0,
+   "ry": 0,
+   "script": "Gate_Route43_EventScript_Officer"
+  }
+ ],
+ "asm": "\n@ emptysweep BEGIN\n\nGate_Route43_EventScript_Officer::\n\tlock\n\tfaceplayer\n\tgoto_if_set FLAG_GOT_ROUTE43_GATE_TM, Gate_Route43_EventScript_Officer_Done\n\tmsgbox Gate_Route43_Text_Officer_Found, MSGBOX_DEFAULT\n\tcheckitemspace ITEM_TM36, 1\n\tgoto_if_eq VAR_RESULT, FALSE, Gate_Route43_EventScript_Officer_NoRoom\n\tgiveitem ITEM_TM36\n\tsetflag FLAG_GOT_ROUTE43_GATE_TM\n\trelease\n\tend\n\nGate_Route43_EventScript_Officer_NoRoom:\n\tmsgbox Gate_Route43_Text_Officer_NoRoom, MSGBOX_DEFAULT\n\trelease\n\tend\n\nGate_Route43_EventScript_Officer_Done:\n\tmsgbox Gate_Route43_Text_Officer_Avoid, MSGBOX_DEFAULT\n\trelease\n\tend\n\nGate_Route43_Text_Officer_Found:\n\t.string \"I got chased from my post by these\\n\"\n\t.string \"thugs in black.\\p\"\n\t.string \"They left this behind.\\p\"\n\t.string \"It makes me uncomfortable. Could you\\n\"\n\t.string \"take it away?$\"\n\nGate_Route43_Text_Officer_NoRoom:\n\t.string \"Your BAG is full. Make some room and\\n\"\n\t.string \"come back.$\"\n\nGate_Route43_Text_Officer_Avoid:\n\t.string \"Use this gate to avoid walking in\\n\"\n\t.string \"the grass.$\"\n@ emptysweep END\n",
  "gifts": [],
  "skips": [
   {

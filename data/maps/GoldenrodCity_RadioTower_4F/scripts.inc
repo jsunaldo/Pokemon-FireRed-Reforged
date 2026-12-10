@@ -55,3 +55,38 @@ GoldenrodCity_RadioTower_4F_Text_GruntFBeaten:
 GoldenrodCity_RadioTower_4F_Text_GruntFAfter:
 	.string "You need a CARD KEY to open the\n"
 	.string "stairs to the studio.$"
+
+@ ---- v3-npc ambient NPCs (tools_hns/npc/specs) BEGIN ----
+@ emptysweep BEGIN
+
+GoldenrodCity_RadioTower_4F_EventScript_Fisher::
+	msgbox GoldenrodCity_RadioTower_4F_Text_Fisher, MSGBOX_NPC
+	end
+
+GoldenrodCity_RadioTower_4F_Text_Fisher:
+	.string "I listened to the radio while I was\n"
+	.string "at the RUINS.\p"
+	.string "I heard a strange broadcast there.$"
+
+GoldenrodCity_RadioTower_4F_EventScript_DjMary::
+	msgbox GoldenrodCity_RadioTower_4F_Text_DjMary, MSGBOX_NPC
+	end
+
+GoldenrodCity_RadioTower_4F_Text_DjMary:
+	.string "MARY: Please tune in to me on PROF.\n"
+	.string "OAK's POKéMON TALK show.$"
+
+GoldenrodCity_RadioTower_4F_EventScript_Meowth::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_MEOWTH, CRY_MODE_NORMAL
+	msgbox GoldenrodCity_RadioTower_4F_Text_Meowth, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+GoldenrodCity_RadioTower_4F_Text_Meowth:
+	.string "MEOWTH: Meowth...$"
+@ emptysweep END
+@ ---- v3-npc END ----

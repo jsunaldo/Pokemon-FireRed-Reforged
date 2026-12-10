@@ -1,0 +1,26 @@
+{
+ "map": "GoldenrodCity_BillsHouse",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_WOMAN_3",
+   "x": 9,
+   "y": 3,
+   "movement": "MOVEMENT_TYPE_FACE_DOWN",
+   "rx": 0,
+   "ry": 0,
+   "script": "GoldenrodCity_BillsHouse_EventScript_BillsMother"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_LITTLE_GIRL",
+   "x": 2,
+   "y": 5,
+   "movement": "MOVEMENT_TYPE_WANDER_AROUND",
+   "rx": 1,
+   "ry": 1,
+   "script": "GoldenrodCity_BillsHouse_EventScript_BillsSister"
+  }
+ ],
+ "asm": "\n@ emptysweep BEGIN\n\nGoldenrodCity_BillsHouse_EventScript_BillsMother::\n\tmsgbox GoldenrodCity_BillsHouse_Text_BillsMother, MSGBOX_NPC\n\tend\n\nGoldenrodCity_BillsHouse_Text_BillsMother:\n\t.string \"My husband was once known as a\\n\"\n\t.string \"POKéMANIAC.\\p\"\n\t.string \"BILL must have taken after his\\n\"\n\t.string \"father.$\"\n\nGoldenrodCity_BillsHouse_EventScript_BillsSister::\n\tmsgbox GoldenrodCity_BillsHouse_Text_BillsSister, MSGBOX_NPC\n\tend\n\nGoldenrodCity_BillsHouse_Text_BillsSister:\n\t.string \"My big brother BILL made the PC\\n\"\n\t.string \"POKéMON storage system.$\"\n@ emptysweep END\n",
+ "gifts": [],
+ "skips": []
+}

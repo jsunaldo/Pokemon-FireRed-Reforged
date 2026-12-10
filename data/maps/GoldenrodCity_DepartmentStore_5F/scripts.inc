@@ -96,7 +96,21 @@ GoldenrodCity_DepartmentStore_5F_Text_PokefanM:
 	.string "in a trade.\p"
 	.string "The name is a reflection of the\n"
 	.string "original trainer's feelings for it.$"
+
+@ emptysweep BEGIN
+
+GoldenrodCity_DepartmentStore_5F_EventScript_TradeFan::
+	msgbox GoldenrodCity_DepartmentStore_5F_Text_TradeFan, MSGBOX_NPC
+	end
+
+GoldenrodCity_DepartmentStore_5F_Text_TradeFan:
+	.string "You can't rename a POKéMON you get\n"
+	.string "in a trade.\p"
+	.string "The name is a reflection of the\n"
+	.string "original trainer's feelings for it.$"
+@ emptysweep END
 @ ---- v3-npc END ----
+
 
 @ Floor directory sign (Crystal GoldenrodDeptStore5F), restored 2026-12-10
 GoldenrodCity_DepartmentStore_5F_EventScript_Directory::
