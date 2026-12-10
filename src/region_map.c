@@ -875,6 +875,55 @@ static const u8 sTextColors[] = {TEXT_DYNAMIC_COLOR_6, TEXT_COLOR_WHITE, TEXT_CO
 #define IS_JOHTO_TOWN(m)     ((m) >= MAPSEC_NEW_BARK_TOWN && (m) <= MAPSEC_BLACKTHORN_CITY)
 #define IS_JOHTO_DUNGEON(m)  ((m) >= MAPSEC_DARK_CAVE && (m) <= MAPSEC_RUINS_OF_ALPH)
 
+// Hoenn dungeon sections that have no cell on the Hoenn page (so no sHoennMapsecs row) but still need a name for the map-name popup.
+struct HoennDungeonName { u8 id; const u8 *name; };
+static const u8 sHoennDName_GRANITE_CAVE[] = _("GRANITE CAVE");
+static const u8 sHoennDName_PETALBURG_WOODS[] = _("PETALBURG WOODS");
+static const u8 sHoennDName_RUSTURF_TUNNEL[] = _("RUSTURF TUNNEL");
+static const u8 sHoennDName_NEW_MAUVILLE[] = _("NEW MAUVILLE");
+static const u8 sHoennDName_METEOR_FALLS[] = _("METEOR FALLS");
+static const u8 sHoennDName_MT_PYRE[] = _("MT. PYRE");
+static const u8 sHoennDName_SHOAL_CAVE[] = _("SHOAL CAVE");
+static const u8 sHoennDName_VICTORY_ROAD[] = _("VICTORY ROAD");
+static const u8 sHoennDName_CAVE_OF_ORIGIN[] = _("CAVE OF ORIGIN");
+static const u8 sHoennDName_SKY_PILLAR[] = _("SKY PILLAR");
+static const u8 sHoennDName_SEALED_CHAMBER[] = _("SEALED CHAMBER");
+static const u8 sHoennDName_JAGGED_PASS[] = _("JAGGED PASS");
+static const u8 sHoennDName_FIERY_PATH[] = _("FIERY PATH");
+static const u8 sHoennDName_ISLAND_CAVE[] = _("ISLAND CAVE");
+static const u8 sHoennDName_DESERT_RUINS[] = _("DESERT RUINS");
+static const u8 sHoennDName_ANCIENT_TOMB[] = _("ANCIENT TOMB");
+static const struct HoennDungeonName sHoennDungeonNames[] = {
+    {MAPSEC_GRANITE_CAVE, sHoennDName_GRANITE_CAVE},
+    {MAPSEC_PETALBURG_WOODS, sHoennDName_PETALBURG_WOODS},
+    {MAPSEC_RUSTURF_TUNNEL, sHoennDName_RUSTURF_TUNNEL},
+    {MAPSEC_NEW_MAUVILLE, sHoennDName_NEW_MAUVILLE},
+    {MAPSEC_METEOR_FALLS, sHoennDName_METEOR_FALLS},
+    {MAPSEC_METEOR_FALLS2, sHoennDName_METEOR_FALLS},
+    {MAPSEC_MT_PYRE, sHoennDName_MT_PYRE},
+    {MAPSEC_SHOAL_CAVE, sHoennDName_SHOAL_CAVE},
+    {MAPSEC_VICTORY_ROAD, sHoennDName_VICTORY_ROAD},
+    {MAPSEC_CAVE_OF_ORIGIN, sHoennDName_CAVE_OF_ORIGIN},
+    {MAPSEC_SKY_PILLAR, sHoennDName_SKY_PILLAR},
+    {MAPSEC_SEALED_CHAMBER, sHoennDName_SEALED_CHAMBER},
+    {MAPSEC_JAGGED_PASS, sHoennDName_JAGGED_PASS},
+    {MAPSEC_JAGGED_PASS2, sHoennDName_JAGGED_PASS},
+    {MAPSEC_FIERY_PATH, sHoennDName_FIERY_PATH},
+    {MAPSEC_FIERY_PATH2, sHoennDName_FIERY_PATH},
+    {MAPSEC_ISLAND_CAVE, sHoennDName_ISLAND_CAVE},
+    {MAPSEC_DESERT_RUINS, sHoennDName_DESERT_RUINS},
+    {MAPSEC_ANCIENT_TOMB, sHoennDName_ANCIENT_TOMB},
+};
+
+static const u8 *GetHoennDungeonName(u8 mapsec)
+{
+    u8 i;
+    for (i = 0; i < ARRAY_COUNT(sHoennDungeonNames); i++)
+        if (sHoennDungeonNames[i].id == mapsec)
+            return sHoennDungeonNames[i].name;
+    return NULL;
+}
+
 static const struct HoennMapsecInfo *GetHoennMapsecInfo(u8 mapsec)
 {
     u8 i;
@@ -4221,13 +4270,14 @@ u8 *GetMapName(u8 *dst0, u16 mapsec, u16 fill)
     if (mapsec < HOENN_MAPSEC_COUNT)
     {
         const struct HoennMapsecInfo *info = GetHoennMapsecInfo(mapsec);
-        if (info == NULL)
+        const u8 *dname = info == NULL ? GetHoennDungeonName(mapsec) : NULL;
+        if (info == NULL && dname == NULL)
         {
             if (fill == 0)
                 fill = 18;
             return StringFill(dst0, CHAR_SPACE, fill);
         }
-        dst = StringCopy(dst0, info->name);
+        dst = StringCopy(dst0, info != NULL ? info->name : dname);
     }
     else if ((idx = mapsec - KANTO_MAPSEC_START) < MAPSEC_NONE - KANTO_MAPSEC_START)
     {

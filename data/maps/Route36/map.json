@@ -33,11 +33,6 @@
       "map": "MAP_RUINS_OF_ALPH_OUTSIDE",
       "offset": 36,
       "direction": "down"
-    },
-    {
-      "map": "MAP_RUINS_OF_ALPH_OUTSIDE",
-      "offset": 36,
-      "direction": "down"
     }
   ],
   "object_events": [

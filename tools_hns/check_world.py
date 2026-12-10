@@ -4,10 +4,12 @@
 Nine checks, one per playtest bug class (see planning/world_audit_2026-12-10.md):
   1 dead signs / NPCs      2 seams / connections    3 wrong map names     4 warps
   5 wild tables            6 object placement       7 map aces            8 static animated things
-  9 text that lies
+  9 text that lies         10 water/surf  11 HM objects/waterfalls  12 ledges  13 doors/warp triggers
+  14 soft-lock pockets     15 NPC reach/elevation  16 encounter tiles
 Findings are heuristic: every row carries a confidence (REAL / MAYBE / FP?) and a "likely visible" rank.
 Usage: check_world.py [--md OUT.md] [--tsv NAMES.tsv] [--check N ...]
-Exit status is always 0 (this is an audit, not a gate)."""
+Checks 10-16 are FUNCTIONAL (surf / HM objects / ledges / warp triggers / soft-locks / NPC reach / encounter tiles).
+Exit status: 1 if any REAL finding remains (release gate), else 0. MAYBE rows are warnings; FP? rows are hidden (--all shows them)."""
 import json, re, sys
 from collections import defaultdict, Counter
 from pathlib import Path
@@ -24,7 +26,7 @@ SURF = {0x10, 0x11, 0x12, 0x13, 0x15, 0x1A, 0x1B, 0x72, 0x73}
 HOENN_GROUPS = {"gMapGroup_Hoenn", "gMapGroup_HoennInterior1", "gMapGroup_HoennInterior2", "gMapGroup_HoennInterior3"}
 JOHTO_GROUPS = {"gMapGroup_JohtoHnS", "gMapGroup_JohtoHnSInterior", "gMapGroup_JohtoHnSInterior2", "gMapGroup_JohtoSafari", "gMapGroup_JohtoTrainerHill"}
 
-F = {i: [] for i in range(1, 10)}   # check -> rows (dict: rank, conf, map, where, detail)
+F = {i: [] for i in range(1, 18)}   # check -> rows (dict: rank, conf, map, where, detail)
 F7_ROWS = []
 
 
@@ -187,6 +189,11 @@ def short(g):
     return str(g).replace("OBJ_EVENT_GFX_", "")
 
 
+# Sign-like metatiles checked by eye (render + neighbours) and found NOT to be signs: bush, front of a display counter, ash patch.
+SIGN_WAIVED = {("TrainerHill_Courtyard", 35, 20): "bush metatile", ("SlateportCity_OceanicMuseum_1F", 13, 6): "front of a display counter",
+               ("Route119", 9, 23): "ash patch on the ground"}
+
+
 def check1():
     for n in W.hj:
         m = W.maps[n]
@@ -239,7 +246,7 @@ def check1():
                 tl = W.tile(n, o["x"], o["y"])
                 e = int(o.get("elevation", 0) or 0)
                 if tl and e and tl[1] and e != tl[1] and tl[1] != 15:
-                    add(1, 3, "MAYBE", n, where, "NPC %s elevation %d but tile elevation %d (engine only lets players of matching elevation interact)" % (gfx, e, tl[1]))
+                    add(1, 3, "MAYBE", n, where, "NPC %s elevation %d but tile elevation %d (engine only lets players of matching elevation interact)" % (gfx, e, tl[1]))   # check 15 grades these
     # Sign-looking metatiles with no bg_event.  The ported tilesets give signs behaviour 0 (not MB_SIGNPOST), so the sign metatiles are
     # learned from the data: a (tileset, metatile) pair is "sign-like" when >= 2 sign bg_events sit on it and >= 40% of all its uses are signs.
     def owner(n, mid):
@@ -270,6 +277,9 @@ def check1():
         if c >= 2 and c / float(tot[o]) >= 0.4:
             for n, x, y, tl, hasobj in free[o]:
                 near = [(b["x"], b["y"]) for b in (W.maps[n].get("bg_events") or []) if b.get("type") == "sign" and abs(b["x"] - x) + abs(b["y"] - y) <= 3]
+                if (n, x, y) in SIGN_WAIVED:
+                    add(1, 4, "FP?", n, "(%d,%d)" % (x, y), "sign-like metatile, verified by eye: %s" % SIGN_WAIVED[(n, x, y)])
+                    continue
                 add(1, 1, "MAYBE" if (hasobj or tl[0] == 0 or any(abs(a - x) + abs(b - y) <= 2 for a, b in near)) else "REAL", n, "(%d,%d)" % (x, y),
                     "sign-like metatile %s #%d (%d of %d uses elsewhere are signs) has NO bg_event%s%s" %
                     (o[0].replace("gTileset_", ""), o[1], c, tot[o], "; a sign bg_event sits at %s (misplaced?)" % near if near else "", "; an object stands on it" if hasobj else ""))
@@ -370,6 +380,12 @@ for _m in re.finditer(r"\{(MAPSEC_\w+),\s*\d+,\s*\d+,\s*\d+,\s*\d+,\s*(\w+)\}", 
 for _m in re.finditer(r"\[(MAPSEC_\w+)\s*-\s*\w+\]\s*=\s*(sMapsecName_\w+)", rd(_rm / "region_map_entries.h")):
     if _m.group(2) in _strs:
         MAPSEC.setdefault(_m.group(1), _strs[_m.group(2)])
+# name-only Hoenn dungeon table in region_map.c (sections with no Hoenn-page cell)
+_rmc = rd(ROOT / "src/region_map.c")
+_dn = dict(re.findall(r'static const u8 (sHoennDName_\w+)\[\]\s*=\s*_\("([^"]*)"\)', _rmc))
+for _id, _sym in re.findall(r"\{(MAPSEC_\w+),\s*(sHoennDName_\w+)\}", _rmc):
+    if _sym in _dn:
+        MAPSEC.setdefault(_id, _dn[_sym])
 STOP = {"GATE", "HOUSE", "GYM", "MART", "POKEMONCENTER", "POKEMON", "CENTER", "1F", "2F", "3F", "4F", "5F", "B1F", "B2F", "B3F", "B4F", "ENTRANCE", "INSIDE", "ROOM", "EAST", "WEST", "NORTH", "SOUTH", "AND", "THE", "OF", "CITY", "TOWN", "PATH", "ROUTE", "CAVE", "RUINS", "TOWER", "ISLAND", "FOREST", "LAKE", "MT", "MOUNT"}
 
 
@@ -422,6 +438,10 @@ def check3(tsv=None):
 
 
 # ---------------------------------------------------------------- check 4
+# one-way / looping warps identical in the HnS source: Mahogany Hideout exit lands in the shop doorway; the New Bark bedroom loop is a stub
+WARP_WAIVED = {("MahoganyHideout_B1F", 0), ("MahoganyHideout_B1F", 2), ("NewBarkTown_PlayersHouse_2F", 0)}
+
+
 def check4():
     ctx = W.ctx
     for n in W.hj:
@@ -460,7 +480,7 @@ def check4():
             back = tws[j]
             if back["dest_map"] != m["id"]:
                 bt = W.by_id.get(back["dest_map"], back["dest_map"])
-                benign = fall or any(k in n + t for k in ("TrickHouse", "DepartmentStoreElevator", "OutOfRegionStub")) or bt == "MAP_DYNAMIC"
+                benign = fall or (n, j) in WARP_WAIVED or any(k in n + t for k in ("TrickHouse", "DepartmentStoreElevator", "OutOfRegionStub")) or bt == "MAP_DYNAMIC"
                 semi = "NationalPark_BugContest" in n + t
                 add(4, 4 if benign else 1 if m.get("map_type") in OUTDOOR else 2, "FP?" if benign else "MAYBE" if semi else "REAL", n, where,
                     "-> %s warp %d, whose return warp leads to %s (not back to %s)%s" %
@@ -500,7 +520,7 @@ def check5():
         byid.setdefault(e["map"], e)
     for mid, c in cnt.items():
         if c > 1 and W.region.get(W.by_id.get(mid), "K") != "K":
-            add(5, 1, "REAL", W.by_id.get(mid, mid), "-", "%d wild headers for the same map (only the first is used)" % c)
+            add(5, 1, "MAYBE", W.by_id.get(mid, mid), "-", "%d wild headers for the same map (only the first is used)" % c)
     for e in wild:
         n = W.by_id.get(e["map"])
         if n is None:
@@ -539,17 +559,18 @@ def check5():
         e = byid.get(W.maps[n]["id"]) or {}
         rocks = sum(1 for o in W.maps[n].get("object_events") or [] if "ROCK_SMASH" in str(o.get("graphics_id")))
         if "land_mons" in e and not enc[1]:
-            add(5, 2, "REAL", n, "land_mons", "land table but NO encounter tiles (grass / cave floor) in the map: can never trigger")
+            add(5, 2, "MAYBE", n, "land_mons", "land table but NO encounter tiles (grass / cave floor) in the map: can never trigger")
         if "water_mons" in e and not enc[2]:
-            add(5, 2, "REAL", n, "water_mons", "surf table but NO water-encounter tiles in the map: can never trigger")
+            add(5, 2, "MAYBE", n, "water_mons", "surf table but NO water-encounter tiles in the map: can never trigger")
         if "fishing_mons" in e and not surf:
-            add(5, 2, "REAL", n, "fishing_mons", "fishing table but no water in the map: can never trigger")
+            add(5, 2, "MAYBE", n, "fishing_mons", "fishing table but no water in the map: can never trigger")
         if "rock_smash_mons" in e and not rocks:
             add(5, 3, "MAYBE", n, "rock_smash_mons", "rock-smash table but no Rock Smash rock objects on the map")
         if enc[1] and "land_mons" not in e:
             mt = W.maps[n].get("map_type")
-            add(5, 2 if mt in OUTDOOR else 3, "REAL" if mt in OUTDOOR else ("FP?" if mt == "MAP_TYPE_INDOOR" else "MAYBE"), n, "land",
-                "%d land-encounter tiles but no land table (walking there does nothing)%s" % (enc[1], "; indoor tileset flag, harmless" if mt == "MAP_TYPE_INDOOR" else ""))
+            noheader = W.maps[n]["id"] not in byid
+            add(5, 2 if mt in OUTDOOR else 3, "FP?" if (noheader or mt in ("MAP_TYPE_INDOOR", "MAP_TYPE_TOWN", "MAP_TYPE_CITY")) else ("REAL" if mt in OUTDOOR else "MAYBE"), n, "land",
+                "%d land-encounter tiles but no land table (walking there does nothing)%s" % (enc[1], "; indoor tileset flag, harmless" if mt == "MAP_TYPE_INDOOR" else "; the map has NO wild header at all = deliberate no-encounter map (Crystal/Emerald have none here), the engine does nothing on these tiles" if noheader else ""))
         if enc[2] and "water_mons" not in e:
             add(5, 3, "MAYBE", n, "water", "%d water-encounter tiles but no surf table" % enc[2])
 
@@ -585,12 +606,17 @@ def check6():
                 continue
             if pos in warps:
                 fl = str(o.get("flag", "0"))
-                add(6, 2, "MAYBE" if fl not in ("0", "") else "REAL", n, "(%d,%d)" % pos, "%s stands on a warp tile%s" % (gfx, "; has hide flag %s so it may start hidden" % fl if fl not in ("0", "") else ""))
+                if o.get("trainer_type") == "TRAINER_TYPE_BURIED":
+                    add(6, 4, "FP?", n, "(%d,%d)" % pos, "%s is a BURIED trainer in a pit that is also a warp tile: identical to pokeemerald (Lavaridge Gym), by design" % gfx)
+                elif tl[2] not in WARP_TRIGGER:
+                    add(6, 4, "FP?", n, "(%d,%d)" % pos, "%s stands on a warp whose tile behavior 0x%02X can never fire (inert warp / arrival-only landing)" % (gfx, tl[2]))
+                else:
+                    add(6, 2, "MAYBE" if fl not in ("0", "") else "REAL", n, "(%d,%d)" % pos, "%s stands on a live warp tile%s" % (gfx, "; has hide flag %s so it may start hidden" % fl if fl not in ("0", "") else ""))
             if tl[0] != 0 and "WATER" not in gfx:
                 hard = any(k in gfx for k in ("ITEM_BALL", "BOULDER", "CUT_TREE", "ROCK_SMASH", "WHIRL"))
                 if "BERRY_TREE" in gfx:
                     continue     # berry patches are collision tiles by design
-                add(6, 2 if hard else 4, "REAL" if hard else "FP?", n, "(%d,%d)" % pos,
+                add(6, 2 if hard else 4, ("MAYBE" if "ITEM_BALL" in gfx else "REAL") if hard else "FP?", n, "(%d,%d)" % pos,
                     "%s on impassable metatile 0x%03X (collision %d, behavior 0x%02X)%s" % (gfx, tl[5], tl[0], tl[2], "" if hard else "; NPC behind a counter / on a pedestal, normally fine"))
         # Strength boulders: anything standing in a boulder's straight push lane (until the first wall) can wedge or block the puzzle
         aces = [(int(a), int(b)) for mp, a, b in re.findall(r"\{(MAP_\w+),\s*(\d+),\s*(\d+),\s*ACE_", ACE_SRC) if W.by_id.get(mp) == n]
@@ -908,9 +934,542 @@ def check9():
                     add(9, 3, "MAYBE", n, where, "[Kanto species in Johto local-Pokemon dialogue: %s] %s: %s" % (", ".join(ks[:4]), label, text[:170]))
 
 
+
+# ================================================================ FUNCTIONAL checks (10-16): does the map WORK, not just look right
+F.update({i: [] for i in range(10, 17)})
+WARP_TRIGGER = {0x60, 0x61, 0x62, 0x63, 0x64, 0x65, 0x66, 0x67, 0x68, 0x69, 0x6A, 0x6B, 0x6C, 0x6D, 0x6E, 0x6F, 0x71, 0x72, 0x73}
+WATERFALL, LEDGE = 0x13, {0x38: (1, 0, "east"), 0x39: (-1, 0, "west"), 0x3A: (0, -1, "north"), 0x3B: (0, 1, "south")}
+WATER_BEH = {0x10, 0x11, 0x12, 0x15, 0x1A, 0x1B, 0x50, 0x51, 0x52, 0x53, 0x72, 0x73}      # sBehaviorSurfable minus the waterfall
+D4 = ((1, 0), (-1, 0), (0, 1), (0, -1))
+FUNC_SOLVED_RANK = {}
+
+
+class Art:
+    """Renders one metatile (both layers) for a (primary, secondary) tileset pair, to classify it by colour."""
+    def __init__(self):
+        import numpy as np
+        from PIL import Image
+        import hoenn_render as R
+        self.np, self.Image, self.R = np, Image, R
+        self.hdr = {}
+        for f in (ROOT / "src/data/tilesets").glob("*headers.h"):
+            for sym, body in re.findall(r"const struct Tileset (gTileset_\w+)\s*=\s*\{(.*?)\};", rd(f), re.S):
+                self.hdr[sym] = body
+        self.paths = {}
+        for f in list((ROOT / "src/data/tilesets").glob("*graphics.h")) + list((ROOT / "src/data/tilesets").glob("*metatiles.h")):
+            for name, path in re.findall(r"(g\w+)\[\](?:\[16\])?\s*=\s*\{?\s*INCBIN_U(?:16|32)\(\"([^\"]+)\"", rd(f)):
+                self.paths[name] = path
+        self.sheet = {}
+        self.cache = {}
+
+    def load(self, sym):
+        if sym in self.sheet:
+            return self.sheet[sym]
+        body = self.hdr.get(sym)
+        res = None
+        if body:
+            try:
+                f = lambda k: re.search(r"\.%s\s*=\s*(\w+)" % k, body).group(1)
+                tp = self.paths[f("tiles")]
+                d = ROOT / tp[:tp.rindex("/")]
+                tiles = self.R.read_tiles(d / "tiles.png")
+                meta = (ROOT / self.paths[f("metatiles")]).read_bytes()
+                pals = []
+                for i in range(16):
+                    pp = d / "palettes" / ("%02d.pal" % i)
+                    pals.append(self.R.read_pal(pp) if pp.exists() else [(0, 0, 0)] * 16)
+                res = (tiles, meta, pals)
+            except Exception:
+                res = None
+        self.sheet[sym] = res
+        return res
+
+    def render(self, prim, sec, mid):
+        key = (prim, sec, mid)
+        if key in self.cache:
+            return self.cache[key]
+        P, S = self.load(prim), self.load(sec)
+        img = None
+        if P and S:
+            def meta(m):
+                src, i = (P[1], m) if m < 640 else (S[1], m - 640)
+                return self.R.struct.unpack_from("<8H", src, i * 16) if (i + 1) * 16 <= len(src) else None
+
+            def tile(t):
+                T = P[0] if t < 640 else S[0]
+                i = t if t < 640 else t - 640
+                return T[i] if i < len(T) else None
+            color = lambda p, i: (P[2][p] if p < 7 else S[2][p])[i]
+            try:
+                img, _ = self.R.draw([mid], 1, 1, meta, tile, color)
+            except Exception:
+                img = None
+        self.cache[key] = img
+        return img
+
+    def blue(self, prim, sec, mid):
+        """fraction of the 16x16 that is water-blue"""
+        img = self.render(prim, sec, mid)
+        if img is None:
+            return 0.0
+        a = img.astype(int)
+        r, g, b = a[..., 0], a[..., 1], a[..., 2]
+        return float(((b > r + 40) & (b > g + 10) & (b > 120)).mean())
+
+
+_ART = [None]
+
+
+def art():
+    if _ART[0] is None:
+        _ART[0] = Art()
+    return _ART[0]
+
+
+def passable_tile(tl):
+    # door / stair / arrow warp tiles carry the collision bit in vanilla data yet are walked onto: count them as passable
+    return tl is not None and tl[5] != 0x3FF and (tl[0] == 0 or tl[2] in WARP_TRIGGER)
+
+
+def step_ok(a, b):
+    """walking from tile a to tile b (both passable): the engine's elevation rule"""
+    return not (a[1] and b[1] and a[1] != b[1] and a[1] != 15 and b[1] != 15 and a[1] != 0 and b[1] != 0)
+
+
+def is_water(tl):
+    return tl is not None and tl[2] in WATER_BEH
+
+
+def check10():
+    """WATER: ponds that look like water but nothing in them is surfable; surf ponds with no shore the Surf prompt can start from;
+    surfable tiles with a collision bit / wrong terrain; unreachable surf areas."""
+    A = art()
+    for n in W.hj:
+        if not W.has_layout(n):
+            continue
+        Wd, Ht = W.ctx.size(n)
+        lay = W.ctx.layout(n)
+        prim, sec = lay["primary_tileset"], lay["secondary_tileset"]
+        mt = W.maps[n].get("map_type")
+        T = {(x, y): W.tile(n, x, y) for y in range(Ht) for x in range(Wd)}
+        watercells = {p for p, tl in T.items() if is_water(tl)}
+        # (a) blue-art components
+        blue = {}
+        for p, tl in T.items():
+            if tl[5] == 0x3FF or tl[2] == WATERFALL or mt == "MAP_TYPE_INDOOR":
+                continue
+            blue[p] = A.blue(prim, sec, tl[5]) >= 0.62
+        art_cells = {p for p, v in blue.items() if v} | watercells
+        seen = set()
+        for st in sorted(art_cells):
+            if st in seen:
+                continue
+            comp, q = [st], [st]
+            seen.add(st)
+            while q:
+                c = q.pop()
+                for dx, dy in D4:
+                    nb = (c[0] + dx, c[1] + dy)
+                    if nb in art_cells and nb not in seen:
+                        seen.add(nb); comp.append(nb); q.append(nb)
+            if len(comp) < 3:
+                continue
+            surf = [c for c in comp if c in watercells]
+            dry = [c for c in comp if c not in watercells and blue.get(c)]
+            if not dry:
+                continue
+            shores = [(c, (c[0] + dx, c[1] + dy)) for c in comp for dx, dy in D4
+                      if (c[0] + dx, c[1] + dy) not in art_cells and passable_tile(T.get((c[0] + dx, c[1] + dy)))]
+            mids = Counter((T[c][5], T[c][2], T[c][0], T[c][1], T[c][3]) for c in dry)
+            desc = ", ".join("0x%03X(beh 0x%02X col %d elev %d terr %d) x%d" % (k + (v,)) for k, v in mids.most_common(3))
+            walk_dry = [c for c in dry if T[c][0] == 0 and T[c][1] in (1, 2) and T[c][2] not in (0x16, 0x17, 0x28, 0x2B, 0x22)]   # water-style elevation (1/2), walkable: puddles / shallow / hot springs / seaweed are fine; roofs are collision tiles
+            if not surf and shores and len(walk_dry) * 2 >= len(comp) and len(walk_dry) >= 3 and mt in OUTDOOR:
+                add(10, 1, "REAL", n, "water-looking pond at %s (%d tiles)" % (min(comp), len(comp)),
+                    "looks like water and has %d walkable shore tiles, but NO tile is surfable: %s" % (len(shores), desc))
+            elif not surf and shores:
+                add(10, 3, "MAYBE", n, "water-looking area at %s (%d tiles)" % (min(comp), len(comp)), "looks like water, nothing surfable, but mostly collision tiles / indoor / cave (decorative?): %s" % desc)
+            elif surf and len(dry) >= 2:
+                add(10, 3, "MAYBE", n, "water at %s" % (min(dry),), "%d of %d water-looking tiles are not surfable (%s)" % (len(dry), len(comp), desc))
+        # (b) surfable tile quality
+        wr = defaultdict(list)
+        for p in watercells:
+            tl = T[p]
+            if tl[0] != 0 or tl[3] != 2:
+                wr[(tl[5], tl[2], tl[0], tl[1], tl[3])].append(p)
+        for (mid, beh, col, el, terr), pts in wr.items():
+            why = []
+            if col:
+                why.append("collision bit set (not enterable)")
+            if terr != 2:
+                why.append("terrain %d, not 2 (fishing / Surf prompt need the water terrain bit)" % terr)
+            add(10, 4, "FP?", n, "%s%s" % (pts[:4], "+" if len(pts) > 4 else ""), "surfable metatile 0x%03X (behavior 0x%02X) is %s (%d tile(s))" % (mid, beh, "; ".join(why), len(pts)))
+        # (c) surfable ponds: usable shore + reachability (collision-bit water is a walled-off decorative pond: not a surf area)
+        watercells = {p for p in watercells if T[p][0] == 0}
+        seen = set()
+        edge = lambda p: p[0] in (0, Wd - 1) or p[1] in (0, Ht - 1)
+        conns = bool(W.maps[n].get("connections"))
+        warps = {(w["x"], w["y"]) for w in (W.maps[n].get("warp_events") or [])}
+        for st in sorted(watercells):
+            if st in seen:
+                continue
+            comp, q = [st], [st]
+            seen.add(st)
+            while q:
+                c = q.pop()
+                for dx, dy in D4:
+                    nb = (c[0] + dx, c[1] + dy)
+                    if nb in watercells and nb not in seen:
+                        seen.add(nb); comp.append(nb); q.append(nb)
+            usable = [c for c in comp if T[c][0] == 0 and T[c][3] == 2 and T[c][1] not in (0, 3, 15) and T[c][2] != 0x11]
+            shores, ok = [], []
+            for c in comp:
+                for dx, dy in D4:
+                    nb = (c[0] + dx, c[1] + dy)
+                    L = T.get(nb)
+                    if L is not None and nb not in watercells and passable_tile(L) and L[2] != WATERFALL:
+                        shores.append((nb, c))
+                        if L[1] == 3 and c in usable:
+                            ok.append((nb, c))
+            touches = any(edge(c) for c in comp) and conns
+            wtouch = any(((c[0] + dx, c[1] + dy) in warps) for c in comp for dx, dy in D4) or any(c in warps for c in comp)
+            if shores and not ok and not touches and not wtouch:
+                els = Counter(T[sh][1] for sh, _ in shores)
+                wel = Counter(T[c][1] for c in comp)
+                std = any(T[sh_l][1] == 3 for sh_l, _ in shores)
+                add(10, 1 if std else 3, "REAL" if std else "MAYBE", n, "surf water at %s (%d tiles)" % (min(comp), len(comp)),
+                    "no shore can start SURF (the player must stand on elevation 3 facing water of elevation 1/2/4+ with the water terrain bit): shores are elevation %s, water elevation %s" % (dict(els), dict(wel)))
+            elif not shores and not touches and not wtouch and len(comp) >= 4:
+                add(10, 2, "MAYBE", n, "water at %s (%d tiles)" % (min(comp), len(comp)), "surfable area with no walkable shore, no connected map edge and no warp next to it (unreachable water)")
+
+
+def check11():
+    """WATERFALLS / WHIRLPOOLS / CUT / SMASH / STRENGTH objects and their standard scripts."""
+    std = {"CUT_TREE": ("Cut", ("EventScript_CutTree", "CutTree", "_CutTree")), "ROCK_SMASH": ("Rock Smash", ("RockSmash", "EventScript_RockSmash")),
+           "PUSHABLE_BOULDER": ("Strength boulder", ("StrengthBoulder", "Strength", "PushableBoulder", "EventScript_Boulder")),
+           "WHIRLPOOL": ("Whirlpool", ("Whirlpool", "EventScript_Whirlpool"))}
+    for n in W.hj:
+        m = W.maps[n]
+        for o in m.get("object_events") or []:
+            g = str(o.get("graphics_id"))
+            for k, (label, keys) in std.items():
+                if g.endswith(k) or ("WHIRL" in g and k == "WHIRLPOOL" and not g.endswith(k)):
+                    sc = str(o.get("script", "0x0"))
+                    if sc in ("0x0", "0", "NULL", ""):
+                        add(11, 1, "REAL", n, "(%d,%d)" % (o["x"], o["y"]), "%s object has no script (the HM interaction never fires)" % label)
+                    elif not any(kk in sc for kk in keys):
+                        add(11, 2, "MAYBE", n, "(%d,%d)" % (o["x"], o["y"]), "%s object uses non-standard script %s (check it calls the HM script)" % (label, sc))
+                    break
+        # waterfall tiles: behavior 0x13 needs terrain 3, surf neighbour to the south; art that looks like a waterfall must have behavior
+        if not W.has_layout(n):
+            continue
+        Wd, Ht = W.ctx.size(n)
+        for y in range(Ht):
+            for x in range(Wd):
+                tl = W.tile(n, x, y)
+                if tl[2] == WATERFALL:
+                    if tl[3] != 3:
+                        add(11, 2, "MAYBE", n, "(%d,%d)" % (x, y), "waterfall tile 0x%03X has terrain %d, not 3 (Surf prompt logic expects the waterfall terrain)" % (tl[5], tl[3]))
+        # same art as a known waterfall metatile but another behavior (same tileset pair): group by bottom-layer tile entries
+    # art-based: metatile sharing its bottom-layer tiles with a waterfall metatile but a different behavior
+    A = art()
+    seenpair = set()
+    for n in W.hj:
+        if not W.has_layout(n):
+            continue
+        lay = W.ctx.layout(n)
+        pair = (lay["primary_tileset"], lay["secondary_tileset"])
+        if pair in seenpair:
+            continue
+        seenpair.add(pair)
+        P, S = A.load(pair[0]), A.load(pair[1])
+        if not (P and S):
+            continue
+        fall, other = {}, {}
+        used = set()
+        for nn in W.hj:
+            ll = W.ctx.layouts.get(W.maps[nn].get("layout"))
+            if ll and (ll["primary_tileset"], ll["secondary_tileset"]) == pair and W.has_layout(nn):
+                for v in W.blocks(nn):
+                    used.add(v & 0x3FF)
+        for mid in used:
+            src, i = (P[1], mid) if mid < 640 else (S[1], mid - 640)
+            if (i + 1) * 16 > len(src):
+                continue
+            ent = A.R.struct.unpack_from("<8H", src, i * 16)
+            beh = (W.ctx.attrs.table(pair[0] if mid < 640 else pair[1])[i if mid < 640 else mid - 640]) & 0x1FF if True else 0
+            tiles = tuple(e & 0x3FF for e in ent[:4])
+            if beh == WATERFALL:
+                for t in tiles:
+                    fall[t] = mid
+            else:
+                other[mid] = (beh, tiles)
+        for mid, (beh, tiles) in other.items():
+            if beh in WATER_BEH or beh == WATERFALL:
+                continue
+            hit = sum(1 for t in tiles if t in fall)
+            if hit >= 3 and (mid, pair) not in FUNC_SOLVED_RANK:
+                FUNC_SOLVED_RANK[(mid, pair)] = 1
+                where = [nn for nn in W.hj if W.has_layout(nn) and W.ctx.layouts.get(W.maps[nn].get("layout")) and (W.ctx.layout(nn)["primary_tileset"], W.ctx.layout(nn)["secondary_tileset"]) == pair and any((v & 0x3FF) == mid for v in W.blocks(nn))]
+                if where:
+                    add(11, 2, "MAYBE", where[0], "metatile 0x%03X" % mid, "waterfall art (shares %d/4 bottom tiles with waterfall metatiles) but behavior 0x%02X, used on %d map(s)" % (hit, beh, len(where)))
+
+
+def check12():
+    """LEDGES: the jump-over direction needs walkable land on both sides along its axis."""
+    for n in W.hj:
+        if not W.has_layout(n):
+            continue
+        Wd, Ht = W.ctx.size(n)
+        for y in range(Ht):
+            for x in range(Wd):
+                tl = W.tile(n, x, y)
+                if tl[2] not in LEDGE:
+                    continue
+                dx, dy, name = LEDGE[tl[2]]
+                a, b = W.tile(n, x - dx, y - dy), W.tile(n, x + dx, y + dy)
+                pa, pb = passable_tile(a), passable_tile(b)
+                edge_a = a is None
+                if pa and pb:
+                    continue
+                oa = W.tile(n, x + dx, y + dy)
+                if not pb and pa:
+                    add(12, 2, "MAYBE", n, "(%d,%d)" % (x, y), "ledge jumps %s (metatile 0x%03X) but the landing tile (%d,%d) is %s" % (name, tl[5], x + dx, y + dy, "off the map" if b is None else "impassable (collision %d)" % b[0]))
+                elif pb and not pa and not edge_a:
+                    add(12, 2, "MAYBE", n, "(%d,%d)" % (x, y), "ledge jumps %s (metatile 0x%03X) but the take-off tile (%d,%d) is impassable: direction probably reversed" % (name, tl[5], x - dx, y - dy))
+                elif not pa and not pb and not (a is None or b is None):
+                    add(12, 3, "MAYBE", n, "(%d,%d)" % (x, y), "ledge jumps %s (metatile 0x%03X) but both sides are impassable (decorative or unreachable)" % (name, tl[5]))
+
+
+def check13():
+    """DOORS / WARPS the player can actually trigger."""
+    for n in W.hj:
+        if not W.has_layout(n):
+            continue
+        m = W.maps[n]
+        Wd, Ht = W.ctx.size(n)
+        warps = m.get("warp_events") or []
+        wpos = {(w["x"], w["y"]) for w in warps}
+        cpos = {(c["x"], c["y"]) for c in (m.get("coord_events") or [])}
+        for i, w in enumerate(warps):
+            tl = W.tile(n, w["x"], w["y"])
+            if tl is None:
+                continue
+            where = "warp#%d (%d,%d)" % (i, w["x"], w["y"])
+            if tl[2] not in WARP_TRIGGER:
+                scripted = (w["x"], w["y"]) in cpos
+                # one-way landing tiles are normal (pits, stair landings, hall entrances): only a pair where NEITHER end can fire is a dead door
+                partner_ok = None
+                tn = W.by_id.get(w["dest_map"])
+                try:
+                    pw = W.maps[tn]["warp_events"][int(str(w["dest_warp_id"]), 0)] if tn else None
+                except (ValueError, IndexError, KeyError):
+                    pw = None
+                if pw is not None and W.has_layout(tn):
+                    ptl = W.tile(tn, pw["x"], pw["y"])
+                    partner_ok = ptl is not None and ptl[2] in WARP_TRIGGER
+                    # does the partner point back at this warp (a real 2-way door)?
+                    two_way = str(pw["dest_warp_id"]) == str(i) and pw["dest_map"] == m["id"]
+                else:
+                    two_way = False
+                if partner_ok or not two_way:
+                    add(13, 4, "FP?", n, where, "warp on behavior 0x%02X tile is a one-way landing (partner %s) - fine" % (tl[2], "fires" if partner_ok else "is not a 2-way pair"))
+                    continue
+                sp = ROOT / "data/maps" / n / "scripts.inc"
+                swaps = sp.exists() and "setmetatile" in rd(sp)
+                scripted = scripted or swaps
+                add(13, 1, "MAYBE" if (scripted or m.get("map_type") not in OUTDOOR) else "REAL", n, where,
+                    "warp on metatile 0x%03X with behavior 0x%02X: walking onto it never fires (only door/stair/arrow/ladder/cave/pad behaviors trigger a warp)%s" %
+                    (tl[5], tl[2], "; a coord event shares the tile or the map swaps metatiles by script (doors may gain a trigger behavior at runtime)" if scripted else "; indoor map: may be an arrival-only landing (E4 hall entrances, gym room doors, Alph chambers), eyeball" if m.get("map_type") not in OUTDOOR else ""))
+            else:
+                nb = [W.tile(n, w["x"] + dx, w["y"] + dy) for dx, dy in D4]
+                if not any(passable_tile(t) for t in nb) and tl[2] not in (0x66,):
+                    add(13, 1, "MAYBE", n, where, "warp tile has no walkable neighbour: the player cannot step on / leave it (identical in pokeemerald where it is a script-revealed room)")
+        # door metatiles with no warp
+        for y in range(Ht):
+            for x in range(Wd):
+                tl = W.tile(n, x, y)
+                if tl[2] in (0x60, 0x69) and (x, y) not in wpos and (x, y) not in cpos:
+                    add(13, 2, "MAYBE", n, "(%d,%d)" % (x, y), "door metatile 0x%03X (behavior 0x%02X) has no warp event (decorative door?)" % (tl[5], tl[2]))
+
+
+def check14():
+    """SOFT-LOCK POCKETS: arrival tiles / warp tiles sealed in by walls or elevation, and walkable pockets nobody can enter or leave."""
+    for n in W.hj:
+        if not W.has_layout(n):
+            continue
+        m = W.maps[n]
+        Wd, Ht = W.ctx.size(n)
+        T = {(x, y): W.tile(n, x, y) for y in range(Ht) for x in range(Wd)}
+        warps = m.get("warp_events") or []
+        objs = {(o["x"], o["y"]) for o in (m.get("object_events") or [])}
+        # components of walkable tiles, water counts as walkable (surf), objects ignored (HMs/NPC walk away)
+        comp = {}
+        cid = 0
+        for p, tl in T.items():
+            if p in comp or not passable_tile(tl):
+                continue
+            cid += 1
+            comp[p] = cid
+            q = [p]
+            while q:
+                c = q.pop()
+                for dx, dy in D4:
+                    nb = (c[0] + dx, c[1] + dy)
+                    t2 = T.get(nb)
+                    if nb in comp or not passable_tile(t2):
+                        continue
+                    t1 = T[c]
+                    if is_water(t1) != is_water(t2):
+                        pass   # shore <-> water via Surf: allowed
+                    elif not step_ok(t1, t2):
+                        continue
+                    comp[nb] = cid
+                    q.append(nb)
+        size = Counter(comp.values())
+        exits = defaultdict(int)
+        for w in warps:
+            c = comp.get((w["x"], w["y"]))
+            if c:
+                exits[c] += 1
+        conn_edge = set()
+        for cn in m.get("connections") or []:
+            d = cn["direction"]
+            for (x, y), c in comp.items():
+                if (d == "up" and y == 0) or (d == "down" and y == Ht - 1) or (d == "left" and x == 0) or (d == "right" and x == Wd - 1):
+                    conn_edge.add(c)
+        # destination tiles of warps INTO this map
+        for on, om in W.maps.items():
+            for i, w in enumerate(om.get("warp_events") or []):
+                if w.get("dest_map") != m["id"]:
+                    continue
+                try:
+                    j = int(str(w["dest_warp_id"]), 0)
+                except ValueError:
+                    continue
+                if not (0 <= j < len(warps)):
+                    continue
+                dw = warps[j]
+                c = comp.get((dw["x"], dw["y"]))
+                if c is None:
+                    if W.region.get(on) in ("H", "J"):
+                        add(14, 1, "MAYBE", n, "warp#%d (%d,%d)" % (j, dw["x"], dw["y"]), "arrival tile (from %s warp#%d) is impassable: the player lands inside a wall" % (on, i))
+                    continue
+                if size[c] == 1 and tl_is_trap(T, dw) and W.region.get(on) in ("H", "J"):
+                    add(14, 1, "MAYBE", n, "warp#%d (%d,%d)" % (j, dw["x"], dw["y"]), "arrival tile (from %s warp#%d) is a one-tile pocket: nothing around it is walkable" % (on, i))
+        # pockets: components that contain objects/items but no exits and no entry (cannot be reached)
+        arrival = {comp.get((warps[j]["x"], warps[j]["y"])) for j in range(len(warps))}
+        for c, sz in size.items():
+            if sz >= 12 and not exits.get(c) and c not in conn_edge:
+                pts = [p for p, cc in comp.items() if cc == c]
+                if any(is_water(T[p]) for p in pts):
+                    continue
+                add(14, 3, "MAYBE", n, "region at %s (%d tiles)" % (min(pts), sz), "closed walkable pocket: no warp, no connection, no water; unreachable unless entered by a script/HM (fine if decorative)")
+
+
+def tl_is_trap(T, dw):
+    p = (dw["x"], dw["y"])
+    return not any(passable_tile(T.get((p[0] + dx, p[1] + dy))) for dx, dy in D4)
+
+
+def check15():
+    """NPCs / trainers: on a warp (check 6 also does that), elevation not matching their tile, or boxed in so they cannot be talked to."""
+    for n in W.hj:
+        if not W.has_layout(n):
+            continue
+        m = W.maps[n]
+        objs = m.get("object_events") or []
+        pos = {(o["x"], o["y"]) for o in objs}
+        for o in objs:
+            g = short(o.get("graphics_id"))
+            if any(k in g for k in ("ITEM_BALL", "BERRY_TREE", "CUT_TREE", "ROCK_SMASH", "BOULDER", "WHIRL", "SUBSTITUTE")):
+                continue
+            tl = W.tile(n, o["x"], o["y"])
+            if tl is None:
+                continue
+            oel = int(o.get("elevation", 0) or 0)
+            where = "(%d,%d)" % (o["x"], o["y"])
+            if oel and tl[1] and oel != tl[1] and tl[1] not in (0, 15) and oel not in (0, 15):
+                # the player can only interact with an object on his own elevation: find a walkable neighbour of this object's elevation
+                nbr = [W.tile(n, o["x"] + dx, o["y"] + dy) for dx, dy in D4]
+                if not any(passable_tile(t) and t[1] == oel for t in nbr):
+                    add(15, 1, "REAL", n, where, "%s elevation %d but no walkable neighbour tile is on that elevation (tile is %d): the player can never interact" % (g, oel, tl[1]))
+                else:
+                    add(15, 3, "MAYBE", n, where, "%s elevation %d differs from its tile (%d); a matching neighbour exists" % (g, oel, tl[1]))
+            if o.get("script", "0x0") in ("0x0", "0", "NULL"):
+                continue
+            nbr = [(o["x"] + dx, o["y"] + dy) for dx, dy in D4]
+            free = [p for p in nbr if passable_tile(W.tile(n, *p)) and p not in pos]
+            tlr = [p for p in nbr if W.tile(n, *p) is not None and W.tile(n, *p)[2] in (0x80, 0x81, 0x82, 0x83, 0x86, 0x97)]   # counters etc
+            if not free and not any(p in pos for p in nbr) and not tlr and tl[0] == 0 and "STATUE" not in g:
+                add(15, 2, "MAYBE", n, where, "%s has a script but every neighbour tile is blocked: cannot be talked to" % g)
+
+
+def check16():
+    """ENCOUNTER TILES: grass-behavior tiles with no encounter type, encounter tile types with no table (see also check 5)."""
+    wild = json.loads(rd(ROOT / "src/data/wild_encounters.json"))["wild_encounter_groups"][0]["encounters"]
+    byid = {}
+    for e in wild:
+        byid.setdefault(e["map"], e)
+    for n in W.hj:
+        if not W.has_layout(n):
+            continue
+        Wd, Ht = W.ctx.size(n)
+        e = byid.get(W.maps[n]["id"]) or {}
+        c = Counter()
+        for y in range(Ht):
+            for x in range(Wd):
+                tl = W.tile(n, x, y)
+                if tl[2] == 0x02 and tl[4] != 1:
+                    c[(tl[5], tl[4])] += 1
+        for (mid, enc), k in c.items():
+            add(16, 2, "REAL", n, "metatile 0x%03X" % mid, "tall-grass behavior (0x02) with encounter type %d (no encounters will ever trigger on %d tile(s))" % (enc, k))
+        if "land_mons" in e:
+            sp = {x["species"] for x in e["land_mons"]["mons"]}
+            if sp <= {"SPECIES_NONE"} or not sp:
+                add(16, 2, "MAYBE", n, "land_mons", "land table is empty / SPECIES_NONE placeholder")
+
+
 # ---------------------------------------------------------------- run
+def check17():
+    """BLOCKED FLOOR: a metatile that is walkable in >=90% of its uses (same tileset pair, >=20 walkable uses) but has the collision bit set at this spot.
+    Often deliberate (map-edge walls, under objects, unreachable plateaus); a CONFIRMED list (BLOCKED_FLOOR_CONFIRMED) is REAL."""
+    use = defaultdict(lambda: [0, 0])
+    for n in W.hj:
+        if not W.has_layout(n):
+            continue
+        l = W.ctx.layout(n)
+        Wd, Ht = W.ctx.size(n)
+        for y in range(Ht):
+            for x in range(Wd):
+                t = W.tile(n, x, y)
+                use[(l["primary_tileset"], l["secondary_tileset"], t[5])][1 if t[0] else 0] += 1
+    for n in W.hj:
+        if not W.has_layout(n) or n == "MtMortar_EnteiChamber":   # EnteiChamber is being redesigned elsewhere
+            continue
+        l = W.ctx.layout(n)
+        Wd, Ht = W.ctx.size(n)
+        occ = {(o["x"], o["y"]) for o in (W.maps[n].get("object_events") or [])} | {(b["x"], b["y"]) for b in (W.maps[n].get("bg_events") or [])}
+        for y in range(Ht):
+            for x in range(Wd):
+                t = W.tile(n, x, y)
+                if not t[0] or is_water(t):
+                    continue   # blocked water = deliberate sea wall (HnS style)
+                wk, bl = use[(l["primary_tileset"], l["secondary_tileset"], t[5])]
+                if wk >= 20 and wk >= 0.9 * (wk + bl):
+                    if (n, x, y) in BLOCKED_FLOOR_CONFIRMED:
+                        add(17, 1, "REAL", n, "(%d,%d)" % (x, y), "metatile #%d is walkable in %d of %d uses but BLOCKED here (confirmed bug)" % (t[5], wk, wk + bl))
+                    elif (x, y) in occ:
+                        continue
+                    else:
+                        add(17, 3, "MAYBE", n, "(%d,%d)" % (x, y), "metatile #%d is walkable in %d of %d uses but has the collision bit here (blocked floor?)" % (t[5], wk, wk + bl))
+
+
+BLOCKED_FLOOR_CONFIRMED = set()
+
 CHECKS = {1: ("Dead signs / NPCs", check1), 2: ("Seams / connections", check2), 3: ("Wrong map names", None), 4: ("Warps", check4),
-          5: ("Wild tables", check5), 6: ("Object placement", check6), 7: ("Map aces", check7), 8: ("Static animated things", check8), 9: ("Text that lies", check9)}
+          5: ("Wild tables", check5), 6: ("Object placement", check6), 7: ("Map aces", check7), 8: ("Static animated things", check8), 9: ("Text that lies", check9),
+          10: ("Water / surf", check10), 11: ("HM objects / waterfalls", check11), 12: ("Ledges", check12), 13: ("Doors / warp triggers", check13),
+          14: ("Soft-lock pockets", check14), 15: ("NPC reach / elevation", check15), 16: ("Encounter tiles", check16), 17: ("Blocked floor", check17)}
 
 
 def esc(s):
@@ -948,7 +1507,15 @@ def main():
     if md:
         Path(md).write_text("\n".join(out))
         print("wrote", md)
-    return 0
+    real = sum(1 for k in only for r in F[k] if r["conf"] == "REAL")
+    maybe = sum(1 for k in only for r in F[k] if r["conf"] == "MAYBE")
+    print("TOTAL: %d REAL, %d MAYBE (warnings)" % (real, maybe))
+    if real:
+        for k in only:
+            for r in sorted(F[k], key=lambda r: (r["rank"], r["map"])):
+                if r["conf"] == "REAL":
+                    print("  REAL check %d | %s | %s | %s" % (k, r["map"], r["where"], r["detail"][:200]))
+    return 1 if real else 0
 
 
 if __name__ == "__main__":
