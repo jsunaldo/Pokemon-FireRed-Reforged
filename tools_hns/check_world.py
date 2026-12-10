@@ -688,6 +688,9 @@ def check7():
             continue
         objs = [o for o in W.maps[n].get("object_events") or [] if o["x"] == x and o["y"] == y]
         gl = ", ".join(short(o.get("graphics_id")) for o in objs) or "NONE"
+        if mode == "ACE_SPECIES":
+            F7_ROWS.append((n, "(%d,%d)" % (x, y), mode, tr, "-", "-", gl))
+            continue
         if mode == "ACE_CHAMPION":
             F7_ROWS.append((n, "(%d,%d)" % (x, y), mode, "rival / Lance by era", "-", "-", gl))
             continue
