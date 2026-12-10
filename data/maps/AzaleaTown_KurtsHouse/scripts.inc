@@ -9,10 +9,16 @@ AzaleaTown_KurtsHouse_EventScript_Kurt::
 	call Legends_Kurt_GSBall
 	goto_if_eq VAR_RESULT, TRUE, AzaleaTown_KurtsHouse_EventScript_KurtDone
 	goto_if_set FLAG_KURT_TOLD_STORY, AzaleaTown_KurtsHouse_EventScript_KurtShopAgain
+	goto_if_set FLAG_DEFEATED_ROCKETS_IN_WAREHOUSE, AzaleaTown_KurtsHouse_EventScript_KurtStoryLate
 	msgbox AzaleaTown_KurtsHouse_Text_Kurt, MSGBOX_DEFAULT
+AzaleaTown_KurtsHouse_EventScript_KurtStoryDone::
 	setflag FLAG_KURT_TOLD_STORY
 	message AzaleaTown_KurtsHouse_Text_KurtFirstShop
 	goto AzaleaTown_KurtsHouse_EventScript_KurtShop
+AzaleaTown_KurtsHouse_EventScript_KurtStoryLate::
+	msgbox AzaleaTown_KurtsHouse_Text_KurtLate, MSGBOX_DEFAULT
+	goto AzaleaTown_KurtsHouse_EventScript_KurtStoryDone
+
 AzaleaTown_KurtsHouse_EventScript_KurtShopAgain::
 	message AzaleaTown_KurtsHouse_Text_KurtAgain
 AzaleaTown_KurtsHouse_EventScript_KurtShop::
@@ -38,9 +44,27 @@ AzaleaTown_KurtsHouse_BallShop::
 AzaleaTown_KurtsHouse_EventScript_Girl::
 	lock
 	faceplayer
+	goto_if_set FLAG_DEFEATED_ROCKETS_IN_WAREHOUSE, AzaleaTown_KurtsHouse_EventScript_GirlLate
 	msgbox AzaleaTown_KurtsHouse_Text_Girl, MSGBOX_DEFAULT
 	release
 	end
+
+AzaleaTown_KurtsHouse_EventScript_GirlLate::
+	msgbox AzaleaTown_KurtsHouse_Text_GirlLate, MSGBOX_DEFAULT
+	release
+	end
+
+AzaleaTown_KurtsHouse_Text_KurtLate:
+	.string "KURT: Hm? A customer? Business\n"
+	.string "has been slow lately.\p"
+	.string "TEAM ROCKET stormed into the\n"
+	.string "SLOWPOKE WELL and started cutting\l"
+	.string "off SLOWPOKE tails.\p"
+	.string "A young trainer named GOLD drove\n"
+	.string "them out, but I hear a few have\l"
+	.string "crept back down there.\p"
+	.string "The WELL is not safe yet. Good lad,\n"
+	.string "that GOLD. I still owe him a BALL.$"
 
 AzaleaTown_KurtsHouse_Text_Kurt:
 	.string "KURT: Hm? A customer? Business\n"
@@ -66,6 +90,13 @@ AzaleaTown_KurtsHouse_Text_KurtAgain:
 
 AzaleaTown_KurtsHouse_Text_KurtBye:
 	.string "KURT: Use them well.$"
+
+AzaleaTown_KurtsHouse_Text_GirlLate:
+	.string "Grandpa has been grumpy since the\n"
+	.string "ROCKETs came to town.\p"
+	.string "GOLD chased them away once, but I\n"
+	.string "hear some are hiding in the WELL\l"
+	.string "again. Poor SLOWPOKE!$"
 
 AzaleaTown_KurtsHouse_Text_Girl:
 	.string "Grandpa has been grumpy since the\n"

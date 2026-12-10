@@ -332,3 +332,55 @@ BlackthornGym_Text_CooltrainermCodyAfterBattleText:
 	.string "Members of our dragon-user clan\n"
 	.string "can use dragon POKéMON only after\l"
 	.string "our MASTER allows it.$"
+
+@ ---- sceneA: gym statues + guide (Crystal) ----
+BlackthornCity_Gym_EventScript_Statue::
+	goto_if_set FLAG_BADGE_JOHTO_RISING, BlackthornCity_Gym_EventScript_StatueWinner
+	msgbox BlackthornCity_Gym_Text_Statue, MSGBOX_SIGN
+	end
+
+BlackthornCity_Gym_EventScript_StatueWinner::
+	msgbox BlackthornCity_Gym_Text_StatueWinner, MSGBOX_SIGN
+	end
+
+BlackthornCity_Gym_Text_Statue:
+	.string "BLACKTHORN CITY\n"
+	.string "POKéMON GYM$"
+
+BlackthornCity_Gym_Text_StatueWinner:
+	.string "BLACKTHORN CITY\n"
+	.string "POKéMON GYM\l"
+	.string "LEADER: CLAIR\p"
+	.string "WINNING TRAINERS:\n"
+	.string "{PLAYER}$"
+
+BlackthornCity_Gym_EventScript_GymGuide::
+	lock
+	faceplayer
+	goto_if_set FLAG_BADGE_JOHTO_RISING, BlackthornCity_Gym_EventScript_GymGuideWin
+	msgbox BlackthornCity_Gym_Text_GymGuideAdvice, MSGBOX_DEFAULT
+	release
+	end
+
+BlackthornCity_Gym_EventScript_GymGuideWin::
+	msgbox BlackthornCity_Gym_Text_GymGuideWin, MSGBOX_DEFAULT
+	release
+	end
+
+BlackthornCity_Gym_Text_GymGuideAdvice:
+	.string "Yo! CHAMP in making!\p"
+	.string "It's been a long journey, but we\n"
+	.string "are almost done! Count on me!\p"
+	.string "CLAIR uses the mythical and sacred\n"
+	.string "dragon-type POKéMON.\p"
+	.string "You can't damage them very easily.\p"
+	.string "But you know, they're supposed to\n"
+	.string "be weak against ice-type moves.$"
+
+BlackthornCity_Gym_Text_GymGuideWin:
+	.string "You were great to beat CLAIR!\p"
+	.string "All that's left is the POKéMON\n"
+	.string "LEAGUE challenge.\p"
+	.string "You're on the way to becoming the\n"
+	.string "POKéMON CHAMPION!$"
+

@@ -52,3 +52,12 @@ GoldenrodCity_DepartmentStore_4F_Text_Cooltrainer:
 	.string "I feed them PROTEIN to crank up\n"
 	.string "their ATTACK.$"
 @ ---- v3-npc END ----
+
+@ ---- sceneA: restored Goldenrod Dept Store 4F sign ----
+GoldenrodCity_DepartmentStore_4F_EventScript_Sign::
+	msgbox GoldenrodCity_DepartmentStore_4F_Text_Sign, MSGBOX_SIGN
+	end
+
+GoldenrodCity_DepartmentStore_4F_Text_Sign:
+	.string "Let Us Pump Up Your POKéMON!\p"
+	.string "4F MEDICINE BOX$"

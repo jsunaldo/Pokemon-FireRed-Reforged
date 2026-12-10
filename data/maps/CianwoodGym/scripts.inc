@@ -206,3 +206,25 @@ CianwoodGym_Text_BlackbeltLungBeaten:
 CianwoodGym_Text_BlackbeltLungAfter:
 	.string "My POKéMON lost…\n"
 	.string "My… my pride is shattered…$"
+
+@ ---- sceneA: gym statues (Crystal) ----
+CianwoodGym_EventScript_Statue::
+	goto_if_set FLAG_BADGE_JOHTO_STORM, CianwoodGym_EventScript_StatueWinner
+	msgbox CianwoodGym_Text_Statue, MSGBOX_SIGN
+	end
+
+CianwoodGym_EventScript_StatueWinner::
+	msgbox CianwoodGym_Text_StatueWinner, MSGBOX_SIGN
+	end
+
+CianwoodGym_Text_Statue:
+	.string "CIANWOOD CITY\n"
+	.string "POKéMON GYM$"
+
+CianwoodGym_Text_StatueWinner:
+	.string "CIANWOOD CITY\n"
+	.string "POKéMON GYM\l"
+	.string "LEADER: CHUCK\p"
+	.string "WINNING TRAINERS:\n"
+	.string "{PLAYER}$"
+

@@ -5,6 +5,32 @@ SproutTower_3F_EventScript_Painting::
 	msgbox SproutTower_Text_3F_Painting, MSGBOX_AUTOCLOSE
 	end
 
+SproutTower_3F_EventScript_SageLi::
+	trainerbattle_single TRAINER_JR_SAGE_LI, SproutTower_Text_SageLi_Seen, SproutTower_Text_SageLi_Beaten
+	msgbox SproutTower_Text_SageLi_AfterBattle, MSGBOX_AUTOCLOSE
+	end
+
+SproutTower_Text_SageLi_Seen:
+	.string "So good of you to come here!\p"
+	.string "SPROUT TOWER is a place of\n"
+	.string "training.\p"
+	.string "People and POKéMON test their\n"
+	.string "bonds to build a bright future\l"
+	.string "together.\p"
+	.string "I am the final test.\p"
+	.string "Allow me to check the ties\n"
+	.string "between your POKéMON and you!$"
+
+SproutTower_Text_SageLi_Beaten:
+	.string "Ah, excellent!$"
+
+SproutTower_Text_SageLi_AfterBattle:
+	.string "You and your POKéMON have\n"
+	.string "strong ties. I have nothing\l"
+	.string "more to test.\p"
+	.string "I hope you learn and grow from\n"
+	.string "your journey.$"
+
 SproutTower_Text_3F_Painting:
 	.string "It's a powerful painting of a\n"
 	.string "BELLSPROUT.$"

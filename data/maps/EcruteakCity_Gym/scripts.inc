@@ -160,3 +160,49 @@ MediumGraceAfterBattleText:
 	.string "of the shadows.\p"
 	.string "The path is right in front of\n"
 	.string "your eyes!$"
+
+@ ---- sceneA: gym statues + guide (Crystal) ----
+EcruteakCity_Gym_EventScript_Statue::
+	goto_if_set FLAG_BADGE_JOHTO_FOG, EcruteakCity_Gym_EventScript_StatueWinner
+	msgbox EcruteakCity_Gym_Text_Statue, MSGBOX_SIGN
+	end
+
+EcruteakCity_Gym_EventScript_StatueWinner::
+	msgbox EcruteakCity_Gym_Text_StatueWinner, MSGBOX_SIGN
+	end
+
+EcruteakCity_Gym_Text_Statue:
+	.string "ECRUTEAK CITY\n"
+	.string "POKéMON GYM$"
+
+EcruteakCity_Gym_Text_StatueWinner:
+	.string "ECRUTEAK CITY\n"
+	.string "POKéMON GYM\l"
+	.string "LEADER: MORTY\p"
+	.string "WINNING TRAINERS:\n"
+	.string "{PLAYER}$"
+
+EcruteakCity_Gym_EventScript_GymGuide::
+	lock
+	faceplayer
+	goto_if_set FLAG_BADGE_JOHTO_FOG, EcruteakCity_Gym_EventScript_GymGuideWin
+	msgbox EcruteakCity_Gym_Text_GymGuideAdvice, MSGBOX_DEFAULT
+	release
+	end
+
+EcruteakCity_Gym_EventScript_GymGuideWin::
+	msgbox EcruteakCity_Gym_Text_GymGuideWin, MSGBOX_DEFAULT
+	release
+	end
+
+EcruteakCity_Gym_Text_GymGuideAdvice:
+	.string "The trainers here have secret\n"
+	.string "motives.\p"
+	.string "If you win, they may tell you some\n"
+	.string "deep secrets about ECRUTEAK.$"
+
+EcruteakCity_Gym_Text_GymGuideWin:
+	.string "Whew, {PLAYER}. You did great!\p"
+	.string "I was cowering in the corner out\n"
+	.string "of pure terror!$"
+

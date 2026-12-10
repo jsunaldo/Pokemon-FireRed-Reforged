@@ -161,3 +161,52 @@ MahoganyTown_Gym_Text_SkierRoxanneBeaten:
 MahoganyTown_Gym_Text_SkierRoxanneAfter:
 	.string "If you don't skate with precision,\n"
 	.string "you won't get far in this GYM.$"
+
+@ ---- sceneA: gym statues + guide (Crystal) ----
+MahoganyTown_Gym_EventScript_Statue::
+	goto_if_set FLAG_BADGE_JOHTO_GLACIER, MahoganyTown_Gym_EventScript_StatueWinner
+	msgbox MahoganyTown_Gym_Text_Statue, MSGBOX_SIGN
+	end
+
+MahoganyTown_Gym_EventScript_StatueWinner::
+	msgbox MahoganyTown_Gym_Text_StatueWinner, MSGBOX_SIGN
+	end
+
+MahoganyTown_Gym_Text_Statue:
+	.string "MAHOGANY TOWN\n"
+	.string "POKéMON GYM$"
+
+MahoganyTown_Gym_Text_StatueWinner:
+	.string "MAHOGANY TOWN\n"
+	.string "POKéMON GYM\l"
+	.string "LEADER: PRYCE\p"
+	.string "WINNING TRAINERS:\n"
+	.string "{PLAYER}$"
+
+MahoganyTown_Gym_EventScript_GymGuide::
+	lock
+	faceplayer
+	goto_if_set FLAG_BADGE_JOHTO_GLACIER, MahoganyTown_Gym_EventScript_GymGuideWin
+	msgbox MahoganyTown_Gym_Text_GymGuideAdvice, MSGBOX_DEFAULT
+	release
+	end
+
+MahoganyTown_Gym_EventScript_GymGuideWin::
+	msgbox MahoganyTown_Gym_Text_GymGuideWin, MSGBOX_DEFAULT
+	release
+	end
+
+MahoganyTown_Gym_Text_GymGuideAdvice:
+	.string "PRYCE is a veteran who has trained\n"
+	.string "POKéMON for some 50 years.\p"
+	.string "He's said to be good at freezing\n"
+	.string "opponents with ice-type moves.\p"
+	.string "That means you should melt him\n"
+	.string "with your burning ambition!$"
+
+MahoganyTown_Gym_Text_GymGuideWin:
+	.string "PRYCE is something, but you're\n"
+	.string "something else!\p"
+	.string "That was a hot battle that bridged\n"
+	.string "the generation gap!$"
+
