@@ -870,8 +870,8 @@ static const u8 sTextColors[] = {TEXT_DYNAMIC_COLOR_6, TEXT_COLOR_WHITE, TEXT_CO
 //   VAR_UI_JOHTO_FLY      bit n = Johto town n (MAPSEC_NEW_BARK_TOWN + n) visited; Fly icons
 //   VAR_UI_JOHTO_DUNGEON  bit n = Johto dungeon n (MAPSEC_DARK_CAVE + n) visited
 //   VAR_UI_HOENN_FLY      bit n = sHoennFlyTowns[n] visited
-// MAPSEC_JOHTO_SAFARI_ZONE reuses a freed Crown Isle id, so it sits outside the contiguous Johto range
-#define IS_JOHTO_MAPSEC(m)   (((m) >= JOHTO_MAPSEC_START && (m) <= JOHTO_MAPSEC_END) || (m) == MAPSEC_JOHTO_SAFARI_ZONE)
+// MAPSEC_JOHTO_SAFARI_ZONE / MAPSEC_EMBEDDED_TOWER reuse freed Crown Isle ids, so they sit outside the contiguous Johto range
+#define IS_JOHTO_MAPSEC(m)   (((m) >= JOHTO_MAPSEC_START && (m) <= JOHTO_MAPSEC_END) || (m) == MAPSEC_JOHTO_SAFARI_ZONE || (m) == MAPSEC_EMBEDDED_TOWER)
 #define IS_JOHTO_TOWN(m)     ((m) >= MAPSEC_NEW_BARK_TOWN && (m) <= MAPSEC_BLACKTHORN_CITY)
 #define IS_JOHTO_DUNGEON(m)  ((m) >= MAPSEC_DARK_CAVE && (m) <= MAPSEC_RUINS_OF_ALPH)
 

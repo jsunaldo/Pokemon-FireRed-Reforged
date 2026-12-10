@@ -3,7 +3,7 @@
      battle is a SAFARI battle.
   2. FREE ROAM with the Johto stamp: the gate asks SAFARI GAME or FREE ROAM, no safari flag, normal wild battle, exit works.
   3. Kanto Warden fight: gives the RANGER PASS + Kanto stamp; ace level == the progress level cap.
-  4. Baoba fight: Johto stamp (and a pass if the player has none).
+  4. Baoba: SAFARI PASS promo / reminder / congratulation, never a battle; gate offers FREE ROAM for the pass or the old Johto stamp only.
   5. Fuchsia gate: no choice without the Kanto stamp, SAFARI GAME or FREE ROAM once it is set.
 Evidence -> jt.log / safari_results.json in the scratch dir."""
 import sys, time, json, os
@@ -292,28 +292,56 @@ def t_warden_kanto():
     return ef
 
 
+def gate_offer(stamp, has_pass):
+    """stand on the Johto gate counter trigger with/without the old stamp and the SAFARI PASS; return the first offer text"""
+    setflag('FLAG_RANGER_STAMP_JOHTO', stamp); setflag('FLAG_SYS_SAFARI_MODE', False)
+    wait_idle(); command(12, val('ITEM_SAFARI_PASS'), 1, 1 if has_pass else 0)
+    setvar('VAR_SAFARI_WHICH', 0); setvar('VAR_MAP_SCENE_FUCHSIA_CITY_SAFARI_ZONE_ENTRANCE', 0)
+    goto('JohtoSafariGate_Lobby', 9, 3, 'UP')
+    clear_sv4(); tap(UP, 0.5)
+    t0 = time.time(); txt = ''
+    while time.time() - t0 < 40:
+        txt = sv4()
+        if ('FREE ROAM' in txt and 'SAFARI GAME' in txt) or 'For just' in txt: break
+        tap(A, 0.12)
+    tap(B, 0.4); time.sleep(1); press_until(lambda: S()['idle'], B, 20)
+    return txt
+
+
 def t_baoba():
-    setflag('FLAG_RANGER_STAMP_JOHTO', False); setflag('FLAG_E4_ROUND2_CLEARED', False)
-    wait_idle(); command(14, val('TRAINER_WARDEN_BAOBA')); wait_idle(); command(12, val('ITEM_RANGER_PASS'), 99, 0)
+    """Baoba is the SAFARI PASS promo chief now: no warden battle at any point (the trainer data stays, unused)."""
+    setflag('FLAG_RANGER_STAMP_JOHTO', False); setflag('FLAG_E4_ROUND2_CLEARED', True)
+    setflag('FLAG_SAFARI_PASS_HIDDEN', False)
+    wait_idle(); command(12, val('ITEM_SAFARI_PASS'), 1, 0)
+    for n in (1, 2):
+        goto('JohtoSafariGate_Lobby', 6, 10, 'LEFT')
+        clear_sv4(); tap(A, 0.3); seen = []
+        t0 = time.time()
+        while time.time() - t0 < 40 and not S()['battle']:
+            t = sv4()
+            if t and (not seen or seen[-1] != t): seen.append(t)
+            if S()['idle'] and not S()['script'] and seen: break
+            tap(A, 0.3)
+        txt = ' | '.join(seen).replace('\n', ' / ')
+        if n == 1:
+            check('baoba: first talk is the SAFARI PASS promo and sets FLAG_SAFARI_PASS_HIDDEN, even with E4 round 2 cleared',
+                  flag('FLAG_SAFARI_PASS_HIDDEN') and 'SAFARI PASS' in txt and 'ROUTE 47' in txt and not S()['battle'], txt[:90])
+        else:
+            check('baoba: later talks give the reminder, never a battle', 'Still looking' in txt and not S()['battle'], txt[:90])
+        recover()
+    wait_idle(); command(12, val('ITEM_SAFARI_PASS'), 1, 1)
     goto('JohtoSafariGate_Lobby', 6, 10, 'LEFT')
-    press_until(lambda: sv4().startswith('BAOBA: I\'m BAOBA') or 'Come back once' in sv4() or 'second-round ELITE FOUR at' in sv4(), A, 30)
-    tap(A, 0.3)
-    t = sv4()
-    time.sleep(1); press_until(lambda: S()['idle'], B, 30)
-    check('baoba: before E4 round 2 he only sends you away (no battle)', not S()['battle'] and not flag('FLAG_RANGER_STAMP_JOHTO'), t.replace('\n', ' / ')[:80])
-    setflag('FLAG_E4_ROUND2_CLEARED', True)
-    goto('JohtoSafariGate_Lobby', 6, 10, 'LEFT')
-    wait_idle(); command(17); cap = S()['res'][0]
-    autopilot(True)
-    got = press_until(lambda: S()['battle'], A, 90)
-    time.sleep(1.0); s = S()
-    ef = [x for x in s['eFirst'] if x]; sp = [x for x in s['eSp'] if x]
-    check('baoba: battle starts with 6 mons, ace at the progress level cap', got and len(sp) == 6 and max(ef) == cap,
-          'species %s levels %s cap %d' % (sp, ef, cap))
-    ok = finish_battle(); time.sleep(1.5)
-    ok2 = press_until(lambda: items('ITEM_RANGER_PASS') >= 1 and S()['idle'], A, 60)
-    check('baoba: win gives the Johto stamp (and a pass, since there was none)', ok and ok2, 'stamp=%s pass=%d' % (flag('FLAG_RANGER_STAMP_JOHTO'), items('ITEM_RANGER_PASS')))
-    return ef
+    clear_sv4(); tap(A, 0.3); t0 = time.time(); txt = ''
+    while time.time() - t0 < 30 and 'found the SAFARI PASS' not in txt: txt = sv4(); tap(A, 0.3)
+    check('baoba: with the pass in the bag he congratulates you', 'found the SAFARI PASS' in txt and not S()['battle'], txt[:60])
+    recover()
+    # gate cases
+    t = gate_offer(False, True)
+    check('gate: SAFARI PASS -> SAFARI GAME or FREE ROAM', 'FREE ROAM' in t and 'SAFARI PASS' in t, t.replace('\n', ' / ')[:70])
+    t = gate_offer(True, False)
+    check('gate: old-save Johto stamp, no pass -> still SAFARI GAME or FREE ROAM', 'FREE ROAM' in t and 'JOHTO' in t, t.replace('\n', ' / ')[:70])
+    t = gate_offer(False, False)
+    check('gate: neither pass nor stamp -> only the 500-yen Safari Game offer', 'For just' in t and 'FREE ROAM' not in t, t.replace('\n', ' / ')[:70])
 
 
 def t_fuchsia():

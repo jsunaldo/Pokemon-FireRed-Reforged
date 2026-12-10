@@ -1,8 +1,9 @@
 @ v3 Johto Safari gate lobby (branch v3-johto-safari). Modelled on the Fuchsia Safari entrance: the counter trigger at (9, 2) asks about
-@ the SAFARI GAME (500 yen, 30 SAFARI BALLS, 600 steps). With the Johto stamp on the RANGER PASS it asks SAFARI GAME or FREE ROAM first.
+@ the SAFARI GAME (500 yen, 30 SAFARI BALLS, 600 steps). With a SAFARI PASS (or the old Johto stamp) it asks SAFARI GAME or FREE ROAM first.
 @ FREE ROAM = no safari mode flag, no step counter, own balls, normal battles. Safari mode re-uses FLAG_SYS_SAFARI_MODE and the
 @ Fuchsia entrance scene var (VAR_MAP_SCENE_FUCHSIA_CITY_SAFARI_ZONE_ENTRANCE 1/2/3); VAR_SAFARI_WHICH says which gate to return to.
-@ BAOBA (Johto Safari Chief) offers the Johto warden battle after E4 round 2 (FLAG_E4_ROUND2_CLEARED).
+@ FREE ROAM is unlocked by the SAFARI PASS (hidden in the Embedded Tower on Route 47; BAOBA, the Safari Chief, runs the promo that
+@ points to it). Old saves that already earned the Johto stamp (FLAG_RANGER_STAMP_JOHTO) keep FREE ROAM; nothing sets that flag now.
 
 JohtoSafariGate_Lobby_MapScripts::
 	map_script MAP_SCRIPT_ON_FRAME_TABLE, JohtoSafariGate_Lobby_OnFrame
@@ -110,13 +111,23 @@ JohtoSafariGate_Lobby_EventScript_EntranceCounterTrigger::
 	msgbox JohtoSafariGate_Lobby_Text_WelcomeToSafariZone
 	applymovement LOCALID_PLAYER, Common_Movement_WalkInPlaceFasterUp
 	waitmovement 0
+	checkitem ITEM_SAFARI_PASS
+	goto_if_eq VAR_RESULT, TRUE, JohtoSafariGate_Lobby_EventScript_AskModePass
 	goto_if_set FLAG_RANGER_STAMP_JOHTO, JohtoSafariGate_Lobby_EventScript_AskMode
 	goto JohtoSafariGate_Lobby_EventScript_AskSafariGame
 	end
 
+@ Old saves only: the Johto stamp from the retired warden battle still opens FREE ROAM
 JohtoSafariGate_Lobby_EventScript_AskMode::
 	message JohtoSafariGate_Lobby_Text_PassStampedChoose
 	waitmessage
+	goto JohtoSafariGate_Lobby_EventScript_AskModeMenu
+	end
+
+JohtoSafariGate_Lobby_EventScript_AskModePass::
+	message JohtoSafariGate_Lobby_Text_SafariPassChoose
+	waitmessage
+JohtoSafariGate_Lobby_EventScript_AskModeMenu::
 	multichoicedefault 0, 0, MULTICHOICE_SAFARI_MODE, 0, FALSE
 	goto_if_eq VAR_RESULT, 0, JohtoSafariGate_Lobby_EventScript_AskSafariGame
 	goto_if_eq VAR_RESULT, 1, JohtoSafariGate_Lobby_EventScript_FreeRoam
@@ -208,44 +219,25 @@ JohtoSafariGate_Lobby_EventScript_ExplainSafariZone::
 	release
 	end
 
-@ ---------------------------------------------------------------- BAOBA, Johto Safari Chief (warden battle)
+@ ---------------------------------------------------------------- BAOBA, Johto Safari Chief (SAFARI PASS promo)
 JohtoSafariGate_Lobby_EventScript_Baoba::
 	lock
 	faceplayer
-	goto_if_set FLAG_RANGER_STAMP_JOHTO, JohtoSafariGate_Lobby_EventScript_BaobaDone
-	goto_if_set FLAG_E4_ROUND2_CLEARED, JohtoSafariGate_Lobby_EventScript_BaobaOffer
-	msgbox JohtoSafariGate_Lobby_Text_BaobaNotYet, MSGBOX_DEFAULT
+	goto_if_unset FLAG_SAFARI_PASS_HIDDEN, JohtoSafariGate_Lobby_EventScript_BaobaPromo
+	checkitem ITEM_SAFARI_PASS
+	goto_if_eq VAR_RESULT, TRUE, JohtoSafariGate_Lobby_EventScript_BaobaPassFound
+	msgbox JohtoSafariGate_Lobby_Text_BaobaReminder, MSGBOX_DEFAULT
 	release
 	end
 
-JohtoSafariGate_Lobby_EventScript_BaobaOffer::
-	msgbox JohtoSafariGate_Lobby_Text_BaobaOffer, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, NO, JohtoSafariGate_Lobby_EventScript_BaobaDecline
-	msgbox JohtoSafariGate_Lobby_Text_BaobaStart, MSGBOX_DEFAULT
-	trainerbattle_no_intro TRAINER_WARDEN_BAOBA, JohtoSafariGate_Lobby_Text_BaobaDefeat
-	setflag FLAG_RANGER_STAMP_JOHTO
-	msgbox JohtoSafariGate_Lobby_Text_BaobaStamp, MSGBOX_DEFAULT
-	checkitem ITEM_RANGER_PASS
-	goto_if_eq VAR_RESULT, TRUE, JohtoSafariGate_Lobby_EventScript_BaobaStampOnly
-	msgbox JohtoSafariGate_Lobby_Text_BaobaNoPass, MSGBOX_DEFAULT
-	giveitem ITEM_RANGER_PASS
-	msgbox JohtoSafariGate_Lobby_Text_BaobaFreeRoam, MSGBOX_DEFAULT
+JohtoSafariGate_Lobby_EventScript_BaobaPromo::
+	msgbox JohtoSafariGate_Lobby_Text_BaobaPromo, MSGBOX_DEFAULT
+	setflag FLAG_SAFARI_PASS_HIDDEN
 	release
 	end
 
-JohtoSafariGate_Lobby_EventScript_BaobaStampOnly::
-	msgbox JohtoSafariGate_Lobby_Text_BaobaFreeRoam, MSGBOX_DEFAULT
-	release
-	end
-
-JohtoSafariGate_Lobby_EventScript_BaobaDecline::
-	msgbox JohtoSafariGate_Lobby_Text_BaobaDecline, MSGBOX_DEFAULT
-	release
-	end
-
-JohtoSafariGate_Lobby_EventScript_BaobaDone::
-	call EventScript_RegiveRangerPass   @ stamp set but pass missing (interrupted gift): hand it over again
-	msgbox JohtoSafariGate_Lobby_Text_BaobaDone, MSGBOX_DEFAULT
+JohtoSafariGate_Lobby_EventScript_BaobaPassFound::
+	msgbox JohtoSafariGate_Lobby_Text_BaobaPassFound, MSGBOX_DEFAULT
 	release
 	end
 
@@ -256,6 +248,10 @@ JohtoSafariGate_Lobby_Text_WelcomeToSafariZone::
 JohtoSafariGate_Lobby_Text_PassStampedChoose::
 	.string "Your RANGER PASS has the JOHTO\n"
 	.string "stamp! SAFARI GAME or FREE ROAM?$"
+
+JohtoSafariGate_Lobby_Text_SafariPassChoose::
+	.string "That's a SAFARI PASS! Go right\n"
+	.string "in: SAFARI GAME or FREE ROAM?$"
 
 JohtoSafariGate_Lobby_Text_FreeRoamGoRight::
 	.string "FREE ROAM it is!\p"
@@ -333,57 +329,23 @@ JohtoSafariGate_Lobby_Text_ExplainSafariZone::
 JohtoSafariGate_Lobby_Text_SorryYoureARegularHere::
 	.string "Sorry, you're a regular here!$"
 
-JohtoSafariGate_Lobby_Text_BaobaNotYet::
+JohtoSafariGate_Lobby_Text_BaobaPromo::
 	.string "BAOBA: I'm BAOBA, the chief of this\n"
 	.string "SAFARI ZONE.\p"
-	.string "So you're the CHAMPION of KANTO.\n"
-	.string "I've heard about you.\p"
-	.string "Come back once you've beaten the\n"
-	.string "second-round ELITE FOUR at the\l"
-	.string "INDIGO PLATEAU.\p"
-	.string "Then I'll show you what real\n"
-	.string "SAFARI POKéMON can do.$"
+	.string "As a promotion, I hid a SAFARI PASS\n"
+	.string "somewhere out past the SAFARI ZONE.\p"
+	.string "It's in an old tower by the sea on\n"
+	.string "ROUTE 47: the EMBEDDED TOWER.\p"
+	.string "The first TRAINER to find it gets\n"
+	.string "free rein of the SAFARI ZONE!$"
 
-JohtoSafariGate_Lobby_Text_BaobaOffer::
-	.string "BAOBA: So you beat LANCE and the\n"
-	.string "second-round ELITE FOUR!\p"
-	.string "That's the kind of TRAINER who\n"
-	.string "earns a JOHTO stamp on a RANGER\l"
-	.string "PASS.\p"
-	.string "I've raised my team in this SAFARI\n"
-	.string "ZONE for years. Battle me?$"
+JohtoSafariGate_Lobby_Text_BaobaReminder::
+	.string "BAOBA: Still looking for the SAFARI\n"
+	.string "PASS? It's in the old tower by the\l"
+	.string "sea on ROUTE 47: the EMBEDDED TOWER.$"
 
-JohtoSafariGate_Lobby_Text_BaobaStart::
-	.string "BAOBA: Let's see how you handle a\n"
-	.string "team raised in the wild!$"
-
-JohtoSafariGate_Lobby_Text_BaobaDefeat::
-	.string "Wonderful! Wild-raised, and still\n"
-	.string "no match for a CHAMPION!$"
-
-JohtoSafariGate_Lobby_Text_BaobaStamp::
-	.string "BAOBA: I'm honoured. Here, let me\n"
-	.string "stamp your RANGER PASS.\p"
-	.string "{PLAYER}'s RANGER PASS now carries\n"
-	.string "the JOHTO stamp!$"
-
-JohtoSafariGate_Lobby_Text_BaobaNoPass::
-	.string "BAOBA: What, you don't have a PASS\n"
-	.string "yet?\p"
-	.string "No matter. I keep a spare. Take\n"
-	.string "this one.$"
-
-JohtoSafariGate_Lobby_Text_BaobaFreeRoam::
-	.string "BAOBA: Show the stamp at the\n"
-	.string "counter and you can choose FREE\l"
-	.string "ROAM: no balls, no step limit,\l"
-	.string "ordinary battles.$"
-
-JohtoSafariGate_Lobby_Text_BaobaDecline::
-	.string "BAOBA: Take your time. My team\n"
-	.string "isn't going anywhere.$"
-
-JohtoSafariGate_Lobby_Text_BaobaDone::
-	.string "BAOBA: Show the JOHTO stamp at the\n"
-	.string "counter and walk the SAFARI ZONE\l"
-	.string "any way you like.$"
+JohtoSafariGate_Lobby_Text_BaobaPassFound::
+	.string "BAOBA: You found the SAFARI PASS!\n"
+	.string "Well done, TRAINER.\p"
+	.string "Show it at the counter and enjoy\n"
+	.string "free rein of the SAFARI ZONE!$"
