@@ -39,6 +39,6 @@
   "x": 8,
   "y": 4,
   "kind": "wall",
-  "reason": "PENDING OWNER: Ariana idle sits on a counter-art tile; map is owned by another agent (wt-mahshop), reported in planning/obj_standing_audit.md"
+  "reason": "scene-only object: Ariana pops out of the hidden stairway at (8,4) for one beat (the same tile Lance exits into), then runs off; never talkable, mGBA strip scratchpad/mahshop/lance_dense.png"
  }
 ]
