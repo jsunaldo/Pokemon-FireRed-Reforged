@@ -153,6 +153,9 @@ _copy(49, 7, 9, 8, GATE_DOOR[0] - 4, GATE_DOOR[1] - 5)
 
 
 ALT = {}
+# hand-placed cliff pieces (padded coordinates): clean wall east of the house, proper bottom corners, gate side wall with end cap and inner corner
+HAND = {(11, 3): 179, (11, 4): 112, (11, 5): 112, (11, 6): 112, (11, 7): 120, (18, 7): 122, (19, 7): 8,
+        (38, 3): 179, (38, 4): 112, (38, 5): 112, (38, 6): 112, (38, 12): 186}
 
 
 def trees(P):
@@ -213,7 +216,7 @@ def trees(P):
                     sc = w * h
                     if best is None or sc > best[0]: best = (sc, w, h)
             if not best:
-                ids[(x, y)] = 5; cov.add((x, y)); continue
+                P[y][x] = "grass"; cov.add((x, y)); continue
             _, w, h = best
             for i in range(h):
                 for j in range(w):
@@ -239,6 +242,18 @@ def main():
         for y in (12, 13): P[y][x] = "grass"
     for x in (18, 19):                                   # no tree stack hard against the pond's west rim
         for y in (16, 17): P[y][x] = "grass"
+    # ---- round 2 hand edits to the plan (coordinates are padded-layout tiles)
+    for x in range(0, 6):                                # crown band behind the west trees sits on the same row as the house's cliff band (row 3)
+        P[6][x] = "grass"; P[4][x] = "tree"; P[5][x] = "tree"
+    for y in (9, 10):                                    # the tree row under the cliff stops short of both cliff corners
+        for x in (10, 11, 18, 19): P[y][x] = "grass"
+    for y in (6, 7, 8, 9): P[y][28] = "grass"            # no one-wide filler column beside the gate
+    for (x, y) in ((8, 12), (9, 12), (8, 13), (9, 13)): P[y][x] = "grass"   # small tree jammed under the ledge cap
+    for x in (15, 16): P[11][x] = "grass"                # ledges never sit directly under a trunk
+    for x in (27, 28, 29, 31): P[13][x] = "grass"
+    for x in (28, 29, 30): P[13][x] = "ledge"
+    for y in range(16, 20):                              # the pond becomes a plain rectangle: Crystal's L needs an inner rim corner the tileset does not have
+        for x in range(20, 28): P[y][x] = "water"
     tid = trees(P)
     treecells = dict(tid)
     for (x, y), t in list(tid.items()):          # the crown fringe row above every tree top (14/15 over ground, 24/25 over rock, 11/12 over tall grass)
@@ -258,6 +273,7 @@ def main():
             elif P[y][x] == "ledge":
                 lc = P[y][x - 1] != "ledge"; rc = P[y][x + 1] != "ledge"
                 fixed[(x, y)] = (176 if lc and not rc else 177 if rc and not lc else 135, (1, 0))
+    for (x, y), t in HAND.items(): fixed[(x, y)] = (t, None)
     fixed[SIGN] = (2, (1, 0)); P[SIGN[1]][SIGN[0]] = "sign"
     # class grid for signatures
     CL = {"rock": "ROCK", "grass": "OPEN", "sand": "SAND", "tall": "TALL", "water": "WATER", "tree": "TREE", "ledge": "LEDGE", "bld": "BLD", "sign": "SOLID"}
