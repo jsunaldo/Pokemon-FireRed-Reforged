@@ -711,6 +711,27 @@ static const u8 sText_RematchMixed[] = _("MIXED");
 static const struct MenuAction sMultichoiceList_RematchTeam[] = { { sText_RematchKanto }, { sText_RematchMixed } };
 static const struct MenuAction sMultichoiceList_JohtoTutor[] = { { sText_JohtoTutorFlamethrower }, { sText_JohtoTutorThunderbolt }, { sText_JohtoTutorIceBeam }, { sText_Np2Cancel } };
 
+static const u8 sText_DragonPal[] = _("Pal");
+static const u8 sText_DragonUnderling[] = _("Underling");
+static const u8 sText_DragonFriend[] = _("Friend");
+static const u8 sText_DragonStrategy[] = _("Strategy");
+static const u8 sText_DragonRaising[] = _("Raising");
+static const u8 sText_DragonCheating[] = _("Cheating");
+static const u8 sText_DragonWeakPerson[] = _("Weak person");
+static const u8 sText_DragonToughPerson[] = _("Tough person");
+static const u8 sText_DragonAnybody[] = _("Anybody");
+static const u8 sText_DragonLove[] = _("Love");
+static const u8 sText_DragonViolence[] = _("Violence");
+static const u8 sText_DragonKnowledge[] = _("Knowledge");
+static const u8 sText_DragonTough[] = _("Tough");
+static const u8 sText_DragonBoth[] = _("Both");
+static const u8 sText_DragonWeak[] = _("Weak");
+static const struct MenuAction sMultichoiceList_DragonQ1[] = { { sText_DragonPal }, { sText_DragonUnderling }, { sText_DragonFriend } };
+static const struct MenuAction sMultichoiceList_DragonQ2[] = { { sText_DragonStrategy }, { sText_DragonRaising }, { sText_DragonCheating } };
+static const struct MenuAction sMultichoiceList_DragonQ3[] = { { sText_DragonWeakPerson }, { sText_DragonToughPerson }, { sText_DragonAnybody } };
+static const struct MenuAction sMultichoiceList_DragonQ4[] = { { sText_DragonLove }, { sText_DragonViolence }, { sText_DragonKnowledge } };
+static const struct MenuAction sMultichoiceList_DragonQ5[] = { { sText_DragonTough }, { sText_DragonBoth }, { sText_DragonWeak } };
+
 static const struct MultichoiceListStruct sMultichoiceLists[] = {
     [MULTICHOICE_YES_NO]                                     = MULTICHOICE(sMultichoiceList_YesNo),
     [MULTICHOICE_EEVEELUTIONS]                               = MULTICHOICE(sMultichoiceList_Eeveelutions),
@@ -804,6 +825,11 @@ static const struct MultichoiceListStruct sMultichoiceLists[] = {
     [MULTICHOICE_NP2_BRINEY_R109] = MULTICHOICE(sMultichoiceList_Np2BrineyR109),
     [MULTICHOICE_JOHTO_TUTOR] = MULTICHOICE(sMultichoiceList_JohtoTutor),
     [MULTICHOICE_REMATCH_TEAM] = MULTICHOICE(sMultichoiceList_RematchTeam),
+    [MULTICHOICE_DRAGON_Q1] = MULTICHOICE(sMultichoiceList_DragonQ1),
+    [MULTICHOICE_DRAGON_Q2] = MULTICHOICE(sMultichoiceList_DragonQ2),
+    [MULTICHOICE_DRAGON_Q3] = MULTICHOICE(sMultichoiceList_DragonQ3),
+    [MULTICHOICE_DRAGON_Q4] = MULTICHOICE(sMultichoiceList_DragonQ4),
+    [MULTICHOICE_DRAGON_Q5] = MULTICHOICE(sMultichoiceList_DragonQ5),
 };
 
 // From Cool to Berries goes unused
