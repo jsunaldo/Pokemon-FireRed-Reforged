@@ -1,0 +1,35 @@
+{
+ "map": "EcruteakCity_PokemonCenter",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_FAT_MAN",
+   "x": 9,
+   "y": 6,
+   "movement": "MOVEMENT_TYPE_LOOK_AROUND",
+   "rx": 0,
+   "ry": 0,
+   "script": "EcruteakCity_PokemonCenter_EventScript_PokefanM"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_COOLTRAINER_F",
+   "x": 2,
+   "y": 5,
+   "movement": "MOVEMENT_TYPE_LOOK_AROUND",
+   "rx": 0,
+   "ry": 0,
+   "script": "EcruteakCity_PokemonCenter_EventScript_CooltrainerF"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_GYM_GUY",
+   "x": 13,
+   "y": 4,
+   "movement": "MOVEMENT_TYPE_FACE_DOWN",
+   "rx": 0,
+   "ry": 0,
+   "script": "EcruteakCity_PokemonCenter_EventScript_GymGuide"
+  }
+ ],
+ "asm": "\n@ pcnpc BEGIN\n\nEcruteakCity_PokemonCenter_EventScript_PokefanM::\n\tmsgbox EcruteakCity_PokemonCenter_Text_PokefanM, MSGBOX_NPC\n\tend\n\nEcruteakCity_PokemonCenter_Text_PokefanM:\n\t.string \"The way the KIMONO GIRLS dance is\\n\"\n\t.string \"marvelous.\\p\"\n\t.string \"Just like the way they use their\\n\"\n\t.string \"POKéMON.$\"\n\nEcruteakCity_PokemonCenter_EventScript_CooltrainerF::\n\tmsgbox EcruteakCity_PokemonCenter_Text_CooltrainerF, MSGBOX_NPC\n\tend\n\nEcruteakCity_PokemonCenter_Text_CooltrainerF:\n\t.string \"MORTY, the GYM LEADER, is soooo\\n\"\n\t.string \"cool.\\p\"\n\t.string \"His POKéMON are really tough too.$\"\n\nEcruteakCity_PokemonCenter_EventScript_GymGuide::\n\tlock\n\tfaceplayer\n\tgoto_if_ge VAR_ROCKET_ARC, 6, EcruteakCity_PokemonCenter_EventScript_GymGuide_Alt\n\tmsgbox EcruteakCity_PokemonCenter_Text_GymGuide, MSGBOX_DEFAULT\n\trelease\n\tend\n\nEcruteakCity_PokemonCenter_EventScript_GymGuide_Alt:\n\tmsgbox EcruteakCity_PokemonCenter_Text_GymGuide_Alt, MSGBOX_DEFAULT\n\trelease\n\tend\n\nEcruteakCity_PokemonCenter_Text_GymGuide:\n\t.string \"LAKE OF RAGE...\\p\"\n\t.string \"The appearance of a GYARADOS\\n\"\n\t.string \"swarm...\\p\"\n\t.string \"I smell a conspiracy. I know it!$\"\n\nEcruteakCity_PokemonCenter_Text_GymGuide_Alt:\n\t.string \"I knew it! A conspiracy!\\p\"\n\t.string \"TEAM ROCKET was behind those\\n\"\n\t.string \"GYARADOS at LAKE OF RAGE all along!$\"\n@ pcnpc END\n",
+ "gifts": [],
+ "skips": []
+}

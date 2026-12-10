@@ -9,9 +9,27 @@
    "rx": 0,
    "ry": 0,
    "script": "Gate_RuinsOfAlph_Route32_EventScript_Youngster"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_POLICEMAN",
+   "x": 5,
+   "y": 2,
+   "movement": "MOVEMENT_TYPE_FACE_DOWN",
+   "rx": 0,
+   "ry": 0,
+   "script": "Gate_RuinsOfAlph_Route32_EventScript_Officer"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_FAT_MAN",
+   "x": 9,
+   "y": 2,
+   "movement": "MOVEMENT_TYPE_WALK_LEFT_AND_RIGHT",
+   "rx": 1,
+   "ry": 0,
+   "script": "Gate_RuinsOfAlph_Route32_EventScript_PokefanM"
   }
  ],
- "asm": "\nGate_RuinsOfAlph_Route32_EventScript_Youngster::\n\tmsgbox Gate_RuinsOfAlph_Route32_Text_Youngster, MSGBOX_NPC\n\tend\n\nGate_RuinsOfAlph_Route32_Text_Youngster:\n\t.string \"There are drawings on stone\\n\"\n\t.string \"panels.\\p\"\n\t.string \"I tried moving them.\\n\"\n\t.string \"I wonder what they are.$\"\n",
+ "asm": "\nGate_RuinsOfAlph_Route32_EventScript_Youngster::\n\tmsgbox Gate_RuinsOfAlph_Route32_Text_Youngster, MSGBOX_NPC\n\tend\n\nGate_RuinsOfAlph_Route32_Text_Youngster:\n\t.string \"There are drawings on stone\\n\"\n\t.string \"panels.\\p\"\n\t.string \"I tried moving them.\\n\"\n\t.string \"I wonder what they are.$\"\n\n@ pcnpc BEGIN\n\nGate_RuinsOfAlph_Route32_EventScript_Officer::\n\tmsgbox Gate_RuinsOfAlph_Route32_Text_Officer, MSGBOX_NPC\n\tend\n\nGate_RuinsOfAlph_Route32_Text_Officer:\n\t.string \"RUINS OF ALPH\\p\"\n\t.string \"A Look-and-Touch Tourist Site\\p\"\n\t.string \"Try the sliding stone panels!$\"\n\nGate_RuinsOfAlph_Route32_EventScript_PokefanM::\n\tmsgbox Gate_RuinsOfAlph_Route32_Text_PokefanM, MSGBOX_NPC\n\tend\n\nGate_RuinsOfAlph_Route32_Text_PokefanM:\n\t.string \"You're studying the RUINS?\\p\"\n\t.string \"I see a scientist in the making.$\"\n@ pcnpc END\n",
  "gifts": [],
  "skips": []
 }

@@ -13,3 +13,33 @@ CherrygroveCity_PokemonCenter_EventScript_Nurse::
 	release
 	end
 
+@ ---- v3-npc ambient NPCs (tools_hns/npc/specs) BEGIN ----
+@ pcnpc BEGIN
+
+CherrygroveCity_PokemonCenter_EventScript_Fisher::
+	msgbox CherrygroveCity_PokemonCenter_Text_Fisher, MSGBOX_NPC
+	end
+
+CherrygroveCity_PokemonCenter_Text_Fisher:
+	.string "It's great. I can store hundreds of\n"
+	.string "POKéMON, and it's all free.$"
+
+CherrygroveCity_PokemonCenter_EventScript_Gentleman::
+	msgbox CherrygroveCity_PokemonCenter_Text_Gentleman, MSGBOX_NPC
+	end
+
+CherrygroveCity_PokemonCenter_Text_Gentleman:
+	.string "That PC is free for any trainer to\n"
+	.string "use.$"
+
+CherrygroveCity_PokemonCenter_EventScript_Teacher::
+	msgbox CherrygroveCity_PokemonCenter_Text_Teacher, MSGBOX_NPC
+	end
+
+CherrygroveCity_PokemonCenter_Text_Teacher:
+	.string "If your POKéMON are hurt, the nurse\n"
+	.string "will heal them for free.\p"
+	.string "And you can store the ones you can't\n"
+	.string "carry in any PC here.$"
+@ pcnpc END
+@ ---- v3-npc END ----

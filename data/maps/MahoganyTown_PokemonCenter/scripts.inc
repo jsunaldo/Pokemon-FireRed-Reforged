@@ -14,7 +14,16 @@ MahoganyTown_PokemonCenter_EventScript_Nurse::
 	end
 
 MahoganyTown_PokemonCenter_EventScript_Hiker::
-	msgbox MahoganyTown_PokemonCenter_Text_PokefanM, MSGBOX_NPC
+	lock
+	faceplayer
+	goto_if_ge VAR_ROCKET_ARC, 6, MahoganyTown_PokemonCenter_EventScript_HikerDisbanded
+	msgbox MahoganyTown_PokemonCenter_Text_PokefanM, MSGBOX_DEFAULT
+	release
+	end
+
+MahoganyTown_PokemonCenter_EventScript_HikerDisbanded::
+	msgbox MahoganyTown_PokemonCenter_Text_PokefanMDisbanded, MSGBOX_DEFAULT
+	release
 	end
 
 MahoganyTown_PokemonCenter_EventScript_Boy::
@@ -30,6 +39,12 @@ MahoganyTown_PokemonCenter_Text_PokefanM:
     .string "back?\p"
     .string "I saw some men in black at LAKE OF\n"
     .string "RAGE…$"
+
+MahoganyTown_PokemonCenter_Text_PokefanMDisbanded:
+    .string "TEAM ROCKET really is finished this\n"
+    .string "time, I hear.\p"
+    .string "Those men in black at LAKE OF RAGE\n"
+    .string "are gone, too.$"
 
 MahoganyTown_PokemonCenter_Text_Youngster:
     .string "I stop my POKéMON from evolving too\n"

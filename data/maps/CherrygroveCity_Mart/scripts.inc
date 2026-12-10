@@ -22,3 +22,28 @@ CherrygroveCity_Mart_Items::
 	.2byte ITEM_NONE
 	release
 	end
+
+@ ---- v3-npc ambient NPCs (tools_hns/npc/specs) BEGIN ----
+@ pcnpc BEGIN
+
+CherrygroveCity_Mart_EventScript_CooltrainerM::
+	msgbox CherrygroveCity_Mart_Text_CooltrainerM, MSGBOX_NPC
+	end
+
+CherrygroveCity_Mart_Text_CooltrainerM:
+	.string "POKé BALLS are in stock! Now I can\n"
+	.string "catch POKéMON!$"
+
+CherrygroveCity_Mart_EventScript_Youngster::
+	msgbox CherrygroveCity_Mart_Text_Youngster, MSGBOX_NPC
+	end
+
+CherrygroveCity_Mart_Text_Youngster:
+	.string "When I was walking in the grass, a\n"
+	.string "bug POKéMON poisoned my POKéMON!\p"
+	.string "I just kept going, but then my\n"
+	.string "POKéMON fainted.\p"
+	.string "You should keep an ANTIDOTE with\n"
+	.string "you.$"
+@ pcnpc END
+@ ---- v3-npc END ----

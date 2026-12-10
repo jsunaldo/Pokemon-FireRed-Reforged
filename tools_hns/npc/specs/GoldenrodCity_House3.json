@@ -18,9 +18,18 @@
    "rx": 1,
    "ry": 1,
    "script": "GoldenrodCity_House3_EventScript_Twin"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_WOMAN_3",
+   "x": 2,
+   "y": 4,
+   "movement": "MOVEMENT_TYPE_FACE_DOWN",
+   "rx": 0,
+   "ry": 0,
+   "script": "GoldenrodCity_House3_EventScript_Teacher"
   }
  ],
- "asm": "GoldenrodCity_House3_EventScript_PokefanM::\n\tmsgbox GoldenrodCity_House3_Text_PokefanM, MSGBOX_NPC\n\tend\n\nGoldenrodCity_House3_Text_PokefanM:\n\t.string \"I keep losing in battles, and my\\n\"\n\t.string \"POK\u00e9MON end up fainting.\\p\"\n\t.string \"Maybe that's why my POK\u00e9MON don't\\n\"\n\t.string \"like me much...$\"\n\nGoldenrodCity_House3_EventScript_Twin::\n\tmsgbox GoldenrodCity_House3_Text_Twin, MSGBOX_NPC\n\tend\n\nGoldenrodCity_House3_Text_Twin:\n\t.string \"When I use an item on my POK\u00e9MON,\\n\"\n\t.string \"it acts really glad!$\"\n",
+ "asm": "GoldenrodCity_House3_EventScript_PokefanM::\n\tmsgbox GoldenrodCity_House3_Text_PokefanM, MSGBOX_NPC\n\tend\n\nGoldenrodCity_House3_Text_PokefanM:\n\t.string \"I keep losing in battles, and my\\n\"\n\t.string \"POKéMON end up fainting.\\p\"\n\t.string \"Maybe that's why my POKéMON don't\\n\"\n\t.string \"like me much...$\"\n\nGoldenrodCity_House3_EventScript_Twin::\n\tmsgbox GoldenrodCity_House3_Text_Twin, MSGBOX_NPC\n\tend\n\nGoldenrodCity_House3_Text_Twin:\n\t.string \"When I use an item on my POKéMON,\\n\"\n\t.string \"it acts really glad!$\"\n\n@ pcnpc BEGIN\n\nGoldenrodCity_House3_EventScript_Teacher::\n\tlock\n\tfaceplayer\n\tmsgbox GoldenrodCity_House3_Text_Teacher_Intro, MSGBOX_DEFAULT\n\tspecialvar VAR_RESULT, GetLeadMonFriendship\n\tswitch VAR_RESULT\n\tcase 0, GoldenrodCity_House3_EventScript_Teacher_L0\n\tcase 1, GoldenrodCity_House3_EventScript_Teacher_L1\n\tcase 2, GoldenrodCity_House3_EventScript_Teacher_L2\n\tcase 3, GoldenrodCity_House3_EventScript_Teacher_L3\n\tcase 4, GoldenrodCity_House3_EventScript_Teacher_L4\n\tcase 5, GoldenrodCity_House3_EventScript_Teacher_L5\n\tcase 6, GoldenrodCity_House3_EventScript_Teacher_L6\n\tend\n\nGoldenrodCity_House3_EventScript_Teacher_L0:\n\tmsgbox GoldenrodCity_House3_Text_Teacher_L0, MSGBOX_DEFAULT\n\trelease\n\tend\n\nGoldenrodCity_House3_EventScript_Teacher_L1:\n\tmsgbox GoldenrodCity_House3_Text_Teacher_L1, MSGBOX_DEFAULT\n\trelease\n\tend\n\nGoldenrodCity_House3_EventScript_Teacher_L2:\n\tmsgbox GoldenrodCity_House3_Text_Teacher_L2, MSGBOX_DEFAULT\n\trelease\n\tend\n\nGoldenrodCity_House3_EventScript_Teacher_L3:\n\tmsgbox GoldenrodCity_House3_Text_Teacher_L3, MSGBOX_DEFAULT\n\trelease\n\tend\n\nGoldenrodCity_House3_EventScript_Teacher_L4:\n\tmsgbox GoldenrodCity_House3_Text_Teacher_L4, MSGBOX_DEFAULT\n\trelease\n\tend\n\nGoldenrodCity_House3_EventScript_Teacher_L5:\n\tmsgbox GoldenrodCity_House3_Text_Teacher_L5, MSGBOX_DEFAULT\n\trelease\n\tend\n\nGoldenrodCity_House3_EventScript_Teacher_L6:\n\tmsgbox GoldenrodCity_House3_Text_Teacher_L6, MSGBOX_DEFAULT\n\trelease\n\tend\n\nGoldenrodCity_House3_Text_Teacher_Intro:\n\t.string \"It's quite cute. If you treat your\\n\"\n\t.string \"POKéMON nicely, they will love you\\l\"\n\t.string \"in return.\\p\"\n\t.string \"Oh? Let me see your lead POKéMON.$\"\n\nGoldenrodCity_House3_Text_Teacher_L0:\n\t.string \"It doesn't seem to like you at all.\\n\"\n\t.string \"It looks mean.$\"\n\nGoldenrodCity_House3_Text_Teacher_L1:\n\t.string \"You should treat it better. It's not\\n\"\n\t.string \"used to you.$\"\n\nGoldenrodCity_House3_Text_Teacher_L2:\n\t.string \"It's friendly toward you.$\"\n\nGoldenrodCity_House3_Text_Teacher_L3:\n\t.string \"It looks sort of happy.$\"\n\nGoldenrodCity_House3_Text_Teacher_L4:\n\t.string \"I get the feeling that it really\\n\"\n\t.string \"trusts you.$\"\n\nGoldenrodCity_House3_Text_Teacher_L5:\n\t.string \"It looks really happy!$\"\n\nGoldenrodCity_House3_Text_Teacher_L6:\n\t.string \"It looks really happy! It must love\\n\"\n\t.string \"you a lot.$\"\n@ pcnpc END\n",
  "gifts": [],
  "skips": [
   {

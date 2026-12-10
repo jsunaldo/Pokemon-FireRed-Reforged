@@ -32,3 +32,40 @@ BlackthornCity_PokemonCenter1FTwinText:
 	.string "to teach my POKéMON.\p"
 	.string "So I got the MOVE DELETER to make\n"
 	.string "it forget an old move.$"
+
+@ ---- v3-npc ambient NPCs (tools_hns/npc/specs) BEGIN ----
+@ pcnpc BEGIN
+
+BlackthornCity_PokemonCenter_EventScript_CooltrainerM::
+	lock
+	faceplayer
+	specialvar VAR_RESULT, GetLeadMonFriendship
+	goto_if_lt VAR_RESULT, 2, BlackthornCity_PokemonCenter_EventScript_CooltrainerM_Low
+	goto_if_lt VAR_RESULT, 4, BlackthornCity_PokemonCenter_EventScript_CooltrainerM_Mid
+	msgbox BlackthornCity_PokemonCenter_Text_CooltrainerM_High, MSGBOX_DEFAULT
+	release
+	end
+
+BlackthornCity_PokemonCenter_EventScript_CooltrainerM_Low:
+	msgbox BlackthornCity_PokemonCenter_Text_CooltrainerM_Low, MSGBOX_DEFAULT
+	release
+	end
+
+BlackthornCity_PokemonCenter_EventScript_CooltrainerM_Mid:
+	msgbox BlackthornCity_PokemonCenter_Text_CooltrainerM_Mid, MSGBOX_DEFAULT
+	release
+	end
+
+BlackthornCity_PokemonCenter_Text_CooltrainerM_Low:
+	.string "You haven't tamed your POKéMON.\p"
+	.string "If you aren't nice, it'll pout.$"
+
+BlackthornCity_PokemonCenter_Text_CooltrainerM_Mid:
+	.string "POKéMON get more friendly if you\n"
+	.string "spend time with them.$"
+
+BlackthornCity_PokemonCenter_Text_CooltrainerM_High:
+	.string "Wow! You and your POKéMON are really\n"
+	.string "close!$"
+@ pcnpc END
+@ ---- v3-npc END ----

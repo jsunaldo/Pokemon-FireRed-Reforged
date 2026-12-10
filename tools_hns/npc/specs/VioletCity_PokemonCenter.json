@@ -1,0 +1,35 @@
+{
+ "map": "VioletCity_PokemonCenter",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_GBA_KID",
+   "x": 13,
+   "y": 5,
+   "movement": "MOVEMENT_TYPE_FACE_DOWN",
+   "rx": 0,
+   "ry": 0,
+   "script": "VioletCity_PokemonCenter_EventScript_GameboyKid"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_GENTLEMAN",
+   "x": 2,
+   "y": 5,
+   "movement": "MOVEMENT_TYPE_LOOK_AROUND",
+   "rx": 0,
+   "ry": 0,
+   "script": "VioletCity_PokemonCenter_EventScript_Gentleman"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_YOUNGSTER",
+   "x": 10,
+   "y": 5,
+   "movement": "MOVEMENT_TYPE_FACE_DOWN",
+   "rx": 0,
+   "ry": 0,
+   "script": "VioletCity_PokemonCenter_EventScript_Youngster"
+  }
+ ],
+ "asm": "\n@ pcnpc BEGIN\n\nVioletCity_PokemonCenter_EventScript_GameboyKid::\n\tmsgbox VioletCity_PokemonCenter_Text_GameboyKid, MSGBOX_NPC\n\tend\n\nVioletCity_PokemonCenter_Text_GameboyKid:\n\t.string \"A guy named BILL made the POKéMON PC\\n\"\n\t.string \"storage system.$\"\n\nVioletCity_PokemonCenter_EventScript_Gentleman::\n\tmsgbox VioletCity_PokemonCenter_Text_Gentleman, MSGBOX_NPC\n\tend\n\nVioletCity_PokemonCenter_Text_Gentleman:\n\t.string \"It was around three years ago.\\p\"\n\t.string \"TEAM ROCKET was up to no good with\\n\"\n\t.string \"POKéMON.\\p\"\n\t.string \"But justice prevailed. A young kid\\n\"\n\t.string \"broke them up.$\"\n\nVioletCity_PokemonCenter_EventScript_Youngster::\n\tmsgbox VioletCity_PokemonCenter_Text_Youngster, MSGBOX_NPC\n\tend\n\nVioletCity_PokemonCenter_Text_Youngster:\n\t.string \"POKéMON are smart. They won't obey a\\n\"\n\t.string \"trainer they don't respect.\\p\"\n\t.string \"Without the right GYM BADGES, they\\n\"\n\t.string \"will just do as they please.$\"\n@ pcnpc END\n",
+ "gifts": [],
+ "skips": []
+}

@@ -1,0 +1,26 @@
+{
+ "map": "Route32_PokemonCenter",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_FISHER",
+   "x": 2,
+   "y": 5,
+   "movement": "MOVEMENT_TYPE_FACE_DOWN",
+   "rx": 0,
+   "ry": 0,
+   "script": "Route32_PokemonCenter_EventScript_FishingGuru"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_COOLTRAINER_F",
+   "x": 10,
+   "y": 5,
+   "movement": "MOVEMENT_TYPE_FACE_DOWN",
+   "rx": 0,
+   "ry": 0,
+   "script": "Route32_PokemonCenter_EventScript_CooltrainerF"
+  }
+ ],
+ "asm": "\n@ pcnpc BEGIN\n\nRoute32_PokemonCenter_EventScript_FishingGuru::\n\tlock\n\tfaceplayer\n\tcheckitem ITEM_OLD_ROD, 1\n\tgoto_if_eq VAR_RESULT, TRUE, Route32_PokemonCenter_EventScript_FishingGuru_Have\n\tmsgbox Route32_PokemonCenter_Text_FishingGuru_Ask, MSGBOX_YESNO\n\tgoto_if_eq VAR_RESULT, NO, Route32_PokemonCenter_EventScript_FishingGuru_No\n\tcheckitemspace ITEM_OLD_ROD, 1\n\tgoto_if_eq VAR_RESULT, FALSE, Route32_PokemonCenter_EventScript_FishingGuru_NoRoom\n\tmsgbox Route32_PokemonCenter_Text_FishingGuru_Yes, MSGBOX_DEFAULT\n\tgiveitem ITEM_OLD_ROD, 1\n\tmsgbox Route32_PokemonCenter_Text_FishingGuru_Gave, MSGBOX_DEFAULT\n\trelease\n\tend\n\nRoute32_PokemonCenter_EventScript_FishingGuru_Have:\n\tmsgbox Route32_PokemonCenter_Text_FishingGuru, MSGBOX_DEFAULT\n\trelease\n\tend\n\nRoute32_PokemonCenter_EventScript_FishingGuru_No:\n\tmsgbox Route32_PokemonCenter_Text_FishingGuru_Refused, MSGBOX_DEFAULT\n\trelease\n\tend\n\nRoute32_PokemonCenter_EventScript_FishingGuru_NoRoom:\n\tmsgbox Route32_PokemonCenter_Text_FishingGuru_NoRoomText, MSGBOX_DEFAULT\n\trelease\n\tend\n\nRoute32_PokemonCenter_Text_FishingGuru:\n\t.string \"Yo, kid. How are they biting?$\"\n\nRoute32_PokemonCenter_Text_FishingGuru_Ask:\n\t.string \"This is a great fishing spot.\\p\"\n\t.string \"You saw people fishing? How about\\n\"\n\t.string \"you?\\p\"\n\t.string \"Would you like one of my RODS?$\"\n\nRoute32_PokemonCenter_Text_FishingGuru_Yes:\n\t.string \"Heh, that's good to hear.\\p\"\n\t.string \"Now you're an angler too!$\"\n\nRoute32_PokemonCenter_Text_FishingGuru_Gave:\n\t.string \"Fishing is great!\\p\"\n\t.string \"If there's water, be it the sea or a\\n\"\n\t.string \"stream, try out your ROD.$\"\n\nRoute32_PokemonCenter_Text_FishingGuru_Refused:\n\t.string \"Oh. That's rather disappointing.$\"\n\nRoute32_PokemonCenter_Text_FishingGuru_NoRoomText:\n\t.string \"Your BAG is full.\\p\"\n\t.string \"Make some room and come see me\\n\"\n\t.string \"again.$\"\n\nRoute32_PokemonCenter_EventScript_CooltrainerF::\n\tmsgbox Route32_PokemonCenter_Text_CooltrainerF, MSGBOX_NPC\n\tend\n\nRoute32_PokemonCenter_Text_CooltrainerF:\n\t.string \"What should I make my POKéMON hold?\\p\"\n\t.string \"Maybe an item that increases ATTACK\\n\"\n\t.string \"power.$\"\n@ pcnpc END\n",
+ "gifts": [],
+ "skips": []
+}

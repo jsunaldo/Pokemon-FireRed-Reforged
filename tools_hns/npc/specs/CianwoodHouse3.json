@@ -1,7 +1,17 @@
 {
  "map": "CianwoodHouse3",
- "objects": [],
- "asm": "",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_ROCKER",
+   "x": 2,
+   "y": 3,
+   "movement": "MOVEMENT_TYPE_FACE_DOWN",
+   "rx": 0,
+   "ry": 0,
+   "script": "CianwoodHouse3_EventScript_Mania"
+  }
+ ],
+ "asm": "\n@ pcnpc BEGIN\n\nCianwoodHouse3_EventScript_Mania::\n\tlock\n\tfaceplayer\n\tgoto_if_set FLAG_JOHTO_GOT_SHUCKLE, CianwoodHouse3_EventScript_Mania_Got\n\tmsgbox CianwoodHouse3_Text_Mania_Ask, MSGBOX_YESNO\n\tgoto_if_eq VAR_RESULT, NO, CianwoodHouse3_EventScript_Mania_Refused\n\tsetvar VAR_TEMP_1, SPECIES_SHUCKLE\n\tsetvar VAR_TEMP_2, 15\n\tcall JohtoGift_GiveMon\n\tgoto_if_eq VAR_RESULT, FALSE, CianwoodHouse3_EventScript_Mania_End\n\tsetflag FLAG_JOHTO_GOT_SHUCKLE\n\tmsgbox CianwoodHouse3_Text_Mania_Thanks, MSGBOX_DEFAULT\n\trelease\n\tend\n\nCianwoodHouse3_EventScript_Mania_Got:\n\tgoto_if_set FLAG_JOHTO_MANIA_DONE, CianwoodHouse3_EventScript_Mania_Done\n\tmsgbox CianwoodHouse3_Text_Mania_Back, MSGBOX_DEFAULT\n\tsetflag FLAG_JOHTO_MANIA_DONE\n\trelease\n\tend\n\nCianwoodHouse3_EventScript_Mania_Done:\n\tmsgbox CianwoodHouse3_Text_Mania_After, MSGBOX_DEFAULT\nCianwoodHouse3_EventScript_Mania_End:\n\trelease\n\tend\n\nCianwoodHouse3_EventScript_Mania_Refused:\n\tmsgbox CianwoodHouse3_Text_Mania_Refuse, MSGBOX_DEFAULT\n\trelease\n\tend\n\nCianwoodHouse3_Text_Mania_Ask:\n\t.string \"I, I'm in shock!\\p\"\n\t.string \"A guy about your age with piercing\\n\"\n\t.string \"eyes and long hair came in.\\p\"\n\t.string \"He scared me into giving him my\\n\"\n\t.string \"prized POKéMON!\\p\"\n\t.string \"I still have one left, but what if\\n\"\n\t.string \"he comes back?\\p\"\n\t.string \"You look strong. Could you look\\n\"\n\t.string \"after my POKéMON for a while?$\"\n\nCianwoodHouse3_Text_Mania_Thanks:\n\t.string \"Oh, thank you!\\p\"\n\t.string \"Take good care of it, please!$\"\n\nCianwoodHouse3_Text_Mania_Refuse:\n\t.string \"Oh, no... What'll I do if he comes\\n\"\n\t.string \"back?$\"\n\nCianwoodHouse3_Text_Mania_Back:\n\t.string \"Hi! How's my POKéMON?\\p\"\n\t.string \"Hmm, it has come to like you.\\p\"\n\t.string \"All right, you should keep it.\\p\"\n\t.string \"But promise to be good to it!$\"\n\nCianwoodHouse3_Text_Mania_After:\n\t.string \"For POKéMON, happiness is being with\\n\"\n\t.string \"a person who treats them well.$\"\n@ pcnpc END\n",
  "gifts": [],
  "skips": [
   {
