@@ -16,6 +16,7 @@
 #include "quest_log.h"
 #include "random.h"
 #include "randomizer.h"
+#include "script_pokemon_util.h"
 #include "battle.h"
 #include "constants/opponents.h"
 #include "script.h"
@@ -9779,24 +9780,66 @@ static void SetFollowerPokemonGraphics(struct ObjectEvent *follower, u16 species
     }
 }
 
-// FRLG Legacy: the Champion (rival) stands beside his ace, a Pokémon object
-// drawn as an Eevee in the map data. Redraw it as the species actually in the
-// last slot of his party for this fight, after the randomizer, using the
-// follower sprite tables. It keeps the Eevee palette slot so it never clashes
-// with the player's own follower. Runs after the room's objects are spawned or
-// reloaded (overworld.c); the map's ON_TRANSITION script ran too early, before
-// any objects existed, so the sprite was never swapped.
-#define LOCALID_CHAMPIONS_ROOM_ACE 3
-
-static u16 GetChampionAceSpecies(void)
+// FRLG Legacy: leaders / Elite Four / Champions stand beside their ace. Most aces are
+// static object events drawn as their species (Kanto). The ones below are
+// placeholder Eevee objects redrawn at runtime as the species actually in the
+// LAST slot of that trainer's first-fight party (after the randomizer), using
+// the follower sprite tables, so every one of the 386 species has a sprite and
+// no extra graphics are needed. They keep the Eevee palette slot so they never
+// clash with the player's own follower. Runs after the room's objects are
+// spawned or reloaded (overworld.c) and on each camera step (objects spawn when
+// the camera reaches them); an ON_TRANSITION script runs before any objects
+// exist, which is why the swap cannot be done from the map script.
+enum
 {
-    static const u16 sChampions[2][3] = {
-        // VAR_STARTER_MON as the room's script maps it: 0 Charmander, 1 Bulbasaur, 2 Squirtle
-        {TRAINER_CHAMPION_FIRST_CHARMANDER,   TRAINER_CHAMPION_FIRST_BULBASAUR,   TRAINER_CHAMPION_FIRST_SQUIRTLE},
-        {TRAINER_CHAMPION_REMATCH_CHARMANDER, TRAINER_CHAMPION_REMATCH_BULBASAUR, TRAINER_CHAMPION_REMATCH_SQUIRTLE},
-    };
-    u16 starter = VarGet(VAR_STARTER_MON);
-    u16 trainerNum = sChampions[FlagGet(FLAG_SYS_GAME_CLEAR) ? 1 : 0][starter <= 2 ? starter : 0];
+    ACE_FIXED,     // always this trainer's ace
+    ACE_R2_ONLY,   // only while E4 round 2 holds the room; before that the map's static ace stays
+    ACE_POSTGAME,  // only after the game is cleared (the leader is swapped for a postgame one)
+    ACE_CHAMPION,  // Kanto Champion's room: rival's ace, or Lance's in the round 2 era
+};
+
+struct MapAce
+{
+    u16 mapId;     // MAP_* (group << 8 | num)
+    u8 x;          // map coordinates of the ace's object event (no MAP_OFFSET)
+    u8 y;
+    u8 mode;
+    u16 trainerNum;
+};
+
+static const struct MapAce sMapAces[] = {
+    // Kanto: Elite Four round 2 + postgame Blue take over the Kanto rooms
+    {MAP_POKEMON_LEAGUE_LORELEIS_ROOM,  7, 5, ACE_R2_ONLY,  TRAINER_E4R2_WILL},
+    {MAP_POKEMON_LEAGUE_AGATHAS_ROOM,   7, 5, ACE_R2_ONLY,  TRAINER_E4R2_BRUNO},
+    {MAP_POKEMON_LEAGUE_BRUNOS_ROOM,    7, 5, ACE_R2_ONLY,  TRAINER_E4R2_KOGA},
+    {MAP_POKEMON_LEAGUE_LANCES_ROOM,    7, 8, ACE_R2_ONLY,  TRAINER_E4R2_KAREN},
+    {MAP_POKEMON_LEAGUE_CHAMPIONS_ROOM, 7, 8, ACE_CHAMPION, 0},
+    {MAP_VIRIDIAN_CITY_GYM,             3, 2, ACE_POSTGAME, TRAINER_BLUE_G12},
+    // Johto + Hoenn leaders, Hoenn Elite Four and Champion: the ace of their first-fight party
+    {MAP_VIOLET_CITY_GYM, 10, 4, ACE_FIXED, TRAINER_JOHTO_LEADER_FALKNER},
+    {MAP_AZALEA_TOWN_GYM, 12, 6, ACE_FIXED, TRAINER_JOHTO_LEADER_BUGSY},
+    {MAP_GOLDENROD_CITY_GYM, 16, 8, ACE_FIXED, TRAINER_JOHTO_LEADER_WHITNEY},
+    {MAP_ECRUTEAK_CITY_GYM, 5, 4, ACE_FIXED, TRAINER_JOHTO_LEADER_MORTY},
+    {MAP_MAHOGANY_TOWN_GYM, 13, 4, ACE_FIXED, TRAINER_JOHTO_LEADER_PRYCE},
+    {MAP_OLIVINE_CITY_GYM, 9, 4, ACE_FIXED, TRAINER_JOHTO_LEADER_JASMINE},
+    {MAP_BLACKTHORN_CITY_GYM, 21, 5, ACE_FIXED, TRAINER_JOHTO_LEADER_CLAIR},
+    {MAP_RUSTBORO_CITY_GYM, 6, 2, ACE_FIXED, TRAINER_HLEADER_ROXANNE},
+    {MAP_DEWFORD_TOWN_GYM, 3, 3, ACE_FIXED, TRAINER_HLEADER_BRAWLY},
+    {MAP_MAUVILLE_CITY_GYM, 4, 2, ACE_FIXED, TRAINER_HLEADER_WATTSON},
+    {MAP_LAVARIDGE_TOWN_GYM_1F, 14, 9, ACE_FIXED, TRAINER_HLEADER_FLANNERY},
+    {MAP_FORTREE_CITY_GYM, 16, 2, ACE_FIXED, TRAINER_HLEADER_WINONA},
+    {MAP_MOSSDEEP_CITY_GYM, 25, 7, ACE_FIXED, TRAINER_HLEADER_TATE_LIZA},
+    {MAP_PETALBURG_CITY_GYM, 5, 2, ACE_FIXED, TRAINER_HLEADER_NORMAN},
+    {MAP_SOOTOPOLIS_CITY_GYM_1F, 9, 2, ACE_FIXED, TRAINER_HLEADER_WALLACE},
+    {MAP_EVER_GRANDE_CITY_SIDNEYS_ROOM, 7, 5, ACE_FIXED, TRAINER_HLEAGUE_SIDNEY},
+    {MAP_EVER_GRANDE_CITY_PHOEBES_ROOM, 7, 5, ACE_FIXED, TRAINER_HLEAGUE_PHOEBE},
+    {MAP_EVER_GRANDE_CITY_GLACIAS_ROOM, 7, 5, ACE_FIXED, TRAINER_HLEAGUE_GLACIA},
+    {MAP_EVER_GRANDE_CITY_DRAKES_ROOM, 7, 5, ACE_FIXED, TRAINER_HLEAGUE_DRAKE},
+    {MAP_EVER_GRANDE_CITY_CHAMPIONS_ROOM, 7, 5, ACE_FIXED, TRAINER_HLEAGUE_STEVEN},
+};
+
+static u16 GetTrainerAceSpecies(u16 trainerNum)
+{
     u8 idx;
     u16 species;
 
@@ -9821,21 +9864,49 @@ static u16 GetChampionAceSpecies(void)
     return Randomizer_MapTrainerMonSpecies(trainerNum, idx, species);
 }
 
-void TryShowChampionAce(void)
+static u16 GetChampionAceSpecies(void)
+{
+    static const u16 sChampions[2][3] = {
+        // VAR_STARTER_MON as the room's script maps it: 0 Charmander, 1 Bulbasaur, 2 Squirtle
+        {TRAINER_CHAMPION_FIRST_CHARMANDER,   TRAINER_CHAMPION_FIRST_BULBASAUR,   TRAINER_CHAMPION_FIRST_SQUIRTLE},
+        {TRAINER_CHAMPION_REMATCH_CHARMANDER, TRAINER_CHAMPION_REMATCH_BULBASAUR, TRAINER_CHAMPION_REMATCH_SQUIRTLE},
+    };
+    u16 starter = VarGet(VAR_STARTER_MON);
+
+    if (IsE4Round2Era())
+        return GetTrainerAceSpecies(TRAINER_E4R2_LANCE); // Lance holds the room now
+    return GetTrainerAceSpecies(sChampions[FlagGet(FLAG_SYS_GAME_CLEAR) ? 1 : 0][starter <= 2 ? starter : 0]);
+}
+
+static u16 GetMapAceSpecies(const struct MapAce *ace)
+{
+    switch (ace->mode)
+    {
+    case ACE_R2_ONLY:
+        return IsE4Round2Era() ? GetTrainerAceSpecies(ace->trainerNum) : SPECIES_NONE;
+    case ACE_POSTGAME:
+        return FlagGet(FLAG_SYS_GAME_CLEAR) ? GetTrainerAceSpecies(ace->trainerNum) : SPECIES_NONE;
+    case ACE_CHAMPION:
+        return GetChampionAceSpecies();
+    default:
+        return GetTrainerAceSpecies(ace->trainerNum);
+    }
+}
+
+static void TryShowMapAce(const struct MapAce *ace)
 {
     u8 i, palSlot, gfxId;
     u16 species;
     struct ObjectEvent *obj = NULL;
     struct Sprite *sprite;
 
-    if (gSaveBlock1Ptr->location.mapGroup != (MAP_POKEMON_LEAGUE_CHAMPIONS_ROOM >> 8)
-     || gSaveBlock1Ptr->location.mapNum != (MAP_POKEMON_LEAGUE_CHAMPIONS_ROOM & 0xFF))
-        return;
     for (i = 0; i < OBJECT_EVENTS_COUNT; i++)
     {
-        if (gObjectEvents[i].active && gObjectEvents[i].localId == LOCALID_CHAMPIONS_ROOM_ACE
-         && gObjectEvents[i].mapGroup == (MAP_POKEMON_LEAGUE_CHAMPIONS_ROOM >> 8)
-         && gObjectEvents[i].mapNum == (MAP_POKEMON_LEAGUE_CHAMPIONS_ROOM & 0xFF))
+        if (gObjectEvents[i].active
+         && gObjectEvents[i].mapGroup == (ace->mapId >> 8)
+         && gObjectEvents[i].mapNum == (ace->mapId & 0xFF)
+         && gObjectEvents[i].initialCoords.x == ace->x + MAP_OFFSET
+         && gObjectEvents[i].initialCoords.y == ace->y + MAP_OFFSET)
         {
             obj = &gObjectEvents[i];
             break;
@@ -9843,7 +9914,7 @@ void TryShowChampionAce(void)
     }
     if (obj == NULL || obj->spriteId >= MAX_SPRITES)
         return;
-    species = GetChampionAceSpecies();
+    species = GetMapAceSpecies(ace);
     if (species == SPECIES_NONE || species >= NUM_SPECIES || gFollowerMonFrameTable[species] == NULL)
         return;
 
@@ -9862,6 +9933,18 @@ void TryShowChampionAce(void)
     {
         sprite->oam.paletteNum = palSlot;
         LoadPalette(gFollowerMonPaletteTable[species], 0x100 + palSlot * 16, PLTT_SIZE_4BPP);
+    }
+}
+
+void TryShowChampionAce(void)
+{
+    u8 i;
+    u16 mapId = (gSaveBlock1Ptr->location.mapGroup << 8) | gSaveBlock1Ptr->location.mapNum;
+
+    for (i = 0; i < ARRAY_COUNT(sMapAces); i++)
+    {
+        if (sMapAces[i].mapId == mapId)
+            TryShowMapAce(&sMapAces[i]);
     }
 }
 

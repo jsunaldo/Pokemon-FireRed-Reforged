@@ -125,10 +125,15 @@ void CheckE4Round2Unlocked(void)
 
 // VAR_RESULT = TRUE from the moment round 2 unlocks, also after it is cleared: Lorelei and Agatha have left the
 // League for their rematch posts, and the Round 2 cast holds the Indigo rooms.
+bool8 IsE4Round2Era(void)
+{
+    return FlagGet(FLAG_SYS_GAME_CLEAR) && (GetJohtoBadgeCount() >= NUM_JOHTO_BADGES
+                      || FlagGet(FLAG_E4_ROUND2_CLEARED));
+}
+
 void CheckE4Round2Era(void)
 {
-    gSpecialVar_Result = FlagGet(FLAG_SYS_GAME_CLEAR) && (GetJohtoBadgeCount() >= NUM_JOHTO_BADGES
-                      || FlagGet(FLAG_E4_ROUND2_CLEARED));
+    gSpecialVar_Result = IsE4Round2Era();
 }
 
 u8 ScriptGiveMon(u16 species, u8 level, u16 item, u32 unused1, u32 unused2, u8 unused3)
