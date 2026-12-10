@@ -1,5 +1,24 @@
 SootopolisCity_Gym_B1F_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, SootopolisCity_Gym_B1F_OnTransition
 	.byte 0
+
+@ Gym trainers count as beaten once the leader is (Crystal/Emerald). Run on the leader's win and on map entry for old saves.
+SootopolisCity_Gym_B1F_ClearTrainers::
+	settrainerflag TRAINER_HG_ANDREA
+	settrainerflag TRAINER_HG_CONNIE
+	settrainerflag TRAINER_HG_BRIANNA
+	settrainerflag TRAINER_HG_BRIDGET
+	settrainerflag TRAINER_HG_TIFFANY
+	settrainerflag TRAINER_HG_BETHANY
+	settrainerflag TRAINER_HG_CRISSY
+	settrainerflag TRAINER_HG_OLIVIA
+	settrainerflag TRAINER_HG_DAPHNE
+	settrainerflag TRAINER_HG_ANNIKA
+	return
+
+SootopolisCity_Gym_B1F_OnTransition::
+	call_if_set FLAG_BADGE_HOENN_RAIN, SootopolisCity_Gym_B1F_ClearTrainers
+	end
 
 SootopolisCity_Gym_B1F_EventScript_Andrea::
 	trainerbattle_single TRAINER_HG_ANDREA, SootopolisCity_Gym_B1F_Text_AndreaIntro, SootopolisCity_Gym_B1F_Text_AndreaDefeat

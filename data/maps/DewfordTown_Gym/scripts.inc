@@ -2,6 +2,17 @@ DewfordTown_Gym_MapScripts::
 	map_script MAP_SCRIPT_ON_TRANSITION, DewfordTown_Gym_OnTransition
 	.byte 0
 
+@ Gym trainers count as beaten once the leader is (Crystal/Emerald). Run on the leader's win and on map entry for old saves.
+DewfordTown_Gym_ClearTrainers::
+	settrainerflag TRAINER_HG_TAKAO
+	settrainerflag TRAINER_HG_JOCELYN
+	settrainerflag TRAINER_HG_LAURA
+	settrainerflag TRAINER_HG_CRISTIAN
+	settrainerflag TRAINER_HG_LILITH
+	settrainerflag TRAINER_HG_BRENDAN
+	settrainerflag TRAINER_HG_KENJI
+	return
+
 DewfordTown_Gym_EventScript_Brawly::
 	trainerbattle_single TRAINER_HLEADER_BRAWLY, DewfordTown_Gym_Text_BrawlyIntro, DewfordTown_Gym_Text_BrawlyDefeat, DewfordTown_Gym_EventScript_BrawlyDefeated, NO_MUSIC
 	goto_if_unset FLAG_HOENN_GOT_TM_KNUCKLE, DewfordTown_Gym_EventScript_GiveTM
@@ -18,6 +29,7 @@ DewfordTown_Gym_EventScript_BrawlyDefeated::
 	waitfanfare
 	waitbuttonpress
 	msgbox DewfordTown_Gym_Text_KnuckleBadgeInfoTakeThis, MSGBOX_DEFAULT
+	call DewfordTown_Gym_ClearTrainers
 	setflag FLAG_BADGE_HOENN_KNUCKLE
 	goto DewfordTown_Gym_EventScript_GiveTM
 	end
@@ -35,6 +47,7 @@ DewfordTown_Gym_EventScript_TMBagFull::
 	end
 
 DewfordTown_Gym_OnTransition:
+	call_if_set FLAG_BADGE_HOENN_KNUCKLE, DewfordTown_Gym_ClearTrainers
 	call DewfordTown_Gym_EventScript_SetFlashLevel
 	end
 

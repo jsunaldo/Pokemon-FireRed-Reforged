@@ -1,5 +1,18 @@
 AzaleaTown_Gym_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, AzaleaTown_Gym_OnTransition
 	.byte 0
+
+@ Gym trainers count as beaten once the leader is (Crystal/Emerald). Run on the leader's win and on map entry for old saves.
+AzaleaTown_Gym_ClearTrainers::
+	settrainerflag TRAINER_JGYM_AMY_AND_MAY
+	settrainerflag TRAINER_JGYM_BENNY
+	settrainerflag TRAINER_JGYM_JOSH
+	settrainerflag TRAINER_JGYM_AL
+	return
+
+AzaleaTown_Gym_OnTransition::
+	call_if_set FLAG_BADGE_JOHTO_HIVE, AzaleaTown_Gym_ClearTrainers
+	end
 
 AzaleaTown_Gym_EventScript_Bugsy::
 	trainerbattle_single TRAINER_JOHTO_LEADER_BUGSY, AzaleaTown_Gym_Text_BugsyIntro, AzaleaTown_Gym_Text_BugsyBeaten, AzaleaTown_Gym_EventScript_Defeated, NO_MUSIC
@@ -15,6 +28,7 @@ AzaleaTown_Gym_EventScript_Defeated::
 	waitfanfare
 	waitbuttonpress
 	msgbox JohtoCore_Text_HiveBadgeSpeech
+	call AzaleaTown_Gym_ClearTrainers
 	setflag FLAG_BADGE_JOHTO_HIVE
 	goto AzaleaTown_Gym_EventScript_GiveTM
 	end

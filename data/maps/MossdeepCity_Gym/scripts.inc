@@ -1,5 +1,26 @@
 MossdeepCity_Gym_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, MossdeepCity_Gym_OnTransition
 	.byte 0
+
+@ Gym trainers count as beaten once the leader is (Crystal/Emerald). Run on the leader's win and on map entry for old saves.
+MossdeepCity_Gym_ClearTrainers::
+	settrainerflag TRAINER_HG_PRESTON
+	settrainerflag TRAINER_HG_BLAKE
+	settrainerflag TRAINER_HG_MAURA
+	settrainerflag TRAINER_HG_SAMANTHA
+	settrainerflag TRAINER_HG_VIRGIL
+	settrainerflag TRAINER_HG_HANNAH
+	settrainerflag TRAINER_HG_NATE
+	settrainerflag TRAINER_HG_SYLVIA
+	settrainerflag TRAINER_HG_CLIFFORD
+	settrainerflag TRAINER_HG_MACEY
+	settrainerflag TRAINER_HG_KATHLEEN
+	settrainerflag TRAINER_HG_NICHOLAS
+	return
+
+MossdeepCity_Gym_OnTransition::
+	call_if_set FLAG_BADGE_HOENN_MIND, MossdeepCity_Gym_ClearTrainers
+	end
 
 MossdeepCity_Gym_EventScript_TateAndLiza::
 	trainerbattle_double TRAINER_HLEADER_TATE_LIZA, MossdeepCity_Gym_Text_TateAndLizaIntro, MossdeepCity_Gym_Text_TateAndLizaDefeat, MossdeepCity_Gym_Text_TateAndLizaNeedTwoMons, MossdeepCity_Gym_EventScript_TateAndLizaDefeated, NO_MUSIC
@@ -16,6 +37,7 @@ MossdeepCity_Gym_EventScript_TateAndLizaDefeated::
 	waitfanfare
 	waitbuttonpress
 	msgbox MossdeepCity_Gym_Text_ExplainMindBadgeTakeThis, MSGBOX_DEFAULT
+	call MossdeepCity_Gym_ClearTrainers
 	setflag FLAG_BADGE_HOENN_MIND
 	goto MossdeepCity_Gym_EventScript_GiveTM
 	end

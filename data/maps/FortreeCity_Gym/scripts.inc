@@ -3,7 +3,18 @@ FortreeCity_Gym_MapScripts::
 	map_script MAP_SCRIPT_ON_WARP_INTO_MAP_TABLE, FortreeCity_Gym_OnWarp
 	.byte 0
 
+@ Gym trainers count as beaten once the leader is (Crystal/Emerald). Run on the leader's win and on map entry for old saves.
+FortreeCity_Gym_ClearTrainers::
+	settrainerflag TRAINER_HG_JARED
+	settrainerflag TRAINER_HG_FLINT
+	settrainerflag TRAINER_HG_ASHLEY
+	settrainerflag TRAINER_HG_EDWARDO
+	settrainerflag TRAINER_HG_HUMBERTO
+	settrainerflag TRAINER_HG_DARIUS
+	return
+
 FortreeCity_Gym_OnTransition:
+	call_if_set FLAG_BADGE_HOENN_FEATHER, FortreeCity_Gym_ClearTrainers
 	special RotatingGate_InitPuzzle
 	end
 
@@ -37,6 +48,7 @@ FortreeCity_Gym_EventScript_WinonaDefeated::
 	waitfanfare
 	waitbuttonpress
 	msgbox FortreeCity_Gym_Text_ExplainFeatherBadgeTakeThis, MSGBOX_DEFAULT
+	call FortreeCity_Gym_ClearTrainers
 	setflag FLAG_BADGE_HOENN_FEATHER
 	goto FortreeCity_Gym_EventScript_GiveTM
 	end

@@ -1,5 +1,16 @@
 VioletCity_Gym_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, VioletCity_Gym_OnTransition
 	.byte 0
+
+@ Gym trainers count as beaten once the leader is (Crystal/Emerald). Run on the leader's win and on map entry for old saves.
+VioletCity_Gym_ClearTrainers::
+	settrainerflag TRAINER_JGYM_ABE
+	settrainerflag TRAINER_JGYM_ROD
+	return
+
+VioletCity_Gym_OnTransition::
+	call_if_set FLAG_BADGE_JOHTO_ZEPHYR, VioletCity_Gym_ClearTrainers
+	end
 
 VioletCity_Gym_EventScript_Falkner::
 	trainerbattle_single TRAINER_JOHTO_LEADER_FALKNER, VioletGym_Text_Falkner_Intro, VioletGym_Text_Falkner_WinLoss, VioletCity_Gym_EventScript_Defeated, NO_MUSIC
@@ -15,6 +26,7 @@ VioletCity_Gym_EventScript_Defeated::
 	waitfanfare
 	waitbuttonpress
 	msgbox JohtoCore_Text_ZephyrBadgeSpeech
+	call VioletCity_Gym_ClearTrainers
 	setflag FLAG_BADGE_JOHTO_ZEPHYR
 	goto VioletCity_Gym_EventScript_GiveTM
 	end

@@ -1,5 +1,18 @@
 EcruteakCity_Gym_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, EcruteakCity_Gym_OnTransition
 	.byte 0
+
+@ Gym trainers count as beaten once the leader is (Crystal/Emerald). Run on the leader's win and on map entry for old saves.
+EcruteakCity_Gym_ClearTrainers::
+	settrainerflag TRAINER_JGYM_JEFFREY
+	settrainerflag TRAINER_JGYM_MARTHA
+	settrainerflag TRAINER_JGYM_PING
+	settrainerflag TRAINER_JGYM_GRACE
+	return
+
+EcruteakCity_Gym_OnTransition::
+	call_if_set FLAG_BADGE_JOHTO_FOG, EcruteakCity_Gym_ClearTrainers
+	end
 
 @ Invisible floor (HnS): the walkable path is the unmarked tiles; every tile beside it is a pit (a coord event on each),
 @ and falling returns the player to the entrance, like HnS's warp-to-warp-1 pits and Crystal's invisible floor.
@@ -26,6 +39,7 @@ EcruteakCity_Gym_EventScript_Defeated::
 	waitfanfare
 	waitbuttonpress
 	msgbox JohtoCore_Text_FogBadgeSpeech
+	call EcruteakCity_Gym_ClearTrainers
 	setflag FLAG_BADGE_JOHTO_FOG
 	goto EcruteakCity_Gym_EventScript_GiveTM
 	end

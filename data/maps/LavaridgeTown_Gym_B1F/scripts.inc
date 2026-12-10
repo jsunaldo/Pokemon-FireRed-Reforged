@@ -1,5 +1,18 @@
 LavaridgeTown_Gym_B1F_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, LavaridgeTown_Gym_B1F_OnTransition
 	.byte 0
+
+@ Gym trainers count as beaten once the leader is (Crystal/Emerald). Run on the leader's win and on map entry for old saves.
+LavaridgeTown_Gym_B1F_ClearTrainers::
+	settrainerflag TRAINER_HG_JACE
+	settrainerflag TRAINER_HG_KEEGAN
+	settrainerflag TRAINER_HG_JEFF
+	settrainerflag TRAINER_HG_ELI
+	return
+
+LavaridgeTown_Gym_B1F_OnTransition::
+	call_if_set FLAG_BADGE_HOENN_HEAT, LavaridgeTown_Gym_B1F_ClearTrainers
+	end
 
 LavaridgeTown_Gym_B1F_EventScript_Jace::
 	trainerbattle_single TRAINER_HG_JACE, LavaridgeTown_Gym_B1F_Text_JaceIntro, LavaridgeTown_Gym_B1F_Text_JaceDefeat
