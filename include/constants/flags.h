@@ -2228,6 +2228,8 @@
 #define FLAG_KURT_TOLD_STORY                         FLAG_EXT_GENERAL(1861) // Kurt has told the SLOWPOKE WELL story once; later talks go straight to his BALL shop
 #define FLAG_HIDE_RADIO_TOWER_CIVILIANS              FLAG_EXT_GENERAL(1862) // v3-emptysweep: Radio Tower civilians (hidden only while Team Rocket holds the tower, VAR_ROCKET_ARC 3..5)
 #define FLAG_GOT_ROUTE43_GATE_TM                     FLAG_EXT_GENERAL(1863) // v3-emptysweep: the Route 43 gate officer's TM36 (Crystal's SLUDGE BOMB gift), once
+#define FLAG_HIDE_MAHOGANY_SHOP_GRANNY               FLAG_EXT_GENERAL(1880) // the old owner (shown only once VAR_ROCKET_ARC >= 3)
+#define FLAG_HIDE_MAHOGANY_SHOP_ROCKETS              FLAG_EXT_GENERAL(1881) // the disguised Rocket pharmacist + black belt (shown while VAR_ROCKET_ARC < 3)
 
 // ---- v3-legend-scenes flags (FLAG_EXT_GENERAL 2000..2047): "this legendary's full entrance scene has played once"; later tries get the short version ----
 #define FLAG_LSCENE_RAIKOU                           FLAG_EXT_GENERAL(2000)

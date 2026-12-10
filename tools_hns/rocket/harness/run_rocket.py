@@ -134,7 +134,7 @@ def phase_mahogany():
     t0 = time.time()
     s = mash_until_idle(timeout=240)
     check('mahogany_scene_state3', var(VR) == 3, 'VAR=%d pos=%s' % (var(VR), pos()))
-    check('mahogany_paddle_given', count(val('ITEM_WHIRL_PADDLE')) == 1 and flag(val('FLAG_GOT_WHIRL_PADDLE')) == 1, 'paddle=%d' % count(val('ITEM_WHIRL_PADDLE')))
+    check('mahogany_no_paddle_from_lance', count(val('ITEM_WHIRL_PADDLE')) == 0, 'paddle=%d (Prof. Elm gives it now)' % count(val('ITEM_WHIRL_PADDLE')))
     # sealed: walking onto the old stairs tile (8,4) must not warp
     goto('MahoganyTown_Shop', 7, 4, 'RIGHT')
     hold(RIGHT, 0.6)
