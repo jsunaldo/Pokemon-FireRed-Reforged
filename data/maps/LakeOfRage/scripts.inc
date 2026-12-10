@@ -14,6 +14,7 @@ LakeOfRage_OnTransition_LoisPost::
 LakeOfRage_OnTransition_LoisDone::
 	setflag FLAG_HIDE_LAKE_RAGE_LANCE
 	setflag FLAG_HIDE_LAKE_RAGE_GIOVANNI
+	setflag FLAG_HIDE_LAKE_RAGE_GIOVANNI_REVEAL
 	goto_if_ne VAR_ROCKET_ARC, ROCKET_ARC_GYARADOS_DONE, LakeOfRage_OnTransition_Done
 	clearflag FLAG_HIDE_LAKE_RAGE_LANCE
 	clearflag FLAG_HIDE_LAKE_RAGE_GIOVANNI
@@ -62,6 +63,9 @@ LakeOfRage_EventScript_Lance::
 	msgbox LakeOfRage_Text_LanceForcedToEvolve, MSGBOX_DEFAULT
 	closemessage
 	turnobject LOCALID_RA_LAKE_GIO, DIR_NORTH
+	msgbox LakeOfRage_Text_GioBefore, MSGBOX_DEFAULT
+	closemessage
+	turnobject LOCALID_RA_LAKE_LANCE, DIR_WEST
 	msgbox LakeOfRage_Text_LanceIntro, MSGBOX_DEFAULT
 	closemessage
 	applymovement LOCALID_RA_LAKE_LANCE, Common_Movement_FacePlayer
@@ -74,12 +78,47 @@ LakeOfRage_EventScript_LanceAgreed::
 	playse SE_M_TELEPORT
 	fadescreen FADE_TO_BLACK
 	setflag FLAG_HIDE_LAKE_RAGE_LANCE
-	setflag FLAG_HIDE_LAKE_RAGE_GIOVANNI
 	removeobject LOCALID_RA_LAKE_LANCE
-	removeobject LOCALID_RA_LAKE_GIO
 	delay 30
 	fadescreen FADE_FROM_BLACK
+	@ the old man stays: he looks at the player, drops the disguise, and walks off
+	applymovement LOCALID_RA_LAKE_GIO, Common_Movement_FacePlayer
+	waitmovement 0
+	applymovement LOCALID_RA_LAKE_GIO, Common_Movement_ExclamationMark
+	waitmovement 0
+	delay 30
+	setflag FLAG_HIDE_LAKE_RAGE_GIOVANNI
+	removeobject LOCALID_RA_LAKE_GIO
+	clearflag FLAG_HIDE_LAKE_RAGE_GIOVANNI_REVEAL
+	addobject LOCALID_RA_LAKE_GIO2
+	applymovement LOCALID_RA_LAKE_GIO2, Common_Movement_FacePlayer
+	waitmovement 0
+	playse SE_PIN
+	delay 30
+	msgbox LakeOfRage_Text_GioReveal, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_RA_LAKE_GIO2, LakeOfRage_Movement_GioLeaves
+	waitmovement 0
+	setflag FLAG_HIDE_LAKE_RAGE_GIOVANNI_REVEAL
+	removeobject LOCALID_RA_LAKE_GIO2
 	setvar VAR_ROCKET_ARC, ROCKET_ARC_HELPING_LANCE
+	release
+	end
+
+LakeOfRage_Movement_GioLeaves:
+	walk_down
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	step_end
+
+LakeOfRage_EventScript_GioRevealed::
 	release
 	end
 
@@ -98,6 +137,7 @@ LakeOfRage_EventScript_Gio::
 	lock
 	turnobject LOCALID_RA_LAKE_GIO, DIR_NORTH
 	msgbox LakeOfRage_Text_GioBefore, MSGBOX_DEFAULT
+	msgbox LakeOfRage_Text_GioFamiliar, MSGBOX_DEFAULT
 	release
 	end
 
@@ -125,10 +165,10 @@ LakeOfRage_Text_LanceForcedToEvolve:
 	.string "LANCE: {PLAYER}, I thought it might\n"
 	.string "be you. I saw how you handled that\l"
 	.string "red GYARADOS.\p"
-	.string "This lake is full of GYARADOS and\n"
-	.string "nothing else...\p"
-	.string "So the MAGIKARP here are being\n"
-	.string "forced to evolve.$"
+	.string "A lake like this holds only a few\n"
+	.string "GYARADOS. Now they're everywhere.\p"
+	.string "Something is forcing the MAGIKARP\n"
+	.string "here to evolve.$"
 
 LakeOfRage_Text_LanceIntro:
 	.string "LANCE: This man tipped me off to\n"
@@ -165,8 +205,24 @@ LakeOfRage_Text_LanceAskAgain:
 	.string "us after all?$"
 
 LakeOfRage_Text_GioBefore:
-	.string "Nothin' but GYARADOS...\p"
+	.string "GYARADOS everywhere...\p"
 	.string "I know it's them.$"
+
+LakeOfRage_Text_GioFamiliar:
+	.string "The old man glances your way, then\n"
+	.string "back at the lake.\p"
+	.string "That gravelly voice sounds oddly\n"
+	.string "familiar...$"
+
+LakeOfRage_Text_GioReveal:
+	.string "GIOVANNI: Hmph. You see through me,\n"
+	.string "{PLAYER}. No disguise fools you.\p"
+	.string "I disbanded TEAM ROCKET. Yet word\n"
+	.string "came that some of my former men\l"
+	.string "are at work in JOHTO.\p"
+	.string "I came to see it for myself.\p"
+	.string "Say nothing to LANCE. This is my\n"
+	.string "business.$"
 
 LakeOfRage_Text_Gramps:
 	.string "The GYARADOS are angry!\p"
