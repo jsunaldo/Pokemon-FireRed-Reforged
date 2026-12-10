@@ -2279,5 +2279,6 @@
 #define FLAG_HAIRCUT_DONE_THIS_VISIT       FLAG_EXT_GENERAL(1736) // Goldenrod Underground: one haircut per visit (cleared by the map's OnTransition)
 #define FLAG_GOT_HIDDEN_POWER_TM           FLAG_EXT_GENERAL(1737) // Lake of Rage meditating man gave TM10
 #define FLAG_LAKE_GURU_TOLD_HISTORY        FLAG_EXT_GENERAL(1738) // Lake of Rage Fishing Guru gave his lake history speech once
+#define FLAG_HIDE_LAKE_RAGE_GIOVANNI_REVEAL FLAG_EXT_GENERAL(1739) // Giovanni without the disguise (Lake of Rage reveal)
 
 #endif // GUARD_CONSTANTS_FLAGS_H
