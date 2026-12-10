@@ -3,7 +3,7 @@
      battle is a SAFARI battle.
   2. FREE ROAM with the Johto stamp: the gate asks SAFARI GAME or FREE ROAM, no safari flag, normal wild battle, exit works.
   3. Kanto Warden fight: gives the RANGER PASS + Kanto stamp; ace level == the progress level cap.
-  4. Baoba: SAFARI PASS promo / reminder / congratulation, never a battle; gate offers FREE ROAM for the pass or the old Johto stamp only.
+  4. Baoba: JOHTO STAMP promo / reminder / congratulation, never a battle; gate offers FREE ROAM only with FLAG_RANGER_STAMP_JOHTO.
   5. Fuchsia gate: no choice without the Kanto stamp, SAFARI GAME or FREE ROAM once it is set.
 Evidence -> jt.log / safari_results.json in the scratch dir."""
 import sys, time, json, os
@@ -292,10 +292,10 @@ def t_warden_kanto():
     return ef
 
 
-def gate_offer(stamp, has_pass):
-    """stand on the Johto gate counter trigger with/without the old stamp and the SAFARI PASS; return the first offer text"""
+def gate_offer(stamp):
+    """stand on the Johto gate counter trigger with/without the Johto stamp; return the first offer text"""
     setflag('FLAG_RANGER_STAMP_JOHTO', stamp); setflag('FLAG_SYS_SAFARI_MODE', False)
-    wait_idle(); command(12, val('ITEM_SAFARI_PASS'), 1, 1 if has_pass else 0)
+    wait_idle()
     setvar('VAR_SAFARI_WHICH', 0); setvar('VAR_MAP_SCENE_FUCHSIA_CITY_SAFARI_ZONE_ENTRANCE', 0)
     goto('JohtoSafariGate_Lobby', 9, 3, 'UP')
     clear_sv4(); tap(UP, 0.5)
@@ -309,10 +309,10 @@ def gate_offer(stamp, has_pass):
 
 
 def t_baoba():
-    """Baoba is the SAFARI PASS promo chief now: no warden battle at any point (the trainer data stays, unused)."""
+    """Baoba is the JOHTO STAMP promo chief: no warden battle at any point (the trainer data stays, unused)."""
     setflag('FLAG_RANGER_STAMP_JOHTO', False); setflag('FLAG_E4_ROUND2_CLEARED', True)
-    setflag('FLAG_SAFARI_PASS_HIDDEN', False)
-    wait_idle(); command(12, val('ITEM_SAFARI_PASS'), 1, 0)
+    setflag('FLAG_JOHTO_STAMP_HIDDEN', False)
+    wait_idle()
     for n in (1, 2):
         goto('JohtoSafariGate_Lobby', 6, 10, 'LEFT')
         clear_sv4(); tap(A, 0.3); seen = []
@@ -324,24 +324,22 @@ def t_baoba():
             tap(A, 0.3)
         txt = ' | '.join(seen).replace('\n', ' / ')
         if n == 1:
-            check('baoba: first talk is the SAFARI PASS promo and sets FLAG_SAFARI_PASS_HIDDEN, even with E4 round 2 cleared',
-                  flag('FLAG_SAFARI_PASS_HIDDEN') and 'SAFARI PASS' in txt and 'ROUTE 47' in txt and not S()['battle'], txt[:90])
+            check('baoba: first talk is the JOHTO STAMP promo and sets FLAG_JOHTO_STAMP_HIDDEN, even with E4 round 2 cleared',
+                  flag('FLAG_JOHTO_STAMP_HIDDEN') and 'JOHTO' in txt and 'ROUTE 47' in txt and not S()['battle'], txt[:90])
         else:
             check('baoba: later talks give the reminder, never a battle', 'Still looking' in txt and not S()['battle'], txt[:90])
         recover()
-    wait_idle(); command(12, val('ITEM_SAFARI_PASS'), 1, 1)
+    setflag('FLAG_RANGER_STAMP_JOHTO', True)
     goto('JohtoSafariGate_Lobby', 6, 10, 'LEFT')
     clear_sv4(); tap(A, 0.3); t0 = time.time(); txt = ''
-    while time.time() - t0 < 30 and 'found the SAFARI PASS' not in txt: txt = sv4(); tap(A, 0.3)
-    check('baoba: with the pass in the bag he congratulates you', 'found the SAFARI PASS' in txt and not S()['battle'], txt[:60])
+    while time.time() - t0 < 30 and 'found the JOHTO STAMP' not in txt: txt = sv4(); tap(A, 0.3)
+    check('baoba: with the stamp he congratulates you', 'found the JOHTO STAMP' in txt and not S()['battle'], txt[:60])
     recover()
     # gate cases
-    t = gate_offer(False, True)
-    check('gate: SAFARI PASS -> SAFARI GAME or FREE ROAM', 'FREE ROAM' in t and 'SAFARI PASS' in t, t.replace('\n', ' / ')[:70])
-    t = gate_offer(True, False)
-    check('gate: old-save Johto stamp, no pass -> still SAFARI GAME or FREE ROAM', 'FREE ROAM' in t and 'JOHTO' in t, t.replace('\n', ' / ')[:70])
-    t = gate_offer(False, False)
-    check('gate: neither pass nor stamp -> only the 500-yen Safari Game offer', 'For just' in t and 'FREE ROAM' not in t, t.replace('\n', ' / ')[:70])
+    t = gate_offer(True)
+    check('gate: Johto stamp -> SAFARI GAME or FREE ROAM', 'FREE ROAM' in t and 'JOHTO' in t, t.replace('\n', ' / ')[:70])
+    t = gate_offer(False)
+    check('gate: no stamp -> only the 500-yen Safari Game offer', 'For just' in t and 'FREE ROAM' not in t, t.replace('\n', ' / ')[:70])
 
 
 def t_fuchsia():

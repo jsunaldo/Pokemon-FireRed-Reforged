@@ -459,10 +459,7 @@
 // One key item that holds all seven HM field tools (ITEM_LANTERN..ITEM_ASCENDER stay defined for old saves; migrated away on Continue)
 #define ITEM_TOOL_CASE 382
 
-// Johto Safari FREE ROAM pass, hidden in the Embedded Tower (Route 47); Baoba's promo points to it
-#define ITEM_SAFARI_PASS 383
-
-#define ITEMS_COUNT 384
+#define ITEMS_COUNT 383
 
 #define ITEM_TO_BERRY(itemId)(((itemId - FIRST_BERRY_INDEX) + 1))
 #define MAIL_NONE 0xFF

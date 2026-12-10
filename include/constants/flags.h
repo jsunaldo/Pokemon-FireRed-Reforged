@@ -1695,9 +1695,9 @@
 
 // v3.0 Safari Zones + Ranger Pass (branch v3-johto-safari). Uses FLAG_EXT_GENERAL(912)..(975) only.
 #define FLAG_RANGER_STAMP_KANTO     FLAG_EXT_GENERAL(912) // Kanto Warden beaten: the RANGER PASS carries the Kanto stamp (Fuchsia gate offers FREE ROAM)
-#define FLAG_RANGER_STAMP_JOHTO     FLAG_EXT_GENERAL(913) // OLD SAVES ONLY: the retired Baoba battle stamped Johto; nothing sets it now (SAFARI PASS replaced it), the gate still honours it
-#define FLAG_SAFARI_PASS_HIDDEN     FLAG_EXT_GENERAL(1695) // Baoba has told you the SAFARI PASS is hidden in the Embedded Tower (shows the item ball there)
-#define FLAG_HIDE_SAFARI_PASS_BALL  FLAG_EXT_GENERAL(1696) // hides the SAFARI PASS item ball in the Embedded Tower; EmbeddedTower's OnTransition clears it once Baoba has spoken, picking the ball up sets it
+#define FLAG_RANGER_STAMP_JOHTO     FLAG_EXT_GENERAL(913) // Johto stamp on the RANGER PASS: found in the Embedded Tower (Route 47) after Baoba's promo; the Johto gate then offers FREE ROAM
+#define FLAG_JOHTO_STAMP_HIDDEN     FLAG_EXT_GENERAL(1695) // Baoba has told you the JOHTO STAMP is hidden in the Embedded Tower (shows the ball there)
+#define FLAG_HIDE_JOHTO_STAMP_BALL  FLAG_EXT_GENERAL(1696) // hides the JOHTO STAMP ball in the Embedded Tower; EmbeddedTower's OnTransition clears it once Baoba has spoken, picking the ball up sets it
 #define FLAG_RANGER_STAMP_HOENN     FLAG_EXT_GENERAL(914) // Hoenn stamp (flag only for now; the Hoenn safari comes later)
 
 // Region tickets. The region-link agent (branch v3-region-link) owns these; the placeholders below are used only if
