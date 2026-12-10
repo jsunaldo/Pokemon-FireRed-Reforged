@@ -1,13 +1,56 @@
 CianwoodGym_MapScripts::
 	.byte 0
 
+.set LOCALID_CIANWOOD_CHUCK, 1
+.set LOCALID_CIANWOOD_CHUCK_ROCK_RIGHT, 9
+.set LOCALID_CIANWOOD_CHUCK_ROCK_LEFT, 10
+
 CianwoodGym_EventScript_Chuck::
+	lock
+	faceplayer
+	goto_if_defeated TRAINER_JOHTO_LEADER_CHUCK, CianwoodGym_EventScript_ChuckBeaten
 	msgbox CianwoodGym_Text_ChuckIntro1, MSGBOX_DEFAULT
-	trainerbattle_single TRAINER_JOHTO_LEADER_CHUCK, CianwoodGym_Text_ChuckIntro3, CianwoodGym_Text_ChuckLoss, CianwoodGym_EventScript_Defeated, NO_MUSIC
+	applymovement LOCALID_CIANWOOD_CHUCK, CianwoodGym_Movement_ChuckLeft
+	waitmovement 0
+	message CianwoodGym_Text_ChuckIntro2
+	applymovement LOCALID_CIANWOOD_CHUCK_ROCK_LEFT, CianwoodGym_Movement_SmashRock
+	playse SE_M_ROCK_THROW
+	waitmovement 0
+	delay 20
+	applymovement LOCALID_CIANWOOD_CHUCK, CianwoodGym_Movement_ChuckRight
+	waitmovement 0
+	applymovement LOCALID_CIANWOOD_CHUCK_ROCK_RIGHT, CianwoodGym_Movement_SmashRock
+	playse SE_M_ROCK_THROW
+	waitmovement 0
+	waitmessage
+	removeobject LOCALID_CIANWOOD_CHUCK_ROCK_LEFT
+	removeobject LOCALID_CIANWOOD_CHUCK_ROCK_RIGHT
+	turnobject LOCALID_CIANWOOD_CHUCK, DIR_SOUTH
+	msgbox CianwoodGym_Text_ChuckIntro3, MSGBOX_DEFAULT
+	trainerbattle_no_intro TRAINER_JOHTO_LEADER_CHUCK, CianwoodGym_Text_ChuckLoss
+	goto CianwoodGym_EventScript_Defeated
+	end
+
+CianwoodGym_EventScript_ChuckBeaten::
 	goto_if_unset FLAG_JOHTO_GOT_TM_STORM, CianwoodGym_EventScript_GiveTM
 	msgbox CianwoodGym_Text_ChuckAfter
 	release
 	end
+
+CianwoodGym_EventScript_ChuckRock::
+	end
+
+CianwoodGym_Movement_ChuckLeft:
+	jump_in_place_left
+	step_end
+
+CianwoodGym_Movement_ChuckRight:
+	jump_in_place_right
+	step_end
+
+CianwoodGym_Movement_SmashRock:
+	rock_smash_break
+	step_end
 
 CianwoodGym_EventScript_Defeated::
 	message CianwoodGym_Text_GetStormBadge
@@ -61,6 +104,11 @@ CianwoodGym_Text_ChuckIntro1:
 	.string "My POKéMON will crush stones and\n"
 	.string "shatter bones!\p"
 	.string "Watch this!$"
+
+CianwoodGym_Text_ChuckIntro2:
+	.string "CHUCK: Urggh!\n"
+	.string "…\p"
+	.string "Oooarrgh!$"
 
 CianwoodGym_Text_ChuckIntro3:
 	.string "There! Scared now, are you?\p"
