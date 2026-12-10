@@ -38,3 +38,38 @@ GoldenrodCity_RadioTower_2F_Text_GruntFBeaten:
 GoldenrodCity_RadioTower_2F_Text_GruntFAfter:
 	.string "Ugh, whatever. The executives will\n"
 	.string "take care of you upstairs.$"
+
+@ ---- v3-npc ambient NPCs (tools_hns/npc/specs) BEGIN ----
+@ emptysweep BEGIN
+
+GoldenrodCity_RadioTower_2F_EventScript_SuperNerd::
+	msgbox GoldenrodCity_RadioTower_2F_Text_SuperNerd, MSGBOX_NPC
+	end
+
+GoldenrodCity_RadioTower_2F_Text_SuperNerd:
+	.string "Radio waves from this tower reach\n"
+	.string "all of JOHTO.\p"
+	.string "Tune in!$"
+
+GoldenrodCity_RadioTower_2F_EventScript_Teacher::
+	msgbox GoldenrodCity_RadioTower_2F_Text_Teacher, MSGBOX_NPC
+	end
+
+GoldenrodCity_RadioTower_2F_Text_Teacher:
+	.string "Lullabies on the radio may make\n"
+	.string "POKéMON sleep.$"
+
+GoldenrodCity_RadioTower_2F_EventScript_Jigglypuff::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_JIGGLYPUFF, CRY_MODE_NORMAL
+	msgbox GoldenrodCity_RadioTower_2F_Text_Jigglypuff, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+GoldenrodCity_RadioTower_2F_Text_Jigglypuff:
+	.string "JIGGLYPUFF: Jiggly...$"
+@ emptysweep END
+@ ---- v3-npc END ----

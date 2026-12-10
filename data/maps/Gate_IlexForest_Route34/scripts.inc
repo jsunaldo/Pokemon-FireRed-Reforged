@@ -16,4 +16,18 @@ Gate_IlexForest_Route34_Text_Lass:
 	.string "I think that it must be a GRASS-type\n"
 	.string "POKéMON.$"
 @ pcnpc END
+
+@ emptysweep BEGIN
+
+Gate_IlexForest_Route34_EventScript_Teacher::
+	msgbox Gate_IlexForest_Route34_Text_Teacher, MSGBOX_NPC
+	end
+
+Gate_IlexForest_Route34_Text_Teacher:
+	.string "Oh, honey. You're making a POKéDEX?\p"
+	.string "It must be hard if POKéMON won't\n"
+	.string "appear. Be patient, and try a\l"
+	.string "different patch of grass.$"
+@ emptysweep END
 @ ---- v3-npc END ----
+

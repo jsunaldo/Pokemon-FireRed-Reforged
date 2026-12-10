@@ -118,10 +118,24 @@ GoldenrodCity_RadioTower_5F_Movement_ArcherLooksAway:
 GoldenrodCity_RadioTower_5F_EventScript_Director::
 	lock
 	faceplayer
+	goto_if_lt VAR_ROCKET_ARC, ROCKET_ARC_MAHOGANY_DONE, GoldenrodCity_RadioTower_5F_EventScript_DirectorNormal
 	goto_if_set FLAG_GOT_RADIO_TOWER_CARD_KEY, GoldenrodCity_RadioTower_5F_EventScript_DirectorThanks
 	msgbox GoldenrodCity_RadioTower_5F_Text_DirectorAgain, MSGBOX_DEFAULT
 	release
 	end
+
+GoldenrodCity_RadioTower_5F_EventScript_DirectorNormal::
+	msgbox GoldenrodCity_RadioTower_5F_Text_DirectorNormal, MSGBOX_DEFAULT
+	release
+	end
+
+GoldenrodCity_RadioTower_5F_Text_DirectorNormal:
+	.string "DIRECTOR: Hello, {PLAYER}!\p"
+	.string "You know, I love POKéMON. I built\n"
+	.string "this RADIO TOWER so I could express\l"
+	.string "my love of POKéMON.\p"
+	.string "It would be nice if people enjoyed\n"
+	.string "our programs.$"
 
 GoldenrodCity_RadioTower_5F_EventScript_DirectorThanks::
 	msgbox GoldenrodCity_RadioTower_5F_Text_DirectorThanks, MSGBOX_DEFAULT
@@ -274,3 +288,15 @@ GoldenrodCity_RadioTower_5F_Text_DirectorBell:
 GoldenrodCity_RadioTower_5F_Text_DirectorAgain:
 	.string "DIRECTOR: Programs are back on the\n"
 	.string "air. Thank you again, {PLAYER}!$"
+
+@ ---- v3-npc ambient NPCs (tools_hns/npc/specs) BEGIN ----
+@ emptysweep BEGIN
+
+GoldenrodCity_RadioTower_5F_EventScript_Ben::
+	msgbox GoldenrodCity_RadioTower_5F_Text_Ben, MSGBOX_NPC
+	end
+
+GoldenrodCity_RadioTower_5F_Text_Ben:
+	.string "BEN: Do you listen to our music?$"
+@ emptysweep END
+@ ---- v3-npc END ----

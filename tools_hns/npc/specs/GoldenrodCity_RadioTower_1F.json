@@ -1,0 +1,38 @@
+{
+ "map": "GoldenrodCity_RadioTower_1F",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_CABLE_CLUB_RECEPTIONIST",
+   "x": 10,
+   "y": 6,
+   "movement": "MOVEMENT_TYPE_FACE_DOWN",
+   "rx": 0,
+   "ry": 0,
+   "script": "GoldenrodCity_RadioTower_1F_EventScript_Receptionist",
+   "hide_flag": "FLAG_HIDE_RADIO_TOWER_CIVILIANS"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_LASS",
+   "x": 17,
+   "y": 8,
+   "movement": "MOVEMENT_TYPE_FACE_LEFT",
+   "rx": 0,
+   "ry": 0,
+   "script": "GoldenrodCity_RadioTower_1F_EventScript_Lass",
+   "hide_flag": "FLAG_HIDE_RADIO_TOWER_CIVILIANS"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_YOUNGSTER",
+   "x": 16,
+   "y": 8,
+   "movement": "MOVEMENT_TYPE_FACE_RIGHT",
+   "rx": 0,
+   "ry": 0,
+   "script": "GoldenrodCity_RadioTower_1F_EventScript_Youngster",
+   "hide_flag": "FLAG_HIDE_RADIO_TOWER_CIVILIANS"
+  }
+ ],
+ "asm": "\n@ emptysweep BEGIN\n\nGoldenrodCity_RadioTower_1F_EventScript_Receptionist::\n\tmsgbox GoldenrodCity_RadioTower_1F_Text_Receptionist, MSGBOX_NPC\n\tend\n\nGoldenrodCity_RadioTower_1F_Text_Receptionist:\n\t.string \"Welcome!\\p\"\n\t.string \"Hello. I'm sorry, but we're not\\n\"\n\t.string \"offering any tours today.$\"\n\nGoldenrodCity_RadioTower_1F_EventScript_Lass::\n\tmsgbox GoldenrodCity_RadioTower_1F_Text_Lass, MSGBOX_NPC\n\tend\n\nGoldenrodCity_RadioTower_1F_Text_Lass:\n\t.string \"BEN is a fabulous DJ.\\p\"\n\t.string \"His sweet voice makes me melt!$\"\n\nGoldenrodCity_RadioTower_1F_EventScript_Youngster::\n\tmsgbox GoldenrodCity_RadioTower_1F_Text_Youngster, MSGBOX_NPC\n\tend\n\nGoldenrodCity_RadioTower_1F_Text_Youngster:\n\t.string \"I love MARY, from POKéMON TALK.\\p\"\n\t.string \"I only know what she sounds like,\\n\"\n\t.string \"though.$\"\n@ emptysweep END\n",
+ "gifts": [],
+ "skips": []
+}

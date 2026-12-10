@@ -1,7 +1,35 @@
 {
  "map": "EcruteakCity_SageOffice1",
- "objects": [],
- "asm": "",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_CHANNELER",
+   "x": 15,
+   "y": 2,
+   "movement": "MOVEMENT_TYPE_FACE_DOWN",
+   "rx": 0,
+   "ry": 0,
+   "script": "EcruteakCity_SageOffice1_EventScript_SageGuard"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_CHANNELER",
+   "x": 10,
+   "y": 3,
+   "movement": "MOVEMENT_TYPE_FACE_DOWN",
+   "rx": 0,
+   "ry": 0,
+   "script": "EcruteakCity_SageOffice1_EventScript_SageWanderer"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_OLD_MAN_1",
+   "x": 3,
+   "y": 3,
+   "movement": "MOVEMENT_TYPE_FACE_DOWN",
+   "rx": 0,
+   "ry": 0,
+   "script": "EcruteakCity_SageOffice1_EventScript_Gramps"
+  }
+ ],
+ "asm": "\n@ emptysweep BEGIN\n\nEcruteakCity_SageOffice1_EventScript_SageGuard::\n\tlock\n\tfaceplayer\n\tcheckitem ITEM_CLEAR_BELL\n\tgoto_if_eq VAR_RESULT, TRUE, EcruteakCity_SageOffice1_EventScript_SageGuard_Bell\n\tmsgbox EcruteakCity_SageOffice1_Text_SageGuard_NoBell, MSGBOX_DEFAULT\n\trelease\n\tend\n\nEcruteakCity_SageOffice1_EventScript_SageGuard_Bell:\n\tmsgbox EcruteakCity_SageOffice1_Text_SageGuard_Bell, MSGBOX_DEFAULT\n\trelease\n\tend\n\nEcruteakCity_SageOffice1_Text_SageGuard_NoBell:\n\t.string \"The TIN TOWER is open only to those\\n\"\n\t.string \"who carry the CLEAR BELL.\\p\"\n\t.string \"Its chime tells us who the tower can\\n\"\n\t.string \"trust.$\"\n\nEcruteakCity_SageOffice1_Text_SageGuard_Bell:\n\t.string \"That bell's chime is indicative of\\n\"\n\t.string \"the bearer's soul.\\p\"\n\t.string \"You... Truly are worthy.$\"\n\nEcruteakCity_SageOffice1_EventScript_SageWanderer::\n\tmsgbox EcruteakCity_SageOffice1_Text_SageWanderer, MSGBOX_NPC\n\tend\n\nEcruteakCity_SageOffice1_Text_SageWanderer:\n\t.string \"The TIN TOWER ahead is a nine-tier\\n\"\n\t.string \"tower of divine beauty.\\p\"\n\t.string \"It soothes the soul of all who see\\n\"\n\t.string \"it.$\"\n\nEcruteakCity_SageOffice1_EventScript_Gramps::\n\tmsgbox EcruteakCity_SageOffice1_Text_Gramps, MSGBOX_NPC\n\tend\n\nEcruteakCity_SageOffice1_Text_Gramps:\n\t.string \"Two towers... Two POKéMON...\\p\"\n\t.string \"But when one burned down, both\\n\"\n\t.string \"POKéMON flew away, never to return.$\"\n@ emptysweep END\n",
  "gifts": [],
  "skips": [
   {

@@ -1,0 +1,26 @@
+{
+ "map": "EcruteakCity_SageOffice2",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_CHANNELER",
+   "x": 6,
+   "y": 3,
+   "movement": "MOVEMENT_TYPE_FACE_DOWN",
+   "rx": 0,
+   "ry": 0,
+   "script": "EcruteakCity_SageOffice2_EventScript_WiseSage"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_CHANNELER",
+   "x": 2,
+   "y": 12,
+   "movement": "MOVEMENT_TYPE_FACE_RIGHT",
+   "rx": 0,
+   "ry": 0,
+   "script": "EcruteakCity_SageOffice2_EventScript_HistorySage"
+  }
+ ],
+ "asm": "\n@ emptysweep BEGIN\n\nEcruteakCity_SageOffice2_EventScript_WiseSage::\n\tmsgbox EcruteakCity_SageOffice2_Text_WiseSage, MSGBOX_NPC\n\tend\n\nEcruteakCity_SageOffice2_Text_WiseSage:\n\t.string \"We, the WISE TRIO, are the\\n\"\n\t.string \"protectors of the legendary POKéMON.$\"\n\nEcruteakCity_SageOffice2_EventScript_HistorySage::\n\tmsgbox EcruteakCity_SageOffice2_Text_HistorySage, MSGBOX_NPC\n\tend\n\nEcruteakCity_SageOffice2_Text_HistorySage:\n\t.string \"In the past, there were two\\n\"\n\t.string \"nine-tier towers here.\\p\"\n\t.string \"The BRASS TOWER, which was said to\\n\"\n\t.string \"awaken POKéMON, and the TIN TOWER,\\l\"\n\t.string \"where POKéMON were said to rest.\\p\"\n\t.string \"About 150 years ago, a lightning\\n\"\n\t.string \"bolt struck one of the TOWERS. It\\l\"\n\t.string \"burned for three days, until a\\l\"\n\t.string \"sudden downpour put out the blaze.\\p\"\n\t.string \"And that is how the BURNED TOWER\\n\"\n\t.string \"came to be.$\"\n@ emptysweep END\n",
+ "gifts": [],
+ "skips": []
+}

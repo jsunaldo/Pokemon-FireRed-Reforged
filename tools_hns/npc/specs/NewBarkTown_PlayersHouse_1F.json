@@ -1,7 +1,17 @@
 {
  "map": "NewBarkTown_PlayersHouse_1F",
- "objects": [],
- "asm": "",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_MOM",
+   "x": 11,
+   "y": 4,
+   "movement": "MOVEMENT_TYPE_FACE_DOWN",
+   "rx": 0,
+   "ry": 0,
+   "script": "NewBarkTown_PlayersHouse_1F_EventScript_MotherOfGold"
+  }
+ ],
+ "asm": "\n@ emptysweep BEGIN\n\nNewBarkTown_PlayersHouse_1F_EventScript_MotherOfGold::\n\tmsgbox NewBarkTown_PlayersHouse_1F_Text_MotherOfGold, MSGBOX_NPC\n\tend\n\nNewBarkTown_PlayersHouse_1F_Text_MotherOfGold:\n\t.string \"My son GOLD is off on his own again.\\n\"\n\t.string \"He never sends word home.\\p\"\n\t.string \"You're the champion from KANTO,\\n\"\n\t.string \"aren't you? I'm glad he has such\\l\"\n\t.string \"strong trainers to look up to.\\p\"\n\t.string \"Please, make yourself at home.$\"\n@ emptysweep END\n",
  "gifts": [],
  "skips": [
   {

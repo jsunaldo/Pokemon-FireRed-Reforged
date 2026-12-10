@@ -60,3 +60,27 @@ GoldenrodCity_RadioTower_3F_Text_CardReaderLocked:
 	.string "A card reader holds the stairs\n"
 	.string "shut.\p"
 	.string "It needs a CARD KEY.$"
+
+@ ---- v3-npc ambient NPCs (tools_hns/npc/specs) BEGIN ----
+@ emptysweep BEGIN
+
+GoldenrodCity_RadioTower_3F_EventScript_SuperNerd::
+	msgbox GoldenrodCity_RadioTower_3F_Text_SuperNerd, MSGBOX_NPC
+	end
+
+GoldenrodCity_RadioTower_3F_Text_SuperNerd:
+	.string "We have recordings of the cries of\n"
+	.string "all POKéMON that have been found.\p"
+	.string "We must have about 200 kinds.$"
+
+GoldenrodCity_RadioTower_3F_EventScript_GymGuide::
+	msgbox GoldenrodCity_RadioTower_3F_Text_GymGuide, MSGBOX_NPC
+	end
+
+GoldenrodCity_RadioTower_3F_Text_GymGuide:
+	.string "To trainers, POKéMON are their\n"
+	.string "beloved partners.\p"
+	.string "It was terrible how TEAM ROCKET\n"
+	.string "tried to control POKéMON.$"
+@ emptysweep END
+@ ---- v3-npc END ----

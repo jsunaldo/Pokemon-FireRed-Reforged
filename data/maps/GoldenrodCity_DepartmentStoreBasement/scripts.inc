@@ -39,4 +39,21 @@ GoldenrodCity_DepartmentStoreBasement_Text_BlackBelt3:
 	.string "Oohah! Oohah!\p"
 	.string "The stuff on the ground's junk.\n"
 	.string "Take it if you want it!$"
+
+@ emptysweep BEGIN
+
+GoldenrodCity_DepartmentStoreBasement_EventScript_Machop::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_MACHOP, CRY_MODE_NORMAL
+	msgbox GoldenrodCity_DepartmentStoreBasement_Text_Machop, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+GoldenrodCity_DepartmentStoreBasement_Text_Machop:
+	.string "MACHOP: Gugooh!$"
+@ emptysweep END
 @ ---- v3-npc END ----
+

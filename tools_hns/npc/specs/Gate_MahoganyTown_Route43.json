@@ -1,0 +1,17 @@
+{
+ "map": "Gate_MahoganyTown_Route43",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_POLICEMAN",
+   "x": 5,
+   "y": 5,
+   "movement": "MOVEMENT_TYPE_FACE_RIGHT",
+   "rx": 0,
+   "ry": 0,
+   "script": "Gate_MahoganyTown_Route43_EventScript_Officer"
+  }
+ ],
+ "asm": "\n@ emptysweep BEGIN\n\nGate_MahoganyTown_Route43_EventScript_Officer::\n\tlock\n\tfaceplayer\n\tgoto_if_ge VAR_ROCKET_ARC, 3, Gate_MahoganyTown_Route43_EventScript_Officer_Alt\n\tmsgbox Gate_MahoganyTown_Route43_Text_Officer, MSGBOX_DEFAULT\n\trelease\n\tend\n\nGate_MahoganyTown_Route43_EventScript_Officer_Alt:\n\tmsgbox Gate_MahoganyTown_Route43_Text_Officer_Alt, MSGBOX_DEFAULT\n\trelease\n\tend\n\nGate_MahoganyTown_Route43_Text_Officer:\n\t.string \"Only people headed up to LAKE OF\\n\"\n\t.string \"RAGE have been through here lately.$\"\n\nGate_MahoganyTown_Route43_Text_Officer_Alt:\n\t.string \"Nobody goes up to LAKE OF RAGE these\\n\"\n\t.string \"days.$\"\n@ emptysweep END\n",
+ "gifts": [],
+ "skips": []
+}
