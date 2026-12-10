@@ -1757,11 +1757,27 @@ static void MigrateSeamLayouts(void)
         ContinueAtTile(MAP_ROUTE41, x + 25, y - 52);            // that stretch of sea now belongs to Route 41
 }
 
+// The Entei chamber got lava pools: a save made standing on what is now lava continues at the chamber entrance.
+// Idempotent (a position inside a pool can no longer be saved), so it needs no flag.
+static void MigrateEnteiChamberLava(void)
+{
+    struct WarpData *loc = &gSaveBlock1Ptr->location;
+    s16 x = gSaveBlock1Ptr->pos.x, y = gSaveBlock1Ptr->pos.y;
+
+    if (loc->mapGroup != MAP_GROUP(MAP_MT_MORTAR_ENTEI_CHAMBER) || loc->mapNum != MAP_NUM(MAP_MT_MORTAR_ENTEI_CHAMBER))
+        return;
+    if ((y >= 7 && y <= 10 && ((x >= 8 && x <= 10) || (x >= 18 && x <= 20)))
+     || (y >= 14 && y <= 16 && x >= 17 && x <= 23)
+     || (y >= 23 && y <= 24 && x >= 13 && x <= 21))
+        ContinueAtTile(MAP_MT_MORTAR_ENTEI_CHAMBER, 23, 23);
+}
+
 static void RepairSavedLocation(void)
 {
     struct WarpData *target = &gSaveBlock1Ptr->continueGameWarp;
 
     MigrateSeamLayouts();
+    MigrateEnteiChamberLava();
     if (IsWarpOnExistingMap(&gSaveBlock1Ptr->location))
         return;
     if (!IsWarpOnExistingMap(target))

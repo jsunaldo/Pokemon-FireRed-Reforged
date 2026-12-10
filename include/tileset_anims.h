@@ -19,6 +19,7 @@ void InitTilesetAnim_HnsBlackthornGym(void);
 void InitTilesetAnim_HnsBuildingFrontier(void);
 void InitTilesetAnim_HnsBuildingTrainerhill(void);
 void InitTilesetAnim_HnsEcruteakCityGym(void);
+void InitTilesetAnim_MtMortarEntei(void);
 void InitTilesetAnim_HnsEcruteakTheater(void);
 void InitTilesetAnim_HnsJohtoGeneral(void);
 void InitTilesetAnim_HnsJohtoNorthEast(void);

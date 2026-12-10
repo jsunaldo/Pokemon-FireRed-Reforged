@@ -1469,3 +1469,24 @@ const u16 gTilesetPalettes_HnsBattleTowerOuter[][16] =
     INCBIN_U16("data/tilesets/secondary/hns_battle_tower_outer/palettes/15.gbapal"),
 };
 
+
+const u32 gTilesetTiles_MtMortarEntei[] = INCBIN_U32("data/tilesets/secondary/mt_mortar_entei/tiles.4bpp.lz");
+const u16 gTilesetPalettes_MtMortarEntei[][16] =
+{
+    INCBIN_U16("data/tilesets/secondary/mt_mortar_entei/palettes/00.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/mt_mortar_entei/palettes/01.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/mt_mortar_entei/palettes/02.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/mt_mortar_entei/palettes/03.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/mt_mortar_entei/palettes/04.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/mt_mortar_entei/palettes/05.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/mt_mortar_entei/palettes/06.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/mt_mortar_entei/palettes/07.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/mt_mortar_entei/palettes/08.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/mt_mortar_entei/palettes/09.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/mt_mortar_entei/palettes/10.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/mt_mortar_entei/palettes/11.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/mt_mortar_entei/palettes/12.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/mt_mortar_entei/palettes/13.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/mt_mortar_entei/palettes/14.gbapal"),
+    INCBIN_U16("data/tilesets/secondary/mt_mortar_entei/palettes/15.gbapal"),
+};

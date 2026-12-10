@@ -349,3 +349,11 @@ void InitTilesetAnim_HnsEcruteakCityGym(void)
     sSecondaryTilesetAnimCounterMax = 960;
     sSecondaryTilesetAnimCallback = TilesetAnim_HnsEcruteakCityGym;
 }
+
+// Mt Mortar Entei chamber: the Blackthorn Gym lava (same tiles, same VRAM slot) so the pools animate.
+void InitTilesetAnim_MtMortarEntei(void)
+{
+    sSecondaryTilesetAnimCounter = 0;
+    sSecondaryTilesetAnimCounterMax = 160;
+    sSecondaryTilesetAnimCallback = TilesetAnim_HnsBlackthornGym;
+}

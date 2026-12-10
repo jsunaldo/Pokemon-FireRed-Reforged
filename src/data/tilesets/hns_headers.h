@@ -769,3 +769,14 @@ const struct Tileset gTileset_HnsBattleTowerOuter =
     .callback = NULL,
 };
 
+
+const struct Tileset gTileset_MtMortarEntei =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_MtMortarEntei,
+    .palettes = gTilesetPalettes_MtMortarEntei,
+    .metatiles = gMetatiles_MtMortarEntei,
+    .metatileAttributes = gMetatileAttributes_MtMortarEntei,
+    .callback = InitTilesetAnim_MtMortarEntei,
+};
