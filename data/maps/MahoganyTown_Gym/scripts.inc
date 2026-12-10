@@ -1,5 +1,19 @@
 MahoganyTown_Gym_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, MahoganyTown_Gym_OnTransition
 	.byte 0
+
+@ Gym trainers count as beaten once the leader is (Crystal/Emerald). Run on the leader's win and on map entry for old saves.
+MahoganyTown_Gym_ClearTrainers::
+	settrainerflag TRAINER_JGYM_CLARISSA
+	settrainerflag TRAINER_JGYM_BRAD
+	settrainerflag TRAINER_JGYM_RONALD
+	settrainerflag TRAINER_JGYM_DOUGLAS
+	settrainerflag TRAINER_JGYM_ROXANNE
+	return
+
+MahoganyTown_Gym_OnTransition::
+	call_if_set FLAG_BADGE_JOHTO_GLACIER, MahoganyTown_Gym_ClearTrainers
+	end
 
 MahoganyTown_Gym_EventScript_Pryce::
 	trainerbattle_single TRAINER_JOHTO_LEADER_PRYCE, MahoganyTown_Gym_Text_PryceIntro, MahoganyTown_Gym_Text_PryceImpressed, MahoganyTown_Gym_EventScript_Defeated, NO_MUSIC
@@ -15,6 +29,7 @@ MahoganyTown_Gym_EventScript_Defeated::
 	waitfanfare
 	waitbuttonpress
 	msgbox JohtoCore_Text_GlacierBadgeSpeech
+	call MahoganyTown_Gym_ClearTrainers
 	setflag FLAG_BADGE_JOHTO_GLACIER
 	goto MahoganyTown_Gym_EventScript_GiveTM
 	end

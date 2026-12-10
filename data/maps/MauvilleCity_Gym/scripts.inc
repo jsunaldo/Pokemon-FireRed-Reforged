@@ -1,6 +1,20 @@
 MauvilleCity_Gym_MapScripts::
 	map_script MAP_SCRIPT_ON_LOAD, MauvilleCity_Gym_OnLoad
+	map_script MAP_SCRIPT_ON_TRANSITION, MauvilleCity_Gym_OnTransition
 	.byte 0
+
+@ Gym trainers count as beaten once the leader is (Crystal/Emerald). Run on the leader's win and on map entry for old saves.
+MauvilleCity_Gym_ClearTrainers::
+	settrainerflag TRAINER_HG_SHAWN
+	settrainerflag TRAINER_HG_VIVIAN
+	settrainerflag TRAINER_HG_BEN
+	settrainerflag TRAINER_HG_KIRK
+	settrainerflag TRAINER_HG_ANGELO
+	return
+
+MauvilleCity_Gym_OnTransition::
+	call_if_set FLAG_BADGE_HOENN_DYNAMO, MauvilleCity_Gym_ClearTrainers
+	end
 
 MauvilleCity_Gym_EventScript_Wattson::
 	trainerbattle_single TRAINER_HLEADER_WATTSON, MauvilleCity_Gym_Text_WattsonIntro, MauvilleCity_Gym_Text_WattsonDefeat, MauvilleCity_Gym_EventScript_WattsonDefeated, NO_MUSIC
@@ -17,6 +31,7 @@ MauvilleCity_Gym_EventScript_WattsonDefeated::
 	waitfanfare
 	waitbuttonpress
 	msgbox MauvilleCity_Gym_Text_ExplainDynamoBadgeTakeThis, MSGBOX_DEFAULT
+	call MauvilleCity_Gym_ClearTrainers
 	setflag FLAG_BADGE_HOENN_DYNAMO
 	special MauvilleGymDeactivatePuzzle
 	special DrawWholeMapView
