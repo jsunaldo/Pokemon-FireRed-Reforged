@@ -145,20 +145,6 @@
       "dest_warp_id": "0"
     },
     {
-      "x": 33,
-      "y": 55,
-      "elevation": 0,
-      "dest_map": "MAP_ROUTE37",
-      "dest_warp_id": "0"
-    },
-    {
-      "x": 34,
-      "y": 55,
-      "elevation": 0,
-      "dest_map": "MAP_ROUTE37",
-      "dest_warp_id": "1"
-    },
-    {
       "x": 19,
       "y": 40,
       "elevation": 0,

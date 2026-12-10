@@ -29,7 +29,7 @@
     {
       "graphics_id": "OBJ_EVENT_GFX_LITTLE_GIRL",
       "x": 13,
-      "y": 29,
+      "y": 18,
       "elevation": 0,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 0,
@@ -42,7 +42,7 @@
     {
       "graphics_id": "OBJ_EVENT_GFX_LITTLE_GIRL",
       "x": 14,
-      "y": 29,
+      "y": 18,
       "elevation": 0,
       "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
       "movement_range_x": 0,
@@ -55,7 +55,7 @@
     {
       "graphics_id": "OBJ_EVENT_GFX_MAN",
       "x": 28,
-      "y": 27,
+      "y": 16,
       "elevation": 0,
       "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
       "movement_range_x": 5,
@@ -70,7 +70,7 @@
     {
       "type": "hidden_item",
       "x": 17,
-      "y": 11,
+      "y": 0,
       "elevation": 3,
       "item": "ITEM_ETHER",
       "flag": "FLAG_JHID_ROUTE37_01",
@@ -80,27 +80,12 @@
     {
       "type": "sign",
       "x": 33,
-      "y": 24,
+      "y": 13,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Route37_EventScript_BerryTree1"
     }
   ],
   "coord_events": [],
-  "warp_events": [
-    {
-      "x": 17,
-      "y": 10,
-      "elevation": 0,
-      "dest_map": "MAP_ECRUTEAK_CITY",
-      "dest_warp_id": "5"
-    },
-    {
-      "x": 18,
-      "y": 10,
-      "elevation": 0,
-      "dest_map": "MAP_ECRUTEAK_CITY",
-      "dest_warp_id": "6"
-    }
-  ]
+  "warp_events": []
 }
