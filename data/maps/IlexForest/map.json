@@ -139,6 +139,14 @@
       "flag": "FLAG_JHID_ILEXFOREST_03",
       "quantity": 1,
       "underfoot": false
+    },
+    {
+      "type": "sign",
+      "x": 23,
+      "y": 27,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "IlexForest_EventScript_Sign"
     }
   ],
   "coord_events": [],

@@ -54,3 +54,24 @@ Route31_Text_Boy:
 	.string "He's the leader of VIOLET\n"
 	.string "CITY's GYM.$"
 @ ---- v3-npc END ----
+
+Route31_EventScript_Sign::
+	lock
+	msgbox Route31_Text_Sign, MSGBOX_SIGN
+	closemessage
+	release
+	end
+
+Route31_Text_Sign:
+	.string "ROUTE 31\p"
+	.string "VIOLET CITY - CHERRYGROVE CITY$"
+
+Route31_EventScript_DarkCaveSign::
+	lock
+	msgbox Route31_Text_DarkCaveSign, MSGBOX_SIGN
+	closemessage
+	release
+	end
+
+Route31_Text_DarkCaveSign:
+	.string "DARK CAVE$"

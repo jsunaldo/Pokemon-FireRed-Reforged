@@ -20,3 +20,37 @@ MahoganyTown_Text_Lass:
 	.string "Visit Grandma's shop. She sells\n"
 	.string "stuff that nobody else has.$"
 @ ---- v3-npc END ----
+
+MahoganyTown_EventScript_Sign::
+	lock
+	msgbox MahoganyTown_Text_Sign, MSGBOX_SIGN
+	closemessage
+	release
+	end
+
+MahoganyTown_Text_Sign:
+    .string "MAHOGANY TOWN\p"
+    .string "Welcome to the Home of the Ninja$"
+
+MahoganyTown_EventScript_CandybarSign::
+	lock
+	msgbox MahoganyTown_Text_RagecandybarSign, MSGBOX_SIGN
+	closemessage
+	release
+	end
+
+MahoganyTown_Text_RagecandybarSign:
+    .string "While visiting MAHOGANY TOWN, try\n"
+    .string "a RAGECANDYBAR!$"
+
+MahoganyTown_EventScript_GymSign::
+	lock
+	msgbox MahoganyTown_Text_GymSign, MSGBOX_SIGN
+	closemessage
+	release
+	end
+
+MahoganyTown_Text_GymSign:
+    .string "MAHOGANY TOWN POKéMON GYM\p"
+    .string "LEADER: PRYCE\p"
+    .string "The Teacher of Winter's Harshness$"

@@ -51,3 +51,14 @@ Route46_Text_HikerBaileyBeaten:
 Route46_Text_HikerBaileyAfterBattle:
 	.string "It's over. I don't mind.\n"
 	.string "We HIKERS are like that.$"
+
+Route46_EventScript_Sign::
+	lock
+	msgbox Route46_Text_Sign, MSGBOX_SIGN
+	closemessage
+	release
+	end
+
+Route46_Text_Sign:
+	.string "ROUTE 46\n"
+	.string "MOUNTAIN RD. AHEAD$"

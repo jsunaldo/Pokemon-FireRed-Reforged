@@ -27,3 +27,7 @@ SouthernIsland_Exterior_Text_Cast:
 
 SouthernIsland_Exterior_Text_Stay:
 	.string "Take your time. I'll be here.$"
+
+SouthernIsland_Exterior_EventScript_Sign::
+	msgbox SouthernIsland_Exterior_Text_Sign, MSGBOX_SIGN
+	end

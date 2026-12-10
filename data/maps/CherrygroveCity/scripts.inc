@@ -57,3 +57,15 @@ CherrygroveCity_Text_Lass:
 	.string "When you're with POKéMON,\n"
 	.string "going anywhere is fun.$"
 @ ---- v3-npc END ----
+
+CherryGroveCity_EventScript_Sign::
+	lock
+	msgbox CherrygroveCity_Text_CitySign, MSGBOX_SIGN
+	closemessage
+	release
+	end	
+
+CherrygroveCity_Text_CitySign:
+	.string "CHERRYGROVE CITY\p"
+	.string "The City of Cute, Fragrant\n"
+	.string "Flowers$"

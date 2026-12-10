@@ -51,3 +51,13 @@ NewBarkTown_Text_Lass:
 	.string "town, but a trainer as strong\l"
 	.string "as you shouldn't worry.$"
 @ ---- v3-npc END ----
+
+NewBarkTown_EventScript_TownSign::
+	msgbox NewBarkTown_Text_Sign, MSGBOX_SIGN
+	closemessage
+	end
+
+NewBarkTown_Text_Sign:
+	.string "NEW BARK TOWN\p"
+	.string "The Town Where the Winds of\n"
+	.string "a New Beginning Blow$"
