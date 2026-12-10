@@ -16,23 +16,6 @@
   "max_dma_entries_in_one_tick": 1,
   "pruned": []
  },
- "bike_shop": {
-  "channels": [
-   {
-    "anim": "secondary/bike_shop/anim/blinking_lights",
-    "runs": [
-     [
-      0,
-      1136,
-      9
-     ]
-    ],
-    "tiles": 9
-   }
-  ],
-  "max_dma_entries_in_one_tick": 1,
-  "pruned": []
- },
  "blackthorn_gym": {
   "channels": [
    {
@@ -45,6 +28,57 @@
      ]
     ],
     "tiles": 4
+   }
+  ],
+  "max_dma_entries_in_one_tick": 1,
+  "pruned": []
+ },
+ "building_Trainerhill": {
+  "channels": [
+   {
+    "anim": "primary/building/anim/tv_turned_on",
+    "runs": [
+     [
+      0,
+      496,
+      4
+     ]
+    ],
+    "tiles": 4
+   }
+  ],
+  "max_dma_entries_in_one_tick": 1,
+  "pruned": []
+ },
+ "building_frontier": {
+  "channels": [
+   {
+    "anim": "primary/building/anim/tv_turned_on",
+    "runs": [
+     [
+      0,
+      496,
+      4
+     ]
+    ],
+    "tiles": 4
+   }
+  ],
+  "max_dma_entries_in_one_tick": 1,
+  "pruned": []
+ },
+ "ecruteak_city_gym": {
+  "channels": [
+   {
+    "anim": "secondary/ecruteak_city_gym/anim/glow",
+    "runs": [
+     [
+      0,
+      824,
+      1
+     ]
+    ],
+    "tiles": 1
    }
   ],
   "max_dma_entries_in_one_tick": 1,
@@ -307,34 +341,6 @@
      ]
     ],
     "tiles": 4
-   }
-  ],
-  "max_dma_entries_in_one_tick": 2,
-  "pruned": []
- },
- "sootopolis_gym": {
-  "channels": [
-   {
-    "anim": "secondary/sootopolis_gym/anim/side_waterfall",
-    "runs": [
-     [
-      0,
-      1136,
-      12
-     ]
-    ],
-    "tiles": 12
-   },
-   {
-    "anim": "secondary/sootopolis_gym/anim/front_waterfall",
-    "runs": [
-     [
-      0,
-      1104,
-      20
-     ]
-    ],
-    "tiles": 20
    }
   ],
   "max_dma_entries_in_one_tick": 2,

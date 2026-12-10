@@ -1,13 +1,14 @@
 {
  "azalea_town_gym": "InitTilesetAnim_HnsAzaleaTownGym",
- "bike_shop": "InitTilesetAnim_HnsBikeShop",
  "blackthorn_gym": "InitTilesetAnim_HnsBlackthornGym",
+ "building_Trainerhill": "InitTilesetAnim_HnsBuildingTrainerhill",
+ "building_frontier": "InitTilesetAnim_HnsBuildingFrontier",
+ "ecruteak_city_gym": "InitTilesetAnim_HnsEcruteakCityGym",
  "ecruteak_theater": "InitTilesetAnim_HnsEcruteakTheater",
  "johto_general": "InitTilesetAnim_HnsJohtoGeneral",
  "johto_north_east": "InitTilesetAnim_HnsJohtoNorthEast",
  "johto_north_west": "InitTilesetAnim_HnsJohtoNorthWest",
  "johto_south": "InitTilesetAnim_HnsJohtoSouth",
  "kanto_general": "InitTilesetAnim_HnsKantoGeneral",
- "national_park": "InitTilesetAnim_HnsNationalPark",
- "sootopolis_gym": "InitTilesetAnim_HnsSootopolisGym"
+ "national_park": "InitTilesetAnim_HnsNationalPark"
 }
