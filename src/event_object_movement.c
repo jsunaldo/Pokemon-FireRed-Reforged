@@ -9829,6 +9829,7 @@ static const struct MapAce sMapAces[] = {
     {MAP_LAVARIDGE_TOWN_GYM_1F, 14, 9, ACE_FIXED, TRAINER_HLEADER_FLANNERY},
     {MAP_FORTREE_CITY_GYM, 16, 2, ACE_FIXED, TRAINER_HLEADER_WINONA},
     {MAP_MOSSDEEP_CITY_GYM, 25, 7, ACE_FIXED, TRAINER_HLEADER_TATE_LIZA},
+    {MAP_CIANWOOD_GYM, 11, 2, ACE_FIXED, TRAINER_JOHTO_LEADER_CHUCK},
     {MAP_PETALBURG_CITY_GYM, 5, 2, ACE_FIXED, TRAINER_HLEADER_NORMAN},
     {MAP_SOOTOPOLIS_CITY_GYM_1F, 9, 2, ACE_FIXED, TRAINER_HLEADER_WALLACE},
     {MAP_EVER_GRANDE_CITY_SIDNEYS_ROOM, 7, 5, ACE_FIXED, TRAINER_HLEAGUE_SIDNEY},
@@ -9906,7 +9907,8 @@ static void TryShowMapAce(const struct MapAce *ace)
          && gObjectEvents[i].mapGroup == (ace->mapId >> 8)
          && gObjectEvents[i].mapNum == (ace->mapId & 0xFF)
          && gObjectEvents[i].initialCoords.x == ace->x + MAP_OFFSET
-         && gObjectEvents[i].initialCoords.y == ace->y + MAP_OFFSET)
+         && gObjectEvents[i].initialCoords.y == ace->y + MAP_OFFSET
+         && gObjectEvents[i].graphicsId != OBJ_EVENT_GFX_ROCK_SMASH_ROCK) // Cianwood: Chuck's rock shares the ace's tile until he smashes it
         {
             obj = &gObjectEvents[i];
             break;
