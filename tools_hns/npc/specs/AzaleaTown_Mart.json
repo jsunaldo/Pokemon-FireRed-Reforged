@@ -1,0 +1,26 @@
+{
+ "map": "AzaleaTown_Mart",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_COOLTRAINER_M",
+   "x": 9,
+   "y": 5,
+   "movement": "MOVEMENT_TYPE_FACE_DOWN",
+   "rx": 0,
+   "ry": 0,
+   "script": "AzaleaTown_Mart_EventScript_CooltrainerM"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_BUG_CATCHER",
+   "x": 10,
+   "y": 3,
+   "movement": "MOVEMENT_TYPE_WALK_LEFT_AND_RIGHT",
+   "rx": 1,
+   "ry": 0,
+   "script": "AzaleaTown_Mart_EventScript_BugCatcher"
+  }
+ ],
+ "asm": "\n@ pcnpc BEGIN\n\nAzaleaTown_Mart_EventScript_CooltrainerM::\n\tmsgbox AzaleaTown_Mart_Text_CooltrainerM, MSGBOX_NPC\n\tend\n\nAzaleaTown_Mart_Text_CooltrainerM:\n\t.string \"There's no GREAT BALL here, so POKé\\n\"\n\t.string \"BALLS will have to do.\\p\"\n\t.string \"But KURT makes special BALLS by\\n\"\n\t.string \"hand. His house is right here in\\l\"\n\t.string \"town.$\"\n\nAzaleaTown_Mart_EventScript_BugCatcher::\n\tmsgbox AzaleaTown_Mart_Text_BugCatcher, MSGBOX_NPC\n\tend\n\nAzaleaTown_Mart_Text_BugCatcher:\n\t.string \"A GREAT BALL is better for catching\\n\"\n\t.string \"POKéMON than a POKé BALL.\\p\"\n\t.string \"But KURT's special BALLS can be even\\n\"\n\t.string \"better, depending on the POKéMON.$\"\n@ pcnpc END\n",
+ "gifts": [],
+ "skips": []
+}

@@ -54,7 +54,16 @@
       "flag": "0"
     }
   ],
-  "bg_events": [],
+  "bg_events": [
+    {
+      "type": "sign",
+      "x": 21,
+      "y": 4,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "GoldenrodCity_DepartmentStore_1F_EventScript_Directory"
+    }
+  ],
   "coord_events": [
     {
       "type": "trigger",

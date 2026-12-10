@@ -23,4 +23,18 @@ CianwoodHouse2_Text_Teacher:
 	.string "along the way?\p"
 	.string "I heard that a mythical sea crea-\n"
 	.string "ture is hiding in them.$"
+
+@ pcnpc BEGIN
+
+CianwoodHouse2_EventScript_Lass::
+	msgbox CianwoodHouse2_Text_Lass, MSGBOX_NPC
+	end
+
+CianwoodHouse2_Text_Lass:
+	.string "I heard that you can only see it if\n"
+	.string "you have a SILVER WING.\p"
+	.string "It must have the same scent as the\n"
+	.string "creature.$"
+@ pcnpc END
 @ ---- v3-npc END ----
+

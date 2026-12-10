@@ -6,5 +6,6 @@ IcePath_B1F_EventScript_Sign::
 	end
 
 IcePath_B1F_Text_Sign:
-	.string "DANGER CRACKED ICE\n"
-	.string "The rest of the sign is faded...$"
+	.string "CAUTION: SLIPPERY ICE\n"
+	.string "Once you start sliding, you can't\l"
+	.string "stop until you hit something.$"

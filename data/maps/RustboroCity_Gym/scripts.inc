@@ -1,5 +1,17 @@
 RustboroCity_Gym_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, RustboroCity_Gym_OnTransition
 	.byte 0
+
+@ Gym trainers count as beaten once the leader is (Crystal/Emerald). Run on the leader's win and on map entry for old saves.
+RustboroCity_Gym_ClearTrainers::
+	settrainerflag TRAINER_HG_JOSH
+	settrainerflag TRAINER_HG_TOMMY
+	settrainerflag TRAINER_HG_MARC
+	return
+
+RustboroCity_Gym_OnTransition::
+	call_if_set FLAG_BADGE_HOENN_STONE, RustboroCity_Gym_ClearTrainers
+	end
 
 RustboroCity_Gym_EventScript_Roxanne::
 	trainerbattle_single TRAINER_HLEADER_ROXANNE, RustboroCity_Gym_Text_RoxanneIntro, RustboroCity_Gym_Text_RoxanneDefeat, RustboroCity_Gym_EventScript_RoxanneDefeated, NO_MUSIC
@@ -16,6 +28,7 @@ RustboroCity_Gym_EventScript_RoxanneDefeated::
 	waitfanfare
 	waitbuttonpress
 	msgbox RustboroCity_Gym_Text_StoneBadgeInfoTakeThis, MSGBOX_DEFAULT
+	call RustboroCity_Gym_ClearTrainers
 	setflag FLAG_BADGE_HOENN_STONE
 	goto RustboroCity_Gym_EventScript_GiveTM
 	end

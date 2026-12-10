@@ -97,3 +97,11 @@ GoldenrodCity_DepartmentStore_5F_Text_PokefanM:
 	.string "The name is a reflection of the\n"
 	.string "original trainer's feelings for it.$"
 @ ---- v3-npc END ----
+
+@ Floor directory sign (Crystal GoldenrodDeptStore5F), restored 2026-12-10
+GoldenrodCity_DepartmentStore_5F_EventScript_Directory::
+	msgbox GoldenrodCity_DepartmentStore_5F_Text_Directory, MSGBOX_SIGN
+	end
+
+GoldenrodCity_DepartmentStore_5F_Text_Directory:
+	.string "Customize Your POKéMON\p5F TM CORNER$"

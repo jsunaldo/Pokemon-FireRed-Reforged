@@ -30,3 +30,18 @@ MtSilver_PokemonCenter_Text_Meara:
 	.string "certainly man-made.\p"
 	.string "It is really quite mysterious.$"
 @ ---- v3-johto-items NPCs END ----
+
+@ ---- v3-npc ambient NPCs (tools_hns/npc/specs) BEGIN ----
+@ pcnpc BEGIN
+
+MtSilver_PokemonCenter_EventScript_Granny::
+	msgbox MtSilver_PokemonCenter_Text_Granny, MSGBOX_NPC
+	end
+
+MtSilver_PokemonCenter_Text_Granny:
+	.string "Trainers who seek power climb MT.\n"
+	.string "SILVER despite its many dangers.\p"
+	.string "With their trusted POKéMON, they\n"
+	.string "must feel they can go anywhere.$"
+@ pcnpc END
+@ ---- v3-npc END ----

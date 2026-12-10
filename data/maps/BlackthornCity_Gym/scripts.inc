@@ -1,6 +1,20 @@
 BlackthornCity_Gym_MapScripts::
 	map_script MAP_SCRIPT_ON_LOAD, BlackthornCity_Gym_OnLoad
+	map_script MAP_SCRIPT_ON_TRANSITION, BlackthornCity_Gym_OnTransition
 	.byte 0
+
+@ Gym trainers count as beaten once the leader is (Crystal/Emerald). Run on the leader's win and on map entry for old saves.
+BlackthornCity_Gym_ClearTrainers::
+	settrainerflag TRAINER_JGYM_MIKE
+	settrainerflag TRAINER_JGYM_PAUL
+	settrainerflag TRAINER_JGYM_LOLA
+	settrainerflag TRAINER_JGYM_FRAN
+	settrainerflag TRAINER_JGYM_CODY
+	return
+
+BlackthornCity_Gym_OnTransition::
+	call_if_set FLAG_BADGE_JOHTO_RISING, BlackthornCity_Gym_ClearTrainers
+	end
 
 @ Lava bridges (HnS): four trigger rows each build the next bridge across the lava (setmetatile); progress is kept in
 @ FLAG_BLACKTHORN_BRIDGE_1..4 and rebuilt on map load.  Lava is non-collision at elevation 2, platforms are elevation 3,
@@ -180,6 +194,7 @@ BlackthornCity_Gym_EventScript_Defeated::
 	waitfanfare
 	waitbuttonpress
 	msgbox JohtoCore_Text_RisingBadgeSpeech
+	call BlackthornCity_Gym_ClearTrainers
 	setflag FLAG_BADGE_JOHTO_RISING
 	goto BlackthornCity_Gym_EventScript_GiveTM
 	end

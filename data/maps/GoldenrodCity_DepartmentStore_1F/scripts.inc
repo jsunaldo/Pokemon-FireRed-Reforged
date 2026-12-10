@@ -39,3 +39,11 @@ GoldenrodCity_DepartmentStore_1F_Text_Gentleman:
 	.string "But some items are only available\n"
 	.string "as GAME CORNER prizes.$"
 @ ---- v3-npc END ----
+
+@ Floor directory sign (Crystal GoldenrodDeptStore1F), restored 2026-12-10
+GoldenrodCity_DepartmentStore_1F_EventScript_Directory::
+	msgbox GoldenrodCity_DepartmentStore_1F_Text_Directory, MSGBOX_SIGN
+	end
+
+GoldenrodCity_DepartmentStore_1F_Text_Directory:
+	.string "1F SERVICE COUNTER\p2F TRAINER'S MARKET\p3F BATTLE COLLECTION\p4F MEDICINE BOX\p5F TM CORNER\p6F TRANQUIL SQUARE\pROOFTOP LOOKOUT$"

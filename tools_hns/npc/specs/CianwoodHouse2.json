@@ -18,9 +18,18 @@
    "rx": 1,
    "ry": 1,
    "script": "CianwoodHouse2_EventScript_Teacher"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_LASS",
+   "x": 9,
+   "y": 6,
+   "movement": "MOVEMENT_TYPE_WALK_LEFT_AND_RIGHT",
+   "rx": 1,
+   "ry": 0,
+   "script": "CianwoodHouse2_EventScript_Lass"
   }
  ],
- "asm": "CianwoodHouse2_EventScript_Twin::\n\tmsgbox CianwoodHouse2_Text_Twin, MSGBOX_NPC\n\tend\n\nCianwoodHouse2_Text_Twin:\n\t.string \"I've heard that the whirlpools\\n\"\n\t.string \"around the islands are caused by\\l\"\n\t.string \"the sea creature.\\p\"\n\t.string \"You might need a WHIRL PADDLE to\\n\"\n\t.string \"get past them.$\"\n\nCianwoodHouse2_EventScript_Teacher::\n\tmsgbox CianwoodHouse2_Text_Teacher, MSGBOX_NPC\n\tend\n\nCianwoodHouse2_Text_Teacher:\n\t.string \"You came from OLIVINE?\\p\"\n\t.string \"Do you remember the four islands\\n\"\n\t.string \"along the way?\\p\"\n\t.string \"I heard that a mythical sea crea-\\n\"\n\t.string \"ture is hiding in them.$\"\n\n",
+ "asm": "CianwoodHouse2_EventScript_Twin::\n\tmsgbox CianwoodHouse2_Text_Twin, MSGBOX_NPC\n\tend\n\nCianwoodHouse2_Text_Twin:\n\t.string \"I've heard that the whirlpools\\n\"\n\t.string \"around the islands are caused by\\l\"\n\t.string \"the sea creature.\\p\"\n\t.string \"You might need a WHIRL PADDLE to\\n\"\n\t.string \"get past them.$\"\n\nCianwoodHouse2_EventScript_Teacher::\n\tmsgbox CianwoodHouse2_Text_Teacher, MSGBOX_NPC\n\tend\n\nCianwoodHouse2_Text_Teacher:\n\t.string \"You came from OLIVINE?\\p\"\n\t.string \"Do you remember the four islands\\n\"\n\t.string \"along the way?\\p\"\n\t.string \"I heard that a mythical sea crea-\\n\"\n\t.string \"ture is hiding in them.$\"\n\n@ pcnpc BEGIN\n\nCianwoodHouse2_EventScript_Lass::\n\tmsgbox CianwoodHouse2_Text_Lass, MSGBOX_NPC\n\tend\n\nCianwoodHouse2_Text_Lass:\n\t.string \"I heard that you can only see it if\\n\"\n\t.string \"you have a SILVER WING.\\p\"\n\t.string \"It must have the same scent as the\\n\"\n\t.string \"creature.$\"\n@ pcnpc END\n",
  "gifts": [],
  "skips": [
   {

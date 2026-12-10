@@ -1,5 +1,18 @@
 GoldenrodCity_Gym_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, GoldenrodCity_Gym_OnTransition
 	.byte 0
+
+@ Gym trainers count as beaten once the leader is (Crystal/Emerald). Run on the leader's win and on map entry for old saves.
+GoldenrodCity_Gym_ClearTrainers::
+	settrainerflag TRAINER_JGYM_CARRIE
+	settrainerflag TRAINER_JGYM_VICTORIA
+	settrainerflag TRAINER_JGYM_SAMANTHA
+	settrainerflag TRAINER_JGYM_BRIDGET
+	return
+
+GoldenrodCity_Gym_OnTransition::
+	call_if_set FLAG_BADGE_JOHTO_PLAIN, GoldenrodCity_Gym_ClearTrainers
+	end
 
 GoldenrodCity_Gym_EventScript_Whitney::
 	trainerbattle_single TRAINER_JOHTO_LEADER_WHITNEY, GoldenrodCity_Gym_Text_WhitneyBefore, GoldenrodCity_Gym_Text_WhitneyShouldntBeSoSerious, GoldenrodCity_Gym_EventScript_Defeated, NO_MUSIC
@@ -35,6 +48,7 @@ GoldenrodCity_Gym_EventScript_WhitneyStoppedCrying::
 	waitfanfare
 	waitbuttonpress
 	msgbox JohtoCore_Text_PlainBadgeSpeech
+	call GoldenrodCity_Gym_ClearTrainers
 	setflag FLAG_BADGE_JOHTO_PLAIN
 	clearflag FLAG_WHITNEY_CRYING
 	goto GoldenrodCity_Gym_EventScript_GiveTM

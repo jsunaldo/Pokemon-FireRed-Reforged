@@ -15,8 +15,11 @@ void InitTilesetAnim_MtEmber(void);
 
 // Hoenn (Emerald Legacy) and Heart & Soul tileset animations - GENERATED list, see tools_hns/hoenn_anim_port.py
 void InitTilesetAnim_HnsAzaleaTownGym(void);
-void InitTilesetAnim_HnsBikeShop(void);
 void InitTilesetAnim_HnsBlackthornGym(void);
+void InitTilesetAnim_HnsBuildingFrontier(void);
+void InitTilesetAnim_HnsBuildingTrainerhill(void);
+void InitTilesetAnim_HnsEcruteakCityGym(void);
+void InitTilesetAnim_MtMortarEntei(void);
 void InitTilesetAnim_HnsEcruteakTheater(void);
 void InitTilesetAnim_HnsJohtoGeneral(void);
 void InitTilesetAnim_HnsJohtoNorthEast(void);
@@ -24,7 +27,6 @@ void InitTilesetAnim_HnsJohtoNorthWest(void);
 void InitTilesetAnim_HnsJohtoSouth(void);
 void InitTilesetAnim_HnsKantoGeneral(void);
 void InitTilesetAnim_HnsNationalPark(void);
-void InitTilesetAnim_HnsSootopolisGym(void);
 void InitTilesetAnim_HoennEverGrande(void);
 void InitTilesetAnim_HoennGeneral(void);
 void InitTilesetAnim_HoennIntBikeShop(void);

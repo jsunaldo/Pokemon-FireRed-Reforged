@@ -8,6 +8,7 @@ BurnedTower_B1F_MapScripts::
 @ reach Ecruteak. The scene sets FLAG_BEASTS_RELEASED, which unlocks the three beast homes, Eusine (outside the tower), the
 @ Kimono Girl battles and Morty's Entei line. VAR_TEMP_1 stops the frame script from re-running on later visits.
 BurnedTower_B1F_OnTransition:
+	setflag FLAG_BEASTS_HIDE_EUSINE_B1F
 	call_if_set FLAG_BEASTS_RELEASED, BurnedTower_B1F_AlreadyReleased
 	call_if_unset FLAG_BEASTS_RELEASED, BurnedTower_B1F_BeastsPresent
 	end
@@ -37,6 +38,13 @@ BurnedTower_B1F_EventScript_ReleaseBeasts::
 	waitmovement 0
 	turnobject OBJ_EVENT_ID_PLAYER, DIR_NORTH
 	delay 60
+	@ The warp-in tiles are 10+ tiles from the beasts (they were off the 15x10 view); pan the camera onto the beasts first.
+	getplayerxy VAR_0x8004, VAR_0x8005
+	special SpawnCameraObject
+	compare VAR_0x8004, 20
+	call_if_ge BurnedTower_B1F_EventScript_PanFromEast
+	call_if_lt BurnedTower_B1F_EventScript_PanFromSouth
+	delay 20
 	playmoncry SPECIES_ENTEI, CRY_MODE_NORMAL
 	applymovement LOCALID_BURNEDTOWER_B1F_ENTEI, BurnedTower_B1F_Movement_AwakenBeasts
 	playse SE_LEDGE
@@ -109,10 +117,122 @@ BurnedTower_B1F_EventScript_ReleaseBeasts::
 	removeobject LOCALID_BURNEDTOWER_B1F_RAIKOU
 	removeobject LOCALID_BURNEDTOWER_B1F_SUICUNE
 	delay 55
+	compare VAR_0x8004, 20
+	call_if_ge BurnedTower_B1F_EventScript_PanBackToEast
+	call_if_lt BurnedTower_B1F_EventScript_PanBackToSouth
+	special RemoveCameraObject
 	setflag FLAG_BEASTS_RELEASED
 	msgbox BurnedTower_B1F_Text_BeastsFled, MSGBOX_DEFAULT
+	@ Eusine (Crystal: he turns up here after the beasts flee). He walks in from just off screen, straight up to the player (both landing
+	@ tiles have an open column to the south of them), talks, and walks back out. Plays once: part of this release scene.
+	getplayerxy VAR_0x8004, VAR_0x8005
+	compare VAR_0x8004, 20
+	call_if_ge BurnedTower_B1F_EventScript_EusineStartEast
+	call_if_lt BurnedTower_B1F_EventScript_EusineStartSouth
+	clearflag FLAG_BEASTS_HIDE_EUSINE_B1F
+	addobject LOCALID_BURNEDTOWER_B1F_EUSINE
+	applymovement LOCALID_BURNEDTOWER_B1F_EUSINE, BurnedTower_B1F_Movement_EusineWalkUp
+	waitmovement 0
+	turnobject OBJ_EVENT_ID_PLAYER, DIR_SOUTH
+	playse SE_PIN
+	applymovement LOCALID_BURNEDTOWER_B1F_EUSINE, Common_Movement_ExclamationMark
+	waitmovement 0
+	delay 20
+	msgbox BurnedTower_B1F_Text_Eusine, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_BURNEDTOWER_B1F_EUSINE, BurnedTower_B1F_Movement_EusineWalkDown
+	waitmovement 0
+	removeobject LOCALID_BURNEDTOWER_B1F_EUSINE
+	setflag FLAG_BEASTS_HIDE_EUSINE_B1F
 	releaseall
 	end
+
+BurnedTower_B1F_EventScript_EusineStartEast::
+	setobjectxyperm LOCALID_BURNEDTOWER_B1F_EUSINE, 26, 13
+	return
+
+BurnedTower_B1F_EventScript_EusineStartSouth::
+	setobjectxyperm LOCALID_BURNEDTOWER_B1F_EUSINE, 16, 18
+	return
+
+BurnedTower_B1F_Movement_EusineWalkUp:
+	walk_up
+	walk_up
+	walk_up
+	walk_up
+	walk_up
+	step_end
+
+BurnedTower_B1F_Movement_EusineWalkDown:
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	step_end
+
+BurnedTower_B1F_EventScript_PanFromEast::
+	applymovement LOCALID_CAMERA, BurnedTower_B1F_Movement_CameraFromEast
+	waitmovement 0
+	return
+
+BurnedTower_B1F_EventScript_PanFromSouth::
+	applymovement LOCALID_CAMERA, BurnedTower_B1F_Movement_CameraFromSouth
+	waitmovement 0
+	return
+
+BurnedTower_B1F_EventScript_PanBackToEast::
+	applymovement LOCALID_CAMERA, BurnedTower_B1F_Movement_CameraBackToEast
+	waitmovement 0
+	return
+
+BurnedTower_B1F_EventScript_PanBackToSouth::
+	applymovement LOCALID_CAMERA, BurnedTower_B1F_Movement_CameraBackToSouth
+	waitmovement 0
+	return
+
+@ Camera target (16,9) frames all three beasts (14..18, 8..9) and their first jumps. Landing tiles: (26,7) east, (16,12) south.
+BurnedTower_B1F_Movement_CameraFromEast:
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_left
+	walk_fast_down
+	walk_fast_down
+	step_end
+
+BurnedTower_B1F_Movement_CameraBackToEast:
+	walk_fast_up
+	walk_fast_up
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	step_end
+
+BurnedTower_B1F_Movement_CameraFromSouth:
+	walk_fast_up
+	walk_fast_up
+	walk_fast_up
+	step_end
+
+BurnedTower_B1F_Movement_CameraBackToSouth:
+	walk_fast_down
+	walk_fast_down
+	walk_fast_down
+	step_end
 
 BurnedTower_B1F_Movement_AwakenBeasts:
 	jump_in_place_down
@@ -149,6 +269,15 @@ BurnedTower_B1F_Movement_SuicuneLeave:
 
 BurnedTower_B1F_Text_BeastsFled:
 	.string "The three beasts burst from the\n"
-	.string "ashes and fled into the wild!\p"
-	.string "Someone is calling from outside\n"
-	.string "the tower.$"
+	.string "ashes and fled into the wild!$"
+
+BurnedTower_B1F_Text_Eusine:
+	.string "EUSINE: ...Did you see that?!\p"
+	.string "RAIKOU, ENTEI and SUICUNE...\n"
+	.string "They were sleeping down here!\p"
+	.string "I have studied SUICUNE for years.\n"
+	.string "It runs like the north wind.\p"
+	.string "It must have gone to MT. SILVER,\n"
+	.string "where the air is pure and cold.\p"
+	.string "I'll keep searching for it.\n"
+	.string "{PLAYER}, we will meet again!$"

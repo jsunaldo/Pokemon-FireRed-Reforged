@@ -56,3 +56,11 @@ GoldenrodCity_DepartmentStore_3F_Text_Rocker:
 	.string "It's awesome. It really jacks up\n"
 	.string "SPECIAL ATTACK!$"
 @ ---- v3-npc END ----
+
+@ Floor directory sign (Crystal GoldenrodDeptStore3F), restored 2026-12-10
+GoldenrodCity_DepartmentStore_3F_EventScript_Directory::
+	msgbox GoldenrodCity_DepartmentStore_3F_Text_Directory, MSGBOX_SIGN
+	end
+
+GoldenrodCity_DepartmentStore_3F_Text_Directory:
+	.string "For Victory Seekers\p3F BATTLE COLLECTION$"

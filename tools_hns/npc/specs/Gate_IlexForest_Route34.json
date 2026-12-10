@@ -1,7 +1,17 @@
 {
  "map": "Gate_IlexForest_Route34",
- "objects": [],
- "asm": "",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_LASS",
+   "x": 9,
+   "y": 5,
+   "movement": "MOVEMENT_TYPE_WALK_UP_AND_DOWN",
+   "rx": 0,
+   "ry": 1,
+   "script": "Gate_IlexForest_Route34_EventScript_Lass"
+  }
+ ],
+ "asm": "\n@ pcnpc BEGIN\n\nGate_IlexForest_Route34_EventScript_Lass::\n\tmsgbox Gate_IlexForest_Route34_Text_Lass, MSGBOX_NPC\n\tend\n\nGate_IlexForest_Route34_Text_Lass:\n\t.string \"Did you see the shrine honoring the\\n\"\n\t.string \"protector?\\p\"\n\t.string \"It watches over the FOREST from\\n\"\n\t.string \"across time.\\p\"\n\t.string \"I think that it must be a GRASS-type\\n\"\n\t.string \"POKéMON.$\"\n@ pcnpc END\n",
  "gifts": [],
  "skips": [
   {

@@ -209,3 +209,6 @@ const u32 gMetatileAttributes_HnsTrainerHill[] = INCBIN_U32("data/tilesets/secon
 const u16 gMetatiles_HnsBattleTowerOuter[] = INCBIN_U16("data/tilesets/secondary/hns_battle_tower_outer/metatiles.bin");
 const u32 gMetatileAttributes_HnsBattleTowerOuter[] = INCBIN_U32("data/tilesets/secondary/hns_battle_tower_outer/metatile_attributes.bin");
 
+
+const u16 gMetatiles_MtMortarEntei[] = INCBIN_U16("data/tilesets/secondary/mt_mortar_entei/metatiles.bin");
+const u32 gMetatileAttributes_MtMortarEntei[] = INCBIN_U32("data/tilesets/secondary/mt_mortar_entei/metatile_attributes.bin");

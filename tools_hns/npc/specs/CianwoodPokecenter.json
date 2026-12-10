@@ -1,0 +1,35 @@
+{
+ "map": "CianwoodPokecenter",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_LASS",
+   "x": 1,
+   "y": 5,
+   "movement": "MOVEMENT_TYPE_WALK_UP_AND_DOWN",
+   "rx": 0,
+   "ry": 1,
+   "script": "CianwoodPokecenter_EventScript_Lass"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_GYM_GUY",
+   "x": 5,
+   "y": 4,
+   "movement": "MOVEMENT_TYPE_FACE_DOWN",
+   "rx": 0,
+   "ry": 0,
+   "script": "CianwoodPokecenter_EventScript_GymGuide"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_SCIENTIST",
+   "x": 9,
+   "y": 6,
+   "movement": "MOVEMENT_TYPE_WALK_LEFT_AND_RIGHT",
+   "rx": 1,
+   "ry": 0,
+   "script": "CianwoodPokecenter_EventScript_SuperNerd"
+  }
+ ],
+ "asm": "\n@ pcnpc BEGIN\n\nCianwoodPokecenter_EventScript_Lass::\n\tmsgbox CianwoodPokecenter_Text_Lass, MSGBOX_NPC\n\tend\n\nCianwoodPokecenter_Text_Lass:\n\t.string \"Don't you get the urge to show off\\n\"\n\t.string \"your POKéMON to friends?\\p\"\n\t.string \"I wish I could show the POKéMON I\\n\"\n\t.string \"raised to my pal in VIOLET.$\"\n\nCianwoodPokecenter_EventScript_GymGuide::\n\tlock\n\tfaceplayer\n\tgoto_if_set FLAG_BADGE_JOHTO_STORM, CianwoodPokecenter_EventScript_GymGuide_Alt\n\tmsgbox CianwoodPokecenter_Text_GymGuide, MSGBOX_DEFAULT\n\trelease\n\tend\n\nCianwoodPokecenter_EventScript_GymGuide_Alt:\n\tmsgbox CianwoodPokecenter_Text_GymGuide_Alt, MSGBOX_DEFAULT\n\trelease\n\tend\n\nCianwoodPokecenter_Text_GymGuide:\n\t.string \"The POKéMON GYM trainers here are\\n\"\n\t.string \"macho bullies.\\p\"\n\t.string \"If I stick around, they might come\\n\"\n\t.string \"after me.\\p\"\n\t.string \"Here's some advice: the GYM LEADER\\n\"\n\t.string \"uses the FIGHTING-type.\\p\"\n\t.string \"So you should confound him with\\n\"\n\t.string \"psychic POKéMON. Wipe out his\\l\"\n\t.string \"POKéMON before they can use their\\l\"\n\t.string \"physical strength.\\p\"\n\t.string \"And those boulders in the middle of\\n\"\n\t.string \"the GYM? If you don't move them\\l\"\n\t.string \"correctly, you won't reach the GYM\\l\"\n\t.string \"LEADER.\\p\"\n\t.string \"If you get stuck, go outside and\\n\"\n\t.string \"come back in.$\"\n\nCianwoodPokecenter_Text_GymGuide_Alt:\n\t.string \"{PLAYER}! You won!\\p\"\n\t.string \"I could tell by looking at you!$\"\n\nCianwoodPokecenter_EventScript_SuperNerd::\n\tmsgbox CianwoodPokecenter_Text_SuperNerd, MSGBOX_NPC\n\tend\n\nCianwoodPokecenter_Text_SuperNerd:\n\t.string \"I love showing off the POKéMON that\\n\"\n\t.string \"I've raised. Don't you?\\p\"\n\t.string \"I'm going to get into a bunch of\\n\"\n\t.string \"battles, and show off my POKéMON!$\"\n@ pcnpc END\n",
+ "gifts": [],
+ "skips": []
+}

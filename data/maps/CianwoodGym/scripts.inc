@@ -2,10 +2,19 @@ CianwoodGym_MapScripts::
 	map_script MAP_SCRIPT_ON_TRANSITION, CianwoodGym_OnTransition
 	.byte 0
 
+@ Gym trainers count as beaten once the leader is (Crystal/Emerald). Run on the leader's win and on map entry for old saves.
+CianwoodGym_ClearTrainers::
+	settrainerflag TRAINER_JGYM_NOB
+	settrainerflag TRAINER_JGYM_YOSHI
+	settrainerflag TRAINER_JGYM_LAO
+	settrainerflag TRAINER_JGYM_LUNG
+	return
+
 @ Chuck's ace (POLIWRATH, redrawn from his party by sMapAces) stands at 11,2, where one of his rocks is. FLAG_TEMP_12 hides the
 @ two rocks, FLAG_TEMP_13 hides the ace. Before the battle: rocks shown, ace hidden, and the ace appears in the scene after the
 @ second rock breaks. After the win: rocks gone for good, ace shown. Both are temp flags, rebuilt on every entry.
 CianwoodGym_OnTransition::
+	call_if_set FLAG_BADGE_JOHTO_STORM, CianwoodGym_ClearTrainers
 	goto_if_defeated TRAINER_JOHTO_LEADER_CHUCK, CianwoodGym_OnTransitionBeaten
 	setflag FLAG_TEMP_13
 	end
@@ -79,6 +88,7 @@ CianwoodGym_EventScript_Defeated::
 	waitfanfare
 	waitbuttonpress
 	msgbox JohtoCore_Text_StormBadgeSpeech
+	call CianwoodGym_ClearTrainers
 	setflag FLAG_BADGE_JOHTO_STORM
 	goto CianwoodGym_EventScript_GiveTM
 	end

@@ -1756,6 +1756,9 @@
 // FLAG_SPECIAL_FLAG_0x4002 - 0x407F also exist and are unused
 #define SPECIAL_FLAGS_END             (SPECIAL_FLAGS_START + 0x7F)
 
+#define FLAG_JOHTO_GOT_SHUCKLE      FLAG_EXT_GENERAL(1790) // Cianwood Mania's house: he left his SHUCKLE with you (pcnpc)
+#define FLAG_JOHTO_MANIA_DONE       FLAG_EXT_GENERAL(1791) // Mania told you to keep the SHUCKLE (simplified: no return/OT check)
+
 // ---- v3-npc flags (FLAG_EXT_GENERAL 256..383) BEGIN ----
 #define FLAG_JNPC_AZALEATOWN_HOUSE1_APPRENTICE       FLAG_EXT_GENERAL(256)
 #define FLAG_JNPC_CHERRYGROVE_FISHERMAN              FLAG_EXT_GENERAL(257)
@@ -2012,6 +2015,9 @@
 #define FLAG_BEASTS_FOUGHT_RAIKOU       FLAG_EXT_GENERAL(854)
 #define FLAG_BEASTS_FOUGHT_ENTEI        FLAG_EXT_GENERAL(855)
 #define FLAG_BEASTS_HIDE_EUSINE         FLAG_EXT_GENERAL(856) // Eusine outside the Burned Tower (Ecruteak): appears once the beasts are released
+#define FLAG_BEASTS_HIDE_EUSINE_B1F     FLAG_EXT_GENERAL(1781) // Eusine's Burned Tower B1F object: hidden except during the release scene
+#define FLAG_BEASTS_EUSINE_SILVER_DONE  FLAG_EXT_GENERAL(1782) // Eusine beaten at the Mt. Silver grotto: he left; never returns
+#define FLAG_BEASTS_HIDE_EUSINE_SILVER  FLAG_EXT_GENERAL(1783) // hides Eusine in the Mt. Silver grotto (OnTransition decides)
 #define FLAG_BEASTS_SAW_SUICUNE_RUN     FLAG_EXT_GENERAL(857) // Suicune's lake-run scene has played once; later visits get the short shimmer
 // ---- v3-beast-story flags END ----
 // ---- v3-item-followups flags ----
@@ -2274,5 +2280,6 @@
 #define FLAG_HAIRCUT_DONE_THIS_VISIT       FLAG_EXT_GENERAL(1736) // Goldenrod Underground: one haircut per visit (cleared by the map's OnTransition)
 #define FLAG_GOT_HIDDEN_POWER_TM           FLAG_EXT_GENERAL(1737) // Lake of Rage meditating man gave TM10
 #define FLAG_LAKE_GURU_TOLD_HISTORY        FLAG_EXT_GENERAL(1738) // Lake of Rage Fishing Guru gave his lake history speech once
+#define FLAG_HIDE_LAKE_RAGE_GIOVANNI_REVEAL FLAG_EXT_GENERAL(1739) // Giovanni without the disguise (Lake of Rage reveal)
 
 #endif // GUARD_CONSTANTS_FLAGS_H

@@ -151,6 +151,36 @@ def _h(anim, *a, **k):
     return chan(anim, *a, root=HNS, **k)
 
 
+# Ecruteak Gym glow (v3 anims job).  HnS gives this tileset no animation at all (callback NULL): the dark gym is a still picture.  The
+# lit floor islands sit in a soft glow = the fill tile 0x338 (secondary tile 184), a solid block of colour index 1 in palette 8.
+# Flicker = that one tile re-drawn in 4 frames that mix palette index 1 (the glow's own colour) with index 2 (the next grey in the
+# same palette) at 0 / 25 / 50 / 75 percent (2x2 dither); no new colours and no new art, every pixel is an existing index.
+GYM_GLOW_SRC = FR / "tools_hns/anim_src"
+GYM_GLOW_TILE = 184                     # secondary-relative tile (VRAM tile 640 + 184 = 824)
+GYM_GLOW_SEQ = [0, 1, 0, 2, 3, 2, 1, 0, 1, 3, 2, 1]      # irregular, so it reads as a flame and not a metronome
+
+
+def make_gym_glow():
+    d = GYM_GLOW_SRC / "data/tilesets/secondary/ecruteak_city_gym/anim/glow"
+    d.mkdir(parents=True, exist_ok=True)
+    tiles = Image.open(HNS / "data/tilesets/secondary/ecruteak_city_gym/tiles.png")
+    row, col = divmod(GYM_GLOW_TILE, tiles.width // 8)
+    base = tiles.crop((col * 8, row * 8, col * 8 + 8, row * 8 + 8))
+    assert set(base.getdata()) == {1}, "glow tile is no longer a solid index-1 block"
+    mix = [lambda x, y: False,                        # 0%   all index 1
+           lambda x, y: x % 2 == 0 and y % 2 == 0,    # 25%  one pixel in each 2x2
+           lambda x, y: (x + y) % 2 == 0,             # 50%  checkerboard
+           lambda x, y: not (x % 2 and y % 2)]        # 75%
+    for f in range(4):
+        im = Image.new("P", (8, 8), 1)
+        im.putpalette(tiles.getpalette())
+        px = im.load()
+        for y in range(8):
+            for x in range(8):
+                px[x, y] = 2 if mix[f](x, y) else 1
+        im.save(d / ("%d.png" % f))
+
+
 def johto_spec(d):
     return dict(primary=True, max=256, chans=[
         _h("primary/%s/anim/sandwatersedge" % d, 416, 18, 8, 0),
@@ -159,6 +189,10 @@ def johto_spec(d):
     ])
 
 
+# HnS gTileset_Building_TrainerHill / gTileset_Building_Frontier share Emerald's Building callback (the TV screen at tile 496, 2 frames,
+# every 8 ticks); Trainer Hill is a Johto map group here, so these two ported primaries need it too.  Frames are byte-identical in all
+# three HnS building_* folders, so the one primary/building folder feeds both.
+JOHTO_PRIMARY_BUILDING = ["building_Trainerhill", "building_frontier"]
 JOHTO_PRIMARY = ["johto_general", "johto_north_east", "johto_north_west", "johto_south", "kanto_general"]
 JOHTO_SECONDARY = {
     "national_park": dict(max=960, chans=[
@@ -169,10 +203,9 @@ JOHTO_SECONDARY = {
     "ecruteak_theater": dict(max=960, chans=[_h("secondary/ecruteak_theater/anim/flower", 640 + 104, 4, 10, 0)]),
     "azalea_town_gym": dict(max=960, chans=[_h("secondary/azalea_town_gym/anim/yellow_flower", 640 + 99, 4, 10, 0, [0, 1, 2, 1])]),
     "blackthorn_gym": dict(max=160, chans=[_h("secondary/cave/anim/lava", 961, 4, 16, 1, [0, 1, 2, 3])]),
-    "bike_shop": dict(max=None, chans=[_h("secondary/bike_shop/anim/blinking_lights", 640 + 496, 9, 4, 0)]),
-    "sootopolis_gym": dict(max=240, chans=[
-        _h("secondary/sootopolis_gym/anim/side_waterfall", 640 + 496, 12, 8, 0),
-        _h("secondary/sootopolis_gym/anim/front_waterfall", 640 + 464, 20, 8, 0)]),
+    # bike_shop / sootopolis_gym dropped: HnS aims them at Emerald-relative tiles (1104-1147) past the 1024-tile VRAM; our HnsBikeShop /
+    # HnsSootopolisGym (the Mahogany gym) secondaries do not contain those frames at all, so there is nothing to animate (check_anims rule R)
+    "ecruteak_city_gym": dict(max=960, chans=[chan("secondary/ecruteak_city_gym/anim/glow", 640 + GYM_GLOW_TILE, 1, 8, 0, GYM_GLOW_SEQ, root=GYM_GLOW_SRC)]),
 }
 
 
@@ -184,6 +217,8 @@ def johto_entries():
     out = []
     for d in JOHTO_PRIMARY:
         out.append(("primary", d, "hns_" + d, johto_spec(d)))
+    for d in JOHTO_PRIMARY_BUILDING:
+        out.append(("primary", d, "hns_" + d, dict(primary=True, max=256, chans=[_h("primary/building/anim/tv_turned_on", 496, 4, 8, 0)])))
     for d, sp in JOHTO_SECONDARY.items():
         out.append(("secondary", d, "hns_" + d, dict(sp, primary=False)))
     return out
@@ -338,12 +373,19 @@ def hns_symbols():
 
 
 def main():
-    maps = M.build()
-    entries = hoenn_entries(maps)
-    entries = [(k, d, i, sp) for k, d, i, sp in entries]
-    cb_h, rep_h = generate(entries, "Hoenn", maps, FR / "src/data/tilesets/hoenn_anims.h", ANIM_DST,
-                           FR / "tools_hns/hoenn_anim_callbacks.json", None, FR / "docs/hoenn_maps/tileset_anims_report.json")
-    patch_headers(M.fr_symbols(), cb_h, ("hoenn_headers.h", "hoenn_int_headers.h"))
+    make_gym_glow()
+    if "--hns-only" in sys.argv:
+        # Hoenn tables untouched (hoenn_anim_map.build() asserts the Hoenn tilesets still match their original pruning, which
+        # has drifted for int_trick_house_puzzle_building since this generator was last run): reuse the committed callback list.
+        cb_h = json.loads((FR / "tools_hns/hoenn_anim_callbacks.json").read_text())
+        rep_h = None
+    else:
+        maps = M.build()
+        entries = hoenn_entries(maps)
+        entries = [(k, d, i, sp) for k, d, i, sp in entries]
+        cb_h, rep_h = generate(entries, "Hoenn", maps, FR / "src/data/tilesets/hoenn_anims.h", ANIM_DST,
+                               FR / "tools_hns/hoenn_anim_callbacks.json", None, FR / "docs/hoenn_maps/tileset_anims_report.json")
+        patch_headers(M.fr_symbols(), cb_h, ("hoenn_headers.h", "hoenn_int_headers.h"))
     # Johto
     hns = hns_symbols()
     jent = []
@@ -363,6 +405,8 @@ def main():
         "\n".join("void %s(void);" % c for c in decl) + "\n\n#endif // GUARD_TILESET_ANIMS_H\n"
     p.write_text(t)
     for name, rep in (("Hoenn", rep_h), ("Hns", rep_j)):
+        if rep is None:
+            continue
         print(name, {k: (v.get("max_dma_entries_in_one_tick"), sum(c["tiles"] for c in v["channels"]), len(v["pruned"])) for k, v in rep.items()})
 
 

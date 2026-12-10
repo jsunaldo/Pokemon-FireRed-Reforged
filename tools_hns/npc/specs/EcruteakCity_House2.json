@@ -9,9 +9,18 @@
    "rx": 0,
    "ry": 0,
    "script": "EcruteakCity_House2_EventScript_Scholar"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_COOLTRAINER_M",
+   "x": 2,
+   "y": 3,
+   "movement": "MOVEMENT_TYPE_FACE_DOWN",
+   "rx": 0,
+   "ry": 0,
+   "script": "EcruteakCity_House2_EventScript_ItemfinderGuy"
   }
  ],
- "asm": "EcruteakCity_House2_EventScript_Scholar::\n\tmsgbox EcruteakCity_House2_Text_Scholar, MSGBOX_NPC\n\tend\n\nEcruteakCity_House2_Text_Scholar:\n\t.string \"ECRUTEAK is a very old city.\\n\"\n\t.string \"Many generations passed down\\l\"\n\t.string \"their history in books like these.$\"\n",
+ "asm": "EcruteakCity_House2_EventScript_Scholar::\n\tmsgbox EcruteakCity_House2_Text_Scholar, MSGBOX_NPC\n\tend\n\nEcruteakCity_House2_Text_Scholar:\n\t.string \"ECRUTEAK is a very old city.\\n\"\n\t.string \"Many generations passed down\\l\"\n\t.string \"their history in books like these.$\"\n\n@ pcnpc BEGIN\n\nEcruteakCity_House2_EventScript_ItemfinderGuy::\n\tlock\n\tfaceplayer\n\tcheckitem ITEM_ITEMFINDER, 1\n\tgoto_if_eq VAR_RESULT, TRUE, EcruteakCity_House2_EventScript_ItemfinderGuy_Have\n\tmsgbox EcruteakCity_House2_Text_ItemfinderGuy_Ask, MSGBOX_YESNO\n\tgoto_if_eq VAR_RESULT, NO, EcruteakCity_House2_EventScript_ItemfinderGuy_No\n\tcheckitemspace ITEM_ITEMFINDER, 1\n\tgoto_if_eq VAR_RESULT, FALSE, EcruteakCity_House2_EventScript_ItemfinderGuy_NoRoom\n\tmsgbox EcruteakCity_House2_Text_ItemfinderGuy_Yes, MSGBOX_DEFAULT\n\tgiveitem ITEM_ITEMFINDER, 1\n\tmsgbox EcruteakCity_House2_Text_ItemfinderGuy_Gave, MSGBOX_DEFAULT\n\trelease\n\tend\n\nEcruteakCity_House2_EventScript_ItemfinderGuy_Have:\n\tmsgbox EcruteakCity_House2_Text_ItemfinderGuy, MSGBOX_DEFAULT\n\trelease\n\tend\n\nEcruteakCity_House2_EventScript_ItemfinderGuy_No:\n\tmsgbox EcruteakCity_House2_Text_ItemfinderGuy_Refused, MSGBOX_DEFAULT\n\trelease\n\tend\n\nEcruteakCity_House2_EventScript_ItemfinderGuy_NoRoom:\n\tmsgbox EcruteakCity_House2_Text_ItemfinderGuy_NoRoomText, MSGBOX_DEFAULT\n\trelease\n\tend\n\nEcruteakCity_House2_Text_ItemfinderGuy:\n\t.string \"There are many items lying about\\n\"\n\t.string \"that aren't obvious.\\p\"\n\t.string \"Use the ITEMFINDER to check if there\\n\"\n\t.string \"is an item on the ground near you.\\p\"\n\t.string \"It doesn't show the exact spot, so\\n\"\n\t.string \"you'll have to look yourself.$\"\n\nEcruteakCity_House2_Text_ItemfinderGuy_Ask:\n\t.string \"Ah. You're on an adventure with your\\n\"\n\t.string \"POKéMON?\\p\"\n\t.string \"Well, what's an adventure without\\n\"\n\t.string \"treasure hunting?\\p\"\n\t.string \"Am I right, or am I right?$\"\n\nEcruteakCity_House2_Text_ItemfinderGuy_Yes:\n\t.string \"Good! You understand the true spirit\\n\"\n\t.string \"of adventure.\\p\"\n\t.string \"I like that! Take this with you.$\"\n\nEcruteakCity_House2_Text_ItemfinderGuy_Gave:\n\t.string \"There are many items lying about\\n\"\n\t.string \"that aren't obvious.\\p\"\n\t.string \"Use the ITEMFINDER to check if there\\n\"\n\t.string \"is an item on the ground near you.\\p\"\n\t.string \"It doesn't show the exact spot, so\\n\"\n\t.string \"you'll have to look yourself.$\"\n\nEcruteakCity_House2_Text_ItemfinderGuy_Refused:\n\t.string \"To each his own.$\"\n\nEcruteakCity_House2_Text_ItemfinderGuy_NoRoomText:\n\t.string \"Your BAG is full.\\p\"\n\t.string \"Make some room and come see me\\n\"\n\t.string \"again.$\"\n@ pcnpc END\n",
  "gifts": [],
  "skips": []
 }

@@ -1,6 +1,22 @@
 PetalburgCity_Gym_MapScripts::
 	map_script MAP_SCRIPT_ON_LOAD, PetalburgCity_Gym_OnLoad
+	map_script MAP_SCRIPT_ON_TRANSITION, PetalburgCity_Gym_OnTransition
 	.byte 0
+
+@ Gym trainers count as beaten once the leader is (Crystal/Emerald). Run on the leader's win and on map entry for old saves.
+PetalburgCity_Gym_ClearTrainers::
+	settrainerflag TRAINER_HG_MARY
+	settrainerflag TRAINER_HG_RANDALL
+	settrainerflag TRAINER_HG_PARKER
+	settrainerflag TRAINER_HG_ALEXIA
+	settrainerflag TRAINER_HG_GEORGE
+	settrainerflag TRAINER_HG_JODY
+	settrainerflag TRAINER_HG_BERKE
+	return
+
+PetalburgCity_Gym_OnTransition::
+	call_if_set FLAG_BADGE_HOENN_BALANCE, PetalburgCity_Gym_ClearTrainers
+	end
 
 PetalburgCity_Gym_EventScript_Norman::
 	trainerbattle_single TRAINER_HLEADER_NORMAN, PetalburgCity_Gym_Text_NormanIntro, PetalburgCity_Gym_Text_NormanDefeat, PetalburgCity_Gym_EventScript_NormanDefeated, NO_MUSIC
@@ -17,6 +33,7 @@ PetalburgCity_Gym_EventScript_NormanDefeated::
 	waitfanfare
 	waitbuttonpress
 	msgbox PetalburgCity_Gym_Text_ExplainBalanceBadgeTakeThis, MSGBOX_DEFAULT
+	call PetalburgCity_Gym_ClearTrainers
 	setflag FLAG_BADGE_HOENN_BALANCE
 	goto PetalburgCity_Gym_EventScript_GiveTM
 	end

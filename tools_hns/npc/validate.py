@@ -74,7 +74,8 @@ def check_spec(path, defined, errs, warns):
     refs = set(re.findall(r"\b(\w+_(?:Text|EventScript|Movement)_\w+)\b", asm))
     for r in refs:
         if r not in locally and r not in defined: errs.append("%s: undefined label %s" % (mn, r))
-    for sym in set(re.findall(r"\b((?:ITEM|FLAG|VAR|SPECIES|MOVE|MUS|SE|NPC_TEXT_COLOR|MSGBOX|MOVEMENT_TYPE|OBJ_EVENT_GFX|TRUE|FALSE|YES|NO)_?\w*)\b", asm)):
+    asm_code = "\n".join(l for l in asm.splitlines() if '.string' not in l)
+    for sym in set(re.findall(r"\b((?:ITEM|FLAG|VAR|SPECIES|MOVE|MUS|SE|NPC_TEXT_COLOR|MSGBOX|MOVEMENT_TYPE|OBJ_EVENT_GFX|TRUE|FALSE|YES|NO)_?\w*)\b", asm_code)):
         if sym.startswith("FLAG_JNPC_") or sym in locally or sym in defined: continue
         if sym not in known_symbols() and sym not in ("TRUE", "FALSE", "YES", "NO"):
             errs.append("%s: unknown symbol %s" % (mn, sym))
