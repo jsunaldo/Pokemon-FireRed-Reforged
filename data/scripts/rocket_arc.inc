@@ -78,7 +78,9 @@ Text_CantWhirlpool:
 	.string "The water is swirling and spinning\n"
 	.string "around with a mighty roar.\p"
 	.string "Nothing in the bag could get you\n"
-	.string "across it.$"
+	.string "across it.\p"
+	.string "PROF. ELM in NEW BARK TOWN studies\n"
+	.string "water. He might know a way across.$"
 
 Text_UseWhirlPaddle:
 	.string "The water is swirling and spinning\n"

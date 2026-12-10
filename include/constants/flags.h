@@ -2237,6 +2237,8 @@
 
 #define FLAG_HIDE_PALLET_MOM                         FLAG_EXT_GENERAL(1860) // Mom's outdoor object for the RUNNING SHOES scene in Pallet Town (hidden except during it)
 #define FLAG_KURT_TOLD_STORY                         FLAG_EXT_GENERAL(1861) // Kurt has told the SLOWPOKE WELL story once; later talks go straight to his BALL shop
+#define FLAG_HIDE_MAHOGANY_SHOP_GRANNY               FLAG_EXT_GENERAL(1880) // the old owner (shown only once VAR_ROCKET_ARC >= 3)
+#define FLAG_HIDE_MAHOGANY_SHOP_ROCKETS              FLAG_EXT_GENERAL(1881) // the disguised Rocket pharmacist + black belt (shown while VAR_ROCKET_ARC < 3)
 
 // ---- v3-legend-scenes flags (FLAG_EXT_GENERAL 2000..2047): "this legendary's full entrance scene has played once"; later tries get the short version ----
 #define FLAG_LSCENE_RAIKOU                           FLAG_EXT_GENERAL(2000)

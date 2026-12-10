@@ -173,11 +173,29 @@ NewBarkTown_Lab_OnTransition::
 NewBarkTown_Lab_EventScript_Elm::
 	lock
 	faceplayer
+	call NewBarkTown_Lab_EventScript_ElmPaddle
 	goto_if_set FLAG_CAST_ELM_COOLDOWN, NewBarkTown_Lab_EventScript_ElmCooldown
 	goto_if_set FLAG_CAST_ELM_MET, NewBarkTown_Lab_EventScript_ElmAgain
 	msgbox NewBarkTown_Lab_Text_ElmIntro, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, NewBarkTown_Lab_EventScript_ElmDecline
 	goto NewBarkTown_Lab_EventScript_ElmBattle
+
+@ First visit: ELM hands over the WHIRL PADDLE (once; old saves that got it from Lance already have the flag or the item).
+NewBarkTown_Lab_EventScript_ElmPaddle::
+	goto_if_set FLAG_GOT_WHIRL_PADDLE, NewBarkTown_Lab_EventScript_ElmPaddleDone
+	checkitem ITEM_WHIRL_PADDLE
+	goto_if_eq VAR_RESULT, TRUE, NewBarkTown_Lab_EventScript_ElmPaddleHave
+	msgbox NewBarkTown_Lab_Text_ElmPaddle, MSGBOX_DEFAULT
+	giveitem ITEM_WHIRL_PADDLE
+	goto_if_eq VAR_RESULT, FALSE, NewBarkTown_Lab_EventScript_ElmPaddleDone
+	setflag FLAG_GOT_WHIRL_PADDLE
+	msgbox NewBarkTown_Lab_Text_ElmPaddleAfter, MSGBOX_DEFAULT
+	return
+
+NewBarkTown_Lab_EventScript_ElmPaddleHave::
+	setflag FLAG_GOT_WHIRL_PADDLE
+NewBarkTown_Lab_EventScript_ElmPaddleDone::
+	return
 
 NewBarkTown_Lab_EventScript_ElmAgain::
 	msgbox NewBarkTown_Lab_Text_ElmAgain, MSGBOX_YESNO
@@ -199,6 +217,20 @@ NewBarkTown_Lab_EventScript_ElmEnd::
 	turnobject LOCALID_CAST_ELM, DIR_SOUTH
 	release
 	end
+
+NewBarkTown_Lab_Text_ElmPaddle:
+	.string "ELM: {PLAYER}, one moment first!\p"
+	.string "I study how POKéMON live in rough\n"
+	.string "water, so I had a WHIRL PADDLE\l"
+	.string "made for the whirlpools near the\l"
+	.string "WHIRL ISLANDS.\p"
+	.string "I'm far too busy to use it. Please,\n"
+	.string "take it.$"
+
+NewBarkTown_Lab_Text_ElmPaddleAfter:
+	.string "ELM: With it you can ride across\n"
+	.string "any whirlpool. Now, about\l"
+	.string "something else...$"
 
 NewBarkTown_Lab_Text_ElmIntro:
 	.string "ELM: Ah, {PLAYER}! I heard you're\n"

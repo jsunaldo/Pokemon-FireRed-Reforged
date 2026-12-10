@@ -12,6 +12,6 @@ try:
         try: mash_idle(timeout=120)
         except Exception as e: log('mash', e)
         v = getvar(VR)
-        check('mahogany_scene_from_col_%d' % col, v == 3 and count('ITEM_WHIRL_PADDLE') >= 1, 'VAR_ROCKET_ARC=%d pos=%s paddle=%d' % (v, pos(), count('ITEM_WHIRL_PADDLE')))
+        check('mahogany_scene_from_col_%d' % col, v == 3 and count('ITEM_WHIRL_PADDLE') == 0, 'VAR_ROCKET_ARC=%d pos=%s paddle=%d' % (v, pos(), count('ITEM_WHIRL_PADDLE')))
 finally:
     jt.stop()
