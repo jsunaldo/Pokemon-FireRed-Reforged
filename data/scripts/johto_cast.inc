@@ -123,7 +123,7 @@ DragonsDen_Cavern_EventScript_SilverDecline::
 DragonsDen_Cavern_EventScript_SilverCooldown::
 	msgbox DragonsDen_Cavern_Text_SilverCooldown, MSGBOX_DEFAULT
 DragonsDen_Cavern_EventScript_SilverEnd::
-	turnobject LOCALID_CAST_SILVER, DIR_SOUTH
+	turnobject LOCALID_CAST_SILVER, DIR_EAST
 	release
 	end
 

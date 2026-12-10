@@ -1,0 +1,44 @@
+[
+ {
+  "map": "TrainerTower_*",
+  "x": "*",
+  "y": "*",
+  "kind": "wall",
+  "reason": "vanilla Trainer Tower: the owner dummy sits off the walkable floor on purpose (pret layout, script untouched)"
+ },
+ {
+  "map": "HoennOutOfRegionStub",
+  "x": 2,
+  "y": 5,
+  "kind": "wall",
+  "reason": "sign-like object (EventScript_Sign) set into a signboard-shaped solid block on the stub map; read from the tile below"
+ },
+ {
+  "map": "MossdeepCity_Gym",
+  "x": 22,
+  "y": 7,
+  "kind": "wall",
+  "reason": "decorative Eevee flanking Tate & Liza on the leaders' dais row (their Emerald tiles are collision too; dais, not floor)"
+ },
+ {
+  "map": "MossdeepCity_Gym",
+  "x": 25,
+  "y": 7,
+  "kind": "wall",
+  "reason": "decorative Eevee flanking Tate & Liza on the leaders' dais row (their Emerald tiles are collision too; dais, not floor)"
+ },
+ {
+  "map": "TinTower_RoofDay",
+  "x": 10,
+  "y": 6,
+  "kind": "wall",
+  "reason": "Ho-Oh perched on the roof spire art at the top edge; legend encounter is triggered from the walkable tile below (tested by the legends work)"
+ },
+ {
+  "map": "MahoganyTown_Shop",
+  "x": 8,
+  "y": 4,
+  "kind": "wall",
+  "reason": "PENDING OWNER: Ariana idle sits on a counter-art tile; map is owned by another agent (wt-mahshop), reported in planning/obj_standing_audit.md"
+ }
+]
