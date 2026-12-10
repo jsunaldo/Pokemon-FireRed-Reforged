@@ -572,6 +572,9 @@ static const u8 gInitialMovementTypeFacingDirections[MOVEMENT_TYPES_COUNT] = {
 // or the object never gets its palette through the ace hook (see the two ACE_LAST range checks below).
 // Every own-palette tag above sits in [GENGAR, ACE_LAST]; keep ACE_LAST = the highest one.
 #define OBJ_EVENT_PAL_TAG_ACE_LAST OBJ_EVENT_PAL_TAG_NP2_BRINEY_BOAT
+// Second ace on one map (Mossdeep twins): a separate palette slot loaded at runtime. No graphics info uses this tag, so it is
+// deliberately OUTSIDE [GENGAR, ACE_LAST] and needs no ace hook; it only has to exist in sObjectEventSpritePalettes.
+#define OBJ_EVENT_PAL_TAG_ACE2 0x11B0
 #define OBJ_EVENT_PAL_TAG_NONE                        0x11FF
 
 #include "data/object_events/object_event_graphics_info_pointers.h"
@@ -680,6 +683,7 @@ static const struct SpritePalette sObjectEventSpritePalettes[] = {
     {gObjectEventPal_Machamp, OBJ_EVENT_PAL_TAG_MACHAMP},
     {gObjectEventPal_Dragonite, OBJ_EVENT_PAL_TAG_DRAGONITE},
     {gObjectEventPal_Eevee, OBJ_EVENT_PAL_TAG_EEVEE},
+    {gObjectEventPal_Eevee, OBJ_EVENT_PAL_TAG_ACE2},
     {gObjectEventPal_Onix, OBJ_EVENT_PAL_TAG_ONIX},
     {gObjectEventPal_Starmie, OBJ_EVENT_PAL_TAG_STARMIE},
     {gObjectEventPal_Raichu, OBJ_EVENT_PAL_TAG_RAICHU},
@@ -9805,48 +9809,52 @@ struct MapAce
     u8 y;
     u8 mode;
     u16 trainerNum;
+    u8 slot;       // 0xFF = last party member, else that party index (Tate & Liza: Solrock / Lunatone)
+    u8 palette;    // 0 = the shared Eevee palette slot, 1 = OBJ_EVENT_PAL_TAG_ACE2 (a second ace on the same map)
 };
 
 static const struct MapAce sMapAces[] = {
     // Kanto: Elite Four round 2 + postgame Blue take over the Kanto rooms
-    {MAP_POKEMON_LEAGUE_LORELEIS_ROOM,  7, 5, ACE_R2_ONLY,  TRAINER_E4R2_WILL},
-    {MAP_POKEMON_LEAGUE_AGATHAS_ROOM,   7, 5, ACE_R2_ONLY,  TRAINER_E4R2_BRUNO},
-    {MAP_POKEMON_LEAGUE_BRUNOS_ROOM,    7, 5, ACE_R2_ONLY,  TRAINER_E4R2_KOGA},
-    {MAP_POKEMON_LEAGUE_LANCES_ROOM,    7, 8, ACE_R2_ONLY,  TRAINER_E4R2_KAREN},
-    {MAP_POKEMON_LEAGUE_CHAMPIONS_ROOM, 7, 8, ACE_CHAMPION, 0},
-    {MAP_VIRIDIAN_CITY_GYM,             3, 2, ACE_POSTGAME, TRAINER_BLUE_G12},
+    {MAP_POKEMON_LEAGUE_LORELEIS_ROOM,  7, 5, ACE_R2_ONLY,  TRAINER_E4R2_WILL, 0xFF, 0},
+    {MAP_POKEMON_LEAGUE_AGATHAS_ROOM,   7, 5, ACE_R2_ONLY,  TRAINER_E4R2_BRUNO, 0xFF, 0},
+    {MAP_POKEMON_LEAGUE_BRUNOS_ROOM,    7, 5, ACE_R2_ONLY,  TRAINER_E4R2_KOGA, 0xFF, 0},
+    {MAP_POKEMON_LEAGUE_LANCES_ROOM,    7, 8, ACE_R2_ONLY,  TRAINER_E4R2_KAREN, 0xFF, 0},
+    {MAP_POKEMON_LEAGUE_CHAMPIONS_ROOM, 7, 8, ACE_CHAMPION, 0, 0xFF, 0},
+    {MAP_VIRIDIAN_CITY_GYM,             3, 2, ACE_POSTGAME, TRAINER_BLUE_G12, 0xFF, 0},
     // Johto + Hoenn leaders, Hoenn Elite Four and Champion: the ace of their first-fight party
-    {MAP_VIOLET_CITY_GYM, 10, 4, ACE_FIXED, TRAINER_JOHTO_LEADER_FALKNER},
-    {MAP_AZALEA_TOWN_GYM, 12, 6, ACE_FIXED, TRAINER_JOHTO_LEADER_BUGSY},
-    {MAP_GOLDENROD_CITY_GYM, 16, 8, ACE_FIXED, TRAINER_JOHTO_LEADER_WHITNEY},
-    {MAP_ECRUTEAK_CITY_GYM, 5, 4, ACE_FIXED, TRAINER_JOHTO_LEADER_MORTY},
-    {MAP_MAHOGANY_TOWN_GYM, 13, 4, ACE_FIXED, TRAINER_JOHTO_LEADER_PRYCE},
-    {MAP_OLIVINE_CITY_GYM, 9, 4, ACE_FIXED, TRAINER_JOHTO_LEADER_JASMINE},
-    {MAP_BLACKTHORN_CITY_GYM, 21, 5, ACE_FIXED, TRAINER_JOHTO_LEADER_CLAIR},
-    {MAP_RUSTBORO_CITY_GYM, 6, 2, ACE_FIXED, TRAINER_HLEADER_ROXANNE},
-    {MAP_DEWFORD_TOWN_GYM, 3, 3, ACE_FIXED, TRAINER_HLEADER_BRAWLY},
-    {MAP_MAUVILLE_CITY_GYM, 4, 2, ACE_FIXED, TRAINER_HLEADER_WATTSON},
-    {MAP_LAVARIDGE_TOWN_GYM_1F, 14, 9, ACE_FIXED, TRAINER_HLEADER_FLANNERY},
-    {MAP_FORTREE_CITY_GYM, 16, 2, ACE_FIXED, TRAINER_HLEADER_WINONA},
-    {MAP_MOSSDEEP_CITY_GYM, 25, 7, ACE_FIXED, TRAINER_HLEADER_TATE_LIZA},
-    {MAP_CIANWOOD_GYM, 11, 2, ACE_FIXED, TRAINER_JOHTO_LEADER_CHUCK},
-    {MAP_PETALBURG_CITY_GYM, 5, 2, ACE_FIXED, TRAINER_HLEADER_NORMAN},
-    {MAP_SOOTOPOLIS_CITY_GYM_1F, 9, 2, ACE_FIXED, TRAINER_HLEADER_WALLACE},
-    {MAP_EVER_GRANDE_CITY_SIDNEYS_ROOM, 7, 5, ACE_FIXED, TRAINER_HLEAGUE_SIDNEY},
-    {MAP_EVER_GRANDE_CITY_PHOEBES_ROOM, 7, 5, ACE_FIXED, TRAINER_HLEAGUE_PHOEBE},
-    {MAP_EVER_GRANDE_CITY_GLACIAS_ROOM, 7, 5, ACE_FIXED, TRAINER_HLEAGUE_GLACIA},
-    {MAP_EVER_GRANDE_CITY_DRAKES_ROOM, 7, 5, ACE_FIXED, TRAINER_HLEAGUE_DRAKE},
-    {MAP_EVER_GRANDE_CITY_CHAMPIONS_ROOM, 7, 5, ACE_FIXED, TRAINER_HLEAGUE_STEVEN},
+    {MAP_VIOLET_CITY_GYM, 10, 4, ACE_FIXED, TRAINER_JOHTO_LEADER_FALKNER, 0xFF, 0},
+    {MAP_AZALEA_TOWN_GYM, 12, 6, ACE_FIXED, TRAINER_JOHTO_LEADER_BUGSY, 0xFF, 0},
+    {MAP_GOLDENROD_CITY_GYM, 16, 8, ACE_FIXED, TRAINER_JOHTO_LEADER_WHITNEY, 0xFF, 0},
+    {MAP_ECRUTEAK_CITY_GYM, 5, 4, ACE_FIXED, TRAINER_JOHTO_LEADER_MORTY, 0xFF, 0},
+    {MAP_MAHOGANY_TOWN_GYM, 13, 4, ACE_FIXED, TRAINER_JOHTO_LEADER_PRYCE, 0xFF, 0},
+    {MAP_OLIVINE_CITY_GYM, 9, 4, ACE_FIXED, TRAINER_JOHTO_LEADER_JASMINE, 0xFF, 0},
+    {MAP_BLACKTHORN_CITY_GYM, 21, 5, ACE_FIXED, TRAINER_JOHTO_LEADER_CLAIR, 0xFF, 0},
+    {MAP_RUSTBORO_CITY_GYM, 6, 2, ACE_FIXED, TRAINER_HLEADER_ROXANNE, 0xFF, 0},
+    {MAP_DEWFORD_TOWN_GYM, 3, 3, ACE_FIXED, TRAINER_HLEADER_BRAWLY, 0xFF, 0},
+    {MAP_MAUVILLE_CITY_GYM, 4, 2, ACE_FIXED, TRAINER_HLEADER_WATTSON, 0xFF, 0},
+    {MAP_LAVARIDGE_TOWN_GYM_1F, 14, 9, ACE_FIXED, TRAINER_HLEADER_FLANNERY, 0xFF, 0},
+    {MAP_FORTREE_CITY_GYM, 16, 2, ACE_FIXED, TRAINER_HLEADER_WINONA, 0xFF, 0},
+    // Tate & Liza fight a double battle with a Lv 65 team that has no single ace: Solrock stands beside Tate, Lunatone beside Liza
+    {MAP_MOSSDEEP_CITY_GYM, 22, 7, ACE_FIXED, TRAINER_HLEADER_TATE_LIZA, 4, 1},   // Solrock (party index 4), left of Tate
+    {MAP_MOSSDEEP_CITY_GYM, 25, 7, ACE_FIXED, TRAINER_HLEADER_TATE_LIZA, 3, 0},   // Lunatone (party index 3), right of Liza
+    {MAP_CIANWOOD_GYM, 11, 2, ACE_FIXED, TRAINER_JOHTO_LEADER_CHUCK, 0xFF, 0},
+    {MAP_PETALBURG_CITY_GYM, 5, 2, ACE_FIXED, TRAINER_HLEADER_NORMAN, 0xFF, 0},
+    {MAP_SOOTOPOLIS_CITY_GYM_1F, 9, 2, ACE_FIXED, TRAINER_HLEADER_WALLACE, 0xFF, 0},
+    {MAP_EVER_GRANDE_CITY_SIDNEYS_ROOM, 7, 5, ACE_FIXED, TRAINER_HLEAGUE_SIDNEY, 0xFF, 0},
+    {MAP_EVER_GRANDE_CITY_PHOEBES_ROOM, 7, 5, ACE_FIXED, TRAINER_HLEAGUE_PHOEBE, 0xFF, 0},
+    {MAP_EVER_GRANDE_CITY_GLACIAS_ROOM, 7, 5, ACE_FIXED, TRAINER_HLEAGUE_GLACIA, 0xFF, 0},
+    {MAP_EVER_GRANDE_CITY_DRAKES_ROOM, 7, 5, ACE_FIXED, TRAINER_HLEAGUE_DRAKE, 0xFF, 0},
+    {MAP_EVER_GRANDE_CITY_CHAMPIONS_ROOM, 7, 5, ACE_FIXED, TRAINER_HLEAGUE_STEVEN, 0xFF, 0},
 };
 
-static u16 GetTrainerAceSpecies(u16 trainerNum)
+static u16 GetTrainerAceSpecies(u16 trainerNum, u8 slot)
 {
     u8 idx;
     u16 species;
 
     if (gTrainers[trainerNum].partySize == 0)
         return SPECIES_NONE;
-    idx = gTrainers[trainerNum].partySize - 1;
+    idx = (slot < gTrainers[trainerNum].partySize) ? slot : gTrainers[trainerNum].partySize - 1;
     switch (gTrainers[trainerNum].partyFlags)
     {
     case 0:
@@ -9875,8 +9883,8 @@ static u16 GetChampionAceSpecies(void)
     u16 starter = VarGet(VAR_STARTER_MON);
 
     if (IsE4Round2Era())
-        return GetTrainerAceSpecies(TRAINER_E4R2_LANCE); // Lance holds the room now
-    return GetTrainerAceSpecies(sChampions[FlagGet(FLAG_SYS_GAME_CLEAR) ? 1 : 0][starter <= 2 ? starter : 0]);
+        return GetTrainerAceSpecies(TRAINER_E4R2_LANCE, 0xFF); // Lance holds the room now
+    return GetTrainerAceSpecies(sChampions[FlagGet(FLAG_SYS_GAME_CLEAR) ? 1 : 0][starter <= 2 ? starter : 0], 0xFF);
 }
 
 static u16 GetMapAceSpecies(const struct MapAce *ace)
@@ -9884,20 +9892,20 @@ static u16 GetMapAceSpecies(const struct MapAce *ace)
     switch (ace->mode)
     {
     case ACE_R2_ONLY:
-        return IsE4Round2Era() ? GetTrainerAceSpecies(ace->trainerNum) : SPECIES_NONE;
+        return IsE4Round2Era() ? GetTrainerAceSpecies(ace->trainerNum, ace->slot) : SPECIES_NONE;
     case ACE_POSTGAME:
-        return FlagGet(FLAG_SYS_GAME_CLEAR) ? GetTrainerAceSpecies(ace->trainerNum) : SPECIES_NONE;
+        return FlagGet(FLAG_SYS_GAME_CLEAR) ? GetTrainerAceSpecies(ace->trainerNum, ace->slot) : SPECIES_NONE;
     case ACE_CHAMPION:
         return GetChampionAceSpecies();
     default:
-        return GetTrainerAceSpecies(ace->trainerNum);
+        return GetTrainerAceSpecies(ace->trainerNum, ace->slot);
     }
 }
 
 static void TryShowMapAce(const struct MapAce *ace)
 {
     u8 i, palSlot, gfxId;
-    u16 species;
+    u16 species, palTag;
     struct ObjectEvent *obj = NULL;
     struct Sprite *sprite;
 
@@ -9922,15 +9930,19 @@ static void TryShowMapAce(const struct MapAce *ace)
 
     gfxId = gFollowerMonIsLarge[species] ? OBJ_EVENT_GFX_FOLLOWER_POKEMON_LARGE : OBJ_EVENT_GFX_FOLLOWER_POKEMON;
     sprite = &gSprites[obj->spriteId];
-    if (obj->graphicsId == gfxId && sprite->images == gFollowerMonFrameTable[species])
-        return; // already drawn (this runs on every camera step in the room)
     if (obj->graphicsId != gfxId)
         ObjectEventSetGraphicsId(obj, gfxId);
-    sprite->images = gFollowerMonFrameTable[species];
-    sprite->animBeginning = TRUE;
-    sprite->animEnded = FALSE;
-    LoadObjectEventPalette(OBJ_EVENT_PAL_TAG_EEVEE);
-    palSlot = IndexOfSpritePaletteTag(OBJ_EVENT_PAL_TAG_EEVEE);
+    if (sprite->images != gFollowerMonFrameTable[species])
+    {
+        sprite->images = gFollowerMonFrameTable[species];
+        sprite->animBeginning = TRUE;
+        sprite->animEnded = FALSE;
+    }
+    // Reapplied on every call (cheap, 32 bytes): after a battle or menu the field reload resets the sprite to the
+    // follower gfx palette, and two aces on one map must each keep their own slot.
+    palTag = ace->palette ? OBJ_EVENT_PAL_TAG_ACE2 : OBJ_EVENT_PAL_TAG_EEVEE;
+    LoadObjectEventPalette(palTag);
+    palSlot = IndexOfSpritePaletteTag(palTag);
     if (palSlot != 0xFF)
     {
         sprite->oam.paletteNum = palSlot;
