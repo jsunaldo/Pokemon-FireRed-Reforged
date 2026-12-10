@@ -52,8 +52,8 @@ Route36_EventScript_Sign2::
 	end
 
 Route36_Text_Tips1:
-	.string "TRAINER TIPS\n"
-	.string "POKéMON stats vary--even within\l"
+	.string "TRAINER TIPS\p"
+	.string "POKéMON stats vary--even within\n"
 	.string "the same species.\p"
 	.string "Their stats may be similar at first.\p"
 	.string "However, differences will become\n"

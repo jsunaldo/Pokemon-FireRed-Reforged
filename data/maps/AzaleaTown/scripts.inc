@@ -54,7 +54,7 @@ AzaleaTown_EventScript_GymSign::
 
 AzaleaTown_Text_GymSign:
 	.string "AZALEA TOWN\n"
-	.string "POKéMON GYM\p"
+	.string "POKéMON GYM\l"
 	.string "LEADER: BUGSY\p"
 	.string "The Walking Bug POKéMON\n"
 	.string "Encyclopedia$"
@@ -115,4 +115,4 @@ AzaleaTown_EventScript_AzaleaSign::
 AzaleaTown_Text_Sign:
 	.string "AZALEA TOWN\n"
 	.string "Where People and POKéMON Live in\l"
-	.string "Happy Harmony.$"
+	.string "Happy Harmony$"

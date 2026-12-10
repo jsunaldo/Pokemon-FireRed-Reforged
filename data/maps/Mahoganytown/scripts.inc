@@ -51,6 +51,7 @@ MahoganyTown_EventScript_GymSign::
 	end
 
 MahoganyTown_Text_GymSign:
-    .string "MAHOGANY TOWN POKéMON GYM\p"
+    .string "MAHOGANY TOWN\n"
+    .string "POKéMON GYM\l"
     .string "LEADER: PRYCE\p"
     .string "The Teacher of Winter's Harshness$"

@@ -21,13 +21,13 @@ NewBarkTown_Text_Door:
 	.string "The door is locked.$"
 
 NewBarkTown_Text_PlayersHouse:
-	.string "GOLD'S HOUSE$"
+	.string "{PLAYER}'s HOUSE$"
 
 NewBarkTown_Text_ElmsHouse:
-	.string "PROF.ELM'S HOUSE$"
+	.string "ELM'S HOUSE$"
 
 NewBarkTown_Text_LabSign:
-	.string "PROF.ELM'S LAB$"
+	.string "ELM POKéMON LAB$"
 
 @ ---- v3-npc ambient NPCs (tools_hns/npc/specs) BEGIN ----
 NewBarkTown_EventScript_FatMan::
