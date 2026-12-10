@@ -2253,4 +2253,9 @@
 #define FLAG_JFOSSIL_DEVON_READY                     FLAG_EXT_GENERAL(1674) // Devon Corp 2F: fossil #Pokemon is ready to collect
 #define FLAG_JFOSSIL_DEVON_CLAW                      FLAG_EXT_GENERAL(1675) // Devon Corp 2F: the fossil being revived is CLAW (clear = ROOT)
 
+// v3 Route 39 Moomoo quest (branch v3-moomoo, Crystal Route39Barn/Farmhouse): FLAG_EXT_GENERAL(2031)..(2033), VAR_EXT(120)
+#define FLAG_HEALED_MOOMOO                   FLAG_EXT_GENERAL(2031) // MOOMOO the MILTANK was fed 7 ORAN BERRIES and is healthy again
+#define FLAG_TALKED_TO_FARMER_ABOUT_MOOMOO   FLAG_EXT_GENERAL(2032) // the farmer explained the sick MILTANK (lets you feed her)
+#define FLAG_GOT_TM_FROM_MOOMOO_FARM         FLAG_EXT_GENERAL(2033) // the farmer's wife gave TM44 REST (Crystal gave TM13 SNORE; no Snore TM here)
+
 #endif // GUARD_CONSTANTS_FLAGS_H
