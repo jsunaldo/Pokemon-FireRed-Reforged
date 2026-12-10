@@ -118,12 +118,10 @@ Route39_EventScript_Sign3::
 
 Route39_Text_TrainerTips:
 	.string "TRAINER TIPS\p"
-	.string "Use HEADBUTT on trees to shake\n"
-	.string "POKéMON out.\p"
-	.string "Different kinds of POKéMON\n"
-	.string "drop out of trees.\p"
-	.string "Use HEADBUTT on any tree\n"
-	.string "you see!$"
+	.string "Use DIG to return to the\n"
+	.string "entrance of any place.\p"
+	.string "It is convenient for exploring\n"
+	.string "caves and other landmarks.$"
 
 Route39_EventScript_Sign1::
 	lock
