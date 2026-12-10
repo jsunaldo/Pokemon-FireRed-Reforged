@@ -3,13 +3,32 @@ GoldenrodCity_Gym_MapScripts::
 
 GoldenrodCity_Gym_EventScript_Whitney::
 	trainerbattle_single TRAINER_JOHTO_LEADER_WHITNEY, GoldenrodCity_Gym_Text_WhitneyBefore, GoldenrodCity_Gym_Text_WhitneyShouldntBeSoSerious, GoldenrodCity_Gym_EventScript_Defeated, NO_MUSIC
+	goto_if_set FLAG_WHITNEY_CRYING, GoldenrodCity_Gym_EventScript_WhitneyStoppedCrying
 	goto_if_unset FLAG_JOHTO_GOT_TM_PLAIN, GoldenrodCity_Gym_EventScript_GiveTM
 	msgbox GoldenrodCity_Gym_Text_WhitneyGoodCry
 	release
 	end
 
+@ Crystal: she cries when she loses, Bridget says she'll stop soon, and the badge only comes when you talk to her again
 GoldenrodCity_Gym_EventScript_Defeated::
 	msgbox GoldenrodCity_Gym_Text_WhitneyYouMeanie
+	setflag FLAG_WHITNEY_CRYING
+	closemessage
+	applymovement 5, Common_Movement_ExclamationMark
+	waitmovement 0
+	applymovement 5, GoldenrodCity_Gym_Movement_BridgetWalksUp
+	waitmovement 0
+	applymovement OBJ_EVENT_ID_PLAYER, GoldenrodCity_Gym_Movement_PlayerFaceBridget
+	waitmovement 0
+	msgbox GoldenrodCity_Gym_Text_BridgetWhitneyCries
+	closemessage
+	applymovement 5, GoldenrodCity_Gym_Movement_BridgetWalksAway
+	waitmovement 0
+	release
+	end
+
+GoldenrodCity_Gym_EventScript_WhitneyStoppedCrying::
+	msgbox GoldenrodCity_Gym_Text_WhitneyWhatDoYouWant
 	message GoldenrodCity_Gym_Text_PlayerReceivedPlainBadge
 	waitmessage
 	playfanfare MUS_OBTAIN_BADGE
@@ -17,8 +36,25 @@ GoldenrodCity_Gym_EventScript_Defeated::
 	waitbuttonpress
 	msgbox JohtoCore_Text_PlainBadgeSpeech
 	setflag FLAG_BADGE_JOHTO_PLAIN
+	clearflag FLAG_WHITNEY_CRYING
 	goto GoldenrodCity_Gym_EventScript_GiveTM
 	end
+
+GoldenrodCity_Gym_Movement_BridgetWalksUp:
+	walk_up
+	walk_up
+	face_left
+	step_end
+
+GoldenrodCity_Gym_Movement_PlayerFaceBridget:
+	face_right
+	step_end
+
+GoldenrodCity_Gym_Movement_BridgetWalksAway:
+	walk_down
+	walk_down
+	face_left
+	step_end
 
 GoldenrodCity_Gym_EventScript_GiveTM::
 	checkitemspace ITEM_TM45
@@ -76,6 +112,17 @@ GoldenrodCity_Gym_Text_WhitneyAttract:
 	.string "POKéMON's charm.\p"
 	.string "Isn't it just perfect for a cutie\n"
 	.string "like me?$"
+
+GoldenrodCity_Gym_Text_WhitneyWhatDoYouWant:
+	.string "…Sniff…\p"
+	.string "What? What do you want? A BADGE?\p"
+	.string "Oh, right. I forgot. Here's\n"
+	.string "PLAINBADGE.$"
+
+GoldenrodCity_Gym_Text_BridgetWhitneyCries:
+	.string "Oh, no. You made WHITNEY cry.\p"
+	.string "It's OK. She'll stop soon.\n"
+	.string "She always cries when she loses.$"
 
 GoldenrodCity_Gym_Text_WhitneyGoodCry:
 	.string "Ah, that was a good cry!$"
@@ -139,3 +186,49 @@ GoldenrodCity_Gym_Text_LassBridgetAfter:
 	.string "It's depressing.\p"
 	.string "I'm okay! If I lose, I'll just try\n"
 	.string "harder next time!$"
+
+@ ---- sceneA: gym statues + guide (Crystal) ----
+GoldenrodCity_Gym_EventScript_Statue::
+	goto_if_set FLAG_BADGE_JOHTO_PLAIN, GoldenrodCity_Gym_EventScript_StatueWinner
+	msgbox GoldenrodCity_Gym_Text_Statue, MSGBOX_SIGN
+	end
+
+GoldenrodCity_Gym_EventScript_StatueWinner::
+	msgbox GoldenrodCity_Gym_Text_StatueWinner, MSGBOX_SIGN
+	end
+
+GoldenrodCity_Gym_Text_Statue:
+	.string "GOLDENROD CITY\n"
+	.string "POKéMON GYM$"
+
+GoldenrodCity_Gym_Text_StatueWinner:
+	.string "GOLDENROD CITY\n"
+	.string "POKéMON GYM\l"
+	.string "LEADER: WHITNEY\p"
+	.string "WINNING TRAINERS:\n"
+	.string "{PLAYER}$"
+
+GoldenrodCity_Gym_EventScript_GymGuide::
+	lock
+	faceplayer
+	goto_if_set FLAG_BADGE_JOHTO_PLAIN, GoldenrodCity_Gym_EventScript_GymGuideWin
+	msgbox GoldenrodCity_Gym_Text_GymGuideAdvice, MSGBOX_DEFAULT
+	release
+	end
+
+GoldenrodCity_Gym_EventScript_GymGuideWin::
+	msgbox GoldenrodCity_Gym_Text_GymGuideWin, MSGBOX_DEFAULT
+	release
+	end
+
+GoldenrodCity_Gym_Text_GymGuideAdvice:
+	.string "Yo! CHAMP in making!\p"
+	.string "This GYM is home to normal-type\n"
+	.string "POKéMON trainers.\p"
+	.string "I recommend you use fighting-type\n"
+	.string "POKéMON.$"
+
+GoldenrodCity_Gym_Text_GymGuideWin:
+	.string "You won? Great! I was busy\n"
+	.string "admiring the ladies here.$"
+

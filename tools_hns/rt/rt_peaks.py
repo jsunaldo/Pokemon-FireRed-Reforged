@@ -22,7 +22,7 @@ def load_defs():
     return d
 D = load_defs()
 # Johto route/dungeon trainers (IsJohtoRouteScaledTrainer in src/johto_core.c) and Hoenn route + Trick House (IsHoennScaledTrainer)
-JOHTO_RANGES = [(1000, 1151), (1152, 1163), (1500, 1500), (1520, 1524), (1550, 1559), (1560, 1561), (2539, 2549), (2550, 2557)]  # + rocket2 fled Rockets (Slowpoke Well + Goldenrod Underground), + Trainer Hill (Route 40)
+JOHTO_RANGES = [(1000, 1151), (1152, 1163), (1500, 1500), (1520, 1524), (1550, 1559), (1560, 1561), (1562, 1562), (2539, 2549), (2550, 2557)]  # + rocket2 fled Rockets (Slowpoke Well + Goldenrod Underground), + Trainer Hill (Route 40)
 HOENN_RANGES = [(1672, 2021), (2510, 2513), (2517, 2517)]  # + np1 ex-grunts, np2 secret-base owner ELI (route-style; admins 2514-2516 and contest stars 2518-2522 are not)
 TRICK_RANGE = (2160, 2180)
 KANTO_MAX = 999

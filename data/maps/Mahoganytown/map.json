@@ -56,6 +56,19 @@
       "trainer_sight_or_berry_tree_id": "0",
       "script": "MahoganyTown_EventScript_Lass",
       "flag": "0"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_BALDING_MAN",
+      "x": 30,
+      "y": 11,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 1,
+      "movement_range_y": 1,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "MahoganyTown_EventScript_Merchant",
+      "flag": "FLAG_HIDE_MAHOGANY_MERCHANT"
     }
   ],
   "bg_events": [
@@ -84,7 +97,35 @@
       "script": "MahoganyTown_EventScript_GymSign"
     }
   ],
-  "coord_events": [],
+  "coord_events": [
+    {
+      "type": "trigger",
+      "x": 30,
+      "y": 12,
+      "elevation": 0,
+      "var": "VAR_TEMP_0",
+      "var_value": "0",
+      "script": "MahoganyTown_EventScript_MerchantTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 30,
+      "y": 13,
+      "elevation": 0,
+      "var": "VAR_TEMP_0",
+      "var_value": "0",
+      "script": "MahoganyTown_EventScript_MerchantTrigger"
+    },
+    {
+      "type": "trigger",
+      "x": 30,
+      "y": 14,
+      "elevation": 0,
+      "var": "VAR_TEMP_0",
+      "var_value": "0",
+      "script": "MahoganyTown_EventScript_MerchantTrigger"
+    }
+  ],
   "warp_events": [
     {
       "x": 14,

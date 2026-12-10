@@ -22,3 +22,23 @@ GoldenrodCity_DepartmentStore_6F_Text_Nerd:
 	.string "machine's drinks.\p"
 	.string "Your POKéMON will love them too.$"
 @ ---- v3-npc END ----
+
+@ ---- sceneA: restored Goldenrod Dept Store 6F NPC + sign ----
+GoldenrodCity_DepartmentStore_6F_EventScript_Lass::
+	msgbox GoldenrodCity_DepartmentStore_6F_Text_Lass, MSGBOX_NPC
+	end
+
+GoldenrodCity_DepartmentStore_6F_Text_Lass:
+	.string "Do you listen to LUCKY CHANNEL?\p"
+	.string "They say if you want to win,\n"
+	.string "you should trade POKéMON with\l"
+	.string "as many people as possible to\l"
+	.string "get different ID numbers.$"
+
+GoldenrodCity_DepartmentStore_6F_EventScript_Sign::
+	msgbox GoldenrodCity_DepartmentStore_6F_Text_Sign, MSGBOX_SIGN
+	end
+
+GoldenrodCity_DepartmentStore_6F_Text_Sign:
+	.string "Take a Break from Shopping!\p"
+	.string "6F TRANQUIL SQUARE$"

@@ -26,7 +26,7 @@ SproutTower_1F_EventScript_Teacher::
 	end
 
 SproutTower_1F_Text_Teacher:
-	.string "See the pillar shaking?\p"
+	.string "See that huge pillar?\p"
 	.string "People are training upstairs.$"
 
 SproutTower_1F_EventScript_Sage2::

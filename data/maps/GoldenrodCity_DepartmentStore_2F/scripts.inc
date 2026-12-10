@@ -64,3 +64,22 @@ GoldenrodCity_DepartmentStore_2F_Text_CooltrainerF:
 	.string "I got my ABRA at the GAME CORNER.\p"
 	.string "Now it's my best partner.$"
 @ ---- v3-npc END ----
+
+@ ---- sceneA: restored Goldenrod Dept Store 2F NPC + sign ----
+GoldenrodCity_DepartmentStore_2F_EventScript_Youngster::
+	msgbox GoldenrodCity_DepartmentStore_2F_Text_Youngster, MSGBOX_NPC
+	end
+
+GoldenrodCity_DepartmentStore_2F_Text_Youngster:
+	.string "A POKéGEAR can store up to 10\n"
+	.string "phone numbers.\p"
+	.string "It's hard to decide which\n"
+	.string "numbers to keep.$"
+
+GoldenrodCity_DepartmentStore_2F_EventScript_Sign::
+	msgbox GoldenrodCity_DepartmentStore_2F_Text_Sign, MSGBOX_SIGN
+	end
+
+GoldenrodCity_DepartmentStore_2F_Text_Sign:
+	.string "Your Travel Companion\p"
+	.string "2F TRAINER'S MARKET$"

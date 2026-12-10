@@ -503,4 +503,5 @@ gSpecials::
 	def_special ThillAbortRun
 	def_special ThillFinishRun
 	def_special ThillBufferBest
+	def_special HaircutBrotherCut
 gSpecialsEnd::

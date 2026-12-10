@@ -4,6 +4,14 @@ LakeOfRage_MapScripts::
 
 @ v3 Rocket arc: Lance and the "old man" (Giovanni in disguise) wait here only between the red GYARADOS and the answer.
 LakeOfRage_OnTransition::
+	setflag FLAG_HIDE_LAKE_LOIS_PRE
+	setflag FLAG_HIDE_LAKE_LOIS_POST
+	goto_if_ge VAR_ROCKET_ARC, ROCKET_ARC_GYARADOS_DONE, LakeOfRage_OnTransition_LoisPost
+	clearflag FLAG_HIDE_LAKE_LOIS_PRE
+	goto LakeOfRage_OnTransition_LoisDone
+LakeOfRage_OnTransition_LoisPost::
+	clearflag FLAG_HIDE_LAKE_LOIS_POST
+LakeOfRage_OnTransition_LoisDone::
 	setflag FLAG_HIDE_LAKE_RAGE_LANCE
 	setflag FLAG_HIDE_LAKE_RAGE_GIOVANNI
 	goto_if_ne VAR_ROCKET_ARC, ROCKET_ARC_GYARADOS_DONE, LakeOfRage_OnTransition_Done
@@ -213,10 +221,24 @@ LakeOfRage_EventScript_Raymond::
 	msgbox LakeOfRage_Text_FisherRaymondAfter, MSGBOX_AUTOCLOSE
 	end
 
+@ LOIS: two objects at the same spot (trainer sight needs trainerbattle first in the script). OnTransition shows the
+@ "what happened to the red GYARADOS?" one only once VAR_ROCKET_ARC >= 1 (red GYARADOS gone); before that the pre one.
 LakeOfRage_EventScript_Lois::
 	trainerbattle_single TRAINER_JR_LOIS, LakeOfRage_Text_CooltrainerfLoisSeen, LakeOfRage_Text_CooltrainerfLoisBeaten
 	msgbox LakeOfRage_Text_CooltrainerfLoisAfter, MSGBOX_AUTOCLOSE
 	end
+
+LakeOfRage_EventScript_LoisPre::
+	trainerbattle_single TRAINER_JR_LOIS, LakeOfRage_Text_CooltrainerfLoisSeenPre, LakeOfRage_Text_CooltrainerfLoisBeaten
+	msgbox LakeOfRage_Text_CooltrainerfLoisAfter, MSGBOX_AUTOCLOSE
+	end
+
+LakeOfRage_Text_CooltrainerfLoisSeenPre:
+	.string "I heard there's a red GYARADOS\n"
+	.string "in this lake.\p"
+	.string "I came all this way to see it!\p"
+	.string "While I wait for it to show\n"
+	.string "up--let's battle!$"
 
 LakeOfRage_EventScript_Aaron::
 	trainerbattle_single TRAINER_JR_AARON, LakeOfRage_Text_CooltrainermAaronSeen, LakeOfRage_Text_CooltrainermAaronBeaten

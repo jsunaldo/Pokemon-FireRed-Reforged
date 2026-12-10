@@ -191,6 +191,45 @@
       "trainer_sight_or_berry_tree_id": "0",
       "flag": "0",
       "script": "DragonsDen_Cavern_EventScript_Silver"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "x": 54,
+      "y": 28,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 1,
+      "movement_range_y": 1,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "DragonsDen_Cavern_EventScript_Item_DragonFang",
+      "flag": "FLAG_ITEM_DRAGONS_DEN_DRAGON_FANG"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "x": 7,
+      "y": 35,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 1,
+      "movement_range_y": 1,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "DragonsDen_Cavern_EventScript_Item_MaxPotion",
+      "flag": "FLAG_ITEM_DRAGONS_DEN_MAX_POTION"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "x": 54,
+      "y": 50,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 1,
+      "movement_range_y": 1,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "DragonsDen_Cavern_EventScript_Item_PPMax",
+      "flag": "FLAG_ITEM_DRAGONS_DEN_PP_MAX"
     }
   ],
   "bg_events": [

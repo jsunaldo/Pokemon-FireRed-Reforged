@@ -35,6 +35,9 @@ TinTower_1F_EventScript_GateLeft::
 	lockall
 	checkitem ITEM_CLEAR_BELL
 	goto_if_eq VAR_RESULT, TRUE, TinTower_1F_EventScript_GatePass
+	call TinTower_1F_EventScript_GateSageNotice
+	applymovement OBJ_EVENT_ID_PLAYER, TinTower_1F_Movement_FaceRight
+	waitmovement 0
 	msgbox TinTower_1F_Text_GateBlocked, MSGBOX_DEFAULT
 	closemessage
 	applymovement OBJ_EVENT_ID_PLAYER, TinTower_1F_Movement_PushLeft
@@ -46,6 +49,9 @@ TinTower_1F_EventScript_GateRight::
 	lockall
 	checkitem ITEM_CLEAR_BELL
 	goto_if_eq VAR_RESULT, TRUE, TinTower_1F_EventScript_GatePass
+	call TinTower_1F_EventScript_GateSageNotice
+	applymovement OBJ_EVENT_ID_PLAYER, TinTower_1F_Movement_FaceUp
+	waitmovement 0
 	msgbox TinTower_1F_Text_GateBlocked, MSGBOX_DEFAULT
 	closemessage
 	applymovement OBJ_EVENT_ID_PLAYER, TinTower_1F_Movement_PushRight
@@ -57,6 +63,9 @@ TinTower_1F_EventScript_GateSouth::
 	lockall
 	checkitem ITEM_CLEAR_BELL
 	goto_if_eq VAR_RESULT, TRUE, TinTower_1F_EventScript_GatePass
+	call TinTower_1F_EventScript_GateSageNotice
+	applymovement OBJ_EVENT_ID_PLAYER, TinTower_1F_Movement_FaceUp
+	waitmovement 0
 	msgbox TinTower_1F_Text_GateBlocked, MSGBOX_DEFAULT
 	closemessage
 	applymovement OBJ_EVENT_ID_PLAYER, TinTower_1F_Movement_PushLeft
@@ -66,9 +75,27 @@ TinTower_1F_EventScript_GateSouth::
 
 TinTower_1F_EventScript_GatePass::
 	setvar VAR_TEMP_1, 1
+	call TinTower_1F_EventScript_GateSageNotice
 	msgbox TinTower_1F_Text_GateOpen, MSGBOX_DEFAULT
 	releaseall
 	end
+
+@ The gate sage (10,3) notices the player first so it's clear who is speaking (Jason 2026-12-10)
+TinTower_1F_EventScript_GateSageNotice::
+	playse SE_PIN
+	applymovement LOCALID_TT1F_GATE_SAGE, Common_Movement_ExclamationMark
+	waitmovement 0
+	applymovement LOCALID_TT1F_GATE_SAGE, Common_Movement_FacePlayer
+	waitmovement 0
+	return
+
+TinTower_1F_Movement_FaceRight:
+	face_right
+	step_end
+
+TinTower_1F_Movement_FaceUp:
+	face_up
+	step_end
 
 TinTower_1F_Movement_PushLeft:
 	walk_left

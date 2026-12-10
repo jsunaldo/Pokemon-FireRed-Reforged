@@ -1699,6 +1699,12 @@
 #define FLAG_RANGER_STAMP_JOHTO     FLAG_EXT_GENERAL(913) // Johto stamp on the RANGER PASS: found in the Embedded Tower (Route 47) after Baoba's promo; the Johto gate then offers FREE ROAM
 #define FLAG_JOHTO_STAMP_HIDDEN     FLAG_EXT_GENERAL(1695) // Baoba has told you the JOHTO STAMP is hidden in the Embedded Tower (shows the ball there)
 #define FLAG_HIDE_JOHTO_STAMP_BALL  FLAG_EXT_GENERAL(1696) // hides the JOHTO STAMP ball in the Embedded Tower; EmbeddedTower's OnTransition clears it once Baoba has spoken, picking the ball up sets it
+// v3 scene restores (sceneA): FLAG_EXT_GENERAL(1710)..(1729) are ours
+#define FLAG_HIDE_MAHOGANY_MERCHANT    FLAG_EXT_GENERAL(1710) // RAGECANDYBAR merchant gone (set on entering Mahogany once the Rocket hideout is cleared)
+#define FLAG_MAHOGANY_MERCHANT_MET     FLAG_EXT_GENERAL(1711) // the merchant has already stopped the player once (the walk-by trigger is one-time)
+#define FLAG_WHITNEY_CRYING            FLAG_EXT_GENERAL(1712) // Whitney was beaten and is crying; talk to her again to get the badge
+#define FLAG_HIDE_LAKE_LOIS_PRE        FLAG_EXT_GENERAL(1713) // Lake of Rage: LOIS before the red GYARADOS is gone (set by OnTransition once VAR_ROCKET_ARC >= 1)
+#define FLAG_HIDE_LAKE_LOIS_POST       FLAG_EXT_GENERAL(1714) // Lake of Rage: LOIS after the red GYARADOS is gone ("what happened to the red GYARADOS?")
 #define FLAG_RANGER_STAMP_HOENN     FLAG_EXT_GENERAL(914) // Hoenn stamp (flag only for now; the Hoenn safari comes later)
 
 // Region tickets. The region-link agent (branch v3-region-link) owns these; the placeholders below are used only if
@@ -2253,5 +2259,20 @@
 #define FLAG_JFOSSIL_DEVON_WAIT                      FLAG_EXT_GENERAL(1673) // Devon Corp 2F: fossil handed over, regenerating
 #define FLAG_JFOSSIL_DEVON_READY                     FLAG_EXT_GENERAL(1674) // Devon Corp 2F: fossil #Pokemon is ready to collect
 #define FLAG_JFOSSIL_DEVON_CLAW                      FLAG_EXT_GENERAL(1675) // Devon Corp 2F: the fossil being revived is CLAW (clear = ROOT)
+
+// v3 Route 39 Moomoo quest (branch v3-moomoo, Crystal Route39Barn/Farmhouse): FLAG_EXT_GENERAL(2031)..(2033), VAR_EXT(120)
+#define FLAG_HEALED_MOOMOO                   FLAG_EXT_GENERAL(2031) // MOOMOO the MILTANK was fed 7 ORAN BERRIES and is healthy again
+#define FLAG_TALKED_TO_FARMER_ABOUT_MOOMOO   FLAG_EXT_GENERAL(2032) // the farmer explained the sick MILTANK (lets you feed her)
+#define FLAG_GOT_TM_FROM_MOOMOO_FARM         FLAG_EXT_GENERAL(2033) // the farmer's wife gave TM44 REST (Crystal gave TM13 SNORE; no Snore TM here)
+// v3 scene restores (sceneB): FLAG_EXT_GENERAL(1730)..(1759) are ours
+#define FLAG_ITEM_DRAGONS_DEN_DRAGON_FANG  FLAG_EXT_GENERAL(1730) // Dragon's Den item ball
+#define FLAG_ITEM_DRAGONS_DEN_MAX_POTION   FLAG_EXT_GENERAL(1731) // Dragon's Den item ball
+#define FLAG_ITEM_DRAGONS_DEN_PP_MAX       FLAG_EXT_GENERAL(1732) // Dragon's Den item ball
+#define FLAG_DRAGON_SHRINE_QUIZ_PASSED     FLAG_EXT_GENERAL(1733) // the Elder's questions are done (his approval; Elder 2/3 lines switch to past tense)
+#define FLAG_DRAGON_SHRINE_QUIZ_WRONG      FLAG_EXT_GENERAL(1734) // at least one answer needed a second try (no EXTREMESPEED on the DRATINI)
+#define FLAG_DRAGON_SHRINE_GOT_DRATINI     FLAG_EXT_GENERAL(1735) // the Elder's DRATINI was handed over
+#define FLAG_HAIRCUT_DONE_THIS_VISIT       FLAG_EXT_GENERAL(1736) // Goldenrod Underground: one haircut per visit (cleared by the map's OnTransition)
+#define FLAG_GOT_HIDDEN_POWER_TM           FLAG_EXT_GENERAL(1737) // Lake of Rage meditating man gave TM10
+#define FLAG_LAKE_GURU_TOLD_HISTORY        FLAG_EXT_GENERAL(1738) // Lake of Rage Fishing Guru gave his lake history speech once
 
 #endif // GUARD_CONSTANTS_FLAGS_H

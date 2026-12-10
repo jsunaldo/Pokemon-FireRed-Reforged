@@ -9800,6 +9800,7 @@ enum
     ACE_R2_ONLY,   // only while E4 round 2 holds the room; before that the map's static ace stays
     ACE_POSTGAME,  // only after the game is cleared (the leader is swapped for a postgame one)
     ACE_CHAMPION,  // Kanto Champion's room: rival's ace, or Lance's in the round 2 era
+    ACE_SPECIES,   // not a trainer's ace: a fixed species (trainerNum holds the SPECIES_*), e.g. MOOMOO the MILTANK in the Route 39 barn
 };
 
 struct MapAce
@@ -9845,6 +9846,8 @@ static const struct MapAce sMapAces[] = {
     {MAP_EVER_GRANDE_CITY_GLACIAS_ROOM, 7, 5, ACE_FIXED, TRAINER_HLEAGUE_GLACIA, 0xFF, 0},
     {MAP_EVER_GRANDE_CITY_DRAKES_ROOM, 7, 5, ACE_FIXED, TRAINER_HLEAGUE_DRAKE, 0xFF, 0},
     {MAP_EVER_GRANDE_CITY_CHAMPIONS_ROOM, 7, 5, ACE_FIXED, TRAINER_HLEAGUE_STEVEN, 0xFF, 0},
+    // MOOMOO, the barn's MILTANK (the quest NPC is a placeholder Eevee object redrawn as MILTANK)
+    {MAP_ROUTE39_BARN, 13, 5, ACE_SPECIES, SPECIES_MILTANK, 0xFF, 0},
 };
 
 static u16 GetTrainerAceSpecies(u16 trainerNum, u8 slot)
@@ -9897,6 +9900,8 @@ static u16 GetMapAceSpecies(const struct MapAce *ace)
         return FlagGet(FLAG_SYS_GAME_CLEAR) ? GetTrainerAceSpecies(ace->trainerNum, ace->slot) : SPECIES_NONE;
     case ACE_CHAMPION:
         return GetChampionAceSpecies();
+    case ACE_SPECIES:
+        return ace->trainerNum;
     default:
         return GetTrainerAceSpecies(ace->trainerNum, ace->slot);
     }

@@ -61,3 +61,11 @@ Route37_EventScript_Sign::
 
 Route37_Text_Sign:
 	.string "ROUTE 37$"
+
+Route37_EventScript_SignNorth::
+	msgbox Route37_Text_SignNorth, MSGBOX_SIGN
+	end
+
+Route37_Text_SignNorth:
+	.string "ROUTE 37\n"
+	.string "ECRUTEAK CITY AHEAD$"

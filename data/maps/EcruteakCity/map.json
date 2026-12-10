@@ -33,11 +33,6 @@
       "map": "MAP_BELLCHIME_TRAIL",
       "offset": 34,
       "direction": "up"
-    },
-    {
-      "map": "MAP_BELLCHIME_TRAIL",
-      "offset": 34,
-      "direction": "up"
     }
   ],
   "object_events": [

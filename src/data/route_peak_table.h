@@ -638,12 +638,12 @@ static const struct RoutePeak sRoutePeaks[] = {
     {TRAINER_JR_ERNEST, 24}, // J:OlivineCity_Lighthouse
     {TRAINER_JR_NATHAN, 20}, // J:RuinsOfAlph
     {TRAINER_JR_STAN, 20}, // J:RuinsOfAlph
-    {TRAINER_JR_CHOW, 7}, // J:SproutTower
-    {TRAINER_JR_EDMOND, 7}, // J:SproutTower
-    {TRAINER_JR_NICO, 7}, // J:SproutTower
-    {TRAINER_JR_NEAL, 7}, // J:SproutTower
-    {TRAINER_JR_JIN, 7}, // J:SproutTower
-    {TRAINER_JR_TROY, 7}, // J:SproutTower
+    {TRAINER_JR_CHOW, 10}, // J:SproutTower
+    {TRAINER_JR_EDMOND, 10}, // J:SproutTower
+    {TRAINER_JR_NICO, 10}, // J:SproutTower
+    {TRAINER_JR_NEAL, 10}, // J:SproutTower
+    {TRAINER_JR_JIN, 10}, // J:SproutTower
+    {TRAINER_JR_TROY, 10}, // J:SproutTower
     {TRAINER_JR_DANIEL, 28}, // J:UnionCave
     {TRAINER_JR_RUSSELL, 28}, // J:UnionCave
     {TRAINER_JR_BILL, 28}, // J:UnionCave
@@ -678,6 +678,7 @@ static const struct RoutePeak sRoutePeaks[] = {
     {TRAINER_HIKER_DALE, 20}, // J:MtMortar
     {TRAINER_SP_HIKER_DWIGHT, 29}, // J:Route43_StormPlateau
     {TRAINER_SP_BIRD_KEEPER_WREN, 29}, // J:Route43_StormPlateau
+    {TRAINER_JR_SAGE_LI, 10}, // J:SproutTower
     {TRAINER_HR_CALVIN_1, 5}, // H:Route102
     {TRAINER_HR_RICK, 5}, // H:Route102
     {TRAINER_HR_TIANA, 5}, // H:Route102

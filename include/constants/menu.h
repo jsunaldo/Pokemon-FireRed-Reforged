@@ -119,6 +119,12 @@
 
 #define MULTICHOICE_REMATCH_TEAM                              144 // Kanto gym leader rematch: KANTO / MIXED
 
+#define MULTICHOICE_DRAGON_Q1                                 150 // v3 sceneB: Dragon's Den Elder quiz, question 1 (Pal / Underling / Friend)
+#define MULTICHOICE_DRAGON_Q2                                 151 // Strategy / Raising / Cheating
+#define MULTICHOICE_DRAGON_Q3                                 152 // Weak person / Tough person / Anybody
+#define MULTICHOICE_DRAGON_Q4                                 153 // Love / Violence / Knowledge
+#define MULTICHOICE_DRAGON_Q5                                 154 // Tough / Both / Weak
+
 #define MULTICHOICE_NONE                                      255
 
 #define LISTMENU_BADGES                    0

@@ -378,4 +378,7 @@
 #define NPC_TEXT_COLOR_NEUTRAL   3 // Black, for inanimate objects and messages from the game
 #define NPC_TEXT_COLOR_DEFAULT 255 // If an NPC is selected, use the color specified by GetColorFromTextColorTable, otherwise use Neutral.
 
+// v3 Route 39 Moomoo quest (branch v3-moomoo) uses VAR_EXT(120)
+#define VAR_MOOMOO_BERRIES         VAR_EXT(120) // ORAN BERRIES fed to MOOMOO so far (7 = healed)
+
 #endif // GUARD_CONSTANTS_VARS_H

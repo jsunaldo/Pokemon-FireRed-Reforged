@@ -66,3 +66,15 @@ DragonsDen_Cavern_Text_CooltrainerfCaraAfter:
 	.string "When I do, I'm going to become an\n"
 	.string "admirable dragon trainer and gain\l"
 	.string "our MASTER's approval.$"
+
+DragonsDen_Cavern_EventScript_Item_DragonFang::
+	finditem ITEM_DRAGON_FANG
+	end
+
+DragonsDen_Cavern_EventScript_Item_MaxPotion::
+	finditem ITEM_MAX_POTION
+	end
+
+DragonsDen_Cavern_EventScript_Item_PPMax::
+	finditem ITEM_PP_MAX
+	end

@@ -1,67 +1,125 @@
 Route39_FarmHouse_MapScripts::
 	.byte 0
 
-@ ---- v3-npc ambient NPCs (tools_hns/npc/specs) BEGIN ----
+@ ---- Route 39 Moomoo quest (v3-moomoo): ported from Crystal Route39Farmhouse.asm ----
 Route39_FarmHouse_EventScript_FarmerM::
-	msgbox Route39_FarmHouse_Text_FarmerM, MSGBOX_NPC
+	goto_if_questlog EventScript_ReleaseEnd
+	lock
+	faceplayer
+	goto_if_set FLAG_HEALED_MOOMOO, Route39_FarmHouse_EventScript_SellMilk
+	msgbox Route39_FarmHouse_Text_FarmerMSickCow, MSGBOX_DEFAULT
+	setflag FLAG_TALKED_TO_FARMER_ABOUT_MOOMOO
+	release
 	end
 
-Route39_FarmHouse_Text_FarmerM:
-	.string "This here FARM's got famous milk.\n"
-	.string "Most everyone wants a drink.\p"
-	.string "My MILTANK gives lots o' milk if'n\n"
-	.string "I feed it lots o' BERRIES,\l"
-	.string "I reckon.$"
+Route39_FarmHouse_EventScript_SellMilk::
+	checkitem ITEM_MOOMOO_MILK
+	goto_if_eq VAR_RESULT, TRUE, Route39_FarmHouse_EventScript_Milking
+	message Route39_FarmHouse_Text_FarmerMBuyMilk
+	waitmessage
+	showmoneybox 0, 0
+	yesnobox 20, 8
+	goto_if_eq VAR_RESULT, NO, Route39_FarmHouse_EventScript_NoSale
+	checkmoney 500
+	goto_if_eq VAR_RESULT, FALSE, Route39_FarmHouse_EventScript_NoMoney
+	checkitemspace ITEM_MOOMOO_MILK, 1
+	goto_if_eq VAR_RESULT, FALSE, Route39_FarmHouse_EventScript_NoRoom
+	removemoney 500
+	updatemoneybox
+	additem ITEM_MOOMOO_MILK
+	playse SE_SHOP
+	msgbox Route39_FarmHouse_Text_FarmerMGotMilk, MSGBOX_DEFAULT
+	putitemaway ITEM_MOOMOO_MILK
+	goto Route39_FarmHouse_EventScript_SellEnd
+
+Route39_FarmHouse_EventScript_NoMoney::
+	msgbox Route39_FarmHouse_Text_FarmerMNoMoney, MSGBOX_DEFAULT
+	goto Route39_FarmHouse_EventScript_SellEnd
+
+Route39_FarmHouse_EventScript_NoRoom::
+	msgbox Route39_FarmHouse_Text_FarmerMNoRoom, MSGBOX_DEFAULT
+	goto Route39_FarmHouse_EventScript_SellEnd
+
+Route39_FarmHouse_EventScript_NoSale::
+	msgbox Route39_FarmHouse_Text_FarmerMNoSale, MSGBOX_DEFAULT
+Route39_FarmHouse_EventScript_SellEnd::
+	hidemoneybox
+	release
+	end
+
+Route39_FarmHouse_EventScript_Milking::
+	msgbox Route39_FarmHouse_Text_FarmerMMilking, MSGBOX_DEFAULT
+	release
+	end
 
 Route39_FarmHouse_EventScript_FarmerF::
 	goto_if_questlog EventScript_ReleaseEnd
 	lock
 	faceplayer
-	goto_if_set FLAG_JNPC_ROUTE39FARM_FARMERF, Route39_FarmHouse_EventScript_FarmerFDone
-	checkitemspace ITEM_MOOMOO_MILK, 1
-	goto_if_eq VAR_RESULT, FALSE, Route39_FarmHouse_EventScript_FarmerFNoRoom
-	msgbox Route39_FarmHouse_Text_FarmerFGift, MSGBOX_DEFAULT
-	giveitem ITEM_MOOMOO_MILK, 1
-	setflag FLAG_JNPC_ROUTE39FARM_FARMERF
-Route39_FarmHouse_EventScript_FarmerFDone::
-	msgbox Route39_FarmHouse_Text_FarmerFDone, MSGBOX_DEFAULT
-	message Route39_FarmHouse_Text_FarmerFSell
-	waitmessage
-	pokemart Route39_FarmHouse_MilkShop
-	msgbox Route39_FarmHouse_Text_FarmerFBye, MSGBOX_DEFAULT
+	goto_if_set FLAG_GOT_TM_FROM_MOOMOO_FARM, Route39_FarmHouse_EventScript_GotTM
+	goto_if_set FLAG_HEALED_MOOMOO, Route39_FarmHouse_EventScript_GiveTM
+	msgbox Route39_FarmHouse_Text_FarmerFInTrouble, MSGBOX_DEFAULT
 	release
 	end
 
-	.align 2
-Route39_FarmHouse_MilkShop::
-	.2byte ITEM_MOOMOO_MILK
-	.2byte ITEM_NONE
+Route39_FarmHouse_EventScript_GiveTM::
+	msgbox Route39_FarmHouse_Text_FarmerFHealedMiltank, MSGBOX_DEFAULT
+	giveitem ITEM_TM44
+	goto_if_eq VAR_RESULT, FALSE, Route39_FarmHouse_EventScript_NoRoomForTM
+	setflag FLAG_GOT_TM_FROM_MOOMOO_FARM
+Route39_FarmHouse_EventScript_GotTM::
+	msgbox Route39_FarmHouse_Text_FarmerFRestSpeech, MSGBOX_DEFAULT
+Route39_FarmHouse_EventScript_NoRoomForTM::
 	release
 	end
 
-Route39_FarmHouse_EventScript_FarmerFNoRoom::
-	msgbox Route39_FarmHouse_Text_FarmerFNoRoom, MSGBOX_DEFAULT
-	release
-	end
+Route39_FarmHouse_Text_FarmerMSickCow:
+	.string "My MILTANK ain't givin' me milk\n"
+	.string "n'more.\p"
+	.string "This here FARM's got famous milk.\n"
+	.string "Most everyone wants a drink.\p"
+	.string "It'll give me lots o' milk if'n I\n"
+	.string "feed it lots o' ORAN BERRIES,\l"
+	.string "I reckon.$"
 
-Route39_FarmHouse_Text_FarmerFGift:
-	.string "Our milk even goes out to KANTO.\n"
-	.string "So you must be the CHAMPION!\p"
-	.string "Here, hon. Take a bottle of our\n"
-	.string "MOOMOO MILK.$"
+Route39_FarmHouse_Text_FarmerMBuyMilk:
+	.string "How'd you like my MOOMOO MILK?\p"
+	.string "It's my pride and joy, there.\p"
+	.string "Give it to POKéMON to restore HP!\p"
+	.string "I'll give it to ya fer just ¥500.$"
 
-Route39_FarmHouse_Text_FarmerFDone:
-	.string "Drink it when your POKéMON\n"
-	.string "are worn out. Good for 'em!$"
+Route39_FarmHouse_Text_FarmerMGotMilk:
+	.string "Here ya go!\n"
+	.string "Drink up'n enjoy!$"
 
-Route39_FarmHouse_Text_FarmerFSell:
-	.string "Want more? We sell MOOMOO MILK\n"
-	.string "right here, hon.$"
+Route39_FarmHouse_Text_FarmerMNoMoney:
+	.string "Sorry, there.\n"
+	.string "No cash, no sale!$"
 
-Route39_FarmHouse_Text_FarmerFBye:
-	.string "Come back anytime, hon.$"
+Route39_FarmHouse_Text_FarmerMNoRoom:
+	.string "I reckon yer PACK's full.$"
 
-Route39_FarmHouse_Text_FarmerFNoRoom:
-	.string "Your PACK is full, hon.\n"
-	.string "Make some room and come back.$"
-@ ---- v3-npc END ----
+Route39_FarmHouse_Text_FarmerMNoSale:
+	.string "You don't want it?\n"
+	.string "Come again, hear?$"
+
+Route39_FarmHouse_Text_FarmerMMilking:
+	.string "I best go do my milkin'.$"
+
+Route39_FarmHouse_Text_FarmerFInTrouble:
+	.string "Our milk even goes out to KANTO.\p"
+	.string "So if our own MILTANK won't give\n"
+	.string "us any milk, we're in trouble.$"
+
+Route39_FarmHouse_Text_FarmerFHealedMiltank:
+	.string "You fixed our MILTANK, hon.\n"
+	.string "Now it gives MOOMOO MILK again.\p"
+	.string "Here's somethin' fer your\n"
+	.string "trouble.$"
+
+Route39_FarmHouse_Text_FarmerFRestSpeech:
+	.string "That there's REST.\p"
+	.string "It restores all of a POKéMON's\n"
+	.string "HP, but it puts it to sleep.\p"
+	.string "You best think how you ought to\n"
+	.string "use it, hon.$"
