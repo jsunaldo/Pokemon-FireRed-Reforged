@@ -146,13 +146,26 @@ GoldenrodCity_Text_Youngster2:
 	.string "the DEPT.STORE basement.$"
 
 GoldenrodCity_EventScript_CooltrainerF::
-	msgbox GoldenrodCity_Text_CooltrainerF, MSGBOX_NPC
+	lock
+	faceplayer
+	goto_if_ge VAR_ROCKET_ARC, ROCKET_ARC_DISBANDED, GoldenrodCity_EventScript_CooltrainerF_Post
+	msgbox GoldenrodCity_Text_CooltrainerF_Pre, MSGBOX_DEFAULT
+	release
+	end
+
+GoldenrodCity_EventScript_CooltrainerF_Post::
+	msgbox GoldenrodCity_Text_CooltrainerF, MSGBOX_DEFAULT
+	release
 	end
 
 GoldenrodCity_Text_CooltrainerF:
 	.string "I heard TEAM ROCKET really did\n"
 	.string "disband.\p"
 	.string "I can hardly believe it!$"
+
+GoldenrodCity_Text_CooltrainerF_Pre:
+	.string "GOLDENROD's RADIO TOWER has so\n"
+	.string "many programs. I listen every day.$"
 
 GoldenrodCity_EventScript_PokefanM::
 	msgbox GoldenrodCity_Text_PokefanM, MSGBOX_NPC
@@ -163,12 +176,25 @@ GoldenrodCity_Text_PokefanM:
 	.string "to replace the old creaky one.$"
 
 GoldenrodCity_EventScript_Woman::
-	msgbox GoldenrodCity_Text_Woman, MSGBOX_NPC
+	lock
+	faceplayer
+	goto_if_set FLAG_BADGE_JOHTO_PLAIN, GoldenrodCity_EventScript_Woman_Post
+	msgbox GoldenrodCity_Text_Woman_Pre, MSGBOX_DEFAULT
+	release
+	end
+
+GoldenrodCity_EventScript_Woman_Post::
+	msgbox GoldenrodCity_Text_Woman, MSGBOX_DEFAULT
+	release
 	end
 
 GoldenrodCity_Text_Woman:
 	.string "I used to train in WHITNEY's GYM,\n"
 	.string "but her crying gave me a headache.$"
+
+GoldenrodCity_Text_Woman_Pre:
+	.string "WHITNEY is the GYM LEADER here.\n"
+	.string "They say her MILTANK is a handful.$"
 @ ---- v3-npc END ----
 
 GoldenrodCity_EventScript_SignRadio::

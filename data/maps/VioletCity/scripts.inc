@@ -44,11 +44,24 @@ VioletCity_Text_Gramps:
 	.string "it.$"
 
 VioletCity_EventScript_Youngster::
-	msgbox VioletCity_Text_Youngster, MSGBOX_NPC
+	lock
+	faceplayer
+	goto_if_unset FLAG_JOHTO_SUDOWOODO_GONE, VioletCity_EventScript_Youngster_Post
+	msgbox VioletCity_Text_Youngster_Pre, MSGBOX_DEFAULT
+	release
+	end
+
+VioletCity_EventScript_Youngster_Post::
+	msgbox VioletCity_Text_Youngster, MSGBOX_DEFAULT
+	release
 	end
 
 VioletCity_Text_Youngster:
 	.string "I saw a wiggly tree up ahead!\p"
 	.string "If you touch it, it squirms\n"
 	.string "and dances! Cool!$"
+
+VioletCity_Text_Youngster_Pre:
+	.string "The wiggly tree up ahead is gone!\p"
+	.string "I guess it was a POKéMON all along.$"
 @ ---- v3-npc END ----

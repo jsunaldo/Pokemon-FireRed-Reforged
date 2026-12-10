@@ -57,3 +57,10 @@ characterful NPCs with FireRed-valid scripts and story-consistent text.
 
 ## Finish
 When all your maps have validated specs, report: per map `restored N / skipped M (reasons)`, gifts (map, item, flag), and anything you consider risky. Keep the report short.
+
+## Post-port audit (2026-12-10, branch v3-npcfix)
+Specs for GoldenrodCity, Mahoganytown, VioletCity, Gate_GoldenrodCity_Route35, CherrygroveCity_House1, Route32, CianwoodCity were edited
+to remove state-presuming lines (see planning/ambient_npc_audit_2026-12-10.md); the spec asm and scripts.inc blocks match. Prefer NOT to rerun
+`apply.py` on the whole tree: it also rewrites map.json formatting and flags.h. (It now keeps text after the END marker, which it used to
+truncate when a block sat mid-file.) To change a line: edit the spec asm AND paste the same asm into the block in data/maps/<Map>/scripts.inc.
+Rule: ambient lines must not presume story events; gate on VAR_ROCKET_ARC / FLAG_BADGE_JOHTO_* / FLAG_JOHTO_SUDOWOODO_GONE or use neutral text.

@@ -20,7 +20,7 @@
    "script": "MahoganyTown_EventScript_Lass"
   }
  ],
- "asm": "MahoganyTown_EventScript_Gramps::\n\tmsgbox MahoganyTown_Text_GrampsClearedRocketHideout, MSGBOX_NPC\n\tend\n\nMahoganyTown_Text_GrampsClearedRocketHideout:\n\t.string \"MAGIKARP have returned to LAKE\\n\"\n\t.string \"OF RAGE.\\p\"\n\t.string \"That should be good news for the\\n\"\n\t.string \"anglers there.$\"\n\nMahoganyTown_EventScript_Lass::\n\tmsgbox MahoganyTown_Text_Lass, MSGBOX_NPC\n\tend\n\nMahoganyTown_Text_Lass:\n\t.string \"Visit Grandma's shop. She sells\\n\"\n\t.string \"stuff that nobody else has.$\"\n\n",
+ "asm": "MahoganyTown_EventScript_Gramps::\n\tlock\n\tfaceplayer\n\tgoto_if_ge VAR_ROCKET_ARC, ROCKET_ARC_MAHOGANY_DONE, MahoganyTown_EventScript_Gramps_Post\n\tmsgbox MahoganyTown_Text_GrampsClearedRocketHideout_Pre, MSGBOX_DEFAULT\n\trelease\n\tend\n\nMahoganyTown_EventScript_Gramps_Post::\n\tmsgbox MahoganyTown_Text_GrampsClearedRocketHideout, MSGBOX_DEFAULT\n\trelease\n\tend\n\nMahoganyTown_Text_GrampsClearedRocketHideout:\n\t.string \"MAGIKARP have returned to LAKE\\n\"\n\t.string \"OF RAGE.\\p\"\n\t.string \"That should be good news for the\\n\"\n\t.string \"anglers there.$\"\n\nMahoganyTown_Text_GrampsClearedRocketHideout_Pre:\n\t.string \"LAKE OF RAGE is up north of here.\\n\"\n\t.string \"It's famous for its MAGIKARP.$\"\n\nMahoganyTown_EventScript_Lass::\n\tmsgbox MahoganyTown_Text_Lass, MSGBOX_NPC\n\tend\n\nMahoganyTown_Text_Lass:\n\t.string \"Visit Grandma's shop. She sells\\n\"\n\t.string \"stuff that nobody else has.$\"\n\n",
  "gifts": [],
  "skips": [
   {
