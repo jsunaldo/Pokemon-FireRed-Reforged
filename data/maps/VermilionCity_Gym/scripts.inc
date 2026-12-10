@@ -293,8 +293,11 @@ VermilionCity_Gym_EventScript_LtSurgeRematch::
 	goto_if_eq VAR_RESULT, NO, VermilionCity_Gym_EventScript_LtSurgeRematchDeclined
 @ Jason 2026-12-09: rematch any time after the first Champion win; every time ask KANTO team (yes) or MIXED team (no).
 @ Both scale to the current level cap. Nothing here gates the League or sets a flag another system reads.
-	msgbox VermilionCity_Gym_Text_LtSurgeRematchChoice, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, NO, VermilionCity_Gym_EventScript_LtSurgeRematchMixed
+	message VermilionCity_Gym_Text_LtSurgeRematchChoice
+	waitmessage
+	multichoice 0, 0, MULTICHOICE_REMATCH_TEAM, FALSE   @ KANTO / MIXED (Jason 2026-12-10)
+	goto_if_eq VAR_RESULT, SCR_MENU_CANCEL, VermilionCity_Gym_EventScript_LtSurgeRematchDeclined
+	goto_if_eq VAR_RESULT, 1, VermilionCity_Gym_EventScript_LtSurgeRematchMixed
 	cleartrainerflag TRAINER_LEADER_LT_SURGE_REMATCH
 	trainerbattle_no_intro TRAINER_LEADER_LT_SURGE_REMATCH, VermilionCity_Gym_Text_LtSurgeRematchDefeat
 	msgbox VermilionCity_Gym_Text_LtSurgeRematchPost

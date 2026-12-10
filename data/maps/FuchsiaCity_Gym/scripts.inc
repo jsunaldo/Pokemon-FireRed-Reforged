@@ -137,8 +137,11 @@ FuchsiaCity_Gym_EventScript_KogaRematch::
 	msgbox FuchsiaCity_Gym_Text_KogaRematchAsk, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, FuchsiaCity_Gym_EventScript_KogaRematchDeclined
 @ Unreachable postgame (Koga has left); kept consistent with the other gyms: KANTO team (yes) or MIXED team (no), no flags set.
-	msgbox FuchsiaCity_Gym_Text_KogaRematchChoice, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, NO, FuchsiaCity_Gym_EventScript_KogaRematchMixed
+	message FuchsiaCity_Gym_Text_KogaRematchChoice
+	waitmessage
+	multichoice 0, 0, MULTICHOICE_REMATCH_TEAM, FALSE   @ KANTO / MIXED (Jason 2026-12-10)
+	goto_if_eq VAR_RESULT, SCR_MENU_CANCEL, FuchsiaCity_Gym_EventScript_KogaRematchDeclined
+	goto_if_eq VAR_RESULT, 1, FuchsiaCity_Gym_EventScript_KogaRematchMixed
 	cleartrainerflag TRAINER_LEADER_KOGA_REMATCH
 	trainerbattle_no_intro TRAINER_LEADER_KOGA_REMATCH, FuchsiaCity_Gym_Text_KogaRematchDefeat
 	msgbox FuchsiaCity_Gym_Text_KogaRematchPost
@@ -167,8 +170,11 @@ FuchsiaCity_Gym_EventScript_JanineLeader::
 	faceplayer
 	msgbox FuchsiaCity_Gym_Text_JanineRematchAsk, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, FuchsiaCity_Gym_EventScript_JanineRematchNo
-	msgbox FuchsiaCity_Gym_Text_JanineRematchChoice, MSGBOX_YESNO   @ yes = KANTO team, no = MIXED team (Jason 2026-12-09)
-	goto_if_eq VAR_RESULT, NO, FuchsiaCity_Gym_EventScript_JanineRematchMixed
+	message FuchsiaCity_Gym_Text_JanineRematchChoice
+	waitmessage
+	multichoice 0, 0, MULTICHOICE_REMATCH_TEAM, FALSE   @ KANTO / MIXED (Jason 2026-12-10)
+	goto_if_eq VAR_RESULT, SCR_MENU_CANCEL, FuchsiaCity_Gym_EventScript_JanineRematchNo
+	goto_if_eq VAR_RESULT, 1, FuchsiaCity_Gym_EventScript_JanineRematchMixed
 	cleartrainerflag TRAINER_JANINE_G12
 	trainerbattle_no_intro TRAINER_JANINE_G12, FuchsiaCity_Gym_Text_JanineRematchDefeat
 	msgbox FuchsiaCity_Gym_Text_JanineRematchPost

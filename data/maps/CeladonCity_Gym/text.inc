@@ -170,6 +170,4 @@ CeladonCity_Gym_Text_ErikaRematchNo::
 	.string "too long, CHAMPION.$"
 
 CeladonCity_Gym_Text_ErikaRematchChoice::
-	.string "Which team shall I use?\p"
-	.string "YES: my KANTO team.\n"
-	.string "NO: my MIXED team.$"
+	.string "Which team shall I use?$"

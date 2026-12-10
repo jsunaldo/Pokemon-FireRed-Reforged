@@ -158,6 +158,4 @@ VermilionCity_Gym_Text_LtSurgeRematchNo::
 	.string "too long, CHAMPION.$"
 
 VermilionCity_Gym_Text_LtSurgeRematchChoice::
-	.string "Which team shall I use?\p"
-	.string "YES: my KANTO team.\n"
-	.string "NO: my MIXED team.$"
+	.string "Which team shall I use?$"

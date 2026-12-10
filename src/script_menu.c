@@ -706,6 +706,9 @@ static const struct MenuAction sMultichoiceList_Np2BrineyR109[] = { { sText_Np2R
 static const u8 sText_JohtoTutorFlamethrower[] = _("FLAMETHROWER");
 static const u8 sText_JohtoTutorThunderbolt[] = _("THUNDERBOLT");
 static const u8 sText_JohtoTutorIceBeam[] = _("ICE BEAM");
+static const u8 sText_RematchKanto[] = _("KANTO");
+static const u8 sText_RematchMixed[] = _("MIXED");
+static const struct MenuAction sMultichoiceList_RematchTeam[] = { { sText_RematchKanto }, { sText_RematchMixed } };
 static const struct MenuAction sMultichoiceList_JohtoTutor[] = { { sText_JohtoTutorFlamethrower }, { sText_JohtoTutorThunderbolt }, { sText_JohtoTutorIceBeam }, { sText_Np2Cancel } };
 
 static const struct MultichoiceListStruct sMultichoiceLists[] = {
@@ -800,6 +803,7 @@ static const struct MultichoiceListStruct sMultichoiceLists[] = {
     [MULTICHOICE_NP2_BRINEY_DEWFORD] = MULTICHOICE(sMultichoiceList_Np2BrineyDewford),
     [MULTICHOICE_NP2_BRINEY_R109] = MULTICHOICE(sMultichoiceList_Np2BrineyR109),
     [MULTICHOICE_JOHTO_TUTOR] = MULTICHOICE(sMultichoiceList_JohtoTutor),
+    [MULTICHOICE_REMATCH_TEAM] = MULTICHOICE(sMultichoiceList_RematchTeam),
 };
 
 // From Cool to Berries goes unused

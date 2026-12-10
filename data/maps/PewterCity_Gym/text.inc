@@ -150,6 +150,4 @@ PewterCity_Gym_Text_BrockRematchNo::
 	.string "too long, CHAMPION.$"
 
 PewterCity_Gym_Text_BrockRematchChoice::
-	.string "Which team shall I use?\p"
-	.string "YES: my KANTO team.\n"
-	.string "NO: my MIXED team.$"
+	.string "Which team shall I use?$"

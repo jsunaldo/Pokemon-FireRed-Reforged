@@ -117,6 +117,8 @@
 
 #define MULTICHOICE_JOHTO_TUTOR                               143 // Goldenrod City move tutor: Flamethrower / Thunderbolt / Ice Beam / Cancel
 
+#define MULTICHOICE_REMATCH_TEAM                              144 // Kanto gym leader rematch: KANTO / MIXED
+
 #define MULTICHOICE_NONE                                      255
 
 #define LISTMENU_BADGES                    0

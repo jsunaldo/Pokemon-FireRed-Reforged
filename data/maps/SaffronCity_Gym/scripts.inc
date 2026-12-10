@@ -126,8 +126,11 @@ SaffronCity_Gym_EventScript_SabrinaRematch::
 	goto_if_eq VAR_RESULT, NO, SaffronCity_Gym_EventScript_SabrinaRematchDeclined
 @ Jason 2026-12-09: rematch any time after the first Champion win; every time ask KANTO team (yes) or MIXED team (no).
 @ Both scale to the current level cap. Nothing here gates the League or sets a flag another system reads.
-	msgbox SaffronCity_Gym_Text_SabrinaRematchChoice, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, NO, SaffronCity_Gym_EventScript_SabrinaRematchMixed
+	message SaffronCity_Gym_Text_SabrinaRematchChoice
+	waitmessage
+	multichoice 0, 0, MULTICHOICE_REMATCH_TEAM, FALSE   @ KANTO / MIXED (Jason 2026-12-10)
+	goto_if_eq VAR_RESULT, SCR_MENU_CANCEL, SaffronCity_Gym_EventScript_SabrinaRematchDeclined
+	goto_if_eq VAR_RESULT, 1, SaffronCity_Gym_EventScript_SabrinaRematchMixed
 	cleartrainerflag TRAINER_LEADER_SABRINA_REMATCH
 	trainerbattle_no_intro TRAINER_LEADER_SABRINA_REMATCH, SaffronCity_Gym_Text_SabrinaRematchDefeat
 	msgbox SaffronCity_Gym_Text_SabrinaRematchPost

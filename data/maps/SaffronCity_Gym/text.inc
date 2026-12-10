@@ -178,6 +178,4 @@ SaffronCity_Gym_Text_SabrinaRematchNo::
 	.string "too long, CHAMPION.$"
 
 SaffronCity_Gym_Text_SabrinaRematchChoice::
-	.string "Which team shall I use?\p"
-	.string "YES: my KANTO team.\n"
-	.string "NO: my MIXED team.$"
+	.string "Which team shall I use?$"

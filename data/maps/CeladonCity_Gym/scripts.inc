@@ -115,8 +115,11 @@ CeladonCity_Gym_EventScript_ErikaRematch::
 	goto_if_eq VAR_RESULT, NO, CeladonCity_Gym_EventScript_ErikaRematchDeclined
 @ Jason 2026-12-09: rematch any time after the first Champion win; every time ask KANTO team (yes) or MIXED team (no).
 @ Both scale to the current level cap. Nothing here gates the League or sets a flag another system reads.
-	msgbox CeladonCity_Gym_Text_ErikaRematchChoice, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, NO, CeladonCity_Gym_EventScript_ErikaRematchMixed
+	message CeladonCity_Gym_Text_ErikaRematchChoice
+	waitmessage
+	multichoice 0, 0, MULTICHOICE_REMATCH_TEAM, FALSE   @ KANTO / MIXED (Jason 2026-12-10)
+	goto_if_eq VAR_RESULT, SCR_MENU_CANCEL, CeladonCity_Gym_EventScript_ErikaRematchDeclined
+	goto_if_eq VAR_RESULT, 1, CeladonCity_Gym_EventScript_ErikaRematchMixed
 	cleartrainerflag TRAINER_LEADER_ERIKA_REMATCH
 	trainerbattle_no_intro TRAINER_LEADER_ERIKA_REMATCH, CeladonCity_Gym_Text_ErikaRematchDefeat
 	msgbox CeladonCity_Gym_Text_ErikaRematchPost

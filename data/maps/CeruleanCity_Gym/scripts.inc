@@ -75,8 +75,11 @@ CeruleanCity_Gym_EventScript_MistyRematch::
 	goto_if_eq VAR_RESULT, NO, CeruleanCity_Gym_EventScript_MistyRematchDeclined
 @ Jason 2026-12-09: rematch any time after the first Champion win; every time ask KANTO team (yes) or MIXED team (no).
 @ Both scale to the current level cap. Nothing here gates the League or sets a flag another system reads.
-	msgbox CeruleanCity_Gym_Text_MistyRematchChoice, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, NO, CeruleanCity_Gym_EventScript_MistyRematchMixed
+	message CeruleanCity_Gym_Text_MistyRematchChoice
+	waitmessage
+	multichoice 0, 0, MULTICHOICE_REMATCH_TEAM, FALSE   @ KANTO / MIXED (Jason 2026-12-10)
+	goto_if_eq VAR_RESULT, SCR_MENU_CANCEL, CeruleanCity_Gym_EventScript_MistyRematchDeclined
+	goto_if_eq VAR_RESULT, 1, CeruleanCity_Gym_EventScript_MistyRematchMixed
 	cleartrainerflag TRAINER_LEADER_MISTY_REMATCH
 	trainerbattle_no_intro TRAINER_LEADER_MISTY_REMATCH, CeruleanCity_Gym_Text_MistyRematchDefeat
 	msgbox CeruleanCity_Gym_Text_MistyRematchPost

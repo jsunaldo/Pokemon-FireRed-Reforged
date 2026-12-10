@@ -37,8 +37,11 @@ ViridianCity_Gym_EventScript_GiovanniRematch::
 	msgbox ViridianCity_Gym_Text_GiovanniRematchAsk, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, ViridianCity_Gym_EventScript_GiovanniRematchDeclined
 @ Unreachable postgame (Giovanni has left); kept consistent with the other gyms: KANTO team (yes) or MIXED team (no), no flags set.
-	msgbox ViridianCity_Gym_Text_GiovanniRematchChoice, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, NO, ViridianCity_Gym_EventScript_GiovanniRematchMixed
+	message ViridianCity_Gym_Text_GiovanniRematchChoice
+	waitmessage
+	multichoice 0, 0, MULTICHOICE_REMATCH_TEAM, FALSE   @ KANTO / MIXED (Jason 2026-12-10)
+	goto_if_eq VAR_RESULT, SCR_MENU_CANCEL, ViridianCity_Gym_EventScript_GiovanniRematchDeclined
+	goto_if_eq VAR_RESULT, 1, ViridianCity_Gym_EventScript_GiovanniRematchMixed
 	cleartrainerflag TRAINER_LEADER_GIOVANNI_REMATCH
 	trainerbattle_no_intro TRAINER_LEADER_GIOVANNI_REMATCH, ViridianCity_Gym_Text_GiovanniRematchDefeat
 	msgbox ViridianCity_Gym_Text_GiovanniRematchPost
@@ -154,8 +157,11 @@ ViridianCity_Gym_EventScript_BlueLeader::
 	faceplayer
 	msgbox ViridianCity_Gym_Text_BlueRematchAsk, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, ViridianCity_Gym_EventScript_BlueRematchNo
-	msgbox ViridianCity_Gym_Text_BlueRematchChoice, MSGBOX_YESNO   @ yes = KANTO team, no = MIXED team (Jason 2026-12-09)
-	goto_if_eq VAR_RESULT, NO, ViridianCity_Gym_EventScript_BlueRematchMixed
+	message ViridianCity_Gym_Text_BlueRematchChoice
+	waitmessage
+	multichoice 0, 0, MULTICHOICE_REMATCH_TEAM, FALSE   @ KANTO / MIXED (Jason 2026-12-10)
+	goto_if_eq VAR_RESULT, SCR_MENU_CANCEL, ViridianCity_Gym_EventScript_BlueRematchNo
+	goto_if_eq VAR_RESULT, 1, ViridianCity_Gym_EventScript_BlueRematchMixed
 	cleartrainerflag TRAINER_BLUE_G12
 	trainerbattle_no_intro TRAINER_BLUE_G12, ViridianCity_Gym_Text_BlueRematchDefeat
 	msgbox ViridianCity_Gym_Text_BlueRematchPost

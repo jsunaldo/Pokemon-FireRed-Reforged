@@ -191,9 +191,7 @@ ViridianCity_Gym_Text_GiovanniRematchNo::
 	.string "ready to face me.$"
 
 ViridianCity_Gym_Text_GiovanniRematchChoice::
-	.string "Which team shall I use?\p"
-	.string "YES: my KANTO team.\n"
-	.string "NO: my MIXED team.$"
+	.string "Which team shall I use?$"
 
 ViridianCity_Gym_Text_BlueRematchAsk::
     .string "BLUE: Gramps' favorite ended up with\n"
@@ -202,9 +200,7 @@ ViridianCity_Gym_Text_BlueRematchAsk::
     .string "Come on, give me a real battle!$"
 
 ViridianCity_Gym_Text_BlueRematchChoice::
-	.string "Which team shall I use?\p"
-	.string "YES: my KANTO team.\n"
-	.string "NO: my MIXED team.$"
+	.string "Which team shall I use?$"
 
 ViridianCity_Gym_Text_BlueRematchDefeat::
     .string "What?! I lost again?$"

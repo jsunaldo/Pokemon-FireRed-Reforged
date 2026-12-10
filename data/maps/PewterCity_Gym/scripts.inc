@@ -90,8 +90,11 @@ PewterCity_Gym_EventScript_BrockRematch::
 	goto_if_eq VAR_RESULT, NO, PewterCity_Gym_EventScript_BrockRematchDeclined
 @ Jason 2026-12-09: rematch any time after the first Champion win; every time ask KANTO team (yes) or MIXED team (no).
 @ Both scale to the current level cap. Nothing here gates the League or sets a flag another system reads.
-	msgbox PewterCity_Gym_Text_BrockRematchChoice, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, NO, PewterCity_Gym_EventScript_BrockRematchMixed
+	message PewterCity_Gym_Text_BrockRematchChoice
+	waitmessage
+	multichoice 0, 0, MULTICHOICE_REMATCH_TEAM, FALSE   @ KANTO / MIXED (Jason 2026-12-10)
+	goto_if_eq VAR_RESULT, SCR_MENU_CANCEL, PewterCity_Gym_EventScript_BrockRematchDeclined
+	goto_if_eq VAR_RESULT, 1, PewterCity_Gym_EventScript_BrockRematchMixed
 	cleartrainerflag TRAINER_LEADER_BROCK_REMATCH
 	trainerbattle_no_intro TRAINER_LEADER_BROCK_REMATCH, PewterCity_Gym_Text_BrockRematchDefeat
 	msgbox PewterCity_Gym_Text_BrockRematchPost

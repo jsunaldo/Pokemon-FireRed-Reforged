@@ -192,9 +192,7 @@ FuchsiaCity_Gym_Text_KogaRematchNo::
 	.string "too long, CHAMPION.$"
 
 FuchsiaCity_Gym_Text_KogaRematchChoice::
-	.string "Which team shall I use?\p"
-	.string "YES: my KANTO team.\n"
-	.string "NO: my MIXED team.$"
+	.string "Which team shall I use?$"
 
 FuchsiaCity_Gym_Text_JanineRematchAsk::
     .string "JANINE: My father was called up\n"
@@ -204,9 +202,7 @@ FuchsiaCity_Gym_Text_JanineRematchAsk::
     .string "Shall we battle?$"
 
 FuchsiaCity_Gym_Text_JanineRematchChoice::
-	.string "Which team shall I use?\p"
-	.string "YES: my KANTO team.\n"
-	.string "NO: my MIXED team.$"
+	.string "Which team shall I use?$"
 
 FuchsiaCity_Gym_Text_JanineRematchDefeat::
     .string "I lost?\n"

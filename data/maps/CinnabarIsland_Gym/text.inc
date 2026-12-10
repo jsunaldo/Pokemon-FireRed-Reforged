@@ -208,6 +208,4 @@ CinnabarIsland_Gym_Text_BlaineRematchNo::
 	.string "too long, CHAMPION.$"
 
 CinnabarIsland_Gym_Text_BlaineRematchChoice::
-	.string "Which team shall I use?\p"
-	.string "YES: my KANTO team.\n"
-	.string "NO: my MIXED team.$"
+	.string "Which team shall I use?$"

@@ -110,6 +110,4 @@ CeruleanCity_Gym_Text_MistyRematchNo::
 	.string "too long, CHAMPION.$"
 
 CeruleanCity_Gym_Text_MistyRematchChoice::
-	.string "Which team shall I use?\p"
-	.string "YES: my KANTO team.\n"
-	.string "NO: my MIXED team.$"
+	.string "Which team shall I use?$"
