@@ -1125,10 +1125,10 @@
       "height": 1
     },
     {
-      "id": "MAPSEC_CHITIN_ISLE",
-      "name": "UNUSED",
-      "x": 7,
-      "y": 1,
+      "id": "MAPSEC_EMBEDDED_TOWER",
+      "name": "EMBEDDED TOWER",
+      "x": 1,
+      "y": 11,
       "width": 1,
       "height": 1
     },

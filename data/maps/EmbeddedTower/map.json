@@ -3,7 +3,7 @@
   "name": "EmbeddedTower",
   "layout": "LAYOUT_EMBEDDED_TOWER",
   "music": "MUS_HG_ROUTE47",
-  "region_map_section": "MAPSEC_TIN_TOWER",
+  "region_map_section": "MAPSEC_EMBEDDED_TOWER",
   "requires_flash": false,
   "allow_cycling": false,
   "allow_escaping": false,
@@ -13,7 +13,22 @@
   "weather": "WEATHER_SHADE",
   "floor_number": 0,
   "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
-  "object_events": [],
+  "object_events": [
+    {
+      "type": "object",
+      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "x": 14,
+      "y": 8,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 1,
+      "movement_range_y": 1,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "EmbeddedTower_EventScript_ItemSafariPass",
+      "flag": "FLAG_HIDE_SAFARI_PASS_BALL"
+    }
+  ],
   "bg_events": [],
   "coord_events": [],
   "warp_events": [
