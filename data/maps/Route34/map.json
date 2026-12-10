@@ -23,11 +23,6 @@
       "map": "MAP_ILEX_FOREST",
       "offset": 39,
       "direction": "down"
-    },
-    {
-      "map": "MAP_ILEX_FOREST",
-      "offset": 39,
-      "direction": "down"
     }
   ],
   "object_events": [

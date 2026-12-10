@@ -790,6 +790,30 @@ MauvilleCity_GameCorner_EventScript_SlotMachine11::
 	goto MauvilleCity_GameCorner_EventScript_SlotMachine
 	end
 
+MauvilleCity_GameCorner_EventScript_SlotMachineExtra0::
+	lockall
+	setvar VAR_0x8004, 12
+	goto MauvilleCity_GameCorner_EventScript_SlotMachine
+	end
+
+MauvilleCity_GameCorner_EventScript_SlotMachineExtra1::
+	lockall
+	setvar VAR_0x8004, 13
+	goto MauvilleCity_GameCorner_EventScript_SlotMachine
+	end
+
+MauvilleCity_GameCorner_EventScript_SlotMachineExtra2::
+	lockall
+	setvar VAR_0x8004, 14
+	goto MauvilleCity_GameCorner_EventScript_SlotMachine
+	end
+
+MauvilleCity_GameCorner_EventScript_SlotMachineExtra3::
+	lockall
+	setvar VAR_0x8004, 15
+	goto MauvilleCity_GameCorner_EventScript_SlotMachine
+	end
+
 MauvilleCity_GameCorner_Text_SlotMachineWantToPlay:
 	.string "Want to play the slot machine?$"
 

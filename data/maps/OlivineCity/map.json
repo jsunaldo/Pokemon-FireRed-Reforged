@@ -28,11 +28,6 @@
       "map": "MAP_OLIVINE_CITY_PORT_OUTSIDE",
       "offset": 5,
       "direction": "down"
-    },
-    {
-      "map": "MAP_OLIVINE_CITY_PORT_OUTSIDE",
-      "offset": 5,
-      "direction": "down"
     }
   ],
   "object_events": [

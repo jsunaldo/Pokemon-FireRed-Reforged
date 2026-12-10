@@ -23,11 +23,6 @@
       "map": "MAP_MT_SILVER_OUTSIDE",
       "offset": -6,
       "direction": "left"
-    },
-    {
-      "map": "MAP_MT_SILVER_OUTSIDE",
-      "offset": -6,
-      "direction": "left"
     }
   ],
   "object_events": [],
