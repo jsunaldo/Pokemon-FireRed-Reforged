@@ -1,0 +1,17350 @@
+{
+"crystal": {
+"const_name_mismatches": [
+[
+"FAST_SHIP_CABINS_NNW_NNE_NE",
+"FastShipCabins_NNW_NNE_NE"
+],
+[
+"FAST_SHIP_CABINS_SW_SSW_NW",
+"FastShipCabins_SW_SSW_NW"
+],
+[
+"FAST_SHIP_CABINS_SE_SSE_CAPTAINS_CABIN",
+"FastShipCabins_SE_SSE_CaptainsCabin"
+]
+],
+"contest": [
+[
+20,
+"CATERPIE",
+7,
+18
+],
+[
+20,
+"WEEDLE",
+7,
+18
+],
+[
+10,
+"METAPOD",
+9,
+18
+],
+[
+10,
+"KAKUNA",
+9,
+18
+],
+[
+5,
+"BUTTERFREE",
+12,
+15
+],
+[
+5,
+"BEEDRILL",
+12,
+15
+],
+[
+10,
+"VENONAT",
+10,
+16
+],
+[
+10,
+"PARAS",
+10,
+17
+],
+[
+5,
+"SCYTHER",
+13,
+14
+],
+[
+5,
+"PINSIR",
+13,
+14
+],
+[
+-1,
+"VENOMOTH",
+30,
+40
+]
+],
+"fish_group_order": [
+"FISHGROUP_SHORE",
+"FISHGROUP_OCEAN",
+"FISHGROUP_LAKE",
+"FISHGROUP_POND",
+"FISHGROUP_DRATINI",
+"FISHGROUP_QWILFISH_SWARM",
+"FISHGROUP_REMORAID_SWARM",
+"FISHGROUP_GYARADOS",
+"FISHGROUP_DRATINI_2",
+"FISHGROUP_WHIRLISLANDS",
+"FISHGROUP_QWILFISH",
+"FISHGROUP_REMORAID",
+"FISHGROUP_QWILFISH_NOSWARM"
+],
+"fish_groups": {
+"Dratini_2_Good": [
+[
+35,
+[
+"MAGIKARP",
+10
+]
+],
+[
+70,
+[
+"MAGIKARP",
+10
+]
+],
+[
+90,
+[
+"MAGIKARP",
+10
+]
+],
+[
+100,
+{
+"time_group": 16
+}
+]
+],
+"Dratini_2_Old": [
+[
+70,
+[
+"MAGIKARP",
+10
+]
+],
+[
+85,
+[
+"MAGIKARP",
+10
+]
+],
+[
+100,
+[
+"MAGIKARP",
+10
+]
+]
+],
+"Dratini_2_Super": [
+[
+40,
+[
+"MAGIKARP",
+10
+]
+],
+[
+70,
+{
+"time_group": 17
+}
+],
+[
+90,
+[
+"MAGIKARP",
+10
+]
+],
+[
+100,
+[
+"DRAGONAIR",
+10
+]
+]
+],
+"Dratini_Good": [
+[
+35,
+[
+"MAGIKARP",
+20
+]
+],
+[
+70,
+[
+"MAGIKARP",
+20
+]
+],
+[
+90,
+[
+"MAGIKARP",
+20
+]
+],
+[
+100,
+{
+"time_group": 8
+}
+]
+],
+"Dratini_Old": [
+[
+70,
+[
+"MAGIKARP",
+10
+]
+],
+[
+85,
+[
+"MAGIKARP",
+10
+]
+],
+[
+100,
+[
+"MAGIKARP",
+10
+]
+]
+],
+"Dratini_Super": [
+[
+40,
+[
+"MAGIKARP",
+40
+]
+],
+[
+70,
+{
+"time_group": 9
+}
+],
+[
+90,
+[
+"MAGIKARP",
+40
+]
+],
+[
+100,
+[
+"DRAGONAIR",
+40
+]
+]
+],
+"Gyarados_Good": [
+[
+35,
+[
+"MAGIKARP",
+20
+]
+],
+[
+70,
+[
+"MAGIKARP",
+20
+]
+],
+[
+90,
+[
+"MAGIKARP",
+20
+]
+],
+[
+100,
+{
+"time_group": 14
+}
+]
+],
+"Gyarados_Old": [
+[
+70,
+[
+"MAGIKARP",
+10
+]
+],
+[
+85,
+[
+"MAGIKARP",
+10
+]
+],
+[
+100,
+[
+"MAGIKARP",
+10
+]
+]
+],
+"Gyarados_Super": [
+[
+40,
+[
+"MAGIKARP",
+40
+]
+],
+[
+70,
+{
+"time_group": 15
+}
+],
+[
+90,
+[
+"MAGIKARP",
+40
+]
+],
+[
+100,
+[
+"MAGIKARP",
+40
+]
+]
+],
+"Lake_Good": [
+[
+35,
+[
+"MAGIKARP",
+20
+]
+],
+[
+70,
+[
+"GOLDEEN",
+20
+]
+],
+[
+90,
+[
+"GOLDEEN",
+20
+]
+],
+[
+100,
+{
+"time_group": 4
+}
+]
+],
+"Lake_Old": [
+[
+70,
+[
+"MAGIKARP",
+10
+]
+],
+[
+85,
+[
+"MAGIKARP",
+10
+]
+],
+[
+100,
+[
+"GOLDEEN",
+10
+]
+]
+],
+"Lake_Super": [
+[
+40,
+[
+"GOLDEEN",
+40
+]
+],
+[
+70,
+{
+"time_group": 5
+}
+],
+[
+90,
+[
+"MAGIKARP",
+40
+]
+],
+[
+100,
+[
+"SEAKING",
+40
+]
+]
+],
+"Ocean_Good": [
+[
+35,
+[
+"MAGIKARP",
+20
+]
+],
+[
+70,
+[
+"TENTACOOL",
+20
+]
+],
+[
+90,
+[
+"CHINCHOU",
+20
+]
+],
+[
+100,
+{
+"time_group": 2
+}
+]
+],
+"Ocean_Old": [
+[
+70,
+[
+"MAGIKARP",
+10
+]
+],
+[
+85,
+[
+"MAGIKARP",
+10
+]
+],
+[
+100,
+[
+"TENTACOOL",
+10
+]
+]
+],
+"Ocean_Super": [
+[
+40,
+[
+"CHINCHOU",
+40
+]
+],
+[
+70,
+{
+"time_group": 3
+}
+],
+[
+90,
+[
+"TENTACRUEL",
+40
+]
+],
+[
+100,
+[
+"LANTURN",
+40
+]
+]
+],
+"Pond_Good": [
+[
+35,
+[
+"MAGIKARP",
+20
+]
+],
+[
+70,
+[
+"POLIWAG",
+20
+]
+],
+[
+90,
+[
+"POLIWAG",
+20
+]
+],
+[
+100,
+{
+"time_group": 6
+}
+]
+],
+"Pond_Old": [
+[
+70,
+[
+"MAGIKARP",
+10
+]
+],
+[
+85,
+[
+"MAGIKARP",
+10
+]
+],
+[
+100,
+[
+"POLIWAG",
+10
+]
+]
+],
+"Pond_Super": [
+[
+40,
+[
+"POLIWAG",
+40
+]
+],
+[
+70,
+{
+"time_group": 7
+}
+],
+[
+90,
+[
+"MAGIKARP",
+40
+]
+],
+[
+100,
+[
+"POLIWAG",
+40
+]
+]
+],
+"Qwilfish_Good": [
+[
+35,
+[
+"MAGIKARP",
+20
+]
+],
+[
+70,
+[
+"TENTACOOL",
+20
+]
+],
+[
+90,
+[
+"TENTACOOL",
+20
+]
+],
+[
+100,
+{
+"time_group": 20
+}
+]
+],
+"Qwilfish_NoSwarm_Good": [],
+"Qwilfish_NoSwarm_Old": [],
+"Qwilfish_NoSwarm_Super": [],
+"Qwilfish_Old": [
+[
+70,
+[
+"MAGIKARP",
+10
+]
+],
+[
+85,
+[
+"MAGIKARP",
+10
+]
+],
+[
+100,
+[
+"TENTACOOL",
+10
+]
+]
+],
+"Qwilfish_Super": [
+[
+40,
+[
+"TENTACOOL",
+40
+]
+],
+[
+70,
+{
+"time_group": 21
+}
+],
+[
+90,
+[
+"MAGIKARP",
+40
+]
+],
+[
+100,
+[
+"QWILFISH",
+40
+]
+]
+],
+"Qwilfish_Swarm_Good": [
+[
+35,
+[
+"MAGIKARP",
+20
+]
+],
+[
+70,
+[
+"QWILFISH",
+20
+]
+],
+[
+90,
+[
+"QWILFISH",
+20
+]
+],
+[
+100,
+{
+"time_group": 10
+}
+]
+],
+"Qwilfish_Swarm_Old": [
+[
+70,
+[
+"MAGIKARP",
+5
+]
+],
+[
+85,
+[
+"MAGIKARP",
+5
+]
+],
+[
+100,
+[
+"QWILFISH",
+5
+]
+]
+],
+"Qwilfish_Swarm_Super": [
+[
+40,
+[
+"QWILFISH",
+40
+]
+],
+[
+70,
+{
+"time_group": 11
+}
+],
+[
+90,
+[
+"QWILFISH",
+40
+]
+],
+[
+100,
+[
+"QWILFISH",
+40
+]
+]
+],
+"Remoraid_Good": [
+[
+35,
+[
+"MAGIKARP",
+20
+]
+],
+[
+70,
+[
+"POLIWAG",
+20
+]
+],
+[
+90,
+[
+"POLIWAG",
+20
+]
+],
+[
+100,
+{
+"time_group": 6
+}
+]
+],
+"Remoraid_Old": [
+[
+70,
+[
+"MAGIKARP",
+10
+]
+],
+[
+85,
+[
+"MAGIKARP",
+10
+]
+],
+[
+100,
+[
+"POLIWAG",
+10
+]
+]
+],
+"Remoraid_Super": [
+[
+40,
+[
+"POLIWAG",
+40
+]
+],
+[
+70,
+{
+"time_group": 7
+}
+],
+[
+90,
+[
+"MAGIKARP",
+40
+]
+],
+[
+100,
+[
+"REMORAID",
+40
+]
+]
+],
+"Remoraid_Swarm_Good": [
+[
+35,
+[
+"MAGIKARP",
+20
+]
+],
+[
+70,
+[
+"REMORAID",
+20
+]
+],
+[
+90,
+[
+"REMORAID",
+20
+]
+],
+[
+100,
+{
+"time_group": 12
+}
+]
+],
+"Remoraid_Swarm_Old": [
+[
+70,
+[
+"MAGIKARP",
+10
+]
+],
+[
+85,
+[
+"MAGIKARP",
+10
+]
+],
+[
+100,
+[
+"REMORAID",
+10
+]
+]
+],
+"Remoraid_Swarm_Super": [
+[
+40,
+[
+"REMORAID",
+40
+]
+],
+[
+70,
+{
+"time_group": 13
+}
+],
+[
+90,
+[
+"REMORAID",
+40
+]
+],
+[
+100,
+[
+"REMORAID",
+40
+]
+]
+],
+"Shore_Good": [
+[
+35,
+[
+"MAGIKARP",
+20
+]
+],
+[
+70,
+[
+"KRABBY",
+20
+]
+],
+[
+90,
+[
+"KRABBY",
+20
+]
+],
+[
+100,
+{
+"time_group": 0
+}
+]
+],
+"Shore_Old": [
+[
+70,
+[
+"MAGIKARP",
+10
+]
+],
+[
+85,
+[
+"MAGIKARP",
+10
+]
+],
+[
+100,
+[
+"KRABBY",
+10
+]
+]
+],
+"Shore_Super": [
+[
+40,
+[
+"KRABBY",
+40
+]
+],
+[
+70,
+{
+"time_group": 1
+}
+],
+[
+90,
+[
+"KRABBY",
+40
+]
+],
+[
+100,
+[
+"KINGLER",
+40
+]
+]
+],
+"WhirlIslands_Good": [
+[
+35,
+[
+"MAGIKARP",
+20
+]
+],
+[
+70,
+[
+"KRABBY",
+20
+]
+],
+[
+90,
+[
+"KRABBY",
+20
+]
+],
+[
+100,
+{
+"time_group": 18
+}
+]
+],
+"WhirlIslands_Old": [
+[
+70,
+[
+"MAGIKARP",
+10
+]
+],
+[
+85,
+[
+"MAGIKARP",
+10
+]
+],
+[
+100,
+[
+"KRABBY",
+10
+]
+]
+],
+"WhirlIslands_Super": [
+[
+40,
+[
+"KRABBY",
+40
+]
+],
+[
+70,
+{
+"time_group": 19
+}
+],
+[
+90,
+[
+"KINGLER",
+40
+]
+],
+[
+100,
+[
+"SEADRA",
+40
+]
+]
+]
+},
+"fish_map": {
+"AZALEA_GYM": "FISHGROUP_NONE",
+"AZALEA_MART": "FISHGROUP_NONE",
+"AZALEA_POKECENTER_1F": "FISHGROUP_NONE",
+"AZALEA_TOWN": "FISHGROUP_NONE",
+"BATTLE_TOWER_1F": "FISHGROUP_NONE",
+"BATTLE_TOWER_BATTLE_ROOM": "FISHGROUP_NONE",
+"BATTLE_TOWER_ELEVATOR": "FISHGROUP_NONE",
+"BATTLE_TOWER_HALLWAY": "FISHGROUP_NONE",
+"BATTLE_TOWER_OUTSIDE": "FISHGROUP_NONE",
+"BILLS_BROTHERS_HOUSE": "FISHGROUP_NONE",
+"BILLS_FAMILYS_HOUSE": "FISHGROUP_NONE",
+"BILLS_HOUSE": "FISHGROUP_NONE",
+"BLACKTHORN_CITY": "FISHGROUP_POND",
+"BLACKTHORN_DRAGON_SPEECH_HOUSE": "FISHGROUP_NONE",
+"BLACKTHORN_EMYS_HOUSE": "FISHGROUP_NONE",
+"BLACKTHORN_GYM_1F": "FISHGROUP_NONE",
+"BLACKTHORN_GYM_2F": "FISHGROUP_NONE",
+"BLACKTHORN_MART": "FISHGROUP_NONE",
+"BLACKTHORN_POKECENTER_1F": "FISHGROUP_NONE",
+"BLUES_HOUSE": "FISHGROUP_NONE",
+"BRUNOS_ROOM": "FISHGROUP_NONE",
+"BURNED_TOWER_1F": "FISHGROUP_SHORE",
+"BURNED_TOWER_B1F": "FISHGROUP_SHORE",
+"CELADON_CAFE": "FISHGROUP_NONE",
+"CELADON_CITY": "FISHGROUP_NONE",
+"CELADON_DEPT_STORE_1F": "FISHGROUP_NONE",
+"CELADON_DEPT_STORE_2F": "FISHGROUP_NONE",
+"CELADON_DEPT_STORE_3F": "FISHGROUP_NONE",
+"CELADON_DEPT_STORE_4F": "FISHGROUP_NONE",
+"CELADON_DEPT_STORE_5F": "FISHGROUP_NONE",
+"CELADON_DEPT_STORE_6F": "FISHGROUP_NONE",
+"CELADON_DEPT_STORE_ELEVATOR": "FISHGROUP_NONE",
+"CELADON_GAME_CORNER": "FISHGROUP_NONE",
+"CELADON_GAME_CORNER_PRIZE_ROOM": "FISHGROUP_NONE",
+"CELADON_GYM": "FISHGROUP_NONE",
+"CELADON_MANSION_1F": "FISHGROUP_NONE",
+"CELADON_MANSION_2F": "FISHGROUP_NONE",
+"CELADON_MANSION_3F": "FISHGROUP_NONE",
+"CELADON_MANSION_ROOF": "FISHGROUP_NONE",
+"CELADON_MANSION_ROOF_HOUSE": "FISHGROUP_NONE",
+"CELADON_POKECENTER_1F": "FISHGROUP_NONE",
+"CELADON_POKECENTER_2F_BETA": "FISHGROUP_NONE",
+"CERULEAN_CITY": "FISHGROUP_NONE",
+"CERULEAN_GYM": "FISHGROUP_NONE",
+"CERULEAN_GYM_BADGE_SPEECH_HOUSE": "FISHGROUP_NONE",
+"CERULEAN_MART": "FISHGROUP_NONE",
+"CERULEAN_POKECENTER_1F": "FISHGROUP_NONE",
+"CERULEAN_POKECENTER_2F_BETA": "FISHGROUP_NONE",
+"CERULEAN_POLICE_STATION": "FISHGROUP_NONE",
+"CERULEAN_TRADE_SPEECH_HOUSE": "FISHGROUP_NONE",
+"CHARCOAL_KILN": "FISHGROUP_NONE",
+"CHERRYGROVE_CITY": "FISHGROUP_SHORE",
+"CHERRYGROVE_EVOLUTION_SPEECH_HOUSE": "FISHGROUP_NONE",
+"CHERRYGROVE_GYM_SPEECH_HOUSE": "FISHGROUP_NONE",
+"CHERRYGROVE_MART": "FISHGROUP_NONE",
+"CHERRYGROVE_POKECENTER_1F": "FISHGROUP_NONE",
+"CIANWOOD_CITY": "FISHGROUP_SHORE",
+"CIANWOOD_GYM": "FISHGROUP_NONE",
+"CIANWOOD_LUGIA_SPEECH_HOUSE": "FISHGROUP_NONE",
+"CIANWOOD_PHARMACY": "FISHGROUP_NONE",
+"CIANWOOD_PHOTO_STUDIO": "FISHGROUP_NONE",
+"CIANWOOD_POKECENTER_1F": "FISHGROUP_NONE",
+"CINNABAR_ISLAND": "FISHGROUP_OCEAN",
+"CINNABAR_POKECENTER_1F": "FISHGROUP_NONE",
+"CINNABAR_POKECENTER_2F_BETA": "FISHGROUP_NONE",
+"COLOSSEUM": "FISHGROUP_NONE",
+"COPYCATS_HOUSE_1F": "FISHGROUP_NONE",
+"COPYCATS_HOUSE_2F": "FISHGROUP_NONE",
+"DANCE_THEATRE": "FISHGROUP_NONE",
+"DARK_CAVE_BLACKTHORN_ENTRANCE": "FISHGROUP_LAKE",
+"DARK_CAVE_VIOLET_ENTRANCE": "FISHGROUP_LAKE",
+"DAY_CARE": "FISHGROUP_NONE",
+"DAY_OF_WEEK_SIBLINGS_HOUSE": "FISHGROUP_NONE",
+"DIGLETTS_CAVE": "FISHGROUP_NONE",
+"DRAGONS_DEN_1F": "FISHGROUP_DRATINI",
+"DRAGONS_DEN_B1F": "FISHGROUP_DRATINI",
+"DRAGON_SHRINE": "FISHGROUP_NONE",
+"EARLS_POKEMON_ACADEMY": "FISHGROUP_NONE",
+"ECRUTEAK_CITY": "FISHGROUP_POND",
+"ECRUTEAK_GYM": "FISHGROUP_NONE",
+"ECRUTEAK_ITEMFINDER_HOUSE": "FISHGROUP_NONE",
+"ECRUTEAK_LUGIA_SPEECH_HOUSE": "FISHGROUP_NONE",
+"ECRUTEAK_MART": "FISHGROUP_NONE",
+"ECRUTEAK_POKECENTER_1F": "FISHGROUP_NONE",
+"ECRUTEAK_TIN_TOWER_ENTRANCE": "FISHGROUP_NONE",
+"ELMS_HOUSE": "FISHGROUP_NONE",
+"ELMS_LAB": "FISHGROUP_NONE",
+"FAST_SHIP_1F": "FISHGROUP_NONE",
+"FAST_SHIP_B1F": "FISHGROUP_NONE",
+"FAST_SHIP_CABINS_NNW_NNE_NE": "FISHGROUP_NONE",
+"FAST_SHIP_CABINS_SE_SSE_CAPTAINS_CABIN": "FISHGROUP_NONE",
+"FAST_SHIP_CABINS_SW_SSW_NW": "FISHGROUP_NONE",
+"FIGHTING_DOJO": "FISHGROUP_NONE",
+"FUCHSIA_CITY": "FISHGROUP_GYARADOS",
+"FUCHSIA_GYM": "FISHGROUP_NONE",
+"FUCHSIA_MART": "FISHGROUP_NONE",
+"FUCHSIA_POKECENTER_1F": "FISHGROUP_NONE",
+"FUCHSIA_POKECENTER_2F_BETA": "FISHGROUP_NONE",
+"GOLDENROD_BIKE_SHOP": "FISHGROUP_NONE",
+"GOLDENROD_CITY": "FISHGROUP_NONE",
+"GOLDENROD_DEPT_STORE_1F": "FISHGROUP_NONE",
+"GOLDENROD_DEPT_STORE_2F": "FISHGROUP_NONE",
+"GOLDENROD_DEPT_STORE_3F": "FISHGROUP_NONE",
+"GOLDENROD_DEPT_STORE_4F": "FISHGROUP_NONE",
+"GOLDENROD_DEPT_STORE_5F": "FISHGROUP_NONE",
+"GOLDENROD_DEPT_STORE_6F": "FISHGROUP_NONE",
+"GOLDENROD_DEPT_STORE_B1F": "FISHGROUP_NONE",
+"GOLDENROD_DEPT_STORE_ELEVATOR": "FISHGROUP_NONE",
+"GOLDENROD_DEPT_STORE_ROOF": "FISHGROUP_NONE",
+"GOLDENROD_FLOWER_SHOP": "FISHGROUP_NONE",
+"GOLDENROD_GAME_CORNER": "FISHGROUP_NONE",
+"GOLDENROD_GYM": "FISHGROUP_NONE",
+"GOLDENROD_HAPPINESS_RATER": "FISHGROUP_NONE",
+"GOLDENROD_MAGNET_TRAIN_STATION": "FISHGROUP_NONE",
+"GOLDENROD_NAME_RATER": "FISHGROUP_NONE",
+"GOLDENROD_POKECENTER_1F": "FISHGROUP_NONE",
+"GOLDENROD_PP_SPEECH_HOUSE": "FISHGROUP_NONE",
+"GOLDENROD_UNDERGROUND": "FISHGROUP_NONE",
+"GOLDENROD_UNDERGROUND_SWITCH_ROOM_ENTRANCES": "FISHGROUP_NONE",
+"GOLDENROD_UNDERGROUND_WAREHOUSE": "FISHGROUP_NONE",
+"GUIDE_GENTS_HOUSE": "FISHGROUP_NONE",
+"HALL_OF_FAME": "FISHGROUP_NONE",
+"ICE_PATH_1F": "FISHGROUP_DRATINI",
+"ICE_PATH_B1F": "FISHGROUP_DRATINI",
+"ICE_PATH_B2F_BLACKTHORN_SIDE": "FISHGROUP_DRATINI",
+"ICE_PATH_B2F_MAHOGANY_SIDE": "FISHGROUP_DRATINI",
+"ICE_PATH_B3F": "FISHGROUP_DRATINI",
+"ILEX_FOREST": "FISHGROUP_POND",
+"ILEX_FOREST_AZALEA_GATE": "FISHGROUP_NONE",
+"INDIGO_PLATEAU_POKECENTER_1F": "FISHGROUP_NONE",
+"KARENS_ROOM": "FISHGROUP_NONE",
+"KOGAS_ROOM": "FISHGROUP_NONE",
+"KURTS_HOUSE": "FISHGROUP_NONE",
+"LAKE_OF_RAGE": "FISHGROUP_GYARADOS",
+"LAKE_OF_RAGE_HIDDEN_POWER_HOUSE": "FISHGROUP_NONE",
+"LAKE_OF_RAGE_MAGIKARP_HOUSE": "FISHGROUP_NONE",
+"LANCES_ROOM": "FISHGROUP_NONE",
+"LAVENDER_MART": "FISHGROUP_NONE",
+"LAVENDER_NAME_RATER": "FISHGROUP_NONE",
+"LAVENDER_POKECENTER_1F": "FISHGROUP_NONE",
+"LAVENDER_POKECENTER_2F_BETA": "FISHGROUP_NONE",
+"LAVENDER_SPEECH_HOUSE": "FISHGROUP_NONE",
+"LAVENDER_TOWN": "FISHGROUP_NONE",
+"LAV_RADIO_TOWER_1F": "FISHGROUP_NONE",
+"MAHOGANY_GYM": "FISHGROUP_NONE",
+"MAHOGANY_MART_1F": "FISHGROUP_NONE",
+"MAHOGANY_POKECENTER_1F": "FISHGROUP_NONE",
+"MAHOGANY_RED_GYARADOS_SPEECH_HOUSE": "FISHGROUP_NONE",
+"MAHOGANY_TOWN": "FISHGROUP_NONE",
+"MANIAS_HOUSE": "FISHGROUP_NONE",
+"MOBILE_BATTLE_ROOM": "FISHGROUP_NONE",
+"MOBILE_TRADE_ROOM": "FISHGROUP_NONE",
+"MOUNT_MOON": "FISHGROUP_NONE",
+"MOUNT_MOON_GIFT_SHOP": "FISHGROUP_NONE",
+"MOUNT_MOON_SQUARE": "FISHGROUP_NONE",
+"MOUNT_MORTAR_1F_INSIDE": "FISHGROUP_LAKE",
+"MOUNT_MORTAR_1F_OUTSIDE": "FISHGROUP_LAKE",
+"MOUNT_MORTAR_2F_INSIDE": "FISHGROUP_LAKE",
+"MOUNT_MORTAR_B1F": "FISHGROUP_LAKE",
+"MOVE_DELETERS_HOUSE": "FISHGROUP_NONE",
+"MR_FUJIS_HOUSE": "FISHGROUP_NONE",
+"MR_POKEMONS_HOUSE": "FISHGROUP_NONE",
+"MR_PSYCHICS_HOUSE": "FISHGROUP_NONE",
+"NATIONAL_PARK": "FISHGROUP_SHORE",
+"NATIONAL_PARK_BUG_CONTEST": "FISHGROUP_SHORE",
+"NEW_BARK_TOWN": "FISHGROUP_OCEAN",
+"OAKS_LAB": "FISHGROUP_NONE",
+"OLIVINE_CAFE": "FISHGROUP_NONE",
+"OLIVINE_CITY": "FISHGROUP_SHORE",
+"OLIVINE_GOOD_ROD_HOUSE": "FISHGROUP_NONE",
+"OLIVINE_GYM": "FISHGROUP_NONE",
+"OLIVINE_HOUSE_BETA": "FISHGROUP_NONE",
+"OLIVINE_LIGHTHOUSE_1F": "FISHGROUP_NONE",
+"OLIVINE_LIGHTHOUSE_2F": "FISHGROUP_NONE",
+"OLIVINE_LIGHTHOUSE_3F": "FISHGROUP_NONE",
+"OLIVINE_LIGHTHOUSE_4F": "FISHGROUP_NONE",
+"OLIVINE_LIGHTHOUSE_5F": "FISHGROUP_NONE",
+"OLIVINE_LIGHTHOUSE_6F": "FISHGROUP_NONE",
+"OLIVINE_MART": "FISHGROUP_NONE",
+"OLIVINE_POKECENTER_1F": "FISHGROUP_NONE",
+"OLIVINE_PORT": "FISHGROUP_OCEAN",
+"OLIVINE_PORT_PASSAGE": "FISHGROUP_NONE",
+"OLIVINE_PUNISHMENT_SPEECH_HOUSE": "FISHGROUP_NONE",
+"OLIVINE_TIMS_HOUSE": "FISHGROUP_NONE",
+"PALLET_TOWN": "FISHGROUP_OCEAN",
+"PEWTER_CITY": "FISHGROUP_NONE",
+"PEWTER_GYM": "FISHGROUP_NONE",
+"PEWTER_MART": "FISHGROUP_NONE",
+"PEWTER_NIDORAN_SPEECH_HOUSE": "FISHGROUP_NONE",
+"PEWTER_POKECENTER_1F": "FISHGROUP_NONE",
+"PEWTER_POKECENTER_2F_BETA": "FISHGROUP_NONE",
+"PEWTER_SNOOZE_SPEECH_HOUSE": "FISHGROUP_NONE",
+"PLAYERS_HOUSE_1F": "FISHGROUP_NONE",
+"PLAYERS_HOUSE_2F": "FISHGROUP_NONE",
+"PLAYERS_NEIGHBORS_HOUSE": "FISHGROUP_NONE",
+"POKECENTER_2F": "FISHGROUP_NONE",
+"POKECOM_CENTER_ADMIN_OFFICE_MOBILE": "FISHGROUP_NONE",
+"POKEMON_FAN_CLUB": "FISHGROUP_NONE",
+"POKE_SEERS_HOUSE": "FISHGROUP_NONE",
+"POWER_PLANT": "FISHGROUP_NONE",
+"RADIO_TOWER_1F": "FISHGROUP_SHORE",
+"RADIO_TOWER_2F": "FISHGROUP_SHORE",
+"RADIO_TOWER_3F": "FISHGROUP_SHORE",
+"RADIO_TOWER_4F": "FISHGROUP_SHORE",
+"RADIO_TOWER_5F": "FISHGROUP_SHORE",
+"REDS_HOUSE_1F": "FISHGROUP_NONE",
+"REDS_HOUSE_2F": "FISHGROUP_NONE",
+"ROCK_TUNNEL_1F": "FISHGROUP_NONE",
+"ROCK_TUNNEL_B1F": "FISHGROUP_NONE",
+"ROUTE_1": "FISHGROUP_NONE",
+"ROUTE_10_NORTH": "FISHGROUP_LAKE",
+"ROUTE_10_POKECENTER_1F": "FISHGROUP_NONE",
+"ROUTE_10_POKECENTER_2F_BETA": "FISHGROUP_NONE",
+"ROUTE_10_SOUTH": "FISHGROUP_LAKE",
+"ROUTE_11": "FISHGROUP_NONE",
+"ROUTE_12": "FISHGROUP_QWILFISH_NO_SWARM",
+"ROUTE_12_SUPER_ROD_HOUSE": "FISHGROUP_NONE",
+"ROUTE_13": "FISHGROUP_QWILFISH_NO_SWARM",
+"ROUTE_14": "FISHGROUP_NONE",
+"ROUTE_15": "FISHGROUP_NONE",
+"ROUTE_15_FUCHSIA_GATE": "FISHGROUP_NONE",
+"ROUTE_16": "FISHGROUP_NONE",
+"ROUTE_16_FUCHSIA_SPEECH_HOUSE": "FISHGROUP_NONE",
+"ROUTE_16_GATE": "FISHGROUP_NONE",
+"ROUTE_17": "FISHGROUP_NONE",
+"ROUTE_17_ROUTE_18_GATE": "FISHGROUP_NONE",
+"ROUTE_18": "FISHGROUP_NONE",
+"ROUTE_19": "FISHGROUP_SHORE",
+"ROUTE_19_FUCHSIA_GATE": "FISHGROUP_NONE",
+"ROUTE_2": "FISHGROUP_NONE",
+"ROUTE_20": "FISHGROUP_OCEAN",
+"ROUTE_21": "FISHGROUP_OCEAN",
+"ROUTE_22": "FISHGROUP_POND",
+"ROUTE_23": "FISHGROUP_NONE",
+"ROUTE_24": "FISHGROUP_LAKE",
+"ROUTE_25": "FISHGROUP_LAKE",
+"ROUTE_26": "FISHGROUP_OCEAN",
+"ROUTE_26_HEAL_HOUSE": "FISHGROUP_NONE",
+"ROUTE_27": "FISHGROUP_OCEAN",
+"ROUTE_27_SANDSTORM_HOUSE": "FISHGROUP_NONE",
+"ROUTE_28": "FISHGROUP_POND",
+"ROUTE_28_STEEL_WING_HOUSE": "FISHGROUP_NONE",
+"ROUTE_29": "FISHGROUP_NONE",
+"ROUTE_29_ROUTE_46_GATE": "FISHGROUP_NONE",
+"ROUTE_2_GATE": "FISHGROUP_NONE",
+"ROUTE_2_NUGGET_HOUSE": "FISHGROUP_NONE",
+"ROUTE_3": "FISHGROUP_NONE",
+"ROUTE_30": "FISHGROUP_POND",
+"ROUTE_30_BERRY_HOUSE": "FISHGROUP_NONE",
+"ROUTE_31": "FISHGROUP_POND",
+"ROUTE_31_VIOLET_GATE": "FISHGROUP_NONE",
+"ROUTE_32": "FISHGROUP_QWILFISH",
+"ROUTE_32_POKECENTER_1F": "FISHGROUP_NONE",
+"ROUTE_32_RUINS_OF_ALPH_GATE": "FISHGROUP_NONE",
+"ROUTE_33": "FISHGROUP_NONE",
+"ROUTE_34": "FISHGROUP_SHORE",
+"ROUTE_34_ILEX_FOREST_GATE": "FISHGROUP_NONE",
+"ROUTE_35": "FISHGROUP_POND",
+"ROUTE_35_GOLDENROD_GATE": "FISHGROUP_NONE",
+"ROUTE_35_NATIONAL_PARK_GATE": "FISHGROUP_NONE",
+"ROUTE_36": "FISHGROUP_NONE",
+"ROUTE_36_NATIONAL_PARK_GATE": "FISHGROUP_NONE",
+"ROUTE_36_RUINS_OF_ALPH_GATE": "FISHGROUP_NONE",
+"ROUTE_37": "FISHGROUP_NONE",
+"ROUTE_38": "FISHGROUP_NONE",
+"ROUTE_38_ECRUTEAK_GATE": "FISHGROUP_NONE",
+"ROUTE_39": "FISHGROUP_NONE",
+"ROUTE_39_BARN": "FISHGROUP_NONE",
+"ROUTE_39_FARMHOUSE": "FISHGROUP_NONE",
+"ROUTE_4": "FISHGROUP_NONE",
+"ROUTE_40": "FISHGROUP_SHORE",
+"ROUTE_40_BATTLE_TOWER_GATE": "FISHGROUP_NONE",
+"ROUTE_41": "FISHGROUP_OCEAN",
+"ROUTE_42": "FISHGROUP_LAKE",
+"ROUTE_42_ECRUTEAK_GATE": "FISHGROUP_NONE",
+"ROUTE_43": "FISHGROUP_POND",
+"ROUTE_43_GATE": "FISHGROUP_NONE",
+"ROUTE_43_MAHOGANY_GATE": "FISHGROUP_NONE",
+"ROUTE_44": "FISHGROUP_REMORAID",
+"ROUTE_45": "FISHGROUP_DRATINI_2",
+"ROUTE_46": "FISHGROUP_NONE",
+"ROUTE_5": "FISHGROUP_NONE",
+"ROUTE_5_CLEANSE_TAG_HOUSE": "FISHGROUP_NONE",
+"ROUTE_5_SAFFRON_GATE": "FISHGROUP_NONE",
+"ROUTE_5_UNDERGROUND_PATH_ENTRANCE": "FISHGROUP_NONE",
+"ROUTE_6": "FISHGROUP_POND",
+"ROUTE_6_SAFFRON_GATE": "FISHGROUP_NONE",
+"ROUTE_6_UNDERGROUND_PATH_ENTRANCE": "FISHGROUP_NONE",
+"ROUTE_7": "FISHGROUP_NONE",
+"ROUTE_7_SAFFRON_GATE": "FISHGROUP_NONE",
+"ROUTE_8": "FISHGROUP_NONE",
+"ROUTE_8_SAFFRON_GATE": "FISHGROUP_NONE",
+"ROUTE_9": "FISHGROUP_LAKE",
+"RUINS_OF_ALPH_AERODACTYL_CHAMBER": "FISHGROUP_NONE",
+"RUINS_OF_ALPH_AERODACTYL_ITEM_ROOM": "FISHGROUP_NONE",
+"RUINS_OF_ALPH_AERODACTYL_WORD_ROOM": "FISHGROUP_NONE",
+"RUINS_OF_ALPH_HO_OH_CHAMBER": "FISHGROUP_SHORE",
+"RUINS_OF_ALPH_HO_OH_ITEM_ROOM": "FISHGROUP_NONE",
+"RUINS_OF_ALPH_HO_OH_WORD_ROOM": "FISHGROUP_NONE",
+"RUINS_OF_ALPH_INNER_CHAMBER": "FISHGROUP_NONE",
+"RUINS_OF_ALPH_KABUTO_CHAMBER": "FISHGROUP_NONE",
+"RUINS_OF_ALPH_KABUTO_ITEM_ROOM": "FISHGROUP_NONE",
+"RUINS_OF_ALPH_KABUTO_WORD_ROOM": "FISHGROUP_NONE",
+"RUINS_OF_ALPH_OMANYTE_CHAMBER": "FISHGROUP_NONE",
+"RUINS_OF_ALPH_OMANYTE_ITEM_ROOM": "FISHGROUP_NONE",
+"RUINS_OF_ALPH_OMANYTE_WORD_ROOM": "FISHGROUP_NONE",
+"RUINS_OF_ALPH_OUTSIDE": "FISHGROUP_POND",
+"RUINS_OF_ALPH_RESEARCH_CENTER": "FISHGROUP_NONE",
+"SAFARI_ZONE_BETA": "FISHGROUP_NONE",
+"SAFARI_ZONE_FUCHSIA_GATE_BETA": "FISHGROUP_NONE",
+"SAFARI_ZONE_MAIN_OFFICE": "FISHGROUP_NONE",
+"SAFARI_ZONE_WARDENS_HOME": "FISHGROUP_NONE",
+"SAFFRON_CITY": "FISHGROUP_NONE",
+"SAFFRON_GYM": "FISHGROUP_NONE",
+"SAFFRON_MAGNET_TRAIN_STATION": "FISHGROUP_NONE",
+"SAFFRON_MART": "FISHGROUP_NONE",
+"SAFFRON_POKECENTER_1F": "FISHGROUP_NONE",
+"SAFFRON_POKECENTER_2F_BETA": "FISHGROUP_NONE",
+"SEAFOAM_GYM": "FISHGROUP_NONE",
+"SILPH_CO_1F": "FISHGROUP_NONE",
+"SILVER_CAVE_ITEM_ROOMS": "FISHGROUP_LAKE",
+"SILVER_CAVE_OUTSIDE": "FISHGROUP_POND",
+"SILVER_CAVE_POKECENTER_1F": "FISHGROUP_NONE",
+"SILVER_CAVE_ROOM_1": "FISHGROUP_LAKE",
+"SILVER_CAVE_ROOM_2": "FISHGROUP_LAKE",
+"SILVER_CAVE_ROOM_3": "FISHGROUP_LAKE",
+"SLOWPOKE_WELL_B1F": "FISHGROUP_LAKE",
+"SLOWPOKE_WELL_B2F": "FISHGROUP_LAKE",
+"SOUL_HOUSE": "FISHGROUP_NONE",
+"SPROUT_TOWER_1F": "FISHGROUP_SHORE",
+"SPROUT_TOWER_2F": "FISHGROUP_SHORE",
+"SPROUT_TOWER_3F": "FISHGROUP_SHORE",
+"TEAM_ROCKET_BASE_B1F": "FISHGROUP_NONE",
+"TEAM_ROCKET_BASE_B2F": "FISHGROUP_NONE",
+"TEAM_ROCKET_BASE_B3F": "FISHGROUP_NONE",
+"TIME_CAPSULE": "FISHGROUP_NONE",
+"TIN_TOWER_1F": "FISHGROUP_SHORE",
+"TIN_TOWER_2F": "FISHGROUP_SHORE",
+"TIN_TOWER_3F": "FISHGROUP_SHORE",
+"TIN_TOWER_4F": "FISHGROUP_SHORE",
+"TIN_TOWER_5F": "FISHGROUP_SHORE",
+"TIN_TOWER_6F": "FISHGROUP_SHORE",
+"TIN_TOWER_7F": "FISHGROUP_SHORE",
+"TIN_TOWER_8F": "FISHGROUP_SHORE",
+"TIN_TOWER_9F": "FISHGROUP_SHORE",
+"TIN_TOWER_ROOF": "FISHGROUP_NONE",
+"TOHJO_FALLS": "FISHGROUP_LAKE",
+"TRADE_CENTER": "FISHGROUP_NONE",
+"TRAINER_HOUSE_1F": "FISHGROUP_NONE",
+"TRAINER_HOUSE_B1F": "FISHGROUP_NONE",
+"UNDERGROUND_PATH": "FISHGROUP_NONE",
+"UNION_CAVE_1F": "FISHGROUP_LAKE",
+"UNION_CAVE_B1F": "FISHGROUP_LAKE",
+"UNION_CAVE_B2F": "FISHGROUP_OCEAN",
+"VERMILION_CITY": "FISHGROUP_OCEAN",
+"VERMILION_DIGLETTS_CAVE_SPEECH_HOUSE": "FISHGROUP_NONE",
+"VERMILION_FISHING_SPEECH_HOUSE": "FISHGROUP_NONE",
+"VERMILION_GYM": "FISHGROUP_NONE",
+"VERMILION_MAGNET_TRAIN_SPEECH_HOUSE": "FISHGROUP_NONE",
+"VERMILION_MART": "FISHGROUP_NONE",
+"VERMILION_POKECENTER_1F": "FISHGROUP_NONE",
+"VERMILION_POKECENTER_2F_BETA": "FISHGROUP_NONE",
+"VERMILION_PORT": "FISHGROUP_OCEAN",
+"VERMILION_PORT_PASSAGE": "FISHGROUP_NONE",
+"VICTORY_ROAD": "FISHGROUP_NONE",
+"VICTORY_ROAD_GATE": "FISHGROUP_NONE",
+"VIOLET_CITY": "FISHGROUP_POND",
+"VIOLET_GYM": "FISHGROUP_NONE",
+"VIOLET_KYLES_HOUSE": "FISHGROUP_NONE",
+"VIOLET_MART": "FISHGROUP_NONE",
+"VIOLET_NICKNAME_SPEECH_HOUSE": "FISHGROUP_NONE",
+"VIOLET_POKECENTER_1F": "FISHGROUP_NONE",
+"VIRIDIAN_CITY": "FISHGROUP_POND",
+"VIRIDIAN_GYM": "FISHGROUP_NONE",
+"VIRIDIAN_MART": "FISHGROUP_NONE",
+"VIRIDIAN_NICKNAME_SPEECH_HOUSE": "FISHGROUP_NONE",
+"VIRIDIAN_POKECENTER_1F": "FISHGROUP_NONE",
+"VIRIDIAN_POKECENTER_2F_BETA": "FISHGROUP_NONE",
+"WHIRL_ISLAND_B1F": "FISHGROUP_WHIRL_ISLANDS",
+"WHIRL_ISLAND_B2F": "FISHGROUP_WHIRL_ISLANDS",
+"WHIRL_ISLAND_CAVE": "FISHGROUP_WHIRL_ISLANDS",
+"WHIRL_ISLAND_LUGIA_CHAMBER": "FISHGROUP_WHIRL_ISLANDS",
+"WHIRL_ISLAND_NE": "FISHGROUP_WHIRL_ISLANDS",
+"WHIRL_ISLAND_NW": "FISHGROUP_WHIRL_ISLANDS",
+"WHIRL_ISLAND_SE": "FISHGROUP_WHIRL_ISLANDS",
+"WHIRL_ISLAND_SW": "FISHGROUP_WHIRL_ISLANDS",
+"WILLS_ROOM": "FISHGROUP_NONE",
+"WISE_TRIOS_ROOM": "FISHGROUP_NONE"
+},
+"grass": {
+"BURNED_TOWER_1F": {
+"day": [
+[
+13,
+"RATTATA"
+],
+[
+14,
+"KOFFING"
+],
+[
+15,
+"SLUGMA"
+],
+[
+14,
+"SLUGMA"
+],
+[
+15,
+"HOUNDOUR"
+],
+[
+15,
+"RATICATE"
+],
+[
+15,
+"RATICATE"
+]
+],
+"morn": [
+[
+13,
+"RATTATA"
+],
+[
+14,
+"KOFFING"
+],
+[
+15,
+"HOUNDOUR"
+],
+[
+14,
+"SLUGMA"
+],
+[
+15,
+"SLUGMA"
+],
+[
+15,
+"RATICATE"
+],
+[
+15,
+"RATICATE"
+]
+],
+"nite": [
+[
+13,
+"SLUGMA"
+],
+[
+14,
+"KOFFING"
+],
+[
+15,
+"SLUGMA"
+],
+[
+14,
+"ZUBAT"
+],
+[
+15,
+"HOUNDOUR"
+],
+[
+15,
+"RATICATE"
+],
+[
+15,
+"RATICATE"
+]
+],
+"rates": [
+4,
+4,
+4
+]
+},
+"BURNED_TOWER_B1F": {
+"day": [
+[
+18,
+"ZUBAT"
+],
+[
+17,
+"KOFFING"
+],
+[
+16,
+"KOFFING"
+],
+[
+16,
+"MAGMAR"
+],
+[
+16,
+"KOFFING"
+],
+[
+18,
+"MISDREAVUS"
+],
+[
+17,
+"MISDREAVUS"
+]
+],
+"morn": [
+[
+18,
+"ZUBAT"
+],
+[
+17,
+"KOFFING"
+],
+[
+16,
+"KOFFING"
+],
+[
+16,
+"MISDREAVUS"
+],
+[
+16,
+"KOFFING"
+],
+[
+18,
+"MAGMAR"
+],
+[
+18,
+"MAGMAR"
+]
+],
+"nite": [
+[
+18,
+"MISDREAVUS"
+],
+[
+17,
+"ZUBAT"
+],
+[
+16,
+"KOFFING"
+],
+[
+16,
+"KOFFING"
+],
+[
+16,
+"KOFFING"
+],
+[
+18,
+"MAGMAR"
+],
+[
+18,
+"MAGMAR"
+]
+],
+"rates": [
+6,
+6,
+6
+]
+},
+"DARK_CAVE_BLACKTHORN_ENTRANCE": {
+"day": [
+[
+33,
+"GEODUDE"
+],
+[
+33,
+"ZUBAT"
+],
+[
+35,
+"GRAVELER"
+],
+[
+35,
+"URSARING"
+],
+[
+30,
+"URSARING"
+],
+[
+33,
+"GOLBAT"
+],
+[
+33,
+"GOLBAT"
+]
+],
+"morn": [
+[
+33,
+"GEODUDE"
+],
+[
+33,
+"ZUBAT"
+],
+[
+35,
+"GRAVELER"
+],
+[
+35,
+"URSARING"
+],
+[
+30,
+"TEDDIURSA"
+],
+[
+33,
+"GOLBAT"
+],
+[
+33,
+"GOLBAT"
+]
+],
+"nite": [
+[
+33,
+"GEODUDE"
+],
+[
+33,
+"ZUBAT"
+],
+[
+35,
+"GRAVELER"
+],
+[
+30,
+"WOBBUFFET"
+],
+[
+35,
+"WOBBUFFET"
+],
+[
+33,
+"GOLBAT"
+],
+[
+33,
+"GOLBAT"
+]
+],
+"rates": [
+4,
+4,
+4
+]
+},
+"DARK_CAVE_VIOLET_ENTRANCE": {
+"day": [
+[
+3,
+"GEODUDE"
+],
+[
+2,
+"ZUBAT"
+],
+[
+2,
+"ZUBAT"
+],
+[
+4,
+"GEODUDE"
+],
+[
+2,
+"ZUBAT"
+],
+[
+2,
+"LARVITAR"
+],
+[
+4,
+"DUNSPARCE"
+]
+],
+"morn": [
+[
+3,
+"GEODUDE"
+],
+[
+2,
+"ZUBAT"
+],
+[
+2,
+"ZUBAT"
+],
+[
+4,
+"GEODUDE"
+],
+[
+2,
+"TEDDIURSA"
+],
+[
+2,
+"LARVITAR"
+],
+[
+4,
+"DUNSPARCE"
+]
+],
+"nite": [
+[
+3,
+"GEODUDE"
+],
+[
+2,
+"ZUBAT"
+],
+[
+2,
+"ZUBAT"
+],
+[
+4,
+"GEODUDE"
+],
+[
+2,
+"ZUBAT"
+],
+[
+2,
+"LARVITAR"
+],
+[
+4,
+"DUNSPARCE"
+]
+],
+"rates": [
+4,
+4,
+4
+]
+},
+"DIGLETTS_CAVE": {
+"day": [
+[
+2,
+"DIGLETT"
+],
+[
+4,
+"DIGLETT"
+],
+[
+8,
+"DIGLETT"
+],
+[
+16,
+"DIGLETT"
+],
+[
+16,
+"DUGTRIO"
+],
+[
+16,
+"DUGTRIO"
+],
+[
+16,
+"DUGTRIO"
+]
+],
+"morn": [
+[
+3,
+"DIGLETT"
+],
+[
+6,
+"DIGLETT"
+],
+[
+12,
+"DIGLETT"
+],
+[
+24,
+"DIGLETT"
+],
+[
+24,
+"DUGTRIO"
+],
+[
+24,
+"DUGTRIO"
+],
+[
+24,
+"DUGTRIO"
+]
+],
+"nite": [
+[
+4,
+"DIGLETT"
+],
+[
+8,
+"DIGLETT"
+],
+[
+16,
+"DIGLETT"
+],
+[
+32,
+"DIGLETT"
+],
+[
+32,
+"DUGTRIO"
+],
+[
+32,
+"DUGTRIO"
+],
+[
+32,
+"DUGTRIO"
+]
+],
+"rates": [
+4,
+2,
+8
+]
+},
+"ICE_PATH_1F": {
+"day": [
+[
+21,
+"SWINUB"
+],
+[
+22,
+"ZUBAT"
+],
+[
+22,
+"GOLBAT"
+],
+[
+23,
+"SWINUB"
+],
+[
+24,
+"GOLBAT"
+],
+[
+22,
+"GOLBAT"
+],
+[
+22,
+"GOLBAT"
+]
+],
+"morn": [
+[
+21,
+"SWINUB"
+],
+[
+22,
+"ZUBAT"
+],
+[
+22,
+"GOLBAT"
+],
+[
+23,
+"SWINUB"
+],
+[
+24,
+"GOLBAT"
+],
+[
+22,
+"GOLBAT"
+],
+[
+22,
+"GOLBAT"
+]
+],
+"nite": [
+[
+21,
+"DELIBIRD"
+],
+[
+22,
+"ZUBAT"
+],
+[
+22,
+"GOLBAT"
+],
+[
+23,
+"DELIBIRD"
+],
+[
+24,
+"GOLBAT"
+],
+[
+22,
+"GOLBAT"
+],
+[
+22,
+"GOLBAT"
+]
+],
+"rates": [
+2,
+2,
+2
+]
+},
+"ICE_PATH_B1F": {
+"day": [
+[
+32,
+"SWINUB"
+],
+[
+33,
+"JYNX"
+],
+[
+33,
+"GOLBAT"
+],
+[
+34,
+"SNEASEL"
+],
+[
+32,
+"SWINUB"
+],
+[
+33,
+"GOLBAT"
+],
+[
+32,
+"JYNX"
+]
+],
+"morn": [
+[
+32,
+"SWINUB"
+],
+[
+33,
+"JYNX"
+],
+[
+33,
+"GOLBAT"
+],
+[
+34,
+"SNEASEL"
+],
+[
+32,
+"SWINUB"
+],
+[
+33,
+"GOLBAT"
+],
+[
+32,
+"JYNX"
+]
+],
+"nite": [
+[
+32,
+"DELIBIRD"
+],
+[
+33,
+"SNEASEL"
+],
+[
+33,
+"GOLBAT"
+],
+[
+34,
+"DELIBIRD"
+],
+[
+32,
+"GOLBAT"
+],
+[
+33,
+"GOLBAT"
+],
+[
+32,
+"SNEASEL"
+]
+],
+"rates": [
+2,
+2,
+2
+]
+},
+"ICE_PATH_B2F_BLACKTHORN_SIDE": {
+"day": [
+[
+32,
+"SWINUB"
+],
+[
+33,
+"JYNX"
+],
+[
+33,
+"GOLBAT"
+],
+[
+34,
+"SNEASEL"
+],
+[
+32,
+"SWINUB"
+],
+[
+33,
+"GOLBAT"
+],
+[
+35,
+"JYNX"
+]
+],
+"morn": [
+[
+32,
+"SWINUB"
+],
+[
+33,
+"JYNX"
+],
+[
+33,
+"GOLBAT"
+],
+[
+34,
+"SNEASEL"
+],
+[
+32,
+"SWINUB"
+],
+[
+33,
+"GOLBAT"
+],
+[
+35,
+"JYNX"
+]
+],
+"nite": [
+[
+32,
+"DELIBIRD"
+],
+[
+33,
+"SNEASEL"
+],
+[
+33,
+"GOLBAT"
+],
+[
+34,
+"DELIBIRD"
+],
+[
+32,
+"GOLBAT"
+],
+[
+33,
+"SNEASEL"
+],
+[
+32,
+"SNEASEL"
+]
+],
+"rates": [
+2,
+2,
+2
+]
+},
+"ICE_PATH_B2F_MAHOGANY_SIDE": {
+"day": [
+[
+32,
+"SWINUB"
+],
+[
+33,
+"JYNX"
+],
+[
+33,
+"GOLBAT"
+],
+[
+34,
+"SNEASEL"
+],
+[
+32,
+"SWINUB"
+],
+[
+33,
+"GOLBAT"
+],
+[
+35,
+"JYNX"
+]
+],
+"morn": [
+[
+32,
+"SWINUB"
+],
+[
+33,
+"JYNX"
+],
+[
+33,
+"GOLBAT"
+],
+[
+34,
+"SNEASEL"
+],
+[
+32,
+"SWINUB"
+],
+[
+33,
+"GOLBAT"
+],
+[
+35,
+"JYNX"
+]
+],
+"nite": [
+[
+32,
+"DELIBIRD"
+],
+[
+33,
+"SNEASEL"
+],
+[
+33,
+"GOLBAT"
+],
+[
+34,
+"DELIBIRD"
+],
+[
+32,
+"GOLBAT"
+],
+[
+33,
+"SNEASEL"
+],
+[
+32,
+"SNEASEL"
+]
+],
+"rates": [
+2,
+2,
+2
+]
+},
+"ICE_PATH_B3F": {
+"day": [
+[
+34,
+"SNEASEL"
+],
+[
+35,
+"JYNX"
+],
+[
+35,
+"GOLBAT"
+],
+[
+36,
+"SWINUB"
+],
+[
+32,
+"JYNX"
+],
+[
+34,
+"JYNX"
+],
+[
+36,
+"JYNX"
+]
+],
+"morn": [
+[
+34,
+"SNEASEL"
+],
+[
+35,
+"JYNX"
+],
+[
+35,
+"GOLBAT"
+],
+[
+36,
+"SWINUB"
+],
+[
+32,
+"JYNX"
+],
+[
+34,
+"JYNX"
+],
+[
+36,
+"JYNX"
+]
+],
+"nite": [
+[
+34,
+"SNEASEL"
+],
+[
+35,
+"JYNX"
+],
+[
+35,
+"GOLBAT"
+],
+[
+36,
+"DELIBIRD"
+],
+[
+32,
+"SNEASEL"
+],
+[
+34,
+"SNEASEL"
+],
+[
+36,
+"SNEASEL"
+]
+],
+"rates": [
+2,
+2,
+2
+]
+},
+"ILEX_FOREST": {
+"day": [
+[
+12,
+"PARAS"
+],
+[
+12,
+"ODDISH"
+],
+[
+13,
+"PARAS"
+]
+],
+"morn": [
+[
+12,
+"PARAS"
+],
+[
+12,
+"ODDISH"
+],
+[
+13,
+"PARAS"
+]
+],
+"nite": [
+[
+12,
+"ODDISH"
+],
+[
+12,
+"VENONAT"
+],
+[
+12,
+"PARAS"
+],
+[
+12,
+"HOOTHOOT"
+],
+[
+13,
+"ODDISH"
+],
+[
+13,
+"PSYDUCK"
+],
+[
+13,
+"PSYDUCK"
+]
+],
+"rates": [
+4,
+4,
+4
+]
+},
+"MOUNT_MOON": {
+"day": [
+[
+6,
+"ZUBAT"
+],
+[
+8,
+"GEODUDE"
+],
+[
+8,
+"SANDSHREW"
+],
+[
+12,
+"PARAS"
+],
+[
+10,
+"GEODUDE"
+],
+[
+8,
+"CLEFAIRY"
+],
+[
+8,
+"CLEFAIRY"
+]
+],
+"morn": [
+[
+6,
+"ZUBAT"
+],
+[
+8,
+"GEODUDE"
+],
+[
+8,
+"SANDSHREW"
+],
+[
+12,
+"PARAS"
+],
+[
+10,
+"GEODUDE"
+],
+[
+8,
+"CLEFAIRY"
+],
+[
+8,
+"CLEFAIRY"
+]
+],
+"nite": [
+[
+6,
+"ZUBAT"
+],
+[
+8,
+"GEODUDE"
+],
+[
+8,
+"CLEFAIRY"
+],
+[
+12,
+"PARAS"
+],
+[
+10,
+"GEODUDE"
+],
+[
+12,
+"CLEFAIRY"
+],
+[
+12,
+"CLEFAIRY"
+]
+],
+"rates": [
+6,
+6,
+6
+]
+},
+"MOUNT_MORTAR_1F_INSIDE": {
+"day": [
+[
+20,
+"GEODUDE"
+],
+[
+20,
+"ZUBAT"
+],
+[
+21,
+"MACHOP"
+],
+[
+22,
+"GOLBAT"
+],
+[
+21,
+"RHYHORN"
+],
+[
+22,
+"CUBONE"
+],
+[
+22,
+"CUBONE"
+]
+],
+"morn": [
+[
+20,
+"GEODUDE"
+],
+[
+20,
+"ZUBAT"
+],
+[
+21,
+"MACHOP"
+],
+[
+22,
+"GOLBAT"
+],
+[
+21,
+"RHYHORN"
+],
+[
+22,
+"CUBONE"
+],
+[
+22,
+"CUBONE"
+]
+],
+"nite": [
+[
+20,
+"GEODUDE"
+],
+[
+20,
+"ZUBAT"
+],
+[
+21,
+"MARILL"
+],
+[
+22,
+"GOLBAT"
+],
+[
+21,
+"RHYHORN"
+],
+[
+22,
+"CUBONE"
+],
+[
+22,
+"CUBONE"
+]
+],
+"rates": [
+6,
+6,
+6
+]
+},
+"MOUNT_MORTAR_1F_OUTSIDE": {
+"day": [
+[
+20,
+"GEODUDE"
+],
+[
+20,
+"ZUBAT"
+],
+[
+21,
+"MACHOP"
+],
+[
+22,
+"GOLBAT"
+],
+[
+21,
+"RHYHORN"
+],
+[
+22,
+"CUBONE"
+],
+[
+22,
+"CUBONE"
+]
+],
+"morn": [
+[
+20,
+"GEODUDE"
+],
+[
+20,
+"ZUBAT"
+],
+[
+21,
+"MACHOP"
+],
+[
+22,
+"GOLBAT"
+],
+[
+21,
+"RHYHORN"
+],
+[
+22,
+"CUBONE"
+],
+[
+22,
+"CUBONE"
+]
+],
+"nite": [
+[
+20,
+"GEODUDE"
+],
+[
+20,
+"ZUBAT"
+],
+[
+21,
+"MARILL"
+],
+[
+22,
+"GOLBAT"
+],
+[
+21,
+"RHYHORN"
+],
+[
+22,
+"CUBONE"
+],
+[
+22,
+"CUBONE"
+]
+],
+"rates": [
+6,
+6,
+6
+]
+},
+"MOUNT_MORTAR_2F_INSIDE": {
+"day": [
+[
+31,
+"GRAVELER"
+],
+[
+32,
+"MACHOKE"
+],
+[
+31,
+"GEODUDE"
+],
+[
+30,
+"RATICATE"
+],
+[
+28,
+"MACHOP"
+],
+[
+30,
+"GOLBAT"
+],
+[
+30,
+"GOLBAT"
+]
+],
+"morn": [
+[
+31,
+"GRAVELER"
+],
+[
+32,
+"MACHOKE"
+],
+[
+31,
+"GEODUDE"
+],
+[
+30,
+"RATICATE"
+],
+[
+28,
+"MACHOP"
+],
+[
+30,
+"GOLBAT"
+],
+[
+30,
+"GOLBAT"
+]
+],
+"nite": [
+[
+31,
+"GRAVELER"
+],
+[
+31,
+"GEODUDE"
+],
+[
+30,
+"RATICATE"
+],
+[
+30,
+"GOLBAT"
+],
+[
+28,
+"MARILL"
+],
+[
+32,
+"GOLBAT"
+],
+[
+32,
+"GOLBAT"
+]
+],
+"rates": [
+6,
+6,
+6
+]
+},
+"MOUNT_MORTAR_B1F": {
+"day": [
+[
+20,
+"GEODUDE"
+],
+[
+20,
+"ZUBAT"
+],
+[
+21,
+"MACHOP"
+],
+[
+22,
+"GOLBAT"
+],
+[
+21,
+"RHYHORN"
+],
+[
+22,
+"CUBONE"
+],
+[
+22,
+"CUBONE"
+]
+],
+"morn": [
+[
+20,
+"GEODUDE"
+],
+[
+20,
+"ZUBAT"
+],
+[
+21,
+"MACHOP"
+],
+[
+22,
+"GOLBAT"
+],
+[
+21,
+"RHYHORN"
+],
+[
+22,
+"CUBONE"
+],
+[
+22,
+"CUBONE"
+]
+],
+"nite": [
+[
+20,
+"GEODUDE"
+],
+[
+20,
+"ZUBAT"
+],
+[
+21,
+"MARILL"
+],
+[
+22,
+"GOLBAT"
+],
+[
+21,
+"RHYHORN"
+],
+[
+22,
+"CUBONE"
+],
+[
+22,
+"CUBONE"
+]
+],
+"rates": [
+6,
+6,
+6
+]
+},
+"NATIONAL_PARK": {
+"day": [
+[
+15,
+"NIDORAN_F"
+],
+[
+14,
+"NIDORAN_M"
+],
+[
+10,
+"WEEDLE"
+],
+[
+13,
+"SUNKERN"
+],
+[
+10,
+"CATERPIE"
+],
+[
+16,
+"SCYTHER"
+],
+[
+16,
+"SCYTHER"
+]
+],
+"morn": [
+[
+14,
+"NIDORAN_M"
+],
+[
+15,
+"NIDORAN_F"
+],
+[
+17,
+"SUNKERN"
+],
+[
+10,
+"WEEDLE"
+],
+[
+10,
+"CATERPIE"
+],
+[
+16,
+"SCYTHER"
+],
+[
+16,
+"SCYTHER"
+]
+],
+"nite": [
+[
+13,
+"PSYDUCK"
+],
+[
+17,
+"MURKROW"
+],
+[
+14,
+"SPINARAK"
+],
+[
+15,
+"HOOTHOOT"
+],
+[
+14,
+"VENONAT"
+],
+[
+16,
+"SCYTHER"
+],
+[
+16,
+"SCYTHER"
+]
+],
+"rates": [
+10,
+10,
+10
+]
+},
+"ROCK_TUNNEL_1F": {
+"day": [
+[
+42,
+"CUBONE"
+],
+[
+44,
+"GEODUDE"
+],
+[
+43,
+"MACHOP"
+],
+[
+42,
+"ZUBAT"
+],
+[
+45,
+"MACHOKE"
+],
+[
+45,
+"MAROWAK"
+],
+[
+44,
+"MAROWAK"
+]
+],
+"morn": [
+[
+42,
+"CUBONE"
+],
+[
+44,
+"GEODUDE"
+],
+[
+43,
+"MACHOP"
+],
+[
+42,
+"ZUBAT"
+],
+[
+45,
+"MACHOKE"
+],
+[
+45,
+"MAROWAK"
+],
+[
+44,
+"MAROWAK"
+]
+],
+"nite": [
+[
+42,
+"ZUBAT"
+],
+[
+44,
+"GEODUDE"
+],
+[
+43,
+"GEODUDE"
+],
+[
+42,
+"HAUNTER"
+],
+[
+42,
+"ZUBAT"
+],
+[
+44,
+"GOLBAT"
+],
+[
+45,
+"GOLBAT"
+]
+],
+"rates": [
+6,
+6,
+6
+]
+},
+"ROCK_TUNNEL_B1F": {
+"day": [
+[
+42,
+"CUBONE"
+],
+[
+44,
+"GEODUDE"
+],
+[
+46,
+"ONIX"
+],
+[
+42,
+"ZUBAT"
+],
+[
+45,
+"MAROWAK"
+],
+[
+45,
+"KANGASKHAN"
+],
+[
+45,
+"KANGASKHAN"
+]
+],
+"morn": [
+[
+42,
+"CUBONE"
+],
+[
+44,
+"GEODUDE"
+],
+[
+46,
+"ONIX"
+],
+[
+42,
+"ZUBAT"
+],
+[
+45,
+"MAROWAK"
+],
+[
+45,
+"KANGASKHAN"
+],
+[
+45,
+"KANGASKHAN"
+]
+],
+"nite": [
+[
+42,
+"ZUBAT"
+],
+[
+44,
+"GEODUDE"
+],
+[
+46,
+"ONIX"
+],
+[
+45,
+"ZUBAT"
+],
+[
+45,
+"HAUNTER"
+],
+[
+45,
+"GOLBAT"
+],
+[
+45,
+"GOLBAT"
+]
+],
+"rates": [
+6,
+6,
+6
+]
+},
+"ROUTE_1": {
+"day": [
+[
+2,
+"PIDGEY"
+],
+[
+2,
+"RATTATA"
+],
+[
+3,
+"SENTRET"
+],
+[
+3,
+"PIDGEY"
+],
+[
+6,
+"FURRET"
+],
+[
+4,
+"PIDGEY"
+],
+[
+4,
+"PIDGEY"
+]
+],
+"morn": [
+[
+2,
+"PIDGEY"
+],
+[
+2,
+"RATTATA"
+],
+[
+3,
+"SENTRET"
+],
+[
+3,
+"PIDGEY"
+],
+[
+6,
+"FURRET"
+],
+[
+4,
+"PIDGEY"
+],
+[
+4,
+"PIDGEY"
+]
+],
+"nite": [
+[
+2,
+"HOOTHOOT"
+],
+[
+2,
+"RATTATA"
+],
+[
+3,
+"RATTATA"
+],
+[
+3,
+"HOOTHOOT"
+],
+[
+6,
+"RATICATE"
+],
+[
+4,
+"HOOTHOOT"
+],
+[
+4,
+"HOOTHOOT"
+]
+],
+"rates": [
+10,
+10,
+10
+]
+},
+"ROUTE_10_NORTH": {
+"day": [
+[
+35,
+"SPEAROW"
+],
+[
+37,
+"VOLTORB"
+],
+[
+35,
+"RATICATE"
+],
+[
+45,
+"FEAROW"
+],
+[
+45,
+"MAROWAK"
+],
+[
+48,
+"ELECTABUZZ"
+],
+[
+48,
+"ELECTABUZZ"
+]
+],
+"morn": [
+[
+35,
+"SPEAROW"
+],
+[
+37,
+"VOLTORB"
+],
+[
+35,
+"RATICATE"
+],
+[
+45,
+"FEAROW"
+],
+[
+45,
+"MAROWAK"
+],
+[
+46,
+"ELECTABUZZ"
+],
+[
+46,
+"ELECTABUZZ"
+]
+],
+"nite": [
+[
+35,
+"VENONAT"
+],
+[
+37,
+"VOLTORB"
+],
+[
+35,
+"RATICATE"
+],
+[
+45,
+"VENOMOTH"
+],
+[
+35,
+"ZUBAT"
+],
+[
+46,
+"ELECTABUZZ"
+],
+[
+46,
+"ELECTABUZZ"
+]
+],
+"rates": [
+10,
+10,
+10
+]
+},
+"ROUTE_11": {
+"day": [
+[
+14,
+"HOPPIP"
+],
+[
+13,
+"RATICATE"
+],
+[
+15,
+"MAGNEMITE"
+],
+[
+16,
+"PIDGEOTTO"
+],
+[
+16,
+"RATTATA"
+],
+[
+16,
+"HOPPIP"
+],
+[
+16,
+"HOPPIP"
+]
+],
+"morn": [
+[
+14,
+"HOPPIP"
+],
+[
+13,
+"RATICATE"
+],
+[
+15,
+"MAGNEMITE"
+],
+[
+16,
+"PIDGEOTTO"
+],
+[
+16,
+"RATTATA"
+],
+[
+16,
+"HOPPIP"
+],
+[
+16,
+"HOPPIP"
+]
+],
+"nite": [
+[
+14,
+"DROWZEE"
+],
+[
+13,
+"MEOWTH"
+],
+[
+15,
+"MAGNEMITE"
+],
+[
+16,
+"NOCTOWL"
+],
+[
+16,
+"RATICATE"
+],
+[
+16,
+"HYPNO"
+],
+[
+16,
+"HYPNO"
+]
+],
+"rates": [
+10,
+10,
+10
+]
+},
+"ROUTE_13": {
+"day": [
+[
+23,
+"NIDORINO"
+],
+[
+23,
+"NIDORINA"
+],
+[
+25,
+"PIDGEOTTO"
+],
+[
+25,
+"HOPPIP"
+],
+[
+27,
+"HOPPIP"
+],
+[
+27,
+"HOPPIP"
+],
+[
+25,
+"CHANSEY"
+]
+],
+"morn": [
+[
+23,
+"NIDORINO"
+],
+[
+23,
+"NIDORINA"
+],
+[
+25,
+"PIDGEOTTO"
+],
+[
+25,
+"HOPPIP"
+],
+[
+27,
+"HOPPIP"
+],
+[
+27,
+"HOPPIP"
+],
+[
+25,
+"CHANSEY"
+]
+],
+"nite": [
+[
+23,
+"VENONAT"
+],
+[
+23,
+"QUAGSIRE"
+],
+[
+25,
+"NOCTOWL"
+],
+[
+25,
+"VENOMOTH"
+],
+[
+25,
+"QUAGSIRE"
+],
+[
+25,
+"QUAGSIRE"
+],
+[
+25,
+"CHANSEY"
+]
+],
+"rates": [
+10,
+10,
+10
+]
+},
+"ROUTE_14": {
+"day": [
+[
+26,
+"NIDORINO"
+],
+[
+26,
+"NIDORINA"
+],
+[
+28,
+"PIDGEOTTO"
+],
+[
+28,
+"HOPPIP"
+],
+[
+30,
+"SKIPLOOM"
+],
+[
+30,
+"SKIPLOOM"
+],
+[
+28,
+"CHANSEY"
+]
+],
+"morn": [
+[
+26,
+"NIDORINO"
+],
+[
+26,
+"NIDORINA"
+],
+[
+28,
+"PIDGEOTTO"
+],
+[
+28,
+"HOPPIP"
+],
+[
+30,
+"SKIPLOOM"
+],
+[
+30,
+"SKIPLOOM"
+],
+[
+28,
+"CHANSEY"
+]
+],
+"nite": [
+[
+26,
+"VENONAT"
+],
+[
+26,
+"QUAGSIRE"
+],
+[
+28,
+"NOCTOWL"
+],
+[
+28,
+"VENOMOTH"
+],
+[
+28,
+"QUAGSIRE"
+],
+[
+28,
+"QUAGSIRE"
+],
+[
+28,
+"CHANSEY"
+]
+],
+"rates": [
+10,
+10,
+10
+]
+},
+"ROUTE_15": {
+"day": [
+[
+23,
+"NIDORINO"
+],
+[
+23,
+"NIDORINA"
+],
+[
+25,
+"PIDGEOTTO"
+],
+[
+25,
+"HOPPIP"
+],
+[
+27,
+"HOPPIP"
+],
+[
+27,
+"HOPPIP"
+],
+[
+25,
+"CHANSEY"
+]
+],
+"morn": [
+[
+23,
+"NIDORINO"
+],
+[
+23,
+"NIDORINA"
+],
+[
+25,
+"PIDGEOTTO"
+],
+[
+25,
+"HOPPIP"
+],
+[
+27,
+"HOPPIP"
+],
+[
+27,
+"HOPPIP"
+],
+[
+25,
+"CHANSEY"
+]
+],
+"nite": [
+[
+23,
+"VENONAT"
+],
+[
+23,
+"QUAGSIRE"
+],
+[
+25,
+"NOCTOWL"
+],
+[
+25,
+"VENOMOTH"
+],
+[
+25,
+"QUAGSIRE"
+],
+[
+25,
+"QUAGSIRE"
+],
+[
+25,
+"CHANSEY"
+]
+],
+"rates": [
+10,
+10,
+10
+]
+},
+"ROUTE_16": {
+"day": [
+[
+26,
+"GRIMER"
+],
+[
+27,
+"FEAROW"
+],
+[
+28,
+"GRIMER"
+],
+[
+29,
+"FEAROW"
+],
+[
+29,
+"SLUGMA"
+],
+[
+30,
+"MUK"
+],
+[
+30,
+"MUK"
+]
+],
+"morn": [
+[
+26,
+"GRIMER"
+],
+[
+27,
+"FEAROW"
+],
+[
+28,
+"GRIMER"
+],
+[
+29,
+"FEAROW"
+],
+[
+29,
+"FEAROW"
+],
+[
+30,
+"MUK"
+],
+[
+30,
+"MUK"
+]
+],
+"nite": [
+[
+26,
+"GRIMER"
+],
+[
+27,
+"GRIMER"
+],
+[
+28,
+"GRIMER"
+],
+[
+29,
+"MURKROW"
+],
+[
+29,
+"MURKROW"
+],
+[
+30,
+"MUK"
+],
+[
+30,
+"MUK"
+]
+],
+"rates": [
+10,
+10,
+10
+]
+},
+"ROUTE_17": {
+"day": [
+[
+30,
+"FEAROW"
+],
+[
+29,
+"SLUGMA"
+],
+[
+29,
+"GRIMER"
+],
+[
+32,
+"FEAROW"
+],
+[
+32,
+"SLUGMA"
+],
+[
+33,
+"MUK"
+],
+[
+33,
+"MUK"
+]
+],
+"morn": [
+[
+30,
+"FEAROW"
+],
+[
+29,
+"GRIMER"
+],
+[
+31,
+"GRIMER"
+],
+[
+32,
+"FEAROW"
+],
+[
+33,
+"GRIMER"
+],
+[
+33,
+"MUK"
+],
+[
+33,
+"MUK"
+]
+],
+"nite": [
+[
+30,
+"GRIMER"
+],
+[
+29,
+"GRIMER"
+],
+[
+31,
+"GRIMER"
+],
+[
+32,
+"GRIMER"
+],
+[
+33,
+"GRIMER"
+],
+[
+33,
+"MUK"
+],
+[
+33,
+"MUK"
+]
+],
+"rates": [
+10,
+10,
+10
+]
+},
+"ROUTE_18": {
+"day": [
+[
+26,
+"GRIMER"
+],
+[
+27,
+"FEAROW"
+],
+[
+28,
+"GRIMER"
+],
+[
+29,
+"FEAROW"
+],
+[
+29,
+"SLUGMA"
+],
+[
+30,
+"MUK"
+],
+[
+30,
+"MUK"
+]
+],
+"morn": [
+[
+26,
+"GRIMER"
+],
+[
+27,
+"FEAROW"
+],
+[
+28,
+"GRIMER"
+],
+[
+29,
+"FEAROW"
+],
+[
+29,
+"FEAROW"
+],
+[
+30,
+"MUK"
+],
+[
+30,
+"MUK"
+]
+],
+"nite": [
+[
+26,
+"GRIMER"
+],
+[
+27,
+"GRIMER"
+],
+[
+28,
+"GRIMER"
+],
+[
+29,
+"GRIMER"
+],
+[
+29,
+"GRIMER"
+],
+[
+30,
+"MUK"
+],
+[
+30,
+"MUK"
+]
+],
+"rates": [
+10,
+10,
+10
+]
+},
+"ROUTE_2": {
+"day": [
+[
+3,
+"CATERPIE"
+],
+[
+3,
+"PIDGEY"
+],
+[
+5,
+"PIDGEY"
+],
+[
+7,
+"BUTTERFREE"
+],
+[
+7,
+"PIDGEOTTO"
+],
+[
+4,
+"PIKACHU"
+],
+[
+4,
+"PIKACHU"
+]
+],
+"morn": [
+[
+3,
+"CATERPIE"
+],
+[
+3,
+"LEDYBA"
+],
+[
+5,
+"PIDGEY"
+],
+[
+7,
+"BUTTERFREE"
+],
+[
+7,
+"LEDIAN"
+],
+[
+4,
+"PIKACHU"
+],
+[
+4,
+"PIKACHU"
+]
+],
+"nite": [
+[
+3,
+"HOOTHOOT"
+],
+[
+3,
+"SPINARAK"
+],
+[
+5,
+"HOOTHOOT"
+],
+[
+7,
+"NOCTOWL"
+],
+[
+7,
+"ARIADOS"
+],
+[
+4,
+"NOCTOWL"
+],
+[
+4,
+"NOCTOWL"
+]
+],
+"rates": [
+10,
+10,
+10
+]
+},
+"ROUTE_21": {
+"day": [
+[
+30,
+"TANGELA"
+],
+[
+25,
+"RATTATA"
+],
+[
+35,
+"TANGELA"
+],
+[
+20,
+"RATICATE"
+],
+[
+28,
+"MR_MIME"
+],
+[
+30,
+"MR_MIME"
+],
+[
+30,
+"MR_MIME"
+]
+],
+"morn": [
+[
+30,
+"TANGELA"
+],
+[
+25,
+"RATTATA"
+],
+[
+35,
+"TANGELA"
+],
+[
+20,
+"RATICATE"
+],
+[
+30,
+"MR_MIME"
+],
+[
+28,
+"MR_MIME"
+],
+[
+28,
+"MR_MIME"
+]
+],
+"nite": [
+[
+30,
+"TANGELA"
+],
+[
+25,
+"RATTATA"
+],
+[
+35,
+"TANGELA"
+],
+[
+20,
+"RATICATE"
+],
+[
+30,
+"TANGELA"
+],
+[
+28,
+"TANGELA"
+],
+[
+28,
+"TANGELA"
+]
+],
+"rates": [
+6,
+6,
+6
+]
+},
+"ROUTE_22": {
+"day": [
+[
+3,
+"RATTATA"
+],
+[
+3,
+"SPEAROW"
+],
+[
+5,
+"SPEAROW"
+],
+[
+4,
+"DODUO"
+],
+[
+6,
+"PONYTA"
+],
+[
+7,
+"FEAROW"
+],
+[
+7,
+"FEAROW"
+]
+],
+"morn": [
+[
+3,
+"RATTATA"
+],
+[
+3,
+"SPEAROW"
+],
+[
+5,
+"SPEAROW"
+],
+[
+4,
+"DODUO"
+],
+[
+6,
+"PONYTA"
+],
+[
+7,
+"FEAROW"
+],
+[
+7,
+"FEAROW"
+]
+],
+"nite": [
+[
+3,
+"RATTATA"
+],
+[
+3,
+"POLIWAG"
+],
+[
+5,
+"RATTATA"
+],
+[
+4,
+"POLIWAG"
+],
+[
+6,
+"RATTATA"
+],
+[
+7,
+"RATTATA"
+],
+[
+7,
+"RATTATA"
+]
+],
+"rates": [
+10,
+10,
+10
+]
+},
+"ROUTE_24": {
+"day": [
+[
+8,
+"CATERPIE"
+],
+[
+12,
+"SUNKERN"
+],
+[
+10,
+"CATERPIE"
+],
+[
+12,
+"ABRA"
+],
+[
+10,
+"BELLSPROUT"
+],
+[
+14,
+"BUTTERFREE"
+],
+[
+14,
+"BUTTERFREE"
+]
+],
+"morn": [
+[
+8,
+"CATERPIE"
+],
+[
+10,
+"CATERPIE"
+],
+[
+12,
+"METAPOD"
+],
+[
+12,
+"ABRA"
+],
+[
+10,
+"BELLSPROUT"
+],
+[
+14,
+"BUTTERFREE"
+],
+[
+14,
+"BUTTERFREE"
+]
+],
+"nite": [
+[
+10,
+"VENONAT"
+],
+[
+10,
+"ODDISH"
+],
+[
+12,
+"ODDISH"
+],
+[
+12,
+"ABRA"
+],
+[
+10,
+"BELLSPROUT"
+],
+[
+14,
+"GLOOM"
+],
+[
+14,
+"GLOOM"
+]
+],
+"rates": [
+10,
+10,
+10
+]
+},
+"ROUTE_25": {
+"day": [
+[
+10,
+"CATERPIE"
+],
+[
+10,
+"PIDGEY"
+],
+[
+12,
+"PIDGEOTTO"
+],
+[
+12,
+"METAPOD"
+],
+[
+10,
+"BELLSPROUT"
+],
+[
+14,
+"BUTTERFREE"
+],
+[
+14,
+"BUTTERFREE"
+]
+],
+"morn": [
+[
+10,
+"CATERPIE"
+],
+[
+10,
+"PIDGEY"
+],
+[
+12,
+"PIDGEOTTO"
+],
+[
+12,
+"METAPOD"
+],
+[
+10,
+"BELLSPROUT"
+],
+[
+14,
+"BUTTERFREE"
+],
+[
+14,
+"BUTTERFREE"
+]
+],
+"nite": [
+[
+10,
+"ODDISH"
+],
+[
+10,
+"HOOTHOOT"
+],
+[
+10,
+"VENONAT"
+],
+[
+12,
+"NOCTOWL"
+],
+[
+10,
+"BELLSPROUT"
+],
+[
+14,
+"NOCTOWL"
+],
+[
+14,
+"NOCTOWL"
+]
+],
+"rates": [
+10,
+10,
+10
+]
+},
+"ROUTE_26": {
+"day": [
+[
+38,
+"DODRIO"
+],
+[
+38,
+"ARBOK"
+],
+[
+39,
+"PONYTA"
+],
+[
+42,
+"RAPIDASH"
+],
+[
+42,
+"DODRIO"
+]
+],
+"morn": [
+[
+38,
+"DODRIO"
+],
+[
+38,
+"ARBOK"
+],
+[
+39,
+"PONYTA"
+],
+[
+42,
+"RAPIDASH"
+],
+[
+42,
+"DODRIO"
+]
+],
+"nite": [
+[
+38,
+"MURKROW"
+],
+[
+38,
+"ARBOK"
+],
+[
+39,
+"PONYTA"
+],
+[
+42,
+"RAPIDASH"
+],
+[
+42,
+"DODRIO"
+],
+[
+42,
+"DODRIO"
+]
+],
+"rates": [
+10,
+10,
+10
+]
+},
+"ROUTE_27": {
+"day": [
+[
+38,
+"DODRIO"
+],
+[
+38,
+"ARBOK"
+],
+[
+39,
+"PONYTA"
+],
+[
+42,
+"RAPIDASH"
+],
+[
+42,
+"DODRIO"
+],
+[
+42,
+"DODRIO"
+]
+],
+"morn": [
+[
+38,
+"DODRIO"
+],
+[
+38,
+"ARBOK"
+],
+[
+39,
+"PONYTA"
+],
+[
+42,
+"RAPIDASH"
+],
+[
+42,
+"DODRIO"
+],
+[
+42,
+"DODRIO"
+]
+],
+"nite": [
+[
+38,
+"MURKROW"
+],
+[
+38,
+"ARBOK"
+],
+[
+39,
+"PONYTA"
+],
+[
+42,
+"RAPIDASH"
+],
+[
+42,
+"DODRIO"
+],
+[
+42,
+"DODRIO"
+]
+],
+"rates": [
+10,
+10,
+10
+]
+},
+"ROUTE_28": {
+"day": [
+[
+39,
+"TANGELA"
+],
+[
+40,
+"PONYTA"
+],
+[
+40,
+"RAPIDASH"
+],
+[
+42,
+"ARBOK"
+],
+[
+41,
+"DODUO"
+],
+[
+43,
+"DODRIO"
+],
+[
+43,
+"DODRIO"
+]
+],
+"morn": [
+[
+39,
+"TANGELA"
+],
+[
+40,
+"PONYTA"
+],
+[
+40,
+"RAPIDASH"
+],
+[
+42,
+"ARBOK"
+],
+[
+41,
+"DODUO"
+],
+[
+43,
+"DODRIO"
+],
+[
+43,
+"DODRIO"
+]
+],
+"nite": [
+[
+39,
+"TANGELA"
+],
+[
+40,
+"POLIWHIRL"
+],
+[
+40,
+"GOLBAT"
+],
+[
+40,
+"POLIWHIRL"
+],
+[
+42,
+"GOLBAT"
+],
+[
+42,
+"GOLBAT"
+],
+[
+42,
+"GOLBAT"
+]
+],
+"rates": [
+10,
+10,
+10
+]
+},
+"ROUTE_29": {
+"day": [
+[
+2,
+"PIDGEY"
+],
+[
+2,
+"SENTRET"
+],
+[
+3,
+"PIDGEY"
+],
+[
+3,
+"SENTRET"
+],
+[
+2,
+"RATTATA"
+],
+[
+3,
+"HOPPIP"
+],
+[
+3,
+"HOPPIP"
+]
+],
+"morn": [
+[
+2,
+"PIDGEY"
+],
+[
+2,
+"SENTRET"
+],
+[
+3,
+"PIDGEY"
+],
+[
+3,
+"SENTRET"
+],
+[
+2,
+"RATTATA"
+],
+[
+3,
+"HOPPIP"
+],
+[
+3,
+"HOPPIP"
+]
+],
+"nite": [
+[
+2,
+"HOOTHOOT"
+],
+[
+2,
+"RATTATA"
+],
+[
+3,
+"HOOTHOOT"
+],
+[
+3,
+"RATTATA"
+],
+[
+2,
+"RATTATA"
+],
+[
+3,
+"HOOTHOOT"
+],
+[
+3,
+"HOOTHOOT"
+]
+],
+"rates": [
+10,
+10,
+10
+]
+},
+"ROUTE_3": {
+"day": [
+[
+5,
+"SPEAROW"
+],
+[
+5,
+"RATTATA"
+],
+[
+8,
+"EKANS"
+],
+[
+10,
+"RATICATE"
+],
+[
+10,
+"ARBOK"
+],
+[
+10,
+"SANDSHREW"
+],
+[
+10,
+"SANDSHREW"
+]
+],
+"morn": [
+[
+5,
+"SPEAROW"
+],
+[
+5,
+"RATTATA"
+],
+[
+8,
+"EKANS"
+],
+[
+10,
+"RATICATE"
+],
+[
+10,
+"ARBOK"
+],
+[
+10,
+"SANDSHREW"
+],
+[
+10,
+"SANDSHREW"
+]
+],
+"nite": [
+[
+5,
+"RATTATA"
+],
+[
+10,
+"RATTATA"
+],
+[
+10,
+"RATICATE"
+],
+[
+6,
+"ZUBAT"
+],
+[
+5,
+"RATTATA"
+],
+[
+6,
+"CLEFAIRY"
+],
+[
+6,
+"CLEFAIRY"
+]
+],
+"rates": [
+10,
+10,
+10
+]
+},
+"ROUTE_30": {
+"day": [
+[
+3,
+"PIDGEY"
+],
+[
+3,
+"CATERPIE"
+],
+[
+4,
+"CATERPIE"
+],
+[
+4,
+"LEDYBA"
+],
+[
+3,
+"WEEDLE"
+],
+[
+4,
+"WEEDLE"
+],
+[
+4,
+"WEEDLE"
+]
+],
+"morn": [
+[
+3,
+"LEDYBA"
+],
+[
+3,
+"CATERPIE"
+],
+[
+4,
+"CATERPIE"
+],
+[
+4,
+"PIDGEY"
+],
+[
+3,
+"WEEDLE"
+],
+[
+4,
+"WEEDLE"
+],
+[
+4,
+"WEEDLE"
+]
+],
+"nite": [
+[
+3,
+"SPINARAK"
+],
+[
+3,
+"HOOTHOOT"
+],
+[
+4,
+"POLIWAG"
+],
+[
+4,
+"HOOTHOOT"
+],
+[
+3,
+"ZUBAT"
+],
+[
+4,
+"HOOTHOOT"
+],
+[
+4,
+"HOOTHOOT"
+]
+],
+"rates": [
+10,
+10,
+10
+]
+},
+"ROUTE_31": {
+"day": [
+[
+4,
+"PIDGEY"
+],
+[
+4,
+"CATERPIE"
+],
+[
+5,
+"BELLSPROUT"
+],
+[
+5,
+"MAREEP"
+],
+[
+4,
+"WEEDLE"
+],
+[
+5,
+"PICHU"
+],
+[
+5,
+"PICHU"
+]
+],
+"morn": [
+[
+4,
+"LEDYBA"
+],
+[
+4,
+"BELLSPROUT"
+],
+[
+5,
+"CATERPIE"
+],
+[
+5,
+"MAREEP"
+],
+[
+4,
+"WEEDLE"
+],
+[
+5,
+"PICHU"
+],
+[
+5,
+"PICHU"
+]
+],
+"nite": [
+[
+4,
+"SPINARAK"
+],
+[
+4,
+"POLIWAG"
+],
+[
+5,
+"BELLSPROUT"
+],
+[
+5,
+"HOOTHOOT"
+],
+[
+4,
+"ZUBAT"
+],
+[
+5,
+"GASTLY"
+],
+[
+5,
+"GASTLY"
+]
+],
+"rates": [
+10,
+10,
+10
+]
+},
+"ROUTE_32": {
+"day": [
+[
+7,
+"MAREEP"
+],
+[
+7,
+"WOOPER"
+],
+[
+5,
+"MAREEP"
+],
+[
+6,
+"EKANS"
+],
+[
+7,
+"PIDGEY"
+],
+[
+7,
+"BELLSPROUT"
+],
+[
+7,
+"BELLSPROUT"
+]
+],
+"morn": [
+[
+7,
+"MAREEP"
+],
+[
+7,
+"WOOPER"
+],
+[
+5,
+"MAREEP"
+],
+[
+6,
+"EKANS"
+],
+[
+7,
+"PIDGEY"
+],
+[
+7,
+"BELLSPROUT"
+],
+[
+7,
+"BELLSPROUT"
+]
+],
+"nite": [
+[
+7,
+"WOOPER"
+],
+[
+7,
+"ZUBAT"
+],
+[
+5,
+"WOOPER"
+],
+[
+6,
+"GASTLY"
+],
+[
+7,
+"MAREEP"
+],
+[
+7,
+"GASTLY"
+],
+[
+7,
+"GASTLY"
+]
+],
+"rates": [
+10,
+10,
+10
+]
+},
+"ROUTE_33": {
+"day": [
+[
+9,
+"EKANS"
+],
+[
+9,
+"MACHOP"
+],
+[
+8,
+"RATTATA"
+],
+[
+9,
+"MACHOP"
+],
+[
+8,
+"EKANS"
+],
+[
+8,
+"MACHOP"
+],
+[
+8,
+"MACHOP"
+]
+],
+"morn": [
+[
+9,
+"EKANS"
+],
+[
+9,
+"SPEAROW"
+],
+[
+8,
+"RATTATA"
+],
+[
+9,
+"MACHOP"
+],
+[
+8,
+"EKANS"
+],
+[
+8,
+"MACHOP"
+],
+[
+8,
+"MACHOP"
+]
+],
+"nite": [
+[
+9,
+"ZUBAT"
+],
+[
+9,
+"EKANS"
+],
+[
+8,
+"RATTATA"
+],
+[
+9,
+"MACHOP"
+],
+[
+8,
+"MACHOP"
+],
+[
+8,
+"ZUBAT"
+],
+[
+8,
+"ZUBAT"
+]
+],
+"rates": [
+10,
+10,
+10
+]
+},
+"ROUTE_34": {
+"day": [
+[
+14,
+"MANKEY"
+],
+[
+13,
+"ABRA"
+],
+[
+14,
+"SNUBBULL"
+],
+[
+13,
+"GRIMER"
+],
+[
+14,
+"JIGGLYPUFF"
+],
+[
+10,
+"DITTO"
+],
+[
+10,
+"DITTO"
+]
+],
+"morn": [
+[
+14,
+"MANKEY"
+],
+[
+13,
+"ABRA"
+],
+[
+14,
+"SNUBBULL"
+],
+[
+13,
+"GRIMER"
+],
+[
+14,
+"JIGGLYPUFF"
+],
+[
+10,
+"DITTO"
+],
+[
+10,
+"DITTO"
+]
+],
+"nite": [
+[
+14,
+"DROWZEE"
+],
+[
+13,
+"GRIMER"
+],
+[
+14,
+"ABRA"
+],
+[
+13,
+"SNUBBULL"
+],
+[
+14,
+"JIGGLYPUFF"
+],
+[
+10,
+"DITTO"
+],
+[
+10,
+"DITTO"
+]
+],
+"rates": [
+10,
+10,
+10
+]
+},
+"ROUTE_35": {
+"day": [
+[
+15,
+"SNUBBULL"
+],
+[
+15,
+"PIDGEY"
+],
+[
+15,
+"ABRA"
+],
+[
+14,
+"YANMA"
+],
+[
+14,
+"GROWLITHE"
+],
+[
+15,
+"GROWLITHE"
+],
+[
+18,
+"YANMA"
+]
+],
+"morn": [
+[
+15,
+"SNUBBULL"
+],
+[
+15,
+"ABRA"
+],
+[
+15,
+"YANMA"
+],
+[
+14,
+"PIDGEY"
+],
+[
+14,
+"GROWLITHE"
+],
+[
+15,
+"GROWLITHE"
+],
+[
+18,
+"YANMA"
+]
+],
+"nite": [
+[
+15,
+"PSYDUCK"
+],
+[
+15,
+"GROWLITHE"
+],
+[
+15,
+"ABRA"
+],
+[
+14,
+"YANMA"
+],
+[
+14,
+"DITTO"
+],
+[
+15,
+"PSYDUCK"
+],
+[
+18,
+"YANMA"
+]
+],
+"rates": [
+10,
+10,
+10
+]
+},
+"ROUTE_36": {
+"day": [
+[
+4,
+"RATTATA"
+],
+[
+4,
+"BELLSPROUT"
+],
+[
+5,
+"PIDGEY"
+],
+[
+5,
+"GROWLITHE"
+],
+[
+5,
+"RATTATA"
+],
+[
+6,
+"PIDGEY"
+],
+[
+6,
+"PIDGEY"
+]
+],
+"morn": [
+[
+4,
+"RATTATA"
+],
+[
+4,
+"BELLSPROUT"
+],
+[
+5,
+"PIDGEY"
+],
+[
+5,
+"GROWLITHE"
+],
+[
+5,
+"RATTATA"
+],
+[
+6,
+"PIDGEY"
+],
+[
+6,
+"PIDGEY"
+]
+],
+"nite": [
+[
+4,
+"RATTATA"
+],
+[
+4,
+"GASTLY"
+],
+[
+5,
+"HOOTHOOT"
+],
+[
+5,
+"HOUNDOUR"
+],
+[
+5,
+"RATTATA"
+],
+[
+5,
+"GASTLY"
+],
+[
+5,
+"GASTLY"
+]
+],
+"rates": [
+10,
+10,
+10
+]
+},
+"ROUTE_37": {
+"day": [
+[
+16,
+"PIDGEY"
+],
+[
+16,
+"GROWLITHE"
+],
+[
+18,
+"PIDGEY"
+],
+[
+16,
+"PIDGEOTTO"
+],
+[
+18,
+"GROWLITHE"
+],
+[
+18,
+"STANTLER"
+],
+[
+16,
+"STANTLER"
+]
+],
+"morn": [
+[
+16,
+"PIDGEY"
+],
+[
+17,
+"VULPIX"
+],
+[
+16,
+"PIDGEY"
+],
+[
+18,
+"PIDGEOTTO"
+],
+[
+18,
+"VULPIX"
+],
+[
+18,
+"LEDIAN"
+],
+[
+18,
+"LEDIAN"
+]
+],
+"nite": [
+[
+18,
+"STANTLER"
+],
+[
+16,
+"SPINARAK"
+],
+[
+15,
+"HOOTHOOT"
+],
+[
+18,
+"STANTLER"
+],
+[
+19,
+"NOCTOWL"
+],
+[
+18,
+"ARIADOS"
+],
+[
+18,
+"ARIADOS"
+]
+],
+"rates": [
+10,
+10,
+10
+]
+},
+"ROUTE_38": {
+"day": [
+[
+20,
+"MAGNEMITE"
+],
+[
+21,
+"MILTANK"
+],
+[
+21,
+"TAUROS"
+],
+[
+20,
+"DODUO"
+],
+[
+20,
+"MEOWTH"
+],
+[
+19,
+"RATICATE"
+],
+[
+18,
+"RATICATE"
+]
+],
+"morn": [
+[
+21,
+"TAUROS"
+],
+[
+21,
+"MILTANK"
+],
+[
+20,
+"MAGNEMITE"
+],
+[
+20,
+"DODUO"
+],
+[
+20,
+"MEOWTH"
+],
+[
+19,
+"RATICATE"
+],
+[
+19,
+"RATICATE"
+]
+],
+"nite": [
+[
+20,
+"RATICATE"
+],
+[
+20,
+"MAGNEMITE"
+],
+[
+19,
+"MEOWTH"
+],
+[
+21,
+"NOCTOWL"
+],
+[
+21,
+"MEOWTH"
+],
+[
+20,
+"MEOWTH"
+],
+[
+20,
+"MEOWTH"
+]
+],
+"rates": [
+10,
+10,
+10
+]
+},
+"ROUTE_39": {
+"day": [
+[
+21,
+"PONYTA"
+],
+[
+21,
+"RATICATE"
+],
+[
+21,
+"MAGNEMITE"
+],
+[
+21,
+"DODUO"
+],
+[
+21,
+"MILTANK"
+],
+[
+21,
+"TAUROS"
+],
+[
+21,
+"TAUROS"
+]
+],
+"morn": [
+[
+21,
+"PONYTA"
+],
+[
+21,
+"RATICATE"
+],
+[
+21,
+"MAGNEMITE"
+],
+[
+21,
+"DODUO"
+],
+[
+21,
+"MILTANK"
+],
+[
+21,
+"TAUROS"
+],
+[
+21,
+"TAUROS"
+]
+],
+"nite": [
+[
+21,
+"MEOWTH"
+],
+[
+21,
+"RATICATE"
+],
+[
+20,
+"MAGNEMITE"
+],
+[
+20,
+"NOCTOWL"
+],
+[
+18,
+"MEOWTH"
+],
+[
+19,
+"MEOWTH"
+],
+[
+18,
+"MEOWTH"
+]
+],
+"rates": [
+2,
+2,
+2
+]
+},
+"ROUTE_4": {
+"day": [
+[
+5,
+"SPEAROW"
+],
+[
+5,
+"RATTATA"
+],
+[
+8,
+"EKANS"
+],
+[
+10,
+"RATICATE"
+],
+[
+10,
+"ARBOK"
+],
+[
+10,
+"SANDSHREW"
+],
+[
+10,
+"SANDSHREW"
+]
+],
+"morn": [
+[
+5,
+"SPEAROW"
+],
+[
+5,
+"RATTATA"
+],
+[
+8,
+"EKANS"
+],
+[
+10,
+"RATICATE"
+],
+[
+10,
+"ARBOK"
+],
+[
+10,
+"SANDSHREW"
+],
+[
+10,
+"SANDSHREW"
+]
+],
+"nite": [
+[
+5,
+"RATTATA"
+],
+[
+10,
+"RATTATA"
+],
+[
+10,
+"RATICATE"
+],
+[
+6,
+"ZUBAT"
+],
+[
+5,
+"RATTATA"
+],
+[
+6,
+"CLEFAIRY"
+],
+[
+6,
+"CLEFAIRY"
+]
+],
+"rates": [
+10,
+10,
+10
+]
+},
+"ROUTE_42": {
+"day": [
+[
+20,
+"EKANS"
+],
+[
+20,
+"FEAROW"
+],
+[
+21,
+"GLIGAR"
+],
+[
+21,
+"RATICATE"
+],
+[
+22,
+"ARBOK"
+],
+[
+21,
+"FEAROW"
+],
+[
+21,
+"FEAROW"
+]
+],
+"morn": [
+[
+20,
+"EKANS"
+],
+[
+20,
+"FEAROW"
+],
+[
+21,
+"GLIGAR"
+],
+[
+21,
+"RATICATE"
+],
+[
+22,
+"ARBOK"
+],
+[
+21,
+"FEAROW"
+],
+[
+21,
+"FEAROW"
+]
+],
+"nite": [
+[
+22,
+"RATICATE"
+],
+[
+20,
+"ZUBAT"
+],
+[
+21,
+"GLIGAR"
+],
+[
+22,
+"GOLBAT"
+],
+[
+20,
+"MARILL"
+],
+[
+22,
+"GOLBAT"
+],
+[
+22,
+"GOLBAT"
+]
+],
+"rates": [
+10,
+10,
+10
+]
+},
+"ROUTE_43": {
+"day": [
+[
+21,
+"FURRET"
+],
+[
+22,
+"GIRAFARIG"
+],
+[
+22,
+"FARFETCHD"
+],
+[
+23,
+"FLAAFFY"
+],
+[
+22,
+"RATICATE"
+],
+[
+24,
+"SKARMORY"
+],
+[
+24,
+"SKARMORY"
+]
+],
+"morn": [
+[
+21,
+"FURRET"
+],
+[
+22,
+"GIRAFARIG"
+],
+[
+22,
+"FARFETCHD"
+],
+[
+23,
+"FLAAFFY"
+],
+[
+22,
+"RATICATE"
+],
+[
+24,
+"SKARMORY"
+],
+[
+24,
+"SKARMORY"
+]
+],
+"nite": [
+[
+21,
+"VENONAT"
+],
+[
+22,
+"GIRAFARIG"
+],
+[
+22,
+"RATICATE"
+],
+[
+23,
+"FLAAFFY"
+],
+[
+23,
+"VENOMOTH"
+],
+[
+24,
+"SKARMORY"
+],
+[
+24,
+"SKARMORY"
+]
+],
+"rates": [
+10,
+10,
+10
+]
+},
+"ROUTE_44": {
+"day": [
+[
+33,
+"TANGELA"
+],
+[
+32,
+"LICKITUNG"
+],
+[
+32,
+"WEEPINBELL"
+],
+[
+34,
+"PIDGEOTTO"
+],
+[
+33,
+"WEEPINBELL"
+],
+[
+36,
+"ELECTABUZZ"
+],
+[
+36,
+"ELECTABUZZ"
+]
+],
+"morn": [
+[
+33,
+"TANGELA"
+],
+[
+32,
+"LICKITUNG"
+],
+[
+32,
+"WEEPINBELL"
+],
+[
+34,
+"PIDGEOTTO"
+],
+[
+33,
+"WEEPINBELL"
+],
+[
+36,
+"ELECTABUZZ"
+],
+[
+36,
+"ELECTABUZZ"
+]
+],
+"nite": [
+[
+33,
+"POLIWHIRL"
+],
+[
+32,
+"LICKITUNG"
+],
+[
+32,
+"WEEPINBELL"
+],
+[
+34,
+"POLIWHIRL"
+],
+[
+33,
+"WEEPINBELL"
+],
+[
+36,
+"ELECTABUZZ"
+],
+[
+36,
+"ELECTABUZZ"
+]
+],
+"rates": [
+10,
+10,
+10
+]
+},
+"ROUTE_45": {
+"day": [
+[
+35,
+"DONPHAN"
+],
+[
+34,
+"GRAVELER"
+],
+[
+31,
+"GLIGAR"
+],
+[
+35,
+"DONPHAN"
+],
+[
+35,
+"URSARING"
+],
+[
+35,
+"SKARMORY"
+],
+[
+35,
+"SKARMORY"
+]
+],
+"morn": [
+[
+34,
+"DONPHAN"
+],
+[
+34,
+"GRAVELER"
+],
+[
+31,
+"GLIGAR"
+],
+[
+35,
+"DONPHAN"
+],
+[
+35,
+"URSARING"
+],
+[
+37,
+"SKARMORY"
+],
+[
+37,
+"SKARMORY"
+]
+],
+"nite": [
+[
+35,
+"GRAVELER"
+],
+[
+34,
+"GRAVELER"
+],
+[
+31,
+"GLIGAR"
+],
+[
+35,
+"MURKROW"
+],
+[
+35,
+"GOLBAT"
+],
+[
+35,
+"SKARMORY"
+],
+[
+35,
+"SKARMORY"
+]
+],
+"rates": [
+10,
+10,
+10
+]
+},
+"ROUTE_46": {
+"day": [
+[
+2,
+"GEODUDE"
+],
+[
+2,
+"SPEAROW"
+],
+[
+3,
+"GEODUDE"
+],
+[
+3,
+"PHANPY"
+],
+[
+2,
+"RATTATA"
+],
+[
+2,
+"RATTATA"
+],
+[
+2,
+"RATTATA"
+]
+],
+"morn": [
+[
+2,
+"GEODUDE"
+],
+[
+2,
+"SPEAROW"
+],
+[
+3,
+"GEODUDE"
+],
+[
+3,
+"RATTATA"
+],
+[
+2,
+"PHANPY"
+],
+[
+2,
+"RATTATA"
+],
+[
+2,
+"RATTATA"
+]
+],
+"nite": [
+[
+2,
+"GEODUDE"
+],
+[
+2,
+"RATTATA"
+],
+[
+3,
+"GEODUDE"
+],
+[
+3,
+"RATTATA"
+],
+[
+2,
+"RATTATA"
+],
+[
+2,
+"RATTATA"
+],
+[
+2,
+"RATTATA"
+]
+],
+"rates": [
+10,
+10,
+10
+]
+},
+"ROUTE_5": {
+"day": [
+[
+13,
+"PIDGEY"
+],
+[
+13,
+"SNUBBULL"
+],
+[
+15,
+"PIDGEOTTO"
+],
+[
+12,
+"ABRA"
+],
+[
+14,
+"JIGGLYPUFF"
+],
+[
+14,
+"ABRA"
+],
+[
+14,
+"ABRA"
+]
+],
+"morn": [
+[
+13,
+"PIDGEY"
+],
+[
+13,
+"SNUBBULL"
+],
+[
+15,
+"PIDGEOTTO"
+],
+[
+12,
+"ABRA"
+],
+[
+14,
+"JIGGLYPUFF"
+],
+[
+14,
+"ABRA"
+],
+[
+14,
+"ABRA"
+]
+],
+"nite": [
+[
+13,
+"HOOTHOOT"
+],
+[
+13,
+"MEOWTH"
+],
+[
+15,
+"NOCTOWL"
+],
+[
+12,
+"ABRA"
+],
+[
+14,
+"JIGGLYPUFF"
+],
+[
+14,
+"ABRA"
+],
+[
+14,
+"ABRA"
+]
+],
+"rates": [
+10,
+10,
+10
+]
+},
+"ROUTE_6": {
+"day": [
+[
+13,
+"RATTATA"
+],
+[
+13,
+"SNUBBULL"
+],
+[
+14,
+"MAGNEMITE"
+],
+[
+15,
+"RATICATE"
+],
+[
+12,
+"JIGGLYPUFF"
+],
+[
+15,
+"GRANBULL"
+],
+[
+15,
+"GRANBULL"
+]
+],
+"morn": [
+[
+13,
+"RATTATA"
+],
+[
+13,
+"SNUBBULL"
+],
+[
+14,
+"MAGNEMITE"
+],
+[
+15,
+"RATICATE"
+],
+[
+12,
+"JIGGLYPUFF"
+],
+[
+15,
+"GRANBULL"
+],
+[
+15,
+"GRANBULL"
+]
+],
+"nite": [
+[
+13,
+"MEOWTH"
+],
+[
+13,
+"DROWZEE"
+],
+[
+14,
+"MAGNEMITE"
+],
+[
+15,
+"PSYDUCK"
+],
+[
+12,
+"JIGGLYPUFF"
+],
+[
+15,
+"RATICATE"
+],
+[
+15,
+"RATICATE"
+]
+],
+"rates": [
+10,
+10,
+10
+]
+},
+"ROUTE_7": {
+"day": [
+[
+17,
+"RATTATA"
+],
+[
+17,
+"SPEAROW"
+],
+[
+18,
+"SNUBBULL"
+],
+[
+18,
+"RATICATE"
+],
+[
+18,
+"JIGGLYPUFF"
+],
+[
+16,
+"ABRA"
+],
+[
+16,
+"ABRA"
+]
+],
+"morn": [
+[
+17,
+"RATTATA"
+],
+[
+17,
+"SPEAROW"
+],
+[
+18,
+"SNUBBULL"
+],
+[
+18,
+"RATICATE"
+],
+[
+18,
+"JIGGLYPUFF"
+],
+[
+16,
+"ABRA"
+],
+[
+16,
+"ABRA"
+]
+],
+"nite": [
+[
+17,
+"MEOWTH"
+],
+[
+17,
+"MURKROW"
+],
+[
+18,
+"HOUNDOUR"
+],
+[
+18,
+"PERSIAN"
+],
+[
+18,
+"JIGGLYPUFF"
+],
+[
+16,
+"ABRA"
+],
+[
+16,
+"ABRA"
+]
+],
+"rates": [
+10,
+10,
+10
+]
+},
+"ROUTE_8": {
+"day": [
+[
+17,
+"SNUBBULL"
+],
+[
+19,
+"PIDGEOTTO"
+],
+[
+16,
+"ABRA"
+],
+[
+17,
+"GROWLITHE"
+],
+[
+16,
+"JIGGLYPUFF"
+],
+[
+18,
+"KADABRA"
+],
+[
+18,
+"KADABRA"
+]
+],
+"morn": [
+[
+17,
+"SNUBBULL"
+],
+[
+19,
+"PIDGEOTTO"
+],
+[
+16,
+"ABRA"
+],
+[
+17,
+"GROWLITHE"
+],
+[
+16,
+"JIGGLYPUFF"
+],
+[
+18,
+"KADABRA"
+],
+[
+18,
+"KADABRA"
+]
+],
+"nite": [
+[
+17,
+"MEOWTH"
+],
+[
+20,
+"NOCTOWL"
+],
+[
+16,
+"ABRA"
+],
+[
+17,
+"HAUNTER"
+],
+[
+16,
+"JIGGLYPUFF"
+],
+[
+18,
+"KADABRA"
+],
+[
+18,
+"KADABRA"
+]
+],
+"rates": [
+10,
+10,
+10
+]
+},
+"ROUTE_9": {
+"day": [
+[
+15,
+"RATTATA"
+],
+[
+15,
+"SPEAROW"
+],
+[
+15,
+"RATICATE"
+],
+[
+15,
+"FEAROW"
+],
+[
+15,
+"FEAROW"
+],
+[
+18,
+"MAROWAK"
+],
+[
+18,
+"MAROWAK"
+]
+],
+"morn": [
+[
+15,
+"RATTATA"
+],
+[
+15,
+"SPEAROW"
+],
+[
+15,
+"RATICATE"
+],
+[
+15,
+"FEAROW"
+],
+[
+15,
+"FEAROW"
+],
+[
+18,
+"MAROWAK"
+],
+[
+18,
+"MAROWAK"
+]
+],
+"nite": [
+[
+15,
+"RATTATA"
+],
+[
+15,
+"VENONAT"
+],
+[
+15,
+"RATICATE"
+],
+[
+15,
+"VENOMOTH"
+],
+[
+15,
+"ZUBAT"
+],
+[
+18,
+"RATICATE"
+],
+[
+18,
+"RATICATE"
+]
+],
+"rates": [
+10,
+10,
+10
+]
+},
+"RUINS_OF_ALPH_INNER_CHAMBER": {
+"day": [
+[
+5,
+"UNOWN"
+],
+[
+5,
+"UNOWN"
+],
+[
+5,
+"UNOWN"
+],
+[
+5,
+"UNOWN"
+],
+[
+5,
+"UNOWN"
+],
+[
+5,
+"UNOWN"
+],
+[
+5,
+"UNOWN"
+]
+],
+"morn": [
+[
+5,
+"UNOWN"
+],
+[
+5,
+"UNOWN"
+],
+[
+5,
+"UNOWN"
+],
+[
+5,
+"UNOWN"
+],
+[
+5,
+"UNOWN"
+],
+[
+5,
+"UNOWN"
+],
+[
+5,
+"UNOWN"
+]
+],
+"nite": [
+[
+5,
+"UNOWN"
+],
+[
+5,
+"UNOWN"
+],
+[
+5,
+"UNOWN"
+],
+[
+5,
+"UNOWN"
+],
+[
+5,
+"UNOWN"
+],
+[
+5,
+"UNOWN"
+],
+[
+5,
+"UNOWN"
+]
+],
+"rates": [
+6,
+6,
+6
+]
+},
+"RUINS_OF_ALPH_OUTSIDE": {
+"day": [
+[
+21,
+"NATU"
+],
+[
+22,
+"NATU"
+],
+[
+19,
+"NATU"
+],
+[
+23,
+"NATU"
+],
+[
+20,
+"SMEARGLE"
+],
+[
+22,
+"SMEARGLE"
+],
+[
+22,
+"SMEARGLE"
+]
+],
+"morn": [
+[
+21,
+"NATU"
+],
+[
+22,
+"NATU"
+],
+[
+19,
+"NATU"
+],
+[
+23,
+"NATU"
+],
+[
+20,
+"SMEARGLE"
+],
+[
+22,
+"SMEARGLE"
+],
+[
+22,
+"SMEARGLE"
+]
+],
+"nite": [
+[
+21,
+"NATU"
+],
+[
+22,
+"NATU"
+],
+[
+19,
+"NATU"
+],
+[
+23,
+"NATU"
+],
+[
+22,
+"WOOPER"
+],
+[
+22,
+"QUAGSIRE"
+],
+[
+22,
+"QUAGSIRE"
+]
+],
+"rates": [
+4,
+4,
+4
+]
+},
+"SILVER_CAVE_ITEM_ROOMS": {
+"day": [
+[
+68,
+"GOLBAT"
+],
+[
+66,
+"GOLBAT"
+],
+[
+70,
+"GOLBAT"
+],
+[
+66,
+"PARASECT"
+],
+[
+68,
+"PARASECT"
+],
+[
+60,
+"PARASECT"
+],
+[
+62,
+"PARASECT"
+]
+],
+"morn": [
+[
+68,
+"GOLBAT"
+],
+[
+66,
+"GOLBAT"
+],
+[
+60,
+"GOLBAT"
+],
+[
+66,
+"PARASECT"
+],
+[
+68,
+"PARASECT"
+],
+[
+60,
+"PARASECT"
+],
+[
+62,
+"PARASECT"
+]
+],
+"nite": [
+[
+65,
+"MISDREAVUS"
+],
+[
+68,
+"GOLBAT"
+],
+[
+60,
+"GOLBAT"
+],
+[
+66,
+"PARASECT"
+],
+[
+68,
+"PARASECT"
+],
+[
+60,
+"PARASECT"
+],
+[
+62,
+"PARASECT"
+]
+],
+"rates": [
+6,
+6,
+6
+]
+},
+"SILVER_CAVE_OUTSIDE": {
+"day": [
+[
+50,
+"URSARING"
+],
+[
+52,
+"GOLEM"
+],
+[
+54,
+"SKARMORY"
+],
+[
+54,
+"RAPIDASH"
+],
+[
+50,
+"CHARIZARD"
+],
+[
+52,
+"DONPHAN"
+],
+[
+53,
+"DONPHAN"
+]
+],
+"morn": [
+[
+50,
+"URSARING"
+],
+[
+51,
+"GOLEM"
+],
+[
+54,
+"RAPIDASH"
+],
+[
+54,
+"SKARMORY"
+],
+[
+50,
+"VENUSAUR"
+],
+[
+53,
+"SKARMORY"
+],
+[
+51,
+"SKARMORY"
+]
+],
+"nite": [
+[
+50,
+"URSARING"
+],
+[
+53,
+"QUAGSIRE"
+],
+[
+54,
+"CROBAT"
+],
+[
+52,
+"HOUNDOOM"
+],
+[
+50,
+"BLASTOISE"
+],
+[
+52,
+"CROBAT"
+],
+[
+52,
+"CROBAT"
+]
+],
+"rates": [
+10,
+10,
+10
+]
+},
+"SILVER_CAVE_ROOM_1": {
+"day": [
+[
+63,
+"GRAVELER"
+],
+[
+64,
+"URSARING"
+],
+[
+62,
+"ONIX"
+],
+[
+65,
+"MAGMAR"
+],
+[
+65,
+"GOLBAT"
+],
+[
+20,
+"LARVITAR"
+],
+[
+15,
+"LARVITAR"
+]
+],
+"morn": [
+[
+63,
+"GRAVELER"
+],
+[
+64,
+"URSARING"
+],
+[
+62,
+"ONIX"
+],
+[
+65,
+"MAGMAR"
+],
+[
+65,
+"GOLBAT"
+],
+[
+20,
+"LARVITAR"
+],
+[
+15,
+"LARVITAR"
+]
+],
+"nite": [
+[
+63,
+"GRAVELER"
+],
+[
+64,
+"GOLBAT"
+],
+[
+62,
+"ONIX"
+],
+[
+62,
+"GOLBAT"
+],
+[
+65,
+"GOLDUCK"
+],
+[
+66,
+"GOLBAT"
+],
+[
+66,
+"GOLBAT"
+]
+],
+"rates": [
+6,
+6,
+6
+]
+},
+"SILVER_CAVE_ROOM_2": {
+"day": [
+[
+68,
+"GOLBAT"
+],
+[
+68,
+"MACHOKE"
+],
+[
+67,
+"URSARING"
+],
+[
+66,
+"PARASECT"
+],
+[
+68,
+"PARASECT"
+],
+[
+15,
+"LARVITAR"
+],
+[
+20,
+"LARVITAR"
+]
+],
+"morn": [
+[
+68,
+"GOLBAT"
+],
+[
+68,
+"MACHOKE"
+],
+[
+67,
+"URSARING"
+],
+[
+66,
+"PARASECT"
+],
+[
+68,
+"PARASECT"
+],
+[
+15,
+"LARVITAR"
+],
+[
+20,
+"LARVITAR"
+]
+],
+"nite": [
+[
+68,
+"GOLBAT"
+],
+[
+68,
+"GOLDUCK"
+],
+[
+66,
+"GOLBAT"
+],
+[
+66,
+"PARASECT"
+],
+[
+68,
+"PARASECT"
+],
+[
+65,
+"MISDREAVUS"
+],
+[
+65,
+"MISDREAVUS"
+]
+],
+"rates": [
+6,
+6,
+6
+]
+},
+"SILVER_CAVE_ROOM_3": {
+"day": [
+[
+61,
+"GOLBAT"
+],
+[
+68,
+"ONIX"
+],
+[
+68,
+"GRAVELER"
+],
+[
+70,
+"URSARING"
+],
+[
+20,
+"LARVITAR"
+],
+[
+25,
+"LARVITAR"
+],
+[
+40,
+"PUPITAR"
+]
+],
+"morn": [
+[
+61,
+"GOLBAT"
+],
+[
+68,
+"ONIX"
+],
+[
+68,
+"GRAVELER"
+],
+[
+70,
+"URSARING"
+],
+[
+20,
+"LARVITAR"
+],
+[
+25,
+"LARVITAR"
+],
+[
+40,
+"PUPITAR"
+]
+],
+"nite": [
+[
+61,
+"GOLBAT"
+],
+[
+68,
+"ONIX"
+],
+[
+68,
+"GRAVELER"
+],
+[
+69,
+"GOLBAT"
+],
+[
+65,
+"GOLDUCK"
+],
+[
+63,
+"GOLBAT"
+],
+[
+63,
+"GOLBAT"
+]
+],
+"rates": [
+6,
+6,
+6
+]
+},
+"SLOWPOKE_WELL_B1F": {
+"day": [
+[
+5,
+"ZUBAT"
+],
+[
+6,
+"ZUBAT"
+],
+[
+7,
+"ZUBAT"
+],
+[
+6,
+"SLOWPOKE"
+],
+[
+8,
+"ZUBAT"
+],
+[
+8,
+"SLOWPOKE"
+],
+[
+8,
+"SLOWPOKE"
+]
+],
+"morn": [
+[
+5,
+"ZUBAT"
+],
+[
+6,
+"ZUBAT"
+],
+[
+7,
+"ZUBAT"
+],
+[
+6,
+"SLOWPOKE"
+],
+[
+8,
+"ZUBAT"
+],
+[
+8,
+"SLOWPOKE"
+],
+[
+8,
+"SLOWPOKE"
+]
+],
+"nite": [
+[
+5,
+"ZUBAT"
+],
+[
+6,
+"ZUBAT"
+],
+[
+7,
+"ZUBAT"
+],
+[
+6,
+"SLOWPOKE"
+],
+[
+8,
+"ZUBAT"
+],
+[
+8,
+"SLOWPOKE"
+],
+[
+8,
+"SLOWPOKE"
+]
+],
+"rates": [
+2,
+2,
+2
+]
+},
+"SLOWPOKE_WELL_B2F": {
+"day": [
+[
+21,
+"ZUBAT"
+],
+[
+23,
+"ZUBAT"
+],
+[
+19,
+"ZUBAT"
+],
+[
+21,
+"SLOWPOKE"
+],
+[
+23,
+"GOLBAT"
+],
+[
+23,
+"SLOWPOKE"
+],
+[
+23,
+"SLOWPOKE"
+]
+],
+"morn": [
+[
+21,
+"ZUBAT"
+],
+[
+23,
+"ZUBAT"
+],
+[
+19,
+"ZUBAT"
+],
+[
+21,
+"SLOWPOKE"
+],
+[
+23,
+"GOLBAT"
+],
+[
+23,
+"SLOWPOKE"
+],
+[
+23,
+"SLOWPOKE"
+]
+],
+"nite": [
+[
+21,
+"ZUBAT"
+],
+[
+23,
+"ZUBAT"
+],
+[
+19,
+"ZUBAT"
+],
+[
+21,
+"SLOWPOKE"
+],
+[
+23,
+"GOLBAT"
+],
+[
+23,
+"SLOWPOKE"
+],
+[
+23,
+"SLOWPOKE"
+]
+],
+"rates": [
+2,
+2,
+2
+]
+},
+"SPROUT_TOWER_2F": {
+"day": [
+[
+3,
+"RATTATA"
+],
+[
+4,
+"RATTATA"
+],
+[
+5,
+"RATTATA"
+],
+[
+3,
+"RATTATA"
+],
+[
+6,
+"RATTATA"
+],
+[
+5,
+"RATTATA"
+],
+[
+5,
+"RATTATA"
+]
+],
+"morn": [
+[
+3,
+"RATTATA"
+],
+[
+4,
+"RATTATA"
+],
+[
+5,
+"RATTATA"
+],
+[
+3,
+"RATTATA"
+],
+[
+6,
+"RATTATA"
+],
+[
+5,
+"RATTATA"
+],
+[
+5,
+"RATTATA"
+]
+],
+"nite": [
+[
+3,
+"RATTATA"
+],
+[
+4,
+"GASTLY"
+],
+[
+5,
+"RATTATA"
+],
+[
+3,
+"RATTATA"
+],
+[
+6,
+"GASTLY"
+],
+[
+5,
+"GASTLY"
+],
+[
+5,
+"GASTLY"
+]
+],
+"rates": [
+2,
+2,
+2
+]
+},
+"SPROUT_TOWER_3F": {
+"day": [
+[
+3,
+"RATTATA"
+],
+[
+4,
+"RATTATA"
+],
+[
+5,
+"RATTATA"
+],
+[
+3,
+"RATTATA"
+],
+[
+6,
+"GASTLY"
+],
+[
+5,
+"GASTLY"
+],
+[
+5,
+"GASTLY"
+]
+],
+"morn": [
+[
+3,
+"RATTATA"
+],
+[
+4,
+"RATTATA"
+],
+[
+5,
+"RATTATA"
+],
+[
+3,
+"RATTATA"
+],
+[
+6,
+"RATTATA"
+],
+[
+5,
+"GASTLY"
+],
+[
+5,
+"GASTLY"
+]
+],
+"nite": [
+[
+3,
+"RATTATA"
+],
+[
+4,
+"GASTLY"
+],
+[
+5,
+"RATTATA"
+],
+[
+3,
+"RATTATA"
+],
+[
+6,
+"GASTLY"
+],
+[
+5,
+"GASTLY"
+],
+[
+5,
+"GASTLY"
+]
+],
+"rates": [
+2,
+2,
+2
+]
+},
+"TIN_TOWER_2F": {
+"day": [
+[
+20,
+"RATTATA"
+],
+[
+21,
+"RATTATA"
+],
+[
+22,
+"RATTATA"
+],
+[
+22,
+"RATTATA"
+],
+[
+23,
+"RATTATA"
+],
+[
+24,
+"RATTATA"
+],
+[
+24,
+"RATTATA"
+]
+],
+"morn": [
+[
+20,
+"RATTATA"
+],
+[
+21,
+"RATTATA"
+],
+[
+22,
+"RATTATA"
+],
+[
+22,
+"RATTATA"
+],
+[
+23,
+"RATTATA"
+],
+[
+24,
+"RATTATA"
+],
+[
+24,
+"RATTATA"
+]
+],
+"nite": [
+[
+20,
+"GASTLY"
+],
+[
+21,
+"GASTLY"
+],
+[
+22,
+"GASTLY"
+],
+[
+22,
+"RATTATA"
+],
+[
+23,
+"RATTATA"
+],
+[
+24,
+"RATTATA"
+],
+[
+24,
+"RATTATA"
+]
+],
+"rates": [
+2,
+2,
+2
+]
+},
+"TIN_TOWER_3F": {
+"day": [
+[
+20,
+"RATTATA"
+],
+[
+21,
+"RATTATA"
+],
+[
+22,
+"RATTATA"
+],
+[
+22,
+"RATTATA"
+],
+[
+23,
+"RATTATA"
+],
+[
+24,
+"RATTATA"
+],
+[
+24,
+"RATTATA"
+]
+],
+"morn": [
+[
+20,
+"RATTATA"
+],
+[
+21,
+"RATTATA"
+],
+[
+22,
+"RATTATA"
+],
+[
+22,
+"RATTATA"
+],
+[
+23,
+"RATTATA"
+],
+[
+24,
+"RATTATA"
+],
+[
+24,
+"RATTATA"
+]
+],
+"nite": [
+[
+20,
+"GASTLY"
+],
+[
+21,
+"GASTLY"
+],
+[
+22,
+"GASTLY"
+],
+[
+22,
+"RATTATA"
+],
+[
+23,
+"RATTATA"
+],
+[
+24,
+"RATTATA"
+],
+[
+24,
+"RATTATA"
+]
+],
+"rates": [
+2,
+2,
+2
+]
+},
+"TIN_TOWER_4F": {
+"day": [
+[
+20,
+"RATTATA"
+],
+[
+21,
+"RATTATA"
+],
+[
+22,
+"RATTATA"
+],
+[
+22,
+"RATTATA"
+],
+[
+23,
+"RATTATA"
+],
+[
+24,
+"RATTATA"
+],
+[
+24,
+"RATTATA"
+]
+],
+"morn": [
+[
+20,
+"RATTATA"
+],
+[
+21,
+"RATTATA"
+],
+[
+22,
+"RATTATA"
+],
+[
+22,
+"RATTATA"
+],
+[
+23,
+"RATTATA"
+],
+[
+24,
+"RATTATA"
+],
+[
+24,
+"RATTATA"
+]
+],
+"nite": [
+[
+20,
+"GASTLY"
+],
+[
+21,
+"GASTLY"
+],
+[
+22,
+"GASTLY"
+],
+[
+22,
+"RATTATA"
+],
+[
+23,
+"RATTATA"
+],
+[
+24,
+"RATTATA"
+],
+[
+24,
+"RATTATA"
+]
+],
+"rates": [
+2,
+2,
+2
+]
+},
+"TIN_TOWER_5F": {
+"day": [
+[
+20,
+"RATTATA"
+],
+[
+21,
+"RATTATA"
+],
+[
+22,
+"RATTATA"
+],
+[
+22,
+"RATTATA"
+],
+[
+23,
+"RATTATA"
+],
+[
+24,
+"RATTATA"
+],
+[
+24,
+"RATTATA"
+]
+],
+"morn": [
+[
+20,
+"RATTATA"
+],
+[
+21,
+"RATTATA"
+],
+[
+22,
+"RATTATA"
+],
+[
+22,
+"RATTATA"
+],
+[
+23,
+"RATTATA"
+],
+[
+24,
+"RATTATA"
+],
+[
+24,
+"RATTATA"
+]
+],
+"nite": [
+[
+20,
+"GASTLY"
+],
+[
+21,
+"GASTLY"
+],
+[
+22,
+"GASTLY"
+],
+[
+22,
+"RATTATA"
+],
+[
+23,
+"RATTATA"
+],
+[
+24,
+"RATTATA"
+],
+[
+24,
+"RATTATA"
+]
+],
+"rates": [
+2,
+2,
+2
+]
+},
+"TIN_TOWER_6F": {
+"day": [
+[
+20,
+"RATTATA"
+],
+[
+21,
+"RATTATA"
+],
+[
+22,
+"RATTATA"
+],
+[
+22,
+"RATTATA"
+],
+[
+23,
+"RATTATA"
+],
+[
+24,
+"RATTATA"
+],
+[
+24,
+"RATTATA"
+]
+],
+"morn": [
+[
+20,
+"RATTATA"
+],
+[
+21,
+"RATTATA"
+],
+[
+22,
+"RATTATA"
+],
+[
+22,
+"RATTATA"
+],
+[
+23,
+"RATTATA"
+],
+[
+24,
+"RATTATA"
+],
+[
+24,
+"RATTATA"
+]
+],
+"nite": [
+[
+20,
+"GASTLY"
+],
+[
+21,
+"GASTLY"
+],
+[
+22,
+"GASTLY"
+],
+[
+22,
+"RATTATA"
+],
+[
+23,
+"RATTATA"
+],
+[
+24,
+"RATTATA"
+],
+[
+24,
+"RATTATA"
+]
+],
+"rates": [
+2,
+2,
+2
+]
+},
+"TIN_TOWER_7F": {
+"day": [
+[
+20,
+"RATTATA"
+],
+[
+21,
+"RATTATA"
+],
+[
+22,
+"RATTATA"
+],
+[
+22,
+"RATTATA"
+],
+[
+23,
+"RATTATA"
+],
+[
+24,
+"RATTATA"
+],
+[
+24,
+"RATTATA"
+]
+],
+"morn": [
+[
+20,
+"RATTATA"
+],
+[
+21,
+"RATTATA"
+],
+[
+22,
+"RATTATA"
+],
+[
+22,
+"RATTATA"
+],
+[
+23,
+"RATTATA"
+],
+[
+24,
+"RATTATA"
+],
+[
+24,
+"RATTATA"
+]
+],
+"nite": [
+[
+20,
+"GASTLY"
+],
+[
+21,
+"GASTLY"
+],
+[
+22,
+"GASTLY"
+],
+[
+22,
+"RATTATA"
+],
+[
+23,
+"RATTATA"
+],
+[
+24,
+"RATTATA"
+],
+[
+24,
+"RATTATA"
+]
+],
+"rates": [
+2,
+2,
+2
+]
+},
+"TIN_TOWER_8F": {
+"day": [
+[
+20,
+"RATTATA"
+],
+[
+21,
+"RATTATA"
+],
+[
+22,
+"RATTATA"
+],
+[
+22,
+"RATTATA"
+],
+[
+23,
+"RATTATA"
+],
+[
+24,
+"RATTATA"
+],
+[
+24,
+"RATTATA"
+]
+],
+"morn": [
+[
+20,
+"RATTATA"
+],
+[
+21,
+"RATTATA"
+],
+[
+22,
+"RATTATA"
+],
+[
+22,
+"RATTATA"
+],
+[
+23,
+"RATTATA"
+],
+[
+24,
+"RATTATA"
+],
+[
+24,
+"RATTATA"
+]
+],
+"nite": [
+[
+20,
+"GASTLY"
+],
+[
+21,
+"GASTLY"
+],
+[
+22,
+"GASTLY"
+],
+[
+22,
+"RATTATA"
+],
+[
+23,
+"RATTATA"
+],
+[
+24,
+"RATTATA"
+],
+[
+24,
+"RATTATA"
+]
+],
+"rates": [
+2,
+2,
+2
+]
+},
+"TIN_TOWER_9F": {
+"day": [
+[
+20,
+"RATTATA"
+],
+[
+21,
+"RATTATA"
+],
+[
+22,
+"RATTATA"
+],
+[
+22,
+"RATTATA"
+],
+[
+23,
+"RATTATA"
+],
+[
+24,
+"RATTATA"
+],
+[
+24,
+"RATTATA"
+]
+],
+"morn": [
+[
+20,
+"RATTATA"
+],
+[
+21,
+"RATTATA"
+],
+[
+22,
+"RATTATA"
+],
+[
+22,
+"RATTATA"
+],
+[
+23,
+"RATTATA"
+],
+[
+24,
+"RATTATA"
+],
+[
+24,
+"RATTATA"
+]
+],
+"nite": [
+[
+20,
+"GASTLY"
+],
+[
+21,
+"GASTLY"
+],
+[
+22,
+"GASTLY"
+],
+[
+22,
+"RATTATA"
+],
+[
+23,
+"RATTATA"
+],
+[
+24,
+"RATTATA"
+],
+[
+24,
+"RATTATA"
+]
+],
+"rates": [
+2,
+2,
+2
+]
+},
+"TOHJO_FALLS": {
+"day": [
+[
+30,
+"ZUBAT"
+],
+[
+30,
+"RATICATE"
+],
+[
+30,
+"GOLBAT"
+],
+[
+28,
+"SLOWPOKE"
+],
+[
+30,
+"RATTATA"
+],
+[
+30,
+"SLOWPOKE"
+],
+[
+30,
+"SLOWPOKE"
+]
+],
+"morn": [
+[
+30,
+"ZUBAT"
+],
+[
+30,
+"RATICATE"
+],
+[
+30,
+"GOLBAT"
+],
+[
+28,
+"SLOWPOKE"
+],
+[
+30,
+"RATTATA"
+],
+[
+30,
+"SLOWPOKE"
+],
+[
+30,
+"SLOWPOKE"
+]
+],
+"nite": [
+[
+30,
+"ZUBAT"
+],
+[
+30,
+"RATICATE"
+],
+[
+30,
+"GOLBAT"
+],
+[
+28,
+"SLOWPOKE"
+],
+[
+30,
+"RATTATA"
+],
+[
+30,
+"SLOWPOKE"
+],
+[
+30,
+"SLOWPOKE"
+]
+],
+"rates": [
+6,
+6,
+6
+]
+},
+"UNION_CAVE_1F": {
+"day": [
+[
+8,
+"GEODUDE"
+],
+[
+8,
+"SANDSHREW"
+],
+[
+9,
+"ZUBAT"
+],
+[
+9,
+"GEODUDE"
+],
+[
+8,
+"CUBONE"
+],
+[
+8,
+"ONIX"
+],
+[
+9,
+"ONIX"
+]
+],
+"morn": [
+[
+8,
+"GEODUDE"
+],
+[
+8,
+"SANDSHREW"
+],
+[
+9,
+"ZUBAT"
+],
+[
+9,
+"GEODUDE"
+],
+[
+8,
+"CUBONE"
+],
+[
+8,
+"ONIX"
+],
+[
+9,
+"ONIX"
+]
+],
+"nite": [
+[
+8,
+"GEODUDE"
+],
+[
+8,
+"SANDSHREW"
+],
+[
+9,
+"ZUBAT"
+],
+[
+9,
+"GEODUDE"
+],
+[
+8,
+"CUBONE"
+],
+[
+8,
+"ONIX"
+],
+[
+9,
+"ONIX"
+]
+],
+"rates": [
+6,
+6,
+6
+]
+},
+"UNION_CAVE_B1F": {
+"day": [
+[
+8,
+"GEODUDE"
+],
+[
+8,
+"ZUBAT"
+],
+[
+9,
+"ZUBAT"
+],
+[
+8,
+"ONIX"
+],
+[
+8,
+"MARILL"
+],
+[
+9,
+"MARILL"
+],
+[
+9,
+"MARILL"
+]
+],
+"morn": [
+[
+8,
+"GEODUDE"
+],
+[
+8,
+"ZUBAT"
+],
+[
+9,
+"ZUBAT"
+],
+[
+8,
+"ONIX"
+],
+[
+8,
+"MARILL"
+],
+[
+8,
+"MARILL"
+],
+[
+9,
+"MARILL"
+]
+],
+"nite": [
+[
+8,
+"GEODUDE"
+],
+[
+8,
+"ZUBAT"
+],
+[
+9,
+"ZUBAT"
+],
+[
+8,
+"ONIX"
+],
+[
+8,
+"MARILL"
+],
+[
+8,
+"MARILL"
+],
+[
+9,
+"MARILL"
+]
+],
+"rates": [
+6,
+6,
+6
+]
+},
+"UNION_CAVE_B2F": {
+"day": [
+[
+22,
+"ONIX"
+],
+[
+22,
+"GOLBAT"
+],
+[
+22,
+"DIGLETT"
+],
+[
+21,
+"RATICATE"
+],
+[
+20,
+"QUAGSIRE"
+],
+[
+23,
+"KANGASKHAN"
+],
+[
+23,
+"KANGASKHAN"
+]
+],
+"morn": [
+[
+22,
+"ONIX"
+],
+[
+22,
+"GOLBAT"
+],
+[
+22,
+"DIGLETT"
+],
+[
+21,
+"RATICATE"
+],
+[
+20,
+"QUAGSIRE"
+],
+[
+23,
+"KANGASKHAN"
+],
+[
+23,
+"KANGASKHAN"
+]
+],
+"nite": [
+[
+22,
+"ONIX"
+],
+[
+22,
+"GOLBAT"
+],
+[
+22,
+"DIGLETT"
+],
+[
+21,
+"RATICATE"
+],
+[
+20,
+"QUAGSIRE"
+],
+[
+23,
+"KANGASKHAN"
+],
+[
+23,
+"KANGASKHAN"
+]
+],
+"rates": [
+4,
+4,
+4
+]
+},
+"VICTORY_ROAD": {
+"day": [
+[
+44,
+"GOLEM"
+],
+[
+42,
+"RHYDON"
+],
+[
+43,
+"DONPHAN"
+],
+[
+44,
+"GOLBAT"
+],
+[
+45,
+"SANDSLASH"
+],
+[
+45,
+"ONIX"
+],
+[
+45,
+"STEELIX"
+]
+],
+"morn": [
+[
+44,
+"GOLEM"
+],
+[
+42,
+"RHYDON"
+],
+[
+43,
+"DONPHAN"
+],
+[
+44,
+"GOLBAT"
+],
+[
+45,
+"SANDSLASH"
+],
+[
+45,
+"ONIX"
+],
+[
+45,
+"STEELIX"
+]
+],
+"nite": [
+[
+44,
+"GOLEM"
+],
+[
+42,
+"RHYDON"
+],
+[
+43,
+"DONPHAN"
+],
+[
+44,
+"GOLBAT"
+],
+[
+45,
+"SANDSLASH"
+],
+[
+45,
+"ONIX"
+],
+[
+45,
+"STEELIX"
+]
+],
+"rates": [
+6,
+6,
+6
+]
+},
+"WHIRL_ISLAND_B1F": {
+"day": [
+[
+26,
+"KRABBY"
+],
+[
+25,
+"GOLBAT"
+],
+[
+24,
+"SEEL"
+],
+[
+27,
+"KRABBY"
+],
+[
+25,
+"GOLBAT"
+],
+[
+26,
+"SEEL"
+],
+[
+26,
+"SEEL"
+]
+],
+"morn": [
+[
+26,
+"KRABBY"
+],
+[
+25,
+"GOLBAT"
+],
+[
+24,
+"SEEL"
+],
+[
+27,
+"KRABBY"
+],
+[
+25,
+"GOLBAT"
+],
+[
+26,
+"SEEL"
+],
+[
+26,
+"SEEL"
+]
+],
+"nite": [
+[
+26,
+"KRABBY"
+],
+[
+25,
+"GOLBAT"
+],
+[
+24,
+"SEEL"
+],
+[
+27,
+"KRABBY"
+],
+[
+25,
+"GOLBAT"
+],
+[
+26,
+"GOLBAT"
+],
+[
+26,
+"GOLBAT"
+]
+],
+"rates": [
+6,
+6,
+6
+]
+},
+"WHIRL_ISLAND_B2F": {
+"day": [
+[
+24,
+"KRABBY"
+],
+[
+25,
+"GOLBAT"
+],
+[
+28,
+"SEEL"
+],
+[
+26,
+"KRABBY"
+],
+[
+27,
+"GOLBAT"
+],
+[
+29,
+"SEEL"
+],
+[
+29,
+"SEEL"
+]
+],
+"morn": [
+[
+28,
+"KRABBY"
+],
+[
+28,
+"GOLBAT"
+],
+[
+28,
+"SEEL"
+],
+[
+29,
+"KRABBY"
+],
+[
+27,
+"GOLBAT"
+],
+[
+26,
+"SEEL"
+],
+[
+26,
+"SEEL"
+]
+],
+"nite": [
+[
+27,
+"KRABBY"
+],
+[
+25,
+"ZUBAT"
+],
+[
+27,
+"KRABBY"
+],
+[
+27,
+"KRABBY"
+],
+[
+29,
+"GOLBAT"
+],
+[
+29,
+"GOLBAT"
+],
+[
+29,
+"GOLBAT"
+]
+],
+"rates": [
+6,
+6,
+6
+]
+},
+"WHIRL_ISLAND_CAVE": {
+"day": [
+[
+26,
+"KRABBY"
+],
+[
+25,
+"GOLBAT"
+],
+[
+24,
+"SEEL"
+],
+[
+27,
+"KRABBY"
+],
+[
+25,
+"GOLBAT"
+],
+[
+26,
+"SEEL"
+],
+[
+26,
+"SEEL"
+]
+],
+"morn": [
+[
+26,
+"KRABBY"
+],
+[
+25,
+"GOLBAT"
+],
+[
+24,
+"SEEL"
+],
+[
+27,
+"KRABBY"
+],
+[
+25,
+"GOLBAT"
+],
+[
+26,
+"SEEL"
+],
+[
+26,
+"SEEL"
+]
+],
+"nite": [
+[
+26,
+"KRABBY"
+],
+[
+25,
+"GOLBAT"
+],
+[
+24,
+"SEEL"
+],
+[
+27,
+"KRABBY"
+],
+[
+25,
+"GOLBAT"
+],
+[
+26,
+"GOLBAT"
+],
+[
+26,
+"GOLBAT"
+]
+],
+"rates": [
+6,
+6,
+6
+]
+},
+"WHIRL_ISLAND_LUGIA_CHAMBER": {
+"day": [
+[
+29,
+"KINGLER"
+],
+[
+26,
+"GOLBAT"
+],
+[
+25,
+"SEEL"
+],
+[
+27,
+"KRABBY"
+],
+[
+28,
+"GOLBAT"
+],
+[
+31,
+"DEWGONG"
+],
+[
+31,
+"DEWGONG"
+]
+],
+"morn": [
+[
+29,
+"KINGLER"
+],
+[
+26,
+"GOLBAT"
+],
+[
+25,
+"SEEL"
+],
+[
+27,
+"KRABBY"
+],
+[
+28,
+"GOLBAT"
+],
+[
+31,
+"DEWGONG"
+],
+[
+31,
+"DEWGONG"
+]
+],
+"nite": [
+[
+29,
+"SEEL"
+],
+[
+26,
+"GOLBAT"
+],
+[
+25,
+"KINGLER"
+],
+[
+27,
+"GOLBAT"
+],
+[
+28,
+"GOLBAT"
+],
+[
+31,
+"DEWGONG"
+],
+[
+31,
+"DEWGONG"
+]
+],
+"rates": [
+6,
+6,
+6
+]
+},
+"WHIRL_ISLAND_NE": {
+"day": [
+[
+26,
+"KRABBY"
+],
+[
+25,
+"GOLBAT"
+],
+[
+24,
+"SEEL"
+],
+[
+27,
+"KRABBY"
+],
+[
+25,
+"GOLBAT"
+],
+[
+26,
+"SEEL"
+],
+[
+26,
+"SEEL"
+]
+],
+"morn": [
+[
+26,
+"KRABBY"
+],
+[
+25,
+"GOLBAT"
+],
+[
+24,
+"SEEL"
+],
+[
+27,
+"KRABBY"
+],
+[
+25,
+"GOLBAT"
+],
+[
+26,
+"SEEL"
+],
+[
+26,
+"SEEL"
+]
+],
+"nite": [
+[
+26,
+"KRABBY"
+],
+[
+25,
+"GOLBAT"
+],
+[
+24,
+"SEEL"
+],
+[
+27,
+"KRABBY"
+],
+[
+25,
+"GOLBAT"
+],
+[
+26,
+"GOLBAT"
+],
+[
+26,
+"GOLBAT"
+]
+],
+"rates": [
+6,
+6,
+6
+]
+},
+"WHIRL_ISLAND_NW": {
+"day": [
+[
+26,
+"KRABBY"
+],
+[
+25,
+"GOLBAT"
+],
+[
+24,
+"SEEL"
+],
+[
+27,
+"KRABBY"
+],
+[
+25,
+"GOLBAT"
+],
+[
+26,
+"SEEL"
+],
+[
+26,
+"SEEL"
+]
+],
+"morn": [
+[
+26,
+"KRABBY"
+],
+[
+25,
+"GOLBAT"
+],
+[
+24,
+"SEEL"
+],
+[
+27,
+"KRABBY"
+],
+[
+25,
+"GOLBAT"
+],
+[
+26,
+"SEEL"
+],
+[
+26,
+"SEEL"
+]
+],
+"nite": [
+[
+26,
+"KRABBY"
+],
+[
+25,
+"GOLBAT"
+],
+[
+24,
+"SEEL"
+],
+[
+27,
+"KRABBY"
+],
+[
+25,
+"GOLBAT"
+],
+[
+26,
+"GOLBAT"
+],
+[
+26,
+"GOLBAT"
+]
+],
+"rates": [
+6,
+6,
+6
+]
+},
+"WHIRL_ISLAND_SE": {
+"day": [
+[
+26,
+"KRABBY"
+],
+[
+25,
+"GOLBAT"
+],
+[
+24,
+"SEEL"
+],
+[
+27,
+"KRABBY"
+],
+[
+25,
+"GOLBAT"
+],
+[
+26,
+"SEEL"
+],
+[
+26,
+"SEEL"
+]
+],
+"morn": [
+[
+26,
+"KRABBY"
+],
+[
+25,
+"GOLBAT"
+],
+[
+24,
+"SEEL"
+],
+[
+27,
+"KRABBY"
+],
+[
+25,
+"GOLBAT"
+],
+[
+26,
+"SEEL"
+],
+[
+26,
+"SEEL"
+]
+],
+"nite": [
+[
+26,
+"KRABBY"
+],
+[
+25,
+"GOLBAT"
+],
+[
+24,
+"SEEL"
+],
+[
+27,
+"KRABBY"
+],
+[
+25,
+"GOLBAT"
+],
+[
+26,
+"GOLBAT"
+],
+[
+26,
+"GOLBAT"
+]
+],
+"rates": [
+6,
+6,
+6
+]
+},
+"WHIRL_ISLAND_SW": {
+"day": [
+[
+26,
+"KRABBY"
+],
+[
+25,
+"GOLBAT"
+],
+[
+24,
+"SEEL"
+],
+[
+27,
+"KRABBY"
+],
+[
+25,
+"GOLBAT"
+],
+[
+26,
+"SEEL"
+],
+[
+26,
+"SEEL"
+]
+],
+"morn": [
+[
+26,
+"KRABBY"
+],
+[
+25,
+"GOLBAT"
+],
+[
+24,
+"SEEL"
+],
+[
+27,
+"KRABBY"
+],
+[
+25,
+"GOLBAT"
+],
+[
+26,
+"SEEL"
+],
+[
+26,
+"SEEL"
+]
+],
+"nite": [
+[
+26,
+"KRABBY"
+],
+[
+25,
+"GOLBAT"
+],
+[
+24,
+"SEEL"
+],
+[
+27,
+"KRABBY"
+],
+[
+25,
+"GOLBAT"
+],
+[
+26,
+"GOLBAT"
+],
+[
+26,
+"GOLBAT"
+]
+],
+"rates": [
+6,
+6,
+6
+]
+}
+},
+"rock_maps": {
+"CIANWOOD_CITY": "ROCK",
+"DARK_CAVE_VIOLET_ENTRANCE": "ROCK",
+"ROUTE_40": "ROCK",
+"SLOWPOKE_WELL_B1F": "ROCK"
+},
+"source": "Pokemon_Crystal_Legacy (cRz-Shadows) data/wild + data/maps/maps.asm",
+"time_fish_groups": [
+[
+[
+"CORSOLA",
+20
+],
+[
+"STARYU",
+20
+]
+],
+[
+[
+"CORSOLA",
+40
+],
+[
+"STARYU",
+40
+]
+],
+[
+[
+"SHELLDER",
+20
+],
+[
+"SHELLDER",
+20
+]
+],
+[
+[
+"SHELLDER",
+40
+],
+[
+"SHELLDER",
+40
+]
+],
+[
+[
+"GOLDEEN",
+20
+],
+[
+"GOLDEEN",
+20
+]
+],
+[
+[
+"GOLDEEN",
+40
+],
+[
+"GOLDEEN",
+40
+]
+],
+[
+[
+"POLIWAG",
+20
+],
+[
+"POLIWAG",
+20
+]
+],
+[
+[
+"POLIWAG",
+40
+],
+[
+"POLIWAG",
+40
+]
+],
+[
+[
+"DRATINI",
+20
+],
+[
+"DRATINI",
+20
+]
+],
+[
+[
+"DRATINI",
+40
+],
+[
+"DRATINI",
+40
+]
+],
+[
+[
+"QWILFISH",
+20
+],
+[
+"QWILFISH",
+20
+]
+],
+[
+[
+"QWILFISH",
+40
+],
+[
+"QWILFISH",
+40
+]
+],
+[
+[
+"REMORAID",
+20
+],
+[
+"REMORAID",
+20
+]
+],
+[
+[
+"REMORAID",
+40
+],
+[
+"REMORAID",
+40
+]
+],
+[
+[
+"GYARADOS",
+20
+],
+[
+"GYARADOS",
+20
+]
+],
+[
+[
+"GYARADOS",
+40
+],
+[
+"GYARADOS",
+40
+]
+],
+[
+[
+"DRATINI",
+10
+],
+[
+"DRATINI",
+10
+]
+],
+[
+[
+"DRATINI",
+10
+],
+[
+"DRATINI",
+10
+]
+],
+[
+[
+"HORSEA",
+20
+],
+[
+"HORSEA",
+20
+]
+],
+[
+[
+"HORSEA",
+40
+],
+[
+"HORSEA",
+40
+]
+],
+[
+[
+"TENTACOOL",
+20
+],
+[
+"TENTACOOL",
+20
+]
+],
+[
+[
+"TENTACOOL",
+40
+],
+[
+"TENTACOOL",
+40
+]
+]
+],
+"tree_maps": {
+"AZALEA_TOWN": "TOWN",
+"BLACKTHORN_CITY": "CITY",
+"CHERRYGROVE_CITY": "CITY",
+"CIANWOOD_CITY": "CITY",
+"ECRUTEAK_CITY": "CITY",
+"GOLDENROD_CITY": "CITY",
+"ILEX_FOREST": "FOREST",
+"LAKE_OF_RAGE": "LAKE",
+"MAHOGANY_TOWN": "CITY",
+"NEW_BARK_TOWN": "CITY",
+"OLIVINE_CITY": "CITY",
+"ROUTE_26": "KANTO",
+"ROUTE_27": "KANTO",
+"ROUTE_28": "CITY",
+"ROUTE_29": "ROUTE",
+"ROUTE_30": "ROUTE",
+"ROUTE_31": "ROUTE",
+"ROUTE_32": "KANTO",
+"ROUTE_33": "TOWN",
+"ROUTE_34": "ROUTE",
+"ROUTE_35": "ROUTE",
+"ROUTE_36": "ROUTE",
+"ROUTE_37": "ROUTE",
+"ROUTE_38": "ROUTE",
+"ROUTE_39": "ROUTE",
+"ROUTE_40": "CITY",
+"ROUTE_41": "CITY",
+"ROUTE_42": "TOWN",
+"ROUTE_43": "LAKE",
+"ROUTE_44": "CANYON",
+"ROUTE_45": "CANYON",
+"ROUTE_46": "CANYON",
+"SILVER_CAVE_OUTSIDE": "CITY",
+"VIOLET_CITY": "CITY"
+},
+"tree_sets": {
+"TreeMonSet_Canyon": {
+"common": [
+[
+50,
+"SPEAROW",
+10
+],
+[
+15,
+"SPEAROW",
+10
+],
+[
+15,
+"SPEAROW",
+10
+],
+[
+10,
+"AIPOM",
+10
+],
+[
+5,
+"AIPOM",
+10
+],
+[
+5,
+"AIPOM",
+10
+]
+],
+"rare": [
+[
+50,
+"SPEAROW",
+10
+],
+[
+15,
+"HERACROSS",
+10
+],
+[
+15,
+"HERACROSS",
+10
+],
+[
+10,
+"AIPOM",
+10
+],
+[
+5,
+"AIPOM",
+10
+],
+[
+5,
+"AIPOM",
+10
+]
+]
+},
+"TreeMonSet_City": {
+"common": [
+[
+50,
+"SPEAROW",
+10
+],
+[
+15,
+"SPEAROW",
+10
+],
+[
+15,
+"SPEAROW",
+10
+],
+[
+10,
+"AIPOM",
+10
+],
+[
+5,
+"AIPOM",
+10
+],
+[
+5,
+"AIPOM",
+10
+]
+],
+"rare": [
+[
+50,
+"SPEAROW",
+10
+],
+[
+15,
+"HERACROSS",
+10
+],
+[
+15,
+"HERACROSS",
+10
+],
+[
+10,
+"AIPOM",
+10
+],
+[
+5,
+"AIPOM",
+10
+],
+[
+5,
+"AIPOM",
+10
+]
+]
+},
+"TreeMonSet_Forest": {
+"common": [
+[
+50,
+"HOOTHOOT",
+10
+],
+[
+15,
+"PINECO",
+10
+],
+[
+15,
+"PINECO",
+10
+],
+[
+10,
+"NOCTOWL",
+10
+],
+[
+5,
+"BUTTERFREE",
+10
+],
+[
+5,
+"BEEDRILL",
+10
+]
+],
+"rare": [
+[
+50,
+"HOOTHOOT",
+10
+],
+[
+15,
+"CATERPIE",
+10
+],
+[
+15,
+"WEEDLE",
+10
+],
+[
+10,
+"HOOTHOOT",
+10
+],
+[
+5,
+"METAPOD",
+10
+],
+[
+5,
+"KAKUNA",
+10
+]
+]
+},
+"TreeMonSet_Kanto": {
+"common": [
+[
+50,
+"HOOTHOOT",
+10
+],
+[
+15,
+"EKANS",
+10
+],
+[
+15,
+"HOOTHOOT",
+10
+],
+[
+10,
+"EXEGGCUTE",
+10
+],
+[
+5,
+"EXEGGCUTE",
+10
+],
+[
+5,
+"EXEGGCUTE",
+10
+]
+],
+"rare": [
+[
+50,
+"HOOTHOOT",
+10
+],
+[
+15,
+"PINECO",
+10
+],
+[
+15,
+"PINECO",
+10
+],
+[
+10,
+"EXEGGCUTE",
+10
+],
+[
+5,
+"EXEGGCUTE",
+10
+],
+[
+5,
+"EXEGGCUTE",
+10
+]
+]
+},
+"TreeMonSet_Lake": {
+"common": [
+[
+50,
+"HOOTHOOT",
+10
+],
+[
+15,
+"VENONAT",
+10
+],
+[
+15,
+"HOOTHOOT",
+10
+],
+[
+10,
+"EXEGGCUTE",
+10
+],
+[
+5,
+"EXEGGCUTE",
+10
+],
+[
+5,
+"EXEGGCUTE",
+10
+]
+],
+"rare": [
+[
+50,
+"HOOTHOOT",
+10
+],
+[
+15,
+"PINECO",
+10
+],
+[
+15,
+"PINECO",
+10
+],
+[
+10,
+"EXEGGCUTE",
+10
+],
+[
+5,
+"EXEGGCUTE",
+10
+],
+[
+5,
+"EXEGGCUTE",
+10
+]
+]
+},
+"TreeMonSet_Rock": {
+"common": [
+[
+90,
+"KRABBY",
+15
+],
+[
+10,
+"SHUCKLE",
+15
+]
+],
+"rare": []
+},
+"TreeMonSet_Route": {
+"common": [
+[
+50,
+"HOOTHOOT",
+10
+],
+[
+15,
+"SPINARAK",
+10
+],
+[
+15,
+"LEDYBA",
+10
+],
+[
+10,
+"EXEGGCUTE",
+10
+],
+[
+5,
+"EXEGGCUTE",
+10
+],
+[
+5,
+"EXEGGCUTE",
+10
+]
+],
+"rare": [
+[
+50,
+"HOOTHOOT",
+10
+],
+[
+15,
+"PINECO",
+10
+],
+[
+15,
+"PINECO",
+10
+],
+[
+10,
+"EXEGGCUTE",
+10
+],
+[
+5,
+"EXEGGCUTE",
+10
+],
+[
+5,
+"EXEGGCUTE",
+10
+]
+]
+},
+"TreeMonSet_Town": {
+"common": [
+[
+50,
+"SPEAROW",
+10
+],
+[
+15,
+"EKANS",
+10
+],
+[
+15,
+"SPEAROW",
+10
+],
+[
+10,
+"AIPOM",
+10
+],
+[
+5,
+"AIPOM",
+10
+],
+[
+5,
+"AIPOM",
+10
+]
+],
+"rare": [
+[
+50,
+"SPEAROW",
+10
+],
+[
+15,
+"HERACROSS",
+10
+],
+[
+15,
+"HERACROSS",
+10
+],
+[
+10,
+"AIPOM",
+10
+],
+[
+5,
+"AIPOM",
+10
+],
+[
+5,
+"AIPOM",
+10
+]
+]
+}
+},
+"water": {
+"BLACKTHORN_CITY": {
+"mons": [
+[
+15,
+"MAGIKARP"
+],
+[
+10,
+"MAGIKARP"
+],
+[
+5,
+"MAGIKARP"
+]
+],
+"rate": 4
+},
+"CELADON_CITY": {
+"mons": [
+[
+20,
+"GRIMER"
+],
+[
+15,
+"GRIMER"
+],
+[
+15,
+"MUK"
+]
+],
+"rate": 2
+},
+"CERULEAN_CITY": {
+"mons": [
+[
+10,
+"GOLDEEN"
+],
+[
+5,
+"GOLDEEN"
+],
+[
+10,
+"SEAKING"
+]
+],
+"rate": 4
+},
+"CHERRYGROVE_CITY": {
+"mons": [
+[
+20,
+"TENTACOOL"
+],
+[
+15,
+"TENTACOOL"
+],
+[
+20,
+"TENTACRUEL"
+]
+],
+"rate": 6
+},
+"CIANWOOD_CITY": {
+"mons": [
+[
+20,
+"TENTACOOL"
+],
+[
+15,
+"TENTACOOL"
+],
+[
+20,
+"TENTACRUEL"
+]
+],
+"rate": 6
+},
+"CINNABAR_ISLAND": {
+"mons": [
+[
+35,
+"TENTACOOL"
+],
+[
+30,
+"TENTACOOL"
+],
+[
+35,
+"TENTACRUEL"
+]
+],
+"rate": 6
+},
+"DARK_CAVE_BLACKTHORN_ENTRANCE": {
+"mons": [
+[
+15,
+"MAGIKARP"
+],
+[
+10,
+"MAGIKARP"
+],
+[
+5,
+"MAGIKARP"
+]
+],
+"rate": 2
+},
+"DARK_CAVE_VIOLET_ENTRANCE": {
+"mons": [
+[
+15,
+"MAGIKARP"
+],
+[
+10,
+"MAGIKARP"
+],
+[
+5,
+"MAGIKARP"
+]
+],
+"rate": 2
+},
+"DRAGONS_DEN_B1F": {
+"mons": [
+[
+15,
+"MAGIKARP"
+],
+[
+10,
+"MAGIKARP"
+],
+[
+10,
+"DRATINI"
+]
+],
+"rate": 4
+},
+"ECRUTEAK_CITY": {
+"mons": [
+[
+20,
+"POLIWAG"
+],
+[
+15,
+"POLIWAG"
+],
+[
+20,
+"POLIWHIRL"
+]
+],
+"rate": 2
+},
+"FUCHSIA_CITY": {
+"mons": [
+[
+20,
+"MAGIKARP"
+],
+[
+15,
+"MAGIKARP"
+],
+[
+10,
+"MAGIKARP"
+]
+],
+"rate": 2
+},
+"ILEX_FOREST": {
+"mons": [
+[
+15,
+"PSYDUCK"
+],
+[
+10,
+"PSYDUCK"
+],
+[
+15,
+"GOLDUCK"
+]
+],
+"rate": 2
+},
+"LAKE_OF_RAGE": {
+"mons": [
+[
+15,
+"MAGIKARP"
+],
+[
+10,
+"MAGIKARP"
+],
+[
+15,
+"GYARADOS"
+]
+],
+"rate": 6
+},
+"MOUNT_MORTAR_1F_OUTSIDE": {
+"mons": [
+[
+15,
+"GOLDEEN"
+],
+[
+20,
+"MARILL"
+],
+[
+20,
+"SEAKING"
+]
+],
+"rate": 4
+},
+"MOUNT_MORTAR_2F_INSIDE": {
+"mons": [
+[
+20,
+"GOLDEEN"
+],
+[
+25,
+"MARILL"
+],
+[
+25,
+"SEAKING"
+]
+],
+"rate": 2
+},
+"MOUNT_MORTAR_B1F": {
+"mons": [
+[
+15,
+"GOLDEEN"
+],
+[
+20,
+"MARILL"
+],
+[
+20,
+"SEAKING"
+]
+],
+"rate": 2
+},
+"NEW_BARK_TOWN": {
+"mons": [
+[
+25,
+"TENTACOOL"
+],
+[
+25,
+"TENTACOOL"
+],
+[
+30,
+"TENTACRUEL"
+]
+],
+"rate": 6
+},
+"OLIVINE_CITY": {
+"mons": [
+[
+20,
+"TENTACOOL"
+],
+[
+15,
+"TENTACOOL"
+],
+[
+20,
+"TENTACRUEL"
+]
+],
+"rate": 6
+},
+"OLIVINE_PORT": {
+"mons": [
+[
+20,
+"TENTACOOL"
+],
+[
+15,
+"TENTACOOL"
+],
+[
+20,
+"TENTACRUEL"
+]
+],
+"rate": 2
+},
+"PALLET_TOWN": {
+"mons": [
+[
+35,
+"TENTACOOL"
+],
+[
+30,
+"TENTACOOL"
+],
+[
+35,
+"TENTACRUEL"
+]
+],
+"rate": 6
+},
+"ROUTE_10_NORTH": {
+"mons": [
+[
+15,
+"GOLDEEN"
+],
+[
+10,
+"GOLDEEN"
+],
+[
+15,
+"SEAKING"
+]
+],
+"rate": 4
+},
+"ROUTE_12": {
+"mons": [
+[
+25,
+"TENTACOOL"
+],
+[
+25,
+"QUAGSIRE"
+],
+[
+25,
+"TENTACRUEL"
+]
+],
+"rate": 6
+},
+"ROUTE_13": {
+"mons": [
+[
+25,
+"TENTACOOL"
+],
+[
+25,
+"QUAGSIRE"
+],
+[
+25,
+"TENTACRUEL"
+]
+],
+"rate": 6
+},
+"ROUTE_19": {
+"mons": [
+[
+35,
+"TENTACOOL"
+],
+[
+30,
+"TENTACOOL"
+],
+[
+35,
+"TENTACRUEL"
+]
+],
+"rate": 6
+},
+"ROUTE_20": {
+"mons": [
+[
+35,
+"TENTACOOL"
+],
+[
+30,
+"TENTACOOL"
+],
+[
+35,
+"TENTACRUEL"
+]
+],
+"rate": 6
+},
+"ROUTE_21": {
+"mons": [
+[
+35,
+"TENTACOOL"
+],
+[
+30,
+"TENTACOOL"
+],
+[
+35,
+"TENTACRUEL"
+]
+],
+"rate": 6
+},
+"ROUTE_22": {
+"mons": [
+[
+10,
+"POLIWAG"
+],
+[
+5,
+"POLIWAG"
+],
+[
+10,
+"POLIWHIRL"
+]
+],
+"rate": 2
+},
+"ROUTE_24": {
+"mons": [
+[
+10,
+"GOLDEEN"
+],
+[
+5,
+"GOLDEEN"
+],
+[
+10,
+"SEAKING"
+]
+],
+"rate": 4
+},
+"ROUTE_25": {
+"mons": [
+[
+10,
+"GOLDEEN"
+],
+[
+5,
+"GOLDEEN"
+],
+[
+10,
+"SEAKING"
+]
+],
+"rate": 4
+},
+"ROUTE_26": {
+"mons": [
+[
+30,
+"TENTACOOL"
+],
+[
+25,
+"TENTACOOL"
+],
+[
+30,
+"TENTACRUEL"
+]
+],
+"rate": 6
+},
+"ROUTE_27": {
+"mons": [
+[
+20,
+"TENTACOOL"
+],
+[
+15,
+"TENTACOOL"
+],
+[
+20,
+"TENTACRUEL"
+]
+],
+"rate": 6
+},
+"ROUTE_28": {
+"mons": [
+[
+40,
+"POLIWAG"
+],
+[
+35,
+"POLIWAG"
+],
+[
+40,
+"POLIWHIRL"
+]
+],
+"rate": 2
+},
+"ROUTE_30": {
+"mons": [
+[
+20,
+"POLIWAG"
+],
+[
+15,
+"POLIWAG"
+],
+[
+20,
+"POLIWHIRL"
+]
+],
+"rate": 2
+},
+"ROUTE_31": {
+"mons": [
+[
+20,
+"POLIWAG"
+],
+[
+15,
+"POLIWAG"
+],
+[
+20,
+"POLIWHIRL"
+]
+],
+"rate": 2
+},
+"ROUTE_32": {
+"mons": [
+[
+15,
+"TENTACOOL"
+],
+[
+20,
+"QUAGSIRE"
+],
+[
+20,
+"TENTACRUEL"
+]
+],
+"rate": 6
+},
+"ROUTE_34": {
+"mons": [
+[
+20,
+"TENTACOOL"
+],
+[
+15,
+"TENTACOOL"
+],
+[
+20,
+"TENTACRUEL"
+]
+],
+"rate": 6
+},
+"ROUTE_35": {
+"mons": [
+[
+20,
+"PSYDUCK"
+],
+[
+15,
+"PSYDUCK"
+],
+[
+20,
+"GOLDUCK"
+]
+],
+"rate": 4
+},
+"ROUTE_4": {
+"mons": [
+[
+10,
+"GOLDEEN"
+],
+[
+5,
+"GOLDEEN"
+],
+[
+10,
+"SEAKING"
+]
+],
+"rate": 4
+},
+"ROUTE_40": {
+"mons": [
+[
+20,
+"TENTACOOL"
+],
+[
+21,
+"SHELLDER"
+],
+[
+22,
+"TENTACRUEL"
+]
+],
+"rate": 6
+},
+"ROUTE_41": {
+"mons": [
+[
+20,
+"TENTACOOL"
+],
+[
+21,
+"HORSEA"
+],
+[
+22,
+"MANTINE"
+]
+],
+"rate": 6
+},
+"ROUTE_42": {
+"mons": [
+[
+21,
+"REMORAID"
+],
+[
+20,
+"GOLDEEN"
+],
+[
+25,
+"SEAKING"
+]
+],
+"rate": 4
+},
+"ROUTE_43": {
+"mons": [
+[
+20,
+"MAGIKARP"
+],
+[
+15,
+"MAGIKARP"
+],
+[
+10,
+"MAGIKARP"
+]
+],
+"rate": 2
+},
+"ROUTE_44": {
+"mons": [
+[
+25,
+"POLIWAG"
+],
+[
+24,
+"POLIWAG"
+],
+[
+28,
+"POLIWHIRL"
+]
+],
+"rate": 2
+},
+"ROUTE_45": {
+"mons": [
+[
+20,
+"MAGIKARP"
+],
+[
+15,
+"MAGIKARP"
+],
+[
+5,
+"MAGIKARP"
+]
+],
+"rate": 2
+},
+"ROUTE_6": {
+"mons": [
+[
+10,
+"PSYDUCK"
+],
+[
+5,
+"PSYDUCK"
+],
+[
+10,
+"GOLDUCK"
+]
+],
+"rate": 2
+},
+"ROUTE_9": {
+"mons": [
+[
+15,
+"GOLDEEN"
+],
+[
+10,
+"GOLDEEN"
+],
+[
+15,
+"SEAKING"
+]
+],
+"rate": 4
+},
+"RUINS_OF_ALPH_OUTSIDE": {
+"mons": [
+[
+15,
+"WOOPER"
+],
+[
+20,
+"QUAGSIRE"
+],
+[
+15,
+"QUAGSIRE"
+]
+],
+"rate": 2
+},
+"SILVER_CAVE_OUTSIDE": {
+"mons": [
+[
+35,
+"POLIWHIRL"
+],
+[
+40,
+"POLIWHIRL"
+],
+[
+35,
+"POLIWAG"
+]
+],
+"rate": 2
+},
+"SILVER_CAVE_ROOM_2": {
+"mons": [
+[
+35,
+"SEAKING"
+],
+[
+35,
+"GOLDUCK"
+],
+[
+35,
+"GOLDEEN"
+]
+],
+"rate": 2
+},
+"SLOWPOKE_WELL_B1F": {
+"mons": [
+[
+15,
+"SLOWPOKE"
+],
+[
+20,
+"SLOWPOKE"
+],
+[
+10,
+"SLOWPOKE"
+]
+],
+"rate": 2
+},
+"SLOWPOKE_WELL_B2F": {
+"mons": [
+[
+15,
+"SLOWPOKE"
+],
+[
+20,
+"SLOWPOKE"
+],
+[
+20,
+"SLOWBRO"
+]
+],
+"rate": 2
+},
+"TOHJO_FALLS": {
+"mons": [
+[
+20,
+"GOLDEEN"
+],
+[
+20,
+"SLOWPOKE"
+],
+[
+20,
+"SEAKING"
+]
+],
+"rate": 4
+},
+"UNION_CAVE_1F": {
+"mons": [
+[
+15,
+"WOOPER"
+],
+[
+20,
+"QUAGSIRE"
+],
+[
+15,
+"QUAGSIRE"
+]
+],
+"rate": 2
+},
+"UNION_CAVE_B1F": {
+"mons": [
+[
+15,
+"WOOPER"
+],
+[
+20,
+"QUAGSIRE"
+],
+[
+15,
+"QUAGSIRE"
+]
+],
+"rate": 2
+},
+"UNION_CAVE_B2F": {
+"mons": [
+[
+15,
+"TENTACOOL"
+],
+[
+20,
+"QUAGSIRE"
+],
+[
+20,
+"TENTACRUEL"
+]
+],
+"rate": 4
+},
+"VERMILION_CITY": {
+"mons": [
+[
+35,
+"TENTACOOL"
+],
+[
+30,
+"TENTACOOL"
+],
+[
+35,
+"TENTACRUEL"
+]
+],
+"rate": 6
+},
+"VERMILION_PORT": {
+"mons": [
+[
+35,
+"TENTACOOL"
+],
+[
+30,
+"TENTACOOL"
+],
+[
+35,
+"TENTACRUEL"
+]
+],
+"rate": 2
+},
+"VIOLET_CITY": {
+"mons": [
+[
+20,
+"POLIWAG"
+],
+[
+15,
+"POLIWAG"
+],
+[
+20,
+"POLIWHIRL"
+]
+],
+"rate": 2
+},
+"VIRIDIAN_CITY": {
+"mons": [
+[
+10,
+"POLIWAG"
+],
+[
+5,
+"POLIWAG"
+],
+[
+10,
+"POLIWHIRL"
+]
+],
+"rate": 2
+},
+"WHIRL_ISLAND_B2F": {
+"mons": [
+[
+15,
+"HORSEA"
+],
+[
+20,
+"HORSEA"
+],
+[
+20,
+"TENTACRUEL"
+]
+],
+"rate": 4
+},
+"WHIRL_ISLAND_LUGIA_CHAMBER": {
+"mons": [
+[
+20,
+"HORSEA"
+],
+[
+20,
+"TENTACRUEL"
+],
+[
+20,
+"SEADRA"
+]
+],
+"rate": 4
+},
+"WHIRL_ISLAND_SW": {
+"mons": [
+[
+20,
+"TENTACOOL"
+],
+[
+15,
+"HORSEA"
+],
+[
+20,
+"TENTACRUEL"
+]
+],
+"rate": 4
+}
+}
+},
+"emerald": {
+"ABANDONED_SHIP_HIDDEN_FLOOR_CORRIDORS": [
+{
+"fishing_mons": {
+"rate": 20,
+"species": [
+"MAGIKARP",
+"TENTACOOL",
+"MAGIKARP",
+"TENTACOOL",
+"TENTACOOL",
+"TENTACOOL",
+"TENTACOOL",
+"TENTACRUEL",
+"TENTACRUEL",
+"TENTACRUEL"
+]
+},
+"label": "gAbandonedShip_HiddenFloorCorridors",
+"water_mons": {
+"rate": 4,
+"species": [
+"TENTACOOL",
+"TENTACOOL",
+"TENTACOOL",
+"TENTACOOL",
+"TENTACRUEL"
+]
+}
+}
+],
+"ABANDONED_SHIP_ROOMS_B1F": [
+{
+"fishing_mons": {
+"rate": 20,
+"species": [
+"MAGIKARP",
+"TENTACOOL",
+"MAGIKARP",
+"TENTACOOL",
+"TENTACOOL",
+"TENTACOOL",
+"TENTACOOL",
+"TENTACRUEL",
+"TENTACRUEL",
+"TENTACRUEL"
+]
+},
+"label": "gAbandonedShip_Rooms_B1F",
+"water_mons": {
+"rate": 4,
+"species": [
+"TENTACOOL",
+"TENTACOOL",
+"TENTACOOL",
+"TENTACOOL",
+"TENTACRUEL"
+]
+}
+}
+],
+"ALTERING_CAVE": [
+{
+"label": "gAlteringCave1",
+"land_mons": {
+"rate": 7,
+"species": [
+"ZUBAT",
+"ZUBAT",
+"ZUBAT",
+"ZUBAT",
+"ZUBAT",
+"ZUBAT",
+"ZUBAT",
+"ZUBAT",
+"ZUBAT",
+"ZUBAT",
+"ZUBAT",
+"ZUBAT"
+]
+}
+},
+{
+"label": "gAlteringCave2",
+"land_mons": {
+"rate": 7,
+"species": [
+"MAREEP",
+"MAREEP",
+"MAREEP",
+"MAREEP",
+"MAREEP",
+"MAREEP",
+"MAREEP",
+"MAREEP",
+"MAREEP",
+"MAREEP",
+"MAREEP",
+"MAREEP"
+]
+}
+},
+{
+"label": "gAlteringCave3",
+"land_mons": {
+"rate": 7,
+"species": [
+"PINECO",
+"PINECO",
+"PINECO",
+"PINECO",
+"PINECO",
+"PINECO",
+"PINECO",
+"PINECO",
+"PINECO",
+"PINECO",
+"PINECO",
+"PINECO"
+]
+}
+},
+{
+"label": "gAlteringCave4",
+"land_mons": {
+"rate": 7,
+"species": [
+"HOUNDOUR",
+"HOUNDOUR",
+"HOUNDOUR",
+"HOUNDOUR",
+"HOUNDOUR",
+"HOUNDOUR",
+"HOUNDOUR",
+"HOUNDOUR",
+"HOUNDOUR",
+"HOUNDOUR",
+"HOUNDOUR",
+"HOUNDOUR"
+]
+}
+},
+{
+"label": "gAlteringCave5",
+"land_mons": {
+"rate": 7,
+"species": [
+"TEDDIURSA",
+"TEDDIURSA",
+"TEDDIURSA",
+"TEDDIURSA",
+"TEDDIURSA",
+"TEDDIURSA",
+"TEDDIURSA",
+"TEDDIURSA",
+"TEDDIURSA",
+"TEDDIURSA",
+"TEDDIURSA",
+"TEDDIURSA"
+]
+}
+},
+{
+"label": "gAlteringCave6",
+"land_mons": {
+"rate": 7,
+"species": [
+"AIPOM",
+"AIPOM",
+"AIPOM",
+"AIPOM",
+"AIPOM",
+"AIPOM",
+"AIPOM",
+"AIPOM",
+"AIPOM",
+"AIPOM",
+"AIPOM",
+"AIPOM"
+]
+}
+},
+{
+"label": "gAlteringCave7",
+"land_mons": {
+"rate": 7,
+"species": [
+"SHUCKLE",
+"SHUCKLE",
+"SHUCKLE",
+"SHUCKLE",
+"SHUCKLE",
+"SHUCKLE",
+"SHUCKLE",
+"SHUCKLE",
+"SHUCKLE",
+"SHUCKLE",
+"SHUCKLE",
+"SHUCKLE"
+]
+}
+},
+{
+"label": "gAlteringCave8",
+"land_mons": {
+"rate": 7,
+"species": [
+"STANTLER",
+"STANTLER",
+"STANTLER",
+"STANTLER",
+"STANTLER",
+"STANTLER",
+"STANTLER",
+"STANTLER",
+"STANTLER",
+"STANTLER",
+"STANTLER",
+"STANTLER"
+]
+}
+},
+{
+"label": "gAlteringCave9",
+"land_mons": {
+"rate": 7,
+"species": [
+"SMEARGLE",
+"SMEARGLE",
+"SMEARGLE",
+"SMEARGLE",
+"SMEARGLE",
+"SMEARGLE",
+"SMEARGLE",
+"SMEARGLE",
+"SMEARGLE",
+"SMEARGLE",
+"SMEARGLE",
+"SMEARGLE"
+]
+}
+},
+{
+"label": "gAlteringCave10"
+}
+],
+"ARTISAN_CAVE_1F": [
+{
+"label": "gArtisanCave_1F",
+"land_mons": {
+"rate": 10,
+"species": [
+"SMEARGLE",
+"SMEARGLE",
+"SMEARGLE",
+"SMEARGLE",
+"SMEARGLE",
+"SMEARGLE",
+"SMEARGLE",
+"SMEARGLE",
+"SMEARGLE",
+"SMEARGLE",
+"SMEARGLE",
+"SMEARGLE"
+]
+}
+}
+],
+"ARTISAN_CAVE_B1F": [
+{
+"label": "gArtisanCave_B1F",
+"land_mons": {
+"rate": 10,
+"species": [
+"SMEARGLE",
+"SMEARGLE",
+"SMEARGLE",
+"SMEARGLE",
+"SMEARGLE",
+"SMEARGLE",
+"SMEARGLE",
+"SMEARGLE",
+"SMEARGLE",
+"SMEARGLE",
+"SMEARGLE",
+"SMEARGLE"
+]
+}
+},
+{
+"label": "gArtisanCave_B1F_2",
+"land_mons": {
+"rate": 10,
+"species": [
+"SMEARGLE",
+"SMEARGLE",
+"SMEARGLE",
+"SMEARGLE",
+"SMEARGLE",
+"SMEARGLE",
+"SMEARGLE",
+"SMEARGLE",
+"SMEARGLE",
+"SMEARGLE",
+"SMEARGLE",
+"DUNSPARCE"
+]
+}
+}
+],
+"CAVE_OF_ORIGIN_1F": [
+{
+"label": "gCaveOfOrigin_1F",
+"land_mons": {
+"rate": 4,
+"species": [
+"ZUBAT",
+"ZUBAT",
+"ZUBAT",
+"SABLEYE",
+"SABLEYE",
+"SABLEYE",
+"ZUBAT",
+"ZUBAT",
+"GOLBAT",
+"GOLBAT",
+"GOLBAT",
+"GOLBAT"
+]
+}
+}
+],
+"CAVE_OF_ORIGIN_ENTRANCE": [
+{
+"label": "gCaveOfOrigin_Entrance",
+"land_mons": {
+"rate": 4,
+"species": [
+"ZUBAT",
+"ZUBAT",
+"ZUBAT",
+"ZUBAT",
+"ZUBAT",
+"ZUBAT",
+"ZUBAT",
+"ZUBAT",
+"GOLBAT",
+"GOLBAT",
+"GOLBAT",
+"GOLBAT"
+]
+}
+}
+],
+"CAVE_OF_ORIGIN_UNUSED_RUBY_SAPPHIRE_MAP1": [
+{
+"label": "gCaveOfOrigin_UnusedRubySapphireMap1",
+"land_mons": {
+"rate": 4,
+"species": [
+"ZUBAT",
+"ZUBAT",
+"ZUBAT",
+"SABLEYE",
+"SABLEYE",
+"SABLEYE",
+"ZUBAT",
+"ZUBAT",
+"GOLBAT",
+"GOLBAT",
+"GOLBAT",
+"GOLBAT"
+]
+}
+}
+],
+"CAVE_OF_ORIGIN_UNUSED_RUBY_SAPPHIRE_MAP2": [
+{
+"label": "gCaveOfOrigin_UnusedRubySapphireMap2",
+"land_mons": {
+"rate": 4,
+"species": [
+"ZUBAT",
+"ZUBAT",
+"ZUBAT",
+"SABLEYE",
+"SABLEYE",
+"SABLEYE",
+"ZUBAT",
+"ZUBAT",
+"GOLBAT",
+"GOLBAT",
+"GOLBAT",
+"GOLBAT"
+]
+}
+}
+],
+"CAVE_OF_ORIGIN_UNUSED_RUBY_SAPPHIRE_MAP3": [
+{
+"label": "gCaveOfOrigin_UnusedRubySapphireMap3",
+"land_mons": {
+"rate": 4,
+"species": [
+"ZUBAT",
+"ZUBAT",
+"ZUBAT",
+"SABLEYE",
+"SABLEYE",
+"SABLEYE",
+"ZUBAT",
+"ZUBAT",
+"GOLBAT",
+"GOLBAT",
+"GOLBAT",
+"GOLBAT"
+]
+}
+}
+],
+"DESERT_UNDERPASS": [
+{
+"label": "gDesertUnderpass",
+"land_mons": {
+"rate": 10,
+"species": [
+"DITTO",
+"WHISMUR",
+"DITTO",
+"LOUDRED",
+"DITTO",
+"WHISMUR",
+"LOUDRED",
+"DITTO",
+"WHISMUR",
+"DITTO",
+"LOUDRED",
+"DITTO"
+]
+}
+}
+],
+"DEWFORD_TOWN": [
+{
+"fishing_mons": {
+"rate": 10,
+"species": [
+"MAGIKARP",
+"TENTACOOL",
+"MAGIKARP",
+"TENTACOOL",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER"
+]
+},
+"label": "gDewfordTown",
+"water_mons": {
+"rate": 4,
+"species": [
+"TENTACOOL",
+"WINGULL",
+"WINGULL",
+"PELIPPER",
+"PELIPPER"
+]
+}
+}
+],
+"EVER_GRANDE_CITY": [
+{
+"fishing_mons": {
+"rate": 10,
+"species": [
+"MAGIKARP",
+"TENTACOOL",
+"MAGIKARP",
+"LUVDISC",
+"WAILMER",
+"LUVDISC",
+"WAILMER",
+"CORSOLA",
+"WAILMER",
+"WAILMER"
+]
+},
+"label": "gEverGrandeCity",
+"water_mons": {
+"rate": 4,
+"species": [
+"TENTACOOL",
+"WINGULL",
+"WINGULL",
+"PELIPPER",
+"PELIPPER"
+]
+}
+}
+],
+"FIERY_PATH": [
+{
+"label": "gFieryPath",
+"land_mons": {
+"rate": 10,
+"species": [
+"NUMEL",
+"KOFFING",
+"NUMEL",
+"MACHOP",
+"TORKOAL",
+"SLUGMA",
+"KOFFING",
+"MACHOP",
+"TORKOAL",
+"GRIMER",
+"GRIMER",
+"TORKOAL"
+]
+}
+},
+{
+"label": "gFieryPath_2",
+"land_mons": {
+"rate": 10,
+"species": [
+"NUMEL",
+"KOFFING",
+"DIGLETT",
+"MACHOP",
+"TORKOAL",
+"SLUGMA",
+"KOFFING",
+"MACHOP",
+"MAGMAR",
+"GRIMER",
+"GRIMER",
+"TORKOAL"
+]
+}
+}
+],
+"GRANITE_CAVE_1F": [
+{
+"label": "gGraniteCave_1F",
+"land_mons": {
+"rate": 10,
+"species": [
+"ZUBAT",
+"MAKUHITA",
+"MAKUHITA",
+"ZUBAT",
+"MAKUHITA",
+"ABRA",
+"MAKUHITA",
+"MAKUHITA",
+"GEODUDE",
+"GEODUDE",
+"GEODUDE",
+"GEODUDE"
+]
+}
+},
+{
+"label": "gGraniteCave_1F_2",
+"land_mons": {
+"rate": 10,
+"species": [
+"ZUBAT",
+"MAKUHITA",
+"MAKUHITA",
+"ZUBAT",
+"MAKUHITA",
+"ABRA",
+"MAKUHITA",
+"MAKUHITA",
+"TYROGUE",
+"GEODUDE",
+"GEODUDE",
+"GEODUDE"
+]
+}
+}
+],
+"GRANITE_CAVE_B1F": [
+{
+"label": "gGraniteCave_B1F",
+"land_mons": {
+"rate": 10,
+"species": [
+"ZUBAT",
+"ARON",
+"ARON",
+"ARON",
+"ZUBAT",
+"ABRA",
+"MAKUHITA",
+"MAKUHITA",
+"NOSEPASS",
+"NOSEPASS",
+"NOSEPASS",
+"NOSEPASS"
+]
+}
+},
+{
+"label": "gGraniteCave_B1F_2",
+"land_mons": {
+"rate": 10,
+"species": [
+"ZUBAT",
+"ARON",
+"ARON",
+"ARON",
+"MR_MIME",
+"ABRA",
+"MAKUHITA",
+"MAKUHITA",
+"NOSEPASS",
+"NOSEPASS",
+"NOSEPASS",
+"NOSEPASS"
+]
+}
+}
+],
+"GRANITE_CAVE_B2F": [
+{
+"label": "gGraniteCave_B2F",
+"land_mons": {
+"rate": 10,
+"species": [
+"ZUBAT",
+"ARON",
+"ARON",
+"ARON",
+"ZUBAT",
+"ABRA",
+"MAKUHITA",
+"MAKUHITA",
+"NOSEPASS",
+"NOSEPASS",
+"NOSEPASS",
+"NOSEPASS"
+]
+},
+"rock_smash_mons": {
+"rate": 20,
+"species": [
+"SABLEYE",
+"NOSEPASS",
+"GEODUDE",
+"GEODUDE",
+"GEODUDE"
+]
+}
+}
+],
+"GRANITE_CAVE_STEVENS_ROOM": [
+{
+"label": "gGraniteCave_StevensRoom",
+"land_mons": {
+"rate": 10,
+"species": [
+"ZUBAT",
+"MAKUHITA",
+"MAKUHITA",
+"ZUBAT",
+"MAKUHITA",
+"ABRA",
+"ARON",
+"MAKUHITA",
+"ARON",
+"ARON",
+"ARON",
+"BELDUM"
+]
+}
+}
+],
+"JAGGED_PASS": [
+{
+"label": "gJaggedPass",
+"land_mons": {
+"rate": 20,
+"species": [
+"NUMEL",
+"NUMEL",
+"MACHOP",
+"NUMEL",
+"SPOINK",
+"MACHOP",
+"SPOINK",
+"MACHOP",
+"NUMEL",
+"SPOINK",
+"NUMEL",
+"SPOINK"
+]
+}
+},
+{
+"label": "gJaggedPass_2",
+"land_mons": {
+"rate": 20,
+"species": [
+"NUMEL",
+"NUMEL",
+"MACHOP",
+"PARAS",
+"SPOINK",
+"MACHOP",
+"SPOINK",
+"PARAS",
+"NUMEL",
+"SPOINK",
+"NUMEL",
+"SPOINK"
+]
+}
+}
+],
+"LILYCOVE_CITY": [
+{
+"fishing_mons": {
+"rate": 10,
+"species": [
+"MAGIKARP",
+"TENTACOOL",
+"MAGIKARP",
+"TENTACOOL",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"STARYU",
+"WAILMER",
+"WAILMER"
+]
+},
+"label": "gLilycoveCity",
+"water_mons": {
+"rate": 4,
+"species": [
+"TENTACOOL",
+"WINGULL",
+"WINGULL",
+"PELIPPER",
+"PELIPPER"
+]
+}
+}
+],
+"MAGMA_HIDEOUT_1F": [
+{
+"label": "gMagmaHideout_1F",
+"land_mons": {
+"rate": 10,
+"species": [
+"GEODUDE",
+"TORKOAL",
+"GEODUDE",
+"TORKOAL",
+"GEODUDE",
+"GEODUDE",
+"GEODUDE",
+"GRAVELER",
+"GRAVELER",
+"GRAVELER",
+"GRAVELER",
+"GRAVELER"
+]
+}
+}
+],
+"MAGMA_HIDEOUT_2F_1R": [
+{
+"label": "gMagmaHideout_2F_1R",
+"land_mons": {
+"rate": 10,
+"species": [
+"GEODUDE",
+"TORKOAL",
+"GEODUDE",
+"TORKOAL",
+"GEODUDE",
+"GEODUDE",
+"GEODUDE",
+"GRAVELER",
+"GRAVELER",
+"GRAVELER",
+"GRAVELER",
+"GRAVELER"
+]
+}
+}
+],
+"MAGMA_HIDEOUT_2F_2R": [
+{
+"label": "gMagmaHideout_2F_2R",
+"land_mons": {
+"rate": 10,
+"species": [
+"GEODUDE",
+"TORKOAL",
+"GEODUDE",
+"TORKOAL",
+"GEODUDE",
+"GEODUDE",
+"GEODUDE",
+"GRAVELER",
+"GRAVELER",
+"GRAVELER",
+"GRAVELER",
+"GRAVELER"
+]
+}
+}
+],
+"MAGMA_HIDEOUT_2F_3R": [
+{
+"label": "gMagmaHideout_2F_3R",
+"land_mons": {
+"rate": 10,
+"species": [
+"GEODUDE",
+"TORKOAL",
+"GEODUDE",
+"TORKOAL",
+"GEODUDE",
+"GEODUDE",
+"GEODUDE",
+"GRAVELER",
+"GRAVELER",
+"GRAVELER",
+"GRAVELER",
+"GRAVELER"
+]
+}
+}
+],
+"MAGMA_HIDEOUT_3F_1R": [
+{
+"label": "gMagmaHideout_3F_1R",
+"land_mons": {
+"rate": 10,
+"species": [
+"GEODUDE",
+"TORKOAL",
+"GEODUDE",
+"TORKOAL",
+"GEODUDE",
+"GEODUDE",
+"GEODUDE",
+"GRAVELER",
+"GRAVELER",
+"GRAVELER",
+"GRAVELER",
+"GRAVELER"
+]
+}
+}
+],
+"MAGMA_HIDEOUT_3F_2R": [
+{
+"label": "gMagmaHideout_3F_2R",
+"land_mons": {
+"rate": 10,
+"species": [
+"GEODUDE",
+"TORKOAL",
+"GEODUDE",
+"TORKOAL",
+"GEODUDE",
+"GEODUDE",
+"GEODUDE",
+"GRAVELER",
+"GRAVELER",
+"GRAVELER",
+"GRAVELER",
+"GRAVELER"
+]
+}
+}
+],
+"MAGMA_HIDEOUT_3F_3R": [
+{
+"label": "gMagmaHideout_3F_3R",
+"land_mons": {
+"rate": 10,
+"species": [
+"GEODUDE",
+"TORKOAL",
+"GEODUDE",
+"TORKOAL",
+"GEODUDE",
+"GEODUDE",
+"GEODUDE",
+"GRAVELER",
+"GRAVELER",
+"GRAVELER",
+"GRAVELER",
+"GRAVELER"
+]
+}
+}
+],
+"MAGMA_HIDEOUT_4F": [
+{
+"label": "gMagmaHideout_4F",
+"land_mons": {
+"rate": 10,
+"species": [
+"GEODUDE",
+"TORKOAL",
+"GEODUDE",
+"TORKOAL",
+"GEODUDE",
+"GEODUDE",
+"GEODUDE",
+"GRAVELER",
+"GRAVELER",
+"GRAVELER",
+"GRAVELER",
+"GRAVELER"
+]
+}
+}
+],
+"METEOR_FALLS_1F_1R": [
+{
+"fishing_mons": {
+"rate": 30,
+"species": [
+"MAGIKARP",
+"GOLDEEN",
+"MAGIKARP",
+"GOLDEEN",
+"BARBOACH",
+"BARBOACH",
+"BARBOACH",
+"BARBOACH",
+"BARBOACH",
+"BARBOACH"
+]
+},
+"label": "gMeteorFalls_1F_1R",
+"land_mons": {
+"rate": 10,
+"species": [
+"ZUBAT",
+"ZUBAT",
+"ZUBAT",
+"ZUBAT",
+"MAWILE",
+"SOLROCK",
+"SOLROCK",
+"SOLROCK",
+"LUNATONE",
+"BAGON",
+"LUNATONE",
+"ZUBAT"
+]
+},
+"water_mons": {
+"rate": 4,
+"species": [
+"ZUBAT",
+"ZUBAT",
+"SOLROCK",
+"SOLROCK",
+"SOLROCK"
+]
+}
+},
+{
+"fishing_mons": {
+"rate": 30,
+"species": [
+"MAGIKARP",
+"GOLDEEN",
+"MAGIKARP",
+"GOLDEEN",
+"BARBOACH",
+"BARBOACH",
+"BARBOACH",
+"BARBOACH",
+"BARBOACH",
+"BARBOACH"
+]
+},
+"label": "gMeteorFalls_1F_1R_2",
+"land_mons": {
+"rate": 10,
+"species": [
+"ZUBAT",
+"ZUBAT",
+"ZUBAT",
+"CLEFAIRY",
+"MAWILE",
+"SOLROCK",
+"SOLROCK",
+"SOLROCK",
+"LUNATONE",
+"BAGON",
+"LUNATONE",
+"ZUBAT"
+]
+},
+"water_mons": {
+"rate": 4,
+"species": [
+"ZUBAT",
+"ZUBAT",
+"OMANYTE",
+"KABUTO",
+"KABUTO"
+]
+}
+}
+],
+"METEOR_FALLS_1F_2R": [
+{
+"fishing_mons": {
+"rate": 30,
+"species": [
+"MAGIKARP",
+"GOLDEEN",
+"MAGIKARP",
+"GOLDEEN",
+"BARBOACH",
+"BARBOACH",
+"BARBOACH",
+"WHISCASH",
+"WHISCASH",
+"WHISCASH"
+]
+},
+"label": "gMeteorFalls_1F_2R",
+"land_mons": {
+"rate": 10,
+"species": [
+"GOLBAT",
+"GOLBAT",
+"GOLBAT",
+"SOLROCK",
+"SOLROCK",
+"SOLROCK",
+"GOLBAT",
+"SOLROCK",
+"LUNATONE",
+"LUNATONE",
+"LUNATONE",
+"LUNATONE"
+]
+},
+"water_mons": {
+"rate": 4,
+"species": [
+"GOLBAT",
+"GOLBAT",
+"SOLROCK",
+"SOLROCK",
+"SOLROCK"
+]
+}
+}
+],
+"METEOR_FALLS_B1F_1R": [
+{
+"fishing_mons": {
+"rate": 30,
+"species": [
+"MAGIKARP",
+"GOLDEEN",
+"MAGIKARP",
+"GOLDEEN",
+"BARBOACH",
+"BARBOACH",
+"BARBOACH",
+"WHISCASH",
+"WHISCASH",
+"WHISCASH"
+]
+},
+"label": "gMeteorFalls_B1F_1R",
+"land_mons": {
+"rate": 10,
+"species": [
+"GOLBAT",
+"GOLBAT",
+"GOLBAT",
+"SOLROCK",
+"SOLROCK",
+"SOLROCK",
+"GOLBAT",
+"SOLROCK",
+"GOLBAT",
+"GOLBAT",
+"GOLBAT",
+"GOLBAT"
+]
+},
+"water_mons": {
+"rate": 4,
+"species": [
+"GOLBAT",
+"GOLBAT",
+"SOLROCK",
+"SOLROCK",
+"SOLROCK"
+]
+}
+}
+],
+"METEOR_FALLS_B1F_2R": [
+{
+"fishing_mons": {
+"rate": 30,
+"species": [
+"MAGIKARP",
+"GOLDEEN",
+"MAGIKARP",
+"GOLDEEN",
+"BARBOACH",
+"BARBOACH",
+"BARBOACH",
+"WHISCASH",
+"WHISCASH",
+"WHISCASH"
+]
+},
+"label": "gMeteorFalls_B1F_2R",
+"land_mons": {
+"rate": 10,
+"species": [
+"GOLBAT",
+"GOLBAT",
+"BAGON",
+"SOLROCK",
+"BAGON",
+"SOLROCK",
+"BAGON",
+"SOLROCK",
+"MAWILE",
+"MAWILE",
+"LUNATONE",
+"LUNATONE"
+]
+},
+"water_mons": {
+"rate": 4,
+"species": [
+"GOLBAT",
+"GOLBAT",
+"SOLROCK",
+"SOLROCK",
+"SOLROCK"
+]
+}
+}
+],
+"METEOR_FALLS_STEVENS_CAVE": [
+{
+"label": "gMeteorFalls_StevensCave",
+"land_mons": {
+"rate": 10,
+"species": [
+"GOLBAT",
+"GOLBAT",
+"GOLBAT",
+"SOLROCK",
+"SOLROCK",
+"SOLROCK",
+"GOLBAT",
+"SOLROCK",
+"GOLBAT",
+"GOLBAT",
+"GOLBAT",
+"GOLBAT"
+]
+}
+}
+],
+"MIRAGE_TOWER_1F": [
+{
+"label": "gMirageTower_1F",
+"land_mons": {
+"rate": 10,
+"species": [
+"SANDSHREW",
+"TRAPINCH",
+"SANDSHREW",
+"TRAPINCH",
+"SANDSHREW",
+"TRAPINCH",
+"SANDSHREW",
+"TRAPINCH",
+"SANDSHREW",
+"TRAPINCH",
+"SANDSHREW",
+"TRAPINCH"
+]
+}
+}
+],
+"MIRAGE_TOWER_2F": [
+{
+"label": "gMirageTower_2F",
+"land_mons": {
+"rate": 10,
+"species": [
+"SANDSHREW",
+"TRAPINCH",
+"SANDSHREW",
+"TRAPINCH",
+"SANDSHREW",
+"TRAPINCH",
+"SANDSHREW",
+"TRAPINCH",
+"SANDSHREW",
+"TRAPINCH",
+"SANDSHREW",
+"TRAPINCH"
+]
+}
+}
+],
+"MIRAGE_TOWER_3F": [
+{
+"label": "gMirageTower_3F",
+"land_mons": {
+"rate": 10,
+"species": [
+"SANDSHREW",
+"TRAPINCH",
+"SANDSHREW",
+"TRAPINCH",
+"SANDSHREW",
+"TRAPINCH",
+"SANDSHREW",
+"TRAPINCH",
+"SANDSHREW",
+"TRAPINCH",
+"SANDSHREW",
+"TRAPINCH"
+]
+}
+}
+],
+"MIRAGE_TOWER_4F": [
+{
+"label": "gMirageTower_4F",
+"land_mons": {
+"rate": 10,
+"species": [
+"SANDSHREW",
+"TRAPINCH",
+"SANDSHREW",
+"TRAPINCH",
+"SANDSHREW",
+"TRAPINCH",
+"SANDSHREW",
+"TRAPINCH",
+"SANDSHREW",
+"TRAPINCH",
+"SANDSHREW",
+"TRAPINCH"
+]
+}
+}
+],
+"MOSSDEEP_CITY": [
+{
+"fishing_mons": {
+"rate": 10,
+"species": [
+"MAGIKARP",
+"TENTACOOL",
+"MAGIKARP",
+"TENTACOOL",
+"WAILMER",
+"SHARPEDO",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER"
+]
+},
+"label": "gMossdeepCity",
+"water_mons": {
+"rate": 4,
+"species": [
+"TENTACOOL",
+"WINGULL",
+"WINGULL",
+"PELIPPER",
+"PELIPPER"
+]
+}
+},
+{
+"fishing_mons": {
+"rate": 10,
+"species": [
+"MAGIKARP",
+"TENTACOOL",
+"MAGIKARP",
+"TENTACOOL",
+"WAILMER",
+"SHARPEDO",
+"WAILMER",
+"SHELLDER",
+"SHELLDER",
+"SHELLDER"
+]
+},
+"label": "gMossdeepCity_2",
+"water_mons": {
+"rate": 4,
+"species": [
+"TENTACOOL",
+"WINGULL",
+"WINGULL",
+"PELIPPER",
+"PELIPPER"
+]
+}
+}
+],
+"MT_PYRE_1F": [
+{
+"label": "gMtPyre_1F",
+"land_mons": {
+"rate": 10,
+"species": [
+"SHUPPET",
+"SHUPPET",
+"SHUPPET",
+"SHUPPET",
+"SHUPPET",
+"SHUPPET",
+"SHUPPET",
+"SHUPPET",
+"SHUPPET",
+"SHUPPET",
+"SHUPPET",
+"SHUPPET"
+]
+}
+}
+],
+"MT_PYRE_2F": [
+{
+"label": "gMtPyre_2F",
+"land_mons": {
+"rate": 10,
+"species": [
+"SHUPPET",
+"SHUPPET",
+"SHUPPET",
+"SHUPPET",
+"SHUPPET",
+"SHUPPET",
+"SHUPPET",
+"SHUPPET",
+"SHUPPET",
+"SHUPPET",
+"SHUPPET",
+"SHUPPET"
+]
+}
+},
+{
+"label": "gMtPyre_2F_2",
+"land_mons": {
+"rate": 10,
+"species": [
+"SHUPPET",
+"GASTLY",
+"SHUPPET",
+"GASTLY",
+"SHUPPET",
+"GASTLY",
+"SHUPPET",
+"SHUPPET",
+"SHUPPET",
+"SHUPPET",
+"SHUPPET",
+"SHUPPET"
+]
+}
+}
+],
+"MT_PYRE_3F": [
+{
+"label": "gMtPyre_3F",
+"land_mons": {
+"rate": 10,
+"species": [
+"SHUPPET",
+"SHUPPET",
+"SHUPPET",
+"SHUPPET",
+"SHUPPET",
+"SHUPPET",
+"SHUPPET",
+"SHUPPET",
+"SHUPPET",
+"SHUPPET",
+"SHUPPET",
+"SHUPPET"
+]
+}
+},
+{
+"label": "gMtPyre_3F_2",
+"land_mons": {
+"rate": 10,
+"species": [
+"SHUPPET",
+"GASTLY",
+"SHUPPET",
+"GASTLY",
+"SHUPPET",
+"GASTLY",
+"SHUPPET",
+"SHUPPET",
+"SHUPPET",
+"SHUPPET",
+"SHUPPET",
+"SHUPPET"
+]
+}
+}
+],
+"MT_PYRE_4F": [
+{
+"label": "gMtPyre_4F",
+"land_mons": {
+"rate": 10,
+"species": [
+"SHUPPET",
+"SHUPPET",
+"SHUPPET",
+"SHUPPET",
+"SHUPPET",
+"SHUPPET",
+"SHUPPET",
+"DUSKULL",
+"DUSKULL",
+"DUSKULL",
+"DUSKULL",
+"DUSKULL"
+]
+}
+},
+{
+"label": "gMtPyre_4F_2",
+"land_mons": {
+"rate": 10,
+"species": [
+"SHUPPET",
+"MISDREAVUS",
+"SHUPPET",
+"MISDREAVUS",
+"SHUPPET",
+"MISDREAVUS",
+"SHUPPET",
+"SHUPPET",
+"DUSKULL",
+"DUSKULL",
+"DUSKULL",
+"DUSKULL"
+]
+}
+}
+],
+"MT_PYRE_5F": [
+{
+"label": "gMtPyre_5F",
+"land_mons": {
+"rate": 10,
+"species": [
+"SHUPPET",
+"SHUPPET",
+"SHUPPET",
+"SHUPPET",
+"SHUPPET",
+"SHUPPET",
+"SHUPPET",
+"DUSKULL",
+"DUSKULL",
+"DUSKULL",
+"DUSKULL",
+"DUSKULL"
+]
+}
+},
+{
+"label": "gMtPyre_5F_2",
+"land_mons": {
+"rate": 10,
+"species": [
+"SHUPPET",
+"MISDREAVUS",
+"SHUPPET",
+"MISDREAVUS",
+"SHUPPET",
+"MISDREAVUS",
+"SHUPPET",
+"SHUPPET",
+"DUSKULL",
+"DUSKULL",
+"DUSKULL",
+"DUSKULL"
+]
+}
+}
+],
+"MT_PYRE_6F": [
+{
+"label": "gMtPyre_6F",
+"land_mons": {
+"rate": 10,
+"species": [
+"SHUPPET",
+"SHUPPET",
+"SHUPPET",
+"SHUPPET",
+"SHUPPET",
+"SHUPPET",
+"SHUPPET",
+"DUSKULL",
+"DUSKULL",
+"DUSKULL",
+"DUSKULL",
+"DUSKULL"
+]
+}
+}
+],
+"MT_PYRE_EXTERIOR": [
+{
+"label": "gMtPyre_Exterior",
+"land_mons": {
+"rate": 10,
+"species": [
+"SHUPPET",
+"SHUPPET",
+"SHUPPET",
+"SHUPPET",
+"VULPIX",
+"VULPIX",
+"VULPIX",
+"VULPIX",
+"PELIPPER",
+"MEDITITE",
+"MEDITITE",
+"MEDITITE"
+]
+}
+},
+{
+"label": "gMtPyre_Exterior_2",
+"land_mons": {
+"rate": 10,
+"species": [
+"SHUPPET",
+"SHUPPET",
+"SHUPPET",
+"CUBONE",
+"VULPIX",
+"VULPIX",
+"VULPIX",
+"VULPIX",
+"PELIPPER",
+"MEDITITE",
+"MEDITITE",
+"MEDITITE"
+]
+}
+}
+],
+"MT_PYRE_SUMMIT": [
+{
+"label": "gMtPyre_Summit",
+"land_mons": {
+"rate": 10,
+"species": [
+"SHUPPET",
+"SHUPPET",
+"SHUPPET",
+"SHUPPET",
+"SHUPPET",
+"SHUPPET",
+"SHUPPET",
+"DUSKULL",
+"DUSKULL",
+"DUSKULL",
+"CHIMECHO",
+"CHIMECHO"
+]
+}
+}
+],
+"NAVEL_ROCK_B1F": [
+{
+"label": "gNavelRock_B1F0",
+"land_mons": {
+"rate": 10,
+"species": [
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN"
+]
+}
+}
+],
+"NAVEL_ROCK_DOWN01": [
+{
+"label": "gNavelRock_Down010",
+"land_mons": {
+"rate": 5,
+"species": [
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN"
+]
+}
+}
+],
+"NAVEL_ROCK_DOWN02": [
+{
+"label": "gNavelRock_Down020",
+"land_mons": {
+"rate": 5,
+"species": [
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN"
+]
+}
+}
+],
+"NAVEL_ROCK_DOWN03": [
+{
+"label": "gNavelRock_Down030",
+"land_mons": {
+"rate": 5,
+"species": [
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN"
+]
+}
+}
+],
+"NAVEL_ROCK_DOWN04": [
+{
+"label": "gNavelRock_Down040",
+"land_mons": {
+"rate": 5,
+"species": [
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN"
+]
+}
+}
+],
+"NAVEL_ROCK_DOWN05": [
+{
+"label": "gNavelRock_Down050",
+"land_mons": {
+"rate": 5,
+"species": [
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN"
+]
+}
+}
+],
+"NAVEL_ROCK_DOWN06": [
+{
+"label": "gNavelRock_Down060",
+"land_mons": {
+"rate": 5,
+"species": [
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN"
+]
+}
+}
+],
+"NAVEL_ROCK_DOWN07": [
+{
+"label": "gNavelRock_Down070",
+"land_mons": {
+"rate": 5,
+"species": [
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN"
+]
+}
+}
+],
+"NAVEL_ROCK_DOWN08": [
+{
+"label": "gNavelRock_Down080",
+"land_mons": {
+"rate": 5,
+"species": [
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN"
+]
+}
+}
+],
+"NAVEL_ROCK_DOWN09": [
+{
+"label": "gNavelRock_Down090",
+"land_mons": {
+"rate": 5,
+"species": [
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN"
+]
+}
+}
+],
+"NAVEL_ROCK_DOWN10": [
+{
+"label": "gNavelRock_Down100",
+"land_mons": {
+"rate": 5,
+"species": [
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN"
+]
+}
+}
+],
+"NAVEL_ROCK_DOWN11": [
+{
+"label": "gNavelRock_Down110",
+"land_mons": {
+"rate": 5,
+"species": [
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN"
+]
+}
+}
+],
+"NAVEL_ROCK_FORK": [
+{
+"label": "gNavelRock_Fork0",
+"land_mons": {
+"rate": 10,
+"species": [
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN"
+]
+}
+}
+],
+"NAVEL_ROCK_UP1": [
+{
+"label": "gNavelRock_Up10",
+"land_mons": {
+"rate": 5,
+"species": [
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN"
+]
+}
+}
+],
+"NAVEL_ROCK_UP2": [
+{
+"label": "gNavelRock_Up20",
+"land_mons": {
+"rate": 5,
+"species": [
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN"
+]
+}
+}
+],
+"NAVEL_ROCK_UP3": [
+{
+"label": "gNavelRock_Up30",
+"land_mons": {
+"rate": 5,
+"species": [
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN"
+]
+}
+}
+],
+"NAVEL_ROCK_UP4": [
+{
+"label": "gNavelRock_Up40",
+"land_mons": {
+"rate": 5,
+"species": [
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN",
+"UNOWN"
+]
+}
+}
+],
+"NEW_MAUVILLE_ENTRANCE": [
+{
+"label": "gNewMauville_Entrance",
+"land_mons": {
+"rate": 10,
+"species": [
+"VOLTORB",
+"MAGNEMITE",
+"VOLTORB",
+"MAGNEMITE",
+"VOLTORB",
+"MAGNEMITE",
+"VOLTORB",
+"MAGNEMITE",
+"VOLTORB",
+"MAGNEMITE",
+"VOLTORB",
+"MAGNEMITE"
+]
+}
+}
+],
+"NEW_MAUVILLE_INSIDE": [
+{
+"label": "gNewMauville_Inside",
+"land_mons": {
+"rate": 10,
+"species": [
+"VOLTORB",
+"MAGNEMITE",
+"VOLTORB",
+"MAGNEMITE",
+"VOLTORB",
+"MAGNEMITE",
+"VOLTORB",
+"MAGNEMITE",
+"VOLTORB",
+"MAGNEMITE",
+"ELECTRODE",
+"MAGNETON"
+]
+}
+},
+{
+"label": "gNewMauville_Inside_2",
+"land_mons": {
+"rate": 10,
+"species": [
+"VOLTORB",
+"MAGNEMITE",
+"VOLTORB",
+"MAGNEMITE",
+"VOLTORB",
+"ELECTABUZZ",
+"ELECTABUZZ",
+"MAGNEMITE",
+"VOLTORB",
+"MAGNEMITE",
+"ELECTRODE",
+"MAGNETON"
+]
+}
+}
+],
+"PACIFIDLOG_TOWN": [
+{
+"fishing_mons": {
+"rate": 10,
+"species": [
+"MAGIKARP",
+"TENTACOOL",
+"MAGIKARP",
+"TENTACOOL",
+"WAILMER",
+"SHARPEDO",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER"
+]
+},
+"label": "gPacifidlogTown",
+"water_mons": {
+"rate": 4,
+"species": [
+"TENTACOOL",
+"WINGULL",
+"WINGULL",
+"PELIPPER",
+"PELIPPER"
+]
+}
+}
+],
+"PETALBURG_CITY": [
+{
+"fishing_mons": {
+"rate": 10,
+"species": [
+"MAGIKARP",
+"GOLDEEN",
+"MAGIKARP",
+"GOLDEEN",
+"CORPHISH",
+"CORPHISH",
+"CORPHISH",
+"CORPHISH",
+"CORPHISH",
+"CORPHISH"
+]
+},
+"label": "gPetalburgCity",
+"water_mons": {
+"rate": 1,
+"species": [
+"MARILL",
+"MARILL",
+"MARILL",
+"MARILL",
+"MARILL"
+]
+}
+},
+{
+"fishing_mons": {
+"rate": 10,
+"species": [
+"MAGIKARP",
+"GOLDEEN",
+"MAGIKARP",
+"GOLDEEN",
+"CORPHISH",
+"CORPHISH",
+"CORPHISH",
+"CORPHISH",
+"CORPHISH",
+"CORPHISH"
+]
+},
+"label": "gPetalburgCity_2",
+"water_mons": {
+"rate": 1,
+"species": [
+"MARILL",
+"POLIWAG",
+"MARILL",
+"POLIWAG",
+"MARILL"
+]
+}
+}
+],
+"PETALBURG_WOODS": [
+{
+"label": "gPetalburgWoods",
+"land_mons": {
+"rate": 20,
+"species": [
+"ZIGZAGOON",
+"WURMPLE",
+"SHROOMISH",
+"ZIGZAGOON",
+"SILCOON",
+"CASCOON",
+"WURMPLE",
+"SHROOMISH",
+"TAILLOW",
+"SLAKOTH",
+"TAILLOW",
+"SLAKOTH"
+]
+}
+},
+{
+"label": "gPetalburgWoods_2",
+"land_mons": {
+"rate": 20,
+"species": [
+"ZIGZAGOON",
+"WURMPLE",
+"SHROOMISH",
+"CATERPIE",
+"SILCOON",
+"CASCOON",
+"WEEDLE",
+"SHROOMISH",
+"TAILLOW",
+"SLAKOTH",
+"TAILLOW",
+"SLAKOTH"
+]
+}
+}
+],
+"ROUTE101": [
+{
+"label": "gRoute101",
+"land_mons": {
+"rate": 20,
+"species": [
+"WURMPLE",
+"POOCHYENA",
+"WURMPLE",
+"WURMPLE",
+"POOCHYENA",
+"POOCHYENA",
+"WURMPLE",
+"POOCHYENA",
+"ZIGZAGOON",
+"ZIGZAGOON",
+"ZIGZAGOON",
+"ZIGZAGOON"
+]
+}
+},
+{
+"label": "gRoute101_2",
+"land_mons": {
+"rate": 20,
+"species": [
+"WURMPLE",
+"POOCHYENA",
+"RATTATA",
+"SPEAROW",
+"POOCHYENA",
+"WURMPLE",
+"RATTATA",
+"SPEAROW",
+"ZIGZAGOON",
+"ZIGZAGOON",
+"ZIGZAGOON",
+"ZIGZAGOON"
+]
+}
+}
+],
+"ROUTE102": [
+{
+"fishing_mons": {
+"rate": 30,
+"species": [
+"MAGIKARP",
+"GOLDEEN",
+"MAGIKARP",
+"GOLDEEN",
+"CORPHISH",
+"CORPHISH",
+"CORPHISH",
+"CORPHISH",
+"CORPHISH",
+"CORPHISH"
+]
+},
+"label": "gRoute102",
+"land_mons": {
+"rate": 20,
+"species": [
+"POOCHYENA",
+"WURMPLE",
+"ZIGZAGOON",
+"WURMPLE",
+"LOTAD",
+"LOTAD",
+"ZIGZAGOON",
+"POOCHYENA",
+"ZIGZAGOON",
+"RALTS",
+"ZIGZAGOON",
+"SEEDOT"
+]
+},
+"water_mons": {
+"rate": 4,
+"species": [
+"MARILL",
+"MARILL",
+"MARILL",
+"MARILL",
+"GOLDEEN"
+]
+}
+},
+{
+"fishing_mons": {
+"rate": 30,
+"species": [
+"MAGIKARP",
+"GOLDEEN",
+"MAGIKARP",
+"GOLDEEN",
+"CORPHISH",
+"CORPHISH",
+"CORPHISH",
+"CORPHISH",
+"CORPHISH",
+"CORPHISH"
+]
+},
+"label": "gRoute102_2",
+"land_mons": {
+"rate": 20,
+"species": [
+"POOCHYENA",
+"WURMPLE",
+"ZIGZAGOON",
+"PIDGEY",
+"LOTAD",
+"LOTAD",
+"ZIGZAGOON",
+"POOCHYENA",
+"ZIGZAGOON",
+"RALTS",
+"ZIGZAGOON",
+"SEEDOT"
+]
+},
+"water_mons": {
+"rate": 4,
+"species": [
+"MARILL",
+"MARILL",
+"MARILL",
+"MARILL",
+"GOLDEEN"
+]
+}
+}
+],
+"ROUTE103": [
+{
+"fishing_mons": {
+"rate": 30,
+"species": [
+"MAGIKARP",
+"TENTACOOL",
+"MAGIKARP",
+"TENTACOOL",
+"WAILMER",
+"SHARPEDO",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER"
+]
+},
+"label": "gRoute103",
+"land_mons": {
+"rate": 20,
+"species": [
+"POOCHYENA",
+"SEEDOT",
+"POOCHYENA",
+"SURSKIT",
+"WINGULL",
+"ZIGZAGOON",
+"ZIGZAGOON",
+"ZIGZAGOON",
+"WINGULL",
+"WINGULL",
+"WINGULL",
+"LOTAD"
+]
+},
+"water_mons": {
+"rate": 4,
+"species": [
+"TENTACOOL",
+"WINGULL",
+"WINGULL",
+"PELIPPER",
+"PELIPPER"
+]
+}
+},
+{
+"fishing_mons": {
+"rate": 30,
+"species": [
+"MAGIKARP",
+"TENTACOOL",
+"MAGIKARP",
+"TENTACOOL",
+"WAILMER",
+"SHARPEDO",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER"
+]
+},
+"label": "gRoute103_2",
+"land_mons": {
+"rate": 20,
+"species": [
+"POOCHYENA",
+"SEEDOT",
+"EKANS",
+"SURSKIT",
+"WINGULL",
+"SENTRET",
+"EKANS",
+"ZIGZAGOON",
+"WINGULL",
+"WINGULL",
+"WINGULL",
+"LOTAD"
+]
+},
+"water_mons": {
+"rate": 4,
+"species": [
+"TENTACOOL",
+"WINGULL",
+"WINGULL",
+"PELIPPER",
+"PELIPPER"
+]
+}
+}
+],
+"ROUTE104": [
+{
+"fishing_mons": {
+"rate": 30,
+"species": [
+"MAGIKARP",
+"MAGIKARP",
+"MAGIKARP",
+"MAGIKARP",
+"MAGIKARP",
+"MAGIKARP",
+"MAGIKARP",
+"MAGIKARP",
+"MAGIKARP",
+"MAGIKARP"
+]
+},
+"label": "gRoute104",
+"land_mons": {
+"rate": 20,
+"species": [
+"POOCHYENA",
+"WURMPLE",
+"POOCHYENA",
+"MARILL",
+"MARILL",
+"POOCHYENA",
+"TAILLOW",
+"TAILLOW",
+"WINGULL",
+"WINGULL",
+"WINGULL",
+"TAILLOW"
+]
+},
+"water_mons": {
+"rate": 4,
+"species": [
+"WINGULL",
+"WINGULL",
+"WINGULL",
+"PELIPPER",
+"PELIPPER"
+]
+}
+},
+{
+"fishing_mons": {
+"rate": 30,
+"species": [
+"MAGIKARP",
+"MAGIKARP",
+"MAGIKARP",
+"MAGIKARP",
+"MAGIKARP",
+"MAGIKARP",
+"MAGIKARP",
+"MAGIKARP",
+"MAGIKARP",
+"MAGIKARP"
+]
+},
+"label": "gRoute104_2",
+"land_mons": {
+"rate": 20,
+"species": [
+"POOCHYENA",
+"WURMPLE",
+"NIDORAN_F",
+"MARILL",
+"MARILL",
+"NIDORAN_M",
+"TAILLOW",
+"TAILLOW",
+"WINGULL",
+"WINGULL",
+"WINGULL",
+"TAILLOW"
+]
+},
+"water_mons": {
+"rate": 4,
+"species": [
+"WINGULL",
+"WINGULL",
+"WINGULL",
+"PELIPPER",
+"PELIPPER"
+]
+}
+}
+],
+"ROUTE105": [
+{
+"fishing_mons": {
+"rate": 30,
+"species": [
+"MAGIKARP",
+"TENTACOOL",
+"MAGIKARP",
+"HORSEA",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER"
+]
+},
+"label": "gRoute105",
+"water_mons": {
+"rate": 4,
+"species": [
+"TENTACOOL",
+"WINGULL",
+"WINGULL",
+"PELIPPER",
+"PELIPPER"
+]
+}
+}
+],
+"ROUTE106": [
+{
+"fishing_mons": {
+"rate": 30,
+"species": [
+"HORSEA",
+"TENTACOOL",
+"MAGIKARP",
+"HORSEA",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER"
+]
+},
+"label": "gRoute106",
+"water_mons": {
+"rate": 4,
+"species": [
+"TENTACOOL",
+"WINGULL",
+"WINGULL",
+"PELIPPER",
+"PELIPPER"
+]
+}
+}
+],
+"ROUTE107": [
+{
+"fishing_mons": {
+"rate": 30,
+"species": [
+"MAGIKARP",
+"TENTACOOL",
+"MAGIKARP",
+"HORSEA",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER"
+]
+},
+"label": "gRoute107",
+"water_mons": {
+"rate": 4,
+"species": [
+"TENTACOOL",
+"WINGULL",
+"WINGULL",
+"PELIPPER",
+"PELIPPER"
+]
+}
+},
+{
+"fishing_mons": {
+"rate": 30,
+"species": [
+"MAGIKARP",
+"TENTACOOL",
+"MAGIKARP",
+"TENTACOOL",
+"WAILMER",
+"WAILMER",
+"QWILFISH",
+"WAILMER",
+"WAILMER",
+"WAILMER"
+]
+},
+"label": "gRoute107_2",
+"water_mons": {
+"rate": 4,
+"species": [
+"TENTACOOL",
+"WINGULL",
+"WINGULL",
+"PELIPPER",
+"PELIPPER"
+]
+}
+}
+],
+"ROUTE108": [
+{
+"fishing_mons": {
+"rate": 30,
+"species": [
+"MAGIKARP",
+"TENTACOOL",
+"MAGIKARP",
+"HORSEA",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER"
+]
+},
+"label": "gRoute108",
+"water_mons": {
+"rate": 4,
+"species": [
+"TENTACOOL",
+"WINGULL",
+"WINGULL",
+"PELIPPER",
+"PELIPPER"
+]
+}
+}
+],
+"ROUTE109": [
+{
+"fishing_mons": {
+"rate": 30,
+"species": [
+"CORPHISH",
+"TENTACOOL",
+"MAGIKARP",
+"HORSEA",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER"
+]
+},
+"label": "gRoute109",
+"water_mons": {
+"rate": 4,
+"species": [
+"TENTACOOL",
+"WINGULL",
+"WINGULL",
+"PELIPPER",
+"PELIPPER"
+]
+}
+}
+],
+"ROUTE110": [
+{
+"fishing_mons": {
+"rate": 30,
+"species": [
+"MAGIKARP",
+"TENTACOOL",
+"MAGIKARP",
+"TENTACOOL",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER"
+]
+},
+"label": "gRoute110",
+"land_mons": {
+"rate": 20,
+"species": [
+"POOCHYENA",
+"ELECTRIKE",
+"GULPIN",
+"PONYTA",
+"MINUN",
+"ODDISH",
+"MINUN",
+"GULPIN",
+"WINGULL",
+"PLUSLE",
+"WINGULL",
+"PLUSLE"
+]
+},
+"water_mons": {
+"rate": 4,
+"species": [
+"TENTACOOL",
+"WINGULL",
+"WINGULL",
+"PELIPPER",
+"PELIPPER"
+]
+}
+},
+{
+"fishing_mons": {
+"rate": 30,
+"species": [
+"MAGIKARP",
+"TENTACOOL",
+"MAGIKARP",
+"TENTACOOL",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER"
+]
+},
+"label": "gRoute110_2",
+"land_mons": {
+"rate": 20,
+"species": [
+"POOCHYENA",
+"ELECTRIKE",
+"GULPIN",
+"PONYTA",
+"HOPPIP",
+"ODDISH",
+"MINUN",
+"GULPIN",
+"WINGULL",
+"PLUSLE",
+"WINGULL",
+"PLUSLE"
+]
+},
+"water_mons": {
+"rate": 4,
+"species": [
+"TENTACOOL",
+"WINGULL",
+"WINGULL",
+"PELIPPER",
+"PELIPPER"
+]
+}
+}
+],
+"ROUTE111": [
+{
+"fishing_mons": {
+"rate": 30,
+"species": [
+"MAGIKARP",
+"GOLDEEN",
+"MAGIKARP",
+"GOLDEEN",
+"BARBOACH",
+"BARBOACH",
+"BARBOACH",
+"BARBOACH",
+"BARBOACH",
+"BARBOACH"
+]
+},
+"label": "gRoute111",
+"land_mons": {
+"rate": 10,
+"species": [
+"SANDSHREW",
+"TRAPINCH",
+"SANDSHREW",
+"TRAPINCH",
+"BALTOY",
+"BALTOY",
+"CACNEA",
+"TRAPINCH",
+"BALTOY",
+"CACNEA",
+"CACTURNE",
+"CACTURNE"
+]
+},
+"rock_smash_mons": {
+"rate": 20,
+"species": [
+"GEODUDE",
+"GEODUDE",
+"GEODUDE",
+"GEODUDE",
+"GEODUDE"
+]
+},
+"water_mons": {
+"rate": 4,
+"species": [
+"MARILL",
+"MARILL",
+"MARILL",
+"MARILL",
+"GOLDEEN"
+]
+}
+},
+{
+"fishing_mons": {
+"rate": 30,
+"species": [
+"MAGIKARP",
+"GOLDEEN",
+"MAGIKARP",
+"GOLDEEN",
+"BARBOACH",
+"BARBOACH",
+"BARBOACH",
+"BARBOACH",
+"BARBOACH",
+"BARBOACH"
+]
+},
+"label": "gRoute111_2",
+"land_mons": {
+"rate": 10,
+"species": [
+"SANDSHREW",
+"TRAPINCH",
+"MANKEY",
+"MANKEY",
+"BALTOY",
+"BALTOY",
+"CACNEA",
+"TRAPINCH",
+"BALTOY",
+"CACNEA",
+"CACTURNE",
+"CACTURNE"
+]
+},
+"rock_smash_mons": {
+"rate": 20,
+"species": [
+"GEODUDE",
+"GEODUDE",
+"GEODUDE",
+"GEODUDE",
+"GEODUDE"
+]
+},
+"water_mons": {
+"rate": 4,
+"species": [
+"MARILL",
+"MARILL",
+"MARILL",
+"MARILL",
+"GOLDEEN"
+]
+}
+}
+],
+"ROUTE112": [
+{
+"label": "gRoute112",
+"land_mons": {
+"rate": 20,
+"species": [
+"NUMEL",
+"MARILL",
+"PHANPY",
+"NUMEL",
+"MEDITITE",
+"MARILL",
+"MEDITITE",
+"MARILL",
+"MEDITITE",
+"NUMEL",
+"NUMEL",
+"NUMEL"
+]
+}
+},
+{
+"label": "gRoute112_2",
+"land_mons": {
+"rate": 20,
+"species": [
+"NUMEL",
+"MARILL",
+"PHANPY",
+"NIDORINA",
+"MEDITITE",
+"NIDORINO",
+"MEDITITE",
+"MARILL",
+"MEDITITE",
+"FARFETCHD",
+"FARFETCHD",
+"NUMEL"
+]
+}
+}
+],
+"ROUTE113": [
+{
+"label": "gRoute113",
+"land_mons": {
+"rate": 20,
+"species": [
+"SPINDA",
+"SLUGMA",
+"SPINDA",
+"SNEASEL",
+"SPINDA",
+"SLUGMA",
+"SPINDA",
+"SLUGMA",
+"PHANPY",
+"SKARMORY",
+"SNEASEL",
+"SKARMORY"
+]
+}
+}
+],
+"ROUTE114": [
+{
+"fishing_mons": {
+"rate": 30,
+"species": [
+"MAGIKARP",
+"GOLDEEN",
+"MAGIKARP",
+"GOLDEEN",
+"BARBOACH",
+"BARBOACH",
+"BARBOACH",
+"BARBOACH",
+"BARBOACH",
+"BARBOACH"
+]
+},
+"label": "gRoute114",
+"land_mons": {
+"rate": 20,
+"species": [
+"SWABLU",
+"LOTAD",
+"SWABLU",
+"SWABLU",
+"LOTAD",
+"LOMBRE",
+"LOMBRE",
+"SEVIPER",
+"SEVIPER",
+"ZANGOOSE",
+"ZANGOOSE",
+"SEVIPER"
+]
+},
+"rock_smash_mons": {
+"rate": 20,
+"species": [
+"GEODUDE",
+"GEODUDE",
+"GEODUDE",
+"GEODUDE",
+"GEODUDE"
+]
+},
+"water_mons": {
+"rate": 4,
+"species": [
+"MARILL",
+"MARILL",
+"MARILL",
+"MARILL",
+"GOLDEEN"
+]
+}
+},
+{
+"fishing_mons": {
+"rate": 30,
+"species": [
+"MAGIKARP",
+"GOLDEEN",
+"MAGIKARP",
+"GOLDEEN",
+"BARBOACH",
+"BARBOACH",
+"BARBOACH",
+"BARBOACH",
+"BARBOACH",
+"BARBOACH"
+]
+},
+"label": "gRoute114_2",
+"land_mons": {
+"rate": 20,
+"species": [
+"SWABLU",
+"LOTAD",
+"DROWZEE",
+"PIDGEOTTO",
+"DROWZEE",
+"LOMBRE",
+"LOMBRE",
+"SEVIPER",
+"SEVIPER",
+"LICKITUNG",
+"ZANGOOSE",
+"ZANGOOSE"
+]
+},
+"rock_smash_mons": {
+"rate": 20,
+"species": [
+"GEODUDE",
+"GEODUDE",
+"GEODUDE",
+"GEODUDE",
+"GEODUDE"
+]
+},
+"water_mons": {
+"rate": 4,
+"species": [
+"MARILL",
+"MARILL",
+"MARILL",
+"MARILL",
+"GOLDEEN"
+]
+}
+}
+],
+"ROUTE115": [
+{
+"fishing_mons": {
+"rate": 30,
+"species": [
+"MAGIKARP",
+"TENTACOOL",
+"MAGIKARP",
+"TENTACOOL",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER"
+]
+},
+"label": "gRoute115",
+"land_mons": {
+"rate": 20,
+"species": [
+"ZANGOOSE",
+"TAILLOW",
+"SWABLU",
+"TAILLOW",
+"TAILLOW",
+"SWELLOW",
+"JIGGLYPUFF",
+"JIGGLYPUFF",
+"WINGULL",
+"WINGULL",
+"SEVIPER",
+"SEVIPER"
+]
+},
+"water_mons": {
+"rate": 4,
+"species": [
+"TENTACOOL",
+"WINGULL",
+"WINGULL",
+"PELIPPER",
+"PELIPPER"
+]
+}
+},
+{
+"fishing_mons": {
+"rate": 30,
+"species": [
+"MAGIKARP",
+"TENTACOOL",
+"MAGIKARP",
+"TENTACOOL",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER"
+]
+},
+"label": "gRoute115_2",
+"land_mons": {
+"rate": 20,
+"species": [
+"ZANGOOSE",
+"TAILLOW",
+"SWABLU",
+"TAILLOW",
+"RATICATE",
+"SWELLOW",
+"JIGGLYPUFF",
+"CHANSEY",
+"WINGULL",
+"WINGULL",
+"SEVIPER",
+"SEVIPER"
+]
+},
+"water_mons": {
+"rate": 4,
+"species": [
+"TENTACOOL",
+"WINGULL",
+"WINGULL",
+"PELIPPER",
+"PELIPPER"
+]
+}
+}
+],
+"ROUTE116": [
+{
+"label": "gRoute116",
+"land_mons": {
+"rate": 20,
+"species": [
+"POOCHYENA",
+"VULPIX",
+"NINCADA",
+"SPOINK",
+"NINCADA",
+"TAILLOW",
+"TAILLOW",
+"TAILLOW",
+"POOCHYENA",
+"SKITTY",
+"TAILLOW",
+"SKITTY"
+]
+}
+},
+{
+"label": "gRoute116_2",
+"land_mons": {
+"rate": 20,
+"species": [
+"GROWLITHE",
+"VULPIX",
+"NINCADA",
+"SPOINK",
+"NINCADA",
+"TAILLOW",
+"TAILLOW",
+"TAILLOW",
+"POOCHYENA",
+"SKITTY",
+"TAILLOW",
+"SKITTY"
+]
+}
+}
+],
+"ROUTE117": [
+{
+"fishing_mons": {
+"rate": 30,
+"species": [
+"MAGIKARP",
+"GOLDEEN",
+"MAGIKARP",
+"GOLDEEN",
+"CORPHISH",
+"CORPHISH",
+"CORPHISH",
+"CORPHISH",
+"CORPHISH",
+"CORPHISH"
+]
+},
+"label": "gRoute117",
+"land_mons": {
+"rate": 20,
+"species": [
+"POOCHYENA",
+"ODDISH",
+"ROSELIA",
+"SANDSHREW",
+"MARILL",
+"ILLUMISE",
+"VOLBEAT",
+"ODDISH",
+"VOLBEAT",
+"SEEDOT",
+"VOLBEAT",
+"SEEDOT"
+]
+},
+"water_mons": {
+"rate": 4,
+"species": [
+"MARILL",
+"MARILL",
+"MARILL",
+"MARILL",
+"GOLDEEN"
+]
+}
+},
+{
+"fishing_mons": {
+"rate": 30,
+"species": [
+"MAGIKARP",
+"GOLDEEN",
+"MAGIKARP",
+"GOLDEEN",
+"CORPHISH",
+"CORPHISH",
+"CORPHISH",
+"CORPHISH",
+"CORPHISH",
+"CORPHISH"
+]
+},
+"label": "gRoute117_2",
+"land_mons": {
+"rate": 20,
+"species": [
+"VENONAT",
+"ODDISH",
+"ROSELIA",
+"SANDSHREW",
+"MARILL",
+"ILLUMISE",
+"VOLBEAT",
+"YANMA",
+"VOLBEAT",
+"SEEDOT",
+"VOLBEAT",
+"SEEDOT"
+]
+},
+"water_mons": {
+"rate": 4,
+"species": [
+"MARILL",
+"MARILL",
+"MARILL",
+"MARILL",
+"GOLDEEN"
+]
+}
+}
+],
+"ROUTE118": [
+{
+"fishing_mons": {
+"rate": 30,
+"species": [
+"MAGIKARP",
+"CLAMPERL",
+"MAGIKARP",
+"STARYU",
+"CARVANHA",
+"SHARPEDO",
+"CARVANHA",
+"CARVANHA",
+"CARVANHA",
+"CARVANHA"
+]
+},
+"label": "gRoute118",
+"land_mons": {
+"rate": 20,
+"species": [
+"ZIGZAGOON",
+"ELECTRIKE",
+"LINOONE",
+"MANECTRIC",
+"LINOONE",
+"MANECTRIC",
+"PELIPPER",
+"WINGULL",
+"PELIPPER",
+"MANECTRIC",
+"KECLEON",
+"KECLEON"
+]
+},
+"water_mons": {
+"rate": 4,
+"species": [
+"TENTACOOL",
+"WINGULL",
+"WINGULL",
+"PELIPPER",
+"PELIPPER"
+]
+}
+}
+],
+"ROUTE119": [
+{
+"fishing_mons": {
+"rate": 30,
+"species": [
+"MAGIKARP",
+"TENTACOOL",
+"MAGIKARP",
+"TENTACOOL",
+"CARVANHA",
+"CARVANHA",
+"CARVANHA",
+"CARVANHA",
+"CARVANHA",
+"CARVANHA"
+]
+},
+"label": "gRoute119",
+"land_mons": {
+"rate": 15,
+"species": [
+"ZIGZAGOON",
+"LINOONE",
+"GLOOM",
+"ODDISH",
+"LINOONE",
+"ODDISH",
+"ODDISH",
+"ODDISH",
+"TROPIUS",
+"TROPIUS",
+"TROPIUS",
+"KECLEON"
+]
+},
+"water_mons": {
+"rate": 4,
+"species": [
+"TENTACOOL",
+"WINGULL",
+"WINGULL",
+"PELIPPER",
+"PELIPPER"
+]
+}
+},
+{
+"fishing_mons": {
+"rate": 30,
+"species": [
+"MAGIKARP",
+"TENTACOOL",
+"MAGIKARP",
+"TENTACOOL",
+"CARVANHA",
+"CARVANHA",
+"CARVANHA",
+"CARVANHA",
+"CARVANHA",
+"CARVANHA"
+]
+},
+"label": "gRoute119_2",
+"land_mons": {
+"rate": 15,
+"species": [
+"ZIGZAGOON",
+"LINOONE",
+"BELLSPROUT",
+"ODDISH",
+"TANGELA",
+"BELLSPROUT",
+"ODDISH",
+"FEAROW",
+"TROPIUS",
+"TROPIUS",
+"TROPIUS",
+"KECLEON"
+]
+},
+"water_mons": {
+"rate": 4,
+"species": [
+"TENTACOOL",
+"WINGULL",
+"WINGULL",
+"PELIPPER",
+"PELIPPER"
+]
+}
+}
+],
+"ROUTE120": [
+{
+"fishing_mons": {
+"rate": 30,
+"species": [
+"MAGIKARP",
+"GOLDEEN",
+"MAGIKARP",
+"GOLDEEN",
+"BARBOACH",
+"BARBOACH",
+"BARBOACH",
+"BARBOACH",
+"BARBOACH",
+"BARBOACH"
+]
+},
+"label": "gRoute120",
+"land_mons": {
+"rate": 20,
+"species": [
+"POOCHYENA",
+"MIGHTYENA",
+"MIGHTYENA",
+"MARILL",
+"AZUMARILL",
+"GLOOM",
+"GLOOM",
+"AZUMARILL",
+"ABSOL",
+"ABSOL",
+"KECLEON",
+"KECLEON"
+]
+},
+"water_mons": {
+"rate": 4,
+"species": [
+"MARILL",
+"MARILL",
+"MARILL",
+"MARILL",
+"GOLDEEN"
+]
+}
+},
+{
+"fishing_mons": {
+"rate": 30,
+"species": [
+"MAGIKARP",
+"GOLDEEN",
+"MAGIKARP",
+"POLIWAG",
+"BARBOACH",
+"BARBOACH",
+"BARBOACH",
+"BARBOACH",
+"BARBOACH",
+"BARBOACH"
+]
+},
+"label": "gRoute120_2",
+"land_mons": {
+"rate": 20,
+"species": [
+"POOCHYENA",
+"MIGHTYENA",
+"ARBOK",
+"ODDISH",
+"MARILL",
+"EXEGGCUTE",
+"ARBOK",
+"MARILL",
+"ABSOL",
+"ABSOL",
+"KECLEON",
+"SEEDOT"
+]
+},
+"water_mons": {
+"rate": 4,
+"species": [
+"MARILL",
+"MARILL",
+"MARILL",
+"MARILL",
+"GOLDEEN"
+]
+}
+}
+],
+"ROUTE121": [
+{
+"fishing_mons": {
+"rate": 30,
+"species": [
+"MAGIKARP",
+"TENTACOOL",
+"MAGIKARP",
+"TENTACOOL",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER"
+]
+},
+"label": "gRoute121",
+"land_mons": {
+"rate": 20,
+"species": [
+"SHUPPET",
+"MIGHTYENA",
+"MIGHTYENA",
+"SHUPPET",
+"AZUMARILL",
+"GLOOM",
+"GLOOM",
+"AZUMARILL",
+"ABSOL",
+"ABSOL",
+"KECLEON",
+"KECLEON"
+]
+},
+"water_mons": {
+"rate": 4,
+"species": [
+"TENTACOOL",
+"WINGULL",
+"WINGULL",
+"PELIPPER",
+"PELIPPER"
+]
+}
+},
+{
+"fishing_mons": {
+"rate": 30,
+"species": [
+"MAGIKARP",
+"TENTACOOL",
+"MAGIKARP",
+"TENTACOOL",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER"
+]
+},
+"label": "gRoute121_2",
+"land_mons": {
+"rate": 20,
+"species": [
+"POOCHYENA",
+"SHUPPET",
+"SCYTHER",
+"FURRET",
+"MIGHTYENA",
+"ODDISH",
+"TAUROS",
+"GLOOM",
+"WINGULL",
+"WINGULL",
+"WINGULL",
+"KECLEON"
+]
+},
+"water_mons": {
+"rate": 4,
+"species": [
+"TENTACOOL",
+"WINGULL",
+"WINGULL",
+"PELIPPER",
+"PELIPPER"
+]
+}
+}
+],
+"ROUTE122": [
+{
+"fishing_mons": {
+"rate": 30,
+"species": [
+"MAGIKARP",
+"TENTACOOL",
+"MAGIKARP",
+"TENTACOOL",
+"WAILMER",
+"SHARPEDO",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER"
+]
+},
+"label": "gRoute122",
+"water_mons": {
+"rate": 4,
+"species": [
+"TENTACOOL",
+"WINGULL",
+"TENTACRUEL",
+"PELIPPER",
+"PELIPPER"
+]
+}
+},
+{
+"fishing_mons": {
+"rate": 30,
+"species": [
+"MAGIKARP",
+"TENTACOOL",
+"SLOWPOKE",
+"TENTACOOL",
+"WAILMER",
+"SHARPEDO",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER"
+]
+},
+"label": "gRoute122_2",
+"water_mons": {
+"rate": 4,
+"species": [
+"TENTACOOL",
+"WINGULL",
+"WINGULL",
+"PELIPPER",
+"PELIPPER"
+]
+}
+}
+],
+"ROUTE123": [
+{
+"fishing_mons": {
+"rate": 30,
+"species": [
+"MAGIKARP",
+"TENTACOOL",
+"MAGIKARP",
+"TENTACOOL",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER"
+]
+},
+"label": "gRoute123",
+"land_mons": {
+"rate": 20,
+"species": [
+"POOCHYENA",
+"SHUPPET",
+"MIGHTYENA",
+"SHUPPET",
+"MIGHTYENA",
+"GLOOM",
+"ROSELIA",
+"GLOOM",
+"PELIPPER",
+"PELIPPER",
+"WINGULL",
+"KECLEON"
+]
+},
+"water_mons": {
+"rate": 4,
+"species": [
+"TENTACOOL",
+"WINGULL",
+"WINGULL",
+"PELIPPER",
+"PELIPPER"
+]
+}
+},
+{
+"fishing_mons": {
+"rate": 30,
+"species": [
+"MAGIKARP",
+"TENTACOOL",
+"MAGIKARP",
+"TENTACOOL",
+"WAILMER",
+"WAILMER",
+"POLIWHIRL",
+"WAILMER",
+"WAILMER",
+"WAILMER"
+]
+},
+"label": "gRoute123_2",
+"land_mons": {
+"rate": 20,
+"species": [
+"POOCHYENA",
+"SHUPPET",
+"MIGHTYENA",
+"SHUPPET",
+"SKIPLOOM",
+"WEEPINBELL",
+"ODDISH",
+"GLOOM",
+"KANGASKHAN",
+"WINGULL",
+"WINGULL",
+"KECLEON"
+]
+},
+"water_mons": {
+"rate": 4,
+"species": [
+"TENTACOOL",
+"WINGULL",
+"WINGULL",
+"PELIPPER",
+"PELIPPER"
+]
+}
+}
+],
+"ROUTE124": [
+{
+"fishing_mons": {
+"rate": 30,
+"species": [
+"MAGIKARP",
+"TENTACOOL",
+"MAGIKARP",
+"TENTACOOL",
+"WAILMER",
+"SHARPEDO",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER"
+]
+},
+"label": "gRoute124",
+"water_mons": {
+"rate": 4,
+"species": [
+"TENTACOOL",
+"WINGULL",
+"TENTACRUEL",
+"PELIPPER",
+"WAILMER"
+]
+}
+}
+],
+"ROUTE125": [
+{
+"fishing_mons": {
+"rate": 30,
+"species": [
+"MAGIKARP",
+"TENTACOOL",
+"MAGIKARP",
+"TENTACOOL",
+"WAILMER",
+"SHARPEDO",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER"
+]
+},
+"label": "gRoute125",
+"water_mons": {
+"rate": 4,
+"species": [
+"TENTACOOL",
+"WINGULL",
+"TENTACRUEL",
+"PELIPPER",
+"WAILMER"
+]
+}
+}
+],
+"ROUTE126": [
+{
+"fishing_mons": {
+"rate": 30,
+"species": [
+"MAGIKARP",
+"TENTACOOL",
+"MAGIKARP",
+"TENTACOOL",
+"WAILMER",
+"SHARPEDO",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER"
+]
+},
+"label": "gRoute126",
+"water_mons": {
+"rate": 4,
+"species": [
+"TENTACOOL",
+"WINGULL",
+"TENTACRUEL",
+"PELIPPER",
+"WAILMER"
+]
+}
+}
+],
+"ROUTE127": [
+{
+"fishing_mons": {
+"rate": 30,
+"species": [
+"MAGIKARP",
+"TENTACOOL",
+"MAGIKARP",
+"TENTACOOL",
+"WAILMER",
+"SHARPEDO",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER"
+]
+},
+"label": "gRoute127",
+"water_mons": {
+"rate": 4,
+"species": [
+"TENTACOOL",
+"WINGULL",
+"TENTACRUEL",
+"PELIPPER",
+"WAILMER"
+]
+}
+}
+],
+"ROUTE128": [
+{
+"fishing_mons": {
+"rate": 30,
+"species": [
+"MAGIKARP",
+"TENTACOOL",
+"MAGIKARP",
+"LUVDISC",
+"WAILMER",
+"LUVDISC",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER"
+]
+},
+"label": "gRoute128",
+"water_mons": {
+"rate": 4,
+"species": [
+"TENTACOOL",
+"WINGULL",
+"TENTACRUEL",
+"PELIPPER",
+"WAILMER"
+]
+}
+}
+],
+"ROUTE129": [
+{
+"fishing_mons": {
+"rate": 30,
+"species": [
+"MAGIKARP",
+"TENTACOOL",
+"MAGIKARP",
+"TENTACOOL",
+"WAILMER",
+"SHARPEDO",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER"
+]
+},
+"label": "gRoute129",
+"water_mons": {
+"rate": 4,
+"species": [
+"TENTACOOL",
+"WINGULL",
+"TENTACRUEL",
+"WAILMER",
+"WAILORD"
+]
+}
+}
+],
+"ROUTE130": [
+{
+"fishing_mons": {
+"rate": 30,
+"species": [
+"MAGIKARP",
+"TENTACOOL",
+"MAGIKARP",
+"TENTACOOL",
+"WAILMER",
+"SHARPEDO",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER"
+]
+},
+"label": "gRoute130",
+"land_mons": {
+"rate": 20,
+"species": [
+"WYNAUT",
+"WYNAUT",
+"WYNAUT",
+"WYNAUT",
+"WYNAUT",
+"WYNAUT",
+"WYNAUT",
+"WYNAUT",
+"WYNAUT",
+"WYNAUT",
+"WYNAUT",
+"WYNAUT"
+]
+},
+"water_mons": {
+"rate": 4,
+"species": [
+"TENTACOOL",
+"WINGULL",
+"WINGULL",
+"PELIPPER",
+"PELIPPER"
+]
+}
+}
+],
+"ROUTE131": [
+{
+"fishing_mons": {
+"rate": 30,
+"species": [
+"MAGIKARP",
+"TENTACOOL",
+"MAGIKARP",
+"TENTACOOL",
+"WAILMER",
+"SHARPEDO",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER"
+]
+},
+"label": "gRoute131",
+"water_mons": {
+"rate": 4,
+"species": [
+"TENTACOOL",
+"WINGULL",
+"TENTACRUEL",
+"WAILMER",
+"WAILORD"
+]
+}
+},
+{
+"fishing_mons": {
+"rate": 30,
+"species": [
+"MAGIKARP",
+"TENTACOOL",
+"MAGIKARP",
+"TENTACOOL",
+"WAILMER",
+"SHARPEDO",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER"
+]
+},
+"label": "gRoute131_2",
+"water_mons": {
+"rate": 4,
+"species": [
+"TENTACOOL",
+"WINGULL",
+"MANTINE",
+"PELIPPER",
+"PELIPPER"
+]
+}
+}
+],
+"ROUTE132": [
+{
+"fishing_mons": {
+"rate": 30,
+"species": [
+"MAGIKARP",
+"TENTACOOL",
+"MAGIKARP",
+"TENTACOOL",
+"WAILMER",
+"SHARPEDO",
+"WAILMER",
+"HORSEA",
+"CORSOLA",
+"WAILMER"
+]
+},
+"label": "gRoute132",
+"water_mons": {
+"rate": 4,
+"species": [
+"TENTACRUEL",
+"WINGULL",
+"TENTACRUEL",
+"WAILMER",
+"WAILORD"
+]
+}
+}
+],
+"ROUTE133": [
+{
+"fishing_mons": {
+"rate": 30,
+"species": [
+"MAGIKARP",
+"TENTACOOL",
+"MAGIKARP",
+"TENTACOOL",
+"WAILMER",
+"SHARPEDO",
+"WAILMER",
+"HORSEA",
+"CORSOLA",
+"WAILMER"
+]
+},
+"label": "gRoute133",
+"water_mons": {
+"rate": 4,
+"species": [
+"TENTACRUEL",
+"WINGULL",
+"TENTACRUEL",
+"WAILMER",
+"WAILORD"
+]
+}
+},
+{
+"fishing_mons": {
+"rate": 30,
+"species": [
+"MAGIKARP",
+"TENTACOOL",
+"MAGIKARP",
+"TENTACOOL",
+"WAILMER",
+"SHARPEDO",
+"WAILMER",
+"HORSEA",
+"WAILMER",
+"WAILMER"
+]
+},
+"label": "gRoute133_2",
+"water_mons": {
+"rate": 4,
+"species": [
+"TENTACOOL",
+"WINGULL",
+"WINGULL",
+"PELIPPER",
+"LAPRAS"
+]
+}
+}
+],
+"ROUTE134": [
+{
+"fishing_mons": {
+"rate": 30,
+"species": [
+"MAGIKARP",
+"TENTACOOL",
+"MAGIKARP",
+"TENTACOOL",
+"WAILMER",
+"SHARPEDO",
+"WAILMER",
+"HORSEA",
+"CORSOLA",
+"WAILMER"
+]
+},
+"label": "gRoute134",
+"water_mons": {
+"rate": 4,
+"species": [
+"TENTACRUEL",
+"WINGULL",
+"TENTACRUEL",
+"WAILMER",
+"WAILORD"
+]
+}
+}
+],
+"RUSTURF_TUNNEL": [
+{
+"label": "gRusturfTunnel",
+"land_mons": {
+"rate": 10,
+"species": [
+"WHISMUR",
+"GEODUDE",
+"IGGLYBUFF",
+"WHISMUR",
+"GEODUDE",
+"WHISMUR",
+"WHISMUR",
+"WHISMUR",
+"WHISMUR",
+"WHISMUR",
+"WHISMUR",
+"WHISMUR"
+]
+}
+},
+{
+"label": "gRusturfTunnel_2",
+"land_mons": {
+"rate": 10,
+"species": [
+"WHISMUR",
+"GEODUDE",
+"IGGLYBUFF",
+"WHISMUR",
+"GEODUDE",
+"WHISMUR",
+"WHISMUR",
+"WHISMUR",
+"ONIX",
+"ONIX",
+"WHISMUR",
+"WHISMUR"
+]
+}
+}
+],
+"SAFARI_ZONE_NORTH": [
+{
+"label": "gSafariZone_North",
+"land_mons": {
+"rate": 25,
+"species": [
+"PHANPY",
+"ODDISH",
+"PHANPY",
+"ODDISH",
+"NATU",
+"GLOOM",
+"GLOOM",
+"NATU",
+"XATU",
+"HERACROSS",
+"XATU",
+"HERACROSS"
+]
+},
+"rock_smash_mons": {
+"rate": 25,
+"species": [
+"GEODUDE",
+"GEODUDE",
+"GEODUDE",
+"GEODUDE",
+"GEODUDE"
+]
+}
+}
+],
+"SAFARI_ZONE_NORTHEAST": [
+{
+"label": "gSafariZone_Northeast",
+"land_mons": {
+"rate": 25,
+"species": [
+"AIPOM",
+"TEDDIURSA",
+"AIPOM",
+"TEDDIURSA",
+"SUNKERN",
+"LEDYBA",
+"HOOTHOOT",
+"PINECO",
+"HOUNDOUR",
+"MILTANK",
+"HOUNDOUR",
+"MILTANK"
+]
+},
+"rock_smash_mons": {
+"rate": 25,
+"species": [
+"SHUCKLE",
+"SHUCKLE",
+"SHUCKLE",
+"SHUCKLE",
+"SHUCKLE"
+]
+}
+}
+],
+"SAFARI_ZONE_NORTHWEST": [
+{
+"fishing_mons": {
+"rate": 35,
+"species": [
+"MAGIKARP",
+"GOLDEEN",
+"MAGIKARP",
+"GOLDEEN",
+"GOLDEEN",
+"GOLDEEN",
+"GOLDEEN",
+"SEAKING",
+"SEAKING",
+"SEAKING"
+]
+},
+"label": "gSafariZone_Northwest",
+"land_mons": {
+"rate": 25,
+"species": [
+"RHYHORN",
+"ODDISH",
+"RHYHORN",
+"ODDISH",
+"DODUO",
+"GLOOM",
+"GLOOM",
+"DODUO",
+"DODRIO",
+"PINSIR",
+"DODRIO",
+"PINSIR"
+]
+},
+"water_mons": {
+"rate": 9,
+"species": [
+"PSYDUCK",
+"PSYDUCK",
+"PSYDUCK",
+"GOLDUCK",
+"GOLDUCK"
+]
+}
+}
+],
+"SAFARI_ZONE_SOUTH": [
+{
+"label": "gSafariZone_South",
+"land_mons": {
+"rate": 25,
+"species": [
+"ODDISH",
+"GIRAFARIG",
+"GIRAFARIG",
+"MURKROW",
+"NATU",
+"DODUO",
+"GLOOM",
+"WOBBUFFET",
+"PIKACHU",
+"WOBBUFFET",
+"PIKACHU",
+"WOBBUFFET"
+]
+}
+}
+],
+"SAFARI_ZONE_SOUTHEAST": [
+{
+"fishing_mons": {
+"rate": 35,
+"species": [
+"MAGIKARP",
+"GOLDEEN",
+"MAGIKARP",
+"GOLDEEN",
+"REMORAID",
+"GOLDEEN",
+"REMORAID",
+"REMORAID",
+"REMORAID",
+"OCTILLERY"
+]
+},
+"label": "gSafariZone_Southeast",
+"land_mons": {
+"rate": 25,
+"species": [
+"SUNKERN",
+"MAREEP",
+"SUNKERN",
+"MAREEP",
+"AIPOM",
+"SPINARAK",
+"HOOTHOOT",
+"SNUBBULL",
+"STANTLER",
+"GLIGAR",
+"STANTLER",
+"GLIGAR"
+]
+},
+"water_mons": {
+"rate": 9,
+"species": [
+"WOOPER",
+"MARILL",
+"MARILL",
+"MARILL",
+"QUAGSIRE"
+]
+}
+}
+],
+"SAFARI_ZONE_SOUTHWEST": [
+{
+"fishing_mons": {
+"rate": 35,
+"species": [
+"MAGIKARP",
+"GOLDEEN",
+"MAGIKARP",
+"GOLDEEN",
+"GOLDEEN",
+"GOLDEEN",
+"GOLDEEN",
+"SEAKING",
+"SEAKING",
+"SEAKING"
+]
+},
+"label": "gSafariZone_Southwest",
+"land_mons": {
+"rate": 25,
+"species": [
+"ODDISH",
+"ODDISH",
+"GIRAFARIG",
+"GIRAFARIG",
+"NATU",
+"DODUO",
+"GLOOM",
+"WOBBUFFET",
+"PIKACHU",
+"WOBBUFFET",
+"PIKACHU",
+"WOBBUFFET"
+]
+},
+"water_mons": {
+"rate": 9,
+"species": [
+"PSYDUCK",
+"PSYDUCK",
+"PSYDUCK",
+"PSYDUCK",
+"PSYDUCK"
+]
+}
+}
+],
+"SEAFLOOR_CAVERN_ENTRANCE": [
+{
+"fishing_mons": {
+"rate": 10,
+"species": [
+"MAGIKARP",
+"TENTACOOL",
+"MAGIKARP",
+"TENTACOOL",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER"
+]
+},
+"label": "gSeafloorCavern_Entrance",
+"water_mons": {
+"rate": 4,
+"species": [
+"TENTACOOL",
+"ZUBAT",
+"ZUBAT",
+"GOLBAT",
+"GOLBAT"
+]
+}
+}
+],
+"SEAFLOOR_CAVERN_ROOM1": [
+{
+"label": "gSeafloorCavern_Room1",
+"land_mons": {
+"rate": 4,
+"species": [
+"ZUBAT",
+"ZUBAT",
+"ZUBAT",
+"ZUBAT",
+"ZUBAT",
+"ZUBAT",
+"ZUBAT",
+"ZUBAT",
+"GOLBAT",
+"GOLBAT",
+"GOLBAT",
+"GOLBAT"
+]
+}
+}
+],
+"SEAFLOOR_CAVERN_ROOM2": [
+{
+"label": "gSeafloorCavern_Room2",
+"land_mons": {
+"rate": 4,
+"species": [
+"ZUBAT",
+"ZUBAT",
+"ZUBAT",
+"ZUBAT",
+"ZUBAT",
+"ZUBAT",
+"ZUBAT",
+"ZUBAT",
+"GOLBAT",
+"GOLBAT",
+"GOLBAT",
+"GOLBAT"
+]
+}
+}
+],
+"SEAFLOOR_CAVERN_ROOM3": [
+{
+"label": "gSeafloorCavern_Room3",
+"land_mons": {
+"rate": 4,
+"species": [
+"ZUBAT",
+"ZUBAT",
+"ZUBAT",
+"ZUBAT",
+"ZUBAT",
+"ZUBAT",
+"ZUBAT",
+"ZUBAT",
+"GOLBAT",
+"GOLBAT",
+"GOLBAT",
+"GOLBAT"
+]
+}
+}
+],
+"SEAFLOOR_CAVERN_ROOM4": [
+{
+"label": "gSeafloorCavern_Room4",
+"land_mons": {
+"rate": 4,
+"species": [
+"ZUBAT",
+"ZUBAT",
+"ZUBAT",
+"ZUBAT",
+"ZUBAT",
+"ZUBAT",
+"ZUBAT",
+"ZUBAT",
+"GOLBAT",
+"GOLBAT",
+"GOLBAT",
+"GOLBAT"
+]
+}
+}
+],
+"SEAFLOOR_CAVERN_ROOM5": [
+{
+"label": "gSeafloorCavern_Room5",
+"land_mons": {
+"rate": 4,
+"species": [
+"ZUBAT",
+"ZUBAT",
+"ZUBAT",
+"ZUBAT",
+"ZUBAT",
+"ZUBAT",
+"ZUBAT",
+"ZUBAT",
+"GOLBAT",
+"GOLBAT",
+"GOLBAT",
+"GOLBAT"
+]
+}
+}
+],
+"SEAFLOOR_CAVERN_ROOM6": [
+{
+"fishing_mons": {
+"rate": 10,
+"species": [
+"MAGIKARP",
+"TENTACOOL",
+"MAGIKARP",
+"TENTACOOL",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER"
+]
+},
+"label": "gSeafloorCavern_Room6",
+"land_mons": {
+"rate": 4,
+"species": [
+"ZUBAT",
+"ZUBAT",
+"ZUBAT",
+"ZUBAT",
+"ZUBAT",
+"ZUBAT",
+"ZUBAT",
+"ZUBAT",
+"GOLBAT",
+"GOLBAT",
+"GOLBAT",
+"GOLBAT"
+]
+},
+"water_mons": {
+"rate": 4,
+"species": [
+"TENTACOOL",
+"ZUBAT",
+"ZUBAT",
+"GOLBAT",
+"GOLBAT"
+]
+}
+}
+],
+"SEAFLOOR_CAVERN_ROOM7": [
+{
+"fishing_mons": {
+"rate": 10,
+"species": [
+"MAGIKARP",
+"TENTACOOL",
+"MAGIKARP",
+"TENTACOOL",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER"
+]
+},
+"label": "gSeafloorCavern_Room7",
+"land_mons": {
+"rate": 4,
+"species": [
+"ZUBAT",
+"ZUBAT",
+"ZUBAT",
+"ZUBAT",
+"ZUBAT",
+"ZUBAT",
+"ZUBAT",
+"ZUBAT",
+"GOLBAT",
+"GOLBAT",
+"GOLBAT",
+"GOLBAT"
+]
+},
+"water_mons": {
+"rate": 4,
+"species": [
+"TENTACOOL",
+"ZUBAT",
+"ZUBAT",
+"GOLBAT",
+"GOLBAT"
+]
+}
+}
+],
+"SEAFLOOR_CAVERN_ROOM8": [
+{
+"label": "gSeafloorCavern_Room8",
+"land_mons": {
+"rate": 4,
+"species": [
+"ZUBAT",
+"ZUBAT",
+"ZUBAT",
+"ZUBAT",
+"ZUBAT",
+"ZUBAT",
+"ZUBAT",
+"ZUBAT",
+"GOLBAT",
+"GOLBAT",
+"GOLBAT",
+"GOLBAT"
+]
+}
+}
+],
+"SHOAL_CAVE_HIGH_TIDE_INNER_ROOM": [
+{
+"label": "gShoalCave_HighTideInnerRoom0"
+}
+],
+"SHOAL_CAVE_LOW_TIDE_ENTRANCE_ROOM": [
+{
+"fishing_mons": {
+"rate": 10,
+"species": [
+"MAGIKARP",
+"TENTACOOL",
+"MAGIKARP",
+"TENTACOOL",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER"
+]
+},
+"label": "gShoalCave_LowTideEntranceRoom",
+"land_mons": {
+"rate": 10,
+"species": [
+"ZUBAT",
+"SPHEAL",
+"GOLBAT",
+"SPHEAL",
+"SWINUB",
+"SWINUB",
+"SWINUB",
+"SPHEAL",
+"GOLBAT",
+"SPHEAL",
+"GOLBAT",
+"SEALEO"
+]
+},
+"water_mons": {
+"rate": 4,
+"species": [
+"TENTACOOL",
+"ZUBAT",
+"SPHEAL",
+"SPHEAL",
+"SPHEAL"
+]
+}
+}
+],
+"SHOAL_CAVE_LOW_TIDE_ICE_ROOM": [
+{
+"label": "gShoalCave_LowTideIceRoom",
+"land_mons": {
+"rate": 10,
+"species": [
+"SNORUNT",
+"SPHEAL",
+"GOLBAT",
+"SPHEAL",
+"SWINUB",
+"PILOSWINE",
+"PILOSWINE",
+"SEALEO",
+"GOLBAT",
+"SEALEO",
+"GLALIE",
+"SEALEO"
+]
+}
+},
+{
+"label": "gShoalCave_LowTideIceRoom_2",
+"land_mons": {
+"rate": 10,
+"species": [
+"SNORUNT",
+"SPHEAL",
+"DELIBIRD",
+"SPHEAL",
+"SWINUB",
+"PILOSWINE",
+"PILOSWINE",
+"SEALEO",
+"JYNX",
+"SEALEO",
+"GLALIE",
+"SEALEO"
+]
+}
+}
+],
+"SHOAL_CAVE_LOW_TIDE_INNER_ROOM": [
+{
+"fishing_mons": {
+"rate": 10,
+"species": [
+"MAGIKARP",
+"TENTACOOL",
+"MAGIKARP",
+"TENTACOOL",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER"
+]
+},
+"label": "gShoalCave_LowTideInnerRoom",
+"land_mons": {
+"rate": 10,
+"species": [
+"ZUBAT",
+"SPHEAL",
+"GOLBAT",
+"SPHEAL",
+"SWINUB",
+"PILOSWINE",
+"PILOSWINE",
+"SPHEAL",
+"GOLBAT",
+"SPHEAL",
+"GOLBAT",
+"SEALEO"
+]
+},
+"water_mons": {
+"rate": 4,
+"species": [
+"TENTACOOL",
+"ZUBAT",
+"SPHEAL",
+"SPHEAL",
+"SPHEAL"
+]
+}
+},
+{
+"fishing_mons": {
+"rate": 10,
+"species": [
+"MAGIKARP",
+"TENTACOOL",
+"MAGIKARP",
+"TENTACOOL",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER"
+]
+},
+"label": "gShoalCave_LowTideInnerRoom2",
+"land_mons": {
+"rate": 10,
+"species": [
+"ZUBAT",
+"SPHEAL",
+"GOLBAT",
+"SPHEAL",
+"SWINUB",
+"PILOSWINE",
+"PILOSWINE",
+"SPHEAL",
+"GOLBAT",
+"SPHEAL",
+"GOLBAT",
+"SEALEO"
+]
+},
+"water_mons": {
+"rate": 4,
+"species": [
+"SEEL",
+"SEEL",
+"SPHEAL",
+"SPHEAL",
+"SPHEAL"
+]
+}
+}
+],
+"SHOAL_CAVE_LOW_TIDE_LOWER_ROOM": [
+{
+"label": "gShoalCave_LowTideLowerRoom",
+"land_mons": {
+"rate": 10,
+"species": [
+"ZUBAT",
+"SPHEAL",
+"GOLBAT",
+"SPHEAL",
+"SWINUB",
+"PILOSWINE",
+"PILOSWINE",
+"SPHEAL",
+"GOLBAT",
+"SPHEAL",
+"GOLBAT",
+"SEALEO"
+]
+}
+}
+],
+"SHOAL_CAVE_LOW_TIDE_STAIRS_ROOM": [
+{
+"label": "gShoalCave_LowTideStairsRoom",
+"land_mons": {
+"rate": 10,
+"species": [
+"SNORUNT",
+"SPHEAL",
+"GOLBAT",
+"SPHEAL",
+"SWINUB",
+"PILOSWINE",
+"PILOSWINE",
+"SPHEAL",
+"GOLBAT",
+"SPHEAL",
+"GOLBAT",
+"SEALEO"
+]
+}
+}
+],
+"SKY_PILLAR_1F": [
+{
+"label": "gSkyPillar_1F",
+"land_mons": {
+"rate": 10,
+"species": [
+"SABLEYE",
+"GOLBAT",
+"GOLBAT",
+"SABLEYE",
+"CLAYDOL",
+"BANETTE",
+"BANETTE",
+"CLAYDOL",
+"CLAYDOL",
+"CLAYDOL",
+"CLAYDOL",
+"CLAYDOL"
+]
+}
+}
+],
+"SKY_PILLAR_3F": [
+{
+"label": "gSkyPillar_3F",
+"land_mons": {
+"rate": 10,
+"species": [
+"SABLEYE",
+"GOLBAT",
+"GOLBAT",
+"SABLEYE",
+"CLAYDOL",
+"BANETTE",
+"BANETTE",
+"CLAYDOL",
+"CLAYDOL",
+"CLAYDOL",
+"CLAYDOL",
+"CLAYDOL"
+]
+}
+}
+],
+"SKY_PILLAR_5F": [
+{
+"label": "gSkyPillar_5F",
+"land_mons": {
+"rate": 10,
+"species": [
+"SABLEYE",
+"GOLBAT",
+"GOLBAT",
+"SABLEYE",
+"CLAYDOL",
+"BANETTE",
+"BANETTE",
+"CLAYDOL",
+"CLAYDOL",
+"ALTARIA",
+"ALTARIA",
+"ALTARIA"
+]
+}
+}
+],
+"SLATEPORT_CITY": [
+{
+"fishing_mons": {
+"rate": 10,
+"species": [
+"MAGIKARP",
+"CORSOLA",
+"MAGIKARP",
+"TENTACOOL",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER"
+]
+},
+"label": "gSlateportCity",
+"water_mons": {
+"rate": 4,
+"species": [
+"TENTACOOL",
+"WINGULL",
+"WINGULL",
+"PELIPPER",
+"PELIPPER"
+]
+}
+},
+{
+"fishing_mons": {
+"rate": 10,
+"species": [
+"MAGIKARP",
+"CORSOLA",
+"KRABBY",
+"TENTACOOL",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER",
+"WAILMER"
+]
+},
+"label": "gSlateportCity_2",
+"water_mons": {
+"rate": 4,
+"species": [
+"TENTACOOL",
+"WINGULL",
+"WINGULL",
+"PELIPPER",
+"PELIPPER"
+]
+}
+}
+],
+"SOOTOPOLIS_CITY": [
+{
+"fishing_mons": {
+"rate": 10,
+"species": [
+"MAGIKARP",
+"TENTACOOL",
+"MAGIKARP",
+"MAGIKARP",
+"MAGIKARP",
+"MAGIKARP",
+"MAGIKARP",
+"GYARADOS",
+"GYARADOS",
+"GYARADOS"
+]
+},
+"label": "gSootopolisCity",
+"water_mons": {
+"rate": 1,
+"species": [
+"MAGIKARP",
+"MAGIKARP",
+"MAGIKARP",
+"MAGIKARP",
+"MAGIKARP"
+]
+}
+},
+{
+"fishing_mons": {
+"rate": 10,
+"species": [
+"MAGIKARP",
+"TENTACOOL",
+"MAGIKARP",
+"MAGIKARP",
+"MAGIKARP",
+"MAGIKARP",
+"MAGIKARP",
+"GYARADOS",
+"DRATINI",
+"DRATINI"
+]
+},
+"label": "gSootopolisCity_2",
+"water_mons": {
+"rate": 1,
+"species": [
+"MAGIKARP",
+"MAGIKARP",
+"MAGIKARP",
+"MAGIKARP",
+"MAGIKARP"
+]
+}
+}
+],
+"UNDERWATER_ROUTE124": [
+{
+"label": "gUnderwater_Route124",
+"water_mons": {
+"rate": 4,
+"species": [
+"CLAMPERL",
+"CHINCHOU",
+"CLAMPERL",
+"RELICANTH",
+"LANTURN"
+]
+}
+}
+],
+"UNDERWATER_ROUTE126": [
+{
+"label": "gUnderwater_Route126",
+"water_mons": {
+"rate": 4,
+"species": [
+"CLAMPERL",
+"CHINCHOU",
+"CLAMPERL",
+"RELICANTH",
+"LANTURN"
+]
+}
+}
+],
+"VICTORY_ROAD_1F": [
+{
+"label": "gVictoryRoad_1F",
+"land_mons": {
+"rate": 10,
+"species": [
+"GOLBAT",
+"HARIYAMA",
+"LAIRON",
+"EXPLOUD",
+"GOLBAT",
+"HARIYAMA",
+"LAIRON",
+"EXPLOUD",
+"EXPLOUD",
+"HARIYAMA",
+"AGGRON",
+"AGGRON"
+]
+}
+},
+{
+"label": "gVictoryRoad_1F_2",
+"land_mons": {
+"rate": 10,
+"species": [
+"GOLBAT",
+"HARIYAMA",
+"LAIRON",
+"EXPLOUD",
+"RAPIDASH",
+"HARIYAMA",
+"LAIRON",
+"EXPLOUD",
+"EXPLOUD",
+"HARIYAMA",
+"AGGRON",
+"AGGRON"
+]
+}
+}
+],
+"VICTORY_ROAD_B1F": [
+{
+"label": "gVictoryRoad_B1F",
+"land_mons": {
+"rate": 10,
+"species": [
+"GOLBAT",
+"HARIYAMA",
+"RHYDON",
+"EXPLOUD",
+"GOLBAT",
+"HARIYAMA",
+"HOUNDOOM",
+"HOUNDOOM",
+"HOUNDOUR",
+"HARIYAMA",
+"AGGRON",
+"AGGRON"
+]
+},
+"rock_smash_mons": {
+"rate": 20,
+"species": [
+"GRAVELER",
+"GEODUDE",
+"GRAVELER",
+"GRAVELER",
+"GRAVELER"
+]
+}
+},
+{
+"label": "gVictoryRoad_B1F_2",
+"land_mons": {
+"rate": 10,
+"species": [
+"GOLBAT",
+"HARIYAMA",
+"RHYDON",
+"EXPLOUD",
+"HAUNTER",
+"HAUNTER",
+"HOUNDOOM",
+"HOUNDOOM",
+"HOUNDOUR",
+"HARIYAMA",
+"AGGRON",
+"AGGRON"
+]
+},
+"rock_smash_mons": {
+"rate": 20,
+"species": [
+"GRAVELER",
+"GEODUDE",
+"GRAVELER",
+"GRAVELER",
+"GRAVELER"
+]
+}
+}
+],
+"VICTORY_ROAD_B2F": [
+{
+"fishing_mons": {
+"rate": 30,
+"species": [
+"MAGIKARP",
+"GOLDEEN",
+"MAGIKARP",
+"GOLDEEN",
+"BARBOACH",
+"BARBOACH",
+"BARBOACH",
+"WHISCASH",
+"WHISCASH",
+"WHISCASH"
+]
+},
+"label": "gVictoryRoad_B2F",
+"land_mons": {
+"rate": 10,
+"species": [
+"GOLBAT",
+"SABLEYE",
+"RHYDON",
+"NOSEPASS",
+"GOLBAT",
+"SABLEYE",
+"MAWILE",
+"SABLEYE",
+"AGGRON",
+"RHYDON",
+"AGGRON",
+"MAWILE"
+]
+},
+"water_mons": {
+"rate": 4,
+"species": [
+"GOLBAT",
+"GOLBAT",
+"GOLBAT",
+"GOLBAT",
+"GOLBAT"
+]
+}
+},
+{
+"fishing_mons": {
+"rate": 30,
+"species": [
+"MAGIKARP",
+"GOLDEEN",
+"MAGIKARP",
+"GOLDEEN",
+"BARBOACH",
+"BARBOACH",
+"BARBOACH",
+"WHISCASH",
+"WHISCASH",
+"WHISCASH"
+]
+},
+"label": "gVictoryRoad_B2F_2",
+"land_mons": {
+"rate": 10,
+"species": [
+"GOLBAT",
+"SABLEYE",
+"RHYDON",
+"NOSEPASS",
+"GOLBAT",
+"SABLEYE",
+"MAWILE",
+"SABLEYE",
+"AGGRON",
+"RHYDON",
+"AGGRON",
+"LARVITAR"
+]
+},
+"water_mons": {
+"rate": 4,
+"species": [
+"GOLBAT",
+"GOLBAT",
+"GOLBAT",
+"GOLBAT",
+"GOLBAT"
+]
+}
+}
+]
+}
+}
