@@ -8268,6 +8268,11 @@ static void UpdateObjectEventSpriteAnimPause(struct ObjectEvent *objectEvent, st
     {
         sprite->animPaused = TRUE;
     }
+    else if (objectEvent->graphicsId == OBJ_EVENT_GFX_WHIRLPOOL && !objectEvent->frozen)
+    {
+        // FaceDirection() pauses every standing NPC's anim; the whirlpool's whole look is its spin, so keep it running.
+        sprite->animPaused = FALSE;
+    }
 }
 
 static void TryEnableObjectEventAnim(struct ObjectEvent *objectEvent, struct Sprite *sprite)
