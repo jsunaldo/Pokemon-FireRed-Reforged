@@ -5,5 +5,6 @@
 #define TRAINER_KIMONO_ZUKI                1522 // Umbreon
 #define TRAINER_KIMONO_KUNI                1523 // Vaporeon
 #define TRAINER_KIMONO_MIKI                1524 // Flareon
+#define TRAINER_EUSINE                     1525 // Mt. Silver grotto gate battle (Crystal team Drowzee/Haunter/Electrode, evolved)
 #define TRAINER_KIMONO_FIRST               1520
 #define TRAINER_KIMONO_LAST                1524

@@ -2014,6 +2014,9 @@
 #define FLAG_BEASTS_FOUGHT_RAIKOU       FLAG_EXT_GENERAL(854)
 #define FLAG_BEASTS_FOUGHT_ENTEI        FLAG_EXT_GENERAL(855)
 #define FLAG_BEASTS_HIDE_EUSINE         FLAG_EXT_GENERAL(856) // Eusine outside the Burned Tower (Ecruteak): appears once the beasts are released
+#define FLAG_BEASTS_HIDE_EUSINE_B1F     FLAG_EXT_GENERAL(1781) // Eusine's Burned Tower B1F object: hidden except during the release scene
+#define FLAG_BEASTS_EUSINE_SILVER_DONE  FLAG_EXT_GENERAL(1782) // Eusine beaten at the Mt. Silver grotto: he left; never returns
+#define FLAG_BEASTS_HIDE_EUSINE_SILVER  FLAG_EXT_GENERAL(1783) // hides Eusine in the Mt. Silver grotto (OnTransition decides)
 #define FLAG_BEASTS_SAW_SUICUNE_RUN     FLAG_EXT_GENERAL(857) // Suicune's lake-run scene has played once; later visits get the short shimmer
 // ---- v3-beast-story flags END ----
 // ---- v3-item-followups flags ----

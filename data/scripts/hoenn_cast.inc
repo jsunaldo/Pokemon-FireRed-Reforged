@@ -37,6 +37,10 @@ LittlerootTown_ProfessorBirchsLab_EventScript_SceneRight::
 	end
 
 LittlerootTown_ProfessorBirchsLab_EventScript_SceneNeedTwo::
+	turnobject LOCALID_HCAST_BIRCH, DIR_SOUTH
+	playse SE_PIN
+	applymovement LOCALID_HCAST_BIRCH, Common_Movement_ExclamationMark
+	waitmovement 0
 	msgbox LittlerootTown_ProfessorBirchsLab_Text_NeedTwo, MSGBOX_DEFAULT
 	closemessage
 	applymovement LOCALID_PLAYER, LittlerootTown_ProfessorBirchsLab_Movement_StepBack
