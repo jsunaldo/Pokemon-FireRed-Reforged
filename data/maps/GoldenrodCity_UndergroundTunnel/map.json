@@ -143,6 +143,32 @@
       "trainer_sight_or_berry_tree_id": "3",
       "script": "Rocket2_EventScript_UgLeader",
       "flag": "FLAG_HIDE_FLED_ROCKETS"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_MAN",
+      "x": 8,
+      "y": 12,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_FACE_UP",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "GoldenrodCity_UndergroundTunnel_EventScript_OlderBrother",
+      "flag": "0"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_BOY",
+      "x": 10,
+      "y": 12,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_FACE_UP",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "GoldenrodCity_UndergroundTunnel_EventScript_YoungerBrother",
+      "flag": "0"
     }
   ],
   "bg_events": [

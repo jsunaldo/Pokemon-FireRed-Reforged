@@ -2117,6 +2117,32 @@ void DaisyMassageServices(void)
     VarSet(VAR_MASSAGE_COOLDOWN_STEP_COUNTER, 0);
 }
 
+// v3 scene restore: Goldenrod Underground haircut brothers (Crystal's happiness tables).
+// 0x8004 = party slot, 0x8005 = 0 older brother / 1 younger brother. VAR_RESULT = outcome 0 (a little happier) / 1 (happier) / 2 (delighted).
+void HaircutBrotherCut(void)
+{
+    static const u8 sOlderGain[3][3] = { { 1, 1, 1 }, { 3, 3, 1 }, { 5, 5, 2 } };
+    static const u8 sYoungerGain[3][3] = { { 1, 1, 1 }, { 3, 3, 1 }, { 10, 10, 4 } };
+    struct Pokemon *mon = &gPlayerParty[gSpecialVar_0x8004];
+    u8 roll = Random() % 100;
+    u8 tier, col = 0;
+    s16 friendship = GetMonData(mon, MON_DATA_FRIENDSHIP, NULL);
+
+    if (gSpecialVar_0x8005 == 0)
+        tier = (roll < 30) ? 0 : (roll < 80) ? 1 : 2;   // older: 30 / 50 / 20 percent
+    else
+        tier = (roll < 60) ? 0 : (roll < 90) ? 1 : 2;   // younger: 60 / 30 / 10 percent
+    if (friendship >= 100)
+        col++;
+    if (friendship >= 200)
+        col++;
+    friendship += (gSpecialVar_0x8005 == 0) ? sOlderGain[tier][col] : sYoungerGain[tier][col];
+    if (friendship > MAX_FRIENDSHIP)
+        friendship = MAX_FRIENDSHIP;
+    SetMonData(mon, MON_DATA_FRIENDSHIP, &friendship);
+    gSpecialVar_Result = tier;
+}
+
 static const u16 sEliteFourLightingPalettes[][16] = {
     INCBIN_U16("graphics/field_specials/elite_four_lighting_0.gbapal"),
     INCBIN_U16("graphics/field_specials/elite_four_lighting_1.gbapal"),

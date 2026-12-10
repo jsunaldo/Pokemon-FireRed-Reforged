@@ -2257,5 +2257,15 @@
 #define FLAG_HEALED_MOOMOO                   FLAG_EXT_GENERAL(2031) // MOOMOO the MILTANK was fed 7 ORAN BERRIES and is healthy again
 #define FLAG_TALKED_TO_FARMER_ABOUT_MOOMOO   FLAG_EXT_GENERAL(2032) // the farmer explained the sick MILTANK (lets you feed her)
 #define FLAG_GOT_TM_FROM_MOOMOO_FARM         FLAG_EXT_GENERAL(2033) // the farmer's wife gave TM44 REST (Crystal gave TM13 SNORE; no Snore TM here)
+// v3 scene restores (sceneB): FLAG_EXT_GENERAL(1730)..(1759) are ours
+#define FLAG_ITEM_DRAGONS_DEN_DRAGON_FANG  FLAG_EXT_GENERAL(1730) // Dragon's Den item ball
+#define FLAG_ITEM_DRAGONS_DEN_MAX_POTION   FLAG_EXT_GENERAL(1731) // Dragon's Den item ball
+#define FLAG_ITEM_DRAGONS_DEN_PP_MAX       FLAG_EXT_GENERAL(1732) // Dragon's Den item ball
+#define FLAG_DRAGON_SHRINE_QUIZ_PASSED     FLAG_EXT_GENERAL(1733) // the Elder's questions are done (his approval; Elder 2/3 lines switch to past tense)
+#define FLAG_DRAGON_SHRINE_QUIZ_WRONG      FLAG_EXT_GENERAL(1734) // at least one answer needed a second try (no EXTREMESPEED on the DRATINI)
+#define FLAG_DRAGON_SHRINE_GOT_DRATINI     FLAG_EXT_GENERAL(1735) // the Elder's DRATINI was handed over
+#define FLAG_HAIRCUT_DONE_THIS_VISIT       FLAG_EXT_GENERAL(1736) // Goldenrod Underground: one haircut per visit (cleared by the map's OnTransition)
+#define FLAG_GOT_HIDDEN_POWER_TM           FLAG_EXT_GENERAL(1737) // Lake of Rage meditating man gave TM10
+#define FLAG_LAKE_GURU_TOLD_HISTORY        FLAG_EXT_GENERAL(1738) // Lake of Rage Fishing Guru gave his lake history speech once
 
 #endif // GUARD_CONSTANTS_FLAGS_H
