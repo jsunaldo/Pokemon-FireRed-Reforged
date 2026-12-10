@@ -1,0 +1,17 @@
+{
+ "map": "MtSilver_PokemonCenter",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_OLD_WOMAN",
+   "x": 1,
+   "y": 5,
+   "movement": "MOVEMENT_TYPE_LOOK_AROUND",
+   "rx": 0,
+   "ry": 0,
+   "script": "MtSilver_PokemonCenter_EventScript_Granny"
+  }
+ ],
+ "asm": "\n@ pcnpc BEGIN\n\nMtSilver_PokemonCenter_EventScript_Granny::\n\tmsgbox MtSilver_PokemonCenter_Text_Granny, MSGBOX_NPC\n\tend\n\nMtSilver_PokemonCenter_Text_Granny:\n\t.string \"Trainers who seek power climb MT.\\n\"\n\t.string \"SILVER despite its many dangers.\\p\"\n\t.string \"With their trusted POKéMON, they\\n\"\n\t.string \"must feel they can go anywhere.$\"\n@ pcnpc END\n",
+ "gifts": [],
+ "skips": []
+}

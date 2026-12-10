@@ -1,0 +1,35 @@
+{
+ "map": "OlivineCity_PokemonCenter",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_OLD_MAN_2",
+   "x": 9,
+   "y": 5,
+   "movement": "MOVEMENT_TYPE_WALK_LEFT_AND_RIGHT",
+   "rx": 1,
+   "ry": 0,
+   "script": "OlivineCity_PokemonCenter_EventScript_FishingGuru"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_FISHER",
+   "x": 2,
+   "y": 4,
+   "movement": "MOVEMENT_TYPE_FACE_DOWN",
+   "rx": 0,
+   "ry": 0,
+   "script": "OlivineCity_PokemonCenter_EventScript_Fisher"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_WOMAN_3",
+   "x": 13,
+   "y": 4,
+   "movement": "MOVEMENT_TYPE_FACE_DOWN",
+   "rx": 0,
+   "ry": 0,
+   "script": "OlivineCity_PokemonCenter_EventScript_Teacher"
+  }
+ ],
+ "asm": "\n@ pcnpc BEGIN\n\nOlivineCity_PokemonCenter_EventScript_FishingGuru::\n\tlock\n\tfaceplayer\n\tspecialvar VAR_RESULT, GetLeadMonFriendship\n\tgoto_if_lt VAR_RESULT, 2, OlivineCity_PokemonCenter_EventScript_FishingGuru_Low\n\tgoto_if_lt VAR_RESULT, 4, OlivineCity_PokemonCenter_EventScript_FishingGuru_Mid\n\tmsgbox OlivineCity_PokemonCenter_Text_FishingGuru_High, MSGBOX_DEFAULT\n\trelease\n\tend\n\nOlivineCity_PokemonCenter_EventScript_FishingGuru_Low:\n\tmsgbox OlivineCity_PokemonCenter_Text_FishingGuru_Low, MSGBOX_DEFAULT\n\trelease\n\tend\n\nOlivineCity_PokemonCenter_EventScript_FishingGuru_Mid:\n\tmsgbox OlivineCity_PokemonCenter_Text_FishingGuru_Mid, MSGBOX_DEFAULT\n\trelease\n\tend\n\nOlivineCity_PokemonCenter_Text_FishingGuru_Low:\n\t.string \"You haven't tamed your POKéMON.\\p\"\n\t.string \"If you aren't nice, it'll pout.$\"\n\nOlivineCity_PokemonCenter_Text_FishingGuru_Mid:\n\t.string \"POKéMON get more friendly if you\\n\"\n\t.string \"spend time with them.$\"\n\nOlivineCity_PokemonCenter_Text_FishingGuru_High:\n\t.string \"Wow! You and your POKéMON are really\\n\"\n\t.string \"close!$\"\n\nOlivineCity_PokemonCenter_EventScript_Fisher::\n\tmsgbox OlivineCity_PokemonCenter_Text_Fisher, MSGBOX_NPC\n\tend\n\nOlivineCity_PokemonCenter_Text_Fisher:\n\t.string \"The OLIVINE CAFE next door is packed\\n\"\n\t.string \"with SAILORS.\\p\"\n\t.string \"Those guys sure can eat. The sea\\n\"\n\t.string \"builds a big appetite!$\"\n\nOlivineCity_PokemonCenter_EventScript_Teacher::\n\tmsgbox OlivineCity_PokemonCenter_Text_Teacher, MSGBOX_NPC\n\tend\n\nOlivineCity_PokemonCenter_Text_Teacher:\n\t.string \"There's a person in CIANWOOD CITY\\n\"\n\t.string \"across the sea.\\p\"\n\t.string \"I heard him bragging about his rare\\n\"\n\t.string \"POKéMON.$\"\n@ pcnpc END\n",
+ "gifts": [],
+ "skips": []
+}

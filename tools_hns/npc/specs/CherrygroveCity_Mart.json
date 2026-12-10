@@ -1,0 +1,26 @@
+{
+ "map": "CherrygroveCity_Mart",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_COOLTRAINER_M",
+   "x": 9,
+   "y": 6,
+   "movement": "MOVEMENT_TYPE_WALK_LEFT_AND_RIGHT",
+   "rx": 1,
+   "ry": 0,
+   "script": "CherrygroveCity_Mart_EventScript_CooltrainerM"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_YOUNGSTER",
+   "x": 6,
+   "y": 5,
+   "movement": "MOVEMENT_TYPE_FACE_DOWN",
+   "rx": 0,
+   "ry": 0,
+   "script": "CherrygroveCity_Mart_EventScript_Youngster"
+  }
+ ],
+ "asm": "\n@ pcnpc BEGIN\n\nCherrygroveCity_Mart_EventScript_CooltrainerM::\n\tmsgbox CherrygroveCity_Mart_Text_CooltrainerM, MSGBOX_NPC\n\tend\n\nCherrygroveCity_Mart_Text_CooltrainerM:\n\t.string \"POKé BALLS are in stock! Now I can\\n\"\n\t.string \"catch POKéMON!$\"\n\nCherrygroveCity_Mart_EventScript_Youngster::\n\tmsgbox CherrygroveCity_Mart_Text_Youngster, MSGBOX_NPC\n\tend\n\nCherrygroveCity_Mart_Text_Youngster:\n\t.string \"When I was walking in the grass, a\\n\"\n\t.string \"bug POKéMON poisoned my POKéMON!\\p\"\n\t.string \"I just kept going, but then my\\n\"\n\t.string \"POKéMON fainted.\\p\"\n\t.string \"You should keep an ANTIDOTE with\\n\"\n\t.string \"you.$\"\n@ pcnpc END\n",
+ "gifts": [],
+ "skips": []
+}

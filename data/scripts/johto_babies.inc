@@ -10,10 +10,14 @@ JohtoGift_GiveMon::
 	special Randomizer_PreviewGift
 	@ givemon's level is a literal byte (passing VAR_TEMP_2 gave every gift Lv 2), so branch per level.
 	goto_if_eq VAR_TEMP_2, 25, JohtoGift_GiveLv25
+	goto_if_eq VAR_TEMP_2, 15, JohtoGift_GiveLv15
 	givemon VAR_TEMP_1, 10
 	goto JohtoGift_Given
 JohtoGift_GiveLv25::
 	givemon VAR_TEMP_1, 25
+	goto JohtoGift_Given
+JohtoGift_GiveLv15::
+	givemon VAR_TEMP_1, 15
 JohtoGift_Given::
 	copyvar VAR_0x8005, VAR_RESULT
 	goto_if_eq VAR_0x8005, 2, JohtoGift_NoRoom

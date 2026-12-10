@@ -39,4 +39,16 @@ OlivineCity_Cafe_Text_SailorB:
 	.string "I always visit the OLIVINE CAFE.\p"
 	.string "Everything on the menu makes me\n"
 	.string "feel stronger. I can't stop eating!$"
+
+@ pcnpc BEGIN
+
+OlivineCity_Cafe_EventScript_FishingGuru::
+	msgbox OlivineCity_Cafe_Text_FishingGuru, MSGBOX_NPC
+	end
+
+OlivineCity_Cafe_Text_FishingGuru:
+	.string "OLIVINE CAFE's menu is chock full of\n"
+	.string "hearty fare for beefy SAILORS!$"
+@ pcnpc END
 @ ---- v3-npc END ----
+

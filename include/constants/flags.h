@@ -1755,6 +1755,9 @@
 // FLAG_SPECIAL_FLAG_0x4002 - 0x407F also exist and are unused
 #define SPECIAL_FLAGS_END             (SPECIAL_FLAGS_START + 0x7F)
 
+#define FLAG_JOHTO_GOT_SHUCKLE      FLAG_EXT_GENERAL(1790) // Cianwood Mania's house: he left his SHUCKLE with you (pcnpc)
+#define FLAG_JOHTO_MANIA_DONE       FLAG_EXT_GENERAL(1791) // Mania told you to keep the SHUCKLE (simplified: no return/OT check)
+
 // ---- v3-npc flags (FLAG_EXT_GENERAL 256..383) BEGIN ----
 #define FLAG_JNPC_AZALEATOWN_HOUSE1_APPRENTICE       FLAG_EXT_GENERAL(256)
 #define FLAG_JNPC_CHERRYGROVE_FISHERMAN              FLAG_EXT_GENERAL(257)

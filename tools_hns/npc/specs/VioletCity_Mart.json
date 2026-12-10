@@ -1,0 +1,26 @@
+{
+ "map": "VioletCity_Mart",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_OLD_WOMAN",
+   "x": 9,
+   "y": 6,
+   "movement": "MOVEMENT_TYPE_WALK_LEFT_AND_RIGHT",
+   "rx": 1,
+   "ry": 0,
+   "script": "VioletCity_Mart_EventScript_Granny"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_COOLTRAINER_M",
+   "x": 10,
+   "y": 3,
+   "movement": "MOVEMENT_TYPE_LOOK_AROUND",
+   "rx": 0,
+   "ry": 0,
+   "script": "VioletCity_Mart_EventScript_CooltrainerM"
+  }
+ ],
+ "asm": "\n@ pcnpc BEGIN\n\nVioletCity_Mart_EventScript_Granny::\n\tmsgbox VioletCity_Mart_Text_Granny, MSGBOX_NPC\n\tend\n\nVioletCity_Mart_Text_Granny:\n\t.string \"When you first catch a POKéMON, it\\n\"\n\t.string \"may be weak. But it will eventually\\l\"\n\t.string \"grow to be strong.\\p\"\n\t.string \"It's important to treat POKéMON with\\n\"\n\t.string \"love.$\"\n\nVioletCity_Mart_EventScript_CooltrainerM::\n\tmsgbox VioletCity_Mart_Text_CooltrainerM, MSGBOX_NPC\n\tend\n\nVioletCity_Mart_Text_CooltrainerM:\n\t.string \"POKéMON can hold items like POTION\\n\"\n\t.string \"and ANTIDOTE.\\p\"\n\t.string \"But they don't appear to know how to\\n\"\n\t.string \"use manmade items.$\"\n@ pcnpc END\n",
+ "gifts": [],
+ "skips": []
+}

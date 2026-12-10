@@ -1,0 +1,35 @@
+{
+ "map": "GoldenrodCity_PokemonCenter",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_GBA_KID",
+   "x": 14,
+   "y": 6,
+   "movement": "MOVEMENT_TYPE_FACE_DOWN",
+   "rx": 0,
+   "ry": 0,
+   "script": "GoldenrodCity_PokemonCenter_EventScript_GameboyKid"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_LASS",
+   "x": 2,
+   "y": 5,
+   "movement": "MOVEMENT_TYPE_WALK_LEFT_AND_RIGHT",
+   "rx": 1,
+   "ry": 0,
+   "script": "GoldenrodCity_PokemonCenter_EventScript_Lass"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_WOMAN_2",
+   "x": 9,
+   "y": 5,
+   "movement": "MOVEMENT_TYPE_FACE_DOWN",
+   "rx": 0,
+   "ry": 0,
+   "script": "GoldenrodCity_PokemonCenter_EventScript_PokefanF"
+  }
+ ],
+ "asm": "\n@ pcnpc BEGIN\n\nGoldenrodCity_PokemonCenter_EventScript_GameboyKid::\n\tmsgbox GoldenrodCity_PokemonCenter_Text_GameboyKid, MSGBOX_NPC\n\tend\n\nGoldenrodCity_PokemonCenter_Text_GameboyKid:\n\t.string \"Don't spend your whole wallet at the\\n\"\n\t.string \"GAME CORNER!\\p\"\n\t.string \"Save some for the DEPT. STORE.$\"\n\nGoldenrodCity_PokemonCenter_EventScript_Lass::\n\tmsgbox GoldenrodCity_PokemonCenter_Text_Lass, MSGBOX_NPC\n\tend\n\nGoldenrodCity_PokemonCenter_Text_Lass:\n\t.string \"A higher level POKéMON doesn't\\n\"\n\t.string \"always win.\\p\"\n\t.string \"After all, it may have a type\\n\"\n\t.string \"disadvantage.\\p\"\n\t.string \"I don't think there is a single\\n\"\n\t.string \"POKéMON that is the toughest.$\"\n\nGoldenrodCity_PokemonCenter_EventScript_PokefanF::\n\tmsgbox GoldenrodCity_PokemonCenter_Text_PokefanF, MSGBOX_NPC\n\tend\n\nGoldenrodCity_PokemonCenter_Text_PokefanF:\n\t.string \"Oh my, your pack looks so heavy!\\p\"\n\t.string \"You should leave some POKéMON in the\\n\"\n\t.string \"PC. It's free to use.$\"\n@ pcnpc END\n",
+ "gifts": [],
+ "skips": []
+}

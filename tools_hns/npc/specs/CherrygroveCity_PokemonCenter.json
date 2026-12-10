@@ -1,0 +1,35 @@
+{
+ "map": "CherrygroveCity_PokemonCenter",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_FISHER",
+   "x": 2,
+   "y": 3,
+   "movement": "MOVEMENT_TYPE_FACE_UP",
+   "rx": 0,
+   "ry": 0,
+   "script": "CherrygroveCity_PokemonCenter_EventScript_Fisher"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_GENTLEMAN",
+   "x": 9,
+   "y": 6,
+   "movement": "MOVEMENT_TYPE_FACE_UP",
+   "rx": 0,
+   "ry": 0,
+   "script": "CherrygroveCity_PokemonCenter_EventScript_Gentleman"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_WOMAN_3",
+   "x": 2,
+   "y": 6,
+   "movement": "MOVEMENT_TYPE_FACE_RIGHT",
+   "rx": 0,
+   "ry": 0,
+   "script": "CherrygroveCity_PokemonCenter_EventScript_Teacher"
+  }
+ ],
+ "asm": "\n@ pcnpc BEGIN\n\nCherrygroveCity_PokemonCenter_EventScript_Fisher::\n\tmsgbox CherrygroveCity_PokemonCenter_Text_Fisher, MSGBOX_NPC\n\tend\n\nCherrygroveCity_PokemonCenter_Text_Fisher:\n\t.string \"It's great. I can store hundreds of\\n\"\n\t.string \"POKéMON, and it's all free.$\"\n\nCherrygroveCity_PokemonCenter_EventScript_Gentleman::\n\tmsgbox CherrygroveCity_PokemonCenter_Text_Gentleman, MSGBOX_NPC\n\tend\n\nCherrygroveCity_PokemonCenter_Text_Gentleman:\n\t.string \"That PC is free for any trainer to\\n\"\n\t.string \"use.$\"\n\nCherrygroveCity_PokemonCenter_EventScript_Teacher::\n\tmsgbox CherrygroveCity_PokemonCenter_Text_Teacher, MSGBOX_NPC\n\tend\n\nCherrygroveCity_PokemonCenter_Text_Teacher:\n\t.string \"If your POKéMON are hurt, the nurse\\n\"\n\t.string \"will heal them for free.\\p\"\n\t.string \"And you can store the ones you can't\\n\"\n\t.string \"carry in any PC here.$\"\n@ pcnpc END\n",
+ "gifts": [],
+ "skips": []
+}

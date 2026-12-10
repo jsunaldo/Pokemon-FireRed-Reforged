@@ -1,0 +1,35 @@
+{
+ "map": "AzaleaTown_PokemonCenter",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_GENTLEMAN",
+   "x": 9,
+   "y": 6,
+   "movement": "MOVEMENT_TYPE_WALK_UP_AND_DOWN",
+   "rx": 0,
+   "ry": 1,
+   "script": "AzaleaTown_PokemonCenter_EventScript_Gentleman"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_FISHER",
+   "x": 13,
+   "y": 4,
+   "movement": "MOVEMENT_TYPE_FACE_DOWN",
+   "rx": 0,
+   "ry": 0,
+   "script": "AzaleaTown_PokemonCenter_EventScript_FishingGuru"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_WOMAN_2",
+   "x": 2,
+   "y": 5,
+   "movement": "MOVEMENT_TYPE_WANDER_AROUND",
+   "rx": 1,
+   "ry": 1,
+   "script": "AzaleaTown_PokemonCenter_EventScript_PokefanF"
+  }
+ ],
+ "asm": "\n@ pcnpc BEGIN\n\nAzaleaTown_PokemonCenter_EventScript_Gentleman::\n\tmsgbox AzaleaTown_PokemonCenter_Text_Gentleman, MSGBOX_NPC\n\tend\n\nAzaleaTown_PokemonCenter_Text_Gentleman:\n\t.string \"Back in my day, a POKéMON had to\\n\"\n\t.string \"know CUT just to clear a bush.\\p\"\n\t.string \"Now you just carry a MACHETE!\\n\"\n\t.string \"Trainers have it easy these days.$\"\n\nAzaleaTown_PokemonCenter_EventScript_FishingGuru::\n\tmsgbox AzaleaTown_PokemonCenter_Text_FishingGuru, MSGBOX_NPC\n\tend\n\nAzaleaTown_PokemonCenter_Text_FishingGuru:\n\t.string \"BILL's PC can store 30 POKéMON in\\n\"\n\t.string \"each BOX, and there are 14 BOXES.\\p\"\n\t.string \"That's plenty of room for a\\n\"\n\t.string \"collector!$\"\n\nAzaleaTown_PokemonCenter_EventScript_PokefanF::\n\tmsgbox AzaleaTown_PokemonCenter_Text_PokefanF, MSGBOX_NPC\n\tend\n\nAzaleaTown_PokemonCenter_Text_PokefanF:\n\t.string \"Do you know about APRICORNS?\\p\"\n\t.string \"Crack one open, hollow it out and\\n\"\n\t.string \"fit it with a special device. Then\\l\"\n\t.string \"you can catch POKéMON with it.\\p\"\n\t.string \"Before POKé BALLS were invented,\\n\"\n\t.string \"everyone used APRICORNS.\\p\"\n\t.string \"KURT in this town still makes BALLS\\n\"\n\t.string \"by hand.$\"\n@ pcnpc END\n",
+ "gifts": [],
+ "skips": []
+}

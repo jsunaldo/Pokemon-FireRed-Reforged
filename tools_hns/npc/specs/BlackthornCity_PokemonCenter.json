@@ -1,0 +1,17 @@
+{
+ "map": "BlackthornCity_PokemonCenter",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_COOLTRAINER_M",
+   "x": 5,
+   "y": 6,
+   "movement": "MOVEMENT_TYPE_WALK_LEFT_AND_RIGHT",
+   "rx": 1,
+   "ry": 0,
+   "script": "BlackthornCity_PokemonCenter_EventScript_CooltrainerM"
+  }
+ ],
+ "asm": "\n@ pcnpc BEGIN\n\nBlackthornCity_PokemonCenter_EventScript_CooltrainerM::\n\tlock\n\tfaceplayer\n\tspecialvar VAR_RESULT, GetLeadMonFriendship\n\tgoto_if_lt VAR_RESULT, 2, BlackthornCity_PokemonCenter_EventScript_CooltrainerM_Low\n\tgoto_if_lt VAR_RESULT, 4, BlackthornCity_PokemonCenter_EventScript_CooltrainerM_Mid\n\tmsgbox BlackthornCity_PokemonCenter_Text_CooltrainerM_High, MSGBOX_DEFAULT\n\trelease\n\tend\n\nBlackthornCity_PokemonCenter_EventScript_CooltrainerM_Low:\n\tmsgbox BlackthornCity_PokemonCenter_Text_CooltrainerM_Low, MSGBOX_DEFAULT\n\trelease\n\tend\n\nBlackthornCity_PokemonCenter_EventScript_CooltrainerM_Mid:\n\tmsgbox BlackthornCity_PokemonCenter_Text_CooltrainerM_Mid, MSGBOX_DEFAULT\n\trelease\n\tend\n\nBlackthornCity_PokemonCenter_Text_CooltrainerM_Low:\n\t.string \"You haven't tamed your POKéMON.\\p\"\n\t.string \"If you aren't nice, it'll pout.$\"\n\nBlackthornCity_PokemonCenter_Text_CooltrainerM_Mid:\n\t.string \"POKéMON get more friendly if you\\n\"\n\t.string \"spend time with them.$\"\n\nBlackthornCity_PokemonCenter_Text_CooltrainerM_High:\n\t.string \"Wow! You and your POKéMON are really\\n\"\n\t.string \"close!$\"\n@ pcnpc END\n",
+ "gifts": [],
+ "skips": []
+}

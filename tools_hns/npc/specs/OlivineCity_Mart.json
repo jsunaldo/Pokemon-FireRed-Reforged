@@ -1,0 +1,26 @@
+{
+ "map": "OlivineCity_Mart",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_COOLTRAINER_F",
+   "x": 10,
+   "y": 3,
+   "movement": "MOVEMENT_TYPE_WALK_LEFT_AND_RIGHT",
+   "rx": 1,
+   "ry": 0,
+   "script": "OlivineCity_Mart_EventScript_CooltrainerF"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_LASS",
+   "x": 9,
+   "y": 5,
+   "movement": "MOVEMENT_TYPE_FACE_DOWN",
+   "rx": 0,
+   "ry": 0,
+   "script": "OlivineCity_Mart_EventScript_Lass"
+  }
+ ],
+ "asm": "\n@ pcnpc BEGIN\n\nOlivineCity_Mart_EventScript_CooltrainerF::\n\tmsgbox OlivineCity_Mart_Text_CooltrainerF, MSGBOX_NPC\n\tend\n\nOlivineCity_Mart_Text_CooltrainerF:\n\t.string \"Do you carry a RAFT?\\p\"\n\t.string \"There's plenty of water to cross\\n\"\n\t.string \"around here.$\"\n\nOlivineCity_Mart_EventScript_Lass::\n\tmsgbox OlivineCity_Mart_Text_Lass, MSGBOX_NPC\n\tend\n\nOlivineCity_Mart_Text_Lass:\n\t.string \"My BUTTERFREE came from my boyfriend\\n\"\n\t.string \"overseas.\\p\"\n\t.string \"It carried some MAIL from him.\\p\"\n\t.string \"Want to know what it says?\\p\"\n\t.string \"Let's see... Nope! It's a secret!$\"\n@ pcnpc END\n",
+ "gifts": [],
+ "skips": []
+}

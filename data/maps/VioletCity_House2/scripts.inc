@@ -18,4 +18,21 @@ VioletCity_House2_EventScript_Lass::
 
 VioletCity_House2_Text_Lass:
 	.string "I call my PIDGEY STRAWBERRY!$"
+
+@ pcnpc BEGIN
+
+VioletCity_House2_EventScript_Pidgey::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_PIDGEY, CRY_MODE_NORMAL
+	msgbox VioletCity_House2_Text_Pidgey, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+VioletCity_House2_Text_Pidgey:
+	.string "STRAWBERRY: Pijji!$"
+@ pcnpc END
 @ ---- v3-npc END ----
+

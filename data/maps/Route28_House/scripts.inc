@@ -39,4 +39,21 @@ Route28_House_Text_Celebrity_After:
 	.string "It's tough being a top celebrity.\p"
 	.string "Everywhere I go, people chase me.\p"
 	.string "I just want to be left alone.$"
+
+@ pcnpc BEGIN
+
+Route28_House_EventScript_Fearow::
+	lock
+	faceplayer
+	waitse
+	playmoncry SPECIES_FEAROW, CRY_MODE_NORMAL
+	msgbox Route28_House_Text_Fearow, MSGBOX_DEFAULT
+	waitmoncry
+	release
+	end
+
+Route28_House_Text_Fearow:
+	.string "FEAROW: Feero!$"
+@ pcnpc END
 @ ---- v3-npc END ----
+

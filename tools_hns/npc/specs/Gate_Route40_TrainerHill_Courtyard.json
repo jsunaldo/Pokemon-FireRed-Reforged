@@ -1,7 +1,26 @@
 {
  "map": "Gate_Route40_TrainerHill_Courtyard",
- "objects": [],
- "asm": "",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_ROCKER",
+   "x": 6,
+   "y": 3,
+   "movement": "MOVEMENT_TYPE_LOOK_AROUND",
+   "rx": 0,
+   "ry": 0,
+   "script": "Gate_Route40_TrainerHill_Courtyard_EventScript_Rocker"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_LITTLE_GIRL",
+   "x": 9,
+   "y": 6,
+   "movement": "MOVEMENT_TYPE_WALK_UP_AND_DOWN",
+   "rx": 0,
+   "ry": 1,
+   "script": "Gate_Route40_TrainerHill_Courtyard_EventScript_Twin"
+  }
+ ],
+ "asm": "\n@ pcnpc BEGIN\n\nGate_Route40_TrainerHill_Courtyard_EventScript_Rocker::\n\tmsgbox Gate_Route40_TrainerHill_Courtyard_Text_Rocker, MSGBOX_NPC\n\tend\n\nGate_Route40_TrainerHill_Courtyard_Text_Rocker:\n\t.string \"Are you headed up to TRAINER HILL?\\p\"\n\t.string \"The trainers up there are tough, so\\n\"\n\t.string \"get your team in shape first.$\"\n\nGate_Route40_TrainerHill_Courtyard_EventScript_Twin::\n\tmsgbox Gate_Route40_TrainerHill_Courtyard_Text_Twin, MSGBOX_NPC\n\tend\n\nGate_Route40_TrainerHill_Courtyard_Text_Twin:\n\t.string \"The levels of the POKéMON I want to\\n\"\n\t.string \"use are all different.\\p\"\n\t.string \"I have to go train them now!$\"\n@ pcnpc END\n",
  "gifts": [],
  "skips": [
   {

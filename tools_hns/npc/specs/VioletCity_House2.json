@@ -18,9 +18,18 @@
    "rx": 0,
    "ry": 0,
    "script": "VioletCity_House2_EventScript_Lass"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_PIDGEY",
+   "x": 5,
+   "y": 2,
+   "movement": "MOVEMENT_TYPE_WALK_LEFT_AND_RIGHT",
+   "rx": 1,
+   "ry": 0,
+   "script": "VioletCity_House2_EventScript_Pidgey"
   }
  ],
- "asm": "\nVioletCity_House2_EventScript_Teacher::\n\tmsgbox VioletCity_House2_Text_Teacher, MSGBOX_NPC\n\tend\n\nVioletCity_House2_Text_Teacher:\n\t.string \"She uses the names of her\\n\"\n\t.string \"favorite things to eat.\\p\"\n\t.string \"For the nicknames she gives to\\n\"\n\t.string \"her POKéMON, I mean.$\"\n\nVioletCity_House2_EventScript_Lass::\n\tmsgbox VioletCity_House2_Text_Lass, MSGBOX_NPC\n\tend\n\nVioletCity_House2_Text_Lass:\n\t.string \"I call my PIDGEY STRAWBERRY!$\"\n",
+ "asm": "\nVioletCity_House2_EventScript_Teacher::\n\tmsgbox VioletCity_House2_Text_Teacher, MSGBOX_NPC\n\tend\n\nVioletCity_House2_Text_Teacher:\n\t.string \"She uses the names of her\\n\"\n\t.string \"favorite things to eat.\\p\"\n\t.string \"For the nicknames she gives to\\n\"\n\t.string \"her POKéMON, I mean.$\"\n\nVioletCity_House2_EventScript_Lass::\n\tmsgbox VioletCity_House2_Text_Lass, MSGBOX_NPC\n\tend\n\nVioletCity_House2_Text_Lass:\n\t.string \"I call my PIDGEY STRAWBERRY!$\"\n\n@ pcnpc BEGIN\n\nVioletCity_House2_EventScript_Pidgey::\n\tlock\n\tfaceplayer\n\twaitse\n\tplaymoncry SPECIES_PIDGEY, CRY_MODE_NORMAL\n\tmsgbox VioletCity_House2_Text_Pidgey, MSGBOX_DEFAULT\n\twaitmoncry\n\trelease\n\tend\n\nVioletCity_House2_Text_Pidgey:\n\t.string \"STRAWBERRY: Pijji!$\"\n@ pcnpc END\n",
  "gifts": [],
  "skips": []
 }
