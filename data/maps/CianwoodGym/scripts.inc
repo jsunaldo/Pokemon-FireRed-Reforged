@@ -1,9 +1,23 @@
 CianwoodGym_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, CianwoodGym_OnTransition
 	.byte 0
+
+@ Chuck's ace (POLIWRATH, redrawn from his party by sMapAces) stands at 11,2, where one of his rocks is. FLAG_TEMP_12 hides the
+@ two rocks, FLAG_TEMP_13 hides the ace. Before the battle: rocks shown, ace hidden, and the ace appears in the scene after the
+@ second rock breaks. After the win: rocks gone for good, ace shown. Both are temp flags, rebuilt on every entry.
+CianwoodGym_OnTransition::
+	goto_if_defeated TRAINER_JOHTO_LEADER_CHUCK, CianwoodGym_OnTransitionBeaten
+	setflag FLAG_TEMP_13
+	end
+
+CianwoodGym_OnTransitionBeaten::
+	setflag FLAG_TEMP_12
+	end
 
 .set LOCALID_CIANWOOD_CHUCK, 1
 .set LOCALID_CIANWOOD_CHUCK_ROCK_RIGHT, 9
 .set LOCALID_CIANWOOD_CHUCK_ROCK_LEFT, 10
+.set LOCALID_CIANWOOD_CHUCK_ACE, 11
 
 CianwoodGym_EventScript_Chuck::
 	lock
@@ -25,6 +39,12 @@ CianwoodGym_EventScript_Chuck::
 	waitmessage
 	removeobject LOCALID_CIANWOOD_CHUCK_ROCK_LEFT
 	removeobject LOCALID_CIANWOOD_CHUCK_ROCK_RIGHT
+	setflag FLAG_TEMP_12
+	delay 20
+	clearflag FLAG_TEMP_13
+	addobject LOCALID_CIANWOOD_CHUCK_ACE
+	special SetChampionAceEeveelution   @ redraw the new object as the ace species straight away
+	delay 20
 	turnobject LOCALID_CIANWOOD_CHUCK, DIR_SOUTH
 	msgbox CianwoodGym_Text_ChuckIntro3, MSGBOX_DEFAULT
 	trainerbattle_no_intro TRAINER_JOHTO_LEADER_CHUCK, CianwoodGym_Text_ChuckLoss
