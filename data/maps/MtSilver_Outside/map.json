@@ -16,7 +16,7 @@
   "connections": [
     {
       "map": "MAP_ROUTE28",
-      "offset": 15,
+      "offset": 11,
       "direction": "right"
     }
   ],

@@ -1768,7 +1768,7 @@ static void MigrateRoute28(void)
         return;
     FlagSet(FLAG_ROUTE28_CRYSTAL_MIGRATED);
     if (loc->mapGroup == MAP_GROUP(MAP_ROUTE28) && loc->mapNum == MAP_NUM(MAP_ROUTE28))
-        ContinueAtTile(MAP_ROUTE28, x < 34 ? 7 : 32, x < 34 ? 6 : 7);
+        ContinueAtTile(MAP_ROUTE28, x < 34 ? 7 : 32, x < 34 ? 8 : 11);
 }
 
 static void RepairSavedLocation(void)
