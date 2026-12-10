@@ -61,5 +61,6 @@
  {"map": "FallarborTown", "flag": "DOORLESS", "reason": "Battle Tent lobbies are not in the FRLG port (Battle Frontier is removed); the tent door is decorative"},
  {"map": "SlateportCity", "flag": "DOORLESS", "reason": "Battle Tent lobbies are not in the FRLG port (Battle Frontier is removed); the tent door is decorative"},
  {"map": "VerdanturfTown", "flag": "DOORLESS", "reason": "Battle Tent lobbies are not in the FRLG port (Battle Frontier is removed); the tent door is decorative"},
- {"map": "TrainerHill_Courtyard", "flag": "DOORLESS", "reason": "Battle Tent lobbies are not in the FRLG port (Battle Frontier is removed); the tent door is decorative"}
+ {"map": "TrainerHill_Courtyard", "flag": "DOORLESS", "reason": "Battle Tent lobbies are not in the FRLG port (Battle Frontier is removed); the tent door is decorative"},
+ {"map": "MahoganyTown_Shop", "flag": "GATED", "reason": "every occupant is flag-gated by arc stage but the sets are complementary: Rocket clerks while VAR_ROCKET_ARC < 3, Granny (+ guard) from arc 3 on, so someone is always there (mGBA-verified arc 0 and arc 3)"}
 ]
