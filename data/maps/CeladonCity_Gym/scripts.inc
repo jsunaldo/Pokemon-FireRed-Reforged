@@ -113,13 +113,12 @@ CeladonCity_Gym_EventScript_GymStatuePostVictory::
 CeladonCity_Gym_EventScript_ErikaRematch::
 	msgbox CeladonCity_Gym_Text_ErikaRematchAsk, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, CeladonCity_Gym_EventScript_ErikaRematchDeclined
-	goto_if_set FLAG_E4_ROUND2_CLEARED, CeladonCity_Gym_EventScript_ErikaRematch3
-	goto_if_set FLAG_E4_REMATCH_CLEARED, CeladonCity_Gym_EventScript_ErikaRematchChoice
-	goto CeladonCity_Gym_EventScript_ErikaRematch2
+@ Jason 2026-12-09: rematch any time after the first Champion win; every time ask KANTO team (yes) or MIXED team (no).
+@ Both scale to the current level cap. Nothing here gates the League or sets a flag another system reads.
+	msgbox CeladonCity_Gym_Text_ErikaRematchChoice, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, CeladonCity_Gym_EventScript_ErikaRematchMixed
 	cleartrainerflag TRAINER_LEADER_ERIKA_REMATCH
 	trainerbattle_no_intro TRAINER_LEADER_ERIKA_REMATCH, CeladonCity_Gym_Text_ErikaRematchDefeat
-	setflag FLAG_KANTO_REMATCH_ERIKA
-	setflag FLAG_TIER_KANTO_4_G12
 	msgbox CeladonCity_Gym_Text_ErikaRematchPost
 	release
 	end
@@ -129,33 +128,9 @@ CeladonCity_Gym_EventScript_ErikaRematchDeclined::
 	release
 	end
 
-CeladonCity_Gym_EventScript_ErikaRematch2::
-	cleartrainerflag TRAINER_LEADER_ERIKA_REMATCH2
-	trainerbattle_no_intro TRAINER_LEADER_ERIKA_REMATCH2, CeladonCity_Gym_Text_ErikaRematchDefeat
-	setflag FLAG_KANTO_REMATCH_ERIKA
-	setflag FLAG_TIER_KANTO_4_G12
-	msgbox CeladonCity_Gym_Text_ErikaRematchPost
-	release
-	end
-
-CeladonCity_Gym_EventScript_ErikaRematch3::
+CeladonCity_Gym_EventScript_ErikaRematchMixed::
 	cleartrainerflag TRAINER_LEADER_ERIKA_R3
 	trainerbattle_no_intro TRAINER_LEADER_ERIKA_R3, CeladonCity_Gym_Text_ErikaRematchDefeat
-	setflag FLAG_KANTO_REMATCH_ERIKA
-	setflag FLAG_TIER_KANTO_4_G123
-	msgbox CeladonCity_Gym_Text_ErikaRematchPost
-	release
-	end
-
-@ FRLG Legacy point 6: during the Johto phase, pick a Kanto-only (Tier 1) or
-@ mixed (Tier 2) team. Optional, non-gating.
-CeladonCity_Gym_EventScript_ErikaRematchChoice::
-	msgbox CeladonCity_Gym_Text_ErikaRematchChoice, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, NO, CeladonCity_Gym_EventScript_ErikaRematch2
-	cleartrainerflag TRAINER_LEADER_ERIKA_REMATCH
-	trainerbattle_no_intro TRAINER_LEADER_ERIKA_REMATCH, CeladonCity_Gym_Text_ErikaRematchDefeat
-	setflag FLAG_KANTO_REMATCH_ERIKA
-	setflag FLAG_TIER_KANTO_4_G12
 	msgbox CeladonCity_Gym_Text_ErikaRematchPost
 	release
 	end

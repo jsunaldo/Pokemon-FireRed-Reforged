@@ -191,16 +191,20 @@ ViridianCity_Gym_Text_GiovanniRematchNo::
 	.string "ready to face me.$"
 
 ViridianCity_Gym_Text_GiovanniRematchChoice::
-	.string "GIOVANNI: Shall we keep this to\n"
-	.string "KANTO POKéMON only?\p"
-	.string "Say no, and I will bring the team\n"
-	.string "I built on my travels.$"
+	.string "Which team shall I use?\p"
+	.string "YES: my KANTO team.\n"
+	.string "NO: my MIXED team.$"
 
 ViridianCity_Gym_Text_BlueRematchAsk::
     .string "BLUE: Gramps' favorite ended up with\n"
     .string "this gym. Giovanni is gone, so I\l"
     .string "look after it now.\p"
     .string "Come on, give me a real battle!$"
+
+ViridianCity_Gym_Text_BlueRematchChoice::
+	.string "Which team shall I use?\p"
+	.string "YES: my KANTO team.\n"
+	.string "NO: my MIXED team.$"
 
 ViridianCity_Gym_Text_BlueRematchDefeat::
     .string "What?! I lost again?$"

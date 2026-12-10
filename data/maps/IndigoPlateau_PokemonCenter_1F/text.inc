@@ -14,35 +14,28 @@ IndigoPlateau_PokemonCenter_1F_Text_FaceEliteFourGoodLuck::
     .string "If you win, a door opens to the\n"
     .string "next TRAINER. Good luck!$"
 
-IndigoPlateau_PokemonCenter_1F_Text_LoreleiIsAbsentClosedForTimeBeing::
-    .string "I am so sorry, but you've wasted\n"
-    .string "your time coming here.\p"
-    .string "LORELEI of the ELITE FOUR is\n"
-    .string "away on the SEVII ISLANDS, so the\l"
-    .string "POKéMON LEAGUE is closed for now.\p"
-    .string "Even once she returns, the ELITE\n"
-    .string "FOUR only face a CHAMPION who has\l"
-    .string "beaten all eight KANTO GYM LEADERS\l"
-    .string "again in a rematch.$"
-
-IndigoPlateau_PokemonCenter_1F_Text_RematchGymsFirst::
-    .string "The LEAGUE is closed to you for now.\p"
-    .string "To face this ELITE FOUR again, beat\n"
-    .string "all eight KANTO GYM LEADERS in\l"
-    .string "a rematch. So far: {STR_VAR_1} of 8.\p"
-    .string "Or win all eight JOHTO badges, and\n"
-    .string "a new ELITE FOUR will await you!$"
+IndigoPlateau_PokemonCenter_1F_Text_NeedJohtoBadges::
+    .string "Congratulations, CHAMPION!\p"
+    .string "You and your rival beat the\n"
+    .string "ELITE FOUR back to back, so the\l"
+    .string "LEAGUE is being revamped.\p"
+    .string "New members are being called up,\n"
+    .string "so it's closed until they're ready.\p"
+    .string "Why not take on the JOHTO GYMS\n"
+    .string "while they regroup? Win all eight\l"
+    .string "JOHTO badges, then come back!\p"
+    .string "So far: {STR_VAR_1} of 8.$"
 
 IndigoPlateau_PokemonCenter_1F_Text_Round2Open::
-    .string "All eight JOHTO badges!\n"
-    .string "A new ELITE FOUR awaits you,\l"
-    .string "with LANCE as CHAMPION.\p"
-    .string "If you win, a door opens to the\n"
-    .string "next TRAINER. Good luck!$"
+    .string "All eight JOHTO badges!\p"
+    .string "The revamped ELITE FOUR is ready\n"
+    .string "for you.$"
 
 IndigoPlateau_PokemonCenter_1F_Text_AllRoundsDone::
-    .string "You've beaten the new ELITE FOUR\n"
-    .string "and LANCE. Nobody left to face here!\p"
+    .string "You've beaten the revamped ELITE\n"
+    .string "FOUR and their CHAMPION, but the\l"
+    .string "doors stay open. Walk in and\l"
+    .string "fight them again any time.\p"
     .string "Your next challenge lies in HOENN.$"
 
 IndigoPlateau_PokemonCenter_1F_Text_AgathaWhuppedUs::

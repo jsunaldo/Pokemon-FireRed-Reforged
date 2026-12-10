@@ -291,15 +291,27 @@ bool8 IsE4Round2Trainer(u16 trainerNum)
 
 static u8 GetE4Round2Ace(u16 trainerNum)
 {
+    u8 ace;
+
     switch (trainerNum)
     {
-    case TRAINER_E4R2_WILL:  return 79;
-    case TRAINER_E4R2_KOGA:  return 80;
-    case TRAINER_E4R2_BRUNO: return 81;
-    case TRAINER_E4R2_KAREN: return 82;
-    case TRAINER_E4R2_LANCE: return 85;
+    case TRAINER_E4R2_WILL:  ace = 79; break;
+    case TRAINER_E4R2_KOGA:  ace = 80; break;
+    case TRAINER_E4R2_BRUNO: ace = 81; break;
+    case TRAINER_E4R2_KAREN: ace = 82; break;
+    case TRAINER_E4R2_LANCE: ace = 85; break;
     default:                 return RED_ACE_LEVEL;
     }
+    // Jason 2026-12-09: round 2 stays replayable after Lance falls; each fight is then scaled to
+    // max(its fixed round-2 ace, the player's current level cap).
+    if (FlagGet(FLAG_E4_ROUND2_CLEARED))
+    {
+        u8 cap = GetProgressLevelCap();
+
+        if (cap > ace)
+            ace = cap;
+    }
+    return ace;
 }
 
 // Every post-game rematch except the E4 round 2 cast: the Kanto gym/E4/champion rematch tiers, the round-3
