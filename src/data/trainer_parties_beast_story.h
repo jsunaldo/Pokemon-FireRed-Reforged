@@ -19,3 +19,11 @@ static const struct TrainerMonItemCustomMoves sParty_KimonoMiki[] = {
     { .iv = 100, .lvl = 48, .species = SPECIES_FLAREON, .heldItem = ITEM_NONE, .moves = {MOVE_FIRE_BLAST, MOVE_QUICK_ATTACK, MOVE_WILL_O_WISP, MOVE_ENDEAVOR} },
 };
 
+
+// Eusine (Mt. Silver grotto gate). Crystal's Drowzee 23 / Haunter 23 / Electrode 25, evolved. Data levels; Johto route scaling puts the top mon at
+// 70 + Johto badges + 1 - 8 (his group is just himself), the other two keep their 2-level gap below it.
+static const struct TrainerMonItemCustomMoves sParty_Eusine[] = {
+    { .iv = 100, .lvl = 23, .species = SPECIES_HYPNO, .heldItem = ITEM_NONE, .moves = {MOVE_DREAM_EATER, MOVE_HYPNOSIS, MOVE_DISABLE, MOVE_PSYCHIC} },
+    { .iv = 100, .lvl = 23, .species = SPECIES_GENGAR, .heldItem = ITEM_NONE, .moves = {MOVE_SHADOW_BALL, MOVE_HYPNOSIS, MOVE_MEAN_LOOK, MOVE_CURSE} },
+    { .iv = 100, .lvl = 25, .species = SPECIES_ELECTRODE, .heldItem = ITEM_NONE, .moves = {MOVE_THUNDER, MOVE_SCREECH, MOVE_ROLLOUT, MOVE_SWIFT} },
+};

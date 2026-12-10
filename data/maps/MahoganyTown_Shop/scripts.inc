@@ -71,6 +71,10 @@ MahoganyTown_Shop_EventScript_LanceSceneAlign::
 	delay 30
 	playse SE_M_STRENGTH
 	delay 60
+	@ Ariana appears at the top-right (8,4): that row is off the view when the player stands on the bottom row (y 9), so nudge the camera up one.
+	special SpawnCameraObject
+	applymovement LOCALID_CAMERA, MahoganyTown_Shop_Movement_CameraUp
+	waitmovement 0
 	clearflag FLAG_HIDE_MAHOGANY_SHOP_ARIANA
 	addobject LOCALID_RA_SHOP_ARIANA
 	playse SE_PIN
@@ -90,6 +94,9 @@ MahoganyTown_Shop_EventScript_LanceSceneAlign::
 	delay 10
 	applymovement LOCALID_RA_SHOP_LANCE, MahoganyTown_Shop_Movement_LanceReturns
 	waitmovement 0
+	applymovement LOCALID_CAMERA, MahoganyTown_Shop_Movement_CameraDown
+	waitmovement 0
+	special RemoveCameraObject
 	msgbox MahoganyTown_Shop_Text_LanceAfter, MSGBOX_DEFAULT
 	giveitem ITEM_WHIRL_PADDLE
 	setflag FLAG_GOT_WHIRL_PADDLE
@@ -125,6 +132,14 @@ MahoganyTown_Shop_Movement_StepLeft:
 	step_end
 
 @ Lance (5,7) -> up the middle gap -> stairs at (8,4)
+MahoganyTown_Shop_Movement_CameraUp:
+	walk_up
+	step_end
+
+MahoganyTown_Shop_Movement_CameraDown:
+	walk_down
+	step_end
+
 MahoganyTown_Shop_Movement_LanceToStairs:
 	walk_up
 	walk_up

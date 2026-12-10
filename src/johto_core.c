@@ -110,6 +110,7 @@ bool8 IsJohtoRouteScaledTrainer(u16 trainerNum)
         || (trainerNum >= TRAINER_ENTEI_GUARD_FIRST && trainerNum <= TRAINER_ENTEI_GUARD_LAST)
         || (trainerNum >= TRAINER_STORM_PLATEAU_FIRST && trainerNum <= TRAINER_STORM_PLATEAU_LAST)
         || (trainerNum >= TRAINER_KIMONO_FIRST && trainerNum <= TRAINER_KIMONO_LAST)
+        || trainerNum == TRAINER_EUSINE
         || (trainerNum >= TRAINER_ROCKET_FIRST && trainerNum <= TRAINER_ROCKET_LAST)
         || (trainerNum >= TRAINER_ROCKET2_FIRST && trainerNum <= TRAINER_ROCKET2_LAST) // fled Rockets: Slowpoke Well + Goldenrod Underground
         || (trainerNum >= TRAINER_THILL_FIRST && trainerNum <= TRAINER_THILL_LAST); // Trainer Hill (Route 40)

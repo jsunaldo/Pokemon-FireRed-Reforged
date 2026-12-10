@@ -2,7 +2,7 @@
 @ FLAG_BEASTS_RELEASED; after that Suicune, Raikou and Entei each wait at their own map as a one-time static Lv 40 battle
 @ (Crystal Legacy / Heart & Soul level), the same pattern as Ho-Oh and Lugia in johto_legends.inc: setwildbattle +
 @ StartLegendaryBattle (randomizer-aware), fleeing leaves it there, winning or catching it removes it for good.
-@ Hint givers: Eusine (Ecruteak, outside the tower) for Suicune, the Kimono Girls (Dance Theater) for Raikou, Morty for Entei.
+@ Hint givers: Eusine (Burned Tower B1F scene, then the Mt. Silver grotto) for Suicune, the Kimono Girls (Dance Theater) for Raikou, Morty for Entei.
 
 @ ---------------------------------------------------------------------------------------------------------------------
 @ Suicune: MtSilver_SuicuneGrotto
@@ -10,12 +10,15 @@
 
 BeastStory_Suicune_OnTransition::
 	setflag FLAG_BEASTS_HIDE_SUICUNE
+	setflag FLAG_BEASTS_HIDE_EUSINE_SILVER
 	call_if_set FLAG_BEASTS_RELEASED, BeastStory_Suicune_TryShow
 	end
 
 BeastStory_Suicune_TryShow::
 	goto_if_set FLAG_BEASTS_FOUGHT_SUICUNE, EventScript_Return
 	clearflag FLAG_BEASTS_HIDE_SUICUNE
+	goto_if_set FLAG_BEASTS_EUSINE_SILVER_DONE, EventScript_Return
+	clearflag FLAG_BEASTS_HIDE_EUSINE_SILVER
 	return
 
 BeastStory_Suicune_OnResume::
@@ -194,59 +197,64 @@ BeastStory_Entei_Ran::
 	goto EventScript_MonFlewAway
 	end
 
+@ Eusine at the Mt. Silver grotto (v3): hidden until the beasts are released, and for good once SUICUNE has been fought/caught or he has been
+@ beaten (FLAG_BEASTS_EUSINE_SILVER_DONE). He stands on the shore strip just left of the entrance (lake rim, row 8), facing the arrival tile, and challenges whoever walks in.
+@ The trainer flag is the battle gate; the DONE flag keeps him gone after he steps aside. Team: Crystal's, evolved (TRAINER_EUSINE).
+BeastStory_EusineSilver::
+	trainerbattle_single TRAINER_EUSINE, BeastStory_Text_EusineSilverSeen, BeastStory_Text_EusineSilverBeaten
+	msgbox BeastStory_Text_EusineSilverAfter, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_MT_SILVER_SUICUNE_GROTTO_EUSINE, BeastStory_Movement_EusineSilverLeave
+	waitmovement 0
+	removeobject LOCALID_MT_SILVER_SUICUNE_GROTTO_EUSINE
+	setflag FLAG_BEASTS_HIDE_EUSINE_SILVER
+	setflag FLAG_BEASTS_EUSINE_SILVER_DONE
+	releaseall
+	end
+
+BeastStory_Movement_EusineSilverLeave:
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	walk_left
+	step_end
+
+BeastStory_Text_EusineSilverSeen:
+	.string "EUSINE: ...! You came to MT.\n"
+	.string "SILVER, too!\p"
+	.string "SUICUNE is somewhere in this\n"
+	.string "cave. I can feel it.\p"
+	.string "For ten years I have chased it.\n"
+	.string "I want to be the one to catch it!\p"
+	.string "{PLAYER}, battle me! If you win,\n"
+	.string "you are worthy of SUICUNE.$"
+
+BeastStory_Text_EusineSilverBeaten:
+	.string "EUSINE: Incredible...\n"
+	.string "I could not touch you!$"
+
+BeastStory_Text_EusineSilverAfter:
+	.string "EUSINE: SUICUNE chooses its own\n"
+	.string "Trainer, and it chose you.\p"
+	.string "I will step aside. Go on,\n"
+	.string "{PLAYER}. Meet SUICUNE!\p"
+	.string "I will be cheering for you.$"
+
 BeastStory_Text_EnteiCry:
 	.string "Groooar!$"
 
 @ ---------------------------------------------------------------------------------------------------------------------
-@ Eusine, outside the Burned Tower in Ecruteak City (appears once the beasts are released): hints Suicune.
+@ Eusine. v3: he no longer stands outside the Burned Tower; he turns up in the B1F release scene (BurnedTower_B1F/scripts.inc), then
+@ waits at the Mt. Silver grotto (below) until the player has faced SUICUNE.
 @ ---------------------------------------------------------------------------------------------------------------------
 
 EcruteakCity_OnTransition::
 	setflag FLAG_BEASTS_HIDE_EUSINE
-	call_if_set FLAG_BEASTS_RELEASED, BeastStory_EusineShow
 	end
-
-BeastStory_EusineShow::
-	clearflag FLAG_BEASTS_HIDE_EUSINE
-	return
-
-BeastStory_Eusine::
-	lock
-	faceplayer
-	goto_if_set FLAG_BEASTS_FOUGHT_SUICUNE, BeastStory_Eusine_Done
-	msgbox BeastStory_Text_EusineHint, MSGBOX_DEFAULT
-	release
-	end
-
-BeastStory_Eusine_Done::
-	msgbox BeastStory_Text_EusineDone, MSGBOX_DEFAULT
-	release
-	end
-
-BeastStory_Text_EusineHint:
-	.string "EUSINE: {PLAYER}! Did you see it?\n"
-	.string "SUICUNE shot out of the tower\l"
-	.string "and was gone like the wind.\p"
-	.string "For ten years I chased that\n"
-	.string "beast. Today I finally saw it!\p"
-	.string "I followed its trail to the\n"
-	.string "north as far as I could.\p"
-	.string "It leads up MT. SILVER, where a\n"
-	.string "hidden lake lies deep inside.\p"
-	.string "Go out onto the snowy mountain\n"
-	.string "side and find the cave that\l"
-	.string "leads back in.\p"
-	.string "SUICUNE waits there. It will\n"
-	.string "face a Trainer worthy of it.\p"
-	.string "That means you, KANTO's\n"
-	.string "CHAMPION. Go meet it!$"
-
-BeastStory_Text_EusineDone:
-	.string "EUSINE: You stood before SUICUNE\n"
-	.string "at last. I am so jealous!\p"
-	.string "I am happy just to know that the\n"
-	.string "wind still runs through MT.\l"
-	.string "SILVER. Thank you, {PLAYER}.$"
 
 @ ---------------------------------------------------------------------------------------------------------------------
 @ Morty (Ecruteak Gym): hints Entei once the beasts are released.

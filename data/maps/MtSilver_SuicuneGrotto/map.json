@@ -27,6 +27,20 @@
       "trainer_sight_or_berry_tree_id": "0",
       "script": "MtSilver_SuicuneGrotto_EventScript_Suicune",
       "flag": "FLAG_BEASTS_HIDE_SUICUNE"
+    },
+    {
+      "local_id": "LOCALID_MT_SILVER_SUICUNE_GROTTO_EUSINE",
+      "graphics_id": "OBJ_EVENT_GFX_EUSINE",
+      "x": 21,
+      "y": 8,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NORMAL",
+      "trainer_sight_or_berry_tree_id": "3",
+      "script": "BeastStory_EusineSilver",
+      "flag": "FLAG_BEASTS_HIDE_EUSINE_SILVER"
     }
   ],
   "bg_events": [

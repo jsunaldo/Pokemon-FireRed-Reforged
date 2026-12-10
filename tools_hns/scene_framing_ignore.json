@@ -1,0 +1,4 @@
+[
+  {"map": "TrainerTower_*", "label": "*", "object": "*", "reason": "vanilla Trainer Tower: the knock-out trainers are dummy objects moved off the view on purpose (pret script, only labels renamed)"},
+  {"map": "TinTower_1F", "label": "*", "object": "*", "reason": "gate speaker fixed on v3 (commit ea2414141); this branch predates it, the merge resolves it"}
+]
