@@ -2284,6 +2284,17 @@ static const struct SpriteFrameImage sPicTable_Whirlpool[] = {
     overworld_frame(gObjectEventPic_Whirlpool, 8, 8, 2),
     overworld_frame(gObjectEventPic_Whirlpool, 8, 8, 3),
     overworld_frame(gObjectEventPic_Whirlpool, 8, 8, 4),
+    overworld_frame(gObjectEventPic_Whirlpool, 8, 8, 5),
+    overworld_frame(gObjectEventPic_Whirlpool, 8, 8, 6),
+    overworld_frame(gObjectEventPic_Whirlpool, 8, 8, 7),
+    overworld_frame(gObjectEventPic_Whirlpool, 8, 8, 8),
+    overworld_frame(gObjectEventPic_Whirlpool, 8, 8, 9),
+    overworld_frame(gObjectEventPic_Whirlpool, 8, 8, 10),
+    overworld_frame(gObjectEventPic_Whirlpool, 8, 8, 11),
+    overworld_frame(gObjectEventPic_Whirlpool, 8, 8, 12),
+    overworld_frame(gObjectEventPic_Whirlpool, 8, 8, 13),
+    overworld_frame(gObjectEventPic_Whirlpool, 8, 8, 14),
+    overworld_frame(gObjectEventPic_Whirlpool, 8, 8, 15),
 };
 
 static const struct SpriteFrameImage sPicTable_SpaceRocket[] = {

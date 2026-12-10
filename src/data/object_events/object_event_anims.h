@@ -1393,13 +1393,25 @@ static const struct StepAnimTable sStepAnimTables[] = {
     {}
 };
 
-// v3 Rocket arc: whirlpool spins through its 5 frames forever, whatever the facing/movement anim asked for.
+// v3 Rocket arc: whirlpool spins forever, whatever the facing/movement anim asked for.
+// 16 frames = one full counter-clockwise turn (22.5 deg each, tools_hns/whirl/make_whirlpool.py), 5 ticks per frame (~1.3 s per turn).
 static const union AnimCmd sAnim_WhirlpoolSpin[] = {
-    ANIMCMD_FRAME(0, 8),
-    ANIMCMD_FRAME(1, 8),
-    ANIMCMD_FRAME(2, 8),
-    ANIMCMD_FRAME(3, 8),
-    ANIMCMD_FRAME(4, 8),
+    ANIMCMD_FRAME(0, 5),
+    ANIMCMD_FRAME(1, 5),
+    ANIMCMD_FRAME(2, 5),
+    ANIMCMD_FRAME(3, 5),
+    ANIMCMD_FRAME(4, 5),
+    ANIMCMD_FRAME(5, 5),
+    ANIMCMD_FRAME(6, 5),
+    ANIMCMD_FRAME(7, 5),
+    ANIMCMD_FRAME(8, 5),
+    ANIMCMD_FRAME(9, 5),
+    ANIMCMD_FRAME(10, 5),
+    ANIMCMD_FRAME(11, 5),
+    ANIMCMD_FRAME(12, 5),
+    ANIMCMD_FRAME(13, 5),
+    ANIMCMD_FRAME(14, 5),
+    ANIMCMD_FRAME(15, 5),
     ANIMCMD_JUMP(0),
 };
 
