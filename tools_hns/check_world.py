@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """World audit for the Johto / Hoenn ports (Python 3.9, read-only).
 
-Nine checks, one per playtest bug class (see planning/world_audit_2026-12-10.md):
+Eighteen checks, one per playtest bug class (see planning/world_audit_2026-12-10.md):
   1 dead signs / NPCs      2 seams / connections    3 wrong map names     4 warps
   5 wild tables            6 object placement       7 map aces            8 static animated things
   9 text that lies         10 water/surf  11 HM objects/waterfalls  12 ledges  13 doors/warp triggers
@@ -26,7 +26,7 @@ SURF = {0x10, 0x11, 0x12, 0x13, 0x15, 0x1A, 0x1B, 0x72, 0x73}
 HOENN_GROUPS = {"gMapGroup_Hoenn", "gMapGroup_HoennInterior1", "gMapGroup_HoennInterior2", "gMapGroup_HoennInterior3"}
 JOHTO_GROUPS = {"gMapGroup_JohtoHnS", "gMapGroup_JohtoHnSInterior", "gMapGroup_JohtoHnSInterior2", "gMapGroup_JohtoSafari", "gMapGroup_JohtoTrainerHill"}
 
-F = {i: [] for i in range(1, 18)}   # check -> rows (dict: rank, conf, map, where, detail)
+F = {i: [] for i in range(1, 19)}   # check -> rows (dict: rank, conf, map, where, detail)
 F7_ROWS = []
 
 
@@ -1467,12 +1467,146 @@ def check17():
                         add(17, 3, "MAYBE", n, "(%d,%d)" % (x, y), "metatile #%d is walkable in %d of %d uses but has the collision bit here (blocked floor?)" % (t[5], wk, wk + bl))
 
 
+# ---------------------------------------------------------------- check 18
+WALK_OBSTACLE_IGNORE = HERE / "walk_obstacle_ignore.json"
+BERRY_RE = re.compile(r"Berry|Fruit|Apricorn", re.I)
+
+
+def _owner(l, mid):
+    return (l["primary_tileset"] if mid < 640 else l["secondary_tileset"], mid)
+
+
+def _load_walk_ignore():
+    try:
+        return json.loads(rd(WALK_OBSTACLE_IGNORE)).get("ignore", [])
+    except FileNotFoundError:
+        return []
+
+
+def _ignored(rules, n, x, y, own):
+    for r in rules:
+        if r.get("map") and r["map"] != n:
+            continue
+        if r.get("tileset") and r["tileset"] != own[0]:
+            continue
+        if r.get("metatile") is not None and int(str(r["metatile"]), 0) != own[1]:
+            continue
+        if r.get("rect") and not (r["rect"][0] <= x <= r["rect"][2] and r["rect"][1] <= y <= r["rect"][3]):
+            continue
+        if not (r.get("map") or r.get("tileset") or r.get("rect")):
+            continue
+        return True
+    return False
+
+
+def check18():
+    """WALKABLE OBSTACLE (reverse of check 17): a cell with collision 0 whose metatile is blocked in >=95% of its uses (>=20 blocked uses; or the
+    rarer 'blocked everywhere else' case: >=2 blocked, <=2 walkable, blocked >= 2x walkable -> MAYBE), that the player can actually reach
+    (flood from warps / connection edges / object tiles over ordinary walkable cells, elevation rule, water counts) and step onto from a walkable
+    neighbour. REAL unless listed in walk_obstacle_ignore.json (by tileset+metatile, map, or map rect, each with a reason).
+    Also: any bg_event whose script mentions Berry/Fruit/Apricorn on a collision-0 cell is REAL (trees must be solid)."""
+    rules = _load_walk_ignore()
+    use = defaultdict(lambda: [0, 0])
+    for n in W.maps:
+        if not W.has_layout(n):
+            continue
+        l = W.ctx.layout(n)
+        Wd, Ht = W.ctx.size(n)
+        for y in range(Ht):
+            for x in range(Wd):
+                t = W.tile(n, x, y)
+                use[_owner(l, t[5])][1 if t[0] else 0] += 1
+
+    def grade(own):
+        wk, bl = use[own]
+        if bl >= 20 and bl >= 0.95 * (wk + bl):
+            return "REAL"
+        if bl >= 2 and wk <= 2 and bl >= 2 * wk:
+            return "MAYBE"
+        return None
+
+    for n in W.hj + [m for m in W.maps if W.region.get(m) == "K"]:
+        if not W.has_layout(n) or n in ("MtMortar_EnteiChamber",):
+            continue
+        l = W.ctx.layout(n)
+        m = W.maps[n]
+        Wd, Ht = W.ctx.size(n)
+        T = {(x, y): W.tile(n, x, y) for y in range(Ht) for x in range(Wd)}
+        cand = {}
+        for p, t in T.items():
+            if t[0] == 0 and t[5] != 0x3FF and t[2] not in WARP_TRIGGER and not is_water(t):
+                g = grade(_owner(l, t[5]))
+                if g:
+                    cand[p] = g
+        # bg_event berry trees on a walkable cell
+        for b in m.get("bg_events") or []:
+            sc = str(b.get("script") or "")
+            t = T.get((b["x"], b["y"]))
+            if t is not None and t[0] == 0 and BERRY_RE.search(sc) and not _ignored(rules, n, b["x"], b["y"], _owner(l, t[5])):
+                add(18, 1, "REAL", n, "(%d,%d)" % (b["x"], b["y"]), "bg_event %s (berry/fruit/apricorn tree) stands on a WALKABLE cell (metatile #%d): the player walks onto the tree" % (sc, t[5]))
+        if not cand:
+            continue
+        seeds = set()
+        for w in m.get("warp_events") or []:
+            seeds.add((w["x"], w["y"]))
+        for o in m.get("object_events") or []:
+            seeds.add((o["x"], o["y"]))
+        for c in m.get("connections") or []:
+            d = c["direction"]
+            for (x, y) in T:
+                if (d == "up" and y == 0) or (d == "down" and y == Ht - 1) or (d == "left" and x == 0) or (d == "right" and x == Wd - 1):
+                    seeds.add((x, y))
+        for p in list(seeds):
+            for dx, dy in D4:
+                seeds.add((p[0] + dx, p[1] + dy))
+        good = {p for p in seeds if p not in cand and passable_tile(T.get(p))}
+        seen = set(good)
+        q = list(good)
+        while q:
+            c = q.pop()
+            for dx, dy in D4:
+                nb = (c[0] + dx, c[1] + dy)
+                t2 = T.get(nb)
+                if nb in seen or nb in cand or not passable_tile(t2):
+                    continue
+                if not step_ok(T[c], t2) and not (is_water(T[c]) or is_water(t2)):
+                    continue
+                seen.add(nb)
+                q.append(nb)
+        # candidate cells enterable from a reachable ordinary cell (then spread through further candidates)
+        front = []
+        for p in cand:
+            for dx, dy in D4:
+                nb = (p[0] + dx, p[1] + dy)
+                if nb in seen and step_ok(T[nb], T[p]):
+                    front.append(p)
+                    break
+        hit = set(front)
+        q = list(front)
+        while q:
+            c = q.pop()
+            for dx, dy in D4:
+                nb = (c[0] + dx, c[1] + dy)
+                if nb in cand and nb not in hit and step_ok(T[c], T[nb]):
+                    hit.add(nb)
+                    q.append(nb)
+        for p in sorted(hit, key=lambda a: (a[1], a[0])):
+            t = T[p]
+            own = _owner(l, t[5])
+            if _ignored(rules, n, p[0], p[1], own):
+                continue
+            wk, bl = use[own]
+            lt = (W.ctx.attrs.get(l, t[5]) >> 29) & 3
+            add(18, 1, cand[p], n, "(%d,%d)" % p, "%s metatile #%d (layer %d, beh 0x%x) is blocked in %d of %d uses but WALKABLE here, and reachable%s" %
+                (own[0].replace("gTileset_", ""), t[5], lt, t[2], bl, wk + bl, " (via other walkable obstacle cells)" if p not in front else ""))
+
+
 BLOCKED_FLOOR_CONFIRMED = set()
 
 CHECKS = {1: ("Dead signs / NPCs", check1), 2: ("Seams / connections", check2), 3: ("Wrong map names", None), 4: ("Warps", check4),
           5: ("Wild tables", check5), 6: ("Object placement", check6), 7: ("Map aces", check7), 8: ("Static animated things", check8), 9: ("Text that lies", check9),
           10: ("Water / surf", check10), 11: ("HM objects / waterfalls", check11), 12: ("Ledges", check12), 13: ("Doors / warp triggers", check13),
-          14: ("Soft-lock pockets", check14), 15: ("NPC reach / elevation", check15), 16: ("Encounter tiles", check16), 17: ("Blocked floor", check17)}
+          14: ("Soft-lock pockets", check14), 15: ("NPC reach / elevation", check15), 16: ("Encounter tiles", check16), 17: ("Blocked floor", check17), 18: ("Walkable obstacle", check18)}
 
 
 def esc(s):
