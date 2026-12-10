@@ -509,7 +509,9 @@ Thill_Text_HopeYouGiveItYourBest:
 	.string "I hope you give it your best.$"
 
 Thill_Text_ThankYouForPlaying:
-	.string "Thank you for playing!\p"
+	.string "Welcome to TRAINER HILL!\p"
+	.string "To start a timed climb, step up\n"
+	.string "to the counter on the left.\p"
 	.string "The fastest time is posted on\n"
 	.string "the Time Board.$"
 

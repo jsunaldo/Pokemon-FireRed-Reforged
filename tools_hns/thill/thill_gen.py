@@ -279,7 +279,7 @@ TEXTS = {
  "Thill_Text_VisitAgain": "Please do visit us again!",
  "Thill_Text_ChallengeEnded": "Your challenge here has ended.\\pYour POKéMON are fully healed.\\nPlease come back and try again!",
  "Thill_Text_HopeYouGiveItYourBest": "I hope you give it your best.",
- "Thill_Text_ThankYouForPlaying": "Thank you for playing!\\pThe fastest time is posted on\\nthe Time Board.",
+ "Thill_Text_ThankYouForPlaying": "Welcome to TRAINER HILL!\\pTo start a timed climb, step up\\nto the counter on the left.\\pThe fastest time is posted on\\nthe Time Board.",
  "Thill_Text_NurseWelcome": "Welcome!\\nWould you like me to heal your\\nPOKéMON?",
  "Thill_Text_NurseDone": "Thank you for waiting.\\nYour POKéMON are fully healed!",
  "Thill_Text_NurseNo": "Please come again!",
