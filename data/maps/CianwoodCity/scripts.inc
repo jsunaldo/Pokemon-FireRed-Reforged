@@ -54,3 +54,49 @@ CianwoodCity_Text_ChucksWifeChubby:
 	.string "That's good, since he was getting\n"
 	.string "a little chubby.$"
 @ ---- v3-npc END ----
+
+CianwoodCity_EventScript_CitySign::
+	lock
+	msgbox CianwoodCity_Text_Sign, MSGBOX_SIGN
+	closemessage
+	release
+	end
+
+CianwoodCity_Text_Sign:
+	.string "CIANWOOD CITY\p"
+	.string "A Port Surrounded by Rough Seas$"
+
+CianwoodCity_EventScript_Pharmacy::
+	lock
+	msgbox CianwoodCity_Text_PharmacySign, MSGBOX_SIGN
+	closemessage
+	release
+	end
+
+CianwoodCity_Text_PharmacySign:
+	.string "500 Years of Tradition\p"
+	.string "CIANWOOD CITY PHARMACY\p"
+	.string "We Await Your Medicinal Queries$"
+
+CianwoodCity_EventScript_GymSign::
+	lock
+	msgbox CianwoodCity_Text_GymSign, MSGBOX_SIGN
+	closemessage
+	release
+	end
+
+CianwoodCity_Text_GymSign:
+	.string "CIANWOOD CITY POKéMON GYM\p"
+	.string "LEADER: CHUCK\p"
+	.string "His Roaring Fists Do the Talking$"
+
+CianwoodCity_EventScript_CaveSign::
+	lock
+	msgbox CianwoodCity_Text_Safari, MSGBOX_SIGN
+	closemessage
+	release
+	end
+
+CianwoodCity_Text_Safari:
+	.string "CLIFF EDGE CAVE\n"
+	.string "Road to the SAFARI ZONE.$"

@@ -19,3 +19,16 @@ IlexForest_Text_BugCatcherWayneAfter:
 	.string "darted out of the trees here.\p"
 	.string "I ought to search the other\n"
 	.string "forests too.$"
+
+IlexForest_EventScript_Sign::
+	lock
+	msgbox IlexForest_Text_Signpost MSGBOX_SIGN
+	closemessage
+	release
+	end
+
+IlexForest_Text_Signpost:
+	.string "ILEX FOREST is so overgrown with\n"
+	.string "trees that you can't see the sky.\p"
+	.string "Please watch out for items that may\n"
+	.string "have been dropped.$"

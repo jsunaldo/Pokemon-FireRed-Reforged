@@ -51,3 +51,14 @@ Route37_Text_PsychicGreg_Beaten:
 Route37_Text_PsychicGreg_After:
 	.string "Putting POKéMON to sleep or paralyz-\n"
 	.string "ing them are good battle techniques.$"
+
+Route37_EventScript_Sign::
+	lock
+	msgbox Route37_Text_Sign, MSGBOX_SIGN
+	closemessage
+	release
+	end
+
+Route37_Text_Sign:
+	.string "ROUTE 37\n"
+	.string "ECRUTEAK CITY AHEAD$"

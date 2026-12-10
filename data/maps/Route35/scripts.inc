@@ -143,3 +143,23 @@ Route35_Text_BugCatcherArnieAfter:
 	.string "My VENONAT won the Bug-Catching\n"
 	.string "Contest, back when the NATIONAL\l"
 	.string "PARK still held it.$"
+
+Route35_EventScript_Sign2::
+	lock
+	msgbox Route35_Text_Sign2, MSGBOX_SIGN
+	closemessage
+	release
+	end
+
+Route35_Text_Sign2:
+	.string "NATIONAL PARK GATE$"
+
+Route35_EventScript_Sign1::
+	lock
+	msgbox Route35_Text_Sign, MSGBOX_SIGN
+	closemessage
+	release
+	end
+
+Route35_Text_Sign:
+	.string "ROUTE 35$"

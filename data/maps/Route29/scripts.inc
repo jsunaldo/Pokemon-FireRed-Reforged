@@ -39,3 +39,14 @@ Route29_Text_Lass:
 	.string "But you can go to NEW BARK\n"
 	.string "without walking through the grass.$"
 @ ---- v3-npc END ----
+
+Route29_EventScript_Sign::
+	lock
+	msgbox Route29_Text_Sign1, MSGBOX_SIGN
+	closemessage
+	release
+	end
+
+Route29_Text_Sign1:
+	.string "ROUTE 29\p"
+	.string "CHERRYGROVE CITY - NEW BARK TOWN$"

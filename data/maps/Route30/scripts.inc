@@ -85,3 +85,28 @@ Route30_Text_Girl:
 	.string "But if you look one in the\n"
 	.string "eyes, prepare to battle.$"
 @ ---- v3-npc END ----
+
+Route30_EventScript_Sign::
+	lock
+	msgbox Route30_Text_Sign, MSGBOX_SIGN
+	closemessage
+	release
+	end
+
+Route30_Text_Sign:
+	.string "ROUTE 30\p"
+	.string "VIOLET CITY - CHERRYGROVE CITY$"
+
+Route30_EventScript_TrainerTips::
+	lock
+	msgbox Route30_Text_TrainerTips, MSGBOX_SIGN
+	closemessage
+	release
+	end	
+
+Route30_Text_TrainerTips:
+	.string "TRAINER TIPS\p"
+	.string "No stealing other people's\n"
+	.string "POKéMON!\p"
+	.string "POKé BALLS are to be thrown\n"
+	.string "only at wild POKéMON!$"

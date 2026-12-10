@@ -170,3 +170,88 @@ GoldenrodCity_Text_Woman:
 	.string "I used to train in WHITNEY's GYM,\n"
 	.string "but her crying gave me a headache.$"
 @ ---- v3-npc END ----
+
+GoldenrodCity_EventScript_SignRadio::
+	lock
+	msgbox GoldenrodCity_Text_RadioTowerSign, MSGBOX_SIGN
+	closemessage
+	release
+	end
+
+GoldenrodCity_Text_RadioTowerSign:
+	.string "GOLDENROD CITY RADIO TOWER$"
+
+GoldenrodCity_EventScript_SignGameCorner::
+	lock
+	msgbox GoldenrodCity_Text_GameCornerSign, MSGBOX_SIGN
+	closemessage
+	release
+	end
+
+GoldenrodCity_Text_GameCornerSign:
+	.string "Your Playground!\p"
+	.string "GOLDENROD CITY GAME CORNER$"
+
+GoldenrodCity_EventScript_SignTrain::
+	lock
+	msgbox GoldenrodCity_Text_StationSign, MSGBOX_SIGN
+	closemessage
+	release
+	end
+
+GoldenrodCity_Text_StationSign:
+	.string "GOLDENROD CITY STATION$"
+
+GoldenrodCity_EventScript_SignUnderground::
+	lock
+	msgbox GoldenrodCity_Text_UndergroundSouthSign, MSGBOX_SIGN
+	closemessage
+	release
+	end
+
+GoldenrodCity_Text_UndergroundSouthSign:
+	.string "UNDERGROUND ENTRANCE$"
+
+GoldenrodCity_EventScript_SignBike::
+	lock
+	msgbox GoldenrodCity_Text_BikeShopSign, MSGBOX_SIGN
+	closemessage
+	release
+	end
+
+GoldenrodCity_Text_BikeShopSign:
+	.string "The World is a Cycle Path!\n"
+	.string "BIKE SHOP$"
+
+GoldenrodCity_EventScript_SignGym::
+	lock
+	msgbox GoldenrodCity_Text_GymSign, MSGBOX_SIGN
+	closemessage
+	release
+	end
+
+GoldenrodCity_Text_GymSign:
+	.string "GOLDENROD CITY POKéMON GYM\n"
+	.string "LEADER: WHITNEY\p"
+	.string "The Incredibly Pretty Girl!$"
+
+GoldenrodCity_EventScript_SignFlower::
+	lock
+	msgbox GoldenrodCity_Text_FlowerShopSign, MSGBOX_SIGN
+	closemessage
+	release
+	end
+
+GoldenrodCity_Text_FlowerShopSign:
+	.string "Blooming Beautiful FLOWER SHOP$"
+
+GoldenrodCity_EventScript_SignDept::
+	lock
+	msgbox GoldenrodCity_Text_DeptStoreSign, MSGBOX_SIGN
+	closemessage
+	release
+	end
+
+GoldenrodCity_Text_DeptStoreSign:
+	.string "Full Selection of POKéMON Goods!\p"
+	.string "GOLDENROD CITY DEPT.STORE$"
