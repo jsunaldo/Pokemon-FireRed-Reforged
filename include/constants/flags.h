@@ -1553,6 +1553,7 @@
 #define FLAGS_EXT_START             0x900
 #define FLAGS_EXT_GENERAL_COUNT     2048
 #define FLAG_EXT_GENERAL(n)         (FLAGS_EXT_START + (n))               // n = 0..2047
+#define FLAG_SEAM_LAYOUT_MIGRATED   FLAG_EXT_GENERAL(1690) // beta 65: save positions on Route 41 / Route 37 / Route 40 moved to the trimmed layouts (set on new game too)
 #define FLAGS_EXT_GENERAL_END       (FLAGS_EXT_START + FLAGS_EXT_GENERAL_COUNT - 1) // 0x10FF
 #define TRAINER_FLAGS_EXT_START     (FLAGS_EXT_GENERAL_END + 1)           // 0x1100
 #define TRAINER_FLAGS_EXT_COUNT     1024

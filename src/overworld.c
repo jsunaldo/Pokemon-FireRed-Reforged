@@ -1731,10 +1731,53 @@ static bool8 IsWarpOnExistingMap(const struct WarpData *warp)
 // Saves made on a map that was later removed (the Crown Isles, cut in v3) point past the end of
 // their map group, which would load an unrelated map at a random spot. Move those saves to the
 // save's own continue point (or the last Pokemon Center, or Pallet Town) with a full warp.
+// Beta 65 trimmed duplicated overlap rows: Route 41 lost its top 3 rows, Route 37 its top 11, Route 40 its bottom 19
+// (old Route 40 rows 52+ were a copy of Route 41 rows 3+). Move a save made on those maps once, player and saved objects.
+static void ShiftSavedMapCoords(s16 dx, s16 dy)
+{
+    u32 i;
+    gSaveBlock1Ptr->pos.x += dx;
+    gSaveBlock1Ptr->pos.y += dy;
+    for (i = 0; i < OBJECT_EVENTS_COUNT; i++)
+    {
+        struct ObjectEvent *o = &gSaveBlock1Ptr->objectEvents[i];
+        if (!o->active)
+            continue;
+        o->initialCoords.x += dx;  o->initialCoords.y += dy;
+        o->currentCoords.x += dx;  o->currentCoords.y += dy;
+        o->previousCoords.x += dx; o->previousCoords.y += dy;
+    }
+}
+
+static void MigrateSeamLayouts(void)
+{
+    struct WarpData *loc = &gSaveBlock1Ptr->location;
+    if (FlagGet(FLAG_SEAM_LAYOUT_MIGRATED))
+        return;
+    FlagSet(FLAG_SEAM_LAYOUT_MIGRATED);
+    if (loc->mapGroup == MAP_GROUP(MAP_ROUTE41) && loc->mapNum == MAP_NUM(MAP_ROUTE41))
+        ShiftSavedMapCoords(0, -3);
+    else if (loc->mapGroup == MAP_GROUP(MAP_ROUTE37) && loc->mapNum == MAP_NUM(MAP_ROUTE37))
+    {
+        if (gSaveBlock1Ptr->pos.y < 11)   // old rows 0-10 were the duplicate Ecruteak arch: put the player at the top of the route
+            ShiftSavedMapCoords(0, -gSaveBlock1Ptr->pos.y);
+        else
+            ShiftSavedMapCoords(0, -11);
+    }
+    else if (loc->mapGroup == MAP_GROUP(MAP_ROUTE40) && loc->mapNum == MAP_NUM(MAP_ROUTE40) && gSaveBlock1Ptr->pos.y >= 52)
+    {
+        // that stretch now belongs to Route 41: continue there instead (the continue warp reloads objects from the map)
+        SetWarpData(&gSaveBlock1Ptr->continueGameWarp, MAP_GROUP(MAP_ROUTE41), MAP_NUM(MAP_ROUTE41), -1,
+                    gSaveBlock1Ptr->pos.x + 25, gSaveBlock1Ptr->pos.y - 52);
+        SetContinueGameWarpStatus();
+    }
+}
+
 static void RepairSavedLocation(void)
 {
     struct WarpData *target = &gSaveBlock1Ptr->continueGameWarp;
 
+    MigrateSeamLayouts();
     if (IsWarpOnExistingMap(&gSaveBlock1Ptr->location))
         return;
     if (!IsWarpOnExistingMap(target))

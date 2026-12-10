@@ -151,6 +151,7 @@ void NewGameInitData(void)
     SetAllRenewableItemFlags();
     WarpToPlayersRoom();
     RunScriptImmediately(EventScript_ResetAllMapFlags);
+    FlagSet(FLAG_SEAM_LAYOUT_MIGRATED);   // new saves already use the beta 65 Route 37/40/41 layouts
     if (gOakSpeechHardMode)
         FlagSet(FLAG_HARD_MODE);
     // Like FLAG_HARD_MODE: must be written after ClearSav1 wipes all vars.
