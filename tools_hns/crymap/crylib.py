@@ -272,23 +272,36 @@ def fine_grid(raw, means):
     return out
 
 
-def reachable(fine, seeds, cut_ok=()):
+def reachable(fine, seeds, cut_ok=(), edge_seeds_=()):
+    """Passable components that hold a warp seed, plus components that touch a connected edge and are not tiny ribbons
+    (>= 30% of the largest component) - decorative mountain-top filler on the border is floor in the collision data but unreachable."""
     Hh, W = len(fine), len(fine[0])
-    seen = [[False] * W for _ in range(Hh)]
-    st = [(x, y) for x, y in seeds if 0 <= x < W and 0 <= y < Hh]
     block = {"tree", "rock"}
-    for x, y in st:
-        seen[y][x] = True
-    # seeds standing on a solid (door tiles etc.) still expand
-    while st:
-        x, y = st.pop()
-        for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1)):
-            nx, ny = x + dx, y + dy
-            if 0 <= nx < W and 0 <= ny < Hh and not seen[ny][nx]:
-                c = fine[ny][nx]
-                if c in block and (nx, ny) not in cut_ok: continue
-                seen[ny][nx] = True; st.append((nx, ny))
-    return seen
+    comp = [[-1] * W for _ in range(Hh)]
+    sizes = []
+    for y0 in range(Hh):
+        for x0 in range(W):
+            if comp[y0][x0] != -1 or (fine[y0][x0] in block and (x0, y0) not in cut_ok): continue
+            cid = len(sizes); comp[y0][x0] = cid; st = [(x0, y0)]; n = 0
+            while st:
+                x, y = st.pop(); n += 1
+                for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1)):
+                    nx, ny = x + dx, y + dy
+                    if 0 <= nx < W and 0 <= ny < Hh and comp[ny][nx] == -1 and not (fine[ny][nx] in block and (nx, ny) not in cut_ok):
+                        comp[ny][nx] = cid; st.append((nx, ny))
+            sizes.append(n)
+    keep = set()
+    big = max(sizes) if sizes else 0
+    for x, y in seeds:
+        if 0 <= x < W and 0 <= y < Hh and comp[y][x] >= 0: keep.add(comp[y][x])
+    live = set()      # components that hold real terrain (grass / tall grass / water / door), not just brown filler
+    for y in range(Hh):
+        for x in range(W):
+            if comp[y][x] >= 0 and fine[y][x] in ("grass", "tall", "water", "door", "ledge"): live.add(comp[y][x])
+    for x, y in edge_seeds_:
+        c = comp[y][x]
+        if c >= 0 and sizes[c] >= 0.3 * big and c in live: keep.add(c)
+    return [[comp[y][x] in keep for x in range(W)] for y in range(Hh)]
 
 
 def cry_warps_conns(name):
@@ -318,13 +331,13 @@ def cry_fine(name, idx=None):
     fine = fine_grid(raw, cell_means(img, W, Hh, 16))
     warps, sides = cry_warps_conns(name)
     cut = set()
-    seeds = list(warps) + edge_seeds(fine, sides, W, Hh)
+    seeds = list(warps); es = edge_seeds(fine, sides, W, Hh)
     # cut trees: raw class 'tree' from COLL_CUT_TREE is passable for reachability
     for y in range(Hh):
         for x in range(W):
             if raw[y][x] == "tree": cut.add((x, y))
     # seed: tiles next to warp doors too (door tile itself is the seed)
-    seen = reachable(fine, seeds, cut)
+    seen = reachable(fine, seeds, cut, es)
     for y in range(Hh):
         for x in range(W):
             if not seen[y][x] and fine[y][x] in ("path", "grass", "tall", "ice", "ledge"): fine[y][x] = "rock"
@@ -339,8 +352,8 @@ def our_fine(name):
     j, l, blocks = our_load(name)
     seeds = [(w["x"], w["y"]) for w in j.get("warp_events", [])]
     sides = [c["direction"] for c in j.get("connections", [])]
-    seeds += edge_seeds(fine, sides, W, Hh)
-    seen = reachable(fine, seeds)
+    es = edge_seeds(fine, sides, W, Hh)
+    seen = reachable(fine, seeds, (), es)
     for y in range(Hh):
         for x in range(W):
             if not seen[y][x] and fine[y][x] in ("path", "grass", "tall", "ice", "ledge"): fine[y][x] = "rock"

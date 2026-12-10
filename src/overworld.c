@@ -1757,11 +1757,26 @@ static void MigrateSeamLayouts(void)
         ContinueAtTile(MAP_ROUTE41, x + 25, y - 52);            // that stretch of sea now belongs to Route 41
 }
 
+// v3 crymap: Route 28 was rebuilt from 67x36 to Crystal's 40x18 shape. A save made on the old map (by the Celebrity's house on the
+// west half, by the Reception Gate on the east half) continues once at the matching grass tile in front of that building.
+static void MigrateRoute28(void)
+{
+    struct WarpData *loc = &gSaveBlock1Ptr->location;
+    s16 x = gSaveBlock1Ptr->pos.x;
+
+    if (FlagGet(FLAG_ROUTE28_CRYSTAL_MIGRATED))
+        return;
+    FlagSet(FLAG_ROUTE28_CRYSTAL_MIGRATED);
+    if (loc->mapGroup == MAP_GROUP(MAP_ROUTE28) && loc->mapNum == MAP_NUM(MAP_ROUTE28))
+        ContinueAtTile(MAP_ROUTE28, x < 34 ? 7 : 32, x < 34 ? 6 : 7);
+}
+
 static void RepairSavedLocation(void)
 {
     struct WarpData *target = &gSaveBlock1Ptr->continueGameWarp;
 
     MigrateSeamLayouts();
+    MigrateRoute28();
     if (IsWarpOnExistingMap(&gSaveBlock1Ptr->location))
         return;
     if (!IsWarpOnExistingMap(target))

@@ -4546,8 +4546,8 @@
     {
       "id": "LAYOUT_ROUTE28",
       "name": "Route28_Layout",
-      "width": 67,
-      "height": 36,
+      "width": 40,
+      "height": 18,
       "border_width": 2,
       "border_height": 2,
       "primary_tileset": "gTileset_HnsJohtoNorthEast",
