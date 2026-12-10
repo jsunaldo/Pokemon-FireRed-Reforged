@@ -485,7 +485,7 @@ Np2_Briney_EventScript_Depart::
 	case 2, Np2_Briney_EventScript_WarpR109
 	end
 
-@ Arrival tiles: Route 104 pier end (13,51); Dewford pier (12,10) below Briney (12,9); Route 109 sand spit (21,25) beside Briney (20,25; the spit's last row is elevation 1).
+@ Arrival tiles: Route 104 pier end (13,51); Dewford pier (12,10) below Briney (12,9); Route 109 shore tile (21,25) just below Briney, who stands on the beach at (21,24) like Emerald.
 Np2_Briney_EventScript_WarpR104::
 	warp MAP_ROUTE104, 255, 13, 51
 	waitstate
