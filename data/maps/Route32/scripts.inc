@@ -140,8 +140,8 @@ Route32_EventScript_BaldingMan::
 	end
 
 Route32_Text_BaldingMan:
-	.string "Your experiences in VIOLET CITY\n"
-	.string "should be useful for your journey.$"
+	.string "Your experience from your travels\n"
+	.string "should be useful on this road.$"
 
 Route32_EventScript_Roar::
 	lock

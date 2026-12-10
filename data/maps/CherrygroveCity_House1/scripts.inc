@@ -7,10 +7,9 @@ CherrygroveCity_House1_EventScript_Baldingman::
 	end
 
 CherrygroveCity_House1_Text_Baldingman:
-	.string "Collecting BADGES all over\n"
-	.string "JOHTO, are you?\p"
+	.string "Taking on JOHTO's GYMS, are you?\p"
 	.string "There are plenty of POKéMON\n"
-	.string "GYMS out there for a trainer\l"
+	.string "GYMS out there for a trainer\n"
 	.string "of your caliber.$"
 
 CherrygroveCity_House1_EventScript_Kid::

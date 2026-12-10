@@ -3,7 +3,16 @@ Mahoganytown_MapScripts::
 
 @ ---- v3-npc ambient NPCs (tools_hns/npc/specs) BEGIN ----
 MahoganyTown_EventScript_Gramps::
-	msgbox MahoganyTown_Text_GrampsClearedRocketHideout, MSGBOX_NPC
+	lock
+	faceplayer
+	goto_if_ge VAR_ROCKET_ARC, ROCKET_ARC_MAHOGANY_DONE, MahoganyTown_EventScript_Gramps_Post
+	msgbox MahoganyTown_Text_GrampsClearedRocketHideout_Pre, MSGBOX_DEFAULT
+	release
+	end
+
+MahoganyTown_EventScript_Gramps_Post::
+	msgbox MahoganyTown_Text_GrampsClearedRocketHideout, MSGBOX_DEFAULT
+	release
 	end
 
 MahoganyTown_Text_GrampsClearedRocketHideout:
@@ -11,6 +20,10 @@ MahoganyTown_Text_GrampsClearedRocketHideout:
 	.string "OF RAGE.\p"
 	.string "That should be good news for the\n"
 	.string "anglers there.$"
+
+MahoganyTown_Text_GrampsClearedRocketHideout_Pre:
+	.string "LAKE OF RAGE is up north of here.\n"
+	.string "It's famous for its MAGIKARP.$"
 
 MahoganyTown_EventScript_Lass::
 	msgbox MahoganyTown_Text_Lass, MSGBOX_NPC

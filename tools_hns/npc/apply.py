@@ -32,12 +32,14 @@ def main():
         mjp = WT / "data/maps" / mn / "map.json"
         mj = json.loads(mjp.read_text())
         # strip previous block
+        tail = ""
         if BEGIN in text:
-            blk = text[text.index(BEGIN):]
+            blk = text[text.index(BEGIN):text.index(END)]
+            tail = text[text.index(END) + len(END):]  # keep anything after the block (blocks may sit mid-file)
             old = set(re.findall(r"^(\w+)::\s*$", blk, re.M))
             text = text[:text.index(BEGIN)].rstrip() + "\n"
             mj["object_events"] = [o for o in mj.get("object_events", []) if o["script"] not in old]
-        text = text.rstrip() + "\n\n" + BEGIN + "\n" + sp["asm"].strip() + "\n" + END + "\n"
+        text = text.rstrip() + "\n\n" + BEGIN + "\n" + sp["asm"].strip() + "\n" + END + "\n" + tail
         sp_path.write_text(text)
         for o in sp["objects"]:
             t = tile(mn, o["x"], o["y"])
