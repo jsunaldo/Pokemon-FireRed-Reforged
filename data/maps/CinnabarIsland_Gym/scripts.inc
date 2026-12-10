@@ -738,13 +738,12 @@ CinnabarIsland_Gym_EventScript_OpenDoor6::
 CinnabarIsland_Gym_EventScript_BlaineRematch::
 	msgbox CinnabarIsland_Gym_Text_BlaineRematchAsk, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, CinnabarIsland_Gym_EventScript_BlaineRematchDeclined
-	goto_if_set FLAG_E4_ROUND2_CLEARED, CinnabarIsland_Gym_EventScript_BlaineRematch3
-	goto_if_set FLAG_E4_REMATCH_CLEARED, CinnabarIsland_Gym_EventScript_BlaineRematchChoice
-	goto CinnabarIsland_Gym_EventScript_BlaineRematch2
+@ Jason 2026-12-09: rematch any time after the first Champion win; every time ask KANTO team (yes) or MIXED team (no).
+@ Both scale to the current level cap. Nothing here gates the League or sets a flag another system reads.
+	msgbox CinnabarIsland_Gym_Text_BlaineRematchChoice, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, CinnabarIsland_Gym_EventScript_BlaineRematchMixed
 	cleartrainerflag TRAINER_LEADER_BLAINE_REMATCH
 	trainerbattle_no_intro TRAINER_LEADER_BLAINE_REMATCH, CinnabarIsland_Gym_Text_BlaineRematchDefeat
-	setflag FLAG_KANTO_REMATCH_BLAINE
-	setflag FLAG_TIER_KANTO_7_G12
 	msgbox CinnabarIsland_Gym_Text_BlaineRematchPost
 	release
 	end
@@ -754,33 +753,9 @@ CinnabarIsland_Gym_EventScript_BlaineRematchDeclined::
 	release
 	end
 
-CinnabarIsland_Gym_EventScript_BlaineRematch2::
-	cleartrainerflag TRAINER_LEADER_BLAINE_REMATCH2
-	trainerbattle_no_intro TRAINER_LEADER_BLAINE_REMATCH2, CinnabarIsland_Gym_Text_BlaineRematchDefeat
-	setflag FLAG_KANTO_REMATCH_BLAINE
-	setflag FLAG_TIER_KANTO_7_G12
-	msgbox CinnabarIsland_Gym_Text_BlaineRematchPost
-	release
-	end
-
-CinnabarIsland_Gym_EventScript_BlaineRematch3::
+CinnabarIsland_Gym_EventScript_BlaineRematchMixed::
 	cleartrainerflag TRAINER_LEADER_BLAINE_R3
 	trainerbattle_no_intro TRAINER_LEADER_BLAINE_R3, CinnabarIsland_Gym_Text_BlaineRematchDefeat
-	setflag FLAG_KANTO_REMATCH_BLAINE
-	setflag FLAG_TIER_KANTO_7_G123
-	msgbox CinnabarIsland_Gym_Text_BlaineRematchPost
-	release
-	end
-
-@ FRLG Legacy point 6: during the Johto phase, pick a Kanto-only (Tier 1) or
-@ mixed (Tier 2) team. Optional, non-gating.
-CinnabarIsland_Gym_EventScript_BlaineRematchChoice::
-	msgbox CinnabarIsland_Gym_Text_BlaineRematchChoice, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, NO, CinnabarIsland_Gym_EventScript_BlaineRematch2
-	cleartrainerflag TRAINER_LEADER_BLAINE_REMATCH
-	trainerbattle_no_intro TRAINER_LEADER_BLAINE_REMATCH, CinnabarIsland_Gym_Text_BlaineRematchDefeat
-	setflag FLAG_KANTO_REMATCH_BLAINE
-	setflag FLAG_TIER_KANTO_7_G12
 	msgbox CinnabarIsland_Gym_Text_BlaineRematchPost
 	release
 	end

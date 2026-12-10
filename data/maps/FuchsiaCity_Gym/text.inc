@@ -192,16 +192,21 @@ FuchsiaCity_Gym_Text_KogaRematchNo::
 	.string "too long, CHAMPION.$"
 
 FuchsiaCity_Gym_Text_KogaRematchChoice::
-	.string "Shall we keep this to KANTO\n"
-	.string "POKéMON only?\p"
-	.string "Say no, and I will bring the team\n"
-	.string "I built on my travels.$"
+	.string "Which team shall I use?\p"
+	.string "YES: my KANTO team.\n"
+	.string "NO: my MIXED team.$"
 
 FuchsiaCity_Gym_Text_JanineRematchAsk::
-    .string "JANINE: My father went back to the\n"
-    .string "POKéMON LEAGUE, so the GYM is mine.\p"
+    .string "JANINE: My father was called up\n"
+    .string "to the new ELITE FOUR, so the\l"
+    .string "GYM is mine now.\p"
     .string "I will not go easy on you.\n"
     .string "Shall we battle?$"
+
+FuchsiaCity_Gym_Text_JanineRematchChoice::
+	.string "Which team shall I use?\p"
+	.string "YES: my KANTO team.\n"
+	.string "NO: my MIXED team.$"
 
 FuchsiaCity_Gym_Text_JanineRematchDefeat::
     .string "I lost?\n"

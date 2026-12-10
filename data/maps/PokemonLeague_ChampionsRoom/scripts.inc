@@ -123,7 +123,6 @@ PokemonLeague_ChampionsRoom_EventScript_Rematch::
 	call_if_eq VAR_STARTER_MON, 2, PokemonLeague_ChampionsRoom_EventScript_RematchSquirtle
 	call_if_eq VAR_STARTER_MON, 1, PokemonLeague_ChampionsRoom_EventScript_RematchBulbasaur
 	call_if_eq VAR_STARTER_MON, 0, PokemonLeague_ChampionsRoom_EventScript_RematchCharmander
-	setflag FLAG_E4_REMATCH_CLEARED
 	return
 
 PokemonLeague_ChampionsRoom_EventScript_Intro::
@@ -261,7 +260,6 @@ PokemonLeague_ChampionsRoom_EventScript_SetR2Gfx::
 	return
 
 PokemonLeague_ChampionsRoom_EventScript_Round2Enter::
-	goto_if_set FLAG_E4_ROUND2_CLEARED, PokemonLeague_ChampionsRoom_EventScript_R2ClearedEnter
 	msgbox PokemonLeague_ChampionsRoom_Text_R2Intro
 	goto_if_questlog PokemonLeague_ChampionsRoom_EventScript_QuestLogEnd
 	setflag FLAG_TEMP_3
@@ -273,8 +271,10 @@ PokemonLeague_ChampionsRoom_EventScript_Round2Enter::
 	setflag FLAG_DEFEATED_CHAMP
 	setflag FLAG_E4_ROUND2_CLEARED
 	playbgm MUS_SLOW_PALLET, 0
+	goto_if_set FLAG_GOT_HOENN_TICKET, PokemonLeague_ChampionsRoom_EventScript_R2Replay   @ replays: no second ticket
 	msgbox PokemonLeague_ChampionsRoom_Text_R2PostBattle
 	call EventScript_GiveHoennTicket
+PokemonLeague_ChampionsRoom_EventScript_R2Farewell::
 	msgbox PokemonLeague_ChampionsRoom_Text_R2Farewell
 	closemessage
 	applymovement LOCALID_PLAYER, PokemonLeague_ChampionsRoom_Movement_PlayerExit
@@ -285,9 +285,9 @@ PokemonLeague_ChampionsRoom_EventScript_Round2Enter::
 	releaseall
 	end
 
-PokemonLeague_ChampionsRoom_EventScript_R2ClearedEnter::
-	setvar VAR_TEMP_1, 1
-	releaseall
+PokemonLeague_ChampionsRoom_EventScript_R2Replay::
+	msgbox PokemonLeague_ChampionsRoom_Text_R2ReplayPostBattle
+	goto PokemonLeague_ChampionsRoom_EventScript_R2Farewell
 	end
 
 PokemonLeague_ChampionsRoom_EventScript_LanceTalk::

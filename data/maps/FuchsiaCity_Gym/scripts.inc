@@ -136,12 +136,11 @@ FuchsiaCity_Gym_EventScript_GymStatuePostVictory::
 FuchsiaCity_Gym_EventScript_KogaRematch::
 	msgbox FuchsiaCity_Gym_Text_KogaRematchAsk, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, FuchsiaCity_Gym_EventScript_KogaRematchDeclined
-	goto_if_set FLAG_E4_ROUND2_CLEARED, FuchsiaCity_Gym_EventScript_KogaRematch3
-	goto_if_set FLAG_E4_REMATCH_CLEARED, FuchsiaCity_Gym_EventScript_KogaRematchChoice
-	goto FuchsiaCity_Gym_EventScript_KogaRematch2
+@ Unreachable postgame (Koga has left); kept consistent with the other gyms: KANTO team (yes) or MIXED team (no), no flags set.
+	msgbox FuchsiaCity_Gym_Text_KogaRematchChoice, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, FuchsiaCity_Gym_EventScript_KogaRematchMixed
 	cleartrainerflag TRAINER_LEADER_KOGA_REMATCH
 	trainerbattle_no_intro TRAINER_LEADER_KOGA_REMATCH, FuchsiaCity_Gym_Text_KogaRematchDefeat
-	setflag FLAG_KANTO_REMATCH_KOGA
 	msgbox FuchsiaCity_Gym_Text_KogaRematchPost
 	release
 	end
@@ -151,30 +150,9 @@ FuchsiaCity_Gym_EventScript_KogaRematchDeclined::
 	release
 	end
 
-FuchsiaCity_Gym_EventScript_KogaRematch2::
-	cleartrainerflag TRAINER_LEADER_KOGA_REMATCH2
-	trainerbattle_no_intro TRAINER_LEADER_KOGA_REMATCH2, FuchsiaCity_Gym_Text_KogaRematchDefeat
-	setflag FLAG_KANTO_REMATCH_KOGA
-	msgbox FuchsiaCity_Gym_Text_KogaRematchPost
-	release
-	end
-
-FuchsiaCity_Gym_EventScript_KogaRematch3::
+FuchsiaCity_Gym_EventScript_KogaRematchMixed::
 	cleartrainerflag TRAINER_LEADER_KOGA_R3
 	trainerbattle_no_intro TRAINER_LEADER_KOGA_R3, FuchsiaCity_Gym_Text_KogaRematchDefeat
-	setflag FLAG_KANTO_REMATCH_KOGA
-	msgbox FuchsiaCity_Gym_Text_KogaRematchPost
-	release
-	end
-
-@ FRLG Legacy point 6: during the Johto phase, pick a Kanto-only (Tier 1) or
-@ mixed (Tier 2) team. Optional, non-gating.
-FuchsiaCity_Gym_EventScript_KogaRematchChoice::
-	msgbox FuchsiaCity_Gym_Text_KogaRematchChoice, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, NO, FuchsiaCity_Gym_EventScript_KogaRematch2
-	cleartrainerflag TRAINER_LEADER_KOGA_REMATCH
-	trainerbattle_no_intro TRAINER_LEADER_KOGA_REMATCH, FuchsiaCity_Gym_Text_KogaRematchDefeat
-	setflag FLAG_KANTO_REMATCH_KOGA
 	msgbox FuchsiaCity_Gym_Text_KogaRematchPost
 	release
 	end
@@ -189,20 +167,17 @@ FuchsiaCity_Gym_EventScript_JanineLeader::
 	faceplayer
 	msgbox FuchsiaCity_Gym_Text_JanineRematchAsk, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, FuchsiaCity_Gym_EventScript_JanineRematchNo
-	goto_if_set FLAG_E4_ROUND2_CLEARED, FuchsiaCity_Gym_EventScript_JanineRematch3
+	msgbox FuchsiaCity_Gym_Text_JanineRematchChoice, MSGBOX_YESNO   @ yes = KANTO team, no = MIXED team (Jason 2026-12-09)
+	goto_if_eq VAR_RESULT, NO, FuchsiaCity_Gym_EventScript_JanineRematchMixed
 	cleartrainerflag TRAINER_JANINE_G12
 	trainerbattle_no_intro TRAINER_JANINE_G12, FuchsiaCity_Gym_Text_JanineRematchDefeat
-	setflag FLAG_KANTO_REMATCH_KOGA
-	setflag FLAG_TIER_KANTO_5_G12
 	msgbox FuchsiaCity_Gym_Text_JanineRematchPost
 	release
 	end
 
-FuchsiaCity_Gym_EventScript_JanineRematch3::
+FuchsiaCity_Gym_EventScript_JanineRematchMixed::
 	cleartrainerflag TRAINER_JANINE_R3
 	trainerbattle_no_intro TRAINER_JANINE_R3, FuchsiaCity_Gym_Text_JanineRematchDefeat
-	setflag FLAG_KANTO_REMATCH_KOGA
-	setflag FLAG_TIER_KANTO_5_G123
 	msgbox FuchsiaCity_Gym_Text_JanineRematchPost
 	release
 	end

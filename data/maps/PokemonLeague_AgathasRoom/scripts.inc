@@ -20,7 +20,6 @@ PokemonLeague_AgathasRoom_OnResume::
 
 PokemonLeague_AgathasRoom_OnLoad::
 	call_if_set FLAG_DEFEATED_AGATHA, PokemonLeague_AgathasRoom_EventScript_SetDoorOpen
-	call_if_set FLAG_E4_ROUND2_CLEARED, PokemonLeague_AgathasRoom_EventScript_SetDoorOpen
 	call_if_eq VAR_MAP_SCENE_POKEMON_LEAGUE, 3, PokemonLeague_AgathasRoom_EventScript_CloseEntry
 	end
 
@@ -111,7 +110,6 @@ PokemonLeague_AgathasRoom_EventScript_SetR2Gfx::
 	return
 
 PokemonLeague_AgathasRoom_EventScript_Round2::
-	goto_if_set FLAG_E4_ROUND2_CLEARED, PokemonLeague_AgathasRoom_EventScript_R2Cleared
 	goto_if_set FLAG_DEFEATED_AGATHA, PokemonLeague_AgathasRoom_EventScript_R2PostBattle
 	msgbox PokemonLeague_AgathasRoom_Text_R2Intro
 	setflag FLAG_TEMP_3
@@ -126,10 +124,5 @@ PokemonLeague_AgathasRoom_EventScript_Round2::
 
 PokemonLeague_AgathasRoom_EventScript_R2PostBattle::
 	msgbox PokemonLeague_AgathasRoom_Text_R2PostBattle
-	release
-	end
-
-PokemonLeague_AgathasRoom_EventScript_R2Cleared::
-	msgbox PokemonLeague_AgathasRoom_Text_R2Cleared
 	release
 	end

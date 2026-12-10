@@ -21,7 +21,6 @@ PokemonLeague_LancesRoom_OnResume::
 PokemonLeague_LancesRoom_OnLoad::
 	call_if_eq VAR_MAP_SCENE_POKEMON_LEAGUE, 4, PokemonLeague_LancesRoom_EventScript_CloseEntry
 	call_if_set FLAG_DEFEATED_LANCE, PokemonLeague_LancesRoom_EventScript_SetDoorOpen
-	call_if_set FLAG_E4_ROUND2_CLEARED, PokemonLeague_LancesRoom_EventScript_SetDoorOpen
 	end
 
 PokemonLeague_LancesRoom_EventScript_CloseEntry::
@@ -187,7 +186,6 @@ PokemonLeague_LancesRoom_EventScript_SetR2Gfx::
 	return
 
 PokemonLeague_LancesRoom_EventScript_Round2::
-	goto_if_set FLAG_E4_ROUND2_CLEARED, PokemonLeague_LancesRoom_EventScript_R2Cleared
 	goto_if_set FLAG_DEFEATED_LANCE, PokemonLeague_LancesRoom_EventScript_R2PostBattle
 	msgbox PokemonLeague_LancesRoom_Text_R2Intro
 	setflag FLAG_TEMP_3
@@ -202,10 +200,5 @@ PokemonLeague_LancesRoom_EventScript_Round2::
 
 PokemonLeague_LancesRoom_EventScript_R2PostBattle::
 	msgbox PokemonLeague_LancesRoom_Text_R2PostBattle
-	release
-	end
-
-PokemonLeague_LancesRoom_EventScript_R2Cleared::
-	msgbox PokemonLeague_LancesRoom_Text_R2Cleared
 	release
 	end

@@ -33,14 +33,10 @@ PokemonLeague_LoreleisRoom_Text_PostBattle::
 
 
 PokemonLeague_LoreleisRoom_Text_RematchLocked::
-	.string "LORELEI: So, you wish to challenge\n"
-	.string "the ELITE FOUR once more?\p"
-	.string "You must first prove you still\n"
-	.string "command KANTO.\p"
-	.string "Defeat all eight GYM LEADERS in\n"
-	.string "rematch, then return to us.\p"
-	.string "Or earn all eight JOHTO badges,\n"
-	.string "and a new ELITE FOUR awaits.$"
+	.string "LORELEI: The LEAGUE is being\n"
+	.string "revamped and closed for now.\p"
+	.string "Come back with all eight JOHTO\n"
+	.string "badges. A new ELITE FOUR awaits.$"
 
 PokemonLeague_LoreleisRoom_Text_R2Intro::
     .string "WILL: I am WILL of the ELITE FOUR.\p"

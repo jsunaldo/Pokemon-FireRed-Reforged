@@ -141,6 +141,10 @@ PokemonLeague_ChampionsRoom_Text_R2PostBattle::
     .string "sea.\p"
     .string "Take this. It is a ticket for HOENN.$"
 
+PokemonLeague_ChampionsRoom_Text_R2ReplayPostBattle::
+    .string "LANCE: Well fought, as always.\n"
+    .string "The HALL OF FAME awaits you.$"
+
 PokemonLeague_ChampionsRoom_Text_R2Farewell::
     .string "LANCE: Go. And remember, the road\n"
     .string "ahead is long.$"

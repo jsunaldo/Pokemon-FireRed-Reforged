@@ -36,12 +36,11 @@ ViridianCity_Gym_EventScript_GiovanniAfterBattle::
 ViridianCity_Gym_EventScript_GiovanniRematch::
 	msgbox ViridianCity_Gym_Text_GiovanniRematchAsk, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, ViridianCity_Gym_EventScript_GiovanniRematchDeclined
-	goto_if_set FLAG_E4_ROUND2_CLEARED, ViridianCity_Gym_EventScript_GiovanniRematch3
-	goto_if_set FLAG_E4_REMATCH_CLEARED, ViridianCity_Gym_EventScript_GiovanniRematchChoice
-	goto ViridianCity_Gym_EventScript_GiovanniRematch2
+@ Unreachable postgame (Giovanni has left); kept consistent with the other gyms: KANTO team (yes) or MIXED team (no), no flags set.
+	msgbox ViridianCity_Gym_Text_GiovanniRematchChoice, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, ViridianCity_Gym_EventScript_GiovanniRematchMixed
 	cleartrainerflag TRAINER_LEADER_GIOVANNI_REMATCH
 	trainerbattle_no_intro TRAINER_LEADER_GIOVANNI_REMATCH, ViridianCity_Gym_Text_GiovanniRematchDefeat
-	setflag FLAG_KANTO_REMATCH_GIOVANNI
 	msgbox ViridianCity_Gym_Text_GiovanniRematchPost
 	release
 	end
@@ -51,30 +50,9 @@ ViridianCity_Gym_EventScript_GiovanniRematchDeclined::
 	release
 	end
 
-ViridianCity_Gym_EventScript_GiovanniRematch2::
-	cleartrainerflag TRAINER_LEADER_GIOVANNI_REMATCH2
-	trainerbattle_no_intro TRAINER_LEADER_GIOVANNI_REMATCH2, ViridianCity_Gym_Text_GiovanniRematchDefeat
-	setflag FLAG_KANTO_REMATCH_GIOVANNI
-	msgbox ViridianCity_Gym_Text_GiovanniRematchPost
-	release
-	end
-
-ViridianCity_Gym_EventScript_GiovanniRematch3::
+ViridianCity_Gym_EventScript_GiovanniRematchMixed::
 	cleartrainerflag TRAINER_LEADER_GIOVANNI_R3
 	trainerbattle_no_intro TRAINER_LEADER_GIOVANNI_R3, ViridianCity_Gym_Text_GiovanniRematchDefeat
-	setflag FLAG_KANTO_REMATCH_GIOVANNI
-	msgbox ViridianCity_Gym_Text_GiovanniRematchPost
-	release
-	end
-
-@ FRLG Legacy point 6: during the Johto phase, pick a Kanto-only (Tier 1) or
-@ mixed (Tier 2) team. Optional, non-gating.
-ViridianCity_Gym_EventScript_GiovanniRematchChoice::
-	msgbox ViridianCity_Gym_Text_GiovanniRematchChoice, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, NO, ViridianCity_Gym_EventScript_GiovanniRematch2
-	cleartrainerflag TRAINER_LEADER_GIOVANNI_REMATCH
-	trainerbattle_no_intro TRAINER_LEADER_GIOVANNI_REMATCH, ViridianCity_Gym_Text_GiovanniRematchDefeat
-	setflag FLAG_KANTO_REMATCH_GIOVANNI
 	msgbox ViridianCity_Gym_Text_GiovanniRematchPost
 	release
 	end
@@ -176,20 +154,17 @@ ViridianCity_Gym_EventScript_BlueLeader::
 	faceplayer
 	msgbox ViridianCity_Gym_Text_BlueRematchAsk, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, ViridianCity_Gym_EventScript_BlueRematchNo
-	goto_if_set FLAG_E4_ROUND2_CLEARED, ViridianCity_Gym_EventScript_BlueRematch3
+	msgbox ViridianCity_Gym_Text_BlueRematchChoice, MSGBOX_YESNO   @ yes = KANTO team, no = MIXED team (Jason 2026-12-09)
+	goto_if_eq VAR_RESULT, NO, ViridianCity_Gym_EventScript_BlueRematchMixed
 	cleartrainerflag TRAINER_BLUE_G12
 	trainerbattle_no_intro TRAINER_BLUE_G12, ViridianCity_Gym_Text_BlueRematchDefeat
-	setflag FLAG_KANTO_REMATCH_GIOVANNI
-	setflag FLAG_TIER_KANTO_8_G12
 	msgbox ViridianCity_Gym_Text_BlueRematchPost
 	release
 	end
 
-ViridianCity_Gym_EventScript_BlueRematch3::
+ViridianCity_Gym_EventScript_BlueRematchMixed::
 	cleartrainerflag TRAINER_BLUE_R3
 	trainerbattle_no_intro TRAINER_BLUE_R3, ViridianCity_Gym_Text_BlueRematchDefeat
-	setflag FLAG_KANTO_REMATCH_GIOVANNI
-	setflag FLAG_TIER_KANTO_8_G123
 	msgbox ViridianCity_Gym_Text_BlueRematchPost
 	release
 	end

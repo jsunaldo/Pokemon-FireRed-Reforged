@@ -15,36 +15,21 @@ IndigoPlateau_PokemonCenter_1F_EventScript_BlockDoor::
 
 @ VAR_RESULT = TRUE when walking into Lorelei's room leads to a battle. The rooms seal behind you, so the guard
 @ must stand in the doorway whenever they would not (Jason walked in, Lorelei refused, no way out: 2026-12-09).
+@ Jason 2026-12-09: after the first Champion win the League hinges ONLY on the eight Johto badges, and stays open
+@ for replays once round 2 is cleared. Kanto gym rematches are for fun and gate nothing.
 IndigoPlateau_PokemonCenter_1F_EventScript_LeagueOpen::
 	setvar VAR_RESULT, TRUE
 	goto_if_unset FLAG_SYS_GAME_CLEAR, EventScript_Return
-	setvar VAR_RESULT, FALSE
-	goto_if_set FLAG_E4_ROUND2_CLEARED, EventScript_Return          @ both rounds done: nothing left inside
-	special CheckE4Round2Unlocked                                     @ 8 Johto badges: round 2 is open
-	goto_if_eq VAR_RESULT, TRUE, EventScript_Return
-	specialvar VAR_RESULT, IsNationalDexPostgame
-	goto_if_eq VAR_RESULT, FALSE, IndigoPlateau_PokemonCenter_1F_EventScript_LeagueOpenRematch
-	setvar VAR_RESULT, FALSE
-	goto_if_unset FLAG_SYS_CAN_LINK_WITH_RS, EventScript_Return       @ Lorelei still away on the Sevii Islands
-IndigoPlateau_PokemonCenter_1F_EventScript_LeagueOpenRematch::
-	special CheckAllKantoGymsRematched                                @ Kanto Elite Four rematch
+	special CheckE4Round2Era                                          @ 8 Johto badges, or round 2 already cleared (replay)
 	return
 
 IndigoPlateau_PokemonCenter_1F_EventScript_DoorGuard::
 	lock
 	faceplayer
 	goto_if_unset FLAG_SYS_GAME_CLEAR, IndigoPlateau_PokemonCenter_1F_EventScript_GoodLuck
+	special CheckE4Round2Era
+	goto_if_eq VAR_RESULT, FALSE, IndigoPlateau_PokemonCenter_1F_EventScript_NeedJohtoBadges
 	goto_if_set FLAG_E4_ROUND2_CLEARED, IndigoPlateau_PokemonCenter_1F_EventScript_AllRoundsDone
-	special CheckE4Round2Unlocked
-	goto_if_eq VAR_RESULT, TRUE, IndigoPlateau_PokemonCenter_1F_EventScript_Round2Open
-	specialvar VAR_RESULT, IsNationalDexPostgame
-	goto_if_eq VAR_RESULT, FALSE, IndigoPlateau_PokemonCenter_1F_EventScript_CountGyms
-	goto_if_set FLAG_SYS_CAN_LINK_WITH_RS, IndigoPlateau_PokemonCenter_1F_EventScript_CountGyms
-	msgbox IndigoPlateau_PokemonCenter_1F_Text_LoreleiIsAbsentClosedForTimeBeing
-	release
-	end
-
-IndigoPlateau_PokemonCenter_1F_EventScript_Round2Open::
 	msgbox IndigoPlateau_PokemonCenter_1F_Text_Round2Open
 	release
 	end
@@ -55,27 +40,12 @@ IndigoPlateau_PokemonCenter_1F_EventScript_AllRoundsDone::
 	release
 	end
 
-@ After you're CHAMPION: a rematch with the KANTO ELITE FOUR needs all eight KANTO GYM LEADERS re-beaten;
-@ the new ELITE FOUR (round 2) needs all eight JOHTO badges instead. Say both, with a count.
-IndigoPlateau_PokemonCenter_1F_EventScript_CountGyms::
-	setvar VAR_0x8004, 0
-	call_if_set FLAG_KANTO_REMATCH_BROCK, IndigoPlateau_PokemonCenter_1F_EventScript_AddGym
-	call_if_set FLAG_KANTO_REMATCH_MISTY, IndigoPlateau_PokemonCenter_1F_EventScript_AddGym
-	call_if_set FLAG_KANTO_REMATCH_LT_SURGE, IndigoPlateau_PokemonCenter_1F_EventScript_AddGym
-	call_if_set FLAG_KANTO_REMATCH_ERIKA, IndigoPlateau_PokemonCenter_1F_EventScript_AddGym
-	call_if_set FLAG_KANTO_REMATCH_KOGA, IndigoPlateau_PokemonCenter_1F_EventScript_AddGym
-	call_if_set FLAG_KANTO_REMATCH_SABRINA, IndigoPlateau_PokemonCenter_1F_EventScript_AddGym
-	call_if_set FLAG_KANTO_REMATCH_BLAINE, IndigoPlateau_PokemonCenter_1F_EventScript_AddGym
-	call_if_set FLAG_KANTO_REMATCH_GIOVANNI, IndigoPlateau_PokemonCenter_1F_EventScript_AddGym
-	goto_if_eq VAR_0x8004, 8, IndigoPlateau_PokemonCenter_1F_EventScript_GoodLuck
-	buffernumberstring STR_VAR_1, VAR_0x8004
-	msgbox IndigoPlateau_PokemonCenter_1F_Text_RematchGymsFirst
+IndigoPlateau_PokemonCenter_1F_EventScript_NeedJohtoBadges::
+	specialvar VAR_RESULT, JohtoBadgeCountSpecial
+	buffernumberstring STR_VAR_1, VAR_RESULT
+	msgbox IndigoPlateau_PokemonCenter_1F_Text_NeedJohtoBadges
 	release
 	end
-
-IndigoPlateau_PokemonCenter_1F_EventScript_AddGym::
-	addvar VAR_0x8004, 1
-	return
 
 IndigoPlateau_PokemonCenter_1F_EventScript_GoodLuck::
 	msgbox IndigoPlateau_PokemonCenter_1F_Text_FaceEliteFourGoodLuck

@@ -291,13 +291,12 @@ VermilionCity_Gym_EventScript_GymStatuePostVictory::
 VermilionCity_Gym_EventScript_LtSurgeRematch::
 	msgbox VermilionCity_Gym_Text_LtSurgeRematchAsk, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, VermilionCity_Gym_EventScript_LtSurgeRematchDeclined
-	goto_if_set FLAG_E4_ROUND2_CLEARED, VermilionCity_Gym_EventScript_LtSurgeRematch3
-	goto_if_set FLAG_E4_REMATCH_CLEARED, VermilionCity_Gym_EventScript_LtSurgeRematchChoice
-	goto VermilionCity_Gym_EventScript_LtSurgeRematch2
+@ Jason 2026-12-09: rematch any time after the first Champion win; every time ask KANTO team (yes) or MIXED team (no).
+@ Both scale to the current level cap. Nothing here gates the League or sets a flag another system reads.
+	msgbox VermilionCity_Gym_Text_LtSurgeRematchChoice, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, VermilionCity_Gym_EventScript_LtSurgeRematchMixed
 	cleartrainerflag TRAINER_LEADER_LT_SURGE_REMATCH
 	trainerbattle_no_intro TRAINER_LEADER_LT_SURGE_REMATCH, VermilionCity_Gym_Text_LtSurgeRematchDefeat
-	setflag FLAG_KANTO_REMATCH_LT_SURGE
-	setflag FLAG_TIER_KANTO_3_G12
 	msgbox VermilionCity_Gym_Text_LtSurgeRematchPost
 	release
 	end
@@ -307,33 +306,9 @@ VermilionCity_Gym_EventScript_LtSurgeRematchDeclined::
 	release
 	end
 
-VermilionCity_Gym_EventScript_LtSurgeRematch2::
-	cleartrainerflag TRAINER_LEADER_LT_SURGE_REMATCH2
-	trainerbattle_no_intro TRAINER_LEADER_LT_SURGE_REMATCH2, VermilionCity_Gym_Text_LtSurgeRematchDefeat
-	setflag FLAG_KANTO_REMATCH_LT_SURGE
-	setflag FLAG_TIER_KANTO_3_G12
-	msgbox VermilionCity_Gym_Text_LtSurgeRematchPost
-	release
-	end
-
-VermilionCity_Gym_EventScript_LtSurgeRematch3::
+VermilionCity_Gym_EventScript_LtSurgeRematchMixed::
 	cleartrainerflag TRAINER_LEADER_LT_SURGE_R3
 	trainerbattle_no_intro TRAINER_LEADER_LT_SURGE_R3, VermilionCity_Gym_Text_LtSurgeRematchDefeat
-	setflag FLAG_KANTO_REMATCH_LT_SURGE
-	setflag FLAG_TIER_KANTO_3_G123
-	msgbox VermilionCity_Gym_Text_LtSurgeRematchPost
-	release
-	end
-
-@ FRLG Legacy point 6: during the Johto phase, pick a Kanto-only (Tier 1) or
-@ mixed (Tier 2) team. Optional, non-gating.
-VermilionCity_Gym_EventScript_LtSurgeRematchChoice::
-	msgbox VermilionCity_Gym_Text_LtSurgeRematchChoice, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, NO, VermilionCity_Gym_EventScript_LtSurgeRematch2
-	cleartrainerflag TRAINER_LEADER_LT_SURGE_REMATCH
-	trainerbattle_no_intro TRAINER_LEADER_LT_SURGE_REMATCH, VermilionCity_Gym_Text_LtSurgeRematchDefeat
-	setflag FLAG_KANTO_REMATCH_LT_SURGE
-	setflag FLAG_TIER_KANTO_3_G12
 	msgbox VermilionCity_Gym_Text_LtSurgeRematchPost
 	release
 	end

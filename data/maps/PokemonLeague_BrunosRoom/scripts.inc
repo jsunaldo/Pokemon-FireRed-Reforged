@@ -20,7 +20,6 @@ PokemonLeague_BrunosRoom_OnResume::
 
 PokemonLeague_BrunosRoom_OnLoad::
 	call_if_set FLAG_DEFEATED_BRUNO, PokemonLeague_BrunosRoom_EventScript_SetDoorOpen
-	call_if_set FLAG_E4_ROUND2_CLEARED, PokemonLeague_BrunosRoom_EventScript_SetDoorOpen
 	call_if_eq VAR_MAP_SCENE_POKEMON_LEAGUE, 2, PokemonLeague_BrunosRoom_EventScript_CloseEntry
 	end
 
@@ -135,7 +134,6 @@ PokemonLeague_BrunosRoom_EventScript_SetR2Gfx::
 	return
 
 PokemonLeague_BrunosRoom_EventScript_Round2::
-	goto_if_set FLAG_E4_ROUND2_CLEARED, PokemonLeague_BrunosRoom_EventScript_R2Cleared
 	goto_if_set FLAG_DEFEATED_BRUNO, PokemonLeague_BrunosRoom_EventScript_R2PostBattle
 	msgbox PokemonLeague_BrunosRoom_Text_R2Intro
 	setflag FLAG_TEMP_3
@@ -150,10 +148,5 @@ PokemonLeague_BrunosRoom_EventScript_Round2::
 
 PokemonLeague_BrunosRoom_EventScript_R2PostBattle::
 	msgbox PokemonLeague_BrunosRoom_Text_R2PostBattle
-	release
-	end
-
-PokemonLeague_BrunosRoom_EventScript_R2Cleared::
-	msgbox PokemonLeague_BrunosRoom_Text_R2Cleared
 	release
 	end
