@@ -7,6 +7,7 @@
 #include "overworld.h"
 #include "party_menu.h"
 #include "pokedex.h"
+#include "random.h"
 #include "randomizer.h"
 #include "johto_core.h"
 #include "constants/flags.h"
@@ -180,6 +181,33 @@ u8 ScriptGiveEgg(u16 species)
     isEgg = TRUE;
     SetMonData(mon, MON_DATA_IS_EGG, &isEgg);
 
+    sentToPc = GiveMonToPlayer(mon);
+    Free(mon);
+    return sentToPc;
+}
+
+// Route 34 ODD EGG (Crystal): a random baby from the 7-species pool, ~1 in 7 shiny.
+// Shiny = keep the random low half of the personality (gender/nature/ability) and pick the high half so the shiny value is < SHINY_ODDS.
+u8 ScriptGiveOddEgg(void)
+{
+    static const u16 sOddEggPool[] = {
+        SPECIES_PICHU, SPECIES_CLEFFA, SPECIES_IGGLYBUFF, SPECIES_SMOOCHUM,
+        SPECIES_MAGBY, SPECIES_ELEKID, SPECIES_TYROGUE,
+    };
+    struct Pokemon *mon = AllocZeroed(sizeof(struct Pokemon));
+    u16 species = sOddEggPool[Random() % ARRAY_COUNT(sOddEggPool)];
+    u32 personality = Random32();
+    u32 otId = gSaveBlock2Ptr->playerTrainerId[0] | (gSaveBlock2Ptr->playerTrainerId[1] << 8)
+             | (gSaveBlock2Ptr->playerTrainerId[2] << 16) | ((u32)gSaveBlock2Ptr->playerTrainerId[3] << 24);
+    bool8 sentToPc;
+
+    species = Randomizer_MapSpeciesAt(species, RCAT_GIFT, Randomizer_LocationKey() | 0x8000 | species);
+    if (Random() % 7 == 0)
+    {
+        u16 hi = (HIHALF(otId) ^ LOHALF(otId) ^ LOHALF(personality)) ^ (Random() % SHINY_ODDS);
+        personality = (personality & 0xFFFF) | ((u32)hi << 16);
+    }
+    CreateEggFixedPersonality(mon, species, TRUE, TRUE, personality);
     sentToPc = GiveMonToPlayer(mon);
     Free(mon);
     return sentToPc;

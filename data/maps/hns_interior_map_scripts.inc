@@ -135,6 +135,7 @@
 	.include "data/maps/Route30_MrPokemonsHouse/scripts.inc"
 	.include "data/maps/Route32_PokemonCenter/scripts.inc"
 	.include "data/maps/Route34_DayCare/scripts.inc"
+	.include "data/maps/Route34_OddEggHouse/scripts.inc"
 	.include "data/maps/Route39_Barn/scripts.inc"
 	.include "data/maps/Route39_FarmHouse/scripts.inc"
 	.include "data/maps/RuinsOfAlph_B1F/scripts.inc"

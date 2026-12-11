@@ -2282,6 +2282,7 @@
 #define FLAG_TALKED_TO_FARMER_ABOUT_MOOMOO   FLAG_EXT_GENERAL(2032) // the farmer explained the sick MILTANK (lets you feed her)
 #define FLAG_GOT_TM_FROM_MOOMOO_FARM         FLAG_EXT_GENERAL(2033) // the farmer's wife gave TM44 REST (Crystal gave TM13 SNORE; no Snore TM here)
 // v3 Union Cave B2F Lapras (branch v3-lapras): always in the water, no weekday check
+#define FLAG_JOHTO_GOT_ODD_EGG               FLAG_EXT_GENERAL(2035) // Route 34 house: old man gave the ODD EGG (random baby)
 #define FLAG_FOUGHT_UNION_LAPRAS             FLAG_EXT_GENERAL(2034) // LAPRAS was knocked out or caught (it never returns); running leaves it in the water
 // v3 scene restores (sceneB): FLAG_EXT_GENERAL(1730)..(1759) are ours
 #define FLAG_ITEM_DRAGONS_DEN_DRAGON_FANG  FLAG_EXT_GENERAL(1730) // Dragon's Den item ball

@@ -1084,7 +1084,14 @@ static void _GiveEggFromDaycare(struct DayCare *daycare)
     RemoveEggFromDayCare(daycare);
 }
 
+void CreateEggFixedPersonality(struct Pokemon *mon, u16 species, bool8 setHotSpringsLocation, bool8 hasFixedPersonality, u32 personality);
+
 void CreateEgg(struct Pokemon *mon, u16 species, bool8 setHotSpringsLocation)
+{
+    CreateEggFixedPersonality(mon, species, setHotSpringsLocation, FALSE, 0);
+}
+
+void CreateEggFixedPersonality(struct Pokemon *mon, u16 species, bool8 setHotSpringsLocation, bool8 hasFixedPersonality, u32 personality)
 {
     u8 metLevel;
     u16 ball;
@@ -1092,7 +1099,7 @@ void CreateEgg(struct Pokemon *mon, u16 species, bool8 setHotSpringsLocation)
     u8 metLocation;
     u8 isEgg;
 
-    CreateMon(mon, species, EGG_HATCH_LEVEL, USE_RANDOM_IVS, FALSE, 0, OT_ID_PLAYER_ID, 0);
+    CreateMon(mon, species, EGG_HATCH_LEVEL, USE_RANDOM_IVS, hasFixedPersonality, personality, OT_ID_PLAYER_ID, 0);
     metLevel = 0;
     ball = ITEM_POKE_BALL;
     language = LANGUAGE_JAPANESE;

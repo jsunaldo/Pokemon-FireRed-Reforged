@@ -279,6 +279,13 @@
       "elevation": 0,
       "dest_map": "MAP_ROUTE34_DAY_CARE",
       "dest_warp_id": "0"
+    },
+    {
+      "x": 23,
+      "y": 50,
+      "elevation": 0,
+      "dest_map": "MAP_ROUTE34_ODD_EGG_HOUSE",
+      "dest_warp_id": "0"
     }
   ]
 }
