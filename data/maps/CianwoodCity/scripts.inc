@@ -100,3 +100,14 @@ CianwoodCity_EventScript_CaveSign::
 CianwoodCity_Text_Safari:
 	.string "CLIFF EDGE CAVE\n"
 	.string "Road to the SAFARI ZONE.$"
+
+@ HGSS teacher on the beach: islands hint (Jason OK 2026-12-11)
+CianwoodCity_EventScript_Teacher::
+	msgbox CianwoodCity_Text_Teacher, MSGBOX_NPC
+	end
+
+CianwoodCity_Text_Teacher:
+	.string "There are several islands between\n"
+	.string "here and OLIVINE.\p"
+	.string "A mythical sea creature supposedly\n"
+	.string "lives there.$"
