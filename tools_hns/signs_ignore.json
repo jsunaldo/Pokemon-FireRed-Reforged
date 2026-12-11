@@ -1,0 +1,177 @@
+{
+ "_doc": "check_signs.py allowlist. ignore_maps: Crystal maps skipped entirely. ignore_signs: individual Crystal sign labels with the reason ours has no matching sign. name_map: Crystal map -> our map(s) when names differ.",
+ "name_map": {
+  "MahoganyTown": [
+   "Mahoganytown"
+  ],
+  "Route26": [
+   "Route26",
+   "Route26North"
+  ],
+  "RuinsOfAlphOutside": [
+   "RuinsOfAlph_Outside"
+  ],
+  "SilverCaveOutside": [
+   "MtSilver_Outside"
+  ],
+  "NationalPark": [
+   "NationalPark_Normal"
+  ],
+  "NationalParkBugContest": [
+   "NationalPark_BugContest"
+  ]
+ },
+ "ignore_maps": {
+  "PalletTown": "Kanto map: Crystal Kanto maps are not ours to change (our Kanto is the FireRed layout)",
+  "PewterCity": "Kanto map: Crystal Kanto maps are not ours to change (our Kanto is the FireRed layout)",
+  "CeruleanCity": "Kanto map: Crystal Kanto maps are not ours to change (our Kanto is the FireRed layout)",
+  "CeladonCity": "Kanto map: Crystal Kanto maps are not ours to change (our Kanto is the FireRed layout)",
+  "CinnabarIsland": "Kanto map: Crystal Kanto maps are not ours to change (our Kanto is the FireRed layout)",
+  "FuchsiaCity": "Kanto map: Crystal Kanto maps are not ours to change (our Kanto is the FireRed layout)",
+  "LavenderTown": "Kanto map: Crystal Kanto maps are not ours to change (our Kanto is the FireRed layout)",
+  "SaffronCity": "Kanto map: Crystal Kanto maps are not ours to change (our Kanto is the FireRed layout)",
+  "VermilionCity": "Kanto map: Crystal Kanto maps are not ours to change (our Kanto is the FireRed layout)",
+  "ViridianCity": "Kanto map: Crystal Kanto maps are not ours to change (our Kanto is the FireRed layout)",
+  "Route1": "Kanto map: Crystal Kanto maps are not ours to change (our Kanto is the FireRed layout)",
+  "Route2": "Kanto map: Crystal Kanto maps are not ours to change (our Kanto is the FireRed layout)",
+  "Route3": "Kanto map: Crystal Kanto maps are not ours to change (our Kanto is the FireRed layout)",
+  "Route4": "Kanto map: Crystal Kanto maps are not ours to change (our Kanto is the FireRed layout)",
+  "Route5": "Kanto map: Crystal Kanto maps are not ours to change (our Kanto is the FireRed layout)",
+  "Route6": "Kanto map: Crystal Kanto maps are not ours to change (our Kanto is the FireRed layout)",
+  "Route7": "Kanto map: Crystal Kanto maps are not ours to change (our Kanto is the FireRed layout)",
+  "Route8": "Kanto map: Crystal Kanto maps are not ours to change (our Kanto is the FireRed layout)",
+  "Route9": "Kanto map: Crystal Kanto maps are not ours to change (our Kanto is the FireRed layout)",
+  "Route10North": "Kanto map: Crystal Kanto maps are not ours to change (our Kanto is the FireRed layout)",
+  "Route10South": "Kanto map: Crystal Kanto maps are not ours to change (our Kanto is the FireRed layout)",
+  "Route11": "Kanto map: Crystal Kanto maps are not ours to change (our Kanto is the FireRed layout)",
+  "Route12": "Kanto map: Crystal Kanto maps are not ours to change (our Kanto is the FireRed layout)",
+  "Route13": "Kanto map: Crystal Kanto maps are not ours to change (our Kanto is the FireRed layout)",
+  "Route15": "Kanto map: Crystal Kanto maps are not ours to change (our Kanto is the FireRed layout)",
+  "Route16": "Kanto map: Crystal Kanto maps are not ours to change (our Kanto is the FireRed layout)",
+  "Route18": "Kanto map: Crystal Kanto maps are not ours to change (our Kanto is the FireRed layout)",
+  "Route19": "Kanto map: Crystal Kanto maps are not ours to change (our Kanto is the FireRed layout)",
+  "Route20": "Kanto map: Crystal Kanto maps are not ours to change (our Kanto is the FireRed layout)",
+  "Route22": "Kanto map: Crystal Kanto maps are not ours to change (our Kanto is the FireRed layout)",
+  "Route23": "Kanto map: Crystal Kanto maps are not ours to change (our Kanto is the FireRed layout)",
+  "Route25": "Kanto map: Crystal Kanto maps are not ours to change (our Kanto is the FireRed layout)",
+  "MountMoonSquare": "Kanto map: Crystal Kanto maps are not ours to change (our Kanto is the FireRed layout)",
+  "BattleTower1F": "indoor map (Battle Tower)",
+  "DragonsDenB1F": "indoor map",
+  "FightingDojo": "indoor map (Kanto)",
+  "GoldenrodUnderground": "indoor map",
+  "LavRadioTower1F": "indoor map (Kanto)",
+  "Pokecenter2F": "indoor map",
+  "PokemonFanClub": "indoor map (Kanto)",
+  "RadioTower1F": "indoor map",
+  "RadioTower2F": "indoor map",
+  "RadioTower3F": "indoor map",
+  "RadioTower4F": "indoor map",
+  "RadioTower5F": "indoor map",
+  "TrainerHouse1F": "indoor map (Kanto)",
+  "Route35NationalParkGate": "indoor map (gate)",
+  "Route36NationalParkGate": "indoor map (gate)",
+  "BattleTowerOutside": "Battle Tower is not in this hack; no outdoor Battle Tower map"
+ },
+ "ignore_signs": [
+  {
+   "map": "AzaleaTown",
+   "sign": "AzaleaTownPokecenterSign",
+   "reason": "Pokecenter/Mart sign: our building art already shows PC / MART"
+  },
+  {
+   "map": "AzaleaTown",
+   "sign": "AzaleaTownMartSign",
+   "reason": "Pokecenter/Mart sign: our building art already shows PC / MART"
+  },
+  {
+   "map": "BlackthornCity",
+   "sign": "BlackthornCityMartSign",
+   "reason": "Pokecenter/Mart sign: our building art already shows PC / MART"
+  },
+  {
+   "map": "BlackthornCity",
+   "sign": "BlackthornCityPokecenterSign",
+   "reason": "Pokecenter/Mart sign: our building art already shows PC / MART"
+  },
+  {
+   "map": "CherrygroveCity",
+   "sign": "CherrygroveCityMartSign",
+   "reason": "Pokecenter/Mart sign: our building art already shows PC / MART"
+  },
+  {
+   "map": "CherrygroveCity",
+   "sign": "CherrygroveCityPokecenterSign",
+   "reason": "Pokecenter/Mart sign: our building art already shows PC / MART"
+  },
+  {
+   "map": "CianwoodCity",
+   "sign": "CianwoodPokecenterSign",
+   "reason": "Pokecenter/Mart sign: our building art already shows PC / MART"
+  },
+  {
+   "map": "EcruteakCity",
+   "sign": "EcruteakCityPokecenterSign",
+   "reason": "Pokecenter/Mart sign: our building art already shows PC / MART"
+  },
+  {
+   "map": "EcruteakCity",
+   "sign": "EcruteakCityMartSign",
+   "reason": "Pokecenter/Mart sign: our building art already shows PC / MART"
+  },
+  {
+   "map": "MahoganyTown",
+   "sign": "MahoganyTownPokecenterSign",
+   "reason": "Pokecenter/Mart sign: our building art already shows PC / MART"
+  },
+  {
+   "map": "OlivineCity",
+   "sign": "OlivineCityBattleTowerSign",
+   "reason": "Battle Tower is not in this hack"
+  },
+  {
+   "map": "OlivineCity",
+   "sign": "OlivineCityPokecenterSign",
+   "reason": "Pokecenter/Mart sign: our building art already shows PC / MART"
+  },
+  {
+   "map": "OlivineCity",
+   "sign": "OlivineCityMartSign",
+   "reason": "Pokecenter/Mart sign: our building art already shows PC / MART"
+  },
+  {
+   "map": "Route32",
+   "sign": "Route32PokecenterSign",
+   "reason": "Pokecenter/Mart sign: our building art already shows PC / MART"
+  },
+  {
+   "map": "SilverCaveOutside",
+   "sign": "MtSilverPokecenterSign",
+   "reason": "Pokecenter/Mart sign: our building art already shows PC / MART"
+  },
+  {
+   "map": "VioletCity",
+   "sign": "VioletCityPokecenterSign",
+   "reason": "Pokecenter/Mart sign: our building art already shows PC / MART"
+  },
+  {
+   "map": "VioletCity",
+   "sign": "VioletCityMartSign",
+   "reason": "Pokecenter/Mart sign: our building art already shows PC / MART"
+  },
+  {
+   "map": "CianwoodCity",
+   "sign": "CianwoodPhotoStudioSign",
+   "reason": "No Photo Studio building exists on our Cianwood map (only 3 houses, a pharmacy shop, gym, Pokecenter)"
+  },
+  {
+   "map": "CianwoodCity",
+   "sign": "CianwoodPokeSeerSign",
+   "reason": "No Poke Seer's house on our Cianwood map; the top-left house is an unrelated hermit's house, so a 'POKE SEER AHEAD' sign would be false"
+  },
+  {
+   "map": "EcruteakCity",
+   "sign": "TinTowerSign",
+   "reason": "Tin Tower is not on our Ecruteak map; it is reached via the Barrier Station (EcruteakCity_EventScript_OfficeSign) and the separate BellchimeTrail map"
+  }
+ ]
+}

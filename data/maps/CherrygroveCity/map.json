@@ -74,6 +74,14 @@
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "CherryGroveCity_EventScript_Sign"
+    },
+    {
+      "type": "sign",
+      "x": 39,
+      "y": 14,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "CherrygroveCity_EventScript_GuideGentSign"
     }
   ],
   "coord_events": [],

@@ -69,3 +69,10 @@ CherrygroveCity_Text_CitySign:
 	.string "CHERRYGROVE CITY\p"
 	.string "The City of Cute, Fragrant\n"
 	.string "Flowers$"
+
+CherrygroveCity_EventScript_GuideGentSign::
+	msgbox CherrygroveCity_Text_GuideGentSign, MSGBOX_SIGN
+	end
+
+CherrygroveCity_Text_GuideGentSign:
+	.string "GUIDE GENT'S HOUSE$"

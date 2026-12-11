@@ -224,6 +224,14 @@
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "GoldenrodCity_EventScript_SignDept"
+    },
+    {
+      "type": "sign",
+      "x": 36,
+      "y": 25,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "GoldenrodCity_EventScript_CitySign"
     }
   ],
   "coord_events": [],

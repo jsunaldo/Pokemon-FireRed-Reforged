@@ -281,3 +281,12 @@ GoldenrodCity_EventScript_SignDept::
 GoldenrodCity_Text_DeptStoreSign:
 	.string "Full Selection of POKéMON Goods!\p"
 	.string "GOLDENROD CITY DEPT.STORE$"
+
+GoldenrodCity_EventScript_CitySign::
+	msgbox GoldenrodCity_Text_CitySign, MSGBOX_SIGN
+	end
+
+GoldenrodCity_Text_CitySign:
+	.string "GOLDENROD CITY\p"
+	.string "The Festive City\n"
+	.string "of Opulent Charm$"

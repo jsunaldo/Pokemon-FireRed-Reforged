@@ -90,3 +90,12 @@ Route40_Text_Woman1:
 	.string "Although you can't see it from here,\n"
 	.string "CIANWOOD is across the sea.$"
 @ ---- v3-npc END ----
+
+Route40_EventScript_Sign::
+	msgbox Route40_Text_Sign, MSGBOX_SIGN
+	end
+
+Route40_Text_Sign:
+	.string "ROUTE 40\p"
+	.string "CIANWOOD CITY -\n"
+	.string "OLIVINE CITY$"

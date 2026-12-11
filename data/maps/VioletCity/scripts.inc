@@ -381,3 +381,29 @@ VioletCity_Text_Juggler_BagFull:
 	.string "Make some room and come back.\n"
 	.string "I keep ya SHARD safe, yah.$"
 @ ---- v3-npc END ----
+
+VioletCity_EventScript_TownSign::
+	msgbox VioletCity_Text_TownSign, MSGBOX_SIGN
+	end
+
+VioletCity_Text_TownSign:
+	.string "VIOLET CITY\p"
+	.string "The City of\n"
+	.string "Nostalgic Scents$"
+
+VioletCity_EventScript_SproutTowerSign::
+	msgbox VioletCity_Text_SproutTowerSign, MSGBOX_SIGN
+	end
+
+VioletCity_Text_SproutTowerSign:
+	.string "SPROUT TOWER\p"
+	.string "Experience the\n"
+	.string "Way of POKéMON$"
+
+VioletCity_EventScript_AcademySign::
+	msgbox VioletCity_Text_AcademySign, MSGBOX_SIGN
+	end
+
+VioletCity_Text_AcademySign:
+	.string "EARL'S POKéMON\n"
+	.string "ACADEMY$"
