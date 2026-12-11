@@ -354,13 +354,50 @@ static bool8 IsInTanobyChamber(void)
     return TRUE;
 }
 
-static void GenerateWildMon(u16 species, u8 level, u8 slot, u8 area)
+// Ruins of Alph (Crystal): the wild Unown letters unlock in groups as the four chamber puzzles are solved
+// (Kabuto A-K, Omanyte L-R, Aerodactyl S-W, Ho-Oh X-Z plus ! and ?).  Nothing solved = no Unown encounter at all.
+static u32 GetAlphUnlockedUnownMask(void)
+{
+    u32 mask = 0;
+    if (FlagGet(FLAG_SOLVED_KABUTO_PUZZLE))
+        mask |= 0x07FF;                  // A..K  (bits 0-10)
+    if (FlagGet(FLAG_SOLVED_OMANYTE_PUZZLE))
+        mask |= 0x7F << 11;              // L..R  (bits 11-17)
+    if (FlagGet(FLAG_SOLVED_AERODACTYL_PUZZLE))
+        mask |= 0x1F << 18;              // S..W  (bits 18-22)
+    if (FlagGet(FLAG_SOLVED_HOOH_PUZZLE))
+        mask |= 0x1F << 23;              // X, Y, Z, !, ?  (bits 23-27)
+    return mask;
+}
+
+static bool8 IsInAlphWildMap(void)
+{
+    return (gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_RUINS_OF_ALPH_B1F)
+         && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_RUINS_OF_ALPH_B1F))
+        || (gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_RUINS_OF_ALPH_OUTSIDE)
+         && gSaveBlock1Ptr->location.mapNum == MAP_NUM(MAP_RUINS_OF_ALPH_OUTSIDE));
+}
+
+static bool8 GenerateWildMon(u16 species, u8 level, u8 slot, u8 area)
 {
     u32 personality;
     s8 chamber;
     species = Randomizer_MapSpeciesAt(species, RCAT_WILD, Randomizer_LocationKey() | ((u32)area << 8) | slot);
+    if (species == SPECIES_UNOWN && IsInAlphWildMap() && GetAlphUnlockedUnownMask() == 0)
+        return FALSE;
     ZeroEnemyPartyMons();
-    if (species != SPECIES_UNOWN || !IsInTanobyChamber())
+    if (species == SPECIES_UNOWN && IsInAlphWildMap())
+    {
+        u32 mask = GetAlphUnlockedUnownMask();
+        u8 tries = 0;
+        do
+        {
+            personality = (Random() << 16) | Random();
+            tries++;
+        } while (!(mask & (1u << GET_UNOWN_LETTER(personality))) && tries < 250);
+        CreateMon(&gEnemyParty[0], species, level, USE_RANDOM_IVS, TRUE, personality, FALSE, 0);
+    }
+    else if (species != SPECIES_UNOWN || !IsInTanobyChamber())
     {
         CreateMonWithNature(&gEnemyParty[0], species, level, USE_RANDOM_IVS, Random() % NUM_NATURES);
     }
@@ -370,6 +407,7 @@ static void GenerateWildMon(u16 species, u8 level, u8 slot, u8 area)
         personality = GenerateUnownPersonalityByLetter(sUnownLetterSlots[chamber][slot]);
         CreateMon(&gEnemyParty[0], species, level, USE_RANDOM_IVS, TRUE, personality, FALSE, 0);
     }
+    return TRUE;
 }
 
 // v3 Tanoby upgrade: bitmask (bit = letter index) of the Unown forms that live in chamber 0 (Monean) .. 6 (Viapois).
@@ -436,8 +474,7 @@ static bool8 TryGenerateWildMon(const struct WildPokemonInfo * info, u8 area, u8
     {
         return FALSE;
     }
-    GenerateWildMon(info->wildPokemon[slot].species, level, slot, area);
-    return TRUE;
+    return GenerateWildMon(info->wildPokemon[slot].species, level, slot, area);
 }
 
 static u16 GenerateFishingEncounter(const struct WildPokemonInfo * info, u8 rod)
@@ -630,7 +667,8 @@ bool8 SweetScentWildEncounter(void)
             if (gWildMonHeaders[headerId].landMonsInfo == NULL)
                 return FALSE;
 
-            TryGenerateWildMon(gWildMonHeaders[headerId].landMonsInfo, WILD_AREA_LAND, 0);
+            if (TryGenerateWildMon(gWildMonHeaders[headerId].landMonsInfo, WILD_AREA_LAND, 0) == FALSE)
+                return FALSE;
 
             StartWildBattle();
             return TRUE;
@@ -646,7 +684,8 @@ bool8 SweetScentWildEncounter(void)
             if (gWildMonHeaders[headerId].waterMonsInfo == NULL)
                 return FALSE;
 
-            TryGenerateWildMon(gWildMonHeaders[headerId].waterMonsInfo, WILD_AREA_WATER, 0);
+            if (TryGenerateWildMon(gWildMonHeaders[headerId].waterMonsInfo, WILD_AREA_WATER, 0) == FALSE)
+                return FALSE;
             StartWildBattle();
             return TRUE;
         }

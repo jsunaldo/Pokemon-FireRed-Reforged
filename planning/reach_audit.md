@@ -13,7 +13,7 @@ hop ledges + Surf) gives: Kabuto, Ho-Oh, Omanyte, Inner Chamber, Research Center
 | (28,11) Kabuto chamber | foot | foot | foot |
 | (5,23) Ho-Oh chamber | foot | only via Union Cave west door | foot (new gap, row 26) |
 | (7,40) Omanyte chamber | foot | only via Union Cave south door | foot (new path x=4) |
-| (34,42) Aerodactyl chamber | Surf | Surf (south pond) | foot **and** Surf (deviation: see below) |
+| (34,42) Aerodactyl chamber | Surf | Surf (south pond) | Surf only (v3-alph2, step A below) |
 | (21,21) Inner Chamber stairs | foot | foot | foot |
 | (36,16) Research Center | foot | foot | foot |
 | (13,25) Union Cave west door | foot | not reachable from the gates | foot |
@@ -25,9 +25,10 @@ Edits (existing metatiles only, `tools_hns/alph_outside_fix.py`, idempotent):
 * S: the sealed elevation-4 rock patch (3..5,35..38) becomes a 1-wide sand path x=4 from the grass down to the Omanyte hut's front yard, side walls re-edged.
 * T: (14,39),(15,39) gap in the terrace ledge line so the south Union Cave door can be walked to.
 
-Deviation from Crystal: the Omanyte path enters the south region from above, and every part of that region (including the Aerodactyl hut) is connected by the terrace
-ledges and the bottom corridor, so Aerodactyl is now also reachable on foot; the Surf route over the pond still works.  Sealing the east end would need ~8 more edits
-(the ledge column x=22 and the (9,43) hop); reported rather than done.
+* A (v3-alph2): Aerodactyl is Surf-only again.  The raised Omanyte yard / terrace hopped down the x=22 ledge column onto the pond's south shore and the bottom corridor.
+  A 2-wide stack of the map's own pine trees (x=22..23, y 38..45, the east-border 2x2 tree blocks, no new metatiles) now closes it.  The west half of the corridor stays
+  reachable by hopping (row 42 ledges, (9,43), (8,44)); everything east (south shore, Aerodactyl hut) needs Surf from the pond's north shore.  `check_reach.py` needs no
+  ignore entry (the door is still reached, by Surf).  Foot: Kabuto, Ho-Oh, Omanyte, Inner Chamber, Research Center and both Union Cave doors from the gates; Aerodactyl: none.
 
 ## B. `tools_hns/check_reach.py` (exit 1 on REAL, ignore file `tools_hns/reach_ignore.json`)
 
@@ -42,7 +43,7 @@ engine elevation rule; Hoenn: strict FRLG warp-tile rule + gym puzzle states).  
   door (9,2), Regi / Trick House / Sky Pillar puzzles), and `reached only from an arrival nothing targets`.
 * Sanity: against the original Alph layout the tool reports Alph warps 2, 3, 7, 8 as MAYBE; after the fix none.
 
-Emulator (mGBA, scratchpad/alphout/shots): from the Gate 32 side every door except Aerodactyl was walked to and entered (Kabuto, Ho-Oh, Omanyte, Inner Chamber, Research Center, both Union Cave doors); Aerodactyl walked from the Omanyte yard (36 steps incl. ledge hops) and entered.
+Emulator (mGBA): every door except Aerodactyl walked to and entered from the Gate 32 side; v3-alph2: Aerodactyl entered only after Surfing the south pond.
 
 Not owned by this branch and not touched: `RuinsOfAlph_PuzzleAndRewardChambers`, `Route28` (no REAL on either).
 

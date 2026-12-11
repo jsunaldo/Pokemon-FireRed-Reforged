@@ -319,6 +319,7 @@
 #define TRAINER_CLASS_NURSE               107 // FRLG Legacy: secret NURSE JOY fight
 #define TRAINER_CLASS_OFFICER             108 // FRLG Legacy: secret OFFICER JENNY fight
 #define TRAINER_CLASS_SAGE                109 // Reforged: Crystal/HnS SAGE (Sprout Tower, Ecruteak Gym)
+#define TRAINER_CLASS_MYSTICAL_MAN        110 // Reforged: Crystal MYSTICALMAN (Eusine)
 
 #define FACILITY_CLASS_AQUA_LEADER_ARCHIE     0
 #define FACILITY_CLASS_AQUA_GRUNT_M           1
