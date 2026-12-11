@@ -38,6 +38,16 @@
       "flag": "FLAG_JHID_TINTOWER_5F_01",
       "quantity": 1,
       "underfoot": false
+    },
+    {
+      "type": "hidden_item",
+      "x": 15,
+      "y": 16,
+      "elevation": 3,
+      "item": "ITEM_FULL_RESTORE",
+      "flag": "FLAG_JHID_TINTOWER_5F_02",
+      "quantity": 1,
+      "underfoot": false
     }
   ],
   "coord_events": [],

@@ -1957,6 +1957,7 @@
 #define FLAG_JITEM_TINTOWER_4F_02                    FLAG_EXT_GENERAL(579)
 #define FLAG_JHID_TINTOWER_4F_01                     FLAG_EXT_GENERAL(580)
 #define FLAG_JHID_TINTOWER_5F_01                     FLAG_EXT_GENERAL(581)
+#define FLAG_JHID_TINTOWER_5F_02                     FLAG_EXT_GENERAL(1659) // hidden FULL_RESTORE (Crystal TinTower5F 16,14), beside the east 4F ladder
 #define FLAG_JITEM_TINTOWER_6F_01                    FLAG_EXT_GENERAL(582)
 #define FLAG_JITEM_TINTOWER_8F_01                    FLAG_EXT_GENERAL(583)
 #define FLAG_JITEM_TINTOWER_8F_02                    FLAG_EXT_GENERAL(584)
