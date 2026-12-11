@@ -1771,6 +1771,21 @@ static void MigrateRoute28(void)
         ContinueAtTile(MAP_ROUTE28, x < 34 ? 7 : 32, x < 34 ? 8 : 11);
 }
 
+// v3 crymap: Route 38 (52x50 -> 40x18) and Route 39 (40x54 -> 20x36) were rebuilt to Crystal's shape. A save made on either old map
+// continues once in front of the Ecruteak gate (Route 38) or the Moomoo farmhouse (Route 39).
+static void MigrateRoutes38And39(void)
+{
+    struct WarpData *loc = &gSaveBlock1Ptr->location;
+
+    if (FlagGet(FLAG_ROUTE38_39_CRYSTAL_MIGRATED))
+        return;
+    FlagSet(FLAG_ROUTE38_39_CRYSTAL_MIGRATED);
+    if (loc->mapGroup == MAP_GROUP(MAP_ROUTE38) && loc->mapNum == MAP_NUM(MAP_ROUTE38))
+        ContinueAtTile(MAP_ROUTE38, 32, 8);
+    else if (loc->mapGroup == MAP_GROUP(MAP_ROUTE39) && loc->mapNum == MAP_NUM(MAP_ROUTE39))
+        ContinueAtTile(MAP_ROUTE39, 7, 4);
+}
+
 // The Entei chamber got lava pools: a save made standing on what is now lava continues at the chamber entrance.
 // Idempotent (a position inside a pool can no longer be saved), so it needs no flag.
 static void MigrateEnteiChamberLava(void)
@@ -1803,6 +1818,7 @@ static void RepairSavedLocation(void)
 
     MigrateSeamLayouts();
     MigrateRoute28();
+    MigrateRoutes38And39();
     MigrateEnteiChamberLava();
     if (IsWarpOnExistingMap(&gSaveBlock1Ptr->location))
         return;

@@ -153,6 +153,7 @@ void NewGameInitData(void)
     RunScriptImmediately(EventScript_ResetAllMapFlags);
     FlagSet(FLAG_SEAM_LAYOUT_MIGRATED);   // new saves already use the beta 65 Route 37/40/41 layouts
     FlagSet(FLAG_ROUTE28_CRYSTAL_MIGRATED);   // new saves already use the Crystal-shaped Route 28
+    FlagSet(FLAG_ROUTE38_39_CRYSTAL_MIGRATED);   // new saves already use the Crystal-shaped Routes 38/39
     if (gOakSpeechHardMode)
         FlagSet(FLAG_HARD_MODE);
     // Like FLAG_HARD_MODE: must be written after ClearSav1 wipes all vars.

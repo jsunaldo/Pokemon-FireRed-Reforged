@@ -1555,6 +1555,7 @@
 #define FLAG_EXT_GENERAL(n)         (FLAGS_EXT_START + (n))               // n = 0..2047
 #define FLAG_SEAM_LAYOUT_MIGRATED   FLAG_EXT_GENERAL(1690) // beta 65: save positions on Route 41 / Route 37 / Route 40 moved to the trimmed layouts (set on new game too)
 #define FLAG_ROUTE28_CRYSTAL_MIGRATED FLAG_EXT_GENERAL(1780) // v3 crymap: Route 28 rebuilt to Crystal's 40x18 layout; saves standing on old Route 28 move once to the matching new tile (set on new game too)
+#define FLAG_ROUTE38_39_CRYSTAL_MIGRATED FLAG_EXT_GENERAL(1864) // v3 crymap: Routes 38/39 rebuilt to Crystal (40x18 / 20x36); saves standing on the old maps continue once at the gate / farmhouse (set on new game too)
 #define FLAGS_EXT_GENERAL_END       (FLAGS_EXT_START + FLAGS_EXT_GENERAL_COUNT - 1) // 0x10FF
 #define TRAINER_FLAGS_EXT_START     (FLAGS_EXT_GENERAL_END + 1)           // 0x1100
 #define TRAINER_FLAGS_EXT_COUNT     1024
