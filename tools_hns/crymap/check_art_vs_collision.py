@@ -136,6 +136,9 @@ def tree_tops(ids, W, H, down):
     must have a CROWN tile there (map row 0 is exempt)."""
     tops = {20, 21, 26, 27, 28, 29, 30, 31}
     crown = {a for (a, b) in down if b in tops and a not in BODY_T}
+    # 715/716: gTileset_HnsCherrygroveCity cherry-tree trunk tiles that carry the forest tree's crown tip in their lower rows
+    # (verified at 4x zoom on CherrygroveCity (33..45,21): the pine tip is complete).  Not a cut.
+    crown |= {715, 716}
     out = []
     for y in range(1, H):
         for x in range(W):
