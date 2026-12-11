@@ -2,23 +2,23 @@ RuinsOfAlph_PuzzleAndRewardChambers_MapScripts::
 	.byte 0
 
 RuinsOfAlph_PuzzleAndRewardChambers_MapScript_HoohDescription::
-	msgbox RuinsOfAlph_PuzzleAndRewardChambers_Text_Hooh, MSGBOX_DEFAULT
+	msgbox RuinsOfAlph_PuzzleAndRewardChambers_Text_Hooh, MSGBOX_SIGN
 	end
 
 RuinsOfAlph_PuzzleAndRewardChambers_MapScript_KabutoDescripton::
-	msgbox RuinsOfAlph_PuzzleAndRewardChambers_Text_Kabuto, MSGBOX_DEFAULT
+	msgbox RuinsOfAlph_PuzzleAndRewardChambers_Text_Kabuto, MSGBOX_SIGN
 	end
 
 RuinsOfAlph_PuzzleAndRewardChambers_MapScript_OmanyteDescription::
-	msgbox RuinsOfAlph_PuzzleAndRewardChambers_Text_Omanyte, MSGBOX_DEFAULT
+	msgbox RuinsOfAlph_PuzzleAndRewardChambers_Text_Omanyte, MSGBOX_SIGN
 	end
 
 RuinsOfAlph_PuzzleAndRewardChambers_MapScript_AerodactylDescription::
-	msgbox RuinsOfAlph_PuzzleAndRewardChambers_Text_Aerodactyl, MSGBOX_DEFAULT
+	msgbox RuinsOfAlph_PuzzleAndRewardChambers_Text_Aerodactyl, MSGBOX_SIGN
 	end
 
 RuinsOfAlph_PuzzleAndRewardChambers_MapScript_StatueDescription::
-	msgbox RuinsOfAlph_PuzzleAndRewardChambers_Text_Statue, MSGBOX_DEFAULT
+	msgbox RuinsOfAlph_PuzzleAndRewardChambers_Text_Statue, MSGBOX_SIGN
 	end
 
 RuinsOfAlph_PuzzleAndRewardChambers_Text_Hooh:
