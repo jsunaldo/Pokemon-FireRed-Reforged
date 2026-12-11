@@ -18,6 +18,8 @@ import numpy as np
 import crylib as C
 
 WALK = {"floor", "tall", "door", "ice"}
+BUILDING_ART = {44, 45, 46, 47, 52, 53, 54, 55, 60, 61, 62, 63, 597, 604, 605, 612}      # primary-tileset building pieces (blue farmhouse roof, Ecruteak gate base): art is not water, collision is a wall
+FENCE_LINE = {244, 245}      # the thin vertical fence line tiles: a blocked cell whose art is a 2-px fence line on grass is a fence, not a walkable-looking wall
 
 
 def pixel_classes(cell):
@@ -80,9 +82,10 @@ def check(name, seam_threshold=6, with_seams=True):
             if (x, y) in ex: continue
             c, a = raw[y][x], arts[y][x]
             if c in ("door", "ledge"): continue
+            if (blocks[y * W + x] & 0x3FF) in BUILDING_ART: continue                       # blue roofs / gate base tiles read as water pixels
             if c == "tall" and a == "tree": continue                     # tall grass foliage is dark green: only rock / water art is wrong on a tall-grass cell
             if a in ("rock", "tree") and c in WALK: out.append((x, y, "SOLID-LOOKING WALKABLE", "art %s, collision %s, tile %d" % (a, c, blocks[y * W + x] & 0x3FF)))
-            elif a in ("grass", "sand") and c == "wall": out.append((x, y, "WALKABLE-LOOKING BLOCKED", "art %s, collision wall, tile %d" % (a, blocks[y * W + x] & 0x3FF)))
+            elif a in ("grass", "sand") and c == "wall" and (blocks[y * W + x] & 0x3FF) not in FENCE_LINE: out.append((x, y, "WALKABLE-LOOKING BLOCKED", "art %s, collision wall, tile %d" % (a, blocks[y * W + x] & 0x3FF)))
             elif a == "water" and c != "water": out.append((x, y, "WATER MISMATCH", "water art on %s cell, tile %d" % (c, blocks[y * W + x] & 0x3FF)))
             elif c == "water" and a != "water": out.append((x, y, "WATER MISMATCH", "water cell without water art (art %s), tile %d" % (a, blocks[y * W + x] & 0x3FF)))
     out += [f + () for f in tree_fragments([v & 0x3FF for v in blocks], W, H)] if with_seams else []

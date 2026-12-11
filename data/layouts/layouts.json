@@ -4666,8 +4666,8 @@
     {
       "id": "LAYOUT_ROUTE38",
       "name": "Route38_Layout",
-      "width": 52,
-      "height": 50,
+      "width": 40,
+      "height": 18,
       "border_width": 2,
       "border_height": 2,
       "primary_tileset": "gTileset_HnsJohtoGeneral",
@@ -4678,8 +4678,8 @@
     {
       "id": "LAYOUT_ROUTE39",
       "name": "Route39_Layout",
-      "width": 40,
-      "height": 54,
+      "width": 20,
+      "height": 36,
       "border_width": 2,
       "border_height": 2,
       "primary_tileset": "gTileset_HnsJohtoGeneral",
