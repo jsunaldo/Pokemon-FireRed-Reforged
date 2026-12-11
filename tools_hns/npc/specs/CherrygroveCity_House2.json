@@ -9,9 +9,27 @@
    "rx": 0,
    "ry": 0,
    "script": "CherrygroveCity_House2_EventScript_GuideGent"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_LASS",
+   "x": 8,
+   "y": 5,
+   "movement": "MOVEMENT_TYPE_FACE_LEFT",
+   "rx": 0,
+   "ry": 0,
+   "script": "CherrygroveCity_House2_EventScript_Lass"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_YOUNGSTER",
+   "x": 2,
+   "y": 3,
+   "movement": "MOVEMENT_TYPE_FACE_RIGHT",
+   "rx": 0,
+   "ry": 0,
+   "script": "CherrygroveCity_House2_EventScript_Youngster"
   }
  ],
- "asm": "\nCherrygroveCity_House2_EventScript_GuideGent::\n\tmsgbox CherrygroveCity_House2_Text_GuideGent, MSGBOX_NPC\n\tend\n\nCherrygroveCity_House2_Text_GuideGent:\n\t.string \"When I was a wee lad, I was a\\n\"\n\t.string \"hotshot trainer!\\p\"\n\t.string \"Here's a word of advice:\\n\"\n\t.string \"Catch lots of POKéMON!\\p\"\n\t.string \"Treat them all with kindness!$\"\n",
+ "asm": "\nCherrygroveCity_House2_EventScript_GuideGent::\n\tmsgbox CherrygroveCity_House2_Text_GuideGent, MSGBOX_NPC\n\tend\n\nCherrygroveCity_House2_Text_GuideGent:\n\t.string \"When I was a wee lad, I was a\\n\"\n\t.string \"hotshot trainer!\\p\"\n\t.string \"Here's a word of advice:\\n\"\n\t.string \"Catch lots of POKéMON!\\p\"\n\t.string \"Treat them all with kindness!$\"\n\n@ emptysweep BEGIN\n\nCherrygroveCity_House2_EventScript_Lass::\n\tmsgbox CherrygroveCity_House2_Text_Lass, MSGBOX_NPC\n\tend\n\nCherrygroveCity_House2_Text_Lass:\n\t.string \"POKéMON change?\\p\"\n\t.string \"I would be shocked if one did that!$\"\n\nCherrygroveCity_House2_EventScript_Youngster::\n\tmsgbox CherrygroveCity_House2_Text_Youngster, MSGBOX_NPC\n\tend\n\nCherrygroveCity_House2_Text_Youngster:\n\t.string \"POKéMON gain experience in battle\\n\"\n\t.string \"and change their form.$\"\n@ emptysweep END\n",
  "gifts": [],
  "skips": []
 }

@@ -1,0 +1,28 @@
+{
+ "map": "GoldenrodCity_RadioTower_3F",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_BALDING_MAN",
+   "x": 10,
+   "y": 8,
+   "movement": "MOVEMENT_TYPE_FACE_UP",
+   "rx": 0,
+   "ry": 0,
+   "script": "GoldenrodCity_RadioTower_3F_EventScript_SuperNerd",
+   "hide_flag": "FLAG_HIDE_RADIO_TOWER_CIVILIANS"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_GYM_GUY",
+   "x": 12,
+   "y": 11,
+   "movement": "MOVEMENT_TYPE_FACE_DOWN",
+   "rx": 0,
+   "ry": 0,
+   "script": "GoldenrodCity_RadioTower_3F_EventScript_GymGuide",
+   "hide_flag": "FLAG_HIDE_RADIO_TOWER_CIVILIANS"
+  }
+ ],
+ "asm": "\n@ emptysweep BEGIN\n\nGoldenrodCity_RadioTower_3F_EventScript_SuperNerd::\n\tmsgbox GoldenrodCity_RadioTower_3F_Text_SuperNerd, MSGBOX_NPC\n\tend\n\nGoldenrodCity_RadioTower_3F_Text_SuperNerd:\n\t.string \"We have recordings of the cries of\\n\"\n\t.string \"all POKéMON that have been found.\\p\"\n\t.string \"We must have about 200 kinds.$\"\n\nGoldenrodCity_RadioTower_3F_EventScript_GymGuide::\n\tmsgbox GoldenrodCity_RadioTower_3F_Text_GymGuide, MSGBOX_NPC\n\tend\n\nGoldenrodCity_RadioTower_3F_Text_GymGuide:\n\t.string \"To trainers, POKéMON are their\\n\"\n\t.string \"beloved partners.\\p\"\n\t.string \"It was terrible how TEAM ROCKET\\n\"\n\t.string \"tried to control POKéMON.$\"\n@ emptysweep END\n",
+ "gifts": [],
+ "skips": []
+}

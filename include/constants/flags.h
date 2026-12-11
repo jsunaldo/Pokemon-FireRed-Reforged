@@ -1742,12 +1742,14 @@
 // (57..63 spare)
 
 // v3.0 Johto cast (branch v3-johto-cast). Uses FLAG_EXT_GENERAL(28) .. FLAG_EXT_GENERAL(39) of the Johto core block.
-#define FLAG_CAST_GOLD_MET          FLAG_EXT_GENERAL(28)  // beaten Gold at least once (changes his lines)
+#define FLAG_CAST_GOLD_MET          FLAG_EXT_GENERAL(28)  // beaten Gold at least once (v3-gold: he has left New Bark = hide flag there, and he stands in the Mt. Silver Pokemon Center)
 #define FLAG_CAST_SILVER_MET        FLAG_EXT_GENERAL(29)  // beaten Silver at least once
 #define FLAG_CAST_ELM_MET           FLAG_EXT_GENERAL(30)  // beaten Prof. Elm at least once
-#define FLAG_CAST_GOLD_COOLDOWN     FLAG_EXT_GENERAL(31)  // set after a win, cleared by the map's OnTransition (any re-entry)
+#define FLAG_CAST_GOLD_COOLDOWN     FLAG_EXT_GENERAL(31)  // unused since v3-gold (Gold has no cooldown any more); id kept, do not reuse
 #define FLAG_CAST_SILVER_COOLDOWN   FLAG_EXT_GENERAL(32)
 #define FLAG_CAST_ELM_COOLDOWN      FLAG_EXT_GENERAL(33)
+#define FLAG_CAST_GOLD_SILVER_HIDE  FLAG_EXT_GENERAL(34)  // v3-gold: hides Gold in the Mt. Silver Pokemon Center (MtSilver_PokemonCenter_OnTransition sets it until FLAG_CAST_GOLD_MET)
+#define FLAG_CAST_GOLD_SILVER_MET   FLAG_EXT_GENERAL(35)  // v3-gold: has talked to Gold at Mt. Silver and accepted a rematch (first-time vs later lines)
 
 // Special Flags (Stored in EWRAM (sSpecialFlags, not in the SaveBlock)
 #define SPECIAL_FLAGS_START           0x4000
@@ -1758,17 +1760,6 @@
 
 #define FLAG_JOHTO_GOT_SHUCKLE      FLAG_EXT_GENERAL(1790) // Cianwood Mania's house: he left his SHUCKLE with you (pcnpc)
 #define FLAG_JOHTO_MANIA_DONE       FLAG_EXT_GENERAL(1791) // Mania told you to keep the SHUCKLE (simplified: no return/OT check)
-
-// ---- v3-npc flags (FLAG_EXT_GENERAL 256..383) BEGIN ----
-#define FLAG_JNPC_AZALEATOWN_HOUSE1_APPRENTICE       FLAG_EXT_GENERAL(256)
-#define FLAG_JNPC_CHERRYGROVE_FISHERMAN              FLAG_EXT_GENERAL(257)
-#define FLAG_JNPC_OLIVINEHOUSE3_FISHER               FLAG_EXT_GENERAL(258)
-#define FLAG_JNPC_ROUTE27_WOMAN                      FLAG_EXT_GENERAL(259)
-#define FLAG_JNPC_ROUTE28_CELEBRITY                  FLAG_EXT_GENERAL(260)
-#define FLAG_JNPC_ROUTE30_BERRYMAN                   FLAG_EXT_GENERAL(261)
-#define FLAG_JNPC_ROUTE32_ROAR                       FLAG_EXT_GENERAL(262)
-#define FLAG_JNPC_ROUTE39FARM_FARMERF                FLAG_EXT_GENERAL(263)
-// ---- v3-npc flags END ----
 
 // ---- v3-johto-items flags (FLAG_EXT_GENERAL 384..767) BEGIN ----
 #define FLAG_JITEM_VIOLETCITY_01                     FLAG_EXT_GENERAL(384)
@@ -1969,12 +1960,17 @@
 #define FLAG_JITEM_TINTOWER_4F_02                    FLAG_EXT_GENERAL(579)
 #define FLAG_JHID_TINTOWER_4F_01                     FLAG_EXT_GENERAL(580)
 #define FLAG_JHID_TINTOWER_5F_01                     FLAG_EXT_GENERAL(581)
+#define FLAG_JHID_TINTOWER_5F_02                     FLAG_EXT_GENERAL(1659) // hidden FULL_RESTORE (Crystal TinTower5F 16,14), beside the east 4F ladder
 #define FLAG_JITEM_TINTOWER_6F_01                    FLAG_EXT_GENERAL(582)
 #define FLAG_JITEM_TINTOWER_8F_01                    FLAG_EXT_GENERAL(583)
 #define FLAG_JITEM_TINTOWER_8F_02                    FLAG_EXT_GENERAL(584)
 #define FLAG_JITEM_TINTOWER_8F_03                    FLAG_EXT_GENERAL(585)
 #define FLAG_JITEM_TINTOWER_9F_01                    FLAG_EXT_GENERAL(586)
 #define FLAG_JITEM_TINTOWER_9F_02                    FLAG_EXT_GENERAL(587)
+#define FLAG_JITEM_TINTOWER_3F_01                    FLAG_EXT_GENERAL(616)
+#define FLAG_JITEM_TINTOWER_4F_03                    FLAG_EXT_GENERAL(617)
+#define FLAG_JITEM_TINTOWER_5F_01                    FLAG_EXT_GENERAL(618)
+#define FLAG_JITEM_TINTOWER_7F_01                    FLAG_EXT_GENERAL(619)
 #define FLAG_JITEM_TOHJOFALLS_CAVERN_01              FLAG_EXT_GENERAL(588)
 #define FLAG_JITEM_UNIONCAVE_1F_01                   FLAG_EXT_GENERAL(589)
 #define FLAG_JITEM_UNIONCAVE_1F_02                   FLAG_EXT_GENERAL(590)
@@ -2036,6 +2032,7 @@
 #define FLAG_JITEM_ROUTE43_STORM_PLATEAU_02          FLAG_EXT_GENERAL(993)  // ETHER, NE bulge
 #define FLAG_JHID_ROUTE43_STORM_PLATEAU_01           FLAG_EXT_GENERAL(994)  // hidden, summit
 #define FLAG_JHID_ROUTE43_STORM_PLATEAU_02           FLAG_EXT_GENERAL(995)  // hidden, pocket
+#define FLAG_JITEM_ROUTE43_STORM_CAVE_2F_01         FLAG_EXT_GENERAL(996)  // ELIXIR, Storm Cave 2F
 // ---- v3-beast-suicune hidden items (reserved FLAG_EXT_GENERAL 976..983) ----
 #define FLAG_JHID_MTSILVER_SUICUNEGROTTO_01          FLAG_EXT_GENERAL(976)  // Mystic Water, Suicune's rise
 #define FLAG_JHID_MTSILVER_SUICUNEGROTTO_02          FLAG_EXT_GENERAL(977)  // Big Pearl, tip of the point
@@ -2238,6 +2235,15 @@
 
 #define FLAG_HIDE_PALLET_MOM                         FLAG_EXT_GENERAL(1860) // Mom's outdoor object for the RUNNING SHOES scene in Pallet Town (hidden except during it)
 #define FLAG_KURT_TOLD_STORY                         FLAG_EXT_GENERAL(1861) // Kurt has told the SLOWPOKE WELL story once; later talks go straight to his BALL shop
+#define FLAG_HIDE_RADIO_TOWER_CIVILIANS              FLAG_EXT_GENERAL(1862) // v3-emptysweep: Radio Tower civilians (hidden only while Team Rocket holds the tower, VAR_ROCKET_ARC 3..5)
+#define FLAG_GOT_ROUTE43_GATE_TM                     FLAG_EXT_GENERAL(1863) // v3-emptysweep: the Route 43 gate officer's TM36 (Crystal's SLUDGE BOMB gift), once
+#define FLAG_HIDE_MAHOGANY_SHOP_GRANNY               FLAG_EXT_GENERAL(1880) // the old owner (shown only once VAR_ROCKET_ARC >= 3)
+#define FLAG_HIDE_MAHOGANY_SHOP_ROCKETS              FLAG_EXT_GENERAL(1881) // the disguised Rocket pharmacist + black belt (shown while VAR_ROCKET_ARC < 3)
+#define FLAG_SOLVED_KABUTO_PUZZLE                    FLAG_EXT_GENERAL(1890) // Ruins of Alph: the Kabuto chamber slide puzzle is solved (floor hole open + reward room door opens)
+#define FLAG_SOLVED_OMANYTE_PUZZLE                   FLAG_EXT_GENERAL(1891)
+#define FLAG_SOLVED_AERODACTYL_PUZZLE                FLAG_EXT_GENERAL(1892)
+#define FLAG_SOLVED_HOOH_PUZZLE                      FLAG_EXT_GENERAL(1893)
+#define FLAG_GOT_TM26_ROUTE26                        FLAG_EXT_GENERAL(2024) // Route 26 house resident gave TM26 Earthquake (one-time)
 
 // ---- v3-legend-scenes flags (FLAG_EXT_GENERAL 2000..2047): "this legendary's full entrance scene has played once"; later tries get the short version ----
 #define FLAG_LSCENE_RAIKOU                           FLAG_EXT_GENERAL(2000)
@@ -2270,6 +2276,8 @@
 #define FLAG_HEALED_MOOMOO                   FLAG_EXT_GENERAL(2031) // MOOMOO the MILTANK was fed 7 ORAN BERRIES and is healthy again
 #define FLAG_TALKED_TO_FARMER_ABOUT_MOOMOO   FLAG_EXT_GENERAL(2032) // the farmer explained the sick MILTANK (lets you feed her)
 #define FLAG_GOT_TM_FROM_MOOMOO_FARM         FLAG_EXT_GENERAL(2033) // the farmer's wife gave TM44 REST (Crystal gave TM13 SNORE; no Snore TM here)
+// v3 Union Cave B2F Lapras (branch v3-lapras): always in the water, no weekday check
+#define FLAG_FOUGHT_UNION_LAPRAS             FLAG_EXT_GENERAL(2034) // LAPRAS was knocked out or caught (it never returns); running leaves it in the water
 // v3 scene restores (sceneB): FLAG_EXT_GENERAL(1730)..(1759) are ours
 #define FLAG_ITEM_DRAGONS_DEN_DRAGON_FANG  FLAG_EXT_GENERAL(1730) // Dragon's Den item ball
 #define FLAG_ITEM_DRAGONS_DEN_MAX_POTION   FLAG_EXT_GENERAL(1731) // Dragon's Den item ball
@@ -2281,5 +2289,16 @@
 #define FLAG_GOT_HIDDEN_POWER_TM           FLAG_EXT_GENERAL(1737) // Lake of Rage meditating man gave TM10
 #define FLAG_LAKE_GURU_TOLD_HISTORY        FLAG_EXT_GENERAL(1738) // Lake of Rage Fishing Guru gave his lake history speech once
 #define FLAG_HIDE_LAKE_RAGE_GIOVANNI_REVEAL FLAG_EXT_GENERAL(1739) // Giovanni without the disguise (Lake of Rage reveal)
+
+// ---- v3-npc flags (FLAG_EXT_GENERAL 256..383) BEGIN ----
+#define FLAG_JNPC_AZALEATOWN_HOUSE1_APPRENTICE       FLAG_EXT_GENERAL(256)
+#define FLAG_JNPC_CHERRYGROVE_FISHERMAN              FLAG_EXT_GENERAL(257)
+#define FLAG_JNPC_OLIVINEHOUSE3_FISHER               FLAG_EXT_GENERAL(258)
+#define FLAG_JNPC_ROUTE27_WOMAN                      FLAG_EXT_GENERAL(259)
+#define FLAG_JNPC_ROUTE28_CELEBRITY                  FLAG_EXT_GENERAL(260)
+#define FLAG_JNPC_ROUTE30_BERRYMAN                   FLAG_EXT_GENERAL(261)
+#define FLAG_JNPC_ROUTE32_ROAR                       FLAG_EXT_GENERAL(262)
+#define FLAG_JNPC_ROUTE39FARM_FARMERF                FLAG_EXT_GENERAL(263)
+// ---- v3-npc flags END ----
 
 #endif // GUARD_CONSTANTS_FLAGS_H

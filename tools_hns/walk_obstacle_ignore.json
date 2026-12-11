@@ -1,0 +1,20 @@
+{
+  "_doc": "check_world check 18 (walkable obstacle) ignore list. Each rule matches by any of: tileset+metatile (metatile id incl. secondary offset), map, rect [x0,y0,x1,y1] on that map. Every rule needs a reason.",
+  "ignore": [
+    {"tileset": "gTileset_HoennIntCave", "metatile": 670, "reason": "Hoenn cave floor with a shadow band under a ledge; art is walkable floor, only blocked elsewhere because those uses sit under walls (Victory Road, Shoal Cave)"},
+    {"tileset": "gTileset_HnsCaveDefault", "metatile": 675, "reason": "Johto cave floor with a ledge-shadow band; walkable floor art, blocked elsewhere only inside wall fill"},
+    {"map": "WhirlIslands_Descent", "rect": [31, 70, 39, 70], "reason": "shallow-water ford row that joins the two stone platforms (the only link between them); deliberate in HnS and in the port"},
+    {"map": "WhirlIslands_LugiaChamber", "rect": [28, 16, 30, 16], "reason": "empty gaps between the decorative rocks on Lugia's ledge (floor art, not rock)"},
+    {"map": "Route32", "rect": [27, 50, 27, 53], "reason": "the one N-S crossing of the Route 32 bridge (sand piers at both ends); the same stripe is only blocked at the pillars elsewhere"},
+    {"map": "Route119", "rect": [30, 91, 31, 91], "reason": "identical to vanilla Emerald collision (hill-top lip); authentic"},
+    {"map": "Route110", "rect": [10, 32, 29, 32], "reason": "Cycling Road dock railing ends, walkable in Emerald design"},
+    {"map": "Route110", "rect": [23, 91, 23, 91], "reason": "pier ladder foot, walkable in Emerald design"},
+    {"map": "SlateportCity_SternsShipyard_1F", "rect": [12, 10, 13, 10], "reason": "floor walkway in front of the machine, art is floor"},
+    {"map": "MeteorFalls_B1F_1R", "rect": [6, 9, 9, 21], "reason": "plateau lip floor cells, art is floor"},
+    {"map": "IcePath_B1F", "rect": [31, 23, 31, 23], "reason": "ice floor cell, art is floor"},
+    {"map": "BlackthornCity_Gym", "rect": [26, 29, 26, 29], "reason": "gym arrow floor strip, art is floor"},
+    {"map": "NavelRock_Base", "reason": "unmodified vanilla FRLG map (black void cells beyond the visible area)"},
+    {"map": "VermilionCity", "reason": "unmodified vanilla FRLG map"},
+    {"map": "FourIsland", "reason": "unmodified vanilla FRLG map"}
+  ]
+}

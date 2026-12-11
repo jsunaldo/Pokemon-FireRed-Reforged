@@ -2,7 +2,7 @@ PacifidlogTown_MapScripts::
 	.byte 0
 
 PacifidlogTown_EventScript_Girl::
-	msgbox PacifidlogTown_Text_FastRunningCurrent, MSGBOX_DEFAULT
+	msgbox PacifidlogTown_Text_FastRunningCurrent, MSGBOX_NPC
 	end
 
 PacifidlogTown_EventScript_Fisherman::

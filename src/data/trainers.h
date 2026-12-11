@@ -7526,7 +7526,7 @@ const struct Trainer gTrainers[] = {
     [TRAINER_BUG_CATCHER_VICTOR] = {
         .trainerClass = TRAINER_CLASS_BUG_CATCHER,
         .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_MALE,
-        .trainerPic = TRAINER_PIC_YOUNGSTER,
+        .trainerPic = TRAINER_PIC_BUG_CATCHER,
         .trainerName = _("VICTOR"),
         .items = {},
         .doubleBattle = FALSE,
@@ -7693,6 +7693,7 @@ const struct Trainer gTrainers[] = {
     #include "trainers_np2.h"
     #include "trainers_rocket2.h"
     #include "trainers_thill.h"
+    #include "trainers_johto_rematch.h"
     [MAX_TRAINERS_COUNT - 1] = { // pad the table so any valid trainer id indexes real (empty) data
         .trainerName = _(""),
     },

@@ -1,4 +1,20 @@
 [
-  {"map": "TrainerTower_*", "label": "*", "object": "*", "reason": "vanilla Trainer Tower: the knock-out trainers are dummy objects moved off the view on purpose (pret script, only labels renamed)"},
-  {"map": "TinTower_1F", "label": "*", "object": "*", "reason": "gate speaker fixed on v3 (commit ea2414141); this branch predates it, the merge resolves it"}
+  {
+    "map": "TrainerTower_*",
+    "label": "*",
+    "object": "*",
+    "reason": "vanilla Trainer Tower: the knock-out trainers are dummy objects moved off the view on purpose (pret script, only labels renamed)"
+  },
+  {
+    "map": "TinTower_1F",
+    "label": "*",
+    "object": "*",
+    "reason": "gate speaker fixed on v3 (commit ea2414141); this branch predates it, the merge resolves it"
+  },
+  {
+    "map": "BurnedTower_B1F",
+    "label": "BurnedTower_B1F_EventScript_ReleaseBeasts",
+    "object": "LOCALID_BURNEDTOWER_B1F_*",
+    "reason": "end-point rule: the three beasts / Eusine deliberately run or walk out of the panned view as the beat itself (camera is on them for the whole run, visible mGBA strips on v3-camera)"
+  }
 ]

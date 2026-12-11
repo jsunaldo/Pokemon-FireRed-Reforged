@@ -1,0 +1,38 @@
+{
+ "map": "GoldenrodCity_RadioTower_4F",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_FISHER",
+   "x": 9,
+   "y": 8,
+   "movement": "MOVEMENT_TYPE_FACE_UP",
+   "rx": 0,
+   "ry": 0,
+   "script": "GoldenrodCity_RadioTower_4F_EventScript_Fisher",
+   "hide_flag": "FLAG_HIDE_RADIO_TOWER_CIVILIANS"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_WOMAN_3",
+   "x": 15,
+   "y": 11,
+   "movement": "MOVEMENT_TYPE_FACE_DOWN",
+   "rx": 0,
+   "ry": 0,
+   "script": "GoldenrodCity_RadioTower_4F_EventScript_DjMary",
+   "hide_flag": "FLAG_HIDE_RADIO_TOWER_CIVILIANS"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_MEOWTH",
+   "x": 16,
+   "y": 11,
+   "movement": "MOVEMENT_TYPE_FACE_DOWN",
+   "rx": 0,
+   "ry": 0,
+   "script": "GoldenrodCity_RadioTower_4F_EventScript_Meowth",
+   "hide_flag": "FLAG_HIDE_RADIO_TOWER_CIVILIANS"
+  }
+ ],
+ "asm": "\n@ emptysweep BEGIN\n\nGoldenrodCity_RadioTower_4F_EventScript_Fisher::\n\tmsgbox GoldenrodCity_RadioTower_4F_Text_Fisher, MSGBOX_NPC\n\tend\n\nGoldenrodCity_RadioTower_4F_Text_Fisher:\n\t.string \"I listened to the radio while I was\\n\"\n\t.string \"at the RUINS.\\p\"\n\t.string \"I heard a strange broadcast there.$\"\n\nGoldenrodCity_RadioTower_4F_EventScript_DjMary::\n\tmsgbox GoldenrodCity_RadioTower_4F_Text_DjMary, MSGBOX_NPC\n\tend\n\nGoldenrodCity_RadioTower_4F_Text_DjMary:\n\t.string \"MARY: Please tune in to me on PROF.\\n\"\n\t.string \"OAK's POKéMON TALK show.$\"\n\nGoldenrodCity_RadioTower_4F_EventScript_Meowth::\n\tlock\n\tfaceplayer\n\twaitse\n\tplaymoncry SPECIES_MEOWTH, CRY_MODE_NORMAL\n\tmsgbox GoldenrodCity_RadioTower_4F_Text_Meowth, MSGBOX_DEFAULT\n\twaitmoncry\n\trelease\n\tend\n\nGoldenrodCity_RadioTower_4F_Text_Meowth:\n\t.string \"MEOWTH: Meowth...$\"\n@ emptysweep END\n",
+ "gifts": [],
+ "skips": []
+}

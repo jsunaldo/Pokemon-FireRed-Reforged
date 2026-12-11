@@ -65,7 +65,7 @@
     {
       "local_id": "LOCALID_ROUTE36_SUDOWOODO",
       "type": "object",
-      "graphics_id": "OBJ_EVENT_GFX_CUT_TREE",
+      "graphics_id": "OBJ_EVENT_GFX_EEVEE",
       "x": 39,
       "y": 19,
       "elevation": 0,

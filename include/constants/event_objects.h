@@ -268,13 +268,16 @@
 // v3 nostalgia pack B (np2): Mr. Briney's boat (Emerald Legacy art), static at the ferry docks. Ids 236-238 belong to other packs.
 #define OBJ_EVENT_GFX_NP2_BRINEY_BOAT              239
 
-#define NUM_OBJ_EVENT_GFX     240
+// v3 trainer-class sweep: HnS SAGE sprite. Ids 0-239 were full, so the dynamic VAR ids start one higher (VAR_F, never used, is gone).
+#define OBJ_EVENT_GFX_SAGE                          240
+
+#define NUM_OBJ_EVENT_GFX     241
 
 // These are dynamic object gfx ids.
 // They correspond with the values of the VAR_OBJ_GFX_ID_X vars.
 // More info about them in include/constants/vars.h
-#define OBJ_EVENT_GFX_VARS   240
-#define OBJ_EVENT_GFX_VAR_0  (OBJ_EVENT_GFX_VARS + 0x0) // 240
+#define OBJ_EVENT_GFX_VARS   241
+#define OBJ_EVENT_GFX_VAR_0  (OBJ_EVENT_GFX_VARS + 0x0) // 241
 #define OBJ_EVENT_GFX_VAR_1  (OBJ_EVENT_GFX_VARS + 0x1)
 #define OBJ_EVENT_GFX_VAR_2  (OBJ_EVENT_GFX_VARS + 0x2)
 #define OBJ_EVENT_GFX_VAR_3  (OBJ_EVENT_GFX_VARS + 0x3)
@@ -289,7 +292,7 @@
 #define OBJ_EVENT_GFX_VAR_C  (OBJ_EVENT_GFX_VARS + 0xC)
 #define OBJ_EVENT_GFX_VAR_D  (OBJ_EVENT_GFX_VARS + 0xD)
 #define OBJ_EVENT_GFX_VAR_E  (OBJ_EVENT_GFX_VARS + 0xE)
-#define OBJ_EVENT_GFX_VAR_F  (OBJ_EVENT_GFX_VARS + 0xF) // 255
+// OBJ_EVENT_GFX_VAR_F removed (would be 256); VAR_OBJ_GFX_ID_F is unused
 
 #define SHADOW_SIZE_S   0
 #define SHADOW_SIZE_M   1

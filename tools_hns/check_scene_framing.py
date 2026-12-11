@@ -12,6 +12,11 @@ object exists).  Findings:
   HIGH   every tile the object visits is outside the window and the object really moves (walk / jump / slide step), from a start
          tile that is certain (coord event, a real warp landing, or all four talk neighbours agree).  A release gate.
   MEDIUM same, but only some of the possible start tiles show it, or the object does not move (turn / hop in place only).
+  HIGH   (end-point rule) an object's movement ENDS off screen and the object is then removed (removeobject) while still off
+         screen, or a script beat follows (message box / movement of another object) while it is off screen and the walk's last
+         tile was visible at the start (the object left the view mid-scene).  Certain start tile required, as above.
+  MEDIUM an object's movement ends off screen with more than one tile of its path (the end) off screen, or the end-point beat
+         above from an uncertain start tile.
   LOW    the object starts off screen and walks into view (normal for an NPC arriving), or the start tile is a guess.
 CHECK 2 - silent speaker.  A trigger script (coord_event, or ON_FRAME / ON_TRANSITION) that shows an NPC line ("NAME: ...") before any
 non-player object has done anything visible (applymovement / turnobject on an NPC, an emote, SE_PIN).  HIGH when the script has no
@@ -202,7 +207,7 @@ def path_tiles(scripts, label, start, seen=None):
 
 # ----------------------------------------------------------------------------------------------------------- simulation
 class State:
-    __slots__ = ("player", "camera", "objs", "acted", "talked", "cons", "last_cmp", "vars")
+    __slots__ = ("player", "camera", "objs", "acted", "talked", "cons", "last_cmp", "vars", "pend")
 
     def __init__(self, player, objs, talked=None):
         self.player = player
@@ -213,6 +218,7 @@ class State:
         self.cons = {}             # known truths: ("flag", NAME) -> bool, ("rel", var, arg, rel) -> bool
         self.last_cmp = None
         self.vars = {}
+        self.pend = {}             # object -> (label, movement, end tile, line) whose last walk ended off screen
 
     def copy(self):
         s = State(self.player, self.objs, self.talked)
@@ -221,10 +227,11 @@ class State:
         s.cons = dict(self.cons)
         s.last_cmp = self.last_cmp
         s.vars = dict(self.vars)
+        s.pend = dict(self.pend)
         return s
 
     def key(self):
-        return (self.player, self.camera, tuple(sorted(self.objs.items())), self.acted, tuple(sorted(self.cons.items())), self.last_cmp, tuple(sorted(self.vars.items())))
+        return (self.player, self.camera, tuple(sorted(self.objs.items())), self.acted, tuple(sorted(self.cons.items())), self.last_cmp, tuple(sorted(self.vars.items())), tuple(sorted(self.pend)))
 
 
 def outside(tile, centre):
@@ -249,6 +256,7 @@ class Sim:
         self.talked = talked
         self.moves = []      # (label, object id, movement label, tiles, centre, moves, anim, line)
         self.speech = []     # (label, text name, acted_before, line)
+        self.endoff = []     # (rule, label, object, movement, tiles, centre, line) end-point findings
         self.seen = set()
         self.steps = 0
         objs = {}
@@ -428,11 +436,25 @@ class Sim:
         if cmd == "playse" and args and args[0] == "SE_PIN":
             st.acted = True
             return
+        if cmd in ("msgbox", "message") and args and self.kind is not None:
+            centre = st.camera or st.player
+            for ok2, (l2, mv2, tl, ln2, c2) in list(st.pend.items()):
+                if outside(tl, centre) > 0:
+                    self.endoff.append(("beat", l2, ok2, mv2, tl, centre, ln, c2))
+                    st.pend.pop(ok2)
         if cmd in ("msgbox", "message") and args:
             t = sc.texts.get(args[0], "")
             m = re.match(r"([A-Z][A-Z0-9 .&'\-]{1,14}): ", t)
             if m and self.kind != "talk":
                 self.speech.append((lab, m.group(1), st.acted, ln))
+            return
+        if cmd in ("removeobject", "removeobject_at") and args:
+            ok = self.obj_key(args[0])
+            if ok in st.pend:
+                l2, mv2, tl, ln2, c2 = st.pend.pop(ok)
+                centre = st.camera or st.player
+                if outside(tl, centre) > 0:
+                    self.endoff.append(("remove", l2, ok, mv2, tl, centre, ln, c2))
             return
         if cmd == "applymovement" and len(args) >= 2:
             ok = self.obj_key(args[0])
@@ -456,6 +478,19 @@ class Sim:
                 st.acted = True
             centre = st.camera or st.player
             self.moves.append((lab, ok, mv, tiles, centre, moves, anim, ln))
+            if moves:
+                offs = [outside(t, centre) > 0 for t in tiles]
+                if offs[-1]:
+                    st.pend[ok] = (lab, mv, tiles[-1], ln, centre)
+                    tail = 0
+                    for o in reversed(offs):
+                        if not o:
+                            break
+                        tail += 1
+                    if tail > 1:
+                        self.endoff.append(("tail", lab, ok, mv, tiles[-1], centre, ln, centre))
+                else:
+                    st.pend.pop(ok, None)
             st.objs[ok] = tiles[-1]
             return
 
@@ -543,9 +578,12 @@ def analyse(only=None):
     for name, kind, lab, starts, talked in gather(sc, only):
         mi = MAPS[name]
         per_obj = {}
+        ends = {}
         for st, certain in starts:
             sim = Sim(sc, mi, kind, lab, st, talked)
             sim.run()
+            for e in sim.endoff:
+                ends.setdefault((e[0], e[1], e[2], e[3]), []).append((st, certain, e))
             for (l2, ok, mv, tiles, centre, moves, anim, ln) in sim.moves:
                 if not (moves or anim):
                     continue
@@ -556,6 +594,15 @@ def analyse(only=None):
             for (l2, who, acted, ln) in sim.speech:
                 if not acted:
                     speech.append(dict(map=name, kind=kind, entry=lab, label=l2, who=who, line=ln, start=st))
+        for (rule, l2, ok, mv), hits in ends.items():
+            allsure = all(c for _, c, _ in hits) and kind != "talk"
+            full = len({h[0] for h in hits}) == len(starts)
+            conf = "HIGH" if (rule in ("remove", "beat") and allsure and full) else "MEDIUM"
+            e = hits[0][2]
+            findings.setdefault((name, kind, lab, l2, ok, mv, rule), dict(
+                map=name, kind=kind, entry=lab, label=l2, obj=ok, movement=mv, conf=conf, rule=rule,
+                start=[h[0] for h in hits], centre=e[5], obj_start=e[4], obj_end=e[4],
+                off=outside(e[4], e[5]), line=e[6], of=len(starts)))
         for (l2, ok, mv), runs in per_obj.items():
             nall = len(starts)
             off = [r for r in runs if min(r["d"]) > 0]            # every visited tile outside the window
@@ -625,7 +672,7 @@ def load_ignore():
 def ignored(ign, f, label_key="label"):
     for e in ign:
         if fnmatch.fnmatch(f["map"], e.get("map", "")) and e.get("label") in (f.get(label_key), f.get("entry"), "*") \
-                and e.get("object", "*") in (f.get("obj", "*"), "*"):
+                and fnmatch.fnmatch(str(f.get("obj", "*")), e.get("object", "*")):
             return e.get("reason", "ignored")
     return None
 
@@ -666,7 +713,7 @@ def main(argv):
           % (len(findings), sum(f["conf"] == "HIGH" for f in findings), sum(f["conf"] == "MEDIUM" for f in findings),
              sum(f["conf"] == "LOW" for f in findings), len(speech2)))
     for f in hi:
-        print("HIGH %s %s (%s) %s: %s %s -> %s, camera %s, %d tiles off" % (f["map"], f["entry"], f["kind"], f["label"], f["obj"],
+        print("HIGH%s %s %s (%s) %s: %s %s -> %s, camera %s, %d tiles off" % ("/" + f["rule"] if f.get("rule") else "", f["map"], f["entry"], f["kind"], f["label"], f["obj"],
               f["obj_start"], f["obj_end"], f["centre"], f["off"]))
     for s in shi:
         print("SPEAKER %s %s (%s): %s: line shown with no NPC reaction first" % (s["map"], s["entry"], s["kind"], s["who"]))
@@ -680,13 +727,14 @@ def write_report(findings, speech):
     L += ["## Triage (2026-12-10, branch v3-camera)", "",
           "- Confirmed in mGBA and fixed: Burned Tower B1F beasts scene (camera pans onto the beasts from either landing tile, back afterwards; Eusine now walks in on screen) - frame strips in the session scratchpad.",
           "- Confirmed and fixed (medium): Mahogany Shop Lance scene, Ariana appears 1 row above the view when the player stands on the bottom row; camera nudged up for her and Lance's return.",
+          "- 2026-12-10 (v3-mahshop) end-point rule added: an object whose walk ENDS off screen and is then removed / followed by a message box = HIGH; walk end with more than one tile off screen = MEDIUM. It would have caught the Mahogany Shop Lance walk to the stairs (camera now raised before Lance walks). Only HIGH ignores: Burned Tower beasts/Eusine run out of the panned view on purpose. MEDIUMs below are open (listed, not gated).",
           "- Silent speaker fixed: Littleroot Birch's Lab, 'need two Pokemon' line (Birch now turns and shows an exclamation first). TinTower_1F gate sages: fixed on v3 (ea2414141), ignore-listed here.",
           "- False positives dropped: vanilla Trainer Tower knock-out dummies (ignore list), original pret/RSE scenes (not gated automatically: script label first appears before 2026), Pallet/Route 22/Cerulean rival and Oak walk-ins and Deoxys/Birch-rescue arrivals (LOW: objects walking in from off screen).",
           "", "## Off-screen movement", "", "| conf | map | entry | script | object | object tiles | camera on | tiles off | start tiles | status |",
           "|---|---|---|---|---|---|---|---|---|---|"]
     for f in findings:
         L.append("| %s | %s | %s (%s) | %s | %s | %s -> %s | %s | %d | %s | %s |" % (
-            f["conf"], f["map"], f["entry"], f["kind"], f["label"], f["obj"], f["obj_start"], f["obj_end"], f["centre"], f["off"],
+            f["conf"] + ("/" + f["rule"] if f.get("rule") else ""), f["map"], f["entry"], f["kind"], f["label"], f["obj"], f["obj_start"], f["obj_end"], f["centre"], f["off"],
             ", ".join("%d,%d" % t for t in f["start"][:4]), ("IGNORED: " + f["ign"]) if f["ign"] else "open"))
     L += ["", "## Silent speakers (NPC line in a trigger script before any NPC reaction)", "",
           "| map | entry | kind | speaker | status |", "|---|---|---|---|---|"]

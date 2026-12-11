@@ -1,0 +1,599 @@
+{
+ "ignore": [
+  {
+   "map": "NavelRock_Exterior",
+   "x": 7,
+   "y": 17,
+   "reason": "Kanto/Sevii: reported only (v3-r26 fixes Johto, Hoenn and new maps); vanilla FRLG water quirk: Cycling Road bridge water / elevation-0 or elevation-3 water tile / one-tile decorative pool, none of them a surf route",
+   "region": "kanto"
+  },
+  {
+   "map": "NavelRock_Exterior",
+   "x": 11,
+   "y": 17,
+   "reason": "Kanto/Sevii: reported only (v3-r26 fixes Johto, Hoenn and new maps); vanilla FRLG water quirk: Cycling Road bridge water / elevation-0 or elevation-3 water tile / one-tile decorative pool, none of them a surf route",
+   "region": "kanto"
+  },
+  {
+   "map": "NavelRock_Exterior",
+   "x": 6,
+   "y": 17,
+   "reason": "Kanto/Sevii: reported only (v3-r26 fixes Johto, Hoenn and new maps); vanilla FRLG water quirk: Cycling Road bridge water / elevation-0 or elevation-3 water tile / one-tile decorative pool, none of them a surf route",
+   "region": "kanto"
+  },
+  {
+   "map": "NavelRock_Exterior",
+   "x": 12,
+   "y": 17,
+   "reason": "Kanto/Sevii: reported only (v3-r26 fixes Johto, Hoenn and new maps); vanilla FRLG water quirk: Cycling Road bridge water / elevation-0 or elevation-3 water tile / one-tile decorative pool, none of them a surf route",
+   "region": "kanto"
+  },
+  {
+   "map": "TwoIsland",
+   "x": 8,
+   "y": 9,
+   "reason": "Kanto/Sevii: reported only (v3-r26 fixes Johto, Hoenn and new maps); vanilla FRLG water quirk: Cycling Road bridge water / elevation-0 or elevation-3 water tile / one-tile decorative pool, none of them a surf route",
+   "region": "kanto"
+  },
+  {
+   "map": "TwoIsland",
+   "x": 12,
+   "y": 9,
+   "reason": "Kanto/Sevii: reported only (v3-r26 fixes Johto, Hoenn and new maps); vanilla FRLG water quirk: Cycling Road bridge water / elevation-0 or elevation-3 water tile / one-tile decorative pool, none of them a surf route",
+   "region": "kanto"
+  },
+  {
+   "map": "TwoIsland",
+   "x": 7,
+   "y": 9,
+   "reason": "Kanto/Sevii: reported only (v3-r26 fixes Johto, Hoenn and new maps); vanilla FRLG water quirk: Cycling Road bridge water / elevation-0 or elevation-3 water tile / one-tile decorative pool, none of them a surf route",
+   "region": "kanto"
+  },
+  {
+   "map": "TwoIsland",
+   "x": 13,
+   "y": 9,
+   "reason": "Kanto/Sevii: reported only (v3-r26 fixes Johto, Hoenn and new maps); vanilla FRLG water quirk: Cycling Road bridge water / elevation-0 or elevation-3 water tile / one-tile decorative pool, none of them a surf route",
+   "region": "kanto"
+  },
+  {
+   "map": "Route14",
+   "x": 21,
+   "y": 56,
+   "reason": "Kanto/Sevii: reported only (v3-r26 fixes Johto, Hoenn and new maps); vanilla FRLG water quirk: Cycling Road bridge water / elevation-0 or elevation-3 water tile / one-tile decorative pool, none of them a surf route",
+   "region": "kanto"
+  },
+  {
+   "map": "Route16",
+   "x": 1,
+   "y": 3,
+   "reason": "Kanto/Sevii: reported only (v3-r26 fixes Johto, Hoenn and new maps); vanilla FRLG water quirk: Cycling Road bridge water / elevation-0 or elevation-3 water tile / one-tile decorative pool, none of them a surf route",
+   "region": "kanto"
+  },
+  {
+   "map": "Route17",
+   "x": 22,
+   "y": 8,
+   "reason": "Kanto/Sevii: reported only (v3-r26 fixes Johto, Hoenn and new maps); vanilla FRLG water quirk: Cycling Road bridge water / elevation-0 or elevation-3 water tile / one-tile decorative pool, none of them a surf route",
+   "region": "kanto"
+  },
+  {
+   "map": "Route18",
+   "x": 18,
+   "y": 7,
+   "reason": "Kanto/Sevii: reported only (v3-r26 fixes Johto, Hoenn and new maps); vanilla FRLG water quirk: Cycling Road bridge water / elevation-0 or elevation-3 water tile / one-tile decorative pool, none of them a surf route",
+   "region": "kanto"
+  },
+  {
+   "map": "Route18",
+   "x": 19,
+   "y": 7,
+   "reason": "Kanto/Sevii: reported only (v3-r26 fixes Johto, Hoenn and new maps); vanilla FRLG water quirk: Cycling Road bridge water / elevation-0 or elevation-3 water tile / one-tile decorative pool, none of them a surf route",
+   "region": "kanto"
+  },
+  {
+   "map": "Route18",
+   "x": 20,
+   "y": 7,
+   "reason": "Kanto/Sevii: reported only (v3-r26 fixes Johto, Hoenn and new maps); vanilla FRLG water quirk: Cycling Road bridge water / elevation-0 or elevation-3 water tile / one-tile decorative pool, none of them a surf route",
+   "region": "kanto"
+  },
+  {
+   "map": "Route18",
+   "x": 21,
+   "y": 7,
+   "reason": "Kanto/Sevii: reported only (v3-r26 fixes Johto, Hoenn and new maps); vanilla FRLG water quirk: Cycling Road bridge water / elevation-0 or elevation-3 water tile / one-tile decorative pool, none of them a surf route",
+   "region": "kanto"
+  },
+  {
+   "map": "Route18",
+   "x": 22,
+   "y": 7,
+   "reason": "Kanto/Sevii: reported only (v3-r26 fixes Johto, Hoenn and new maps); vanilla FRLG water quirk: Cycling Road bridge water / elevation-0 or elevation-3 water tile / one-tile decorative pool, none of them a surf route",
+   "region": "kanto"
+  },
+  {
+   "map": "Route18",
+   "x": 23,
+   "y": 7,
+   "reason": "Kanto/Sevii: reported only (v3-r26 fixes Johto, Hoenn and new maps); vanilla FRLG water quirk: Cycling Road bridge water / elevation-0 or elevation-3 water tile / one-tile decorative pool, none of them a surf route",
+   "region": "kanto"
+  },
+  {
+   "map": "Route18",
+   "x": 24,
+   "y": 7,
+   "reason": "Kanto/Sevii: reported only (v3-r26 fixes Johto, Hoenn and new maps); vanilla FRLG water quirk: Cycling Road bridge water / elevation-0 or elevation-3 water tile / one-tile decorative pool, none of them a surf route",
+   "region": "kanto"
+  },
+  {
+   "map": "Route18",
+   "x": 25,
+   "y": 7,
+   "reason": "Kanto/Sevii: reported only (v3-r26 fixes Johto, Hoenn and new maps); vanilla FRLG water quirk: Cycling Road bridge water / elevation-0 or elevation-3 water tile / one-tile decorative pool, none of them a surf route",
+   "region": "kanto"
+  },
+  {
+   "map": "Route18",
+   "x": 26,
+   "y": 7,
+   "reason": "Kanto/Sevii: reported only (v3-r26 fixes Johto, Hoenn and new maps); vanilla FRLG water quirk: Cycling Road bridge water / elevation-0 or elevation-3 water tile / one-tile decorative pool, none of them a surf route",
+   "region": "kanto"
+  },
+  {
+   "map": "Route18",
+   "x": 27,
+   "y": 7,
+   "reason": "Kanto/Sevii: reported only (v3-r26 fixes Johto, Hoenn and new maps); vanilla FRLG water quirk: Cycling Road bridge water / elevation-0 or elevation-3 water tile / one-tile decorative pool, none of them a surf route",
+   "region": "kanto"
+  },
+  {
+   "map": "Route18",
+   "x": 28,
+   "y": 7,
+   "reason": "Kanto/Sevii: reported only (v3-r26 fixes Johto, Hoenn and new maps); vanilla FRLG water quirk: Cycling Road bridge water / elevation-0 or elevation-3 water tile / one-tile decorative pool, none of them a surf route",
+   "region": "kanto"
+  },
+  {
+   "map": "Route18",
+   "x": 29,
+   "y": 7,
+   "reason": "Kanto/Sevii: reported only (v3-r26 fixes Johto, Hoenn and new maps); vanilla FRLG water quirk: Cycling Road bridge water / elevation-0 or elevation-3 water tile / one-tile decorative pool, none of them a surf route",
+   "region": "kanto"
+  },
+  {
+   "map": "Route18",
+   "x": 30,
+   "y": 7,
+   "reason": "Kanto/Sevii: reported only (v3-r26 fixes Johto, Hoenn and new maps); vanilla FRLG water quirk: Cycling Road bridge water / elevation-0 or elevation-3 water tile / one-tile decorative pool, none of them a surf route",
+   "region": "kanto"
+  },
+  {
+   "map": "Route18",
+   "x": 31,
+   "y": 7,
+   "reason": "Kanto/Sevii: reported only (v3-r26 fixes Johto, Hoenn and new maps); vanilla FRLG water quirk: Cycling Road bridge water / elevation-0 or elevation-3 water tile / one-tile decorative pool, none of them a surf route",
+   "region": "kanto"
+  },
+  {
+   "map": "Route18",
+   "x": 8,
+   "y": 10,
+   "reason": "Kanto/Sevii: reported only (v3-r26 fixes Johto, Hoenn and new maps); vanilla FRLG water quirk: Cycling Road bridge water / elevation-0 or elevation-3 water tile / one-tile decorative pool, none of them a surf route",
+   "region": "kanto"
+  },
+  {
+   "map": "Route18",
+   "x": 9,
+   "y": 10,
+   "reason": "Kanto/Sevii: reported only (v3-r26 fixes Johto, Hoenn and new maps); vanilla FRLG water quirk: Cycling Road bridge water / elevation-0 or elevation-3 water tile / one-tile decorative pool, none of them a surf route",
+   "region": "kanto"
+  },
+  {
+   "map": "Route18",
+   "x": 10,
+   "y": 10,
+   "reason": "Kanto/Sevii: reported only (v3-r26 fixes Johto, Hoenn and new maps); vanilla FRLG water quirk: Cycling Road bridge water / elevation-0 or elevation-3 water tile / one-tile decorative pool, none of them a surf route",
+   "region": "kanto"
+  },
+  {
+   "map": "Route18",
+   "x": 11,
+   "y": 10,
+   "reason": "Kanto/Sevii: reported only (v3-r26 fixes Johto, Hoenn and new maps); vanilla FRLG water quirk: Cycling Road bridge water / elevation-0 or elevation-3 water tile / one-tile decorative pool, none of them a surf route",
+   "region": "kanto"
+  },
+  {
+   "map": "Route18",
+   "x": 12,
+   "y": 10,
+   "reason": "Kanto/Sevii: reported only (v3-r26 fixes Johto, Hoenn and new maps); vanilla FRLG water quirk: Cycling Road bridge water / elevation-0 or elevation-3 water tile / one-tile decorative pool, none of them a surf route",
+   "region": "kanto"
+  },
+  {
+   "map": "Route18",
+   "x": 13,
+   "y": 10,
+   "reason": "Kanto/Sevii: reported only (v3-r26 fixes Johto, Hoenn and new maps); vanilla FRLG water quirk: Cycling Road bridge water / elevation-0 or elevation-3 water tile / one-tile decorative pool, none of them a surf route",
+   "region": "kanto"
+  },
+  {
+   "map": "Route18",
+   "x": 14,
+   "y": 10,
+   "reason": "Kanto/Sevii: reported only (v3-r26 fixes Johto, Hoenn and new maps); vanilla FRLG water quirk: Cycling Road bridge water / elevation-0 or elevation-3 water tile / one-tile decorative pool, none of them a surf route",
+   "region": "kanto"
+  },
+  {
+   "map": "Route18",
+   "x": 15,
+   "y": 10,
+   "reason": "Kanto/Sevii: reported only (v3-r26 fixes Johto, Hoenn and new maps); vanilla FRLG water quirk: Cycling Road bridge water / elevation-0 or elevation-3 water tile / one-tile decorative pool, none of them a surf route",
+   "region": "kanto"
+  },
+  {
+   "map": "Route18",
+   "x": 16,
+   "y": 10,
+   "reason": "Kanto/Sevii: reported only (v3-r26 fixes Johto, Hoenn and new maps); vanilla FRLG water quirk: Cycling Road bridge water / elevation-0 or elevation-3 water tile / one-tile decorative pool, none of them a surf route",
+   "region": "kanto"
+  },
+  {
+   "map": "Route18",
+   "x": 17,
+   "y": 10,
+   "reason": "Kanto/Sevii: reported only (v3-r26 fixes Johto, Hoenn and new maps); vanilla FRLG water quirk: Cycling Road bridge water / elevation-0 or elevation-3 water tile / one-tile decorative pool, none of them a surf route",
+   "region": "kanto"
+  },
+  {
+   "map": "Route18",
+   "x": 18,
+   "y": 10,
+   "reason": "Kanto/Sevii: reported only (v3-r26 fixes Johto, Hoenn and new maps); vanilla FRLG water quirk: Cycling Road bridge water / elevation-0 or elevation-3 water tile / one-tile decorative pool, none of them a surf route",
+   "region": "kanto"
+  },
+  {
+   "map": "Route18",
+   "x": 19,
+   "y": 10,
+   "reason": "Kanto/Sevii: reported only (v3-r26 fixes Johto, Hoenn and new maps); vanilla FRLG water quirk: Cycling Road bridge water / elevation-0 or elevation-3 water tile / one-tile decorative pool, none of them a surf route",
+   "region": "kanto"
+  },
+  {
+   "map": "Route18",
+   "x": 20,
+   "y": 10,
+   "reason": "Kanto/Sevii: reported only (v3-r26 fixes Johto, Hoenn and new maps); vanilla FRLG water quirk: Cycling Road bridge water / elevation-0 or elevation-3 water tile / one-tile decorative pool, none of them a surf route",
+   "region": "kanto"
+  },
+  {
+   "map": "Route18",
+   "x": 21,
+   "y": 10,
+   "reason": "Kanto/Sevii: reported only (v3-r26 fixes Johto, Hoenn and new maps); vanilla FRLG water quirk: Cycling Road bridge water / elevation-0 or elevation-3 water tile / one-tile decorative pool, none of them a surf route",
+   "region": "kanto"
+  },
+  {
+   "map": "Route18",
+   "x": 22,
+   "y": 10,
+   "reason": "Kanto/Sevii: reported only (v3-r26 fixes Johto, Hoenn and new maps); vanilla FRLG water quirk: Cycling Road bridge water / elevation-0 or elevation-3 water tile / one-tile decorative pool, none of them a surf route",
+   "region": "kanto"
+  },
+  {
+   "map": "Route18",
+   "x": 23,
+   "y": 10,
+   "reason": "Kanto/Sevii: reported only (v3-r26 fixes Johto, Hoenn and new maps); vanilla FRLG water quirk: Cycling Road bridge water / elevation-0 or elevation-3 water tile / one-tile decorative pool, none of them a surf route",
+   "region": "kanto"
+  },
+  {
+   "map": "Route18",
+   "x": 24,
+   "y": 10,
+   "reason": "Kanto/Sevii: reported only (v3-r26 fixes Johto, Hoenn and new maps); vanilla FRLG water quirk: Cycling Road bridge water / elevation-0 or elevation-3 water tile / one-tile decorative pool, none of them a surf route",
+   "region": "kanto"
+  },
+  {
+   "map": "Route18",
+   "x": 25,
+   "y": 10,
+   "reason": "Kanto/Sevii: reported only (v3-r26 fixes Johto, Hoenn and new maps); vanilla FRLG water quirk: Cycling Road bridge water / elevation-0 or elevation-3 water tile / one-tile decorative pool, none of them a surf route",
+   "region": "kanto"
+  },
+  {
+   "map": "Route18",
+   "x": 26,
+   "y": 10,
+   "reason": "Kanto/Sevii: reported only (v3-r26 fixes Johto, Hoenn and new maps); vanilla FRLG water quirk: Cycling Road bridge water / elevation-0 or elevation-3 water tile / one-tile decorative pool, none of them a surf route",
+   "region": "kanto"
+  },
+  {
+   "map": "Route18",
+   "x": 27,
+   "y": 10,
+   "reason": "Kanto/Sevii: reported only (v3-r26 fixes Johto, Hoenn and new maps); vanilla FRLG water quirk: Cycling Road bridge water / elevation-0 or elevation-3 water tile / one-tile decorative pool, none of them a surf route",
+   "region": "kanto"
+  },
+  {
+   "map": "Route18",
+   "x": 28,
+   "y": 10,
+   "reason": "Kanto/Sevii: reported only (v3-r26 fixes Johto, Hoenn and new maps); vanilla FRLG water quirk: Cycling Road bridge water / elevation-0 or elevation-3 water tile / one-tile decorative pool, none of them a surf route",
+   "region": "kanto"
+  },
+  {
+   "map": "Route18",
+   "x": 29,
+   "y": 10,
+   "reason": "Kanto/Sevii: reported only (v3-r26 fixes Johto, Hoenn and new maps); vanilla FRLG water quirk: Cycling Road bridge water / elevation-0 or elevation-3 water tile / one-tile decorative pool, none of them a surf route",
+   "region": "kanto"
+  },
+  {
+   "map": "Route18",
+   "x": 30,
+   "y": 10,
+   "reason": "Kanto/Sevii: reported only (v3-r26 fixes Johto, Hoenn and new maps); vanilla FRLG water quirk: Cycling Road bridge water / elevation-0 or elevation-3 water tile / one-tile decorative pool, none of them a surf route",
+   "region": "kanto"
+  },
+  {
+   "map": "Route18",
+   "x": 31,
+   "y": 10,
+   "reason": "Kanto/Sevii: reported only (v3-r26 fixes Johto, Hoenn and new maps); vanilla FRLG water quirk: Cycling Road bridge water / elevation-0 or elevation-3 water tile / one-tile decorative pool, none of them a surf route",
+   "region": "kanto"
+  },
+  {
+   "map": "Route18",
+   "x": 32,
+   "y": 10,
+   "reason": "Kanto/Sevii: reported only (v3-r26 fixes Johto, Hoenn and new maps); vanilla FRLG water quirk: Cycling Road bridge water / elevation-0 or elevation-3 water tile / one-tile decorative pool, none of them a surf route",
+   "region": "kanto"
+  },
+  {
+   "map": "Route18",
+   "x": 33,
+   "y": 10,
+   "reason": "Kanto/Sevii: reported only (v3-r26 fixes Johto, Hoenn and new maps); vanilla FRLG water quirk: Cycling Road bridge water / elevation-0 or elevation-3 water tile / one-tile decorative pool, none of them a surf route",
+   "region": "kanto"
+  },
+  {
+   "map": "Route18",
+   "x": 34,
+   "y": 10,
+   "reason": "Kanto/Sevii: reported only (v3-r26 fixes Johto, Hoenn and new maps); vanilla FRLG water quirk: Cycling Road bridge water / elevation-0 or elevation-3 water tile / one-tile decorative pool, none of them a surf route",
+   "region": "kanto"
+  },
+  {
+   "map": "Route18",
+   "x": 35,
+   "y": 10,
+   "reason": "Kanto/Sevii: reported only (v3-r26 fixes Johto, Hoenn and new maps); vanilla FRLG water quirk: Cycling Road bridge water / elevation-0 or elevation-3 water tile / one-tile decorative pool, none of them a surf route",
+   "region": "kanto"
+  },
+  {
+   "map": "Route18",
+   "x": 36,
+   "y": 10,
+   "reason": "Kanto/Sevii: reported only (v3-r26 fixes Johto, Hoenn and new maps); vanilla FRLG water quirk: Cycling Road bridge water / elevation-0 or elevation-3 water tile / one-tile decorative pool, none of them a surf route",
+   "region": "kanto"
+  },
+  {
+   "map": "Route18",
+   "x": 37,
+   "y": 10,
+   "reason": "Kanto/Sevii: reported only (v3-r26 fixes Johto, Hoenn and new maps); vanilla FRLG water quirk: Cycling Road bridge water / elevation-0 or elevation-3 water tile / one-tile decorative pool, none of them a surf route",
+   "region": "kanto"
+  },
+  {
+   "map": "Route18",
+   "x": 5,
+   "y": 2,
+   "reason": "Kanto/Sevii: reported only (v3-r26 fixes Johto, Hoenn and new maps); vanilla FRLG water quirk: Cycling Road bridge water / elevation-0 or elevation-3 water tile / one-tile decorative pool, none of them a surf route",
+   "region": "kanto"
+  },
+  {
+   "map": "Route18",
+   "x": 18,
+   "y": 2,
+   "reason": "Kanto/Sevii: reported only (v3-r26 fixes Johto, Hoenn and new maps); vanilla FRLG water quirk: Cycling Road bridge water / elevation-0 or elevation-3 water tile / one-tile decorative pool, none of them a surf route",
+   "region": "kanto"
+  },
+  {
+   "map": "SixIsland_GreenPath",
+   "x": 68,
+   "y": 5,
+   "reason": "Kanto/Sevii: reported only (v3-r26 fixes Johto, Hoenn and new maps); vanilla FRLG water quirk: Cycling Road bridge water / elevation-0 or elevation-3 water tile / one-tile decorative pool, none of them a surf route",
+   "region": "kanto"
+  },
+  {
+   "map": "SixIsland_GreenPath",
+   "x": 69,
+   "y": 5,
+   "reason": "Kanto/Sevii: reported only (v3-r26 fixes Johto, Hoenn and new maps); vanilla FRLG water quirk: Cycling Road bridge water / elevation-0 or elevation-3 water tile / one-tile decorative pool, none of them a surf route",
+   "region": "kanto"
+  },
+  {
+   "map": "SixIsland_GreenPath",
+   "x": 70,
+   "y": 5,
+   "reason": "Kanto/Sevii: reported only (v3-r26 fixes Johto, Hoenn and new maps); vanilla FRLG water quirk: Cycling Road bridge water / elevation-0 or elevation-3 water tile / one-tile decorative pool, none of them a surf route",
+   "region": "kanto"
+  },
+  {
+   "map": "SixIsland_GreenPath",
+   "x": 71,
+   "y": 5,
+   "reason": "Kanto/Sevii: reported only (v3-r26 fixes Johto, Hoenn and new maps); vanilla FRLG water quirk: Cycling Road bridge water / elevation-0 or elevation-3 water tile / one-tile decorative pool, none of them a surf route",
+   "region": "kanto"
+  },
+  {
+   "map": "CeruleanCity_Gym",
+   "x": 9,
+   "y": 12,
+   "reason": "Kanto/Sevii: reported only (v3-r26 fixes Johto, Hoenn and new maps); vanilla FRLG water quirk: Cycling Road bridge water / elevation-0 or elevation-3 water tile / one-tile decorative pool, none of them a surf route",
+   "region": "kanto"
+  },
+  {
+   "map": "CeruleanCity_Gym",
+   "x": 7,
+   "y": 1,
+   "reason": "Kanto/Sevii: reported only (v3-r26 fixes Johto, Hoenn and new maps); vanilla FRLG water quirk: Cycling Road bridge water / elevation-0 or elevation-3 water tile / one-tile decorative pool, none of them a surf route",
+   "region": "kanto"
+  },
+  {
+   "map": "CeruleanCity_Gym",
+   "x": 9,
+   "y": 1,
+   "reason": "Kanto/Sevii: reported only (v3-r26 fixes Johto, Hoenn and new maps); vanilla FRLG water quirk: Cycling Road bridge water / elevation-0 or elevation-3 water tile / one-tile decorative pool, none of them a surf route",
+   "region": "kanto"
+  },
+  {
+   "map": "LilycoveCity",
+   "x": 57,
+   "y": 4,
+   "reason": "water tile carries collision bit 1 in pokeemerald itself (this layout's collision/elevation bits are identical to pokeemerald, checked tile by tile): fenced-off ship-lane / dock water by Lilycove harbor, not surfable in Emerald either",
+   "region": "hoenn"
+  },
+  {
+   "map": "Route120",
+   "x": 10,
+   "y": 12,
+   "reason": "collision/elevation bits identical to pokeemerald (0 differing tiles); pokeemerald uses the same Surf rule (PlayerGetElevation()==ELEVATION_DEFAULT, IsPlayerFacingSurfableFishableWater) so the elevation-4 bridge/walkway shores cannot start Surf in Emerald either",
+   "region": "hoenn"
+  },
+  {
+   "map": "Route124",
+   "x": 67,
+   "y": 2,
+   "reason": "water tile carries collision bit 1 in pokeemerald itself (this layout's collision/elevation bits are identical to pokeemerald, checked tile by tile): fenced-off ship-lane water, not surfable in Emerald either",
+   "region": "hoenn"
+  },
+  {
+   "map": "Route125",
+   "x": 55,
+   "y": 2,
+   "reason": "water tile carries collision bit 1 in pokeemerald itself (this layout's collision/elevation bits are identical to pokeemerald, checked tile by tile): fenced-off ship-lane water, not surfable in Emerald either",
+   "region": "hoenn"
+  },
+  {
+   "map": "Route125",
+   "x": 43,
+   "y": 5,
+   "reason": "water tile carries collision bit 1 in pokeemerald itself (this layout's collision/elevation bits are identical to pokeemerald, checked tile by tile): fenced-off ship-lane water, not surfable in Emerald either",
+   "region": "hoenn"
+  },
+  {
+   "map": "Route125",
+   "x": 44,
+   "y": 5,
+   "reason": "water tile carries collision bit 1 in pokeemerald itself (this layout's collision/elevation bits are identical to pokeemerald, checked tile by tile): fenced-off ship-lane water, not surfable in Emerald either",
+   "region": "hoenn"
+  },
+  {
+   "map": "Route45",
+   "x": 15,
+   "y": 15,
+   "reason": "HGSS-only gorge river (not in Crystal): cliff-walled, crossed only by elevation-4 plank bridges, no walkable elevation-3 shore and no connection to reachable water; Bulbapedia's Johto Route 45 page says this river is not accessible for Surfing (Crystal's Route 45 only has the small south pond x26-31 y80-83, which IS surfable here). Decorative, left as is",
+   "region": "johto"
+  },
+  {
+   "map": "Route45",
+   "x": 17,
+   "y": 32,
+   "reason": "HGSS-only gorge river (not in Crystal): cliff-walled, crossed only by elevation-4 plank bridges, no walkable elevation-3 shore and no connection to reachable water; Bulbapedia's Johto Route 45 page says this river is not accessible for Surfing (Crystal's Route 45 only has the small south pond x26-31 y80-83, which IS surfable here). Decorative, left as is",
+   "region": "johto"
+  },
+  {
+   "map": "Route45",
+   "x": 23,
+   "y": 59,
+   "reason": "HGSS-only gorge river (not in Crystal): cliff-walled, crossed only by elevation-4 plank bridges, no walkable elevation-3 shore and no connection to reachable water; Bulbapedia's Johto Route 45 page says this river is not accessible for Surfing (Crystal's Route 45 only has the small south pond x26-31 y80-83, which IS surfable here). Decorative, left as is",
+   "region": "johto"
+  },
+  {
+   "map": "Route45",
+   "x": 17,
+   "y": 69,
+   "reason": "HGSS-only gorge river (not in Crystal): cliff-walled, crossed only by elevation-4 plank bridges, no walkable elevation-3 shore and no connection to reachable water; Bulbapedia's Johto Route 45 page says this river is not accessible for Surfing (Crystal's Route 45 only has the small south pond x26-31 y80-83, which IS surfable here). Decorative, left as is",
+   "region": "johto"
+  },
+  {
+   "map": "Route47",
+   "x": 80,
+   "y": 9,
+   "reason": "Waterfall river: reached by Surf from the reached sea, under the elevation-15 bridge deck, then up the Waterfall (Waterfall/Ascender tool) - the reach BFS does not model Waterfall climbing. Verified in mGBA (Route47 river surfed from (77,30) to (77,22))",
+   "region": "johto"
+  },
+  {
+   "map": "Route48",
+   "x": 10,
+   "y": 10,
+   "reason": "HGSS-only river scenery (not in Crystal): cliff-walled, crossed by elevation-4 plank bridges, no elevation-3 shore, not connected to reachable water; Bulbapedia lists only grass encounters for Route 48 (no Surf table). Decorative, left as is",
+   "region": "johto"
+  },
+  {
+   "map": "Route48",
+   "x": 25,
+   "y": 10,
+   "reason": "HGSS-only river scenery (not in Crystal): cliff-walled, crossed by elevation-4 plank bridges, no elevation-3 shore, not connected to reachable water; Bulbapedia lists only grass encounters for Route 48 (no Surf table). Decorative, left as is",
+   "region": "johto"
+  },
+  {
+   "map": "LilycoveCity_Harbor",
+   "x": 7,
+   "y": 10,
+   "reason": "water tile carries collision bit 1 in pokeemerald itself (this layout's collision/elevation bits are identical to pokeemerald, checked tile by tile): fenced-off ferry-dock water in the harbor room, not surfable in Emerald either",
+   "region": "hoenn"
+  },
+  {
+   "map": "LilycoveCity_Harbor",
+   "x": 8,
+   "y": 10,
+   "reason": "water tile carries collision bit 1 in pokeemerald itself (this layout's collision/elevation bits are identical to pokeemerald, checked tile by tile): fenced-off ferry-dock water in the harbor room, not surfable in Emerald either",
+   "region": "hoenn"
+  },
+  {
+   "map": "MeteorFalls_1F_1R",
+   "x": 19,
+   "y": 15,
+   "reason": "collision/elevation bits identical to pokeemerald (0 differing tiles); pokeemerald uses the same Surf rule (PlayerGetElevation()==ELEVATION_DEFAULT, IsPlayerFacingSurfableFishableWater) so the elevation-4 bridge/walkway shores cannot start Surf in Emerald either",
+   "region": "hoenn"
+  },
+  {
+   "map": "SlateportCity_Harbor",
+   "x": 7,
+   "y": 10,
+   "reason": "water tile carries collision bit 1 in pokeemerald itself (this layout's collision/elevation bits are identical to pokeemerald, checked tile by tile): fenced-off ferry-dock water in the harbor room, not surfable in Emerald either",
+   "region": "hoenn"
+  },
+  {
+   "map": "SlateportCity_Harbor",
+   "x": 8,
+   "y": 10,
+   "reason": "water tile carries collision bit 1 in pokeemerald itself (this layout's collision/elevation bits are identical to pokeemerald, checked tile by tile): fenced-off ferry-dock water in the harbor room, not surfable in Emerald either",
+   "region": "hoenn"
+  },
+  {
+   "map": "SouthernIsland_Exterior",
+   "x": 11,
+   "y": 21,
+   "reason": "water tile carries collision bit 1 in pokeemerald itself (this layout's collision/elevation bits are identical to pokeemerald, checked tile by tile): fenced-off water in front of the Southern Island shore, not surfable in Emerald either",
+   "region": "hoenn"
+  },
+  {
+   "map": "SouthernIsland_Exterior",
+   "x": 12,
+   "y": 21,
+   "reason": "water tile carries collision bit 1 in pokeemerald itself (this layout's collision/elevation bits are identical to pokeemerald, checked tile by tile): fenced-off water in front of the Southern Island shore, not surfable in Emerald either",
+   "region": "hoenn"
+  },
+  {
+   "map": "SouthernIsland_Exterior",
+   "x": 13,
+   "y": 21,
+   "reason": "water tile carries collision bit 1 in pokeemerald itself (this layout's collision/elevation bits are identical to pokeemerald, checked tile by tile): fenced-off water in front of the Southern Island shore, not surfable in Emerald either",
+   "region": "hoenn"
+  }
+ ]
+}

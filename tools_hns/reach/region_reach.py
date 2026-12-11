@@ -40,6 +40,8 @@ HOENN_START = ("SlateportCity_Harbor", 10, 13)   # the S.S. Tidal arrival (src/s
 DIRS = (((1, 0), "E"), ((-1, 0), "W"), ((0, -1), "N"), ((0, 1), "S"))
 PASSABLE_GFX = {"OBJ_EVENT_GFX_ITEM_BALL", "OBJ_EVENT_GFX_ROCK_SMASH_ROCK", "OBJ_EVENT_GFX_CUT_TREE", "OBJ_EVENT_GFX_WHIRLPOOL",
                 "OBJ_EVENT_GFX_INVISIBLE", "OBJ_EVENT_GFX_PUSHABLE_BOULDER", "OBJ_EVENT_GFX_FOSSIL", "OBJ_EVENT_GFX_OLD_AMBER"}
+# scripted blockers drawn as a Pokemon placeholder (Eevee redrawn by sMapAces): the quest removes them, so the BFS walks through
+PASSABLE_SCRIPTS = {"Route36_EventScript_OddTree"}
 LEGEND_GFX = {"OBJ_EVENT_GFX_HO_OH", "OBJ_EVENT_GFX_LUGIA", "OBJ_EVENT_GFX_CELEBI", "OBJ_EVENT_GFX_SUICUNE", "OBJ_EVENT_GFX_ENTEI", "OBJ_EVENT_GFX_RAIKOU",
               # v3 Hoenn legendaries (their Hoenn homes): reported as legendaries, not NPCs
               "OBJ_EVENT_GFX_KYOGRE", "OBJ_EVENT_GFX_GROUDON", "OBJ_EVENT_GFX_RAYQUAZA", "OBJ_EVENT_GFX_REGIROCK", "OBJ_EVENT_GFX_REGICE",
@@ -143,7 +145,7 @@ class World:
             for o in m.objs:
                 p = (o["x"], o["y"])
                 g = o["graphics_id"]
-                if g in PASSABLE_GFX and (g != "OBJ_EVENT_GFX_PUSHABLE_BOULDER" or self.boulders_pass):
+                if (g in PASSABLE_GFX or o.get("script") in PASSABLE_SCRIPTS) and (g != "OBJ_EVENT_GFX_PUSHABLE_BOULDER" or self.boulders_pass):
                     m.pass_objs.add(p)
                 elif self.npcs == "block":
                     m.solid.add(p)

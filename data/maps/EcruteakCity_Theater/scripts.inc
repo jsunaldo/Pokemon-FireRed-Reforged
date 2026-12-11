@@ -25,8 +25,8 @@ EcruteakCity_Theater_Text_RaikouHint:
 	.string "When the beasts woke, RAIKOU\n"
 	.string "ran north. We heard thunder.\p"
 	.string "It went to a storm-lashed peak\n"
-	.string "above the LAKE OF RAGE, off\l"
-	.string "ROUTE 43.\p"
+	.string "above the LAKE OF RAGE. Look\l"
+	.string "for a cave on its north shore.\p"
 	.string "The lightning never leaves that\n"
 	.string "place. Go and find it.$"
 

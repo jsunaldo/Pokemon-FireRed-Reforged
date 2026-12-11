@@ -1,96 +1,141 @@
-@ v3 Johto cast (branch v3-johto-cast): optional post-arrival battles with Gold (Azalea Town), Silver (Dragon's Den
+@ v3 Johto cast (branch v3-johto-cast): optional post-arrival battles with Gold (New Bark Town, then Mt. Silver Pokemon Center), Silver (Dragon's Den
 @ Cavern, at the west end of the shrine bridge) and Prof. Elm (New Bark Town lab). Rematch-style: the ace sits at the level cap (JohtoCastScaleLevel).
 @ A win sets a cooldown flag; each map's OnTransition clears it, so leaving and coming back re-opens the battle.
 @ Elm gives no starter.
 
-@ ---------------------------------------------------------------- Gold, Azalea Town (by the Slowpoke Well)
-AzaleaTown_OnTransition::
-	clearflag FLAG_CAST_GOLD_COOLDOWN
-	end
+@ ---------------------------------------------------------------- Gold: New Bark Town (first battle), then Mt. Silver Pokemon Center (any-time rematch)
+@ First meeting: outside his house in New Bark. Win -> FLAG_CAST_GOLD_MET (also the object's hide flag in New Bark, so old saves that
+@ already beat him in Azalea find him gone from New Bark) and he walks off to train. From then on he stands in the Mt. Silver
+@ Pokemon Center (hidden until MET, see MtSilver_PokemonCenter_OnTransition) and can be fought as often as you like.
 
-AzaleaTown_EventScript_Gold::
+NewBarkTown_EventScript_Gold::
 	lock
 	faceplayer
-	goto_if_set FLAG_CAST_GOLD_COOLDOWN, AzaleaTown_EventScript_GoldCooldown
-	goto_if_set FLAG_CAST_GOLD_MET, AzaleaTown_EventScript_GoldAgain
-	goto_if_set FLAG_DEFEATED_ROCKETS_IN_WAREHOUSE, AzaleaTown_EventScript_GoldIntroLate
-	msgbox AzaleaTown_Text_GoldIntro, MSGBOX_YESNO
-AzaleaTown_EventScript_GoldIntroAsk::
-	goto_if_eq VAR_RESULT, NO, AzaleaTown_EventScript_GoldDecline
-	goto AzaleaTown_EventScript_GoldBattle
-
-AzaleaTown_EventScript_GoldIntroLate::
-	msgbox AzaleaTown_Text_GoldIntroLate, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, NO, AzaleaTown_EventScript_GoldDecline
-	goto AzaleaTown_EventScript_GoldBattle
-
-AzaleaTown_EventScript_GoldAgain::
-	msgbox AzaleaTown_Text_GoldAgain, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, NO, AzaleaTown_EventScript_GoldDecline
-AzaleaTown_EventScript_GoldBattle::
-	trainerbattle_no_intro TRAINER_CAST_GOLD, AzaleaTown_Text_GoldDefeat
+	msgbox NewBarkTown_Text_GoldIntro, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, NewBarkTown_EventScript_GoldDecline
+	trainerbattle_no_intro TRAINER_CAST_GOLD, NewBarkTown_Text_GoldDefeat
 	setflag FLAG_CAST_GOLD_MET
-	setflag FLAG_CAST_GOLD_COOLDOWN
-	msgbox AzaleaTown_Text_GoldAfter, MSGBOX_DEFAULT
-	goto AzaleaTown_EventScript_GoldEnd
+	msgbox NewBarkTown_Text_GoldAfter, MSGBOX_DEFAULT
+	closemessage
+	goto_if_eq VAR_FACING, DIR_WEST, NewBarkTown_EventScript_GoldLeaveAround
+	applymovement LOCALID_CAST_GOLD_NEW_BARK, NewBarkTown_Movement_GoldLeave
+	waitmovement 0
+	goto NewBarkTown_EventScript_GoldGone
 
-AzaleaTown_EventScript_GoldDecline::
-	msgbox AzaleaTown_Text_GoldDecline, MSGBOX_DEFAULT
-	goto AzaleaTown_EventScript_GoldEnd
-
-AzaleaTown_EventScript_GoldCooldown::
-	msgbox AzaleaTown_Text_GoldCooldown, MSGBOX_DEFAULT
-AzaleaTown_EventScript_GoldEnd::
-	turnobject LOCALID_CAST_GOLD, DIR_WEST
+@ the player stands east of him (facing west): go round below instead of bumping into them
+NewBarkTown_EventScript_GoldLeaveAround::
+	applymovement LOCALID_CAST_GOLD_NEW_BARK, NewBarkTown_Movement_GoldLeaveAround
+	waitmovement 0
+NewBarkTown_EventScript_GoldGone::
+	removeobject LOCALID_CAST_GOLD_NEW_BARK
 	release
 	end
 
-AzaleaTown_Text_GoldIntro:
-	.string "I'm GOLD, from NEW BARK TOWN.\p"
-	.string "I chased TEAM ROCKET out of the\n"
-	.string "SLOWPOKE WELL. They were chopping\l"
-	.string "off SLOWPOKE TAILs. Can you\l"
-	.string "believe it?\p"
-	.string "And you're the CHAMPION of KANTO!\n"
-	.string "I've been dying to battle you.\p"
-	.string "All three starters PROF. ELM gives\n"
-	.string "out are with me. Ready?$"
+NewBarkTown_EventScript_GoldDecline::
+	msgbox NewBarkTown_Text_GoldDecline, MSGBOX_DEFAULT
+	turnobject LOCALID_CAST_GOLD_NEW_BARK, DIR_WEST
+	release
+	end
 
-AzaleaTown_Text_GoldIntroLate:
-	.string "I'm GOLD, from NEW BARK TOWN.\p"
-	.string "I chased TEAM ROCKET out of the\n"
-	.string "SLOWPOKE WELL once, but some of\l"
-	.string "them have crept back down there!\p"
-	.string "And you're the CHAMPION of KANTO!\n"
-	.string "I've been dying to battle you.\p"
-	.string "All three starters PROF. ELM gives\n"
-	.string "out are with me. Ready?$"
+NewBarkTown_Movement_GoldLeave:
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	step_end
 
-AzaleaTown_Text_GoldAgain:
-	.string "GOLD: Hey, CHAMPION!\n"
-	.string "My team's rested up. Ready for\l"
-	.string "another round?$"
+NewBarkTown_Movement_GoldLeaveAround:
+	walk_down
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	walk_fast_right
+	step_end
 
-AzaleaTown_Text_GoldDefeat:
-	.string "Whoa! You really are the CHAMP!$"
+MtSilver_PokemonCenter_OnTransition::
+	setrespawn HEAL_LOCATION_JOHTO_MT_SILVER
+	goto_if_set FLAG_CAST_GOLD_MET, MtSilver_PokemonCenter_EventScript_ShowGold
+	setflag FLAG_CAST_GOLD_SILVER_HIDE
+	end
 
-AzaleaTown_Text_GoldAfter:
-	.string "GOLD: That was awesome!\p"
-	.string "My team still has plenty to learn.\n"
-	.string "Come find me after you've been\l"
-	.string "around JOHTO a while. I'll be\l"
-	.string "ready.$"
+MtSilver_PokemonCenter_EventScript_ShowGold::
+	clearflag FLAG_CAST_GOLD_SILVER_HIDE
+	end
 
-AzaleaTown_Text_GoldDecline:
-	.string "GOLD: No problem. I'll be here\n"
-	.string "by the WELL whenever you want to\l"
-	.string "battle.$"
+MtSilver_PokemonCenter_EventScript_Gold::
+	lock
+	faceplayer
+	goto_if_set FLAG_CAST_GOLD_SILVER_MET, MtSilver_PokemonCenter_EventScript_GoldAgain
+	msgbox MtSilver_PokemonCenter_Text_GoldFirst, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, MtSilver_PokemonCenter_EventScript_GoldDecline
+	setflag FLAG_CAST_GOLD_SILVER_MET
+	goto MtSilver_PokemonCenter_EventScript_GoldBattle
 
-AzaleaTown_Text_GoldCooldown:
-	.string "GOLD: My POKéMON need a breather\n"
-	.string "after that one!\p"
-	.string "Take a lap around town and come\n"
-	.string "back for another battle.$"
+MtSilver_PokemonCenter_EventScript_GoldAgain::
+	msgbox MtSilver_PokemonCenter_Text_GoldAgain, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, MtSilver_PokemonCenter_EventScript_GoldDecline
+MtSilver_PokemonCenter_EventScript_GoldBattle::
+	cleartrainerflag TRAINER_CAST_GOLD
+	trainerbattle_no_intro TRAINER_CAST_GOLD, MtSilver_PokemonCenter_Text_GoldDefeat
+	msgbox MtSilver_PokemonCenter_Text_GoldAfter, MSGBOX_DEFAULT
+	release
+	end
+
+MtSilver_PokemonCenter_EventScript_GoldDecline::
+	msgbox MtSilver_PokemonCenter_Text_GoldDecline, MSGBOX_DEFAULT
+	release
+	end
+
+NewBarkTown_Text_GoldIntro:
+	.string "Hey! You're the trainer from\n"
+	.string "KANTO, right? The CHAMPION?\p"
+	.string "I'm GOLD. I grew up right here\n"
+	.string "in NEW BARK.\p"
+	.string "I've been hoping you'd come\n"
+	.string "through. How about a battle?$"
+
+NewBarkTown_Text_GoldDefeat:
+	.string "Wow… so that's how a CHAMPION\n"
+	.string "battles.$"
+
+NewBarkTown_Text_GoldAfter:
+	.string "GOLD: I thought I was ready.\n"
+	.string "Not yet, I guess.\p"
+	.string "I'm heading up to MT. SILVER\n"
+	.string "to train.\p"
+	.string "Come find me there. Next time,\n"
+	.string "I'm winning!$"
+
+NewBarkTown_Text_GoldDecline:
+	.string "GOLD: No worries. I'll be around\n"
+	.string "if you change your mind.$"
+
+MtSilver_PokemonCenter_Text_GoldFirst:
+	.string "GOLD: You came! The cold up here\n"
+	.string "toughens you up fast.\p"
+	.string "Ready for a rematch?$"
+
+MtSilver_PokemonCenter_Text_GoldAgain:
+	.string "GOLD: Back for more?\n"
+	.string "My team's ready.$"
+
+MtSilver_PokemonCenter_Text_GoldDefeat:
+	.string "Still not enough… I'll keep\n"
+	.string "climbing.$"
+
+MtSilver_PokemonCenter_Text_GoldAfter:
+	.string "GOLD: Thanks. Every loss gets me\n"
+	.string "a little closer.$"
+
+MtSilver_PokemonCenter_Text_GoldDecline:
+	.string "GOLD: Sure. I'm not going\n"
+	.string "anywhere.$"
 
 @ ---------------------------------------------------------------- Silver, Dragon's Den Cavern (west end of the shrine bridge)
 DragonsDen_Cavern_OnTransition::
@@ -123,7 +168,7 @@ DragonsDen_Cavern_EventScript_SilverDecline::
 DragonsDen_Cavern_EventScript_SilverCooldown::
 	msgbox DragonsDen_Cavern_Text_SilverCooldown, MSGBOX_DEFAULT
 DragonsDen_Cavern_EventScript_SilverEnd::
-	turnobject LOCALID_CAST_SILVER, DIR_SOUTH
+	turnobject LOCALID_CAST_SILVER, DIR_EAST
 	release
 	end
 
@@ -173,11 +218,29 @@ NewBarkTown_Lab_OnTransition::
 NewBarkTown_Lab_EventScript_Elm::
 	lock
 	faceplayer
+	call NewBarkTown_Lab_EventScript_ElmPaddle
 	goto_if_set FLAG_CAST_ELM_COOLDOWN, NewBarkTown_Lab_EventScript_ElmCooldown
 	goto_if_set FLAG_CAST_ELM_MET, NewBarkTown_Lab_EventScript_ElmAgain
 	msgbox NewBarkTown_Lab_Text_ElmIntro, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, NewBarkTown_Lab_EventScript_ElmDecline
 	goto NewBarkTown_Lab_EventScript_ElmBattle
+
+@ First visit: ELM hands over the WHIRL PADDLE (once; old saves that got it from Lance already have the flag or the item).
+NewBarkTown_Lab_EventScript_ElmPaddle::
+	goto_if_set FLAG_GOT_WHIRL_PADDLE, NewBarkTown_Lab_EventScript_ElmPaddleDone
+	checkitem ITEM_WHIRL_PADDLE
+	goto_if_eq VAR_RESULT, TRUE, NewBarkTown_Lab_EventScript_ElmPaddleHave
+	msgbox NewBarkTown_Lab_Text_ElmPaddle, MSGBOX_DEFAULT
+	giveitem ITEM_WHIRL_PADDLE
+	goto_if_eq VAR_RESULT, FALSE, NewBarkTown_Lab_EventScript_ElmPaddleDone
+	setflag FLAG_GOT_WHIRL_PADDLE
+	msgbox NewBarkTown_Lab_Text_ElmPaddleAfter, MSGBOX_DEFAULT
+	return
+
+NewBarkTown_Lab_EventScript_ElmPaddleHave::
+	setflag FLAG_GOT_WHIRL_PADDLE
+NewBarkTown_Lab_EventScript_ElmPaddleDone::
+	return
 
 NewBarkTown_Lab_EventScript_ElmAgain::
 	msgbox NewBarkTown_Lab_Text_ElmAgain, MSGBOX_YESNO
@@ -199,6 +262,20 @@ NewBarkTown_Lab_EventScript_ElmEnd::
 	turnobject LOCALID_CAST_ELM, DIR_SOUTH
 	release
 	end
+
+NewBarkTown_Lab_Text_ElmPaddle:
+	.string "ELM: {PLAYER}, one moment first!\p"
+	.string "I study how POKéMON live in rough\n"
+	.string "water, so I had a WHIRL PADDLE\l"
+	.string "made for the whirlpools near the\l"
+	.string "WHIRL ISLANDS.\p"
+	.string "I'm far too busy to use it. Please,\n"
+	.string "take it.$"
+
+NewBarkTown_Lab_Text_ElmPaddleAfter:
+	.string "ELM: With it you can ride across\n"
+	.string "any whirlpool. Now, about\l"
+	.string "something else...$"
 
 NewBarkTown_Lab_Text_ElmIntro:
 	.string "ELM: Ah, {PLAYER}! I heard you're\n"

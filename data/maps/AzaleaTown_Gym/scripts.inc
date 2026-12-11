@@ -17,6 +17,7 @@ AzaleaTown_Gym_OnTransition::
 AzaleaTown_Gym_EventScript_Bugsy::
 	trainerbattle_single TRAINER_JOHTO_LEADER_BUGSY, AzaleaTown_Gym_Text_BugsyIntro, AzaleaTown_Gym_Text_BugsyBeaten, AzaleaTown_Gym_EventScript_Defeated, NO_MUSIC
 	goto_if_unset FLAG_JOHTO_GOT_TM_HIVE, AzaleaTown_Gym_EventScript_GiveTM
+	goto_if_set FLAG_E4_ROUND2_CLEARED, JohtoRematch_EventScript_Bugsy
 	msgbox AzaleaTown_Gym_Text_BugsyAdvice
 	release
 	end
@@ -338,9 +339,10 @@ AzaleaTown_Gym_Text_BugsyIntro:
 	.string "My research is going to make me the\n"
 	.string "authority on bug POKéMON!\p"
 	.string "For example, did you know\n"
-	.string "that the move FURY CUTTER is\l"
-	.string "a BUG-type move that grows\l"
-	.string "stronger every time it hits?\p"
+	.string "that CUT is actually a\l"
+	.string "BUG-type move?\p"
+	.string "It lands critical hits more\n"
+	.string "often than most moves, too!\p"
 	.string "Let me demonstrate all I've\n"
 	.string "learned from my studies.$"
 

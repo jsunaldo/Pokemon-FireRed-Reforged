@@ -62,6 +62,7 @@ CianwoodGym_EventScript_Chuck::
 
 CianwoodGym_EventScript_ChuckBeaten::
 	goto_if_unset FLAG_JOHTO_GOT_TM_STORM, CianwoodGym_EventScript_GiveTM
+	goto_if_set FLAG_E4_ROUND2_CLEARED, JohtoRematch_EventScript_Chuck
 	msgbox CianwoodGym_Text_ChuckAfter
 	release
 	end

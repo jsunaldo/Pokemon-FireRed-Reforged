@@ -2860,20 +2860,23 @@
   "skips": []
  },
  "TinTower_3F": {
-  "balls": [],
+  "balls": [
+   {
+    "x": 4,
+    "y": 16,
+    "item": "ITEM_FULL_HEAL",
+    "qty": 1,
+    "src": "CL+HnS",
+    "note": "",
+    "water": false
+   }
+  ],
   "hidden": [],
   "rocks": [],
   "boulders": [],
   "trees": [],
   "cuts": [],
-  "skips": [
-   {
-    "kind": "ball",
-    "x": 4,
-    "y": 16,
-    "why": "unreachable from any warp/edge (isolated pocket) at (4,16) for ITEM_FULL_HEAL"
-   }
-  ]
+  "skips": []
  },
  "TinTower_4F": {
   "balls": [
@@ -2894,6 +2897,15 @@
     "src": "CL+HnS",
     "note": "",
     "water": false
+   },
+   {
+    "x": 10,
+    "y": 9,
+    "item": "ITEM_PP_UP",
+    "qty": 1,
+    "src": "CL",
+    "note": "CL PP_UP replaces HnS ITEM_MAX_POTION",
+    "water": false
    }
   ],
   "hidden": [
@@ -2910,17 +2922,20 @@
   "boulders": [],
   "trees": [],
   "cuts": [],
-  "skips": [
-   {
-    "kind": "ball",
-    "x": 10,
-    "y": 9,
-    "why": "unreachable from any warp/edge (isolated pocket) at (10,9) for ITEM_PP_UP"
-   }
-  ]
+  "skips": []
  },
  "TinTower_5F": {
-  "balls": [],
+  "balls": [
+   {
+    "x": 9,
+    "y": 11,
+    "item": "ITEM_RARE_CANDY",
+    "qty": 1,
+    "src": "CL+HnS",
+    "note": "",
+    "water": false
+   }
+  ],
   "hidden": [
    {
     "x": 1,
@@ -2936,12 +2951,6 @@
   "trees": [],
   "cuts": [],
   "skips": [
-   {
-    "kind": "ball",
-    "x": 9,
-    "y": 11,
-    "why": "unreachable from any warp/edge (isolated pocket) at (9,11) for ITEM_RARE_CANDY"
-   },
    {
     "kind": "ball",
     "x": 16,
@@ -2976,20 +2985,23 @@
   "skips": []
  },
  "TinTower_7F": {
-  "balls": [],
+  "balls": [
+   {
+    "x": 14,
+    "y": 4,
+    "item": "ITEM_MAX_REVIVE",
+    "qty": 1,
+    "src": "CL+HnS",
+    "note": "",
+    "water": false
+   }
+  ],
   "hidden": [],
   "rocks": [],
   "boulders": [],
   "trees": [],
   "cuts": [],
-  "skips": [
-   {
-    "kind": "ball",
-    "x": 14,
-    "y": 4,
-    "why": "unreachable from any warp/edge (isolated pocket) at (14,4) for ITEM_MAX_REVIVE"
-   }
-  ]
+  "skips": []
  },
  "TinTower_8F": {
   "balls": [

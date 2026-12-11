@@ -1,0 +1,100 @@
+{
+  "_doc": "check_reach.py ignore list: warps that no walking path reaches because a script (or removed content) drives them. Every entry needs a reason.",
+  "ignore": [
+    {
+      "map": "Gate_NationalPark",
+      "warp": 4,
+      "reason": "north door to the Bug-Catching Contest grounds: contest content is cut (reach report 'Remaining / intentional'); the door is sealed on purpose"
+    },
+    {
+      "map": "Route47",
+      "warp": 0,
+      "reason": "HGSS-only area; our layout is byte-identical to pokemonHnS (checked) and the same check on the unmodified HnS layout gives the same result; the Cliff Edge Gate (Cianwood side) arrival is the outside way in; the checker only calls it a cave because the gate map is MAP_TYPE_UNDERGROUND"
+    },
+    {
+      "map": "Route47",
+      "warp": 2,
+      "reason": "HGSS-only area; our layout is byte-identical to pokemonHnS (checked) and the same check on the unmodified HnS layout gives the same result; the Cliff Edge Gate (Cianwood side) arrival is the outside way in; the checker only calls it a cave because the gate map is MAP_TYPE_UNDERGROUND"
+    },
+    {
+      "map": "Route47",
+      "warp": 3,
+      "reason": "HGSS-only area; our layout is byte-identical to pokemonHnS (checked) and the same check on the unmodified HnS layout gives the same result; Quest Cliff is split by cliffs, the Embedded Tower and Cliff Edge Cave exit 3 pocket is entered only through Cliff Edge Cave (Route 48 north edge does not walk down to it)"
+    },
+    {
+      "map": "Route47",
+      "warp": 4,
+      "reason": "HGSS-only area; our layout is byte-identical to pokemonHnS (checked) and the same check on the unmodified HnS layout gives the same result; Quest Cliff is split by cliffs, the Embedded Tower and Cliff Edge Cave exit 3 pocket is entered only through Cliff Edge Cave (Route 48 north edge does not walk down to it)"
+    },
+    {
+      "map": "BellchimeTrail",
+      "warp": 0,
+      "reason": "HGSS-only area; our layout is byte-identical to pokemonHnS (checked) and the same check on the unmodified HnS layout gives the same result; the west door (8,36-38) is the arrival of the Ecruteak Sage Office 2 gate; the trail is entered through it or from Tin Tower 1F, the south connection to Ecruteak ends at a wall line (row 63)"
+    },
+    {
+      "map": "MtSilver_MountainSide",
+      "warp": 0,
+      "reason": "HGSS-only area; our layout is byte-identical to pokemonHnS (checked) and the same check on the unmodified HnS layout gives the same result; HGSS Mt. Silver outdoor ledges are only entered from the cave rooms (Crystal has no such area; Crystal's Silver Cave Outside = our MtSilver_Outside, reached from Route 28)"
+    },
+    {
+      "map": "MtSilver_MountainSide",
+      "warp": 1,
+      "reason": "HGSS-only area; our layout is byte-identical to pokemonHnS (checked) and the same check on the unmodified HnS layout gives the same result; HGSS Mt. Silver outdoor ledges are only entered from the cave rooms (Crystal has no such area; Crystal's Silver Cave Outside = our MtSilver_Outside, reached from Route 28)"
+    },
+    {
+      "map": "MtSilver_MountainSide",
+      "warp": 2,
+      "reason": "HGSS-only area; our layout is byte-identical to pokemonHnS (checked) and the same check on the unmodified HnS layout gives the same result; HGSS Mt. Silver outdoor ledges are only entered from the cave rooms (Crystal has no such area; Crystal's Silver Cave Outside = our MtSilver_Outside, reached from Route 28)"
+    },
+    {
+      "map": "MtSilver_Snow",
+      "warp": 0,
+      "reason": "HGSS-only area; our layout is byte-identical to pokemonHnS (checked) and the same check on the unmodified HnS layout gives the same result; HGSS Mt. Silver snow patches (3 disjoint pockets) are entered only from the cave floors (Crystal has no such area)"
+    },
+    {
+      "map": "MtSilver_Snow",
+      "warp": 1,
+      "reason": "HGSS-only area; our layout is byte-identical to pokemonHnS (checked) and the same check on the unmodified HnS layout gives the same result; HGSS Mt. Silver snow patches (3 disjoint pockets) are entered only from the cave floors (Crystal has no such area)"
+    },
+    {
+      "map": "MtSilver_Snow",
+      "warp": 2,
+      "reason": "HGSS-only area; our layout is byte-identical to pokemonHnS (checked) and the same check on the unmodified HnS layout gives the same result; HGSS Mt. Silver snow patches (3 disjoint pockets) are entered only from the cave floors (Crystal has no such area)"
+    },
+    {
+      "map": "MtSilver_Snow",
+      "warp": 3,
+      "reason": "HGSS-only area; our layout is byte-identical to pokemonHnS (checked) and the same check on the unmodified HnS layout gives the same result; HGSS Mt. Silver snow patches (3 disjoint pockets) are entered only from the cave floors (Crystal has no such area)"
+    },
+    {
+      "map": "MtSilver_Snow",
+      "warp": 4,
+      "reason": "HGSS-only area; our layout is byte-identical to pokemonHnS (checked) and the same check on the unmodified HnS layout gives the same result; HGSS Mt. Silver snow patches (3 disjoint pockets) are entered only from the cave floors (Crystal has no such area)"
+    },
+    {
+      "map": "MtSilver_Snow",
+      "warp": 5,
+      "reason": "HGSS-only area; our layout is byte-identical to pokemonHnS (checked) and the same check on the unmodified HnS layout gives the same result; HGSS Mt. Silver snow patches (3 disjoint pockets) are entered only from the cave floors (Crystal has no such area)"
+    },
+    {
+      "map": "MtSilver_Snow",
+      "warp": 6,
+      "reason": "HGSS-only area; our layout is byte-identical to pokemonHnS (checked) and the same check on the unmodified HnS layout gives the same result; HGSS Mt. Silver snow patches (3 disjoint pockets) are entered only from the cave floors (Crystal has no such area)"
+    },
+    {
+      "map": "EverGrandeCity",
+      "warp": 0,
+      "reason": "collision + elevation of the whole map equals Emerald's EverGrandeCity (0 differing tiles); the League door plateau is reached only through Victory Road in Emerald too (south half = shore/Pokemon Center/Victory Road entrance)"
+    },
+    {
+      "map": "SkyPillar_Outside",
+      "warp": 0,
+      "reason": "Emerald's Sky Pillar outside is entered only from inside Sky Pillar (Entrance warp / 1F door); collision equals Emerald's except the two door tiles (14,4),(14,5); the checker calls Sky Pillar maps caves"
+    },
+    {
+      "map": "SkyPillar_Outside",
+      "warp": 1,
+      "reason": "Emerald's Sky Pillar outside is entered only from inside Sky Pillar (Entrance warp / 1F door); collision equals Emerald's except the two door tiles (14,4),(14,5); the checker calls Sky Pillar maps caves"
+    }
+  ]
+}

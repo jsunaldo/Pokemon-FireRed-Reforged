@@ -1,6 +1,6 @@
 # v3 Johto cast checklist (branch v3-johto-cast)
 
-Gold (Azalea Town, by the Slowpoke Well entrance), Silver (Dragon's Den Cavern, below the shrine), Prof. Elm (New Bark lab).
+Gold (New Bark Town outside his house for the first battle, then the Mt. Silver Pokémon Center for any-time rematches), Silver (Dragon's Den Cavern, below the shrine), Prof. Elm (New Bark lab).
 Rematch-style: ace = GetLevelCap(), rest keep their gaps. Trainers 1510-1512, flags FLAG_EXT_GENERAL 28-33, no vars needed.
 
 ## Build / data

@@ -32,3 +32,23 @@ Route114_LanettesHouse_Text_SignStub0:
 	.string "When a BOX is examined, it is\n"
 	.string "automatically chosen to receive\l"
 	.string "POKéMON.$"
+
+@ ---- v3-npc ambient NPCs (tools_hns/npc/specs) BEGIN ----
+@ emptysweep BEGIN
+
+Route114_LanettesHouse_EventScript_Lanette::
+	msgbox Route114_LanettesHouse_Text_Lanette, MSGBOX_NPC
+	end
+
+Route114_LanettesHouse_Text_Lanette:
+	.string "LANETTE: Oh! {PLAYER}!\p"
+	.string "I'm sorry everything is so\n"
+	.string "cluttered. When I get engrossed in\l"
+	.string "research, things end up this way.\p"
+	.string "May I offer advice about my POKéMON\n"
+	.string "Storage System?\p"
+	.string "You should organize your BOXES so\n"
+	.string "you can tell which POKéMON are in\l"
+	.string "them.$"
+@ emptysweep END
+@ ---- v3-npc END ----

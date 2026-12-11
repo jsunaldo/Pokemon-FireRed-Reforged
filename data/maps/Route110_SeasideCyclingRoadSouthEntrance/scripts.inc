@@ -2,7 +2,7 @@ Route110_SeasideCyclingRoadSouthEntrance_MapScripts::
 	.byte 0
 
 Route110_SeasideCyclingRoadSouthEntrance_EventScript_Clerk::
-	msgbox Route110_SeasideCyclingRoadSouthEntrance_Text_GoAllOutOnCyclingRoad, MSGBOX_DEFAULT
+	msgbox Route110_SeasideCyclingRoadSouthEntrance_Text_GoAllOutOnCyclingRoad, MSGBOX_NPC
 	end
 
 Route110_SeasideCyclingRoadSouthEntrance_Text_GoAllOutOnCyclingRoad:

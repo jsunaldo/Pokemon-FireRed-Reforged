@@ -1,0 +1,17 @@
+{
+ "map": "Route114_LanettesHouse",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_WOMAN_2",
+   "x": 5,
+   "y": 4,
+   "movement": "MOVEMENT_TYPE_FACE_DOWN",
+   "rx": 0,
+   "ry": 0,
+   "script": "Route114_LanettesHouse_EventScript_Lanette"
+  }
+ ],
+ "asm": "\n@ emptysweep BEGIN\n\nRoute114_LanettesHouse_EventScript_Lanette::\n\tmsgbox Route114_LanettesHouse_Text_Lanette, MSGBOX_NPC\n\tend\n\nRoute114_LanettesHouse_Text_Lanette:\n\t.string \"LANETTE: Oh! {PLAYER}!\\p\"\n\t.string \"I'm sorry everything is so\\n\"\n\t.string \"cluttered. When I get engrossed in\\l\"\n\t.string \"research, things end up this way.\\p\"\n\t.string \"May I offer advice about my POKéMON\\n\"\n\t.string \"Storage System?\\p\"\n\t.string \"You should organize your BOXES so\\n\"\n\t.string \"you can tell which POKéMON are in\\l\"\n\t.string \"them.$\"\n@ emptysweep END\n",
+ "gifts": [],
+ "skips": []
+}

@@ -9,9 +9,18 @@
    "rx": 1,
    "ry": 1,
    "script": "GoldenrodCity_DepartmentStore_5F_EventScript_PokefanM"
+  },
+  {
+   "gfx": "OBJ_EVENT_GFX_FAT_MAN",
+   "x": 14,
+   "y": 8,
+   "movement": "MOVEMENT_TYPE_WANDER_AROUND",
+   "rx": 1,
+   "ry": 1,
+   "script": "GoldenrodCity_DepartmentStore_5F_EventScript_TradeFan"
   }
  ],
- "asm": "GoldenrodCity_DepartmentStore_5F_EventScript_PokefanM::\n\tmsgbox GoldenrodCity_DepartmentStore_5F_Text_PokefanM, MSGBOX_NPC\n\tend\n\nGoldenrodCity_DepartmentStore_5F_Text_PokefanM:\n\t.string \"You can't rename a POK\u00e9MON you get\\n\"\n\t.string \"in a trade.\\p\"\n\t.string \"The name is a reflection of the\\n\"\n\t.string \"original trainer's feelings for it.$\"\n",
+ "asm": "GoldenrodCity_DepartmentStore_5F_EventScript_PokefanM::\n\tmsgbox GoldenrodCity_DepartmentStore_5F_Text_PokefanM, MSGBOX_NPC\n\tend\n\nGoldenrodCity_DepartmentStore_5F_Text_PokefanM:\n\t.string \"You can't rename a POKéMON you get\\n\"\n\t.string \"in a trade.\\p\"\n\t.string \"The name is a reflection of the\\n\"\n\t.string \"original trainer's feelings for it.$\"\n\n@ emptysweep BEGIN\n\nGoldenrodCity_DepartmentStore_5F_EventScript_TradeFan::\n\tmsgbox GoldenrodCity_DepartmentStore_5F_Text_TradeFan, MSGBOX_NPC\n\tend\n\nGoldenrodCity_DepartmentStore_5F_Text_TradeFan:\n\t.string \"You can't rename a POKéMON you get\\n\"\n\t.string \"in a trade.\\p\"\n\t.string \"The name is a reflection of the\\n\"\n\t.string \"original trainer's feelings for it.$\"\n@ emptysweep END\n",
  "gifts": [],
  "skips": [
   {

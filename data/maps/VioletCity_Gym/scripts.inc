@@ -15,6 +15,7 @@ VioletCity_Gym_OnTransition::
 VioletCity_Gym_EventScript_Falkner::
 	trainerbattle_single TRAINER_JOHTO_LEADER_FALKNER, VioletGym_Text_Falkner_Intro, VioletGym_Text_Falkner_WinLoss, VioletCity_Gym_EventScript_Defeated, NO_MUSIC
 	goto_if_unset FLAG_JOHTO_GOT_TM_ZEPHYR, VioletCity_Gym_EventScript_GiveTM
+	goto_if_set FLAG_E4_ROUND2_CLEARED, JohtoRematch_EventScript_Falkner
 	msgbox VioletGym_Text_Falkner_AfterFight
 	release
 	end

@@ -12,4 +12,24 @@ CherrygroveCity_House2_Text_GuideGent:
 	.string "Here's a word of advice:\n"
 	.string "Catch lots of POKéMON!\p"
 	.string "Treat them all with kindness!$"
+
+@ emptysweep BEGIN
+
+CherrygroveCity_House2_EventScript_Lass::
+	msgbox CherrygroveCity_House2_Text_Lass, MSGBOX_NPC
+	end
+
+CherrygroveCity_House2_Text_Lass:
+	.string "POKéMON change?\p"
+	.string "I would be shocked if one did that!$"
+
+CherrygroveCity_House2_EventScript_Youngster::
+	msgbox CherrygroveCity_House2_Text_Youngster, MSGBOX_NPC
+	end
+
+CherrygroveCity_House2_Text_Youngster:
+	.string "POKéMON gain experience in battle\n"
+	.string "and change their form.$"
+@ emptysweep END
 @ ---- v3-npc END ----
+

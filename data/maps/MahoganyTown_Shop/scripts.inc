@@ -2,13 +2,18 @@ MahoganyTown_Shop_MapScripts::
 	map_script MAP_SCRIPT_ON_TRANSITION, MahoganyTown_Shop_OnTransition
 	.byte 0
 
-@ Lance and Ariana exist only during the scene (VAR_ROCKET_ARC == 2). The guard in front of the sealed stairs appears once it is over.
+@ Before the arc is over the shop is run by disguised Rockets (pharmacist + black belt, as in Crystal); the old owner is back
+@ only afterwards. Lance and Ariana exist only during the scene (VAR_ROCKET_ARC == 2). The guard in front of the sealed stairs
+@ appears once it is over.
 MahoganyTown_Shop_OnTransition::
 	setflag FLAG_HIDE_MAHOGANY_SHOP_ARIANA
 	setflag FLAG_HIDE_MAHOGANY_SHOP_LANCE
 	setflag FLAG_HIDE_MAHOGANY_SHOP_GUARD
-	goto_if_eq VAR_ROCKET_ARC, ROCKET_ARC_HELPING_LANCE, MahoganyTown_Shop_OnTransition_Scene
+	setflag FLAG_HIDE_MAHOGANY_SHOP_GRANNY
+	setflag FLAG_HIDE_MAHOGANY_SHOP_ROCKETS
 	goto_if_ge VAR_ROCKET_ARC, ROCKET_ARC_MAHOGANY_DONE, MahoganyTown_Shop_OnTransition_Sealed
+	clearflag FLAG_HIDE_MAHOGANY_SHOP_ROCKETS
+	goto_if_eq VAR_ROCKET_ARC, ROCKET_ARC_HELPING_LANCE, MahoganyTown_Shop_OnTransition_Scene
 	end
 
 MahoganyTown_Shop_OnTransition_Scene::
@@ -17,13 +22,53 @@ MahoganyTown_Shop_OnTransition_Scene::
 
 MahoganyTown_Shop_OnTransition_Sealed::
 	clearflag FLAG_HIDE_MAHOGANY_SHOP_GUARD
+	clearflag FLAG_HIDE_MAHOGANY_SHOP_GRANNY
+	end
+
+MahoganyTown_Shop_EventScript_Pharmacist::
+	goto_if_questlog EventScript_ReleaseEnd
+	lock
+	faceplayer
+	goto_if_ge VAR_ROCKET_ARC, ROCKET_ARC_HELPING_LANCE, MahoganyTown_Shop_EventScript_PharmacistLanceEntered
+	message Text_MayIHelpYou
+	waitmessage
+	pokemart MahoganyTown_Shop_Items
+	msgbox Text_PleaseComeAgain
+	release
+	end
+
+MahoganyTown_Shop_EventScript_PharmacistLanceEntered::
+	msgbox MahoganyTown_Shop_Text_PharmacistLanceEntered, MSGBOX_DEFAULT
+	release
+	end
+
+	.align 2
+MahoganyTown_Shop_Items::
+	.2byte ITEM_TINY_MUSHROOM
+	.2byte ITEM_BIG_MUSHROOM
+	.2byte ITEM_POKE_BALL
+	.2byte ITEM_POTION
+	.2byte ITEM_NONE
+	release
+	end
+
+MahoganyTown_Shop_EventScript_BlackBelt::
+	lock
+	faceplayer
+	goto_if_ge VAR_ROCKET_ARC, ROCKET_ARC_HELPING_LANCE, MahoganyTown_Shop_EventScript_BlackBeltLanceEntered
+	msgbox MahoganyTown_Shop_Text_BlackBelt, MSGBOX_DEFAULT
+	release
+	end
+
+MahoganyTown_Shop_EventScript_BlackBeltLanceEntered::
+	msgbox MahoganyTown_Shop_Text_BlackBeltLanceEntered, MSGBOX_DEFAULT
+	release
 	end
 
 MahoganyTown_Shop_EventScript_Granny::
 	lock
 	faceplayer
 	goto_if_ge VAR_ROCKET_ARC, ROCKET_ARC_MAHOGANY_DONE, MahoganyTown_Shop_EventScript_GrannyAfter
-	msgbox MahoganyTown_Shop_Text_Granny, MSGBOX_DEFAULT
 	release
 	end
 
@@ -62,6 +107,25 @@ MahoganyTown_Shop_EventScript_LanceSceneAlign::
 	waitmovement 0
 	msgbox MahoganyTown_Shop_Text_LanceBefore, MSGBOX_DEFAULT
 	closemessage
+	@ The stairs (8,4) are off the view when the player stands on row 9: raise the camera BEFORE Lance walks, and keep it up until he is back.
+	special SpawnCameraObject
+	applymovement LOCALID_CAMERA, MahoganyTown_Shop_Movement_CameraUp
+	waitmovement 0
+	applymovement LOCALID_RA_SHOP_LANCE, MahoganyTown_Shop_Movement_LanceToClerks
+	waitmovement 0
+	msgbox MahoganyTown_Shop_Text_LanceClerks, MSGBOX_DEFAULT
+	closemessage
+	playse SE_M_STRENGTH
+	applymovement LOCALID_RA_SHOP_BLACKBELT, MahoganyTown_Shop_Movement_BlackBeltKnocked
+	applymovement LOCALID_RA_SHOP_PHARMACIST, Common_Movement_ExclamationMark
+	waitmovement 0
+	applymovement LOCALID_RA_SHOP_PHARMACIST, Common_Movement_FaceDown
+	msgbox MahoganyTown_Shop_Text_PharmacistLanceEntered, MSGBOX_DEFAULT
+	closemessage
+	applymovement LOCALID_RA_SHOP_BLACKBELT, Common_Movement_FaceDown
+	waitmovement 0
+	msgbox MahoganyTown_Shop_Text_BlackBeltLanceEntered, MSGBOX_DEFAULT
+	closemessage
 	applymovement LOCALID_RA_SHOP_LANCE, MahoganyTown_Shop_Movement_LanceToStairs
 	waitmovement 0
 	playse SE_EXIT
@@ -71,10 +135,6 @@ MahoganyTown_Shop_EventScript_LanceSceneAlign::
 	delay 30
 	playse SE_M_STRENGTH
 	delay 60
-	@ Ariana appears at the top-right (8,4): that row is off the view when the player stands on the bottom row (y 9), so nudge the camera up one.
-	special SpawnCameraObject
-	applymovement LOCALID_CAMERA, MahoganyTown_Shop_Movement_CameraUp
-	waitmovement 0
 	clearflag FLAG_HIDE_MAHOGANY_SHOP_ARIANA
 	addobject LOCALID_RA_SHOP_ARIANA
 	playse SE_PIN
@@ -82,6 +142,10 @@ MahoganyTown_Shop_EventScript_LanceSceneAlign::
 	waitmovement 0
 	msgbox MahoganyTown_Shop_Text_ArianaFlees, MSGBOX_DEFAULT
 	closemessage
+	playse SE_EXIT
+	removeobject LOCALID_RA_SHOP_PHARMACIST
+	removeobject LOCALID_RA_SHOP_BLACKBELT
+	setflag FLAG_HIDE_MAHOGANY_SHOP_ROCKETS
 	applymovement LOCALID_RA_SHOP_ARIANA, MahoganyTown_Shop_Movement_ArianaRuns
 	waitmovement 0
 	playse SE_EXIT
@@ -98,9 +162,6 @@ MahoganyTown_Shop_EventScript_LanceSceneAlign::
 	waitmovement 0
 	special RemoveCameraObject
 	msgbox MahoganyTown_Shop_Text_LanceAfter, MSGBOX_DEFAULT
-	giveitem ITEM_WHIRL_PADDLE
-	setflag FLAG_GOT_WHIRL_PADDLE
-	msgbox MahoganyTown_Shop_Text_LancePaddle, MSGBOX_DEFAULT
 	closemessage
 	setvar VAR_ROCKET_ARC, ROCKET_ARC_MAHOGANY_DONE
 	applymovement LOCALID_RA_SHOP_LANCE, MahoganyTown_Shop_Movement_LanceLeaves
@@ -110,6 +171,8 @@ MahoganyTown_Shop_EventScript_LanceSceneAlign::
 	setflag FLAG_HIDE_MAHOGANY_SHOP_LANCE
 	clearflag FLAG_HIDE_MAHOGANY_SHOP_GUARD
 	addobject LOCALID_RA_SHOP_GUARD
+	clearflag FLAG_HIDE_MAHOGANY_SHOP_GRANNY
+	addobject LOCALID_RA_SHOP_GRANNY
 	releaseall
 	end
 
@@ -140,9 +203,20 @@ MahoganyTown_Shop_Movement_CameraDown:
 	walk_down
 	step_end
 
+MahoganyTown_Shop_Movement_LanceToClerks:
+	walk_up
+	walk_up
+	face_left
+	step_end
+
+MahoganyTown_Shop_Movement_BlackBeltKnocked:
+	face_down
+	face_left
+	face_up
+	face_right
+	step_end
+
 MahoganyTown_Shop_Movement_LanceToStairs:
-	walk_up
-	walk_up
 	walk_right
 	walk_right
 	walk_right
@@ -182,12 +256,6 @@ MahoganyTown_Shop_Movement_LanceLeaves:
 	walk_right
 	walk_down
 	step_end
-
-MahoganyTown_Shop_Text_Granny:
-	.string "Welcome. I mind this little shop\n"
-	.string "by myself.\p"
-	.string "Strange, though. The shelves keep\n"
-	.string "turning up empty...$"
 
 MahoganyTown_Shop_Text_GrannyAfter:
 	.string "Ohh, it is so quiet again.\p"
@@ -234,14 +302,26 @@ MahoganyTown_Shop_Text_LanceAfter:
 	.string "The broadcast was only a relay,\n"
 	.string "{PLAYER}. It was being fed from the\l"
 	.string "RADIO TOWER in GOLDENROD CITY.\p"
-	.string "Here, take this. You will need it\n"
-	.string "to cross the whirlpools.$"
-
-MahoganyTown_Shop_Text_LancePaddle:
-	.string "LANCE: With the WHIRL PADDLE you\n"
-	.string "can ride across a whirlpool.\p"
 	.string "I will have the stairs here sealed\n"
 	.string "so nobody sets up again.\p"
 	.string "Head to GOLDENROD. I will follow as\n"
 	.string "soon as I have spoken to the\l"
 	.string "authorities.$"
+
+MahoganyTown_Shop_Text_PharmacistLanceEntered:
+	.string "Arrgh... You found the secret\n"
+	.string "stairway...$"
+
+MahoganyTown_Shop_Text_BlackBelt:
+	.string "Heheh! The experiment worked like\n"
+	.string "a charm.\p"
+	.string "MAGIKARP are just worthless, but\n"
+	.string "GYARADOS are big moneymakers.$"
+
+MahoganyTown_Shop_Text_BlackBeltLanceEntered:
+	.string "Urrgh...\p"
+	.string "That guy's POKéMON are tough...$"
+
+MahoganyTown_Shop_Text_LanceClerks:
+	.string "LANCE: Out of my way.\p"
+	.string "DRAGONITE, HYPER BEAM!$"

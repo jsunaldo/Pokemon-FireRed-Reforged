@@ -34,7 +34,7 @@ RustboroCity_EventScript_LittleGirl::
 	end
 
 RustboroCity_EventScript_DevonEmployee2::
-	msgbox RustboroCity_Text_YoureNewAroundHere, MSGBOX_DEFAULT
+	msgbox RustboroCity_Text_YoureNewAroundHere, MSGBOX_NPC
 	end
 
 RustboroCity_EventScript_Item11::
@@ -42,7 +42,7 @@ RustboroCity_EventScript_Item11::
 	end
 
 RustboroCity_EventScript_Man2::
-	msgbox RustboroCity_Text_TradePokemonGrowFast, MSGBOX_DEFAULT
+	msgbox RustboroCity_Text_TradePokemonGrowFast, MSGBOX_NPC
 	end
 
 RustboroCity_EventScript_Boy1::

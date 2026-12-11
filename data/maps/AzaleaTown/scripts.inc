@@ -1,16 +1,22 @@
 AzaleaTown_MapScripts::
-	map_script MAP_SCRIPT_ON_TRANSITION, AzaleaTown_OnTransition
 	.byte 0
 
 AzaleaTown_EventScript_Gramps::
 	lock
 	faceplayer
+	goto_if_defeated TRAINER_ROCKET2_WELL_LEADER, AzaleaTown_EventScript_GrampsCleared
 	goto_if_set FLAG_DEFEATED_ROCKETS_IN_WAREHOUSE, AzaleaTown_EventScript_GrampsLate
 	msgbox AzaleaTown_Text_Gramps, MSGBOX_DEFAULT
 	release
 	end
 
 @ after the FIVE ISLAND warehouse is cleared, the fled Rockets hide in the WELL again
+@ the fled Rockets were beaten and left the WELL for good
+AzaleaTown_EventScript_GrampsCleared::
+	msgbox AzaleaTown_Text_GrampsCleared, MSGBOX_DEFAULT
+	release
+	end
+
 AzaleaTown_EventScript_GrampsLate::
 	msgbox AzaleaTown_Text_GrampsLate, MSGBOX_DEFAULT
 	release
@@ -26,8 +32,14 @@ AzaleaTown_EventScript_Youngster::
 AzaleaTown_EventScript_Lass::
 	lock
 	faceplayer
+	goto_if_defeated TRAINER_ROCKET2_WELL_LEADER, AzaleaTown_EventScript_LassCleared
 	goto_if_set FLAG_DEFEATED_ROCKETS_IN_WAREHOUSE, AzaleaTown_EventScript_LassLate
 	msgbox AzaleaTown_Text_Lass, MSGBOX_DEFAULT
+	release
+	end
+
+AzaleaTown_EventScript_LassCleared::
+	msgbox AzaleaTown_Text_LassCleared, MSGBOX_DEFAULT
 	release
 	end
 
@@ -49,6 +61,19 @@ AzaleaTown_Text_GrampsLate:
 	.string "Now I hear some of them have crept\n"
 	.string "back down there.\p"
 	.string "The SLOWPOKE can't nap in peace.$"
+
+AzaleaTown_Text_GrampsCleared:
+	.string "A few ROCKETs crept back down into\n"
+	.string "our SLOWPOKE WELL, but a trainer\l"
+	.string "ran them off for good.\p"
+	.string "Not a single one is left down there.\n"
+	.string "The SLOWPOKE are napping in peace.$"
+
+AzaleaTown_Text_LassCleared:
+	.string "TEAM ROCKET is out of the SLOWPOKE\n"
+	.string "WELL again. All of them, this time!\p"
+	.string "GOLD stopped them once, and you\n"
+	.string "finished the job. Thank you!$"
 
 AzaleaTown_Text_LassLate:
 	.string "TEAM ROCKET disbanded not long ago,\n"

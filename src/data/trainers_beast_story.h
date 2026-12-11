@@ -50,7 +50,7 @@
         .party = ITEM_CUSTOM_MOVES(sParty_KimonoMiki),
     },
     [TRAINER_EUSINE] = {
-        .trainerClass = TRAINER_CLASS_PSYCHIC,
+        .trainerClass = TRAINER_CLASS_MYSTICAL_MAN,
         .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_MALE,
         .trainerPic = TRAINER_PIC_EUSINE,
         .trainerName = _("EUSINE"),

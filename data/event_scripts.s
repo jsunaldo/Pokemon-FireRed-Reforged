@@ -525,6 +525,8 @@ gStdScriptsEnd::
 	.include "data/maps/Route43_StormPlateau/scripts.inc"
 	.include "data/maps/MtSilver_SuicuneGrotto/scripts.inc"
 	.include "data/maps/SpaceAsteroid/scripts.inc"
+	.include "data/maps/Route43_StormCave_1F/scripts.inc"
+	.include "data/maps/Route43_StormCave_2F/scripts.inc"
 
 	.include "data/maps/ViridianForest/text.inc"
 	.include "data/maps/NavelRock_Summit/text.inc"
@@ -821,6 +823,8 @@ gStdScriptsEnd::
 	.include "data/maps/Route43_StormPlateau/text.inc"
 	.include "data/maps/MtSilver_SuicuneGrotto/text.inc"
 	.include "data/maps/SpaceAsteroid/text.inc"
+	.include "data/maps/Route43_StormCave_1F/text.inc"
+	.include "data/maps/Route43_StormCave_2F/text.inc"
 
 	.include "data/scripts/std_msgbox.inc"
 	.include "data/scripts/trainer_battle.inc"
@@ -1089,6 +1093,7 @@ EventScript_ResetAllMapFlags::
 	.include "data/scripts/hoenn_league.inc"
 	.include "data/scripts/hoenn_closed.inc"
 	.include "data/scripts/hoenn_rematch.inc"
+	.include "data/scripts/johto_rematch.inc"
 	.include "data/scripts/hoenn_jirachi.inc"
 	.include "data/scripts/tanoby_unown.inc"
 	.include "data/scripts/johto_babies.inc"

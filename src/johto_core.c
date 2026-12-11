@@ -338,6 +338,8 @@ bool8 IsCapScaledRematchTrainer(u16 trainerNum)
         return TRUE;
     if (trainerNum >= TRAINER_HJIRACHI_FIRST && trainerNum <= TRAINER_HJIRACHI_LAST)        // v3 Jirachi quest: BUTLER
         return TRUE;
+    if (trainerNum >= TRAINER_JREMATCH_FIRST && trainerNum <= TRAINER_JREMATCH_LAST)    // v3 Johto gym leader rematches (same team as the first fight)
+        return TRUE;
     if (trainerNum >= TRAINER_NP1_ADMIN_FIRST && trainerNum <= TRAINER_NP1_ADMIN_LAST)      // np1: reformed Matt, Tabitha, Courtney (ace at the progress cap)
         return TRUE;
     return trainerNum == TRAINER_LEADER_GIOVANNI_REMATCH || trainerNum == TRAINER_LEADER_GIOVANNI_REMATCH2

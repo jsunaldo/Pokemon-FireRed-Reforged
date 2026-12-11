@@ -11,6 +11,7 @@ ReachDoor_GoldenrodCity_UndergroundTunnel_12_10::
 
 ReachDoor_RuinsOfAlph_PuzzleAndRewardChambers_5_1::
 	lockall
+	goto_if_unset FLAG_SOLVED_HOOH_PUZZLE, RuinsOfAlph_PuzzleAndRewardChambers_EventScript_PanelLeave
 	playse SE_DOOR
 	waitse
 	warp MAP_RUINS_OF_ALPH_PUZZLE_AND_REWARD_CHAMBERS, 255, 4, 43
@@ -20,6 +21,7 @@ ReachDoor_RuinsOfAlph_PuzzleAndRewardChambers_5_1::
 
 ReachDoor_RuinsOfAlph_PuzzleAndRewardChambers_21_1::
 	lockall
+	goto_if_unset FLAG_SOLVED_KABUTO_PUZZLE, RuinsOfAlph_PuzzleAndRewardChambers_EventScript_PanelLeave
 	playse SE_DOOR
 	waitse
 	warp MAP_RUINS_OF_ALPH_PUZZLE_AND_REWARD_CHAMBERS, 255, 20, 43
@@ -29,6 +31,7 @@ ReachDoor_RuinsOfAlph_PuzzleAndRewardChambers_21_1::
 
 ReachDoor_RuinsOfAlph_PuzzleAndRewardChambers_5_18::
 	lockall
+	goto_if_unset FLAG_SOLVED_OMANYTE_PUZZLE, RuinsOfAlph_PuzzleAndRewardChambers_EventScript_PanelLeave
 	playse SE_DOOR
 	waitse
 	warp MAP_RUINS_OF_ALPH_PUZZLE_AND_REWARD_CHAMBERS, 255, 4, 60
@@ -38,6 +41,7 @@ ReachDoor_RuinsOfAlph_PuzzleAndRewardChambers_5_18::
 
 ReachDoor_RuinsOfAlph_PuzzleAndRewardChambers_21_18::
 	lockall
+	goto_if_unset FLAG_SOLVED_AERODACTYL_PUZZLE, RuinsOfAlph_PuzzleAndRewardChambers_EventScript_PanelLeave
 	playse SE_DOOR
 	waitse
 	warp MAP_RUINS_OF_ALPH_PUZZLE_AND_REWARD_CHAMBERS, 255, 20, 60

@@ -1,7 +1,7 @@
 // v3 Safari wardens: included inside gTrainers[]. Battle art is existing FR art (no Warden/Baoba pics exist in the ROM):
 // Kanto Warden = EXPERT M (white-haired elder), Baoba = GENTLEMAN (HnS uses the Gentleman overworld sprite for him).
     [TRAINER_WARDEN_KANTO] = {
-        .trainerClass = TRAINER_CLASS_PKMN_RANGER,
+        .trainerClass = TRAINER_CLASS_EXPERT,
         .encounterMusic_gender = TRAINER_ENCOUNTER_MUSIC_MALE,
         .trainerPic = TRAINER_PIC_EXPERT_M,
         .trainerName = _("WARDEN"),

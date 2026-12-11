@@ -2,15 +2,15 @@ RuinsOfAlph_B1F_MapScripts::
 	.byte 0
 
 RuinsOfAlph_B1F_EventScript_Hiker::
-	msgbox RuinsOfAlph_B1F_Text_Hiker, MSGBOX_DEFAULT
+	msgbox RuinsOfAlph_B1F_Text_Hiker, MSGBOX_NPC
 	end
 
 RuinsOfAlph_B1F_EventScript_Gramps::
-	msgbox RuinsOfAlph_B1F_Text_Gramps, MSGBOX_DEFAULT
+	msgbox RuinsOfAlph_B1F_Text_Gramps, MSGBOX_NPC
 	end
 
 RuinsOfAlph_B1F_EventScript_Teacher::
-	msgbox RuinsOfAlph_B1F_Text_Teacher, MSGBOX_DEFAULT
+	msgbox RuinsOfAlph_B1F_Text_Teacher, MSGBOX_NPC
 	end
 
 RuinsOfAlph_B1F_Text_Hiker:

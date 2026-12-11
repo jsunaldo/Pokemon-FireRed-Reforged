@@ -568,10 +568,11 @@ static const u8 gInitialMovementTypeFacingDirections[MOVEMENT_TYPES_COUNT] = {
 #define OBJ_EVENT_PAL_TAG_NP1_AQUA 0x1191 // own palette, ace hook (np1 nostalgia pack)
 #define OBJ_EVENT_PAL_TAG_NP1_MAGMA 0x1192 // own palette, ace hook (np1 nostalgia pack)
 #define OBJ_EVENT_PAL_TAG_NP2_BRINEY_BOAT 0x11A0 // own palette, ace hook (nostalgia pack B)
+#define OBJ_EVENT_PAL_TAG_SAGE 0x11A1 // own palette, ace hook (HnS art port)
 // REMINDER for future ports: any new own-palette tag must be added ABOVE this line and ACE_LAST moved to the highest tag,
 // or the object never gets its palette through the ace hook (see the two ACE_LAST range checks below).
 // Every own-palette tag above sits in [GENGAR, ACE_LAST]; keep ACE_LAST = the highest one.
-#define OBJ_EVENT_PAL_TAG_ACE_LAST OBJ_EVENT_PAL_TAG_NP2_BRINEY_BOAT
+#define OBJ_EVENT_PAL_TAG_ACE_LAST OBJ_EVENT_PAL_TAG_SAGE
 // Second ace on one map (Mossdeep twins): a separate palette slot loaded at runtime. No graphics info uses this tag, so it is
 // deliberately OUTSIDE [GENGAR, ACE_LAST] and needs no ace hook; it only has to exist in sObjectEventSpritePalettes.
 #define OBJ_EVENT_PAL_TAG_ACE2 0x11B0
@@ -679,6 +680,7 @@ static const struct SpritePalette sObjectEventSpritePalettes[] = {
     {gObjectEventPal_Np1AquaGruntM, OBJ_EVENT_PAL_TAG_NP1_AQUA},
     {gObjectEventPal_Np1BirchBag, OBJ_EVENT_PAL_TAG_NP1_BIRCH_BAG},
     {gObjectEventPal_Np2BrineyBoat, OBJ_EVENT_PAL_TAG_NP2_BRINEY_BOAT},
+    {gObjectEventPal_Sage, OBJ_EVENT_PAL_TAG_SAGE},
     {gObjectEventPal_Gengar, OBJ_EVENT_PAL_TAG_GENGAR},
     {gObjectEventPal_Machamp, OBJ_EVENT_PAL_TAG_MACHAMP},
     {gObjectEventPal_Dragonite, OBJ_EVENT_PAL_TAG_DRAGONITE},
@@ -9800,7 +9802,7 @@ enum
     ACE_R2_ONLY,   // only while E4 round 2 holds the room; before that the map's static ace stays
     ACE_POSTGAME,  // only after the game is cleared (the leader is swapped for a postgame one)
     ACE_CHAMPION,  // Kanto Champion's room: rival's ace, or Lance's in the round 2 era
-    ACE_SPECIES,   // not a trainer's ace: a fixed species (trainerNum holds the SPECIES_*), e.g. MOOMOO the MILTANK in the Route 39 barn
+    ACE_SPECIES,   // not a trainer's ace: a fixed species (trainerNum holds the SPECIES_*), e.g. MOOMOO the MILTANK in the Route 39 barn, the SUDOWOODO tree on Route 36
 };
 
 struct MapAce
@@ -9848,6 +9850,10 @@ static const struct MapAce sMapAces[] = {
     {MAP_EVER_GRANDE_CITY_CHAMPIONS_ROOM, 7, 5, ACE_FIXED, TRAINER_HLEAGUE_STEVEN, 0xFF, 0},
     // MOOMOO, the barn's MILTANK (the quest NPC is a placeholder Eevee object redrawn as MILTANK)
     {MAP_ROUTE39_BARN, 13, 5, ACE_SPECIES, SPECIES_MILTANK, 0xFF, 0},
+    // the odd tree on Route 36 (the object is a placeholder Eevee redrawn as SUDOWOODO, standing still facing the approach from the south)
+    {MAP_ROUTE36, 39, 19, ACE_SPECIES, SPECIES_SUDOWOODO, 0xFF, 0},
+    // Union Cave B2F: the LAPRAS in the lake (a placeholder Eevee object on the water, redrawn as LAPRAS)
+    {MAP_UNION_CAVE_B2F, 15, 35, ACE_SPECIES, SPECIES_LAPRAS, 0xFF, 0},
 };
 
 static u16 GetTrainerAceSpecies(u16 trainerNum, u8 slot)

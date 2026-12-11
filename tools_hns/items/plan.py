@@ -15,6 +15,9 @@ SKIP_MAPS = {
  "WhirlIslands_LugiaChamber": "owned (Lugia chamber)", "MtSilver_SummitDay": "owned (Mt. Silver summit)", "TinTower_RoofDay": "owned (Tin Tower roof)",
 }
 CL_MATCH_DIST = 0.12
+# HnS ball spots Terrain's plain flood calls "isolated" but check_reach's World (stairs, ledges, elevation) walks to - verified with reach/show.py.
+# The four Crystal Tin Tower balls (3F Full Heal, 4F PP Up, 5F Rare Candy, 7F Max Revive) sit on these.
+REACH_OK = {("TinTower_3F", 4, 16), ("TinTower_4F", 10, 9), ("TinTower_5F", 9, 11), ("TinTower_7F", 14, 4)}
 KEY_ITEMS = {"ITEM_GS_BALL": "key item owned by the Legends job (Kurt / Ilex)", "ITEM_COIN_CASE": "key item the player already owns (Celadon); a second one would be unpickable",
              "ITEM_RAINBOW_WING": "key item owned by the Legends job", "ITEM_SILVER_WING": "key item owned by the Legends job"}
 
@@ -69,7 +72,7 @@ def main():
             def good(p):
                 if p in taken or not T.ok_spot(*p): return False
                 if need_far and not far(p): return False
-                return p in land or (allow_water and p in wat)
+                return p in land or (allow_water and p in wat) or (m, p[0], p[1]) in REACH_OK
             if good((x, y)): return (x, y, "")
             q = T.nearest(x, y, radius, good)
             if q: return (q[0], q[1], "moved from (%d,%d)" % (x, y))

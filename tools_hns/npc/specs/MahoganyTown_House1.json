@@ -1,7 +1,17 @@
 {
  "map": "MahoganyTown_House1",
- "objects": [],
- "asm": "",
+ "objects": [
+  {
+   "gfx": "OBJ_EVENT_GFX_WOMAN_3",
+   "x": 3,
+   "y": 3,
+   "movement": "MOVEMENT_TYPE_WALK_UP_AND_DOWN",
+   "rx": 0,
+   "ry": 1,
+   "script": "MahoganyTown_House1_EventScript_Teacher"
+  }
+ ],
+ "asm": "\n@ emptysweep BEGIN\n\nMahoganyTown_House1_EventScript_Teacher::\n\tmsgbox MahoganyTown_House1_Text_Teacher, MSGBOX_NPC\n\tend\n\nMahoganyTown_House1_Text_Teacher:\n\t.string \"My favorite radio program? I'd say\\n\"\n\t.string \"POKéMON MUSIC.$\"\n@ emptysweep END\n",
  "gifts": [],
  "skips": [
   {
