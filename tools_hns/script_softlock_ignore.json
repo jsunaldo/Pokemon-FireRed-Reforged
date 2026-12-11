@@ -1,0 +1,6 @@
+[
+  {"kind": "box_open_at_end", "label": "TwoIsland_House_EventScript_ChooseMoveToTeach",
+   "reason": "vanilla FRLG: the trailing end is unreachable - the mushroom check before it guarantees one of the HAS_* flags is set"},
+  {"kind": "locked_at_end", "label": "TwoIsland_House_EventScript_ChooseMoveToTeach",
+   "reason": "same unreachable trailing end as the box_open_at_end entry (vanilla)"}
+]

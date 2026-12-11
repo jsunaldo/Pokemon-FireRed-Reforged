@@ -449,6 +449,7 @@ MauvilleCity_GameCorner_EventScript_ChoosePokemonPrizeMessage::
 	removecoins PORYGON_COINS
 	msgbox MauvilleCity_GameCorner_Text_ClaimedPorygon, MSGBOX_DEFAULT
 	closemessage
+	release
 	end
 
 MauvilleCity_GameCorner_EventScript_CancelPokemonSelect::
@@ -526,6 +527,7 @@ MauvilleCity_GameCorner_EventScript_GotPorygonPrize::
 	goto_if_set FLAG_TIER_HOENN_3_G123, MauvilleCity_Gym_EventScript_PorygonUpgradePrize
 	msgbox MauvilleCity_GameCorner_Text_ClaimedPorygon, MSGBOX_DEFAULT
 	closemessage
+	release
 	end
 
 MauvilleCity_Gym_EventScript_PorygonUpgradePrize::
@@ -539,6 +541,7 @@ MauvilleCity_Gym_EventScript_PorygonUpgradePrize::
 	removecoins PORYGON_COINS
 	msgbox MauvilleCity_GameCorner_Text_ClaimedUpgrade, MSGBOX_DEFAULT
 	closemessage
+	release
 	end
 
 MauvilleCity_GameCorner_Text_GotEnoughCoinsForUpgrade:
