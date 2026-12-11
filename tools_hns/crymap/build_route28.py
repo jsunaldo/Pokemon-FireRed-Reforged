@@ -23,7 +23,7 @@ HOUSE_DOOR = (7, 3 + PAD); GATE_DOOR = (33, 5 + PAD); SIGN = (28, 6 + PAD); ITEM
 PRIM = "gTileset_HnsJohtoNorthEast"; SEC = "gTileset_HnsViridianCity"
 
 TREE = {18, 19, 20, 21, 26, 27, 28, 29, 30, 31, 34, 35, 36, 37, 5, 343, 554, 555, 723}
-SAND = {208, 209, 210, 216, 217, 218, 224, 225, 226, 254, 262, 263}
+SAND = {208, 209, 210, 216, 217, 218, 224, 225, 226, 254, 262, 263, 211, 212, 213, 219, 220, 221, 227, 228, 229}
 TALL = {11, 12, 13}
 
 
@@ -109,33 +109,13 @@ def pack(i, ce=None):
 
 # ---------------------------------------------------------------- plan grid
 def plan():
+    """v4: Crystal's visual-ledge-normalised class grid, cell for cell (crylib.cry_fine); ours has PAD extra mountain rows on top."""
     g, _ = C.cry_fine("Route28")
-    g = [r[:] for r in g]
-    for y in range(17):
-        for x in range(40):
-            if g[y][x] == "ledge" and g[y + 1][x] in ("tree", "rock"): g[y][x] = "grass"; g[y + 1][x] = "ledge2"
     P = [["rock"] * W for _ in range(H)]
-    m = {"path": "sand", "grass": "grass", "tall": "tall", "water": "water", "tree": "tree", "rock": "rock", "ledge2": "ledge", "door": "grass",
-         "ice": "sand", "ledge": "grass"}
+    m = {"path": "sand", "grass": "grass", "tall": "tall", "water": "water", "tree": "tree", "rock": "rock", "door": "grass",
+         "ice": "sand", "ledge": "ledge"}
     for y in range(18):
         for x in range(40): P[y + PAD][x] = m[g[y][x]]
-    P[ITEM[1]][ITEM[0]] = "grass"
-    for x in range(4, 10):          # the ledge under the house sits one row lower: the flower-bed row needs plain ground below it
-        y = 5 + PAD
-        if P[y][x] == "ledge" and P[y + 1][x] in ("tall", "grass"): P[y][x] = "grass"; P[y + 1][x] = "ledge"
-    # small path bits -> grass
-    seen = set()
-    for y in range(H):
-        for x in range(W):
-            if P[y][x] == "sand" and (x, y) not in seen:
-                comp, st = [], [(x, y)]; seen.add((x, y))
-                while st:
-                    a, b = st.pop(); comp.append((a, b))
-                    for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1)):
-                        n = (a + dx, b + dy)
-                        if 0 <= n[0] < W and 0 <= n[1] < H and n not in seen and P[n[1]][n[0]] == "sand": seen.add(n); st.append(n)
-                if len(comp) < 6:
-                    for a, b in comp: P[b][a] = "grass"
     return P
 
 
@@ -149,7 +129,8 @@ def _copy(ox0, oy0, ow, oh, nx0, ny0):
 # house: old (18..24, 5..10) = 5x4 house + flower-bed row + the original's own 1-cell ring; door index 1 of the 5 house columns
 _copy(19, 6, 5, 5, HOUSE_DOOR[0] - 1, HOUSE_DOOR[1] - 3)
 # gate: old (48..58, 6..14) = 9x7 building + sand apron row + ring; door index (4, 5)
-_copy(49, 7, 9, 8, GATE_DOOR[0] - 4, GATE_DOOR[1] - 5)
+_copy(49, 7, 9, 7, GATE_DOOR[0] - 4, GATE_DOOR[1] - 5)
+for _x in (29, 30, 31, 35, 36, 37): BLD.pop((_x, GATE_DOOR[1] + 1), None)   # 731 step slabs read green and the left bush is solid: Crystal has open gravel there   # building + door-step row only; the gravel apron comes from Crystal's grid
 
 
 ALT = {}
@@ -176,30 +157,10 @@ def trees(P):
                 while (x2, y) in T: x2 += 1
                 if (x2 - x) % 2:
                     for ox in (x2, x - 1):
-                        if 0 <= ox < W and P[y][ox] in ("rock", "grass", "tall") and (ox, y) not in T and (ox, y) != ITEM and (ox, y) not in BLD and (ox, y) != SIGN:
+                        if 0 <= ox < W and P[y][ox] == "rock" and (ox, y) not in T and (ox, y) != ITEM and (ox, y) not in BLD and (ox, y) != SIGN:
                             T.add((ox, y)); P[y][ox] = "tree"; break
                 x = x2
             else: x += 1
-    for x in range(W):
-        y = 0
-        while y < H:
-            if (x, y) in T and (x, y - 1) not in T:
-                y2 = y
-                while (x, y2) in T: y2 += 1
-                if (y2 - y) % 2:
-                    opts = []
-                    if y > 0: opts.append((x, y - 1, "rock"))
-                    if y2 < H: opts.append((x, y2, "rock"))
-                    if y2 < H: opts.append((x, y2, "open"))
-                    if y > 0: opts.append((x, y - 1, "open"))
-                    for ox, oy, kind in opts:
-                        ok = P[oy][ox] == "rock" if kind == "rock" else P[oy][ox] in ("grass", "tall")
-                        if not ok or (ox, oy) in T or (ox, oy) == ITEM: continue
-                        T.add((ox, oy))
-                        if run_len(ox, oy) % 2 == 0: P[oy][ox] = "tree"; break
-                        T.discard((ox, oy))
-                y = y2
-            else: y += 1
     ids = {}
     cov = set()
     for y in range(H):
@@ -216,7 +177,7 @@ def trees(P):
                     sc = w * h
                     if best is None or sc > best[0]: best = (sc, w, h)
             if not best:
-                P[y][x] = "grass"; cov.add((x, y)); continue
+                ids[(x, y)] = 5; cov.add((x, y)); continue          # 1-wide leftover: the small single-cell tree metatile
             _, w, h = best
             for i in range(h):
                 for j in range(w):
@@ -235,29 +196,11 @@ def main():
     P = plan()
     fixed = {}
     for (x, y) in BLD: P[y][x] = "bld"
-    for x in range(W):                                   # the path sand outside the gate apron becomes grass (the apron carries its own sand block)
-        for y in range(H):
-            if P[y][x] == "sand": P[y][x] = "grass"
-    for x in range(32, 36):                              # one clear row under the apron, trees 2 high under it
-        for y in (12, 13): P[y][x] = "grass"
-    for x in (18, 19):                                   # no tree stack hard against the pond's west rim
-        for y in (16, 17): P[y][x] = "grass"
-    # ---- round 2 hand edits to the plan (coordinates are padded-layout tiles)
-    for x in range(0, 6):                                # crown band behind the west trees sits on the same row as the house's cliff band (row 3)
-        P[6][x] = "grass"; P[4][x] = "tree"; P[5][x] = "tree"
-    for y in (9, 10):                                    # the tree row under the cliff stops short of both cliff corners
-        for x in (10, 11, 18, 19): P[y][x] = "grass"
-    for y in (6, 7, 8, 9): P[y][28] = "grass"            # no one-wide filler column beside the gate
-    for (x, y) in ((8, 12), (9, 12), (8, 13), (9, 13)): P[y][x] = "grass"   # small tree jammed under the ledge cap
-    for x in (15, 16): P[11][x] = "grass"                # ledges never sit directly under a trunk
-    for x in (27, 28, 29, 31): P[13][x] = "grass"
-    for x in (28, 29, 30): P[13][x] = "ledge"
-    for y in range(16, 20):                              # the pond becomes a plain rectangle: Crystal's L needs an inner rim corner the tileset does not have
-        for x in range(20, 28): P[y][x] = "water"
     tid = trees(P)
+    tid_singles = {c for c, t in tid.items() if t == 5}
     treecells = dict(tid)
     for (x, y), t in list(tid.items()):          # the crown fringe row above every tree top (14/15 over ground, 24/25 over rock, 11/12 over tall grass)
-        if t in (26, 27) and (x, y - 1) not in tid and y > 0 and (x, y - 1) not in BLD:
+        if t in (26, 27) and (x, y - 1) not in tid and y > 0 and (x, y - 1) not in BLD and P[y - 1][x] in ("rock", "tall", "grass"):
             k = t - 26
             fixed[(x, y - 1)] = ((24 if P[y - 1][x] == "rock" else 11 if P[y - 1][x] == "tall" else 14) + k, None)
     for (x, y), v in BLD.items(): fixed[(x, y)] = (v & 0x3FF, ((v >> 10) & 3, v >> 12)); P[y][x] = "bld"
@@ -271,10 +214,16 @@ def main():
                 else: t = 416 if w_ else 418 if e else 417
                 fixed[(x, y)] = (t, (0, 1))
             elif P[y][x] == "ledge":
-                lc = P[y][x - 1] != "ledge"; rc = P[y][x + 1] != "ledge"
-                fixed[(x, y)] = (176 if lc and not rc else 177 if rc and not lc else 135, (1, 0))
-    for (x, y), t in HAND.items(): fixed[(x, y)] = (t, None)
+                L_ = lambda dx, dy: P[y + dy][x + dx] == "ledge"
+                lc = not L_(-1, 0); rc = not L_(1, 0)
+                if L_(0, -1) and L_(1, 0): t = 141                 # L corner: vertical run above, horizontal run to the right
+                elif L_(0, 1) and not L_(0, -1): t = 131           # top of the vertical run
+                elif lc and rc: t = 176
+                else: t = 176 if lc else 177 if rc else 135
+                fixed[(x, y)] = (t, (1, 0))
     fixed[SIGN] = (2, (1, 0)); P[SIGN[1]][SIGN[0]] = "sign"
+    for (cx, cy), t in (((36, 10), 112), ((36, 11), 112), ((37, 10), 113), ((37, 11), 113)): fixed[(cx, cy)] = (t, None)   # clean east cliff wall beside the gate steps (the right bush flank would be a lone solid cell on rock)
+    fixed[(17, 11)] = (216, None)                         # Crystal's one-cell gravel gap between the two ledge runs of the north L ledge
     # class grid for signatures
     CL = {"rock": "ROCK", "grass": "OPEN", "sand": "SAND", "tall": "TALL", "water": "WATER", "tree": "TREE", "ledge": "LEDGE", "bld": "BLD", "sign": "SOLID"}
     cg = [[CL[P[y][x]] for x in range(W)] for y in range(H)]

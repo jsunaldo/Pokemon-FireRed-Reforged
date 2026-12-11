@@ -229,6 +229,8 @@ def our_steps(name):
     return g
 
 
+# solid ledge-lip art pieces without a jump behaviour (corner of an L ledge): they are ledge art, not rock
+LEDGE_ART = {141}
 SURF = {0x10, 0x11, 0x12, 0x13, 0x15, 0x1A, 0x1B, 0x72, 0x73}
 
 
@@ -324,11 +326,47 @@ def edge_seeds(fine, sides, W, Hh):
     return [(x, y) for x, y in s if fine[y][x] not in ("tree", "rock")]
 
 
+def cry_step_names(name, idx=None):
+    """raw collision constant names per step (HOP_DOWN, WALL, ...)"""
+    info, ts, blk = cry_load(name, idx)
+    W, H = info["w"], info["h"]
+    names = [[m.groups() for m in re.finditer(r"tilecoll (\w+), (\w+), (\w+), (\w+)", (CRY / ("data/tilesets/%s_collision.asm" % ts.name)).read_text())][b] for b in blk]
+    g = [[None] * (2 * W) for _ in range(2 * H)]
+    for y in range(H):
+        for x in range(W):
+            c = names[y * W + x]
+            g[2 * y][2 * x], g[2 * y][2 * x + 1], g[2 * y + 1][2 * x], g[2 * y + 1][2 * x + 1] = c
+    return g
+
+
+def visual_ledges(fine, names, means):
+    """Crystal's ledge ART sits one step BELOW the HOP_* collision step (collision step is plain ground, the wall step under it carries the
+    ledge lip), and a HOP_DOWN_LEFT / HOP_DOWN_RIGHT corner adds a vertical lip on the wall column beside it.  Re-label those cells as 'ledge'
+    and the HOP step itself as the ground it visually is."""
+    Hh, W = len(fine), len(fine[0])
+    for y in range(Hh):
+        for x in range(W):
+            n = names[y][x]
+            if not n.startswith("HOP_"): continue
+            fine[y][x] = "grass" if _green(means[y, x], True) else "path"
+    for y in range(Hh):
+        for x in range(W):
+            n = names[y][x]
+            if not n.startswith("HOP_DOWN"): continue
+            if y + 1 < Hh and names[y + 1][x] == "WALL": fine[y + 1][x] = "ledge"
+            side = -1 if n.endswith("LEFT") else 1 if n.endswith("RIGHT") else 0
+            if side and 0 <= x + side < W and names[y][x + side] == "WALL":
+                yy = y
+                while yy < Hh and names[yy][x + side] == "WALL": fine[yy][x + side] = "ledge"; yy += 1
+
+
 def cry_fine(name, idx=None):
     raw = cry_steps(name, idx)
     img = cry_render(name, idx)
     Hh, W = len(raw), len(raw[0])
-    fine = fine_grid(raw, cell_means(img, W, Hh, 16))
+    means = cell_means(img, W, Hh, 16)
+    fine = fine_grid(raw, means)
+    visual_ledges(fine, cry_step_names(name, idx), means)
     warps, sides = cry_warps_conns(name)
     cut = set()
     seeds = list(warps); es = edge_seeds(fine, sides, W, Hh)
@@ -350,6 +388,10 @@ def our_fine(name):
     Hh, W = len(raw), len(raw[0])
     fine = fine_grid(raw, cell_means(img, W, Hh, 16))
     j, l, blocks = our_load(name)
+    for y in range(Hh):                      # building art (secondary-tileset metatiles, id >= 640) is rock-class, never a green 'tree' because of a green roof
+        for x in range(W):
+            if (blocks[y * W + x] & 0x3FF) >= 640 and fine[y][x] == "tree": fine[y][x] = "rock"
+            if (blocks[y * W + x] & 0x3FF) in LEDGE_ART: fine[y][x] = "ledge"
     seeds = [(w["x"], w["y"]) for w in j.get("warp_events", [])]
     sides = [c["direction"] for c in j.get("connections", [])]
     es = edge_seeds(fine, sides, W, Hh)

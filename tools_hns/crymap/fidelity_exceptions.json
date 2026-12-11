@@ -1,0 +1,51 @@
+{
+ "Route28": [
+  {
+   "cells": [
+    [
+     6,
+     4
+    ],
+    [
+     8,
+     4
+    ],
+    [
+     9,
+     4
+    ],
+    [
+     10,
+     4
+    ]
+   ],
+   "reason": "user ruling: larger house design (FRLG house + flower-bed row is 5x5 cells vs Crystal's 3x2; the flower-bed metatiles are gravel-coloured, Crystal has grass there)"
+  },
+  {
+   "cells": [
+    [
+     30,
+     4
+    ],
+    [
+     31,
+     4
+    ],
+    [
+     30,
+     5
+    ]
+   ],
+   "reason": "FRLG Reception Gate building footprint is 9 cells wide (x29-37) vs Crystal's 6 (x32-37); its left three cells cover Crystal's gravel strip"
+  },
+  {
+   "cells": [
+    [
+     28,
+     6
+    ]
+   ],
+   "reason": "FRLG sign is a solid metatile (id 2) that must stand on a walkable cell beside the gate; Crystal's sign is a facade bg_event inside the building footprint (31,5), which our wider gate building already occupies"
+  }
+ ]
+}
