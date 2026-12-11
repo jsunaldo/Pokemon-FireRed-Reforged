@@ -131,3 +131,12 @@ Script: `tools_hns/art/port_cast_art.py` (`elm_pic`); cropped source: `tools_hns
 | `graphics/object_events/pics/people/cast_gold.png` + `graphics/object_events/palettes/cast_gold.pal` (Gold's Azalea Town overworld sprite, `OBJ_EVENT_GFX_CAST_GOLD`) | Standard walking frames of "Ethan (FR/LG-Style)", https://www.spriters-resource.com/custom_edited/pokemongeneration2customs/asset/487434/ , repacked into FireRed's 9-frame layout, sheet palette kept | Gold overworld sprite: Ethan (FR/LG-Style) by FourLeafSunny (The Spriters Resource). Used with credit as the artist asks. |
 
 Script: `tools_hns/art/port_gold_ow.py`.
+
+
+## v3 trainer-class sweep (branch v3-trclass)
+
+| Asset | Where it came from | Credit |
+|---|---|---|
+| `graphics/trainers/front_pics/sage_front_pic.png` + `graphics/trainers/palettes/sage.pal` (`TRAINER_PIC_SAGE`) and `graphics/object_events/pics/people/sage.png` + `graphics/object_events/palettes/sage.pal` (`OBJ_EVENT_GFX_SAGE`) | HnS `graphics/trainers/front_pics/sage.png` (64x64, 16 colours) and `graphics/object_events/pics/people/sage.png` (144x32), copied unchanged | Heart & Soul SAGE art, used for the Sprout Tower and Ecruteak Gym sages |
+
+Script: `tools_hns/art/port_sage.py`.
