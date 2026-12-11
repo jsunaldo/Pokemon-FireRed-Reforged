@@ -303,7 +303,7 @@ class Sim:
                 nlk = True
             if n in UNLOCK_CMDS:
                 nlk = False
-            if n in WARP_CMDS or (n == "special" and c.args and c.args[0] in ("DoSeagallopFerryScene",)):
+            if n in WARP_CMDS or (n == "special" and c.args and c.args[0] in ("DoSeagallopFerryScene", "DoFallWarp")):
                 nbox, nlk = False, False
             push(nxt, s=(nbox, nlk))
         return
