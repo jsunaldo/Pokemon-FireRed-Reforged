@@ -70,3 +70,15 @@ OlivineCity_Text_Sailor1:
 	.string "LIGHTHOUSE to guide it,\l"
 	.string "no ship can sail.$"
 @ ---- v3-npc END ----
+
+@ HGSS singing sailor on the harbor boardwalk (Jason OK 2026-12-11)
+OlivineCity_EventScript_SingingSailor::
+	msgbox OlivineCity_Text_SingingSailor, MSGBOX_NPC
+	end
+
+OlivineCity_Text_SingingSailor:
+	.string "You, young trainer!\n"
+	.string "The sea is sweet!\p"
+	.string "Sing with me!\p"
+	.string "The sea is blue!\n"
+	.string "The sea is salty!$"
