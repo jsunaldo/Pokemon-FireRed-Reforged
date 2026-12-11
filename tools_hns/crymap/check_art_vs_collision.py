@@ -129,6 +129,16 @@ def tree_fragments(ids, W, H):
     return out
 
 
+# (tile above, tree top tile) pairs that read as TREE TOP CUT but whose tree is complete: these HnS tree tops carry their own crown tip inside the
+# top row (sand, cliff face, fence posts, building trim or the map frame sits above them).  Verified at 4x zoom in the Johto routes pass (v3-jroutes):
+# each pair was rendered with its neighbours and the crown tip is intact.  Scoped to the exact pair, so a tree top under any OTHER tile still flags.
+CROWN_OK_PAIRS = set([
+    (40, 19), (40, 35), (41, 18), (41, 20), (41, 34), (120, 27), (180, 26), (181, 27), (419, 30), (420, 31), (477, 27), (477, 31), (485, 30), (493, 31), (496, 31), (504, 30), (516, 30), (517, 27), (558, 27), (572, 26), (573, 27), (589, 27), (625, 27), (629, 31), (741, 27), (768, 20), (769, 21), (770, 20), (771, 21), (772, 20), (773, 19), (782, 26), (782, 30), (783, 27), (783, 31), (832, 28), (833, 29), (834, 28), (835, 29), (838, 30), (959, 27), (959, 29), (1020, 26),  # routes 26-37 batch
+    (113, 19), (113, 20), (113, 21), (122, 21), (124, 20), (383, 27), (486, 26), (518, 26), (541, 27), (561, 26), (574, 34), (574, 36), (575, 35), (575, 37), (584, 18), (585, 19), (597, 27), (604, 26), (605, 27), (612, 26), (624, 27), (687, 26), (764, 26), (765, 27), (767, 27), (841, 26), (848, 27),  # routes 38-48 + remaining (4x contact sheets pairsB_*.png)
+    # CROWN_OK_PAIRS_END
+])
+
+
 def tree_tops(ids, W, H, down):
     """Crown rule.  The crown tip of an HnS pine is drawn in the cell ABOVE its top row (14/15 over ground, 24/25 over rock, 11/12 ...), so a tree top row
     whose upper neighbour is not such a crown tile reads as a tree sliced flat.  CROWN = every non-tree tile that sits directly above a tree top row
@@ -145,7 +155,7 @@ def tree_tops(ids, W, H, down):
             t = ids[y * W + x]
             if t not in BODY_T: continue
             a = ids[(y - 1) * W + x]
-            if a in BODY_T or a in crown: continue
+            if a in BODY_T or a in crown or (a, t) in CROWN_OK_PAIRS: continue
             out.append((x, y, "TREE TOP CUT", "tree top tile %d has tile %d above it; a crown tile (%s ...) is required there" % (t, a, ", ".join(str(c) for c in sorted(crown)[:6]))))
     return out
 

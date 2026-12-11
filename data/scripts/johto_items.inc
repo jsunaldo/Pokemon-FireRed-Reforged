@@ -176,6 +176,10 @@ JohtoItem_Find_PpMax::
 	finditem ITEM_PP_MAX
 	end
 
+JohtoItem_Find_XSpeed::
+	finditem ITEM_X_SPEED
+	end
+
 JohtoItem_Find_PpUp::
 	finditem ITEM_PP_UP
 	end
