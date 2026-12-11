@@ -504,4 +504,5 @@ gSpecials::
 	def_special ThillFinishRun
 	def_special ThillBufferBest
 	def_special HaircutBrotherCut
+	def_special DoUnownPuzzle
 gSpecialsEnd::
