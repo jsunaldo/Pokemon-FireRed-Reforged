@@ -3,23 +3,135 @@
   {
    "cells": [
     [
+     7,
+     2
+    ],
+    [
      6,
-     4
+     3
     ],
     [
      8,
-     4
+     3
     ],
     [
      9,
-     4
+     3
     ],
     [
      10,
-     4
+     3
+    ],
+    [
+     7,
+     3
     ]
    ],
-   "reason": "user ruling: larger house design (FRLG house + flower-bed row is 5x5 cells vs Crystal's 3x2; the flower-bed metatiles are gravel-coloured, Crystal has grass there)"
+   "reason": "larger house design (user ruling), raised one row in v6 so its flower-bed row stands on plain grass and every neighbour pair is proven: the HnS house is 5x5 cells vs Crystal's 3x2, its door tile moves from Crystal's (7,3) to (7,2) and the flower-bed gap at (7,3) is the old door cell; the flower-bed metatiles read as path"
+  },
+  {
+   "cells": [
+    [
+     30,
+     8
+    ],
+    [
+     31,
+     8
+    ],
+    [
+     30,
+     9
+    ],
+    [
+     28,
+     6
+    ],
+    [
+     28,
+     7
+    ]
+   ],
+   "reason": "user ruling 3b: gravel apron trimmed to a clean 7x2 rectangle (left column and the 3-cell tail below it become plain grass) so the ledge stub and the apron bottom edge read cleanly; all cells stay walkable"
+  },
+  {
+   "cells": [
+    [
+     17,
+     7
+    ]
+   ],
+   "reason": "user ruling 3a: the one-cell gap between the two ledge runs is plain walkable grass between two end-capped ledge pieces (was a sand square)"
+  },
+  {
+   "cells": [
+    [
+     32,
+     8
+    ],
+    [
+     33,
+     8
+    ],
+    [
+     34,
+     8
+    ],
+    [
+     35,
+     8
+    ],
+    [
+     33,
+     9
+    ],
+    [
+     34,
+     9
+    ],
+    [
+     35,
+     9
+    ],
+    [
+     32,
+     10
+    ],
+    [
+     33,
+     10
+    ],
+    [
+     35,
+     10
+    ],
+    [
+     32,
+     11
+    ],
+    [
+     33,
+     11
+    ],
+    [
+     34,
+     11
+    ],
+    [
+     35,
+     11
+    ]
+   ],
+   "reason": "user ruling: removed the two tree groups under the gate apron for looks (they read as cut off by the gravel); the cells are plain grass"
+  },
+  {
+   "cells": [
+    [
+     32,
+     9
+    ]
+   ],
+   "reason": "user ruling: the Crystal ledge stub at (31,9) becomes a 2-cell capped ledge (176 177) because no single-cell ledge piece exists; the extra cell sits on a removed tree"
   },
   {
    "cells": [
@@ -37,15 +149,6 @@
     ]
    ],
    "reason": "FRLG Reception Gate building footprint is 9 cells wide (x29-37) vs Crystal's 6 (x32-37); its left three cells cover Crystal's gravel strip"
-  },
-  {
-   "cells": [
-    [
-     28,
-     6
-    ]
-   ],
-   "reason": "FRLG sign is a solid metatile (id 2) that must stand on a walkable cell beside the gate; Crystal's sign is a facade bg_event inside the building footprint (31,5), which our wider gate building already occupies"
   }
  ]
 }

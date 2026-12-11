@@ -19,7 +19,7 @@ OLD = [v for (v,) in struct.iter_unpack("<H", V.OLD28.read_bytes())]
 OW = 67
 PAD = 4
 W, H = 40, 18 + PAD
-HOUSE_DOOR = (7, 3 + PAD); GATE_DOOR = (33, 5 + PAD); SIGN = (28, 6 + PAD); ITEM = (25, 2 + PAD)
+HOUSE_DOOR = (7, 2 + PAD); GATE_DOOR = (33, 5 + PAD); SIGN = (34, 10 + PAD); ITEM = (25, 2 + PAD)   # v6: house one row up (door row y6, flower-bed row y7, plain grass y8 = Crystal's); sign on open grass so every neighbour pair is proven
 PRIM = "gTileset_HnsJohtoNorthEast"; SEC = "gTileset_HnsViridianCity"
 
 TREE = {18, 19, 20, 21, 26, 27, 28, 29, 30, 31, 34, 35, 36, 37, 5, 343, 554, 555, 723}
@@ -310,6 +310,32 @@ def main():
                 if sc < best[0]: best = (sc, t)
             if best[1] != t0: cur[(x, y)] = best[1]; chosen[(x, y)] = best[1]; moved += 1
         if not moved: break
+
+    # ---------------------------------------------------------------- v6 hand composition {y: {x: metatile}} (layout coordinates, applied over the ICM result).
+    # Every cliff / ledge / tree / gravel pair below was chosen from adjacencies that occur in the ORIGINAL layouts (validate_adjacency.py is the gate):
+    #   house : the old Route 28 house walls, face band above it, 112/179/120 wall on its right, 178/117/125/114/122 stair + 4 flowers + 231 fence on its left
+    #   gate  : east wall 124 / 113 / 179 / 112 exactly as the old gate's east side (x58 column), apron = 216 217 218 / 224 225 226 (old gravel family)
+    #   ledge gaps: 177 | grass | 176 177 (end caps both sides); trees under the gate apron removed (user ruling); hedge row 4/5 + 554/555 crown rows
+    V6 = {
+        2: {2: 178, 3: 124, 4: 124, 5: 124, 6: 124, 11: 124, 12: 125},
+        3: {2: 117, 3: 178, 4: 124, 5: 124, 12: 124, 13: 124, 14: 125, 27: 178, 28: 124, 38: 124, 39: 124},
+        4: {0: 124, 1: 124, 2: 125, 3: 117, 4: 178, 5: 124, 27: 117, 28: 124, 38: 124, 39: 124},
+        5: {0: 124, 1: 124, 2: 124, 3: 125, 4: 114, 5: 4, 38: 113},
+        6: {0: 121, 1: 121, 2: 121, 3: 121, 4: 122, 5: 231, 23: 4, 25: 4, 38: 179},
+        7: {4: 1, 38: 112},
+        8: {11: 0, 12: 9, 15: 9, 16: 1, 17: 1, 20: 1, 21: 1, 26: 26, 27: 27, 38: 112},
+        9: {14: 4, 20: 554, 21: 555, 24: 18, 25: 21, 38: 112},
+        10: {0: 26, 16: 9, 18: 9, 20: 26, 21: 27, 23: 27, 24: 26, 25: 27, 26: 26, 28: 8, 29: 216, 36: 112, 37: 113},
+        11: {17: 8, 20: 34, 21: 37, 22: 36, 28: 8, 29: 224, 30: 225, 31: 225, 36: 112},
+        12: {0: 30, 6: 0, 10: 9, 29: 9, 30: 8, 31: 9, 32: 8, 33: 9, 34: 8, 35: 9, 36: 112},
+        13: {24: 9, 30: 8, 32: 177, 33: 8, 34: 1, 35: 8, 36: 112},
+        14: {3: 31, 14: 9, 30: 8, 31: 9, 32: 8, 33: 8, 35: 1, 36: 112},
+        15: {30: 9, 31: 8, 32: 9, 33: 8, 34: 0, 35: 8, 36: 112},
+        16: {17: 31},
+        17: {2: 1},
+        18: {14: 0},
+        19: {15: 8, 16: 9},
+    }
     out = [0] * (W * H)
     for y in range(H):
         for x in range(W):
@@ -317,6 +343,8 @@ def main():
                 t, ce = fixed[(x, y)]; out[y * W + x] = pack(t, ce)
             else:
                 t = chosen[(x, y)]; out[y * W + x] = pack(t)
+    for _y, _row in V6.items():
+        for _x, _t in _row.items(): out[_y * W + _x] = pack(_t)
     (ROOT / "data/layouts/Route28/map.bin").write_bytes(struct.pack("<%dH" % (W * H), *out))
     lj = json.loads((ROOT / "data/layouts/layouts.json").read_text())
     for l in lj["layouts"]:
