@@ -130,10 +130,21 @@ def _copy(ox0, oy0, ow, oh, nx0, ny0):
 _copy(19, 6, 5, 5, HOUSE_DOOR[0] - 1, HOUSE_DOOR[1] - 3)
 # gate: old (48..58, 6..14) = 9x7 building + sand apron row + ring; door index (4, 5)
 _copy(49, 7, 9, 7, GATE_DOOR[0] - 4, GATE_DOOR[1] - 5)
+for _k, _v in list(BLD.items()):          # v5: no shrubs drawn over the facade (715 = facade+shrub top, 723 = shrub bottom): plain facade 721 / 729 instead
+    if (_v & 0x3FF) == 715: BLD[_k] = (_v & ~0x3FF) | 721
+    elif (_v & 0x3FF) == 723: BLD[_k] = (_v & ~0x3FF) | 729
 for _x in (29, 30, 31, 35, 36, 37): BLD.pop((_x, GATE_DOOR[1] + 1), None)   # 731 step slabs read green and the left bush is solid: Crystal has open gravel there   # building + door-step row only; the gravel apron comes from Crystal's grid
 
 
 ALT = {}
+# v5 hand-placed tiles (padded coordinates)
+OVR = {
+    (19, 5): 178, (19, 6): 114, (19, 7): 122,                       # flaw 1: the cliff block ends with a proper right edge + bottom-right corner at Crystal's wall end
+    (29, 3): 124,
+    (35, 10): 218, (35, 11): 226, (32, 11): 225, (33, 11): 225, (34, 11): 225,        # rough gravel right edge + bottom edge (one gravel family)
+    (36, 10): 104, (37, 10): 105, (36, 11): 115, (37, 11): 113, (36, 12): 115, (36, 13): 115, (36, 14): 115, (36, 15): 115,     # east mass gets a real top edge under the facade
+    (38, 3): 179, (38, 4): 115, (38, 5): 115, (38, 6): 115, (38, 7): 115, (38, 8): 115, (38, 9): 115,                       # clean cliff edge beside the facade
+}
 # hand-placed cliff pieces (padded coordinates): clean wall east of the house, proper bottom corners, gate side wall with end cap and inner corner
 HAND = {(11, 3): 179, (11, 4): 112, (11, 5): 112, (11, 6): 112, (11, 7): 120, (18, 7): 122, (19, 7): 8,
         (38, 3): 179, (38, 4): 112, (38, 5): 112, (38, 6): 112, (38, 12): 186}
@@ -155,7 +166,7 @@ def trees(P):
             if (x, y) in T and (x - 1, y) not in T:
                 x2 = x
                 while (x2, y) in T: x2 += 1
-                if (x2 - x) % 2:
+                if (x2 - x) % 2 and any((xx, y + dy) in T for xx in range(x, x2) for dy in (-1, 1)):    # single-cell rows (5) never need to grow
                     for ox in (x2, x - 1):
                         if 0 <= ox < W and P[y][ox] == "rock" and (ox, y) not in T and (ox, y) != ITEM and (ox, y) not in BLD and (ox, y) != SIGN:
                             T.add((ox, y)); P[y][ox] = "tree"; break
@@ -223,6 +234,7 @@ def main():
                 fixed[(x, y)] = (t, (1, 0))
     fixed[SIGN] = (2, (1, 0)); P[SIGN[1]][SIGN[0]] = "sign"
     for (cx, cy), t in (((36, 10), 112), ((36, 11), 112), ((37, 10), 113), ((37, 11), 113)): fixed[(cx, cy)] = (t, None)   # clean east cliff wall beside the gate steps (the right bush flank would be a lone solid cell on rock)
+    for (cx, cy), t in OVR.items(): fixed[(cx, cy)] = (t, None)
     fixed[(17, 11)] = (216, None)                         # Crystal's one-cell gravel gap between the two ledge runs of the north L ledge
     # class grid for signatures
     CL = {"rock": "ROCK", "grass": "OPEN", "sand": "SAND", "tall": "TALL", "water": "WATER", "tree": "TREE", "ledge": "LEDGE", "bld": "BLD", "sign": "SOLID"}

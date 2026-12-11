@@ -9,7 +9,7 @@ Two tiers (user ruling 2026-12-11: HnS trees are bigger art, so tree<->rock swap
   HARD     walkability kind must match: walk{grass,path,tall,door,ice} / ledge / water / blocked{tree,rock}; and inside walk the
            ground kind must match (tall vs grass vs path = tall grass, gravel apron).  Un-excepted HARD mismatches exit 1.
   COSMETIC tree vs rock on a blocked cell in both maps: counted and drawn (blue) but never fails.
-Exit 1 on any un-excepted HARD mismatch."""
+Exit 1 on any un-excepted HARD mismatch or any check_art_vs_collision finding (v5: flaw-1 class errors, a cliff face running past its edge, pass the cell classes but fail the seam check)."""
 import json, sys
 from collections import Counter
 from pathlib import Path
@@ -107,8 +107,12 @@ def main():
         print("  %s->%s at %s" % (c, o, " ".join("(%d,%d)" % (m[0], m[1]) for m in bad if (m[2], m[3]) == (c, o))))
     unused = [k for k in exc if k not in {(m[0], m[1]) for m in mism}]
     if unused: print("note: %d excepted cells no longer mismatch (stale exceptions): %s" % (len(unused), unused[:20]))
+    import check_art_vs_collision as A          # v5: the cell classes above cannot see HOW a cliff/tree is drawn; the art checks can (art vs collision, seams, tree completeness)
+    art = A.check(name)
+    print("art checks (art vs collision, seams, tree completeness): %d finding(s)" % len(art))
+    for x, y, k, d in art: print("  (%d,%d) %s: %s" % (x, y, k, d))
     if png: overlay(ci, oi, dx, dy, len(cf), len(cf[0]), [(m[0], m[1]) for m in bad], [(m[0], m[1]) for m in okx], png, [(m[0], m[1]) for m in cosm])
-    sys.exit(1 if bad else 0)
+    sys.exit(1 if (bad or art) else 0)
 
 
 main()
