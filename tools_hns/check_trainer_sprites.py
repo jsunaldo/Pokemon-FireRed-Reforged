@@ -53,7 +53,7 @@ CRYSTAL = {
     "Burglar": "BURGLAR", "Firebreather": "KINDLER", "Juggler": "JUGGLER", "Blackbelt": "BLACK_BELT", "Psychic": "PSYCHIC",
     "Picnicker": "PICNICKER", "Camper": "CAMPER", "Sage": "SAGE", "Medium": "HEX_MANIAC CHANNELER", "Boarder": "BOARDER BEAUTY LASS COOLTRAINER",
     "PokefanM": "POKEFAN COLLECTOR", "PokefanF": "POKEFAN LADY", "KimonoGirl": "KIMONO_GIRL", "Twins": "TWINS", "Officer": "OFFICER",
-    "Mysticalman": "PSYCHIC SAGE", "Yellow": "PKMN_TRAINER",
+    "Mysticalman": "MYSTICAL_MAN PSYCHIC SAGE", "Yellow": "PKMN_TRAINER",
 }
 # Heart & Soul class -> equivalent canonical classes in this ROM (HnS keeps Gen-3 / Gen-4 names)
 HNS = {"PSYCHIC_M": "PSYCHIC", "PSYCHIC_F": "PSYCHIC", "SCHOOL_KID_M": "SCHOOL_KID", "SCHOOL_KID_F": "SCHOOL_KID",
@@ -113,7 +113,7 @@ CLASS_PIC_OK = {
     "RIVAL_EARLY": {"RIVAL_EARLY", "RIVAL_LATE"}, "RIVAL_LATE": {"RIVAL_LATE", "CHAMPION_RIVAL"}, "RIVAL": {"RS_*", "*_EM", "RIVAL_*", "WALLY"},
     "PLAYER": {"RED", "LEAF", "RS_*"}, "BRENDAN_MAY": {"RS_*", "*_EM"}, "KIMONO_GIRL": {"KIMONO_GIRL"}, "WINSTRATE": {"*"},
     "NINJA": {"JANINE"}, "AQUA_LEADER": {"AQUA_LEADER_ARCHIE"}, "OFFICER": {"OFFICER_JENNY", "ENGINEER"}, "NURSE": {"NURSE_JOY"},
-    "PSYCHIC": {"PSYCHIC"}, "POKEFAN": {"POKEFAN"}, "COOLTRAINER": {"COOLTRAINER"}, "EXPERT": {"EXPERT"}, "SCHOOL_KID": {"SCHOOL_KID"},
+    "MYSTICAL_MAN": {"EUSINE"}, "PSYCHIC": {"PSYCHIC"}, "POKEFAN": {"POKEFAN"}, "COOLTRAINER": {"COOLTRAINER"}, "EXPERT": {"EXPERT"}, "SCHOOL_KID": {"SCHOOL_KID"},
     "TUBER": {"TUBER"}, "SWIMMER_M": {"SWIMMER"}, "SWIMMER_F": {"SWIMMER"}, "HEX_MANIAC": {"HEX_MANIAC"},
 }
 
@@ -169,7 +169,7 @@ CAST_PREFIX = ("HOENN_", "JOHTO_", "CROWN_", "E4_", "LORELEI", "BRUNO", "AGATHA"
                "FLYING_", "SS_", "KRIS", "CHAMPION", "WINSTRATE", "VAR_")
 CAST_OK_CLASSES = {"LEADER", "ELITE_FOUR", "CHAMPION", "BOSS", "RIVAL", "RIVAL_EARLY", "RIVAL_LATE", "PKMN_TRAINER", "PLAYER", "PKMN_PROF", "NINJA",
                    "MAGMA_LEADER", "AQUA_LEADER", "TEAM_ROCKET", "TEAM_AQUA", "TEAM_MAGMA", "NURSE", "OFFICER", "BRENDAN_MAY", "WINSTRATE",
-                   "PKMN_TRAINER_UNUSED", "AQUA_ADMIN", "MAGMA_ADMIN", "NAVEL_MAXIE_ARCHIE", "KIMONO_GIRL"}
+                   "PKMN_TRAINER_UNUSED", "AQUA_ADMIN", "MAGMA_ADMIN", "NAVEL_MAXIE_ARCHIE", "KIMONO_GIRL", "MYSTICAL_MAN"}
 
 
 def gfx_gender(g):

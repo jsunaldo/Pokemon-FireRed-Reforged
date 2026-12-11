@@ -5,16 +5,6 @@
   "reason": "Gabby & Ty fight as one INTERVIEWER double team; the shared pic is the pair's cameraman side, the sprite on the route is Gabby (Emerald does the same)."
  },
  {
-  "trainer": "TRAINER_EUSINE",
-  "kind": "classpic",
-  "reason": "Crystal class MYSTICALMAN has no equivalent in this ROM; PSYCHIC is the nearest, pic/sprite are the official Eusine art. Report item: add a MYSTICALMAN class only if the owner wants it."
- },
- {
-  "trainer": "TRAINER_EUSINE",
-  "kind": "gfxclass",
-  "reason": "named cast sprite (Eusine) fighting as PSYCHIC, see classpic entry"
- },
- {
   "trainer": "TRAINER_HIKER_DALE",
   "kind": "origclass",
   "reason": "Entei-hollow hiker is our own character; shares a name with Crystal's unrelated camper Dale"
