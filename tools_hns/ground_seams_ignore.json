@@ -1,0 +1,4 @@
+{"ignore": [
+  {"map": "GoldenrodCity", "x": 36, "y": 8, "side": "down",
+   "reason": "false positive: lamp-post base (0x0ef) meets the Pokemon Center roof edge (0x300); the lit lamp pixels read as light path but the art is a post standing against a building, not ground meeting ground. Viewed zoomed, no visible seam."}
+]}
