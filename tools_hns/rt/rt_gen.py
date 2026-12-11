@@ -12,6 +12,8 @@ import rt_catalog as K
 ROOT = C.ROOT
 JC = C.JC
 FIRST_ID = 1000
+# WARNING (beta 72): sequential ids hit 1024 == TRAINER_SECRET_BASE (Camper TODD). The shipped header moved TODD to 1200 by hand;
+# re-running this generator would reintroduce the collision. Run tools_hns/check_trainer_ids.py after any regeneration.
 report_species, report_move, report_team = [], [], []
 
 SPECIES_FIX = {  # Gen 4+ -> nearest Gen 1-3 stage (HnS fallback teams only)

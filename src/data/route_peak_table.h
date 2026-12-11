@@ -528,7 +528,6 @@ static const struct RoutePeak sRoutePeaks[] = {
     {TRAINER_JR_ANTHONY, 25}, // J:Route33
     {TRAINER_JR_SAMUEL, 28}, // J:Route34
     {TRAINER_JR_BRANDON, 28}, // J:Route34
-    {TRAINER_JR_TODD, 28}, // J:Route34
     {TRAINER_JR_IAN, 28}, // J:Route34
     {TRAINER_JR_JENN, 28}, // J:Route34
     {TRAINER_JR_IRENE, 28}, // J:Route34
@@ -668,6 +667,7 @@ static const struct RoutePeak sRoutePeaks[] = {
     {TRAINER_ROCKET_RT_ARCHER, 42}, // J:GoldenrodCity_RadioTower
     {TRAINER_ROCKET_RT_ARIANA, 42}, // J:GoldenrodCity_RadioTower
     {TRAINER_ROCKET_RT_GIOVANNI, 42}, // J:GoldenrodCity_RadioTower
+    {TRAINER_JR_TODD, 28}, // J:Route34 (id 1200: the generated block's 1024 collided with TRAINER_SECRET_BASE)
     {TRAINER_KARATE_KING_KIYO, 24}, // J:UNMAPPED_TRAINER_KARATE_KING_KIYO
     {TRAINER_KIMONO_NAOKO, 48}, // J:EcruteakCity_Theater
     {TRAINER_KIMONO_SAYO, 48}, // J:EcruteakCity_Theater
