@@ -91,6 +91,7 @@ def check(name, seam_threshold=6, with_seams=True):
         L = next(x for x in K.layouts() if x["id"] == l["id"])
         right, down = K.learn(l["id"], L["primary_tileset"], L["secondary_tileset"], _extra(l["id"]))
         ids = [v & 0x3FF for v in blocks]
+        out += tree_tops(ids, W, H, down)
         for y in range(H):
             for x in range(W):
                 for dx, dy, tab in ((1, 0, right), (0, 1, down)):
@@ -125,6 +126,24 @@ def tree_fragments(ids, W, H):
                 if t not in (26, 27, 31): out.append((x, y, "TREE FRAGMENT", "tree starts with %d, not a top row" % t))
                 if ids[(y2 - 1) * W + x] not in (34, 35, 36, 37): out.append((x, y2 - 1, "TREE FRAGMENT", "tree ends with %d, not a bottom row" % ids[(y2 - 1) * W + x]))
                 if run % 2: out.append((x, y, "TREE FRAGMENT", "tree is %d cells high (must be even)" % run))
+    return out
+
+
+def tree_tops(ids, W, H, down):
+    """Crown rule.  The crown tip of an HnS pine is drawn in the cell ABOVE its top row (14/15 over ground, 24/25 over rock, 11/12 ...), so a tree top row
+    whose upper neighbour is not such a crown tile reads as a tree sliced flat.  CROWN = every non-tree tile that sits directly above a tree top row
+    (26/27/28/29/30/31/20/21) somewhere in the original layouts (validate_adjacency corpus).  Every tree column whose upper neighbour is not a tree tile
+    must have a CROWN tile there (map row 0 is exempt)."""
+    tops = {20, 21, 26, 27, 28, 29, 30, 31}
+    crown = {a for (a, b) in down if b in tops and a not in BODY_T}
+    out = []
+    for y in range(1, H):
+        for x in range(W):
+            t = ids[y * W + x]
+            if t not in BODY_T: continue
+            a = ids[(y - 1) * W + x]
+            if a in BODY_T or a in crown: continue
+            out.append((x, y, "TREE TOP CUT", "tree top tile %d has tile %d above it; a crown tile (%s ...) is required there" % (t, a, ", ".join(str(c) for c in sorted(crown)[:6]))))
     return out
 
 

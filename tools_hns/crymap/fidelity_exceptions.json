@@ -176,6 +176,27 @@
     ]
    ],
    "reason": "user ruling: route sign moved one row down to (30,13), in line with the ledges, filling the grass gap between the two ledge runs on that row"
+  },
+  {
+   "cells": [
+    [
+     36,
+     6
+    ],
+    [
+     37,
+     6
+    ],
+    [
+     36,
+     9
+    ],
+    [
+     37,
+     9
+    ]
+   ],
+   "reason": "user ruling (circle B1 + no cut-off trees): the east wall moves to x38 as in the original layout and the freed strip holds two complete pines; each pine's crown tile above it (14/15) is walkable crown fringe, 4 cells in all, which are open ground in the art (Crystal has rock)"
   }
  ]
 }

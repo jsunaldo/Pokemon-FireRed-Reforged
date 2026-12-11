@@ -375,9 +375,9 @@ def main():
     for _y, _row in V8.items():
         for _x, _t in _row.items(): out[_y * W + _x] = pack(_t)
     # v9 user pick (circle B1, OLD28 solution): the east wall moves from x36 to x38 so it starts beside the building's right column (730) as in the old layout, and the freed strip x36-37 rows 10-15
-    # is filled with the 2-wide pine stack Route 28 already has at x0-3 rows 10-15 (26/27, 18/19, 30/31, 18/19, 30/31, 34/35): trees stay non-walkable, so the walkable area equals v8.  Bottom edge row 16: 105 105 then the 186 corner.
-    # unseen pairs: 226|18 at (35,11) (gravel apron edge, the only left neighbour of the stack that is not proven) and the two facade-over-tree pairs 729|26, 730|27 (replace 729|112, 730|113)
-    V9 = {10: {36: 26, 37: 27, 38: 112}, 11: {36: 18, 37: 19, 38: 112}, 12: {36: 30, 37: 31, 38: 112}, 13: {36: 18, 37: 19, 38: 112}, 14: {36: 30, 37: 31, 38: 112}, 15: {36: 34, 37: 35, 38: 112}, 16: {36: 105, 37: 105, 38: 186}}
+    # is filled with two complete 2-wide pines, each with its crown tile above it as everywhere in the originals (14/15 crown over 26/27 over 34/35, twice: crowns at rows 10 and 13, trunks end at rows 12 and 15; v9's stack began at row 10 directly under the building with no crown tile = cut-off tree, rejected; check_art_vs_collision.py now has the TREE TOP CUT rule).  The 4 crown cells (36-37,10) and (36-37,13) are the walkable crown-fringe tiles 14/15.  Bottom edge row 16: 105 105 then the 186 corner.
+    # unseen pairs: only the facade over crown pairs 729|14 and 730|15 (replace 729|112, 730|113); 226|26 at the apron edge is proven
+    V9 = {10: {36: 14, 37: 15, 38: 112}, 11: {36: 26, 37: 27, 38: 112}, 12: {36: 34, 37: 35, 38: 112}, 13: {36: 14, 37: 15, 38: 112}, 14: {36: 26, 37: 27, 38: 112}, 15: {36: 34, 37: 35, 38: 112}, 16: {36: 105, 37: 105, 38: 186}}
     for _y, _row in V9.items():
         for _x, _t in _row.items(): out[_y * W + _x] = pack(_t)
     (ROOT / "data/layouts/Route28/map.bin").write_bytes(struct.pack("<%dH" % (W * H), *out))
