@@ -243,7 +243,7 @@
       "y": 4,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "RuinsOfAlph_PuzzleAndRewardChambers_MapScript_HoohDescription"
+      "script": "RuinsOfAlph_PuzzleAndRewardChambers_EventScript_PanelHooh"
     },
     {
       "type": "sign",
@@ -251,7 +251,7 @@
       "y": 4,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "RuinsOfAlph_PuzzleAndRewardChambers_MapScript_KabutoDescripton"
+      "script": "RuinsOfAlph_PuzzleAndRewardChambers_EventScript_PanelKabuto"
     },
     {
       "type": "sign",
@@ -259,7 +259,7 @@
       "y": 21,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "RuinsOfAlph_PuzzleAndRewardChambers_MapScript_OmanyteDescription"
+      "script": "RuinsOfAlph_PuzzleAndRewardChambers_EventScript_PanelOmanyte"
     },
     {
       "type": "sign",
@@ -267,7 +267,7 @@
       "y": 21,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "RuinsOfAlph_PuzzleAndRewardChambers_MapScript_AerodactylDescription"
+      "script": "RuinsOfAlph_PuzzleAndRewardChambers_EventScript_PanelAerodactyl"
     },
     {
       "type": "sign",
@@ -424,6 +424,70 @@
     {
       "type": "sign",
       "x": 21,
+      "y": 18,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_NORTH",
+      "script": "ReachDoor_RuinsOfAlph_PuzzleAndRewardChambers_21_18"
+    },
+    {
+      "type": "sign",
+      "x": 5,
+      "y": 4,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "RuinsOfAlph_PuzzleAndRewardChambers_MapScript_HoohDescription"
+    },
+    {
+      "type": "sign",
+      "x": 21,
+      "y": 4,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "RuinsOfAlph_PuzzleAndRewardChambers_MapScript_KabutoDescripton"
+    },
+    {
+      "type": "sign",
+      "x": 5,
+      "y": 21,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "RuinsOfAlph_PuzzleAndRewardChambers_MapScript_OmanyteDescription"
+    },
+    {
+      "type": "sign",
+      "x": 21,
+      "y": 21,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "RuinsOfAlph_PuzzleAndRewardChambers_MapScript_AerodactylDescription"
+    },
+    {
+      "type": "sign",
+      "x": 4,
+      "y": 1,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_NORTH",
+      "script": "ReachDoor_RuinsOfAlph_PuzzleAndRewardChambers_5_1"
+    },
+    {
+      "type": "sign",
+      "x": 20,
+      "y": 1,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_NORTH",
+      "script": "ReachDoor_RuinsOfAlph_PuzzleAndRewardChambers_21_1"
+    },
+    {
+      "type": "sign",
+      "x": 4,
+      "y": 18,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_NORTH",
+      "script": "ReachDoor_RuinsOfAlph_PuzzleAndRewardChambers_5_18"
+    },
+    {
+      "type": "sign",
+      "x": 20,
       "y": 18,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_NORTH",

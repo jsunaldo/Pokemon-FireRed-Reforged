@@ -2231,6 +2231,10 @@
 #define FLAG_GOT_ROUTE43_GATE_TM                     FLAG_EXT_GENERAL(1863) // v3-emptysweep: the Route 43 gate officer's TM36 (Crystal's SLUDGE BOMB gift), once
 #define FLAG_HIDE_MAHOGANY_SHOP_GRANNY               FLAG_EXT_GENERAL(1880) // the old owner (shown only once VAR_ROCKET_ARC >= 3)
 #define FLAG_HIDE_MAHOGANY_SHOP_ROCKETS              FLAG_EXT_GENERAL(1881) // the disguised Rocket pharmacist + black belt (shown while VAR_ROCKET_ARC < 3)
+#define FLAG_SOLVED_KABUTO_PUZZLE                    FLAG_EXT_GENERAL(1890) // Ruins of Alph: the Kabuto chamber slide puzzle is solved (floor hole open + reward room door opens)
+#define FLAG_SOLVED_OMANYTE_PUZZLE                   FLAG_EXT_GENERAL(1891)
+#define FLAG_SOLVED_AERODACTYL_PUZZLE                FLAG_EXT_GENERAL(1892)
+#define FLAG_SOLVED_HOOH_PUZZLE                      FLAG_EXT_GENERAL(1893)
 
 // ---- v3-legend-scenes flags (FLAG_EXT_GENERAL 2000..2047): "this legendary's full entrance scene has played once"; later tries get the short version ----
 #define FLAG_LSCENE_RAIKOU                           FLAG_EXT_GENERAL(2000)
