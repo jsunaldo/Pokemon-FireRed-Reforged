@@ -374,6 +374,12 @@ def main():
     V8 = {5: {38: 179}, 6: {38: 179}, 9: {6: 177, 7: 8, 8: 176}, 12: {30: 0}, 13: {30: 2}}
     for _y, _row in V8.items():
         for _x, _t in _row.items(): out[_y * W + _x] = pack(_t)
+    # v9 user pick (circle B1, OLD28 solution): the east wall moves from x36 to x38 so it starts beside the building's right column (730) as in the old layout, and the freed strip x36-37 rows 10-15
+    # is filled with the 2-wide pine stack Route 28 already has at x0-3 rows 10-15 (26/27, 18/19, 30/31, 18/19, 30/31, 34/35): trees stay non-walkable, so the walkable area equals v8.  Bottom edge row 16: 105 105 then the 186 corner.
+    # unseen pairs: 226|18 at (35,11) (gravel apron edge, the only left neighbour of the stack that is not proven) and the two facade-over-tree pairs 729|26, 730|27 (replace 729|112, 730|113)
+    V9 = {10: {36: 26, 37: 27, 38: 112}, 11: {36: 18, 37: 19, 38: 112}, 12: {36: 30, 37: 31, 38: 112}, 13: {36: 18, 37: 19, 38: 112}, 14: {36: 30, 37: 31, 38: 112}, 15: {36: 34, 37: 35, 38: 112}, 16: {36: 105, 37: 105, 38: 186}}
+    for _y, _row in V9.items():
+        for _x, _t in _row.items(): out[_y * W + _x] = pack(_t)
     (ROOT / "data/layouts/Route28/map.bin").write_bytes(struct.pack("<%dH" % (W * H), *out))
     lj = json.loads((ROOT / "data/layouts/layouts.json").read_text())
     for l in lj["layouts"]:
