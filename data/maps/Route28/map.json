@@ -29,8 +29,8 @@
   "bg_events": [
     {
       "type": "sign",
-      "x": 34,
-      "y": 14,
+      "x": 30,
+      "y": 12,
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "Route28_EventScript_Sign"

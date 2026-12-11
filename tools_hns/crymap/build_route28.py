@@ -345,6 +345,29 @@ def main():
                 t = chosen[(x, y)]; out[y * W + x] = pack(t)
     for _y, _row in V6.items():
         for _x, _t in _row.items(): out[_y * W + _x] = pack(_t)
+    # ---------------------------------------------------------------- v7 transplant composition (layout coordinates, applied over V6).  v6's invented cliff pieces around the house and the gate
+    # were rejected; v7 uses only structures that exist in the pre-rebuild Route 28 (OLD28) / the original layouts, joined with metatile pairs that occur there:
+    #   house (x0-14, y0-7): OLD28 alcove (x14-24, y3-10 -> here x1-11, y0-7): 124 face band above the roof (3 rows) and flanking the roof's left side, the right wall 179/112/112/120
+    #     (OLD28 x24 y7-10 = here x11 y4-7), flower+fence garden beside the house; the band's bottom-right end is the OLD28 blob staircase 179/115 ("/" diagonal, OLD28 x24-26 y5-7 extended
+    #     up to the map top); left of the house the face runs to the map edge and ends on the hedge row (flowers 4 only where the crown fringe 15 below needs a tile that can sit above it)
+    #   gate  : OLD28 wall stub 178 / 117 / 122 beside the roof (OLD28 x46 y7-13 wall shape, shortened to the three blocked cells Crystal has), hedge below it; the plateau face under the
+    #     plateau (x19-25, y5-6) ends in the 117/122 wall corner and the 125/178/122 end cap exactly as in Mt Silver Outside / Route 42; plateau 113 over the tree crown fringe (OLD28 x36-39 y5-6 idiom)
+    #   sign  : (30,12) under the apron's left half (pair 225 -> 2 touches the gate apron tile only); old sign cell (34,14) becomes grass; (19,16) 31 = right half of the 26/31 tree top, the one
+    #     tree half that may sit left of the pond corner 421
+    V7 = {
+        0: {0: 124, 1: 124, 2: 124, 3: 124, 4: 124, 5: 124, 6: 124, 7: 124, 8: 124, 9: 124, 10: 124, 11: 124, 12: 124, 13: 124, 14: 124, 15: 179, 16: 115},
+        1: {0: 124, 1: 124, 2: 124, 3: 124, 4: 124, 5: 124, 6: 124, 7: 124, 8: 124, 9: 124, 10: 124, 11: 124, 12: 124, 13: 124, 14: 179, 15: 115},
+        2: {0: 124, 1: 124, 2: 124, 12: 124, 13: 179, 14: 115},
+        3: {0: 124, 1: 124, 2: 124, 3: 124, 12: 179, 13: 115, 14: 113, 27: 113, 28: 178},
+        4: {2: 124, 3: 124, 4: 124, 12: 115, 27: 113, 28: 117},
+        5: {0: 5, 1: 5, 2: 5, 3: 5, 4: 5, 20: 124, 21: 124, 22: 124, 23: 124, 24: 125, 25: 178, 28: 122},
+        6: {0: 5, 1: 4, 2: 5, 3: 4, 4: 5, 19: 117, 20: 121, 21: 121, 22: 121, 23: 121, 24: 121, 25: 122},
+        12: {29: 8, 30: 2, 31: 8},
+        14: {34: 9},
+        16: {19: 31},
+    }
+    for _y, _row in V7.items():
+        for _x, _t in _row.items(): out[_y * W + _x] = pack(_t)
     (ROOT / "data/layouts/Route28/map.bin").write_bytes(struct.pack("<%dH" % (W * H), *out))
     lj = json.loads((ROOT / "data/layouts/layouts.json").read_text())
     for l in lj["layouts"]:

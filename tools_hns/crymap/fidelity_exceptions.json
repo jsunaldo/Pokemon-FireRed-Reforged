@@ -149,6 +149,15 @@
     ]
    ],
    "reason": "FRLG Reception Gate building footprint is 9 cells wide (x29-37) vs Crystal's 6 (x32-37); its left three cells cover Crystal's gravel strip"
+  },
+  {
+   "cells": [
+    [
+     34,
+     10
+    ]
+   ],
+   "reason": "v7: the route sign moved from the tree-class cell (34,10) to (30,8) in Crystal coords (next to the gate apron, on walkable grass); the vacated cell is plain grass like the other removed gate-area trees"
   }
  ]
 }

@@ -122,7 +122,7 @@ def tree_fragments(ids, W, H):
                 y2 = y
                 while y2 < H and ids[y2 * W + x] in BODY_T: y2 += 1
                 run = y2 - y
-                if t not in (26, 27): out.append((x, y, "TREE FRAGMENT", "tree starts with %d, not a top row" % t))
+                if t not in (26, 27, 31): out.append((x, y, "TREE FRAGMENT", "tree starts with %d, not a top row" % t))
                 if ids[(y2 - 1) * W + x] not in (34, 35, 36, 37): out.append((x, y2 - 1, "TREE FRAGMENT", "tree ends with %d, not a bottom row" % ids[(y2 - 1) * W + x]))
                 if run % 2: out.append((x, y, "TREE FRAGMENT", "tree is %d cells high (must be even)" % run))
     return out
