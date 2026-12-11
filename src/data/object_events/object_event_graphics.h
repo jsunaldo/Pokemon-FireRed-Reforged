@@ -404,3 +404,5 @@ const u16 gObjectEventPic_Np1Courtney[] = INCBIN_U16("graphics/object_events/pic
 // v3 nostalgia pack B (np2)
 const u32 gObjectEventPic_Np2BrineyBoat[] = INCBIN_U32("graphics/object_events/pics/misc/np2_briney_boat.4bpp");
 const u16 gObjectEventPal_Np2BrineyBoat[] = INCBIN_U16("graphics/object_events/palettes/np2_briney_boat.gbapal");
+const u16 gObjectEventPic_Sage[] = INCBIN_U16("graphics/object_events/pics/people/sage.4bpp");
+const u16 gObjectEventPal_Sage[] = INCBIN_U16("graphics/object_events/palettes/sage.gbapal");

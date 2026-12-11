@@ -1,0 +1,42 @@
+[
+ {
+  "trainer": "TRAINER_HR1_GABBY_TY_*",
+  "kind": "gender",
+  "reason": "Gabby & Ty fight as one INTERVIEWER double team; the shared pic is the pair's cameraman side, the sprite on the route is Gabby (Emerald does the same)."
+ },
+ {
+  "trainer": "TRAINER_EUSINE",
+  "kind": "classpic",
+  "reason": "Crystal class MYSTICALMAN has no equivalent in this ROM; PSYCHIC is the nearest, pic/sprite are the official Eusine art. Report item: add a MYSTICALMAN class only if the owner wants it."
+ },
+ {
+  "trainer": "TRAINER_EUSINE",
+  "kind": "gfxclass",
+  "reason": "named cast sprite (Eusine) fighting as PSYCHIC, see classpic entry"
+ },
+ {
+  "trainer": "TRAINER_HIKER_DALE",
+  "kind": "origclass",
+  "reason": "Entei-hollow hiker is our own character; shares a name with Crystal's unrelated camper Dale"
+ },
+ {
+  "trainer": "TRAINER_NP2_BASE_OWNER",
+  "kind": "origclass",
+  "reason": "Nostalgia-pack secret base owner is our own character; shares a name with an unrelated Emerald hiker"
+ },
+ {
+  "trainer": "TRAINER_THILL_*",
+  "kind": "origclass",
+  "reason": "Trainer Hill roster is our own (FRLG Trainer Hill names re-used); names coincide with unrelated Johto trainers"
+ },
+ {
+  "trainer": "TRAINER_WARDEN_REED",
+  "kind": "origclass",
+  "reason": "Safari warden at the Route 121 entrance is our own character (RANGER class + RANGER pic + camper sprite); the name only coincides with an unrelated Emerald swimmer"
+ },
+ {
+  "trainer": "TRAINER_ROCKET_RT_FAKE_DIRECTOR",
+  "kind": "gfxclass",
+  "reason": "a Rocket impostor dressed as the Radio Tower director (gentleman sprite) - the disguise is the plot"
+ }
+]

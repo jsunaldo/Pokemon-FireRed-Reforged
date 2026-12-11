@@ -508,5 +508,7 @@ const u32 gTrainerFrontPic_SilverHgss[] = INCBIN_U32("graphics/trainers/front_pi
 const u32 gTrainerPalette_SilverHgss[] = INCBIN_U32("graphics/trainers/palettes/silver_hgss.gbapal.lz");
 const u32 gTrainerFrontPic_ProfElm[] = INCBIN_U32("graphics/trainers/front_pics/prof_elm_front_pic.4bpp.lz");
 const u32 gTrainerPalette_ProfElm[] = INCBIN_U32("graphics/trainers/palettes/prof_elm.gbapal.lz");
+const u32 gTrainerFrontPic_Sage[] = INCBIN_U32("graphics/trainers/front_pics/sage_front_pic.4bpp.lz"); // HnS art
+const u32 gTrainerPalette_Sage[] = INCBIN_U32("graphics/trainers/palettes/sage.gbapal.lz");
 const u32 gTrainerFrontPic_MayEm[] = INCBIN_U32("graphics/trainers/front_pics/may_em_front_pic.4bpp.lz");
 const u32 gTrainerPalette_MayEm[] = INCBIN_U32("graphics/trainers/palettes/may_em.gbapal.lz");
