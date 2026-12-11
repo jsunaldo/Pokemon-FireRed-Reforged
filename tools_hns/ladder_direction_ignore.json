@@ -1,0 +1,4 @@
+[
+ {"map": "MAP_MT_EMBER_RUBY_PATH_B1F_STAIRS", "x": 1, "y": 5, "reason": "vanilla FRLG naming quirk: the two 'STAIRS' rooms sit between 1F and B3F; B2F_STAIRS leads UP to 1F, B1F_STAIRS leads DOWN to B3F, so B1F_STAIRS -> B2F_STAIRS is an ascent and the up-ladder art is right (pair art is consistent: up lands on down)"},
+ {"map": "MAP_MT_EMBER_RUBY_PATH_B2F_STAIRS", "x": 6, "y": 1, "reason": "same quirk: B2F_STAIRS (6,1) descends to B1F_STAIRS, whose far side goes to B3F; the down-hole art is right and pairs with the up ladder at B1F_STAIRS (1,5)"}
+]
