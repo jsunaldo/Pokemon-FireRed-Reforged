@@ -31,3 +31,10 @@ Route33_Text_Lass:
 	.string "I got too tired exploring\n"
 	.string "for MARILL, so I came outside.$"
 @ ---- v3-npc END ----
+
+Route33_EventScript_Sign::
+	msgbox Route33_Text_Sign, MSGBOX_SIGN
+	end
+
+Route33_Text_Sign:
+	.string "ROUTE 33$"
