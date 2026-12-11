@@ -57,3 +57,13 @@ Route26_Text_CooltrainerfJoyceAfter:
 	.string "I've defeated eight GYM LEADERS,\n"
 	.string "so I was feeling confident.\p"
 	.string "I'll have to try harder next time.$"
+
+@ Crystal's Route 26 sign by the League reception gate (Jason 2026-12-11)
+Route26North_EventScript_Sign::
+	msgbox Route26North_Text_Sign, MSGBOX_SIGN
+	end
+
+Route26North_Text_Sign:
+	.string "ROUTE 26\p"
+	.string "POKéMON LEAGUE\n"
+	.string "RECEPTION GATE$"

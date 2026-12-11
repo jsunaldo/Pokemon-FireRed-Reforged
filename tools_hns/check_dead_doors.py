@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """check_dead_doors.py - flag door/cave-mouth art with no warp on Johto outdoor maps (Python 3.9, read-only).
 
-A metatile counts as door art for a tileset pair if some Johto outdoor map using that pair has a warp on it.
+A metatile counts as door art for its tileset (primary ids < 0x280 are shared by every map on that primary) if some Johto outdoor map using that pair has a warp on it.
 Any other cell drawing that metatile with no warp on it (or 1 tile away, for 2-wide doors) is a dead door:
 the player sees a door they can never enter. Fix the art, or add the cell to dead_doors_ignore.json with a reason.
 Exit 1 on any finding not allowlisted.
@@ -31,10 +31,11 @@ doors = collections.defaultdict(set)
 for m, j, l, b in maps:
     for w in j.get("warp_events", []):
         if 0 <= w["x"] < l["width"] and 0 <= w["y"] < l["height"]:
-            doors[(l["primary_tileset"], l["secondary_tileset"])].add(cell(l, b, w["x"], w["y"]))
+            t = cell(l, b, w["x"], w["y"])
+            doors[l["primary_tileset"] if t < 0x280 else (l["primary_tileset"], l["secondary_tileset"])].add(t)
 bad = []
 for m, j, l, b in maps:
-    ids = doors[(l["primary_tileset"], l["secondary_tileset"])]
+    ids = doors[l["primary_tileset"]] | doors[(l["primary_tileset"], l["secondary_tileset"])]
     wp = [(w["x"], w["y"]) for w in j.get("warp_events", [])]
     counts = collections.Counter(cell(l, b, x, y) for y in range(l["height"]) for x in range(l["width"]))
     for y in range(l["height"]):

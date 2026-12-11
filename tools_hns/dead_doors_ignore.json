@@ -70,5 +70,23 @@
   "x": 39,
   "y": 41,
   "why": "building door, no interior: Jason: leave as is (2026-12-11)"
+ },
+ {
+  "map": "Route32",
+  "x": 6,
+  "y": 3,
+  "why": "gate wall pillar, not a door (false match)"
+ },
+ {
+  "map": "Route36",
+  "x": 9,
+  "y": 20,
+  "why": "gate wall pillar, not a door (false match)"
+ },
+ {
+  "map": "Route38",
+  "x": 50,
+  "y": 16,
+  "why": "gate wall pillar, not a door (false match)"
  }
 ]
