@@ -49,6 +49,31 @@ UnionCave_B2F_Text_CooltrainerfEmmaBeaten:
 	.string "I'd rather pet my babies than this!$"
 
 UnionCave_B2F_Text_CooltrainerfEmmaAfter:
-	.string "Once in a while, a POKéMON comes\n"
-	.string "to the water's edge.\p"
+	.string "A POKéMON lives in the water at\n"
+	.string "the bottom of this cave.\p"
 	.string "I wanted to see that POKéMON...$"
+
+@ v3: LAPRAS is always in the water at the bottom of B2F (Crystal only showed it on Fridays). Behaves like the static legends:
+@ knocked out or caught = gone for good; ran or teleported away = still there next visit. Normal wild music, normal wild battle.
+UnionCave_B2F_EventScript_Lapras::
+	lock
+	faceplayer
+	setwildbattle SPECIES_LAPRAS, 20
+	playmoncry SPECIES_LAPRAS, CRY_MODE_ENCOUNTER
+	waitmoncry
+	setflag FLAG_SYS_SPECIAL_WILD_BATTLE
+	dowildbattle
+	clearflag FLAG_SYS_SPECIAL_WILD_BATTLE
+	specialvar VAR_RESULT, GetBattleOutcome
+	goto_if_eq VAR_RESULT, B_OUTCOME_RAN, UnionCave_B2F_EventScript_LaprasStays
+	goto_if_eq VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED, UnionCave_B2F_EventScript_LaprasStays
+	setflag FLAG_FOUGHT_UNION_LAPRAS
+	fadescreen FADE_TO_BLACK
+	removeobject LOCALID_UNION_CAVE_LAPRAS
+	fadescreen FADE_FROM_BLACK
+	release
+	end
+
+UnionCave_B2F_EventScript_LaprasStays::
+	release
+	end

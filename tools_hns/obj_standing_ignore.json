@@ -40,5 +40,12 @@
   "y": 4,
   "kind": "wall",
   "reason": "scene-only object: Ariana pops out of the hidden stairway at (8,4) for one beat (the same tile Lance exits into), then runs off; never talkable, mGBA strip scratchpad/mahshop/lance_dense.png"
+ },
+ {
+  "map": "UnionCave_B2F",
+  "x": 15,
+  "y": 35,
+  "kind": "water",
+  "reason": "the lake LAPRAS: an Eevee placeholder object on the water that the sMapAces ACE_SPECIES hook redraws as the LAPRAS follower sprite (a swimmer), same mechanism as the Route 36 Sudowoodo"
  }
 ]
