@@ -9990,6 +9990,30 @@
       "secondary_tileset": "gTileset_HnsBattleFrontier",
       "border_filepath": "data/layouts/TrainerHill_Elevator/border.bin",
       "blockdata_filepath": "data/layouts/TrainerHill_Elevator/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE43_STORM_CAVE_1F",
+      "name": "Route43_StormCave_1F_Layout",
+      "width": 26,
+      "height": 28,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_HnsJohtoNorthEast",
+      "secondary_tileset": "gTileset_HnsCaveGray",
+      "border_filepath": "data/layouts/Route43_StormCave_1F/border.bin",
+      "blockdata_filepath": "data/layouts/Route43_StormCave_1F/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE43_STORM_CAVE_2F",
+      "name": "Route43_StormCave_2F_Layout",
+      "width": 24,
+      "height": 24,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_HnsJohtoNorthEast",
+      "secondary_tileset": "gTileset_HnsCaveGray",
+      "border_filepath": "data/layouts/Route43_StormCave_2F/border.bin",
+      "blockdata_filepath": "data/layouts/Route43_StormCave_2F/map.bin"
     }
   ]
 }

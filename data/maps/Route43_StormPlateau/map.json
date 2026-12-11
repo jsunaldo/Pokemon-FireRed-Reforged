@@ -109,8 +109,8 @@
       "x": 37,
       "y": 35,
       "elevation": 0,
-      "dest_map": "MAP_ROUTE43",
-      "dest_warp_id": "5"
+      "dest_map": "MAP_ROUTE43_STORM_CAVE_2F",
+      "dest_warp_id": "1"
     }
   ]
 }
