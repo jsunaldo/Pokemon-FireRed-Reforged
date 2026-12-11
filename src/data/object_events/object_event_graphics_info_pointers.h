@@ -210,6 +210,7 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_NavelMaxie;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_NavelArchie;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ShinyGyarados;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Whirlpool;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Sage;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_E4Will;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_E4Karen;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Eusine;
@@ -432,6 +433,7 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_NAVEL_ARCHIE] = &gObjectEventGraphicsInfo_NavelArchie,
     [OBJ_EVENT_GFX_SHINY_GYARADOS] = &gObjectEventGraphicsInfo_ShinyGyarados,
     [OBJ_EVENT_GFX_WHIRLPOOL] = &gObjectEventGraphicsInfo_Whirlpool,
+    [OBJ_EVENT_GFX_SAGE] = &gObjectEventGraphicsInfo_Sage,
     [OBJ_EVENT_GFX_E4_WILL] = &gObjectEventGraphicsInfo_E4Will,
     [OBJ_EVENT_GFX_E4_KAREN] = &gObjectEventGraphicsInfo_E4Karen,
     [OBJ_EVENT_GFX_EUSINE] = &gObjectEventGraphicsInfo_Eusine,
