@@ -11,7 +11,7 @@ Hoenn: strict FRLG warp-tile rule + the gym puzzle states of puzzle_patches.json
   MAYBE  the only entry that reaches it is itself the arrival of a warp nothing targets
 A warp that a script fires (fall, scripted door) is listed in tools_hns/reach_ignore.json {"map","warp","reason"}; every entry needs a reason.
 Usage: check_reach.py [--maps GLOB] [-v] [--md OUT]"""
-import fnmatch, json, sys
+import fnmatch, json, re, sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -39,9 +39,13 @@ def ignored(rules, name, wi):
     return False
 
 
+CAVE_RE = re.compile(r"Cave|Tunnel|Mine|Hideout|Tomb|Cavern", re.I)
+OUTDOOR = {"MAP_TYPE_ROUTE", "MAP_TYPE_TOWN", "MAP_TYPE_CITY", "MAP_TYPE_OCEAN_ROUTE"}
+
+
 def all_targets():
-    """(dest map const, warp id) pairs some warp points at, across the whole data tree"""
-    t = set()
+    """{(dest map const, warp id): set of 'cave' / 'open' source kinds} for every warp in the data tree"""
+    t = {}
     for p in (HERE.parent / "data/maps").glob("*/map.json"):
         try:
             j = json.loads(p.read_text())
@@ -49,7 +53,8 @@ def all_targets():
             continue
         for w in j.get("warp_events") or []:
             try:
-                t.add((w["dest_map"], int(str(w["dest_warp_id"]), 0)))
+                kind = "cave" if (j.get("map_type") == "MAP_TYPE_UNDERGROUND" or CAVE_RE.search(j["name"])) else "open"
+                t.setdefault((w["dest_map"], int(str(w["dest_warp_id"]), 0)), set()).add(kind)
             except ValueError:
                 pass
     return t
@@ -62,7 +67,8 @@ def seeds_for(w, m, targets, virt):
         x, y = wp["x"], wp["y"]
         if not (0 <= x < m.W and 0 <= y < m.H):
             continue
-        kind = "warp" if (m.mj["id"], wi) in targets else "untargeted"
+        src = targets.get((m.mj["id"], wi))
+        kind = "untargeted" if not src else ("warp" if ("open" in src or m.mj.get("map_type") not in OUTDOOR) else "cavewarp")
         out.append(("%s#%d" % (kind, wi), x, y, False, wi))
     for d, off, t in w.conn[m.i]:
         edge = []
@@ -111,15 +117,19 @@ def analyse(worlds, name, targets, virt):
         others = [i for i, sd in enumerate(seeds) if sd[4] != wi]
         if not others:
             continue            # the only way in is this warp itself
-        real = [i for i in others if not seeds[i][0].startswith("untargeted")]
-        if any(wi in hits[i] for i in real):
+        normal = [i for i in others if seeds[i][0][:4] in ("warp", "conn", "virt")]
+        cave = [i for i in others if seeds[i][0].startswith("cavewarp")]
+        targeted = bool(targets.get((m0.mj["id"], wi)))
+        if any(wi in hits[i] for i in normal):
             continue
-        if any(wi in hits[i] for i in others):
+        if any(wi in hits[i] for i in cave):
+            out.append((wi, "MAYBE", "cave-only: reachable only from the arrival of a warp that comes out of a cave / dungeon map"))
+        elif any(wi in hits[i] for i in others):
             out.append((wi, "MAYBE", "reached only from an arrival nothing targets"))
-            continue
-        if not real:
-            continue            # no real entry besides untargeted tiles: nothing to judge
-        out.append((wi, "REAL", "warp (%d,%d) -> %s unreachable from %s" % (x, y, wp["dest_map"], ", ".join(sorted({seeds[i][0] for i in real})))))
+        elif targeted:
+            out.append((wi, "MAYBE", "arrival pocket: walled off from every other way in; the player only gets there by the paired warp (one-way ledge / ladder / puzzle)"))
+        elif normal or cave:
+            out.append((wi, "REAL", "warp (%d,%d) -> %s is never arrived at and cannot be walked to from %s" % (x, y, wp["dest_map"], ", ".join(sorted({seeds[i][0] for i in normal + cave})))))
     return out
 
 

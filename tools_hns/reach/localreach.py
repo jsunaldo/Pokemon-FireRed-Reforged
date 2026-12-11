@@ -41,6 +41,8 @@ def local_flood(w, m, seeds, surf=True, strict=None):
                 if (nx, ny) in m.warp_at and (not strict or m.beh[ny][nx] in R.WARP_BEH):
                     hit.add(m.warp_at[(nx, ny)])
                     continue
+                if (nx, ny) in m.warp_at:
+                    hit.add(m.warp_at[(nx, ny)])     # a warp tile without a firing behaviour (strict FRLG rule): reaching it counts
                 key = (nx, ny, nz, ns)
                 if key in seen:
                     continue

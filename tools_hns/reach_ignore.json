@@ -1,0 +1,6 @@
+{
+  "_doc": "check_reach.py ignore list: warps that no walking path reaches because a script (or removed content) drives them. Every entry needs a reason.",
+  "ignore": [
+    {"map": "Gate_NationalPark", "warp": 4, "reason": "north door to the Bug-Catching Contest grounds: contest content is cut (reach report 'Remaining / intentional'); the door is sealed on purpose"}
+  ]
+}
