@@ -144,12 +144,31 @@ def cry_map_index():
 _TS = {}
 
 
+_BLK = None
+
+
+def blk_files():
+    """Crystal map name -> maps/*.blk path, from data/maps/blocks.asm (several labels can share one INCBIN)"""
+    global _BLK
+    if _BLK is None:
+        _BLK, labels = {}, []
+        for ln in (CRY / "data/maps/blocks.asm").read_text().splitlines():
+            m = re.match(r"(\w+)_Blocks:", ln.strip())
+            if m: labels.append(m.group(1)); continue
+            m = re.search(r'INCBIN "(maps/[^"]+\.blk)"', ln)
+            if m:
+                for l in labels: _BLK[l] = m.group(1)
+                labels = []
+    return _BLK
+
+
 def cry_load(name, idx=None):
     idx = idx or cry_map_index()
     info = idx[name]
     ts = _TS.setdefault(info["tileset"], CryTileset(info["tileset"]))
     bp = CRY / ("maps/%s.blk" % name)
     if not bp.exists(): bp = CRY / ("maps/%s.blk" % name.replace("BugContest", ""))
+    if not bp.exists(): bp = CRY / blk_files().get(name, "maps/%s.blk" % name)         # shared layouts (Pokecenter1F, marts ...) go through blocks.asm
     blk = list(bp.read_bytes())
     assert len(blk) == info["w"] * info["h"], (name, len(blk), info)
     return info, ts, blk

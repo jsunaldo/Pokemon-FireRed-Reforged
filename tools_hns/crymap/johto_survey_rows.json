@@ -1,0 +1,10299 @@
+[
+ {
+  "ours": "AzaleaTown",
+  "crystal": "AzaleaTown",
+  "candidates": 1,
+  "kind": "outdoor",
+  "conf": "exact",
+  "offset": [
+   21,
+   0
+  ],
+  "cdim": [
+   40,
+   18
+  ],
+  "odim": [
+   62,
+   36
+  ],
+  "area_ratio": 3.1,
+  "compared": 720,
+  "uncovered": 0,
+  "hard": 287,
+  "cosmetic": 129,
+  "pct": 39.9,
+  "cats": {
+   "walk<->wall": 205,
+   "path/ground": 64,
+   "ledge": 18
+  },
+  "art": 254,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 4,
+   "WATER MISMATCH": 14,
+   "SOLID-LOOKING WALKABLE": 8,
+   "TREE FRAGMENT": 224,
+   "SEAM": 4
+  },
+  "trusted": false,
+  "ambiguous": true,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 1,
+   "trainers": 0,
+   "ledge_cells": 10
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 1,
+   "trainers": 0,
+   "ledge_cells": 22
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 223,
+  "rival": 225
+ },
+ {
+  "ours": "AzaleaTown_Gym",
+  "crystal": "AzaleaGym",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "high",
+  "offset": [
+   6,
+   37
+  ],
+  "cdim": [
+   10,
+   16
+  ],
+  "odim": [
+   24,
+   60
+  ],
+  "area_ratio": 9.0,
+  "compared": 160,
+  "uncovered": 0,
+  "hard": 67,
+  "cosmetic": 24,
+  "pct": 41.9,
+  "cats": {
+   "walk<->wall": 67
+  },
+  "art": 38,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 38
+  },
+  "trusted": false,
+  "ambiguous": true,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 5,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 5,
+   "ledge_cells": 0
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 67,
+  "rival": 71
+ },
+ {
+  "ours": "AzaleaTown_House1",
+  "crystal": "CharcoalKiln",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "low",
+  "offset": [
+   1,
+   1
+  ],
+  "cdim": [
+   8,
+   8
+  ],
+  "odim": [
+   11,
+   10
+  ],
+  "area_ratio": 1.72,
+  "compared": 64,
+  "uncovered": 0,
+  "hard": 9,
+  "cosmetic": 0,
+  "pct": 14.1,
+  "cats": {
+   "walk<->wall": 9
+  },
+  "art": 10,
+  "art_kinds": {
+   "SOLID-LOOKING WALKABLE": 2,
+   "TREE FRAGMENT": 8
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "small",
+  "gameplay": [],
+  "cost": 9,
+  "rival": null
+ },
+ {
+  "ours": "AzaleaTown_KurtsHouse",
+  "crystal": "KurtsHouse",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "high",
+  "offset": [
+   1,
+   0
+  ],
+  "cdim": [
+   16,
+   8
+  ],
+  "odim": [
+   25,
+   10
+  ],
+  "area_ratio": 1.95,
+  "compared": 128,
+  "uncovered": 0,
+  "hard": 12,
+  "cosmetic": 3,
+  "pct": 9.4,
+  "cats": {
+   "walk<->wall": 12
+  },
+  "art": 59,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 20,
+   "WATER MISMATCH": 2,
+   "TREE FRAGMENT": 8,
+   "SEAM": 29
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "small",
+  "gameplay": [],
+  "cost": 12,
+  "rival": 33
+ },
+ {
+  "ours": "AzaleaTown_Mart",
+  "crystal": "AzaleaMart",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "high",
+  "offset": [
+   2,
+   0
+  ],
+  "cdim": [
+   12,
+   8
+  ],
+  "odim": [
+   14,
+   9
+  ],
+  "area_ratio": 1.31,
+  "compared": 96,
+  "uncovered": 0,
+  "hard": 11,
+  "cosmetic": 1,
+  "pct": 11.5,
+  "cats": {
+   "walk<->wall": 11
+  },
+  "art": 37,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 2,
+   "SOLID-LOOKING WALKABLE": 26,
+   "WATER MISMATCH": 1,
+   "TREE FRAGMENT": 8
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "small",
+  "gameplay": [],
+  "cost": 11,
+  "rival": null
+ },
+ {
+  "ours": "AzaleaTown_PokemonCenter",
+  "crystal": "AzaleaPokecenter1F",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "high",
+  "offset": [
+   4,
+   1
+  ],
+  "cdim": [
+   10,
+   8
+  ],
+  "odim": [
+   16,
+   10
+  ],
+  "area_ratio": 2.0,
+  "compared": 80,
+  "uncovered": 0,
+  "hard": 7,
+  "cosmetic": 0,
+  "pct": 8.8,
+  "cats": {
+   "walk<->wall": 7
+  },
+  "art": 10,
+  "art_kinds": {
+   "WATER MISMATCH": 2,
+   "TREE FRAGMENT": 8
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "small",
+  "gameplay": [],
+  "cost": 7,
+  "rival": 17
+ },
+ {
+  "ours": "BlackthornCity",
+  "crystal": "BlackthornCity",
+  "candidates": 1,
+  "kind": "outdoor",
+  "conf": "exact",
+  "offset": [
+   7,
+   15
+  ],
+  "cdim": [
+   40,
+   36
+  ],
+  "odim": [
+   59,
+   60
+  ],
+  "area_ratio": 2.46,
+  "compared": 1440,
+  "uncovered": 0,
+  "hard": 608,
+  "cosmetic": 5,
+  "pct": 42.2,
+  "cats": {
+   "path/ground": 50,
+   "walk<->wall": 422,
+   "water": 78,
+   "ledge": 58
+  },
+  "art": 216,
+  "art_kinds": {
+   "SOLID-LOOKING WALKABLE": 191,
+   "WATER MISMATCH": 12,
+   "WALKABLE-LOOKING BLOCKED": 3,
+   "SEAM": 10
+  },
+  "trusted": false,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 47
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 39
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 558,
+  "rival": 628
+ },
+ {
+  "ours": "BlackthornCity_Gym",
+  "crystal": "BlackthornGym1F",
+  "candidates": 2,
+  "kind": "interior",
+  "conf": "high",
+  "offset": [
+   15,
+   41
+  ],
+  "cdim": [
+   10,
+   18
+  ],
+  "odim": [
+   41,
+   60
+  ],
+  "area_ratio": 13.67,
+  "compared": 180,
+  "uncovered": 0,
+  "hard": 60,
+  "cosmetic": 0,
+  "pct": 33.3,
+  "cats": {
+   "walk<->wall": 60
+  },
+  "art": 379,
+  "art_kinds": {
+   "WATER MISMATCH": 371,
+   "TREE FRAGMENT": 8
+  },
+  "trusted": false,
+  "ambiguous": true,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 3,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 5,
+   "ledge_cells": 0
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 60,
+  "rival": 64
+ },
+ {
+  "ours": "BlackthornCity_House1",
+  "crystal": "BlackthornDragonSpeechHouse",
+  "candidates": 3,
+  "kind": "interior",
+  "conf": "low",
+  "offset": [
+   2,
+   1
+  ],
+  "cdim": [
+   8,
+   8
+  ],
+  "odim": [
+   13,
+   10
+  ],
+  "area_ratio": 2.03,
+  "compared": 64,
+  "uncovered": 0,
+  "hard": 8,
+  "cosmetic": 1,
+  "pct": 12.5,
+  "cats": {
+   "walk<->wall": 8
+  },
+  "art": 16,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 6,
+   "WATER MISMATCH": 2,
+   "TREE FRAGMENT": 8
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "small",
+  "gameplay": [],
+  "cost": 8,
+  "rival": 24
+ },
+ {
+  "ours": "BlackthornCity_House2",
+  "crystal": "BlackthornDragonSpeechHouse",
+  "candidates": 3,
+  "kind": "interior",
+  "conf": "low",
+  "offset": [
+   3,
+   1
+  ],
+  "cdim": [
+   8,
+   8
+  ],
+  "odim": [
+   13,
+   10
+  ],
+  "area_ratio": 2.03,
+  "compared": 64,
+  "uncovered": 0,
+  "hard": 7,
+  "cosmetic": 2,
+  "pct": 10.9,
+  "cats": {
+   "walk<->wall": 7
+  },
+  "art": 10,
+  "art_kinds": {
+   "WATER MISMATCH": 2,
+   "TREE FRAGMENT": 8
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "small",
+  "gameplay": [],
+  "cost": 7,
+  "rival": 15
+ },
+ {
+  "ours": "BlackthornCity_House3",
+  "crystal": "BlackthornDragonSpeechHouse",
+  "candidates": 3,
+  "kind": "interior",
+  "conf": "low",
+  "offset": [
+   2,
+   1
+  ],
+  "cdim": [
+   8,
+   8
+  ],
+  "odim": [
+   13,
+   10
+  ],
+  "area_ratio": 2.03,
+  "compared": 64,
+  "uncovered": 0,
+  "hard": 8,
+  "cosmetic": 1,
+  "pct": 12.5,
+  "cats": {
+   "walk<->wall": 8
+  },
+  "art": 16,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 6,
+   "WATER MISMATCH": 2,
+   "TREE FRAGMENT": 8
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "small",
+  "gameplay": [],
+  "cost": 8,
+  "rival": 24
+ },
+ {
+  "ours": "BlackthornCity_Mart",
+  "crystal": "BlackthornMart",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "high",
+  "offset": [
+   2,
+   0
+  ],
+  "cdim": [
+   12,
+   8
+  ],
+  "odim": [
+   14,
+   9
+  ],
+  "area_ratio": 1.31,
+  "compared": 96,
+  "uncovered": 0,
+  "hard": 11,
+  "cosmetic": 1,
+  "pct": 11.5,
+  "cats": {
+   "walk<->wall": 11
+  },
+  "art": 37,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 2,
+   "SOLID-LOOKING WALKABLE": 26,
+   "WATER MISMATCH": 1,
+   "TREE FRAGMENT": 8
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "small",
+  "gameplay": [],
+  "cost": 11,
+  "rival": null
+ },
+ {
+  "ours": "BlackthornCity_PokemonCenter",
+  "crystal": "BlackthornPokecenter1F",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "high",
+  "offset": [
+   4,
+   1
+  ],
+  "cdim": [
+   10,
+   8
+  ],
+  "odim": [
+   16,
+   10
+  ],
+  "area_ratio": 2.0,
+  "compared": 80,
+  "uncovered": 0,
+  "hard": 7,
+  "cosmetic": 0,
+  "pct": 8.8,
+  "cats": {
+   "walk<->wall": 7
+  },
+  "art": 10,
+  "art_kinds": {
+   "WATER MISMATCH": 2,
+   "TREE FRAGMENT": 8
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "small",
+  "gameplay": [],
+  "cost": 7,
+  "rival": 17
+ },
+ {
+  "ours": "BurnedTower_1F",
+  "crystal": "BurnedTower1F",
+  "candidates": 1,
+  "kind": "cave/dungeon",
+  "conf": "exact",
+  "offset": [
+   0,
+   7
+  ],
+  "cdim": [
+   20,
+   18
+  ],
+  "odim": [
+   27,
+   25
+  ],
+  "area_ratio": 1.88,
+  "compared": 360,
+  "uncovered": 0,
+  "hard": 130,
+  "cosmetic": 0,
+  "pct": 36.1,
+  "cats": {
+   "walk<->wall": 127,
+   "path/ground": 3
+  },
+  "art": 8,
+  "art_kinds": {
+   "TREE FRAGMENT": 8
+  },
+  "trusted": false,
+  "ambiguous": true,
+  "crystal_counts": {
+   "balls": 1,
+   "hidden": 2,
+   "trainers": 1,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 2,
+   "ledge_cells": 0
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 127,
+  "rival": 134
+ },
+ {
+  "ours": "BurnedTower_B1F",
+  "crystal": "BurnedTowerB1F",
+  "candidates": 1,
+  "kind": "cave/dungeon",
+  "conf": "exact",
+  "offset": [
+   0,
+   0
+  ],
+  "cdim": [
+   20,
+   18
+  ],
+  "odim": [
+   28,
+   19
+  ],
+  "area_ratio": 1.48,
+  "compared": 360,
+  "uncovered": 0,
+  "hard": 123,
+  "cosmetic": 0,
+  "pct": 34.2,
+  "cats": {
+   "walk<->wall": 122,
+   "path/ground": 1
+  },
+  "art": 74,
+  "art_kinds": {
+   "SOLID-LOOKING WALKABLE": 74
+  },
+  "trusted": false,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 1,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 122,
+  "rival": 168
+ },
+ {
+  "ours": "CherrygroveCity",
+  "crystal": "CherrygroveCity",
+  "candidates": 1,
+  "kind": "outdoor",
+  "conf": "exact",
+  "offset": [
+   10,
+   3
+  ],
+  "cdim": [
+   40,
+   18
+  ],
+  "odim": [
+   65,
+   42
+  ],
+  "area_ratio": 3.79,
+  "compared": 720,
+  "uncovered": 0,
+  "hard": 307,
+  "cosmetic": 77,
+  "pct": 42.6,
+  "cats": {
+   "walk<->wall": 173,
+   "water": 94,
+   "path/ground": 40
+  },
+  "art": 215,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 23,
+   "WATER MISMATCH": 59,
+   "TREE FRAGMENT": 133
+  },
+  "trusted": false,
+  "ambiguous": true,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 267,
+  "rival": 269
+ },
+ {
+  "ours": "CherrygroveCity_House1",
+  "crystal": "GuideGentsHouse",
+  "candidates": 3,
+  "kind": "interior",
+  "conf": "low",
+  "offset": [
+   2,
+   1
+  ],
+  "cdim": [
+   8,
+   8
+  ],
+  "odim": [
+   13,
+   10
+  ],
+  "area_ratio": 2.03,
+  "compared": 64,
+  "uncovered": 0,
+  "hard": 8,
+  "cosmetic": 1,
+  "pct": 12.5,
+  "cats": {
+   "walk<->wall": 8
+  },
+  "art": 16,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 6,
+   "WATER MISMATCH": 2,
+   "TREE FRAGMENT": 8
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "small",
+  "gameplay": [],
+  "cost": 8,
+  "rival": 24
+ },
+ {
+  "ours": "CherrygroveCity_House2",
+  "crystal": "GuideGentsHouse",
+  "candidates": 3,
+  "kind": "interior",
+  "conf": "low",
+  "offset": [
+   3,
+   1
+  ],
+  "cdim": [
+   8,
+   8
+  ],
+  "odim": [
+   13,
+   10
+  ],
+  "area_ratio": 2.03,
+  "compared": 64,
+  "uncovered": 0,
+  "hard": 7,
+  "cosmetic": 2,
+  "pct": 10.9,
+  "cats": {
+   "walk<->wall": 7
+  },
+  "art": 10,
+  "art_kinds": {
+   "WATER MISMATCH": 2,
+   "TREE FRAGMENT": 8
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "small",
+  "gameplay": [],
+  "cost": 7,
+  "rival": 15
+ },
+ {
+  "ours": "CherrygroveCity_House3",
+  "crystal": "GuideGentsHouse",
+  "candidates": 3,
+  "kind": "interior",
+  "conf": "low",
+  "offset": [
+   3,
+   1
+  ],
+  "cdim": [
+   8,
+   8
+  ],
+  "odim": [
+   13,
+   10
+  ],
+  "area_ratio": 2.03,
+  "compared": 64,
+  "uncovered": 0,
+  "hard": 7,
+  "cosmetic": 2,
+  "pct": 10.9,
+  "cats": {
+   "walk<->wall": 7
+  },
+  "art": 10,
+  "art_kinds": {
+   "WATER MISMATCH": 2,
+   "TREE FRAGMENT": 8
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "small",
+  "gameplay": [],
+  "cost": 7,
+  "rival": 15
+ },
+ {
+  "ours": "CherrygroveCity_Mart",
+  "crystal": "CherrygroveMart",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "high",
+  "offset": [
+   2,
+   0
+  ],
+  "cdim": [
+   12,
+   8
+  ],
+  "odim": [
+   14,
+   9
+  ],
+  "area_ratio": 1.31,
+  "compared": 96,
+  "uncovered": 0,
+  "hard": 11,
+  "cosmetic": 1,
+  "pct": 11.5,
+  "cats": {
+   "walk<->wall": 11
+  },
+  "art": 37,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 2,
+   "SOLID-LOOKING WALKABLE": 26,
+   "WATER MISMATCH": 1,
+   "TREE FRAGMENT": 8
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "small",
+  "gameplay": [],
+  "cost": 11,
+  "rival": null
+ },
+ {
+  "ours": "CherrygroveCity_PokemonCenter",
+  "crystal": "CherrygrovePokecenter1F",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "high",
+  "offset": [
+   4,
+   1
+  ],
+  "cdim": [
+   10,
+   8
+  ],
+  "odim": [
+   16,
+   10
+  ],
+  "area_ratio": 2.0,
+  "compared": 80,
+  "uncovered": 0,
+  "hard": 7,
+  "cosmetic": 0,
+  "pct": 8.8,
+  "cats": {
+   "walk<->wall": 7
+  },
+  "art": 10,
+  "art_kinds": {
+   "WATER MISMATCH": 2,
+   "TREE FRAGMENT": 8
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "small",
+  "gameplay": [],
+  "cost": 7,
+  "rival": 17
+ },
+ {
+  "ours": "CianwoodCity",
+  "crystal": "CianwoodCity",
+  "candidates": 1,
+  "kind": "outdoor",
+  "conf": "exact",
+  "offset": [
+   7,
+   6
+  ],
+  "cdim": [
+   30,
+   54
+  ],
+  "odim": [
+   37,
+   61
+  ],
+  "area_ratio": 1.39,
+  "compared": 1620,
+  "uncovered": 0,
+  "hard": 342,
+  "cosmetic": 2,
+  "pct": 21.1,
+  "cats": {
+   "water": 102,
+   "walk<->wall": 198,
+   "path/ground": 39,
+   "ledge": 3
+  },
+  "art": 535,
+  "art_kinds": {
+   "SOLID-LOOKING WALKABLE": 501,
+   "WATER MISMATCH": 29,
+   "WALKABLE-LOOKING BLOCKED": 4,
+   "SEAM": 1
+  },
+  "trusted": true,
+  "ambiguous": true,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 2,
+   "trainers": 0,
+   "ledge_cells": 1
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 2,
+   "trainers": 0,
+   "ledge_cells": 2
+  },
+  "band": "large",
+  "gameplay": [
+   "Crystal-walkable area blocked in ours: 43 cells (x12-18 y0-16, Crystal coords)",
+   "Crystal-walkable area blocked in ours: 19 cells (x4-7 y24-33, Crystal coords)",
+   "Crystal-walkable area blocked in ours: 18 cells (x22-26 y36-39, Crystal coords)",
+   "Crystal-walkable area blocked in ours: 17 cells (x14-21 y43-45, Crystal coords)",
+   "Crystal-walkable area blocked in ours: 11 cells (x15-18 y31-33, Crystal coords)",
+   "Crystal-walkable area blocked in ours: 9 cells (x16-19 y37-39, Crystal coords)",
+   "Crystal-walkable area blocked in ours: 8 cells (x4-8 y17-19, Crystal coords)",
+   "Crystal-walkable area blocked in ours: 7 cells (x10-11 y35-38, Crystal coords)",
+   "extra walkable area in ours not in Crystal: 33 cells (x5-11 y38-43)",
+   "extra walkable area in ours not in Crystal: 15 cells (x22-25 y40-43)",
+   "extra walkable area in ours not in Crystal: 8 cells (x3-5 y20-23)",
+   "extra walkable area in ours not in Crystal: 8 cells (x8-11 y30-32)",
+   "extra walkable area in ours not in Crystal: 7 cells (x14-17 y46-47)",
+   "extra walkable area in ours not in Crystal: 7 cells (x16-19 y40-41)",
+   "water/land swapped: 48 cells (x14-18 y0-19)",
+   "water/land swapped: 24 cells (x20-27 y30-37)",
+   "water/land swapped: 17 cells (x10-13 y20-27)",
+   "water/land swapped: 6 cells (x16-20 y28-29)",
+   "extra ledge cells in ours: 2 (x9-10 y16-16)"
+  ],
+  "cost": 303,
+  "rival": 331
+ },
+ {
+  "ours": "CianwoodGym",
+  "crystal": "CianwoodGym",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "exact",
+  "offset": [
+   3,
+   0
+  ],
+  "cdim": [
+   10,
+   18
+  ],
+  "odim": [
+   21,
+   17
+  ],
+  "area_ratio": 1.98,
+  "compared": 170,
+  "uncovered": 10,
+  "hard": 73,
+  "cosmetic": 0,
+  "pct": 42.9,
+  "cats": {
+   "walk<->wall": 73
+  },
+  "art": 83,
+  "art_kinds": {
+   "SOLID-LOOKING WALKABLE": 12,
+   "WATER MISMATCH": 63,
+   "TREE FRAGMENT": 8
+  },
+  "trusted": false,
+  "ambiguous": true,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 4,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 4,
+   "ledge_cells": 0
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 83,
+  "rival": 84
+ },
+ {
+  "ours": "CianwoodHouse1",
+  "crystal": "CianwoodLugiaSpeechHouse",
+  "candidates": 4,
+  "kind": "interior",
+  "conf": "low",
+  "offset": [
+   2,
+   1
+  ],
+  "cdim": [
+   8,
+   8
+  ],
+  "odim": [
+   13,
+   10
+  ],
+  "area_ratio": 2.03,
+  "compared": 64,
+  "uncovered": 0,
+  "hard": 8,
+  "cosmetic": 1,
+  "pct": 12.5,
+  "cats": {
+   "walk<->wall": 8
+  },
+  "art": 16,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 6,
+   "WATER MISMATCH": 2,
+   "TREE FRAGMENT": 8
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "small",
+  "gameplay": [],
+  "cost": 8,
+  "rival": 24
+ },
+ {
+  "ours": "CianwoodHouse2",
+  "crystal": "CianwoodLugiaSpeechHouse",
+  "candidates": 4,
+  "kind": "interior",
+  "conf": "low",
+  "offset": [
+   3,
+   1
+  ],
+  "cdim": [
+   8,
+   8
+  ],
+  "odim": [
+   13,
+   10
+  ],
+  "area_ratio": 2.03,
+  "compared": 64,
+  "uncovered": 0,
+  "hard": 7,
+  "cosmetic": 2,
+  "pct": 10.9,
+  "cats": {
+   "walk<->wall": 7
+  },
+  "art": 10,
+  "art_kinds": {
+   "WATER MISMATCH": 2,
+   "TREE FRAGMENT": 8
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "small",
+  "gameplay": [],
+  "cost": 7,
+  "rival": 15
+ },
+ {
+  "ours": "CianwoodHouse3",
+  "crystal": "CianwoodLugiaSpeechHouse",
+  "candidates": 4,
+  "kind": "interior",
+  "conf": "low",
+  "offset": [
+   2,
+   1
+  ],
+  "cdim": [
+   8,
+   8
+  ],
+  "odim": [
+   13,
+   10
+  ],
+  "area_ratio": 2.03,
+  "compared": 64,
+  "uncovered": 0,
+  "hard": 8,
+  "cosmetic": 1,
+  "pct": 12.5,
+  "cats": {
+   "walk<->wall": 8
+  },
+  "art": 16,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 6,
+   "WATER MISMATCH": 2,
+   "TREE FRAGMENT": 8
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "small",
+  "gameplay": [],
+  "cost": 8,
+  "rival": 24
+ },
+ {
+  "ours": "CianwoodPokecenter",
+  "crystal": "CianwoodPokecenter1F",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "high",
+  "offset": [
+   4,
+   1
+  ],
+  "cdim": [
+   10,
+   8
+  ],
+  "odim": [
+   16,
+   10
+  ],
+  "area_ratio": 2.0,
+  "compared": 80,
+  "uncovered": 0,
+  "hard": 7,
+  "cosmetic": 0,
+  "pct": 8.8,
+  "cats": {
+   "walk<->wall": 7
+  },
+  "art": 10,
+  "art_kinds": {
+   "WATER MISMATCH": 2,
+   "TREE FRAGMENT": 8
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "small",
+  "gameplay": [],
+  "cost": 7,
+  "rival": 17
+ },
+ {
+  "ours": "CianwoodShop",
+  "crystal": "CianwoodPharmacy",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "med",
+  "offset": [
+   4,
+   4
+  ],
+  "cdim": [
+   8,
+   8
+  ],
+  "odim": [
+   16,
+   15
+  ],
+  "area_ratio": 3.75,
+  "compared": 64,
+  "uncovered": 0,
+  "hard": 24,
+  "cosmetic": 0,
+  "pct": 37.5,
+  "cats": {
+   "walk<->wall": 24
+  },
+  "art": 15,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 2,
+   "TREE FRAGMENT": 8,
+   "SEAM": 5
+  },
+  "trusted": false,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 24,
+  "rival": 30
+ },
+ {
+  "ours": "DarkCave_NorthSide",
+  "crystal": "DarkCaveVioletEntrance",
+  "candidates": 1,
+  "kind": "cave/dungeon",
+  "conf": "med",
+  "offset": [
+   4,
+   3
+  ],
+  "cdim": [
+   40,
+   36
+  ],
+  "odim": [
+   57,
+   44
+  ],
+  "area_ratio": 1.74,
+  "compared": 1440,
+  "uncovered": 0,
+  "hard": 850,
+  "cosmetic": 0,
+  "pct": 59.0,
+  "cats": {
+   "walk<->wall": 554,
+   "path/ground": 5,
+   "water": 266,
+   "ledge": 25
+  },
+  "art": 146,
+  "art_kinds": {
+   "SOLID-LOOKING WALKABLE": 146
+  },
+  "trusted": false,
+  "ambiguous": true,
+  "crystal_counts": {
+   "balls": 4,
+   "hidden": 1,
+   "trainers": 0,
+   "ledge_cells": 12
+  },
+  "our_counts": {
+   "balls": 3,
+   "hidden": 1,
+   "trainers": 0,
+   "ledge_cells": 18
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 845,
+  "rival": 854
+ },
+ {
+  "ours": "DarkCave_SouthSide",
+  "crystal": "DarkCaveBlackthornEntrance",
+  "candidates": 1,
+  "kind": "cave/dungeon",
+  "conf": "med",
+  "offset": [
+   4,
+   0
+  ],
+  "cdim": [
+   30,
+   36
+  ],
+  "odim": [
+   78,
+   50
+  ],
+  "area_ratio": 3.61,
+  "compared": 1080,
+  "uncovered": 0,
+  "hard": 378,
+  "cosmetic": 0,
+  "pct": 35.0,
+  "cats": {
+   "walk<->wall": 259,
+   "ledge": 20,
+   "water": 98,
+   "path/ground": 1
+  },
+  "art": 213,
+  "art_kinds": {
+   "SOLID-LOOKING WALKABLE": 213
+  },
+  "trusted": false,
+  "ambiguous": true,
+  "crystal_counts": {
+   "balls": 2,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 10
+  },
+  "our_counts": {
+   "balls": 3,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 24
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 377,
+  "rival": 384
+ },
+ {
+  "ours": "DragonsDen_Cavern",
+  "crystal": "DragonsDen1F",
+  "candidates": 2,
+  "kind": "cave/dungeon",
+  "conf": "low",
+  "offset": [
+   0,
+   0
+  ],
+  "cdim": [
+   10,
+   18
+  ],
+  "odim": [
+   60,
+   54
+  ],
+  "area_ratio": 18.0,
+  "compared": 180,
+  "uncovered": 0,
+  "hard": 31,
+  "cosmetic": 0,
+  "pct": 17.2,
+  "cats": {
+   "walk<->wall": 31
+  },
+  "art": 21,
+  "art_kinds": {
+   "WATER MISMATCH": 9,
+   "SEAM": 12
+  },
+  "trusted": false,
+  "ambiguous": true,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 3,
+   "hidden": 3,
+   "trainers": 4,
+   "ledge_cells": 0
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 31,
+  "rival": 31
+ },
+ {
+  "ours": "DragonsDen_Shrine",
+  "crystal": "DragonShrine",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "med",
+  "offset": [
+   1,
+   7
+  ],
+  "cdim": [
+   10,
+   10
+  ],
+  "odim": [
+   14,
+   18
+  ],
+  "area_ratio": 2.52,
+  "compared": 100,
+  "uncovered": 0,
+  "hard": 15,
+  "cosmetic": 0,
+  "pct": 15.0,
+  "cats": {
+   "walk<->wall": 15
+  },
+  "art": 97,
+  "art_kinds": {
+   "WATER MISMATCH": 89,
+   "TREE FRAGMENT": 8
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "small",
+  "gameplay": [],
+  "cost": 15,
+  "rival": 24
+ },
+ {
+  "ours": "EcruteakCity",
+  "crystal": "EcruteakCity",
+  "candidates": 1,
+  "kind": "outdoor",
+  "conf": "exact",
+  "offset": [
+   6,
+   6
+  ],
+  "cdim": [
+   40,
+   36
+  ],
+  "odim": [
+   66,
+   56
+  ],
+  "area_ratio": 2.57,
+  "compared": 1440,
+  "uncovered": 0,
+  "hard": 588,
+  "cosmetic": 388,
+  "pct": 40.8,
+  "cats": {
+   "walk<->wall": 498,
+   "water": 27,
+   "ledge": 7,
+   "path/ground": 56
+  },
+  "art": 934,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 54,
+   "SOLID-LOOKING WALKABLE": 90,
+   "WATER MISMATCH": 13,
+   "TREE FRAGMENT": 766,
+   "SEAM": 11
+  },
+  "trusted": false,
+  "ambiguous": true,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 1,
+   "trainers": 0,
+   "ledge_cells": 7
+  },
+  "our_counts": {
+   "balls": 1,
+   "hidden": 1,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 532,
+  "rival": 553
+ },
+ {
+  "ours": "EcruteakCity_Gym",
+  "crystal": "EcruteakGym",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "high",
+  "offset": [
+   0,
+   3
+  ],
+  "cdim": [
+   10,
+   18
+  ],
+  "odim": [
+   17,
+   48
+  ],
+  "area_ratio": 4.53,
+  "compared": 180,
+  "uncovered": 0,
+  "hard": 89,
+  "cosmetic": 0,
+  "pct": 49.4,
+  "cats": {
+   "walk<->wall": 89
+  },
+  "art": 9,
+  "art_kinds": {
+   "SOLID-LOOKING WALKABLE": 1,
+   "TREE FRAGMENT": 8
+  },
+  "trusted": false,
+  "ambiguous": true,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 4,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 4,
+   "ledge_cells": 0
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 89,
+  "rival": 89
+ },
+ {
+  "ours": "EcruteakCity_House1",
+  "crystal": "EcruteakLugiaSpeechHouse",
+  "candidates": 2,
+  "kind": "interior",
+  "conf": "low",
+  "offset": [
+   2,
+   1
+  ],
+  "cdim": [
+   8,
+   8
+  ],
+  "odim": [
+   13,
+   10
+  ],
+  "area_ratio": 2.03,
+  "compared": 64,
+  "uncovered": 0,
+  "hard": 5,
+  "cosmetic": 1,
+  "pct": 7.8,
+  "cats": {
+   "walk<->wall": 5
+  },
+  "art": 16,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 6,
+   "WATER MISMATCH": 2,
+   "TREE FRAGMENT": 8
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "small",
+  "gameplay": [],
+  "cost": 5,
+  "rival": 23
+ },
+ {
+  "ours": "EcruteakCity_House2",
+  "crystal": "EcruteakLugiaSpeechHouse",
+  "candidates": 2,
+  "kind": "interior",
+  "conf": "low",
+  "offset": [
+   3,
+   1
+  ],
+  "cdim": [
+   8,
+   8
+  ],
+  "odim": [
+   13,
+   10
+  ],
+  "area_ratio": 2.03,
+  "compared": 64,
+  "uncovered": 0,
+  "hard": 6,
+  "cosmetic": 2,
+  "pct": 9.4,
+  "cats": {
+   "walk<->wall": 6
+  },
+  "art": 8,
+  "art_kinds": {
+   "TREE FRAGMENT": 8
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "small",
+  "gameplay": [],
+  "cost": 6,
+  "rival": 11
+ },
+ {
+  "ours": "EcruteakCity_Mart",
+  "crystal": "EcruteakMart",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "high",
+  "offset": [
+   2,
+   0
+  ],
+  "cdim": [
+   12,
+   8
+  ],
+  "odim": [
+   14,
+   9
+  ],
+  "area_ratio": 1.31,
+  "compared": 96,
+  "uncovered": 0,
+  "hard": 11,
+  "cosmetic": 1,
+  "pct": 11.5,
+  "cats": {
+   "walk<->wall": 11
+  },
+  "art": 37,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 2,
+   "SOLID-LOOKING WALKABLE": 26,
+   "WATER MISMATCH": 1,
+   "TREE FRAGMENT": 8
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "small",
+  "gameplay": [],
+  "cost": 11,
+  "rival": null
+ },
+ {
+  "ours": "EcruteakCity_PokemonCenter",
+  "crystal": "EcruteakPokecenter1F",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "high",
+  "offset": [
+   4,
+   1
+  ],
+  "cdim": [
+   10,
+   8
+  ],
+  "odim": [
+   16,
+   10
+  ],
+  "area_ratio": 2.0,
+  "compared": 80,
+  "uncovered": 0,
+  "hard": 7,
+  "cosmetic": 0,
+  "pct": 8.8,
+  "cats": {
+   "walk<->wall": 7
+  },
+  "art": 10,
+  "art_kinds": {
+   "WATER MISMATCH": 2,
+   "TREE FRAGMENT": 8
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "small",
+  "gameplay": [],
+  "cost": 7,
+  "rival": 17
+ },
+ {
+  "ours": "EcruteakCity_Theater",
+  "crystal": "DanceTheater",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "high",
+  "offset": [
+   4,
+   1
+  ],
+  "cdim": [
+   12,
+   14
+  ],
+  "odim": [
+   21,
+   19
+  ],
+  "area_ratio": 2.38,
+  "compared": 168,
+  "uncovered": 0,
+  "hard": 7,
+  "cosmetic": 0,
+  "pct": 4.2,
+  "cats": {
+   "ledge": 3,
+   "walk<->wall": 4
+  },
+  "art": 20,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 9,
+   "TREE FRAGMENT": 8,
+   "SEAM": 3
+  },
+  "trusted": true,
+  "ambiguous": true,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 5,
+   "ledge_cells": 10
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 13
+  },
+  "band": "small",
+  "gameplay": [],
+  "cost": 7,
+  "rival": 9
+ },
+ {
+  "ours": "Gate_AzaleaTown_IlexForest",
+  "crystal": "IlexForestAzaleaGate",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "high",
+  "offset": [
+   1,
+   0
+  ],
+  "cdim": [
+   10,
+   8
+  ],
+  "odim": [
+   13,
+   9
+  ],
+  "area_ratio": 1.46,
+  "compared": 80,
+  "uncovered": 0,
+  "hard": 16,
+  "cosmetic": 16,
+  "pct": 20.0,
+  "cats": {
+   "walk<->wall": 16
+  },
+  "art": 21,
+  "art_kinds": {
+   "SOLID-LOOKING WALKABLE": 3,
+   "WATER MISMATCH": 18
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "small",
+  "gameplay": [],
+  "cost": 16,
+  "rival": null
+ },
+ {
+  "ours": "Gate_EcruteakCity_Route38",
+  "crystal": "Route38EcruteakGate",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "high",
+  "offset": [
+   1,
+   0
+  ],
+  "cdim": [
+   10,
+   8
+  ],
+  "odim": [
+   13,
+   9
+  ],
+  "area_ratio": 1.46,
+  "compared": 80,
+  "uncovered": 0,
+  "hard": 16,
+  "cosmetic": 16,
+  "pct": 20.0,
+  "cats": {
+   "walk<->wall": 16
+  },
+  "art": 22,
+  "art_kinds": {
+   "SOLID-LOOKING WALKABLE": 3,
+   "WATER MISMATCH": 19
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "small",
+  "gameplay": [],
+  "cost": 16,
+  "rival": null
+ },
+ {
+  "ours": "Gate_EcruteakCity_Route42",
+  "crystal": "Route42EcruteakGate",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "high",
+  "offset": [
+   1,
+   0
+  ],
+  "cdim": [
+   10,
+   8
+  ],
+  "odim": [
+   13,
+   9
+  ],
+  "area_ratio": 1.46,
+  "compared": 80,
+  "uncovered": 0,
+  "hard": 16,
+  "cosmetic": 16,
+  "pct": 20.0,
+  "cats": {
+   "walk<->wall": 16
+  },
+  "art": 22,
+  "art_kinds": {
+   "SOLID-LOOKING WALKABLE": 3,
+   "WATER MISMATCH": 19
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "small",
+  "gameplay": [],
+  "cost": 16,
+  "rival": null
+ },
+ {
+  "ours": "Gate_GoldenrodCity_Route35",
+  "crystal": "Route35GoldenrodGate",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "high",
+  "offset": [
+   2,
+   2
+  ],
+  "cdim": [
+   10,
+   8
+  ],
+  "odim": [
+   15,
+   12
+  ],
+  "area_ratio": 2.25,
+  "compared": 80,
+  "uncovered": 0,
+  "hard": 20,
+  "cosmetic": 12,
+  "pct": 25.0,
+  "cats": {
+   "walk<->wall": 20
+  },
+  "art": 31,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 14,
+   "SOLID-LOOKING WALKABLE": 3,
+   "WATER MISMATCH": 14
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "medium",
+  "gameplay": [],
+  "cost": 20,
+  "rival": 40
+ },
+ {
+  "ours": "Gate_IlexForest_Route34",
+  "crystal": "Route34IlexForestGate",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "high",
+  "offset": [
+   2,
+   2
+  ],
+  "cdim": [
+   10,
+   8
+  ],
+  "odim": [
+   15,
+   12
+  ],
+  "area_ratio": 2.25,
+  "compared": 80,
+  "uncovered": 0,
+  "hard": 20,
+  "cosmetic": 12,
+  "pct": 25.0,
+  "cats": {
+   "walk<->wall": 20
+  },
+  "art": 31,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 14,
+   "SOLID-LOOKING WALKABLE": 3,
+   "WATER MISMATCH": 14
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "medium",
+  "gameplay": [],
+  "cost": 20,
+  "rival": 40
+ },
+ {
+  "ours": "Gate_MahoganyTown_Route43",
+  "crystal": "Route43MahoganyGate",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "high",
+  "offset": [
+   2,
+   2
+  ],
+  "cdim": [
+   10,
+   8
+  ],
+  "odim": [
+   15,
+   12
+  ],
+  "area_ratio": 2.25,
+  "compared": 80,
+  "uncovered": 0,
+  "hard": 20,
+  "cosmetic": 12,
+  "pct": 25.0,
+  "cats": {
+   "walk<->wall": 20
+  },
+  "art": 31,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 14,
+   "SOLID-LOOKING WALKABLE": 3,
+   "WATER MISMATCH": 14
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "medium",
+  "gameplay": [],
+  "cost": 20,
+  "rival": 40
+ },
+ {
+  "ours": "Gate_NationalPark",
+  "crystal": "Route35NationalParkGate",
+  "candidates": 2,
+  "kind": "interior",
+  "conf": "med",
+  "offset": [
+   1,
+   4
+  ],
+  "cdim": [
+   8,
+   8
+  ],
+  "odim": [
+   50,
+   18
+  ],
+  "area_ratio": 14.06,
+  "compared": 64,
+  "uncovered": 0,
+  "hard": 7,
+  "cosmetic": 5,
+  "pct": 10.9,
+  "cats": {
+   "walk<->wall": 7
+  },
+  "art": 109,
+  "art_kinds": {
+   "SOLID-LOOKING WALKABLE": 26,
+   "WALKABLE-LOOKING BLOCKED": 7,
+   "WATER MISMATCH": 76
+  },
+  "trusted": false,
+  "ambiguous": true,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 7,
+  "rival": 8
+ },
+ {
+  "ours": "Gate_Route29_Route46",
+  "crystal": "Route29Route46Gate",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "high",
+  "offset": [
+   2,
+   2
+  ],
+  "cdim": [
+   10,
+   8
+  ],
+  "odim": [
+   15,
+   12
+  ],
+  "area_ratio": 2.25,
+  "compared": 80,
+  "uncovered": 0,
+  "hard": 20,
+  "cosmetic": 12,
+  "pct": 25.0,
+  "cats": {
+   "walk<->wall": 20
+  },
+  "art": 31,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 14,
+   "SOLID-LOOKING WALKABLE": 3,
+   "WATER MISMATCH": 14
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "medium",
+  "gameplay": [],
+  "cost": 20,
+  "rival": 40
+ },
+ {
+  "ours": "Gate_Route31_VioletCity",
+  "crystal": "Route31VioletGate",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "high",
+  "offset": [
+   1,
+   0
+  ],
+  "cdim": [
+   10,
+   8
+  ],
+  "odim": [
+   13,
+   9
+  ],
+  "area_ratio": 1.46,
+  "compared": 80,
+  "uncovered": 0,
+  "hard": 16,
+  "cosmetic": 16,
+  "pct": 20.0,
+  "cats": {
+   "walk<->wall": 16
+  },
+  "art": 21,
+  "art_kinds": {
+   "SOLID-LOOKING WALKABLE": 3,
+   "WATER MISMATCH": 18
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "small",
+  "gameplay": [],
+  "cost": 16,
+  "rival": null
+ },
+ {
+  "ours": "Gate_Route43",
+  "crystal": "Route43Gate",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "high",
+  "offset": [
+   2,
+   2
+  ],
+  "cdim": [
+   10,
+   8
+  ],
+  "odim": [
+   15,
+   12
+  ],
+  "area_ratio": 2.25,
+  "compared": 80,
+  "uncovered": 0,
+  "hard": 20,
+  "cosmetic": 12,
+  "pct": 25.0,
+  "cats": {
+   "walk<->wall": 20
+  },
+  "art": 31,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 14,
+   "SOLID-LOOKING WALKABLE": 3,
+   "WATER MISMATCH": 14
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "medium",
+  "gameplay": [],
+  "cost": 20,
+  "rival": 40
+ },
+ {
+  "ours": "Gate_RuinsOfAlph_Route32",
+  "crystal": "Route32RuinsOfAlphGate",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "high",
+  "offset": [
+   1,
+   0
+  ],
+  "cdim": [
+   10,
+   8
+  ],
+  "odim": [
+   13,
+   9
+  ],
+  "area_ratio": 1.46,
+  "compared": 80,
+  "uncovered": 0,
+  "hard": 16,
+  "cosmetic": 16,
+  "pct": 20.0,
+  "cats": {
+   "walk<->wall": 16
+  },
+  "art": 21,
+  "art_kinds": {
+   "SOLID-LOOKING WALKABLE": 3,
+   "WATER MISMATCH": 18
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "small",
+  "gameplay": [],
+  "cost": 16,
+  "rival": null
+ },
+ {
+  "ours": "Gate_RuinsOfAlph_Route36",
+  "crystal": "Route36RuinsOfAlphGate",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "high",
+  "offset": [
+   2,
+   2
+  ],
+  "cdim": [
+   10,
+   8
+  ],
+  "odim": [
+   15,
+   12
+  ],
+  "area_ratio": 2.25,
+  "compared": 80,
+  "uncovered": 0,
+  "hard": 20,
+  "cosmetic": 12,
+  "pct": 25.0,
+  "cats": {
+   "walk<->wall": 20
+  },
+  "art": 31,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 14,
+   "SOLID-LOOKING WALKABLE": 3,
+   "WATER MISMATCH": 14
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "medium",
+  "gameplay": [],
+  "cost": 20,
+  "rival": 40
+ },
+ {
+  "ours": "GoldenrodCity",
+  "crystal": "GoldenrodCity",
+  "candidates": 1,
+  "kind": "outdoor",
+  "conf": "exact",
+  "offset": [
+   14,
+   7
+  ],
+  "cdim": [
+   40,
+   36
+  ],
+  "odim": [
+   58,
+   46
+  ],
+  "area_ratio": 1.85,
+  "compared": 1440,
+  "uncovered": 0,
+  "hard": 405,
+  "cosmetic": 99,
+  "pct": 28.1,
+  "cats": {
+   "walk<->wall": 309,
+   "path/ground": 12,
+   "water": 84
+  },
+  "art": 422,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 112,
+   "WATER MISMATCH": 93,
+   "SOLID-LOOKING WALKABLE": 3,
+   "TREE FRAGMENT": 17,
+   "SEAM": 197
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "large",
+  "gameplay": [
+   "Crystal-walkable area blocked in ours: 30 cells (x6-13 y25-31, Crystal coords)",
+   "Crystal-walkable area blocked in ours: 18 cells (x0-3 y29-35, Crystal coords)",
+   "Crystal-walkable area blocked in ours: 18 cells (x0-5 y20-23, Crystal coords)",
+   "Crystal-walkable area blocked in ours: 15 cells (x0-3 y10-15, Crystal coords)",
+   "Crystal-walkable area blocked in ours: 14 cells (x29-33 y25-31, Crystal coords)",
+   "Crystal-walkable area blocked in ours: 13 cells (x22-34 y10-10, Crystal coords)",
+   "Crystal-walkable area blocked in ours: 12 cells (x22-27 y27-29, Crystal coords)",
+   "Crystal-walkable area blocked in ours: 8 cells (x0-1 y6-9, Crystal coords)",
+   "Crystal-walkable area blocked in ours: 6 cells (x14-17 y28-29, Crystal coords)",
+   "Crystal-walkable area blocked in ours: 6 cells (x28-28 y18-23, Crystal coords)",
+   "Crystal-walkable area blocked in ours: 6 cells (x8-13 y22-22, Crystal coords)",
+   "extra walkable area in ours not in Crystal: 22 cells (x12-17 y30-35)",
+   "extra walkable area in ours not in Crystal: 21 cells (x2-7 y27-33)",
+   "extra walkable area in ours not in Crystal: 20 cells (x10-17 y24-27)",
+   "extra walkable area in ours not in Crystal: 17 cells (x29-36 y29-33)",
+   "extra walkable area in ours not in Crystal: 8 cells (x22-24 y32-35)",
+   "extra walkable area in ours not in Crystal: 8 cells (x2-5 y15-19)",
+   "extra walkable area in ours not in Crystal: 8 cells (x22-26 y14-15)",
+   "extra walkable area in ours not in Crystal: 7 cells (x32-36 y16-18)",
+   "extra walkable area in ours not in Crystal: 7 cells (x5-7 y23-25)",
+   "extra walkable area in ours not in Crystal: 6 cells (x12-17 y18-18)",
+   "extra walkable area in ours not in Crystal: 6 cells (x25-28 y6-7)",
+   "water/land swapped: 43 cells (x0-5 y10-23)",
+   "water/land swapped: 32 cells (x0-3 y24-35)",
+   "water/land swapped: 8 cells (x0-1 y6-9)"
+  ],
+  "cost": 393,
+  "rival": 493
+ },
+ {
+  "ours": "GoldenrodCity_BikeShop",
+  "crystal": "GoldenrodBikeShop",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "high",
+  "offset": [
+   2,
+   0
+  ],
+  "cdim": [
+   8,
+   8
+  ],
+  "odim": [
+   11,
+   10
+  ],
+  "area_ratio": 1.72,
+  "compared": 64,
+  "uncovered": 0,
+  "hard": 11,
+  "cosmetic": 6,
+  "pct": 17.2,
+  "cats": {
+   "walk<->wall": 11
+  },
+  "art": 10,
+  "art_kinds": {
+   "TREE FRAGMENT": 8,
+   "SEAM": 2
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "small",
+  "gameplay": [],
+  "cost": 11,
+  "rival": null
+ },
+ {
+  "ours": "GoldenrodCity_BillsHouse",
+  "crystal": "BillsFamilysHouse",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "high",
+  "offset": [
+   3,
+   1
+  ],
+  "cdim": [
+   8,
+   8
+  ],
+  "odim": [
+   13,
+   10
+  ],
+  "area_ratio": 2.03,
+  "compared": 64,
+  "uncovered": 0,
+  "hard": 7,
+  "cosmetic": 2,
+  "pct": 10.9,
+  "cats": {
+   "walk<->wall": 7
+  },
+  "art": 10,
+  "art_kinds": {
+   "WATER MISMATCH": 2,
+   "TREE FRAGMENT": 8
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "small",
+  "gameplay": [],
+  "cost": 7,
+  "rival": 15
+ },
+ {
+  "ours": "GoldenrodCity_DepartmentStoreBasement",
+  "crystal": "GoldenrodDeptStoreB1F",
+  "candidates": 1,
+  "kind": "cave/dungeon",
+  "conf": "med",
+  "offset": [
+   10,
+   6
+  ],
+  "cdim": [
+   20,
+   18
+  ],
+  "odim": [
+   30,
+   24
+  ],
+  "area_ratio": 2.0,
+  "compared": 360,
+  "uncovered": 0,
+  "hard": 118,
+  "cosmetic": 0,
+  "pct": 32.8,
+  "cats": {
+   "walk<->wall": 118
+  },
+  "art": 0,
+  "art_kinds": {},
+  "trusted": false,
+  "ambiguous": true,
+  "crystal_counts": {
+   "balls": 4,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 4,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 118,
+  "rival": 123
+ },
+ {
+  "ours": "GoldenrodCity_DepartmentStoreElevator",
+  "crystal": "GoldenrodDeptStoreElevator",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "med",
+  "offset": [
+   0,
+   2
+  ],
+  "cdim": [
+   4,
+   4
+  ],
+  "odim": [
+   5,
+   7
+  ],
+  "area_ratio": 2.19,
+  "compared": 16,
+  "uncovered": 0,
+  "hard": 0,
+  "cosmetic": 0,
+  "pct": 0.0,
+  "cats": {},
+  "art": 8,
+  "art_kinds": {
+   "TREE FRAGMENT": 8
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "small",
+  "gameplay": [],
+  "cost": 0,
+  "rival": null
+ },
+ {
+  "ours": "GoldenrodCity_DepartmentStore_1F",
+  "crystal": "GoldenrodDeptStore1F",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "high",
+  "offset": [
+   5,
+   4
+  ],
+  "cdim": [
+   16,
+   8
+  ],
+  "odim": [
+   32,
+   16
+  ],
+  "area_ratio": 4.0,
+  "compared": 128,
+  "uncovered": 0,
+  "hard": 21,
+  "cosmetic": 3,
+  "pct": 16.4,
+  "cats": {
+   "walk<->wall": 21
+  },
+  "art": 7,
+  "art_kinds": {
+   "SOLID-LOOKING WALKABLE": 7
+  },
+  "trusted": false,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 21,
+  "rival": 32
+ },
+ {
+  "ours": "GoldenrodCity_DepartmentStore_2F",
+  "crystal": "GoldenrodDeptStore2F",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "high",
+  "offset": [
+   14,
+   4
+  ],
+  "cdim": [
+   16,
+   8
+  ],
+  "odim": [
+   32,
+   19
+  ],
+  "area_ratio": 4.75,
+  "compared": 128,
+  "uncovered": 0,
+  "hard": 44,
+  "cosmetic": 3,
+  "pct": 34.4,
+  "cats": {
+   "walk<->wall": 44
+  },
+  "art": 0,
+  "art_kinds": {},
+  "trusted": false,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 44,
+  "rival": 49
+ },
+ {
+  "ours": "GoldenrodCity_DepartmentStore_3F",
+  "crystal": "GoldenrodDeptStore3F",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "high",
+  "offset": [
+   9,
+   4
+  ],
+  "cdim": [
+   16,
+   8
+  ],
+  "odim": [
+   33,
+   16
+  ],
+  "area_ratio": 4.12,
+  "compared": 128,
+  "uncovered": 0,
+  "hard": 42,
+  "cosmetic": 1,
+  "pct": 32.8,
+  "cats": {
+   "walk<->wall": 42
+  },
+  "art": 0,
+  "art_kinds": {},
+  "trusted": false,
+  "ambiguous": true,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 42,
+  "rival": 45
+ },
+ {
+  "ours": "GoldenrodCity_DepartmentStore_4F",
+  "crystal": "GoldenrodDeptStore4F",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "high",
+  "offset": [
+   7,
+   4
+  ],
+  "cdim": [
+   16,
+   8
+  ],
+  "odim": [
+   32,
+   19
+  ],
+  "area_ratio": 4.75,
+  "compared": 128,
+  "uncovered": 0,
+  "hard": 43,
+  "cosmetic": 1,
+  "pct": 33.6,
+  "cats": {
+   "walk<->wall": 43
+  },
+  "art": 3,
+  "art_kinds": {
+   "SOLID-LOOKING WALKABLE": 3
+  },
+  "trusted": false,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 43,
+  "rival": 51
+ },
+ {
+  "ours": "GoldenrodCity_DepartmentStore_5F",
+  "crystal": "GoldenrodDeptStore5F",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "high",
+  "offset": [
+   7,
+   4
+  ],
+  "cdim": [
+   16,
+   8
+  ],
+  "odim": [
+   33,
+   16
+  ],
+  "area_ratio": 4.12,
+  "compared": 128,
+  "uncovered": 0,
+  "hard": 34,
+  "cosmetic": 2,
+  "pct": 26.6,
+  "cats": {
+   "walk<->wall": 34
+  },
+  "art": 5,
+  "art_kinds": {
+   "SOLID-LOOKING WALKABLE": 5
+  },
+  "trusted": false,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 34,
+  "rival": 38
+ },
+ {
+  "ours": "GoldenrodCity_DepartmentStore_6F",
+  "crystal": "GoldenrodDeptStore6F",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "high",
+  "offset": [
+   4,
+   4
+  ],
+  "cdim": [
+   16,
+   8
+  ],
+  "odim": [
+   32,
+   19
+  ],
+  "area_ratio": 4.75,
+  "compared": 128,
+  "uncovered": 0,
+  "hard": 30,
+  "cosmetic": 2,
+  "pct": 23.4,
+  "cats": {
+   "walk<->wall": 30
+  },
+  "art": 0,
+  "art_kinds": {},
+  "trusted": false,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 30,
+  "rival": 36
+ },
+ {
+  "ours": "GoldenrodCity_DepartmentStore_7F",
+  "crystal": "GoldenrodDeptStoreRoof",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "low",
+  "offset": [
+   7,
+   5
+  ],
+  "cdim": [
+   16,
+   8
+  ],
+  "odim": [
+   32,
+   19
+  ],
+  "area_ratio": 4.75,
+  "compared": 128,
+  "uncovered": 0,
+  "hard": 29,
+  "cosmetic": 1,
+  "pct": 22.7,
+  "cats": {
+   "walk<->wall": 29
+  },
+  "art": 388,
+  "art_kinds": {
+   "WATER MISMATCH": 388
+  },
+  "trusted": false,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 29,
+  "rival": 38
+ },
+ {
+  "ours": "GoldenrodCity_FlowerShop",
+  "crystal": "GoldenrodFlowerShop",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "high",
+  "offset": [
+   3,
+   2
+  ],
+  "cdim": [
+   8,
+   8
+  ],
+  "odim": [
+   13,
+   11
+  ],
+  "area_ratio": 2.23,
+  "compared": 64,
+  "uncovered": 0,
+  "hard": 17,
+  "cosmetic": 1,
+  "pct": 26.6,
+  "cats": {
+   "walk<->wall": 17
+  },
+  "art": 6,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 6
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "small",
+  "gameplay": [],
+  "cost": 17,
+  "rival": 24
+ },
+ {
+  "ours": "GoldenrodCity_GameCorner",
+  "crystal": "GoldenrodGameCorner",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "high",
+  "offset": [
+   0,
+   0
+  ],
+  "cdim": [
+   20,
+   14
+  ],
+  "odim": [
+   23,
+   15
+  ],
+  "area_ratio": 1.23,
+  "compared": 280,
+  "uncovered": 0,
+  "hard": 53,
+  "cosmetic": 22,
+  "pct": 18.9,
+  "cats": {
+   "walk<->wall": 53
+  },
+  "art": 28,
+  "art_kinds": {
+   "WATER MISMATCH": 18,
+   "WALKABLE-LOOKING BLOCKED": 2,
+   "TREE FRAGMENT": 8
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "medium",
+  "gameplay": [],
+  "cost": 53,
+  "rival": 111
+ },
+ {
+  "ours": "GoldenrodCity_Gym",
+  "crystal": "GoldenrodGym",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "high",
+  "offset": [
+   7,
+   5
+  ],
+  "cdim": [
+   20,
+   18
+  ],
+  "odim": [
+   34,
+   27
+  ],
+  "area_ratio": 2.55,
+  "compared": 360,
+  "uncovered": 0,
+  "hard": 8,
+  "cosmetic": 77,
+  "pct": 2.2,
+  "cats": {
+   "walk<->wall": 8
+  },
+  "art": 8,
+  "art_kinds": {
+   "TREE FRAGMENT": 8
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 4,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 4,
+   "ledge_cells": 0
+  },
+  "band": "small",
+  "gameplay": [],
+  "cost": 8,
+  "rival": 148
+ },
+ {
+  "ours": "GoldenrodCity_House1",
+  "crystal": "GoldenrodHappinessRater",
+  "candidates": 3,
+  "kind": "interior",
+  "conf": "low",
+  "offset": [
+   2,
+   1
+  ],
+  "cdim": [
+   8,
+   8
+  ],
+  "odim": [
+   13,
+   10
+  ],
+  "area_ratio": 2.03,
+  "compared": 64,
+  "uncovered": 0,
+  "hard": 8,
+  "cosmetic": 1,
+  "pct": 12.5,
+  "cats": {
+   "walk<->wall": 8
+  },
+  "art": 15,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 5,
+   "WATER MISMATCH": 2,
+   "TREE FRAGMENT": 8
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "small",
+  "gameplay": [],
+  "cost": 8,
+  "rival": 24
+ },
+ {
+  "ours": "GoldenrodCity_House2",
+  "crystal": "GoldenrodHappinessRater",
+  "candidates": 3,
+  "kind": "interior",
+  "conf": "low",
+  "offset": [
+   3,
+   1
+  ],
+  "cdim": [
+   8,
+   8
+  ],
+  "odim": [
+   13,
+   10
+  ],
+  "area_ratio": 2.03,
+  "compared": 64,
+  "uncovered": 0,
+  "hard": 7,
+  "cosmetic": 2,
+  "pct": 10.9,
+  "cats": {
+   "walk<->wall": 7
+  },
+  "art": 10,
+  "art_kinds": {
+   "WATER MISMATCH": 2,
+   "TREE FRAGMENT": 8
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "small",
+  "gameplay": [],
+  "cost": 7,
+  "rival": 15
+ },
+ {
+  "ours": "GoldenrodCity_House3",
+  "crystal": "GoldenrodHappinessRater",
+  "candidates": 3,
+  "kind": "interior",
+  "conf": "low",
+  "offset": [
+   2,
+   1
+  ],
+  "cdim": [
+   8,
+   8
+  ],
+  "odim": [
+   13,
+   10
+  ],
+  "area_ratio": 2.03,
+  "compared": 64,
+  "uncovered": 0,
+  "hard": 8,
+  "cosmetic": 1,
+  "pct": 12.5,
+  "cats": {
+   "walk<->wall": 8
+  },
+  "art": 16,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 6,
+   "WATER MISMATCH": 2,
+   "TREE FRAGMENT": 8
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "small",
+  "gameplay": [],
+  "cost": 8,
+  "rival": 24
+ },
+ {
+  "ours": "GoldenrodCity_PokemonCenter",
+  "crystal": "GoldenrodPokecenter1F",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "high",
+  "offset": [
+   4,
+   1
+  ],
+  "cdim": [
+   10,
+   8
+  ],
+  "odim": [
+   16,
+   10
+  ],
+  "area_ratio": 2.0,
+  "compared": 80,
+  "uncovered": 0,
+  "hard": 7,
+  "cosmetic": 0,
+  "pct": 8.8,
+  "cats": {
+   "walk<->wall": 7
+  },
+  "art": 9,
+  "art_kinds": {
+   "WATER MISMATCH": 1,
+   "TREE FRAGMENT": 8
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "small",
+  "gameplay": [],
+  "cost": 7,
+  "rival": 17
+ },
+ {
+  "ours": "GoldenrodCity_RadioTower_1F",
+  "crystal": "RadioTower1F",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "high",
+  "offset": [
+   7,
+   4
+  ],
+  "cdim": [
+   18,
+   8
+  ],
+  "odim": [
+   32,
+   16
+  ],
+  "area_ratio": 3.56,
+  "compared": 144,
+  "uncovered": 0,
+  "hard": 13,
+  "cosmetic": 14,
+  "pct": 9.0,
+  "cats": {
+   "walk<->wall": 13
+  },
+  "art": 85,
+  "art_kinds": {
+   "WATER MISMATCH": 83,
+   "WALKABLE-LOOKING BLOCKED": 2
+  },
+  "trusted": false,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 1,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 1,
+   "ledge_cells": 0
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 13,
+  "rival": 47
+ },
+ {
+  "ours": "GoldenrodCity_RadioTower_2F",
+  "crystal": "RadioTower2F",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "high",
+  "offset": [
+   14,
+   4
+  ],
+  "cdim": [
+   18,
+   8
+  ],
+  "odim": [
+   32,
+   16
+  ],
+  "area_ratio": 3.56,
+  "compared": 144,
+  "uncovered": 0,
+  "hard": 43,
+  "cosmetic": 2,
+  "pct": 29.9,
+  "cats": {
+   "walk<->wall": 43
+  },
+  "art": 157,
+  "art_kinds": {
+   "WATER MISMATCH": 147,
+   "SOLID-LOOKING WALKABLE": 10
+  },
+  "trusted": false,
+  "ambiguous": true,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 4,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 2,
+   "ledge_cells": 0
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 43,
+  "rival": 45
+ },
+ {
+  "ours": "GoldenrodCity_RadioTower_3F",
+  "crystal": "RadioTower3F",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "high",
+  "offset": [
+   8,
+   6
+  ],
+  "cdim": [
+   18,
+   8
+  ],
+  "odim": [
+   32,
+   16
+  ],
+  "area_ratio": 3.56,
+  "compared": 144,
+  "uncovered": 0,
+  "hard": 32,
+  "cosmetic": 3,
+  "pct": 22.2,
+  "cats": {
+   "walk<->wall": 32
+  },
+  "art": 174,
+  "art_kinds": {
+   "WATER MISMATCH": 174
+  },
+  "trusted": false,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 4,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 2,
+   "ledge_cells": 0
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 32,
+  "rival": 45
+ },
+ {
+  "ours": "GoldenrodCity_RadioTower_4F",
+  "crystal": "RadioTower4F",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "high",
+  "offset": [
+   13,
+   6
+  ],
+  "cdim": [
+   18,
+   8
+  ],
+  "odim": [
+   32,
+   16
+  ],
+  "area_ratio": 3.56,
+  "compared": 144,
+  "uncovered": 0,
+  "hard": 40,
+  "cosmetic": 0,
+  "pct": 27.8,
+  "cats": {
+   "walk<->wall": 40
+  },
+  "art": 142,
+  "art_kinds": {
+   "WATER MISMATCH": 132,
+   "SOLID-LOOKING WALKABLE": 10
+  },
+  "trusted": false,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 4,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 3,
+   "ledge_cells": 0
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 40,
+  "rival": 49
+ },
+ {
+  "ours": "GoldenrodCity_RadioTower_5F",
+  "crystal": "RadioTower5F",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "high",
+  "offset": [
+   10,
+   7
+  ],
+  "cdim": [
+   18,
+   8
+  ],
+  "odim": [
+   34,
+   16
+  ],
+  "area_ratio": 3.78,
+  "compared": 144,
+  "uncovered": 0,
+  "hard": 49,
+  "cosmetic": 0,
+  "pct": 34.0,
+  "cats": {
+   "walk<->wall": 49
+  },
+  "art": 221,
+  "art_kinds": {
+   "WATER MISMATCH": 168,
+   "SOLID-LOOKING WALKABLE": 43,
+   "WALKABLE-LOOKING BLOCKED": 10
+  },
+  "trusted": false,
+  "ambiguous": true,
+  "crystal_counts": {
+   "balls": 1,
+   "hidden": 0,
+   "trainers": 1,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 1,
+   "ledge_cells": 0
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 49,
+  "rival": 51
+ },
+ {
+  "ours": "GoldenrodCity_TrainStation",
+  "crystal": "GoldenrodMagnetTrainStation",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "high",
+  "offset": [
+   5,
+   10
+  ],
+  "cdim": [
+   20,
+   18
+  ],
+  "odim": [
+   154,
+   28
+  ],
+  "area_ratio": 11.98,
+  "compared": 360,
+  "uncovered": 0,
+  "hard": 100,
+  "cosmetic": 10,
+  "pct": 27.8,
+  "cats": {
+   "walk<->wall": 100
+  },
+  "art": 251,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 154,
+   "WATER MISMATCH": 89,
+   "TREE FRAGMENT": 8
+  },
+  "trusted": false,
+  "ambiguous": true,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 100,
+  "rival": 101
+ },
+ {
+  "ours": "GoldenrodCity_UndergroundStorage",
+  "crystal": "GoldenrodUndergroundWarehouse",
+  "candidates": 1,
+  "kind": "cave/dungeon",
+  "conf": "med",
+  "offset": [
+   1,
+   1
+  ],
+  "cdim": [
+   20,
+   18
+  ],
+  "odim": [
+   30,
+   19
+  ],
+  "area_ratio": 1.58,
+  "compared": 360,
+  "uncovered": 0,
+  "hard": 93,
+  "cosmetic": 0,
+  "pct": 25.8,
+  "cats": {
+   "walk<->wall": 88,
+   "path/ground": 5
+  },
+  "art": 0,
+  "art_kinds": {},
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 3,
+   "hidden": 0,
+   "trainers": 3,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 3,
+   "hidden": 0,
+   "trainers": 2,
+   "ledge_cells": 0
+  },
+  "band": "medium",
+  "gameplay": [
+   "Crystal-walkable area blocked in ours: 15 cells (x9-14 y1-10, Crystal coords)",
+   "Crystal-walkable area blocked in ours: 14 cells (x14-16 y2-11, Crystal coords)",
+   "Crystal-walkable area blocked in ours: 8 cells (x4-4 y4-11, Crystal coords)",
+   "Crystal-walkable area blocked in ours: 6 cells (x1-2 y8-11, Crystal coords)",
+   "extra walkable area in ours not in Crystal: 11 cells (x19-19 y3-13)",
+   "extra walkable area in ours not in Crystal: 7 cells (x10-14 y2-4)",
+   "extra walkable area in ours not in Crystal: 7 cells (x0-0 y1-7)",
+   "Crystal trainer SPRITE_ROCKET at (9,8) lands on a blocked/unreachable cell in ours (rock)",
+   "Crystal trainer SPRITE_ROCKET at (14,3) lands on a blocked/unreachable cell in ours (rock)",
+   "Crystal item ball SPRITE_POKE_BALL GoldenrodUndergroundWarehouseMaxEther at (18,15) lands on a blocked/unreachable cell in ours (rock)"
+  ],
+  "cost": 88,
+  "rival": 127
+ },
+ {
+  "ours": "GoldenrodCity_UndergroundSwitches",
+  "crystal": "GoldenrodUndergroundSwitchRoomEntrances",
+  "candidates": 1,
+  "kind": "cave/dungeon",
+  "conf": "med",
+  "offset": [
+   30,
+   -6
+  ],
+  "cdim": [
+   30,
+   36
+  ],
+  "odim": [
+   60,
+   18
+  ],
+  "area_ratio": 1.0,
+  "compared": 540,
+  "uncovered": 540,
+  "hard": 83,
+  "cosmetic": 8,
+  "pct": 15.4,
+  "cats": {
+   "walk<->wall": 83
+  },
+  "art": 6,
+  "art_kinds": {
+   "SOLID-LOOKING WALKABLE": 6
+  },
+  "trusted": true,
+  "ambiguous": true,
+  "crystal_counts": {
+   "balls": 2,
+   "hidden": 2,
+   "trainers": 6,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 2,
+   "hidden": 2,
+   "trainers": 2,
+   "ledge_cells": 0
+  },
+  "band": "medium",
+  "gameplay": [
+   "Crystal-walkable area blocked in ours: 14 cells (x16-25 y22-23, Crystal coords)",
+   "Crystal-walkable area blocked in ours: 14 cells (x0-9 y22-23, Crystal coords)",
+   "Crystal-walkable area blocked in ours: 14 cells (x19-23 y10-13, Crystal coords)",
+   "extra walkable area in ours not in Crystal: 31 cells (x0-6 y8-12)",
+   "extra walkable area in ours not in Crystal: 10 cells (x0-1 y16-20)",
+   "Crystal trainer SPRITE_PHARMACIST at (9,12) lands on a blocked/unreachable cell in ours (rock)",
+   "Crystal trainer SPRITE_ROCKET at (17,2) falls outside our map window",
+   "Crystal trainer SPRITE_ROCKET at (11,2) falls outside our map window",
+   "Crystal trainer SPRITE_ROCKET at (3,2) falls outside our map window",
+   "Crystal trainer SPRITE_ROCKET_GIRL at (19,12) lands on a blocked/unreachable cell in ours (rock)",
+   "Crystal item ball SPRITE_POKE_BALL GoldenrodUndergroundSwitchRoomEntrancesFullHeal at (14,9) lands on a blocked/unreachable cell in ours (rock)"
+  ],
+  "cost": 623,
+  "rival": 638
+ },
+ {
+  "ours": "GoldenrodCity_UndergroundTunnel",
+  "crystal": "GoldenrodUnderground",
+  "candidates": 1,
+  "kind": "cave/dungeon",
+  "conf": "med",
+  "offset": [
+   -1,
+   0
+  ],
+  "cdim": [
+   30,
+   36
+  ],
+  "odim": [
+   16,
+   36
+  ],
+  "area_ratio": 0.53,
+  "compared": 576,
+  "uncovered": 504,
+  "hard": 92,
+  "cosmetic": 11,
+  "pct": 16.0,
+  "cats": {
+   "walk<->wall": 89,
+   "path/ground": 3
+  },
+  "art": 3,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 3
+  },
+  "trusted": false,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 1,
+   "hidden": 3,
+   "trainers": 4,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 3,
+   "hidden": 3,
+   "trainers": 7,
+   "ledge_cells": 0
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 593,
+  "rival": 694
+ },
+ {
+  "ours": "IcePath_1F",
+  "crystal": "IcePath1F",
+  "candidates": 1,
+  "kind": "cave/dungeon",
+  "conf": "exact",
+  "offset": [
+   3,
+   0
+  ],
+  "cdim": [
+   40,
+   36
+  ],
+  "odim": [
+   53,
+   35
+  ],
+  "area_ratio": 1.29,
+  "compared": 1400,
+  "uncovered": 40,
+  "hard": 587,
+  "cosmetic": 2,
+  "pct": 41.9,
+  "cats": {
+   "walk<->wall": 472,
+   "path/ground": 102,
+   "water": 6,
+   "ledge": 7
+  },
+  "art": 690,
+  "art_kinds": {
+   "WATER MISMATCH": 690
+  },
+  "trusted": false,
+  "ambiguous": true,
+  "crystal_counts": {
+   "balls": 3,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 5
+  },
+  "our_counts": {
+   "balls": 2,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 2
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 525,
+  "rival": 535
+ },
+ {
+  "ours": "IcePath_B1F",
+  "crystal": "IcePathB1F",
+  "candidates": 1,
+  "kind": "cave/dungeon",
+  "conf": "exact",
+  "offset": [
+   6,
+   7
+  ],
+  "cdim": [
+   20,
+   36
+  ],
+  "odim": [
+   35,
+   50
+  ],
+  "area_ratio": 2.43,
+  "compared": 720,
+  "uncovered": 0,
+  "hard": 234,
+  "cosmetic": 0,
+  "pct": 32.5,
+  "cats": {
+   "walk<->wall": 186,
+   "path/ground": 48
+  },
+  "art": 915,
+  "art_kinds": {
+   "WATER MISMATCH": 915
+  },
+  "trusted": false,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 1,
+   "hidden": 1,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 2,
+   "hidden": 1,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 186,
+  "rival": 255
+ },
+ {
+  "ours": "IcePath_B2F",
+  "crystal": "IcePathB2FBlackthornSide",
+  "candidates": 2,
+  "kind": "cave/dungeon",
+  "conf": "low",
+  "offset": [
+   7,
+   4
+  ],
+  "cdim": [
+   10,
+   18
+  ],
+  "odim": [
+   34,
+   28
+  ],
+  "area_ratio": 5.29,
+  "compared": 180,
+  "uncovered": 0,
+  "hard": 134,
+  "cosmetic": 0,
+  "pct": 74.4,
+  "cats": {
+   "walk<->wall": 35,
+   "path/ground": 92,
+   "ledge": 7
+  },
+  "art": 577,
+  "art_kinds": {
+   "WATER MISMATCH": 577
+  },
+  "trusted": false,
+  "ambiguous": true,
+  "crystal_counts": {
+   "balls": 1,
+   "hidden": 1,
+   "trainers": 0,
+   "ledge_cells": 7
+  },
+  "our_counts": {
+   "balls": 3,
+   "hidden": 1,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 42,
+  "rival": 45
+ },
+ {
+  "ours": "IcePath_B3F",
+  "crystal": "IcePathB3F",
+  "candidates": 1,
+  "kind": "cave/dungeon",
+  "conf": "exact",
+  "offset": [
+   6,
+   10
+  ],
+  "cdim": [
+   20,
+   18
+  ],
+  "odim": [
+   26,
+   28
+  ],
+  "area_ratio": 2.02,
+  "compared": 360,
+  "uncovered": 0,
+  "hard": 113,
+  "cosmetic": 0,
+  "pct": 31.4,
+  "cats": {
+   "walk<->wall": 103,
+   "water": 2,
+   "ledge": 6,
+   "path/ground": 2
+  },
+  "art": 383,
+  "art_kinds": {
+   "WATER MISMATCH": 383
+  },
+  "trusted": false,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 1,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 6
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 111,
+  "rival": 132
+ },
+ {
+  "ours": "IcePath_B4F",
+  "crystal": "IcePathB2FBlackthornSide",
+  "candidates": 1,
+  "kind": "cave/dungeon",
+  "conf": "low",
+  "offset": [
+   12,
+   6
+  ],
+  "cdim": [
+   10,
+   18
+  ],
+  "odim": [
+   30,
+   28
+  ],
+  "area_ratio": 4.67,
+  "compared": 180,
+  "uncovered": 0,
+  "hard": 137,
+  "cosmetic": 0,
+  "pct": 76.1,
+  "cats": {
+   "walk<->wall": 79,
+   "path/ground": 49,
+   "ledge": 9
+  },
+  "art": 342,
+  "art_kinds": {
+   "WATER MISMATCH": 342
+  },
+  "trusted": false,
+  "ambiguous": true,
+  "crystal_counts": {
+   "balls": 1,
+   "hidden": 1,
+   "trainers": 0,
+   "ledge_cells": 7
+  },
+  "our_counts": {
+   "balls": 1,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 2
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 88,
+  "rival": 92
+ },
+ {
+  "ours": "IlexForest",
+  "crystal": "IlexForest",
+  "candidates": 1,
+  "kind": "cave/dungeon",
+  "conf": "exact",
+  "offset": [
+   33,
+   15
+  ],
+  "cdim": [
+   30,
+   54
+  ],
+  "odim": [
+   82,
+   73
+  ],
+  "area_ratio": 3.7,
+  "compared": 1620,
+  "uncovered": 0,
+  "hard": 477,
+  "cosmetic": 915,
+  "pct": 29.4,
+  "cats": {
+   "walk<->wall": 407,
+   "water": 42,
+   "path/ground": 14,
+   "ledge": 14
+  },
+  "art": 2108,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 1997,
+   "SOLID-LOOKING WALKABLE": 94,
+   "SEAM": 17
+  },
+  "trusted": false,
+  "ambiguous": true,
+  "crystal_counts": {
+   "balls": 4,
+   "hidden": 3,
+   "trainers": 1,
+   "ledge_cells": 10
+  },
+  "our_counts": {
+   "balls": 4,
+   "hidden": 3,
+   "trainers": 1,
+   "ledge_cells": 16
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 463,
+  "rival": 474
+ },
+ {
+  "ours": "LakeOfRage",
+  "crystal": "LakeOfRage",
+  "candidates": 1,
+  "kind": "outdoor",
+  "conf": "exact",
+  "offset": [
+   9,
+   11
+  ],
+  "cdim": [
+   40,
+   36
+  ],
+  "odim": [
+   64,
+   47
+  ],
+  "area_ratio": 2.09,
+  "compared": 1440,
+  "uncovered": 0,
+  "hard": 598,
+  "cosmetic": 291,
+  "pct": 41.5,
+  "cats": {
+   "water": 389,
+   "walk<->wall": 197,
+   "path/ground": 8,
+   "ledge": 4
+  },
+  "art": 210,
+  "art_kinds": {
+   "SOLID-LOOKING WALKABLE": 15,
+   "WATER MISMATCH": 23,
+   "WALKABLE-LOOKING BLOCKED": 1,
+   "TREE FRAGMENT": 159,
+   "SEAM": 12
+  },
+  "trusted": false,
+  "ambiguous": true,
+  "crystal_counts": {
+   "balls": 2,
+   "hidden": 3,
+   "trainers": 4,
+   "ledge_cells": 6
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 3,
+   "trainers": 5,
+   "ledge_cells": 9
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 590,
+  "rival": 617
+ },
+ {
+  "ours": "LakeOfRage_House1",
+  "crystal": "LakeOfRageMagikarpHouse",
+  "candidates": 2,
+  "kind": "interior",
+  "conf": "low",
+  "offset": [
+   2,
+   1
+  ],
+  "cdim": [
+   8,
+   8
+  ],
+  "odim": [
+   13,
+   10
+  ],
+  "area_ratio": 2.03,
+  "compared": 64,
+  "uncovered": 0,
+  "hard": 8,
+  "cosmetic": 1,
+  "pct": 12.5,
+  "cats": {
+   "walk<->wall": 8
+  },
+  "art": 15,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 5,
+   "WATER MISMATCH": 2,
+   "TREE FRAGMENT": 8
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "small",
+  "gameplay": [],
+  "cost": 8,
+  "rival": 24
+ },
+ {
+  "ours": "LakeOfRage_House2",
+  "crystal": "LakeOfRageMagikarpHouse",
+  "candidates": 2,
+  "kind": "interior",
+  "conf": "low",
+  "offset": [
+   3,
+   1
+  ],
+  "cdim": [
+   8,
+   8
+  ],
+  "odim": [
+   13,
+   10
+  ],
+  "area_ratio": 2.03,
+  "compared": 64,
+  "uncovered": 0,
+  "hard": 7,
+  "cosmetic": 2,
+  "pct": 10.9,
+  "cats": {
+   "walk<->wall": 7
+  },
+  "art": 10,
+  "art_kinds": {
+   "WATER MISMATCH": 2,
+   "TREE FRAGMENT": 8
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "small",
+  "gameplay": [],
+  "cost": 7,
+  "rival": 15
+ },
+ {
+  "ours": "MahoganyHideout_B1F",
+  "crystal": "TeamRocketBaseB1F",
+  "candidates": 1,
+  "kind": "cave/dungeon",
+  "conf": "med",
+  "offset": [
+   18,
+   1
+  ],
+  "cdim": [
+   30,
+   18
+  ],
+  "odim": [
+   66,
+   33
+  ],
+  "area_ratio": 4.03,
+  "compared": 540,
+  "uncovered": 0,
+  "hard": 165,
+  "cosmetic": 2,
+  "pct": 30.6,
+  "cats": {
+   "walk<->wall": 162,
+   "path/ground": 3
+  },
+  "art": 7,
+  "art_kinds": {
+   "SOLID-LOOKING WALKABLE": 7
+  },
+  "trusted": false,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 3,
+   "hidden": 1,
+   "trainers": 2,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 162,
+  "rival": 194
+ },
+ {
+  "ours": "MahoganyHideout_B2F",
+  "crystal": "TeamRocketBaseB2F",
+  "candidates": 1,
+  "kind": "cave/dungeon",
+  "conf": "med",
+  "offset": [
+   0,
+   7
+  ],
+  "cdim": [
+   30,
+   18
+  ],
+  "odim": [
+   38,
+   30
+  ],
+  "area_ratio": 2.11,
+  "compared": 540,
+  "uncovered": 0,
+  "hard": 157,
+  "cosmetic": 1,
+  "pct": 29.1,
+  "cats": {
+   "walk<->wall": 153,
+   "path/ground": 4
+  },
+  "art": 0,
+  "art_kinds": {},
+  "trusted": true,
+  "ambiguous": true,
+  "crystal_counts": {
+   "balls": 1,
+   "hidden": 1,
+   "trainers": 3,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "large",
+  "gameplay": [
+   "Crystal-walkable area blocked in ours: 43 cells (x1-28 y1-6, Crystal coords)",
+   "Crystal-walkable area blocked in ours: 28 cells (x1-22 y13-15, Crystal coords)",
+   "Crystal-walkable area blocked in ours: 18 cells (x24-27 y11-16, Crystal coords)",
+   "extra walkable area in ours not in Crystal: 10 cells (x26-29 y11-17)",
+   "extra walkable area in ours not in Crystal: 9 cells (x8-16 y15-15)",
+   "Crystal trainer SPRITE_ROCKET at (25,13) lands on a blocked/unreachable cell in ours (rock)",
+   "Crystal trainer SPRITE_ROCKET at (4,1) lands on a blocked/unreachable cell in ours (rock)"
+  ],
+  "cost": 153,
+  "rival": 163
+ },
+ {
+  "ours": "MahoganyHideout_B3F",
+  "crystal": "TeamRocketBaseB3F",
+  "candidates": 1,
+  "kind": "cave/dungeon",
+  "conf": "med",
+  "offset": [
+   6,
+   1
+  ],
+  "cdim": [
+   30,
+   18
+  ],
+  "odim": [
+   36,
+   22
+  ],
+  "area_ratio": 1.47,
+  "compared": 540,
+  "uncovered": 0,
+  "hard": 231,
+  "cosmetic": 1,
+  "pct": 42.8,
+  "cats": {
+   "walk<->wall": 228,
+   "path/ground": 3
+  },
+  "art": 1,
+  "art_kinds": {
+   "SOLID-LOOKING WALKABLE": 1
+  },
+  "trusted": false,
+  "ambiguous": true,
+  "crystal_counts": {
+   "balls": 5,
+   "hidden": 0,
+   "trainers": 4,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 228,
+  "rival": 229
+ },
+ {
+  "ours": "MahoganyTown_Gym",
+  "crystal": "MahoganyGym",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "high",
+  "offset": [
+   5,
+   0
+  ],
+  "cdim": [
+   10,
+   18
+  ],
+  "odim": [
+   25,
+   30
+  ],
+  "area_ratio": 4.17,
+  "compared": 180,
+  "uncovered": 0,
+  "hard": 33,
+  "cosmetic": 0,
+  "pct": 18.3,
+  "cats": {
+   "walk<->wall": 33
+  },
+  "art": 511,
+  "art_kinds": {
+   "WATER MISMATCH": 503,
+   "TREE FRAGMENT": 8
+  },
+  "trusted": false,
+  "ambiguous": true,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 5,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 5,
+   "ledge_cells": 0
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 33,
+  "rival": 33
+ },
+ {
+  "ours": "MahoganyTown_House1",
+  "crystal": "MahoganyRedGyaradosSpeechHouse",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "med",
+  "offset": [
+   2,
+   1
+  ],
+  "cdim": [
+   8,
+   8
+  ],
+  "odim": [
+   13,
+   10
+  ],
+  "area_ratio": 2.03,
+  "compared": 64,
+  "uncovered": 0,
+  "hard": 8,
+  "cosmetic": 1,
+  "pct": 12.5,
+  "cats": {
+   "walk<->wall": 8
+  },
+  "art": 16,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 6,
+   "WATER MISMATCH": 2,
+   "TREE FRAGMENT": 8
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "small",
+  "gameplay": [],
+  "cost": 8,
+  "rival": 24
+ },
+ {
+  "ours": "MahoganyTown_PokemonCenter",
+  "crystal": "MahoganyPokecenter1F",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "high",
+  "offset": [
+   4,
+   1
+  ],
+  "cdim": [
+   10,
+   8
+  ],
+  "odim": [
+   16,
+   10
+  ],
+  "area_ratio": 2.0,
+  "compared": 80,
+  "uncovered": 0,
+  "hard": 7,
+  "cosmetic": 0,
+  "pct": 8.8,
+  "cats": {
+   "walk<->wall": 7
+  },
+  "art": 10,
+  "art_kinds": {
+   "WATER MISMATCH": 2,
+   "TREE FRAGMENT": 8
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "small",
+  "gameplay": [],
+  "cost": 7,
+  "rival": 17
+ },
+ {
+  "ours": "MahoganyTown_Shop",
+  "crystal": "MahoganyMart1F",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "high",
+  "offset": [
+   1,
+   2
+  ],
+  "cdim": [
+   8,
+   8
+  ],
+  "odim": [
+   10,
+   12
+  ],
+  "area_ratio": 1.88,
+  "compared": 64,
+  "uncovered": 0,
+  "hard": 10,
+  "cosmetic": 0,
+  "pct": 15.6,
+  "cats": {
+   "walk<->wall": 10
+  },
+  "art": 34,
+  "art_kinds": {
+   "SOLID-LOOKING WALKABLE": 19,
+   "TREE FRAGMENT": 8,
+   "SEAM": 7
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "small",
+  "gameplay": [],
+  "cost": 10,
+  "rival": null
+ },
+ {
+  "ours": "Mahoganytown",
+  "crystal": "MahoganyTown",
+  "candidates": 1,
+  "kind": "outdoor",
+  "conf": "high",
+  "offset": [
+   24,
+   5
+  ],
+  "cdim": [
+   20,
+   18
+  ],
+  "odim": [
+   44,
+   28
+  ],
+  "area_ratio": 3.42,
+  "compared": 360,
+  "uncovered": 0,
+  "hard": 144,
+  "cosmetic": 48,
+  "pct": 40.0,
+  "cats": {
+   "walk<->wall": 110,
+   "water": 1,
+   "ledge": 15,
+   "path/ground": 18
+  },
+  "art": 54,
+  "art_kinds": {
+   "SOLID-LOOKING WALKABLE": 35,
+   "WATER MISMATCH": 1,
+   "TREE FRAGMENT": 16,
+   "SEAM": 2
+  },
+  "trusted": false,
+  "ambiguous": true,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 13
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 14
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 126,
+  "rival": 133
+ },
+ {
+  "ours": "MtMortar_1F_North",
+  "crystal": "MountMortar1FOutside",
+  "candidates": 1,
+  "kind": "cave/dungeon",
+  "conf": "low",
+  "offset": [
+   0,
+   0
+  ],
+  "cdim": [
+   40,
+   36
+  ],
+  "odim": [
+   40,
+   50
+  ],
+  "area_ratio": 1.39,
+  "compared": 1440,
+  "uncovered": 0,
+  "hard": 749,
+  "cosmetic": 0,
+  "pct": 52.0,
+  "cats": {
+   "walk<->wall": 415,
+   "water": 316,
+   "path/ground": 2,
+   "ledge": 16
+  },
+  "art": 425,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 416,
+   "SOLID-LOOKING WALKABLE": 9
+  },
+  "trusted": false,
+  "ambiguous": true,
+  "crystal_counts": {
+   "balls": 2,
+   "hidden": 1,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 7,
+   "hidden": 1,
+   "trainers": 2,
+   "ledge_cells": 20
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 747,
+  "rival": 748
+ },
+ {
+  "ours": "MtMortar_1F_South",
+  "crystal": "MountMortar1FInside",
+  "candidates": 1,
+  "kind": "cave/dungeon",
+  "conf": "low",
+  "offset": [
+   32,
+   0
+  ],
+  "cdim": [
+   40,
+   54
+  ],
+  "odim": [
+   72,
+   54
+  ],
+  "area_ratio": 1.8,
+  "compared": 2160,
+  "uncovered": 0,
+  "hard": 890,
+  "cosmetic": 0,
+  "pct": 41.2,
+  "cats": {
+   "walk<->wall": 713,
+   "ledge": 18,
+   "water": 158,
+   "path/ground": 1
+  },
+  "art": 789,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 786,
+   "SOLID-LOOKING WALKABLE": 3
+  },
+  "trusted": false,
+  "ambiguous": true,
+  "crystal_counts": {
+   "balls": 7,
+   "hidden": 1,
+   "trainers": 2,
+   "ledge_cells": 18
+  },
+  "our_counts": {
+   "balls": 2,
+   "hidden": 1,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 889,
+  "rival": 917
+ },
+ {
+  "ours": "MtMortar_2F",
+  "crystal": "MountMortar2FInside",
+  "candidates": 1,
+  "kind": "cave/dungeon",
+  "conf": "med",
+  "offset": [
+   0,
+   4
+  ],
+  "cdim": [
+   40,
+   36
+  ],
+  "odim": [
+   40,
+   40
+  ],
+  "area_ratio": 1.11,
+  "compared": 1440,
+  "uncovered": 0,
+  "hard": 133,
+  "cosmetic": 0,
+  "pct": 9.2,
+  "cats": {
+   "walk<->wall": 129,
+   "ledge": 4
+  },
+  "art": 383,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 378,
+   "SOLID-LOOKING WALKABLE": 5
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 6,
+   "hidden": 1,
+   "trainers": 1,
+   "ledge_cells": 4
+  },
+  "our_counts": {
+   "balls": 6,
+   "hidden": 1,
+   "trainers": 1,
+   "ledge_cells": 0
+  },
+  "band": "large",
+  "gameplay": [
+   "extra walkable area in ours not in Crystal: 38 cells (x0-6 y10-16)",
+   "extra walkable area in ours not in Crystal: 18 cells (x1-6 y24-26)",
+   "extra walkable area in ours not in Crystal: 16 cells (x31-34 y10-14)",
+   "extra walkable area in ours not in Crystal: 12 cells (x19-22 y24-26)",
+   "extra walkable area in ours not in Crystal: 6 cells (x17-22 y16-16)",
+   "extra walkable area in ours not in Crystal: 6 cells (x27-28 y28-30)",
+   "extra walkable area in ours not in Crystal: 6 cells (x27-28 y14-16)",
+   "extra walkable area in ours not in Crystal: 6 cells (x11-16 y24-24)",
+   "extra walkable area in ours not in Crystal: 6 cells (x37-38 y20-22)",
+   "extra walkable area in ours not in Crystal: 6 cells (x13-18 y4-4)",
+   "missing ledge cells (Crystal hop that ours lacks): 4 (x10-31 y7-25)"
+  ],
+  "cost": 133,
+  "rival": 693
+ },
+ {
+  "ours": "MtMortar_B1F",
+  "crystal": "MountMortarB1F",
+  "candidates": 1,
+  "kind": "cave/dungeon",
+  "conf": "med",
+  "offset": [
+   0,
+   0
+  ],
+  "cdim": [
+   40,
+   36
+  ],
+  "odim": [
+   40,
+   36
+  ],
+  "area_ratio": 1.0,
+  "compared": 1440,
+  "uncovered": 0,
+  "hard": 68,
+  "cosmetic": 0,
+  "pct": 4.7,
+  "cats": {
+   "walk<->wall": 66,
+   "ledge": 2
+  },
+  "art": 89,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 86,
+   "SOLID-LOOKING WALKABLE": 3
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 5,
+   "hidden": 1,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 6,
+   "hidden": 1,
+   "trainers": 0,
+   "ledge_cells": 2
+  },
+  "band": "medium",
+  "gameplay": [
+   "extra walkable area in ours not in Crystal: 44 cells (x17-24 y14-24)",
+   "extra ledge cells in ours: 2 (x21-21 y32-33)"
+  ],
+  "cost": 68,
+  "rival": null
+ },
+ {
+  "ours": "MtSilver_1F_ItemRoom",
+  "crystal": "SilverCaveItemRooms",
+  "candidates": 1,
+  "kind": "cave/dungeon",
+  "conf": "low",
+  "offset": [
+   0,
+   0
+  ],
+  "cdim": [
+   20,
+   18
+  ],
+  "odim": [
+   20,
+   20
+  ],
+  "area_ratio": 1.11,
+  "compared": 360,
+  "uncovered": 0,
+  "hard": 84,
+  "cosmetic": 0,
+  "pct": 23.3,
+  "cats": {
+   "walk<->wall": 83,
+   "path/ground": 1
+  },
+  "art": 4,
+  "art_kinds": {
+   "SOLID-LOOKING WALKABLE": 4
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 2,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 3,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "medium",
+  "gameplay": [
+   "Crystal-walkable area blocked in ours: 38 cells (x4-17 y10-15, Crystal coords)",
+   "Crystal-walkable area blocked in ours: 24 cells (x4-15 y2-3, Crystal coords)",
+   "extra walkable area in ours not in Crystal: 21 cells (x7-12 y6-9)",
+   "Crystal item ball SPRITE_POKE_BALL SilverCaveItemRoomsMaxRevive at (6,3) lands on a blocked/unreachable cell in ours (rock)",
+   "Crystal item ball SPRITE_POKE_BALL SilverCaveItemRoomsFullRestore at (15,11) lands on a blocked/unreachable cell in ours (rock)"
+  ],
+  "cost": 83,
+  "rival": null
+ },
+ {
+  "ours": "MtSilver_1F_WaterfallRoom",
+  "crystal": "SilverCaveRoom1",
+  "candidates": 1,
+  "kind": "cave/dungeon",
+  "conf": "low",
+  "offset": [
+   34,
+   6
+  ],
+  "cdim": [
+   20,
+   36
+  ],
+  "odim": [
+   60,
+   50
+  ],
+  "area_ratio": 4.17,
+  "compared": 720,
+  "uncovered": 0,
+  "hard": 369,
+  "cosmetic": 0,
+  "pct": 51.2,
+  "cats": {
+   "walk<->wall": 293,
+   "path/ground": 3,
+   "ledge": 27,
+   "water": 46
+  },
+  "art": 40,
+  "art_kinds": {
+   "SOLID-LOOKING WALKABLE": 40
+  },
+  "trusted": false,
+  "ambiguous": true,
+  "crystal_counts": {
+   "balls": 4,
+   "hidden": 2,
+   "trainers": 0,
+   "ledge_cells": 29
+  },
+  "our_counts": {
+   "balls": 4,
+   "hidden": 2,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 366,
+  "rival": 376
+ },
+ {
+  "ours": "MtSilver_2F",
+  "crystal": "SilverCaveRoom2",
+  "candidates": 1,
+  "kind": "cave/dungeon",
+  "conf": "low",
+  "offset": [
+   15,
+   11
+  ],
+  "cdim": [
+   30,
+   36
+  ],
+  "odim": [
+   51,
+   51
+  ],
+  "area_ratio": 2.41,
+  "compared": 1080,
+  "uncovered": 0,
+  "hard": 470,
+  "cosmetic": 0,
+  "pct": 43.5,
+  "cats": {
+   "walk<->wall": 242,
+   "water": 220,
+   "path/ground": 8
+  },
+  "art": 18,
+  "art_kinds": {
+   "SOLID-LOOKING WALKABLE": 18
+  },
+  "trusted": false,
+  "ambiguous": true,
+  "crystal_counts": {
+   "balls": 3,
+   "hidden": 1,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 3,
+   "hidden": 1,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 462,
+  "rival": 465
+ },
+ {
+  "ours": "MtSilver_3F",
+  "crystal": "SilverCaveRoom3",
+  "candidates": 1,
+  "kind": "cave/dungeon",
+  "conf": "low",
+  "offset": [
+   23,
+   -1
+  ],
+  "cdim": [
+   20,
+   36
+  ],
+  "odim": [
+   55,
+   25
+  ],
+  "area_ratio": 1.91,
+  "compared": 500,
+  "uncovered": 220,
+  "hard": 71,
+  "cosmetic": 0,
+  "pct": 14.2,
+  "cats": {
+   "walk<->wall": 70,
+   "path/ground": 1
+  },
+  "art": 472,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 465,
+   "SOLID-LOOKING WALKABLE": 7
+  },
+  "trusted": true,
+  "ambiguous": true,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "medium",
+  "gameplay": [
+   "Crystal-walkable area blocked in ours: 25 cells (x7-12 y9-13, Crystal coords)",
+   "Crystal-walkable area blocked in ours: 18 cells (x9-10 y17-25, Crystal coords)",
+   "extra walkable area in ours not in Crystal: 19 cells (x0-6 y14-16)"
+  ],
+  "cost": 290,
+  "rival": 292
+ },
+ {
+  "ours": "MtSilver_Outside",
+  "crystal": "SilverCaveOutside",
+  "candidates": 1,
+  "kind": "outdoor",
+  "conf": "high",
+  "offset": [
+   1,
+   0
+  ],
+  "cdim": [
+   40,
+   36
+  ],
+  "odim": [
+   44,
+   36
+  ],
+  "area_ratio": 1.1,
+  "compared": 1440,
+  "uncovered": 0,
+  "hard": 601,
+  "cosmetic": 66,
+  "pct": 41.7,
+  "cats": {
+   "walk<->wall": 384,
+   "path/ground": 23,
+   "tall grass": 75,
+   "ledge": 58,
+   "water": 61
+  },
+  "art": 92,
+  "art_kinds": {
+   "SOLID-LOOKING WALKABLE": 82,
+   "WALKABLE-LOOKING BLOCKED": 2,
+   "SEAM": 8
+  },
+  "trusted": false,
+  "ambiguous": true,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 1,
+   "trainers": 0,
+   "ledge_cells": 35
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 24
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 503,
+  "rival": 506
+ },
+ {
+  "ours": "MtSilver_PokemonCenter",
+  "crystal": "SilverCavePokecenter1F",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "high",
+  "offset": [
+   4,
+   1
+  ],
+  "cdim": [
+   10,
+   8
+  ],
+  "odim": [
+   16,
+   10
+  ],
+  "area_ratio": 2.0,
+  "compared": 80,
+  "uncovered": 0,
+  "hard": 7,
+  "cosmetic": 0,
+  "pct": 8.8,
+  "cats": {
+   "walk<->wall": 7
+  },
+  "art": 2,
+  "art_kinds": {
+   "WATER MISMATCH": 2
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "small",
+  "gameplay": [],
+  "cost": 7,
+  "rival": 17
+ },
+ {
+  "ours": "NationalPark_BugContest",
+  "crystal": "NationalParkBugContest",
+  "candidates": 1,
+  "kind": "outdoor",
+  "conf": "high",
+  "offset": [
+   4,
+   2
+  ],
+  "cdim": [
+   40,
+   54
+  ],
+  "odim": [
+   48,
+   56
+  ],
+  "area_ratio": 1.24,
+  "compared": 2160,
+  "uncovered": 0,
+  "hard": 498,
+  "cosmetic": 289,
+  "pct": 23.1,
+  "cats": {
+   "walk<->wall": 231,
+   "path/ground": 79,
+   "tall grass": 187,
+   "water": 1
+  },
+  "art": 679,
+  "art_kinds": {
+   "SOLID-LOOKING WALKABLE": 50,
+   "WALKABLE-LOOKING BLOCKED": 197,
+   "WATER MISMATCH": 72,
+   "TREE FRAGMENT": 360
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 2,
+   "hidden": 1,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "large",
+  "gameplay": [
+   "Crystal-walkable area blocked in ours: 40 cells (x0-3 y26-43, Crystal coords)",
+   "Crystal-walkable area blocked in ours: 14 cells (x11-18 y13-19, Crystal coords)",
+   "Crystal-walkable area blocked in ours: 11 cells (x6-13 y38-40, Crystal coords)",
+   "Crystal-walkable area blocked in ours: 6 cells (x10-13 y34-35, Crystal coords)",
+   "Crystal-walkable area blocked in ours: 6 cells (x6-9 y32-33, Crystal coords)",
+   "extra walkable area in ours not in Crystal: 18 cells (x8-23 y3-5)",
+   "extra walkable area in ours not in Crystal: 14 cells (x1-1 y12-25)",
+   "extra walkable area in ours not in Crystal: 12 cells (x34-36 y15-18)",
+   "extra walkable area in ours not in Crystal: 8 cells (x14-15 y34-39)",
+   "extra walkable area in ours not in Crystal: 7 cells (x7-7 y41-47)",
+   "Crystal item ball SPRITE_POKE_BALL NationalParkBugContestParlyzHeal at (35,12) lands on a blocked/unreachable cell in ours (rock)",
+   "Crystal item ball SPRITE_POKE_BALL NationalParkBugContestTMDig at (1,43) lands on a blocked/unreachable cell in ours (tree)"
+  ],
+  "cost": 232,
+  "rival": 386
+ },
+ {
+  "ours": "NationalPark_Normal",
+  "crystal": "NationalPark",
+  "candidates": 1,
+  "kind": "outdoor",
+  "conf": "high",
+  "offset": [
+   4,
+   2
+  ],
+  "cdim": [
+   40,
+   54
+  ],
+  "odim": [
+   48,
+   56
+  ],
+  "area_ratio": 1.24,
+  "compared": 2160,
+  "uncovered": 0,
+  "hard": 540,
+  "cosmetic": 236,
+  "pct": 25.0,
+  "cats": {
+   "walk<->wall": 267,
+   "path/ground": 79,
+   "tall grass": 193,
+   "water": 1
+  },
+  "art": 678,
+  "art_kinds": {
+   "SOLID-LOOKING WALKABLE": 49,
+   "WALKABLE-LOOKING BLOCKED": 197,
+   "WATER MISMATCH": 72,
+   "TREE FRAGMENT": 360
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 2,
+   "hidden": 1,
+   "trainers": 4,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 2,
+   "hidden": 1,
+   "trainers": 4,
+   "ledge_cells": 0
+  },
+  "band": "large",
+  "gameplay": [
+   "Crystal-walkable area blocked in ours: 22 cells (x0-1 y30-43, Crystal coords)",
+   "Crystal-walkable area blocked in ours: 14 cells (x11-18 y13-19, Crystal coords)",
+   "Crystal-walkable area blocked in ours: 11 cells (x6-13 y38-40, Crystal coords)",
+   "Crystal-walkable area blocked in ours: 7 cells (x0-3 y26-29, Crystal coords)",
+   "Crystal-walkable area blocked in ours: 6 cells (x10-13 y34-35, Crystal coords)",
+   "Crystal-walkable area blocked in ours: 6 cells (x6-9 y32-33, Crystal coords)",
+   "extra walkable area in ours not in Crystal: 36 cells (x0-25 y0-8)",
+   "extra walkable area in ours not in Crystal: 18 cells (x8-23 y3-5)",
+   "extra walkable area in ours not in Crystal: 14 cells (x1-1 y12-25)",
+   "extra walkable area in ours not in Crystal: 12 cells (x34-36 y15-18)",
+   "extra walkable area in ours not in Crystal: 8 cells (x14-15 y34-39)",
+   "extra walkable area in ours not in Crystal: 7 cells (x7-7 y41-47)",
+   "extra walkable area in ours not in Crystal: 6 cells (x26-29 y2-3)",
+   "Crystal item ball SPRITE_POKE_BALL NationalParkTMDig at (1,43) lands on a blocked/unreachable cell in ours (tree)"
+  ],
+  "cost": 268,
+  "rival": 438
+ },
+ {
+  "ours": "NewBarkTown",
+  "crystal": "NewBarkTown",
+  "candidates": 1,
+  "kind": "outdoor",
+  "conf": "exact",
+  "offset": [
+   7,
+   5
+  ],
+  "cdim": [
+   20,
+   18
+  ],
+  "odim": [
+   30,
+   39
+  ],
+  "area_ratio": 3.25,
+  "compared": 360,
+  "uncovered": 0,
+  "hard": 212,
+  "cosmetic": 36,
+  "pct": 58.9,
+  "cats": {
+   "walk<->wall": 97,
+   "path/ground": 115
+  },
+  "art": 136,
+  "art_kinds": {
+   "SOLID-LOOKING WALKABLE": 26,
+   "WALKABLE-LOOKING BLOCKED": 29,
+   "WATER MISMATCH": 5,
+   "TREE FRAGMENT": 76
+  },
+  "trusted": false,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 97,
+  "rival": 108
+ },
+ {
+  "ours": "NewBarkTown_House1",
+  "crystal": "PlayersNeighborsHouse",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "med",
+  "offset": [
+   3,
+   1
+  ],
+  "cdim": [
+   8,
+   8
+  ],
+  "odim": [
+   13,
+   10
+  ],
+  "area_ratio": 2.03,
+  "compared": 64,
+  "uncovered": 0,
+  "hard": 7,
+  "cosmetic": 2,
+  "pct": 10.9,
+  "cats": {
+   "walk<->wall": 7
+  },
+  "art": 10,
+  "art_kinds": {
+   "WATER MISMATCH": 2,
+   "TREE FRAGMENT": 8
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "small",
+  "gameplay": [],
+  "cost": 7,
+  "rival": 15
+ },
+ {
+  "ours": "NewBarkTown_House2",
+  "crystal": "ElmsHouse",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "med",
+  "offset": [
+   2,
+   1
+  ],
+  "cdim": [
+   8,
+   8
+  ],
+  "odim": [
+   13,
+   10
+  ],
+  "area_ratio": 2.03,
+  "compared": 64,
+  "uncovered": 0,
+  "hard": 5,
+  "cosmetic": 1,
+  "pct": 7.8,
+  "cats": {
+   "walk<->wall": 5
+  },
+  "art": 16,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 6,
+   "WATER MISMATCH": 2,
+   "TREE FRAGMENT": 8
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "small",
+  "gameplay": [],
+  "cost": 5,
+  "rival": 23
+ },
+ {
+  "ours": "NewBarkTown_Lab",
+  "crystal": "ElmsLab",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "high",
+  "offset": [
+   2,
+   1
+  ],
+  "cdim": [
+   10,
+   12
+  ],
+  "odim": [
+   40,
+   14
+  ],
+  "area_ratio": 4.67,
+  "compared": 120,
+  "uncovered": 0,
+  "hard": 24,
+  "cosmetic": 0,
+  "pct": 20.0,
+  "cats": {
+   "walk<->wall": 24
+  },
+  "art": 6,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 6
+  },
+  "trusted": false,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 24,
+  "rival": 44
+ },
+ {
+  "ours": "NewBarkTown_PlayersHouse_1F",
+  "crystal": "PlayersHouse1F",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "high",
+  "offset": [
+   1,
+   1
+  ],
+  "cdim": [
+   10,
+   8
+  ],
+  "odim": [
+   17,
+   10
+  ],
+  "area_ratio": 2.12,
+  "compared": 80,
+  "uncovered": 0,
+  "hard": 9,
+  "cosmetic": 0,
+  "pct": 11.2,
+  "cats": {
+   "walk<->wall": 9
+  },
+  "art": 25,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 12,
+   "WATER MISMATCH": 2,
+   "TREE FRAGMENT": 8,
+   "SEAM": 3
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "small",
+  "gameplay": [],
+  "cost": 9,
+  "rival": 26
+ },
+ {
+  "ours": "NewBarkTown_PlayersHouse_2F",
+  "crystal": "PlayersHouse2F",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "high",
+  "offset": [
+   3,
+   2
+  ],
+  "cdim": [
+   8,
+   6
+  ],
+  "odim": [
+   11,
+   9
+  ],
+  "area_ratio": 2.06,
+  "compared": 48,
+  "uncovered": 0,
+  "hard": 8,
+  "cosmetic": 0,
+  "pct": 16.7,
+  "cats": {
+   "walk<->wall": 8
+  },
+  "art": 24,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 6,
+   "WATER MISMATCH": 2,
+   "SEAM": 16
+  },
+  "trusted": true,
+  "ambiguous": true,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "small",
+  "gameplay": [],
+  "cost": 8,
+  "rival": 9
+ },
+ {
+  "ours": "OlivineCity",
+  "crystal": "OlivineCity",
+  "candidates": 1,
+  "kind": "outdoor",
+  "conf": "exact",
+  "offset": [
+   12,
+   31
+  ],
+  "cdim": [
+   40,
+   36
+  ],
+  "odim": [
+   52,
+   72
+  ],
+  "area_ratio": 2.6,
+  "compared": 1440,
+  "uncovered": 0,
+  "hard": 498,
+  "cosmetic": 138,
+  "pct": 34.6,
+  "cats": {
+   "walk<->wall": 275,
+   "path/ground": 18,
+   "water": 205
+  },
+  "art": 194,
+  "art_kinds": {
+   "SOLID-LOOKING WALKABLE": 29,
+   "WALKABLE-LOOKING BLOCKED": 15,
+   "WATER MISMATCH": 51,
+   "TREE FRAGMENT": 99
+  },
+  "trusted": false,
+  "ambiguous": true,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 480,
+  "rival": 503
+ },
+ {
+  "ours": "OlivineCity_Cafe",
+  "crystal": "OlivineCafe",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "high",
+  "offset": [
+   0,
+   1
+  ],
+  "cdim": [
+   8,
+   8
+  ],
+  "odim": [
+   8,
+   10
+  ],
+  "area_ratio": 1.25,
+  "compared": 64,
+  "uncovered": 0,
+  "hard": 3,
+  "cosmetic": 7,
+  "pct": 4.7,
+  "cats": {
+   "walk<->wall": 3
+  },
+  "art": 9,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 1,
+   "TREE FRAGMENT": 8
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "small",
+  "gameplay": [],
+  "cost": 3,
+  "rival": null
+ },
+ {
+  "ours": "OlivineCity_Gym",
+  "crystal": "OlivineGym",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "high",
+  "offset": [
+   3,
+   0
+  ],
+  "cdim": [
+   10,
+   16
+  ],
+  "odim": [
+   17,
+   22
+  ],
+  "area_ratio": 2.34,
+  "compared": 160,
+  "uncovered": 0,
+  "hard": 49,
+  "cosmetic": 0,
+  "pct": 30.6,
+  "cats": {
+   "walk<->wall": 49
+  },
+  "art": 8,
+  "art_kinds": {
+   "TREE FRAGMENT": 8
+  },
+  "trusted": false,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 49,
+  "rival": 61
+ },
+ {
+  "ours": "OlivineCity_House1",
+  "crystal": "OlivineTimsHouse",
+  "candidates": 4,
+  "kind": "interior",
+  "conf": "low",
+  "offset": [
+   2,
+   1
+  ],
+  "cdim": [
+   8,
+   8
+  ],
+  "odim": [
+   13,
+   10
+  ],
+  "area_ratio": 2.03,
+  "compared": 64,
+  "uncovered": 0,
+  "hard": 8,
+  "cosmetic": 1,
+  "pct": 12.5,
+  "cats": {
+   "walk<->wall": 8
+  },
+  "art": 16,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 6,
+   "WATER MISMATCH": 2,
+   "TREE FRAGMENT": 8
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "small",
+  "gameplay": [],
+  "cost": 8,
+  "rival": 24
+ },
+ {
+  "ours": "OlivineCity_House2",
+  "crystal": "OlivineTimsHouse",
+  "candidates": 4,
+  "kind": "interior",
+  "conf": "low",
+  "offset": [
+   3,
+   1
+  ],
+  "cdim": [
+   8,
+   8
+  ],
+  "odim": [
+   13,
+   10
+  ],
+  "area_ratio": 2.03,
+  "compared": 64,
+  "uncovered": 0,
+  "hard": 7,
+  "cosmetic": 2,
+  "pct": 10.9,
+  "cats": {
+   "walk<->wall": 7
+  },
+  "art": 10,
+  "art_kinds": {
+   "WATER MISMATCH": 2,
+   "TREE FRAGMENT": 8
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "small",
+  "gameplay": [],
+  "cost": 7,
+  "rival": 15
+ },
+ {
+  "ours": "OlivineCity_House3",
+  "crystal": "OlivineTimsHouse",
+  "candidates": 4,
+  "kind": "interior",
+  "conf": "low",
+  "offset": [
+   2,
+   1
+  ],
+  "cdim": [
+   8,
+   8
+  ],
+  "odim": [
+   13,
+   10
+  ],
+  "area_ratio": 2.03,
+  "compared": 64,
+  "uncovered": 0,
+  "hard": 8,
+  "cosmetic": 1,
+  "pct": 12.5,
+  "cats": {
+   "walk<->wall": 8
+  },
+  "art": 16,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 6,
+   "WATER MISMATCH": 2,
+   "TREE FRAGMENT": 8
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "small",
+  "gameplay": [],
+  "cost": 8,
+  "rival": 24
+ },
+ {
+  "ours": "OlivineCity_Lighthouse",
+  "crystal": "OlivineLighthouse2F",
+  "candidates": 6,
+  "kind": "cave/dungeon",
+  "conf": "low",
+  "offset": [
+   33,
+   1
+  ],
+  "cdim": [
+   20,
+   18
+  ],
+  "odim": [
+   170,
+   20
+  ],
+  "area_ratio": 9.44,
+  "compared": 360,
+  "uncovered": 0,
+  "hard": 58,
+  "cosmetic": 47,
+  "pct": 16.1,
+  "cats": {
+   "walk<->wall": 55,
+   "path/ground": 3
+  },
+  "art": 1736,
+  "art_kinds": {
+   "WATER MISMATCH": 684,
+   "WALKABLE-LOOKING BLOCKED": 230,
+   "SOLID-LOOKING WALKABLE": 809,
+   "TREE FRAGMENT": 8,
+   "SEAM": 5
+  },
+  "trusted": false,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 2,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 5,
+   "hidden": 1,
+   "trainers": 9,
+   "ledge_cells": 0
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 55,
+  "rival": 66
+ },
+ {
+  "ours": "OlivineCity_Mart",
+  "crystal": "OlivineMart",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "high",
+  "offset": [
+   2,
+   0
+  ],
+  "cdim": [
+   12,
+   8
+  ],
+  "odim": [
+   14,
+   9
+  ],
+  "area_ratio": 1.31,
+  "compared": 96,
+  "uncovered": 0,
+  "hard": 11,
+  "cosmetic": 1,
+  "pct": 11.5,
+  "cats": {
+   "walk<->wall": 11
+  },
+  "art": 37,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 2,
+   "SOLID-LOOKING WALKABLE": 26,
+   "WATER MISMATCH": 1,
+   "TREE FRAGMENT": 8
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "small",
+  "gameplay": [],
+  "cost": 11,
+  "rival": null
+ },
+ {
+  "ours": "OlivineCity_PokemonCenter",
+  "crystal": "OlivinePokecenter1F",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "high",
+  "offset": [
+   4,
+   1
+  ],
+  "cdim": [
+   10,
+   8
+  ],
+  "odim": [
+   16,
+   10
+  ],
+  "area_ratio": 2.0,
+  "compared": 80,
+  "uncovered": 0,
+  "hard": 7,
+  "cosmetic": 0,
+  "pct": 8.8,
+  "cats": {
+   "walk<->wall": 7
+  },
+  "art": 10,
+  "art_kinds": {
+   "WATER MISMATCH": 2,
+   "TREE FRAGMENT": 8
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "small",
+  "gameplay": [],
+  "cost": 7,
+  "rival": 17
+ },
+ {
+  "ours": "OlivineCity_PortInside",
+  "crystal": "OlivinePortPassage",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "low",
+  "offset": [
+   -2,
+   10
+  ],
+  "cdim": [
+   20,
+   18
+  ],
+  "odim": [
+   18,
+   28
+  ],
+  "area_ratio": 1.4,
+  "compared": 324,
+  "uncovered": 36,
+  "hard": 112,
+  "cosmetic": 0,
+  "pct": 34.6,
+  "cats": {
+   "walk<->wall": 92,
+   "water": 20
+  },
+  "art": 143,
+  "art_kinds": {
+   "WATER MISMATCH": 143
+  },
+  "trusted": false,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 148,
+  "rival": 167
+ },
+ {
+  "ours": "OlivineCity_PortOutside",
+  "crystal": "OlivinePort",
+  "candidates": 1,
+  "kind": "outdoor",
+  "conf": "med",
+  "offset": [
+   4,
+   0
+  ],
+  "cdim": [
+   20,
+   36
+  ],
+  "odim": [
+   32,
+   23
+  ],
+  "area_ratio": 1.02,
+  "compared": 460,
+  "uncovered": 260,
+  "hard": 179,
+  "cosmetic": 0,
+  "pct": 38.9,
+  "cats": {
+   "walk<->wall": 37,
+   "water": 140,
+   "path/ground": 2
+  },
+  "art": 20,
+  "art_kinds": {
+   "WATER MISMATCH": 16,
+   "SEAM": 4
+  },
+  "trusted": false,
+  "ambiguous": true,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 1,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 437,
+  "rival": 443
+ },
+ {
+  "ours": "Route26",
+  "crystal": "Route26",
+  "candidates": 1,
+  "kind": "outdoor",
+  "conf": "exact",
+  "offset": [
+   0,
+   -27
+  ],
+  "cdim": [
+   20,
+   108
+  ],
+  "odim": [
+   39,
+   81
+  ],
+  "area_ratio": 1.46,
+  "compared": 1620,
+  "uncovered": 540,
+  "hard": 818,
+  "cosmetic": 184,
+  "pct": 50.5,
+  "cats": {
+   "walk<->wall": 434,
+   "water": 218,
+   "ledge": 49,
+   "tall grass": 91,
+   "path/ground": 26
+  },
+  "art": 57,
+  "art_kinds": {
+   "WATER MISMATCH": 15,
+   "WALKABLE-LOOKING BLOCKED": 2,
+   "SOLID-LOOKING WALKABLE": 20,
+   "TREE FRAGMENT": 20
+  },
+  "trusted": false,
+  "ambiguous": true,
+  "crystal_counts": {
+   "balls": 1,
+   "hidden": 0,
+   "trainers": 6,
+   "ledge_cells": 49
+  },
+  "our_counts": {
+   "balls": 1,
+   "hidden": 0,
+   "trainers": 2,
+   "ledge_cells": 31
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 1241,
+  "rival": 1266
+ },
+ {
+  "ours": "Route26_House1",
+  "crystal": "Route26HealHouse",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "low",
+  "offset": [
+   2,
+   1
+  ],
+  "cdim": [
+   8,
+   8
+  ],
+  "odim": [
+   13,
+   10
+  ],
+  "area_ratio": 2.03,
+  "compared": 64,
+  "uncovered": 0,
+  "hard": 8,
+  "cosmetic": 1,
+  "pct": 12.5,
+  "cats": {
+   "walk<->wall": 8
+  },
+  "art": 16,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 6,
+   "WATER MISMATCH": 2,
+   "TREE FRAGMENT": 8
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "small",
+  "gameplay": [],
+  "cost": 8,
+  "rival": 24
+ },
+ {
+  "ours": "Route26_House2",
+  "crystal": "Route26HealHouse",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "low",
+  "offset": [
+   3,
+   1
+  ],
+  "cdim": [
+   8,
+   8
+  ],
+  "odim": [
+   13,
+   10
+  ],
+  "area_ratio": 2.03,
+  "compared": 64,
+  "uncovered": 0,
+  "hard": 7,
+  "cosmetic": 2,
+  "pct": 10.9,
+  "cats": {
+   "walk<->wall": 7
+  },
+  "art": 8,
+  "art_kinds": {
+   "TREE FRAGMENT": 8
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "small",
+  "gameplay": [],
+  "cost": 7,
+  "rival": 15
+ },
+ {
+  "ours": "Route27",
+  "crystal": "Route27",
+  "candidates": 1,
+  "kind": "outdoor",
+  "conf": "exact",
+  "offset": [
+   5,
+   15
+  ],
+  "cdim": [
+   80,
+   18
+  ],
+  "odim": [
+   160,
+   40
+  ],
+  "area_ratio": 4.44,
+  "compared": 1440,
+  "uncovered": 0,
+  "hard": 642,
+  "cosmetic": 106,
+  "pct": 44.6,
+  "cats": {
+   "water": 422,
+   "walk<->wall": 190,
+   "path/ground": 12,
+   "tall grass": 3,
+   "ledge": 15
+  },
+  "art": 94,
+  "art_kinds": {
+   "SOLID-LOOKING WALKABLE": 30,
+   "WATER MISMATCH": 12,
+   "TREE FRAGMENT": 52
+  },
+  "trusted": false,
+  "ambiguous": true,
+  "crystal_counts": {
+   "balls": 2,
+   "hidden": 0,
+   "trainers": 6,
+   "ledge_cells": 13
+  },
+  "our_counts": {
+   "balls": 4,
+   "hidden": 0,
+   "trainers": 7,
+   "ledge_cells": 15
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 627,
+  "rival": 647
+ },
+ {
+  "ours": "Route27_House",
+  "crystal": "Route27SandstormHouse",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "high",
+  "offset": [
+   2,
+   1
+  ],
+  "cdim": [
+   8,
+   8
+  ],
+  "odim": [
+   13,
+   10
+  ],
+  "area_ratio": 2.03,
+  "compared": 64,
+  "uncovered": 0,
+  "hard": 8,
+  "cosmetic": 1,
+  "pct": 12.5,
+  "cats": {
+   "walk<->wall": 8
+  },
+  "art": 16,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 6,
+   "WATER MISMATCH": 2,
+   "TREE FRAGMENT": 8
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "small",
+  "gameplay": [],
+  "cost": 8,
+  "rival": 24
+ },
+ {
+  "ours": "Route28",
+  "crystal": "Route28",
+  "candidates": 1,
+  "kind": "outdoor",
+  "conf": "exact",
+  "offset": [
+   0,
+   4
+  ],
+  "cdim": [
+   40,
+   18
+  ],
+  "odim": [
+   40,
+   22
+  ],
+  "area_ratio": 1.22,
+  "compared": 720,
+  "uncovered": 0,
+  "hard": 31,
+  "cosmetic": 27,
+  "pct": 4.3,
+  "cats": {
+   "walk<->wall": 24,
+   "path/ground": 6,
+   "ledge": 1
+  },
+  "art": 0,
+  "art_kinds": {},
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 1,
+   "trainers": 0,
+   "ledge_cells": 22
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 1,
+   "trainers": 0,
+   "ledge_cells": 23
+  },
+  "band": "medium",
+  "gameplay": [
+   "extra walkable area in ours not in Crystal: 16 cells (x32-35 y8-11)"
+  ],
+  "cost": 25,
+  "rival": 304
+ },
+ {
+  "ours": "Route28_House",
+  "crystal": "Route28SteelWingHouse",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "high",
+  "offset": [
+   2,
+   1
+  ],
+  "cdim": [
+   8,
+   8
+  ],
+  "odim": [
+   13,
+   10
+  ],
+  "area_ratio": 2.03,
+  "compared": 64,
+  "uncovered": 0,
+  "hard": 8,
+  "cosmetic": 1,
+  "pct": 12.5,
+  "cats": {
+   "walk<->wall": 8
+  },
+  "art": 16,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 6,
+   "WATER MISMATCH": 2,
+   "TREE FRAGMENT": 8
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "small",
+  "gameplay": [],
+  "cost": 8,
+  "rival": 24
+ },
+ {
+  "ours": "Route29",
+  "crystal": "Route29",
+  "candidates": 1,
+  "kind": "outdoor",
+  "conf": "exact",
+  "offset": [
+   8,
+   10
+  ],
+  "cdim": [
+   60,
+   18
+  ],
+  "odim": [
+   70,
+   32
+  ],
+  "area_ratio": 2.07,
+  "compared": 1080,
+  "uncovered": 0,
+  "hard": 553,
+  "cosmetic": 6,
+  "pct": 51.2,
+  "cats": {
+   "walk<->wall": 334,
+   "path/ground": 67,
+   "ledge": 66,
+   "tall grass": 86
+  },
+  "art": 201,
+  "art_kinds": {
+   "SOLID-LOOKING WALKABLE": 37,
+   "WALKABLE-LOOKING BLOCKED": 1,
+   "TREE FRAGMENT": 163
+  },
+  "trusted": false,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 1,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 33
+  },
+  "our_counts": {
+   "balls": 1,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 51
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 400,
+  "rival": 447
+ },
+ {
+  "ours": "Route30",
+  "crystal": "Route30",
+  "candidates": 1,
+  "kind": "outdoor",
+  "conf": "exact",
+  "offset": [
+   18,
+   0
+  ],
+  "cdim": [
+   20,
+   54
+  ],
+  "odim": [
+   58,
+   58
+  ],
+  "area_ratio": 3.11,
+  "compared": 1080,
+  "uncovered": 0,
+  "hard": 246,
+  "cosmetic": 109,
+  "pct": 22.8,
+  "cats": {
+   "walk<->wall": 114,
+   "path/ground": 45,
+   "tall grass": 58,
+   "ledge": 13,
+   "water": 16
+  },
+  "art": 227,
+  "art_kinds": {
+   "SOLID-LOOKING WALKABLE": 48,
+   "WALKABLE-LOOKING BLOCKED": 10,
+   "TREE FRAGMENT": 169
+  },
+  "trusted": false,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 1,
+   "hidden": 1,
+   "trainers": 3,
+   "ledge_cells": 21
+  },
+  "our_counts": {
+   "balls": 1,
+   "hidden": 1,
+   "trainers": 3,
+   "ledge_cells": 20
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 143,
+  "rival": 331
+ },
+ {
+  "ours": "Route30_House",
+  "crystal": "Route30BerryHouse",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "high",
+  "offset": [
+   2,
+   1
+  ],
+  "cdim": [
+   8,
+   8
+  ],
+  "odim": [
+   11,
+   10
+  ],
+  "area_ratio": 1.72,
+  "compared": 64,
+  "uncovered": 0,
+  "hard": 8,
+  "cosmetic": 1,
+  "pct": 12.5,
+  "cats": {
+   "walk<->wall": 8
+  },
+  "art": 16,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 6,
+   "WATER MISMATCH": 2,
+   "TREE FRAGMENT": 8
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "small",
+  "gameplay": [],
+  "cost": 8,
+  "rival": null
+ },
+ {
+  "ours": "Route30_MrPokemonsHouse",
+  "crystal": "MrPokemonsHouse",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "high",
+  "offset": [
+   0,
+   0
+  ],
+  "cdim": [
+   8,
+   8
+  ],
+  "odim": [
+   13,
+   10
+  ],
+  "area_ratio": 2.03,
+  "compared": 64,
+  "uncovered": 0,
+  "hard": 10,
+  "cosmetic": 4,
+  "pct": 15.6,
+  "cats": {
+   "walk<->wall": 10
+  },
+  "art": 11,
+  "art_kinds": {
+   "WATER MISMATCH": 10,
+   "WALKABLE-LOOKING BLOCKED": 1
+  },
+  "trusted": true,
+  "ambiguous": true,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "small",
+  "gameplay": [],
+  "cost": 10,
+  "rival": 12
+ },
+ {
+  "ours": "Route31",
+  "crystal": "Route31",
+  "candidates": 1,
+  "kind": "outdoor",
+  "conf": "exact",
+  "offset": [
+   0,
+   4
+  ],
+  "cdim": [
+   40,
+   18
+  ],
+  "odim": [
+   60,
+   23
+  ],
+  "area_ratio": 1.92,
+  "compared": 720,
+  "uncovered": 0,
+  "hard": 256,
+  "cosmetic": 44,
+  "pct": 35.6,
+  "cats": {
+   "walk<->wall": 142,
+   "water": 16,
+   "path/ground": 43,
+   "ledge": 15,
+   "tall grass": 40
+  },
+  "art": 131,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 16,
+   "WATER MISMATCH": 2,
+   "SOLID-LOOKING WALKABLE": 1,
+   "TREE FRAGMENT": 112
+  },
+  "trusted": false,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 2,
+   "hidden": 0,
+   "trainers": 1,
+   "ledge_cells": 13
+  },
+  "our_counts": {
+   "balls": 2,
+   "hidden": 0,
+   "trainers": 1,
+   "ledge_cells": 16
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 173,
+  "rival": 279
+ },
+ {
+  "ours": "Route32",
+  "crystal": "Route32",
+  "candidates": 1,
+  "kind": "outdoor",
+  "conf": "exact",
+  "offset": [
+   8,
+   1
+  ],
+  "cdim": [
+   20,
+   90
+  ],
+  "odim": [
+   42,
+   103
+  ],
+  "area_ratio": 2.4,
+  "compared": 1800,
+  "uncovered": 0,
+  "hard": 956,
+  "cosmetic": 128,
+  "pct": 53.1,
+  "cats": {
+   "walk<->wall": 461,
+   "path/ground": 112,
+   "water": 270,
+   "ledge": 8,
+   "tall grass": 105
+  },
+  "art": 261,
+  "art_kinds": {
+   "WATER MISMATCH": 82,
+   "TREE FRAGMENT": 177,
+   "SEAM": 2
+  },
+  "trusted": false,
+  "ambiguous": true,
+  "crystal_counts": {
+   "balls": 2,
+   "hidden": 2,
+   "trainers": 8,
+   "ledge_cells": 8
+  },
+  "our_counts": {
+   "balls": 5,
+   "hidden": 2,
+   "trainers": 8,
+   "ledge_cells": 7
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 739,
+  "rival": 777
+ },
+ {
+  "ours": "Route32_PokemonCenter",
+  "crystal": "Route32Pokecenter1F",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "high",
+  "offset": [
+   4,
+   1
+  ],
+  "cdim": [
+   10,
+   8
+  ],
+  "odim": [
+   16,
+   10
+  ],
+  "area_ratio": 2.0,
+  "compared": 80,
+  "uncovered": 0,
+  "hard": 7,
+  "cosmetic": 0,
+  "pct": 8.8,
+  "cats": {
+   "walk<->wall": 7
+  },
+  "art": 10,
+  "art_kinds": {
+   "WATER MISMATCH": 2,
+   "TREE FRAGMENT": 8
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "small",
+  "gameplay": [],
+  "cost": 7,
+  "rival": 17
+ },
+ {
+  "ours": "Route33",
+  "crystal": "Route33",
+  "candidates": 1,
+  "kind": "outdoor",
+  "conf": "exact",
+  "offset": [
+   16,
+   8
+  ],
+  "cdim": [
+   20,
+   18
+  ],
+  "odim": [
+   44,
+   40
+  ],
+  "area_ratio": 4.89,
+  "compared": 360,
+  "uncovered": 0,
+  "hard": 144,
+  "cosmetic": 42,
+  "pct": 40.0,
+  "cats": {
+   "walk<->wall": 108,
+   "ledge": 2,
+   "path/ground": 22,
+   "tall grass": 12
+  },
+  "art": 435,
+  "art_kinds": {
+   "WATER MISMATCH": 76,
+   "SOLID-LOOKING WALKABLE": 315,
+   "TREE FRAGMENT": 44
+  },
+  "trusted": false,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 1,
+   "ledge_cells": 6
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 1,
+   "ledge_cells": 8
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 110,
+  "rival": 137
+ },
+ {
+  "ours": "Route34",
+  "crystal": "Route34",
+  "candidates": 1,
+  "kind": "outdoor",
+  "conf": "exact",
+  "offset": [
+   16,
+   30
+  ],
+  "cdim": [
+   20,
+   54
+  ],
+  "odim": [
+   60,
+   90
+  ],
+  "area_ratio": 5.0,
+  "compared": 1080,
+  "uncovered": 0,
+  "hard": 475,
+  "cosmetic": 89,
+  "pct": 44.0,
+  "cats": {
+   "water": 114,
+   "walk<->wall": 236,
+   "tall grass": 69,
+   "path/ground": 56
+  },
+  "art": 678,
+  "art_kinds": {
+   "WATER MISMATCH": 331,
+   "WALKABLE-LOOKING BLOCKED": 57,
+   "SOLID-LOOKING WALKABLE": 2,
+   "TREE FRAGMENT": 167,
+   "SEAM": 121
+  },
+  "trusted": false,
+  "ambiguous": true,
+  "crystal_counts": {
+   "balls": 1,
+   "hidden": 2,
+   "trainers": 8,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 3,
+   "hidden": 2,
+   "trainers": 9,
+   "ledge_cells": 0
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 350,
+  "rival": 357
+ },
+ {
+  "ours": "Route34_DayCare",
+  "crystal": "DayCare",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "high",
+  "offset": [
+   2,
+   0
+  ],
+  "cdim": [
+   10,
+   8
+  ],
+  "odim": [
+   14,
+   11
+  ],
+  "area_ratio": 1.93,
+  "compared": 80,
+  "uncovered": 0,
+  "hard": 24,
+  "cosmetic": 0,
+  "pct": 30.0,
+  "cats": {
+   "walk<->wall": 24
+  },
+  "art": 22,
+  "art_kinds": {
+   "WATER MISMATCH": 12,
+   "WALKABLE-LOOKING BLOCKED": 2,
+   "TREE FRAGMENT": 8
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "medium",
+  "gameplay": [],
+  "cost": 24,
+  "rival": 43
+ },
+ {
+  "ours": "Route35",
+  "crystal": "Route35",
+  "candidates": 1,
+  "kind": "outdoor",
+  "conf": "exact",
+  "offset": [
+   15,
+   0
+  ],
+  "cdim": [
+   20,
+   36
+  ],
+  "odim": [
+   40,
+   49
+  ],
+  "area_ratio": 2.72,
+  "compared": 720,
+  "uncovered": 0,
+  "hard": 285,
+  "cosmetic": 78,
+  "pct": 39.6,
+  "cats": {
+   "walk<->wall": 149,
+   "path/ground": 47,
+   "ledge": 13,
+   "water": 72,
+   "tall grass": 4
+  },
+  "art": 114,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 40,
+   "SOLID-LOOKING WALKABLE": 32,
+   "TREE FRAGMENT": 42
+  },
+  "trusted": false,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 1,
+   "hidden": 0,
+   "trainers": 8,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 3,
+   "hidden": 0,
+   "trainers": 9,
+   "ledge_cells": 16
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 234,
+  "rival": 279
+ },
+ {
+  "ours": "Route36",
+  "crystal": "Route36",
+  "candidates": 1,
+  "kind": "outdoor",
+  "conf": "exact",
+  "offset": [
+   6,
+   12
+  ],
+  "cdim": [
+   60,
+   18
+  ],
+  "odim": [
+   66,
+   30
+  ],
+  "area_ratio": 1.83,
+  "compared": 1080,
+  "uncovered": 0,
+  "hard": 326,
+  "cosmetic": 106,
+  "pct": 30.2,
+  "cats": {
+   "walk<->wall": 240,
+   "path/ground": 67,
+   "tall grass": 16,
+   "water": 3
+  },
+  "art": 300,
+  "art_kinds": {
+   "SOLID-LOOKING WALKABLE": 95,
+   "WALKABLE-LOOKING BLOCKED": 8,
+   "WATER MISMATCH": 3,
+   "TREE FRAGMENT": 194
+  },
+  "trusted": false,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 2,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 2,
+   "ledge_cells": 0
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 243,
+  "rival": 284
+ },
+ {
+  "ours": "Route37",
+  "crystal": "Route37",
+  "candidates": 1,
+  "kind": "outdoor",
+  "conf": "exact",
+  "offset": [
+   4,
+   4
+  ],
+  "cdim": [
+   20,
+   18
+  ],
+  "odim": [
+   44,
+   30
+  ],
+  "area_ratio": 3.67,
+  "compared": 360,
+  "uncovered": 0,
+  "hard": 180,
+  "cosmetic": 21,
+  "pct": 50.0,
+  "cats": {
+   "walk<->wall": 103,
+   "tall grass": 48,
+   "ledge": 10,
+   "path/ground": 19
+  },
+  "art": 139,
+  "art_kinds": {
+   "SOLID-LOOKING WALKABLE": 18,
+   "WALKABLE-LOOKING BLOCKED": 19,
+   "TREE FRAGMENT": 102
+  },
+  "trusted": false,
+  "ambiguous": true,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 1,
+   "trainers": 3,
+   "ledge_cells": 6
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 1,
+   "trainers": 3,
+   "ledge_cells": 15
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 113,
+  "rival": 120
+ },
+ {
+  "ours": "Route38",
+  "crystal": "Route38",
+  "candidates": 1,
+  "kind": "outdoor",
+  "conf": "exact",
+  "offset": [
+   12,
+   9
+  ],
+  "cdim": [
+   40,
+   18
+  ],
+  "odim": [
+   52,
+   50
+  ],
+  "area_ratio": 3.61,
+  "compared": 720,
+  "uncovered": 0,
+  "hard": 386,
+  "cosmetic": 114,
+  "pct": 53.6,
+  "cats": {
+   "walk<->wall": 236,
+   "path/ground": 44,
+   "water": 19,
+   "tall grass": 64,
+   "ledge": 23
+  },
+  "art": 287,
+  "art_kinds": {
+   "SOLID-LOOKING WALKABLE": 176,
+   "WATER MISMATCH": 6,
+   "WALKABLE-LOOKING BLOCKED": 44,
+   "TREE FRAGMENT": 61
+  },
+  "trusted": false,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 6,
+   "ledge_cells": 19
+  },
+  "our_counts": {
+   "balls": 1,
+   "hidden": 0,
+   "trainers": 6,
+   "ledge_cells": 28
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 278,
+  "rival": 306
+ },
+ {
+  "ours": "Route39",
+  "crystal": "Route39",
+  "candidates": 1,
+  "kind": "outdoor",
+  "conf": "exact",
+  "offset": [
+   16,
+   12
+  ],
+  "cdim": [
+   20,
+   36
+  ],
+  "odim": [
+   40,
+   54
+  ],
+  "area_ratio": 3.0,
+  "compared": 720,
+  "uncovered": 0,
+  "hard": 362,
+  "cosmetic": 31,
+  "pct": 50.3,
+  "cats": {
+   "walk<->wall": 175,
+   "path/ground": 141,
+   "ledge": 38,
+   "tall grass": 8
+  },
+  "art": 503,
+  "art_kinds": {
+   "SOLID-LOOKING WALKABLE": 339,
+   "WALKABLE-LOOKING BLOCKED": 66,
+   "WATER MISMATCH": 8,
+   "TREE FRAGMENT": 90
+  },
+  "trusted": false,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 1,
+   "trainers": 4,
+   "ledge_cells": 21
+  },
+  "our_counts": {
+   "balls": 2,
+   "hidden": 1,
+   "trainers": 5,
+   "ledge_cells": 27
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 213,
+  "rival": 253
+ },
+ {
+  "ours": "Route39_Barn",
+  "crystal": "Route39Barn",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "high",
+  "offset": [
+   7,
+   1
+  ],
+  "cdim": [
+   8,
+   8
+  ],
+  "odim": [
+   17,
+   22
+  ],
+  "area_ratio": 5.84,
+  "compared": 64,
+  "uncovered": 0,
+  "hard": 17,
+  "cosmetic": 0,
+  "pct": 26.6,
+  "cats": {
+   "walk<->wall": 17
+  },
+  "art": 43,
+  "art_kinds": {
+   "SOLID-LOOKING WALKABLE": 35,
+   "TREE FRAGMENT": 8
+  },
+  "trusted": false,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 17,
+  "rival": 21
+ },
+ {
+  "ours": "Route39_FarmHouse",
+  "crystal": "Route39Farmhouse",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "high",
+  "offset": [
+   2,
+   1
+  ],
+  "cdim": [
+   8,
+   8
+  ],
+  "odim": [
+   13,
+   10
+  ],
+  "area_ratio": 2.03,
+  "compared": 64,
+  "uncovered": 0,
+  "hard": 8,
+  "cosmetic": 1,
+  "pct": 12.5,
+  "cats": {
+   "walk<->wall": 8
+  },
+  "art": 16,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 6,
+   "WATER MISMATCH": 2,
+   "TREE FRAGMENT": 8
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "small",
+  "gameplay": [],
+  "cost": 8,
+  "rival": 24
+ },
+ {
+  "ours": "Route40",
+  "crystal": "Route40",
+  "candidates": 1,
+  "kind": "outdoor",
+  "conf": "exact",
+  "offset": [
+   4,
+   9
+  ],
+  "cdim": [
+   20,
+   36
+  ],
+  "odim": [
+   34,
+   52
+  ],
+  "area_ratio": 2.46,
+  "compared": 720,
+  "uncovered": 0,
+  "hard": 46,
+  "cosmetic": 15,
+  "pct": 6.4,
+  "cats": {
+   "walk<->wall": 11,
+   "path/ground": 1,
+   "water": 34
+  },
+  "art": 68,
+  "art_kinds": {
+   "SOLID-LOOKING WALKABLE": 5,
+   "WALKABLE-LOOKING BLOCKED": 10,
+   "WATER MISMATCH": 36,
+   "TREE FRAGMENT": 17
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 1,
+   "trainers": 4,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 1,
+   "trainers": 4,
+   "ledge_cells": 0
+  },
+  "band": "medium",
+  "gameplay": [
+   "extra walkable area in ours not in Crystal: 14 cells (x0-8 y4-9)",
+   "water/land swapped: 16 cells (x16-19 y8-13)",
+   "water/land swapped: 12 cells (x2-9 y10-11)",
+   "water/land swapped: 6 cells (x0-5 y9-9)"
+  ],
+  "cost": 45,
+  "rival": 65
+ },
+ {
+  "ours": "Route41",
+  "crystal": "Route41",
+  "candidates": 1,
+  "kind": "outdoor",
+  "conf": "exact",
+  "offset": [
+   24,
+   0
+  ],
+  "cdim": [
+   50,
+   54
+  ],
+  "odim": [
+   74,
+   86
+  ],
+  "area_ratio": 2.36,
+  "compared": 2700,
+  "uncovered": 0,
+  "hard": 1125,
+  "cosmetic": 0,
+  "pct": 41.7,
+  "cats": {
+   "water": 1050,
+   "walk<->wall": 75
+  },
+  "art": 420,
+  "art_kinds": {
+   "WATER MISMATCH": 106,
+   "SOLID-LOOKING WALKABLE": 314
+  },
+  "trusted": false,
+  "ambiguous": true,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 1,
+   "trainers": 10,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 1,
+   "trainers": 10,
+   "ledge_cells": 0
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 1125,
+  "rival": 1138
+ },
+ {
+  "ours": "Route42",
+  "crystal": "Route42",
+  "candidates": 1,
+  "kind": "outdoor",
+  "conf": "exact",
+  "offset": [
+   12,
+   2
+  ],
+  "cdim": [
+   60,
+   18
+  ],
+  "odim": [
+   76,
+   26
+  ],
+  "area_ratio": 1.83,
+  "compared": 1080,
+  "uncovered": 0,
+  "hard": 448,
+  "cosmetic": 46,
+  "pct": 41.5,
+  "cats": {
+   "walk<->wall": 293,
+   "water": 116,
+   "path/ground": 39
+  },
+  "art": 180,
+  "art_kinds": {
+   "SOLID-LOOKING WALKABLE": 96,
+   "WATER MISMATCH": 7,
+   "TREE FRAGMENT": 74,
+   "SEAM": 3
+  },
+  "trusted": false,
+  "ambiguous": true,
+  "crystal_counts": {
+   "balls": 2,
+   "hidden": 1,
+   "trainers": 3,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 2,
+   "hidden": 1,
+   "trainers": 2,
+   "ledge_cells": 0
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 409,
+  "rival": 444
+ },
+ {
+  "ours": "Route43",
+  "crystal": "Route43",
+  "candidates": 1,
+  "kind": "outdoor",
+  "conf": "exact",
+  "offset": [
+   2,
+   0
+  ],
+  "cdim": [
+   20,
+   54
+  ],
+  "odim": [
+   34,
+   53
+  ],
+  "area_ratio": 1.67,
+  "compared": 1060,
+  "uncovered": 20,
+  "hard": 410,
+  "cosmetic": 61,
+  "pct": 38.7,
+  "cats": {
+   "walk<->wall": 266,
+   "tall grass": 41,
+   "path/ground": 83,
+   "water": 4,
+   "ledge": 16
+  },
+  "art": 47,
+  "art_kinds": {
+   "SOLID-LOOKING WALKABLE": 16,
+   "TREE FRAGMENT": 31
+  },
+  "trusted": false,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 1,
+   "hidden": 0,
+   "trainers": 6,
+   "ledge_cells": 8
+  },
+  "our_counts": {
+   "balls": 1,
+   "hidden": 0,
+   "trainers": 6,
+   "ledge_cells": 8
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 306,
+  "rival": 414
+ },
+ {
+  "ours": "Route44",
+  "crystal": "Route44",
+  "candidates": 1,
+  "kind": "outdoor",
+  "conf": "exact",
+  "offset": [
+   3,
+   10
+  ],
+  "cdim": [
+   60,
+   18
+  ],
+  "odim": [
+   78,
+   36
+  ],
+  "area_ratio": 2.6,
+  "compared": 1080,
+  "uncovered": 0,
+  "hard": 678,
+  "cosmetic": 85,
+  "pct": 62.8,
+  "cats": {
+   "walk<->wall": 361,
+   "path/ground": 91,
+   "water": 189,
+   "tall grass": 20,
+   "ledge": 17
+  },
+  "art": 154,
+  "art_kinds": {
+   "SOLID-LOOKING WALKABLE": 130,
+   "TREE FRAGMENT": 15,
+   "SEAM": 9
+  },
+  "trusted": false,
+  "ambiguous": true,
+  "crystal_counts": {
+   "balls": 3,
+   "hidden": 1,
+   "trainers": 7,
+   "ledge_cells": 17
+  },
+  "our_counts": {
+   "balls": 3,
+   "hidden": 1,
+   "trainers": 7,
+   "ledge_cells": 0
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 567,
+  "rival": 576
+ },
+ {
+  "ours": "Route45",
+  "crystal": "Route45",
+  "candidates": 1,
+  "kind": "outdoor",
+  "conf": "exact",
+  "offset": [
+   26,
+   6
+  ],
+  "cdim": [
+   20,
+   90
+  ],
+  "odim": [
+   46,
+   100
+  ],
+  "area_ratio": 2.56,
+  "compared": 1800,
+  "uncovered": 0,
+  "hard": 932,
+  "cosmetic": 9,
+  "pct": 51.8,
+  "cats": {
+   "walk<->wall": 598,
+   "tall grass": 142,
+   "ledge": 99,
+   "path/ground": 32,
+   "water": 61
+  },
+  "art": 854,
+  "art_kinds": {
+   "SOLID-LOOKING WALKABLE": 723,
+   "WALKABLE-LOOKING BLOCKED": 15,
+   "WATER MISMATCH": 10,
+   "TREE FRAGMENT": 32,
+   "SEAM": 74
+  },
+  "trusted": false,
+  "ambiguous": true,
+  "crystal_counts": {
+   "balls": 4,
+   "hidden": 1,
+   "trainers": 7,
+   "ledge_cells": 85
+  },
+  "our_counts": {
+   "balls": 4,
+   "hidden": 1,
+   "trainers": 8,
+   "ledge_cells": 69
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 758,
+  "rival": 763
+ },
+ {
+  "ours": "Route46",
+  "crystal": "Route46",
+  "candidates": 1,
+  "kind": "outdoor",
+  "conf": "exact",
+  "offset": [
+   2,
+   6
+  ],
+  "cdim": [
+   20,
+   36
+  ],
+  "odim": [
+   27,
+   46
+  ],
+  "area_ratio": 1.73,
+  "compared": 720,
+  "uncovered": 0,
+  "hard": 261,
+  "cosmetic": 12,
+  "pct": 36.2,
+  "cats": {
+   "walk<->wall": 170,
+   "path/ground": 61,
+   "water": 2,
+   "ledge": 20,
+   "tall grass": 8
+  },
+  "art": 154,
+  "art_kinds": {
+   "SOLID-LOOKING WALKABLE": 114,
+   "WATER MISMATCH": 2,
+   "TREE FRAGMENT": 38
+  },
+  "trusted": false,
+  "ambiguous": true,
+  "crystal_counts": {
+   "balls": 1,
+   "hidden": 0,
+   "trainers": 3,
+   "ledge_cells": 17
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 3,
+   "ledge_cells": 19
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 192,
+  "rival": 199
+ },
+ {
+  "ours": "RuinsOfAlph_B1F",
+  "crystal": "RuinsOfAlphInnerChamber",
+  "candidates": 1,
+  "kind": "cave/dungeon",
+  "conf": "low",
+  "offset": [
+   5,
+   2
+  ],
+  "cdim": [
+   20,
+   28
+  ],
+  "odim": [
+   29,
+   32
+  ],
+  "area_ratio": 1.66,
+  "compared": 560,
+  "uncovered": 0,
+  "hard": 206,
+  "cosmetic": 0,
+  "pct": 36.8,
+  "cats": {
+   "walk<->wall": 204,
+   "path/ground": 2
+  },
+  "art": 88,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 88
+  },
+  "trusted": false,
+  "ambiguous": true,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 204,
+  "rival": 210
+ },
+ {
+  "ours": "RuinsOfAlph_Lab",
+  "crystal": "RuinsOfAlphResearchCenter",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "high",
+  "offset": [
+   0,
+   0
+  ],
+  "cdim": [
+   8,
+   8
+  ],
+  "odim": [
+   10,
+   9
+  ],
+  "area_ratio": 1.41,
+  "compared": 64,
+  "uncovered": 0,
+  "hard": 9,
+  "cosmetic": 4,
+  "pct": 14.1,
+  "cats": {
+   "walk<->wall": 9
+  },
+  "art": 3,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 3
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "small",
+  "gameplay": [],
+  "cost": 9,
+  "rival": null
+ },
+ {
+  "ours": "RuinsOfAlph_Outside",
+  "crystal": "RuinsOfAlphOutside",
+  "candidates": 1,
+  "kind": "outdoor",
+  "conf": "exact",
+  "offset": [
+   22,
+   4
+  ],
+  "cdim": [
+   20,
+   36
+  ],
+  "odim": [
+   46,
+   48
+  ],
+  "area_ratio": 3.07,
+  "compared": 720,
+  "uncovered": 0,
+  "hard": 358,
+  "cosmetic": 101,
+  "pct": 49.7,
+  "cats": {
+   "walk<->wall": 205,
+   "water": 93,
+   "path/ground": 45,
+   "ledge": 5,
+   "tall grass": 10
+  },
+  "art": 192,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 13,
+   "SOLID-LOOKING WALKABLE": 12,
+   "TREE FRAGMENT": 129,
+   "SEAM": 38
+  },
+  "trusted": false,
+  "ambiguous": true,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 1,
+   "ledge_cells": 20
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 2,
+   "ledge_cells": 25
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 303,
+  "rival": 318
+ },
+ {
+  "ours": "RuinsOfAlph_PuzzleAndRewardChambers",
+  "crystal": "RuinsOfAlphKabutoChamber",
+  "candidates": 4,
+  "kind": "cave/dungeon",
+  "conf": "low",
+  "offset": [
+   0,
+   1
+  ],
+  "cdim": [
+   8,
+   10
+  ],
+  "odim": [
+   26,
+   68
+  ],
+  "area_ratio": 22.1,
+  "compared": 80,
+  "uncovered": 0,
+  "hard": 20,
+  "cosmetic": 0,
+  "pct": 25.0,
+  "cats": {
+   "walk<->wall": 19,
+   "path/ground": 1
+  },
+  "art": 0,
+  "art_kinds": {},
+  "trusted": false,
+  "ambiguous": true,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 16,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 19,
+  "rival": 19
+ },
+ {
+  "ours": "RuinsOfAlph_WordsRoom1",
+  "crystal": "RuinsOfAlphKabutoWordRoom",
+  "candidates": 1,
+  "kind": "cave/dungeon",
+  "conf": "low",
+  "offset": [
+   0,
+   1
+  ],
+  "cdim": [
+   20,
+   14
+  ],
+  "odim": [
+   20,
+   17
+  ],
+  "area_ratio": 1.21,
+  "compared": 280,
+  "uncovered": 0,
+  "hard": 37,
+  "cosmetic": 0,
+  "pct": 13.2,
+  "cats": {
+   "walk<->wall": 37
+  },
+  "art": 0,
+  "art_kinds": {},
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "medium",
+  "gameplay": [
+   "extra walkable area in ours not in Crystal: 37 cells (x1-18 y11-13)"
+  ],
+  "cost": 37,
+  "rival": null
+ },
+ {
+  "ours": "RuinsOfAlph_WordsRoom2",
+  "crystal": "RuinsOfAlphOmanyteWordRoom",
+  "candidates": 1,
+  "kind": "cave/dungeon",
+  "conf": "low",
+  "offset": [
+   0,
+   0
+  ],
+  "cdim": [
+   20,
+   16
+  ],
+  "odim": [
+   20,
+   13
+  ],
+  "area_ratio": 0.81,
+  "compared": 260,
+  "uncovered": 60,
+  "hard": 37,
+  "cosmetic": 0,
+  "pct": 14.2,
+  "cats": {
+   "walk<->wall": 36,
+   "path/ground": 1
+  },
+  "art": 0,
+  "art_kinds": {},
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "medium",
+  "gameplay": [
+   "Crystal-walkable area blocked in ours: 18 cells (x1-18 y12-12, Crystal coords)",
+   "Crystal-walkable area blocked in ours: 18 cells (x1-18 y1-1, Crystal coords)"
+  ],
+  "cost": 96,
+  "rival": 115
+ },
+ {
+  "ours": "RuinsOfAlph_WordsRoom3",
+  "crystal": "RuinsOfAlphAerodactylWordRoom",
+  "candidates": 1,
+  "kind": "cave/dungeon",
+  "conf": "low",
+  "offset": [
+   0,
+   0
+  ],
+  "cdim": [
+   20,
+   14
+  ],
+  "odim": [
+   20,
+   13
+  ],
+  "area_ratio": 0.93,
+  "compared": 260,
+  "uncovered": 20,
+  "hard": 20,
+  "cosmetic": 0,
+  "pct": 7.7,
+  "cats": {
+   "walk<->wall": 19,
+   "path/ground": 1
+  },
+  "art": 0,
+  "art_kinds": {},
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "medium",
+  "gameplay": [
+   "Crystal-walkable area blocked in ours: 18 cells (x1-18 y1-1, Crystal coords)"
+  ],
+  "cost": 39,
+  "rival": null
+ },
+ {
+  "ours": "RuinsOfAlph_WordsRoom4",
+  "crystal": "RuinsOfAlphHoOhWordRoom",
+  "candidates": 1,
+  "kind": "cave/dungeon",
+  "conf": "low",
+  "offset": [
+   0,
+   0
+  ],
+  "cdim": [
+   20,
+   24
+  ],
+  "odim": [
+   20,
+   13
+  ],
+  "area_ratio": 0.54,
+  "compared": 260,
+  "uncovered": 220,
+  "hard": 37,
+  "cosmetic": 0,
+  "pct": 14.2,
+  "cats": {
+   "walk<->wall": 36,
+   "path/ground": 1
+  },
+  "art": 0,
+  "art_kinds": {},
+  "trusted": false,
+  "ambiguous": true,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 256,
+  "rival": 257
+ },
+ {
+  "ours": "SlowpokeWell_B1F",
+  "crystal": "SlowpokeWellB1F",
+  "candidates": 1,
+  "kind": "cave/dungeon",
+  "conf": "exact",
+  "offset": [
+   12,
+   14
+  ],
+  "cdim": [
+   20,
+   18
+  ],
+  "odim": [
+   32,
+   32
+  ],
+  "area_ratio": 2.84,
+  "compared": 360,
+  "uncovered": 0,
+  "hard": 153,
+  "cosmetic": 0,
+  "pct": 42.5,
+  "cats": {
+   "walk<->wall": 104,
+   "water": 48,
+   "path/ground": 1
+  },
+  "art": 31,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 24,
+   "SOLID-LOOKING WALKABLE": 7
+  },
+  "trusted": false,
+  "ambiguous": true,
+  "crystal_counts": {
+   "balls": 1,
+   "hidden": 0,
+   "trainers": 4,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 3,
+   "ledge_cells": 0
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 152,
+  "rival": 155
+ },
+ {
+  "ours": "SlowpokeWell_B2F",
+  "crystal": "SlowpokeWellB2F",
+  "candidates": 1,
+  "kind": "cave/dungeon",
+  "conf": "exact",
+  "offset": [
+   8,
+   5
+  ],
+  "cdim": [
+   20,
+   18
+  ],
+  "odim": [
+   34,
+   30
+  ],
+  "area_ratio": 2.83,
+  "compared": 360,
+  "uncovered": 0,
+  "hard": 80,
+  "cosmetic": 0,
+  "pct": 22.2,
+  "cats": {
+   "walk<->wall": 28,
+   "water": 50,
+   "path/ground": 2
+  },
+  "art": 598,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 595,
+   "SOLID-LOOKING WALKABLE": 3
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 1,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 1,
+   "ledge_cells": 0
+  },
+  "band": "medium",
+  "gameplay": [
+   "extra walkable area in ours not in Crystal: 36 cells (x2-17 y14-17)",
+   "extra walkable area in ours not in Crystal: 7 cells (x10-16 y4-4)",
+   "extra walkable area in ours not in Crystal: 6 cells (x3-7 y2-3)",
+   "water/land swapped: 48 cells (x2-17 y14-17)"
+  ],
+  "cost": 78,
+  "rival": 135
+ },
+ {
+  "ours": "SproutTower_1F",
+  "crystal": "SproutTower1F",
+  "candidates": 1,
+  "kind": "cave/dungeon",
+  "conf": "exact",
+  "offset": [
+   2,
+   1
+  ],
+  "cdim": [
+   20,
+   16
+  ],
+  "odim": [
+   25,
+   25
+  ],
+  "area_ratio": 1.95,
+  "compared": 320,
+  "uncovered": 0,
+  "hard": 80,
+  "cosmetic": 0,
+  "pct": 25.0,
+  "cats": {
+   "walk<->wall": 76,
+   "path/ground": 4
+  },
+  "art": 3,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 3
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 1,
+   "hidden": 0,
+   "trainers": 1,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 1,
+   "hidden": 0,
+   "trainers": 1,
+   "ledge_cells": 0
+  },
+  "band": "medium",
+  "gameplay": [
+   "Crystal-walkable area blocked in ours: 36 cells (x5-11 y5-10, Crystal coords)",
+   "Crystal-walkable area blocked in ours: 6 cells (x10-11 y13-15, Crystal coords)",
+   "extra walkable area in ours not in Crystal: 20 cells (x2-4 y3-12)",
+   "extra walkable area in ours not in Crystal: 7 cells (x0-1 y1-6)",
+   "Crystal item ball SPRITE_POKE_BALL SproutTower1FParlyzHeal at (16,7) lands on a blocked/unreachable cell in ours (rock)"
+  ],
+  "cost": 76,
+  "rival": 109
+ },
+ {
+  "ours": "SproutTower_2F",
+  "crystal": "SproutTower2F",
+  "candidates": 1,
+  "kind": "cave/dungeon",
+  "conf": "exact",
+  "offset": [
+   0,
+   1
+  ],
+  "cdim": [
+   20,
+   16
+  ],
+  "odim": [
+   25,
+   25
+  ],
+  "area_ratio": 1.95,
+  "compared": 320,
+  "uncovered": 0,
+  "hard": 54,
+  "cosmetic": 0,
+  "pct": 16.9,
+  "cats": {
+   "walk<->wall": 48,
+   "path/ground": 6
+  },
+  "art": 4,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 4
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 1,
+   "hidden": 0,
+   "trainers": 2,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 1,
+   "hidden": 0,
+   "trainers": 2,
+   "ledge_cells": 0
+  },
+  "band": "medium",
+  "gameplay": [
+   "Crystal-walkable area blocked in ours: 14 cells (x8-17 y3-7, Crystal coords)",
+   "extra walkable area in ours not in Crystal: 15 cells (x1-1 y1-15)",
+   "extra walkable area in ours not in Crystal: 12 cells (x18-19 y1-6)",
+   "Crystal trainer SPRITE_SAGE at (12,3) lands on a blocked/unreachable cell in ours (rock)"
+  ],
+  "cost": 48,
+  "rival": 76
+ },
+ {
+  "ours": "SproutTower_3F",
+  "crystal": "SproutTower3F",
+  "candidates": 1,
+  "kind": "cave/dungeon",
+  "conf": "exact",
+  "offset": [
+   3,
+   2
+  ],
+  "cdim": [
+   20,
+   16
+  ],
+  "odim": [
+   25,
+   25
+  ],
+  "area_ratio": 1.95,
+  "compared": 320,
+  "uncovered": 0,
+  "hard": 50,
+  "cosmetic": 0,
+  "pct": 15.6,
+  "cats": {
+   "walk<->wall": 48,
+   "path/ground": 2
+  },
+  "art": 8,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 8
+  },
+  "trusted": true,
+  "ambiguous": true,
+  "crystal_counts": {
+   "balls": 2,
+   "hidden": 0,
+   "trainers": 3,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 2,
+   "hidden": 0,
+   "trainers": 4,
+   "ledge_cells": 0
+  },
+  "band": "medium",
+  "gameplay": [
+   "extra walkable area in ours not in Crystal: 25 cells (x3-7 y7-15)",
+   "extra walkable area in ours not in Crystal: 15 cells (x2-4 y1-5)",
+   "Crystal trainer SPRITE_SAGE at (8,8) lands on a blocked/unreachable cell in ours (rock)"
+  ],
+  "cost": 48,
+  "rival": 50
+ },
+ {
+  "ours": "TinTower_1F",
+  "crystal": "TinTower1F",
+  "candidates": 1,
+  "kind": "cave/dungeon",
+  "conf": "exact",
+  "offset": [
+   0,
+   1
+  ],
+  "cdim": [
+   20,
+   18
+  ],
+  "odim": [
+   21,
+   19
+  ],
+  "area_ratio": 1.11,
+  "compared": 360,
+  "uncovered": 0,
+  "hard": 68,
+  "cosmetic": 0,
+  "pct": 18.9,
+  "cats": {
+   "walk<->wall": 64,
+   "path/ground": 4
+  },
+  "art": 34,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 5,
+   "SEAM": 29
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "medium",
+  "gameplay": [
+   "Crystal-walkable area blocked in ours: 8 cells (x13-16 y1-5, Crystal coords)",
+   "Crystal-walkable area blocked in ours: 7 cells (x6-12 y11-11, Crystal coords)",
+   "extra walkable area in ours not in Crystal: 14 cells (x6-13 y4-10)"
+  ],
+  "cost": 64,
+  "rival": null
+ },
+ {
+  "ours": "TinTower_2F",
+  "crystal": "TinTower2F",
+  "candidates": 1,
+  "kind": "cave/dungeon",
+  "conf": "exact",
+  "offset": [
+   0,
+   1
+  ],
+  "cdim": [
+   20,
+   18
+  ],
+  "odim": [
+   22,
+   19
+  ],
+  "area_ratio": 1.16,
+  "compared": 360,
+  "uncovered": 0,
+  "hard": 63,
+  "cosmetic": 0,
+  "pct": 17.5,
+  "cats": {
+   "walk<->wall": 59,
+   "path/ground": 4
+  },
+  "art": 1,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 1
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "medium",
+  "gameplay": [
+   "Crystal-walkable area blocked in ours: 6 cells (x8-10 y9-10, Crystal coords)",
+   "extra walkable area in ours not in Crystal: 13 cells (x4-14 y14-16)",
+   "extra walkable area in ours not in Crystal: 8 cells (x6-7 y6-12)",
+   "extra walkable area in ours not in Crystal: 6 cells (x4-7 y2-4)",
+   "extra walkable area in ours not in Crystal: 6 cells (x9-10 y6-8)"
+  ],
+  "cost": 59,
+  "rival": null
+ },
+ {
+  "ours": "TinTower_3F",
+  "crystal": "TinTower3F",
+  "candidates": 1,
+  "kind": "cave/dungeon",
+  "conf": "exact",
+  "offset": [
+   0,
+   0
+  ],
+  "cdim": [
+   20,
+   18
+  ],
+  "odim": [
+   21,
+   18
+  ],
+  "area_ratio": 1.05,
+  "compared": 360,
+  "uncovered": 0,
+  "hard": 135,
+  "cosmetic": 0,
+  "pct": 37.5,
+  "cats": {
+   "walk<->wall": 113,
+   "ledge": 20,
+   "path/ground": 2
+  },
+  "art": 14,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 1,
+   "SEAM": 13
+  },
+  "trusted": false,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 1,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 1
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 19
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 133,
+  "rival": null
+ },
+ {
+  "ours": "TinTower_4F",
+  "crystal": "TinTower4F",
+  "candidates": 1,
+  "kind": "cave/dungeon",
+  "conf": "exact",
+  "offset": [
+   0,
+   0
+  ],
+  "cdim": [
+   20,
+   18
+  ],
+  "odim": [
+   22,
+   18
+  ],
+  "area_ratio": 1.1,
+  "compared": 360,
+  "uncovered": 0,
+  "hard": 151,
+  "cosmetic": 0,
+  "pct": 41.9,
+  "cats": {
+   "walk<->wall": 114,
+   "path/ground": 4,
+   "ledge": 33
+  },
+  "art": 1,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 1
+  },
+  "trusted": false,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 3,
+   "hidden": 1,
+   "trainers": 0,
+   "ledge_cells": 5
+  },
+  "our_counts": {
+   "balls": 2,
+   "hidden": 1,
+   "trainers": 0,
+   "ledge_cells": 28
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 147,
+  "rival": null
+ },
+ {
+  "ours": "TinTower_5F",
+  "crystal": "TinTower5F",
+  "candidates": 1,
+  "kind": "cave/dungeon",
+  "conf": "exact",
+  "offset": [
+   1,
+   0
+  ],
+  "cdim": [
+   20,
+   18
+  ],
+  "odim": [
+   22,
+   18
+  ],
+  "area_ratio": 1.1,
+  "compared": 360,
+  "uncovered": 0,
+  "hard": 166,
+  "cosmetic": 0,
+  "pct": 46.1,
+  "cats": {
+   "walk<->wall": 101,
+   "ledge": 65
+  },
+  "art": 2,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 1,
+   "SEAM": 1
+  },
+  "trusted": false,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 1,
+   "hidden": 2,
+   "trainers": 0,
+   "ledge_cells": 44
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 1,
+   "trainers": 0,
+   "ledge_cells": 43
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 166,
+  "rival": null
+ },
+ {
+  "ours": "TinTower_6F",
+  "crystal": "TinTower6F",
+  "candidates": 1,
+  "kind": "cave/dungeon",
+  "conf": "exact",
+  "offset": [
+   0,
+   0
+  ],
+  "cdim": [
+   20,
+   18
+  ],
+  "odim": [
+   22,
+   18
+  ],
+  "area_ratio": 1.1,
+  "compared": 360,
+  "uncovered": 0,
+  "hard": 110,
+  "cosmetic": 0,
+  "pct": 30.6,
+  "cats": {
+   "walk<->wall": 101,
+   "ledge": 8,
+   "path/ground": 1
+  },
+  "art": 2,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 1,
+   "SEAM": 1
+  },
+  "trusted": false,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 1,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 2
+  },
+  "our_counts": {
+   "balls": 1,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 6
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 109,
+  "rival": null
+ },
+ {
+  "ours": "TinTower_7F",
+  "crystal": "TinTower7F",
+  "candidates": 1,
+  "kind": "cave/dungeon",
+  "conf": "exact",
+  "offset": [
+   0,
+   0
+  ],
+  "cdim": [
+   20,
+   18
+  ],
+  "odim": [
+   22,
+   18
+  ],
+  "area_ratio": 1.1,
+  "compared": 360,
+  "uncovered": 0,
+  "hard": 152,
+  "cosmetic": 0,
+  "pct": 42.2,
+  "cats": {
+   "walk<->wall": 130,
+   "ledge": 17,
+   "path/ground": 5
+  },
+  "art": 2,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 1,
+   "SEAM": 1
+  },
+  "trusted": false,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 1,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 8
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 15
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 147,
+  "rival": null
+ },
+ {
+  "ours": "TinTower_8F",
+  "crystal": "TinTower8F",
+  "candidates": 1,
+  "kind": "cave/dungeon",
+  "conf": "exact",
+  "offset": [
+   1,
+   0
+  ],
+  "cdim": [
+   20,
+   18
+  ],
+  "odim": [
+   22,
+   18
+  ],
+  "area_ratio": 1.1,
+  "compared": 360,
+  "uncovered": 0,
+  "hard": 144,
+  "cosmetic": 0,
+  "pct": 40.0,
+  "cats": {
+   "walk<->wall": 134,
+   "path/ground": 4,
+   "ledge": 6
+  },
+  "art": 2,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 1,
+   "SEAM": 1
+  },
+  "trusted": false,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 3,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 3,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 6
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 140,
+  "rival": null
+ },
+ {
+  "ours": "TinTower_9F",
+  "crystal": "TinTower9F",
+  "candidates": 1,
+  "kind": "cave/dungeon",
+  "conf": "exact",
+  "offset": [
+   0,
+   0
+  ],
+  "cdim": [
+   20,
+   18
+  ],
+  "odim": [
+   21,
+   18
+  ],
+  "area_ratio": 1.05,
+  "compared": 360,
+  "uncovered": 0,
+  "hard": 152,
+  "cosmetic": 0,
+  "pct": 42.2,
+  "cats": {
+   "walk<->wall": 147,
+   "path/ground": 3,
+   "ledge": 2
+  },
+  "art": 1,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 1
+  },
+  "trusted": false,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 1,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 2,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 2
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 149,
+  "rival": null
+ },
+ {
+  "ours": "TinTower_RoofDay",
+  "crystal": "TinTowerRoof",
+  "candidates": 1,
+  "kind": "outdoor",
+  "conf": "high",
+  "offset": [
+   1,
+   2
+  ],
+  "cdim": [
+   20,
+   18
+  ],
+  "odim": [
+   23,
+   21
+  ],
+  "area_ratio": 1.34,
+  "compared": 360,
+  "uncovered": 0,
+  "hard": 19,
+  "cosmetic": 0,
+  "pct": 5.3,
+  "cats": {
+   "walk<->wall": 17,
+   "path/ground": 2
+  },
+  "art": 185,
+  "art_kinds": {
+   "WATER MISMATCH": 185
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "small",
+  "gameplay": [
+   "extra walkable area in ours not in Crystal: 10 cells (x10-11 y5-10)"
+  ],
+  "cost": 17,
+  "rival": null
+ },
+ {
+  "ours": "TohjoFalls_Cavern",
+  "crystal": "TohjoFalls",
+  "candidates": 1,
+  "kind": "cave/dungeon",
+  "conf": "med",
+  "offset": [
+   11,
+   0
+  ],
+  "cdim": [
+   30,
+   18
+  ],
+  "odim": [
+   78,
+   30
+  ],
+  "area_ratio": 4.33,
+  "compared": 540,
+  "uncovered": 0,
+  "hard": 184,
+  "cosmetic": 0,
+  "pct": 34.1,
+  "cats": {
+   "water": 140,
+   "walk<->wall": 44
+  },
+  "art": 192,
+  "art_kinds": {
+   "SOLID-LOOKING WALKABLE": 191,
+   "WATER MISMATCH": 1
+  },
+  "trusted": false,
+  "ambiguous": true,
+  "crystal_counts": {
+   "balls": 1,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 1,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 184,
+  "rival": 186
+ },
+ {
+  "ours": "UnionCave_1F",
+  "crystal": "UnionCave1F",
+  "candidates": 1,
+  "kind": "cave/dungeon",
+  "conf": "exact",
+  "offset": [
+   25,
+   15
+  ],
+  "cdim": [
+   20,
+   36
+  ],
+  "odim": [
+   48,
+   60
+  ],
+  "area_ratio": 4.0,
+  "compared": 720,
+  "uncovered": 0,
+  "hard": 302,
+  "cosmetic": 0,
+  "pct": 41.9,
+  "cats": {
+   "walk<->wall": 194,
+   "water": 107,
+   "path/ground": 1
+  },
+  "art": 169,
+  "art_kinds": {
+   "SOLID-LOOKING WALKABLE": 169
+  },
+  "trusted": false,
+  "ambiguous": true,
+  "crystal_counts": {
+   "balls": 4,
+   "hidden": 0,
+   "trainers": 5,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 4,
+   "hidden": 0,
+   "trainers": 5,
+   "ledge_cells": 0
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 301,
+  "rival": 302
+ },
+ {
+  "ours": "UnionCave_B1F",
+  "crystal": "UnionCaveB1F",
+  "candidates": 1,
+  "kind": "cave/dungeon",
+  "conf": "exact",
+  "offset": [
+   24,
+   0
+  ],
+  "cdim": [
+   20,
+   36
+  ],
+  "odim": [
+   48,
+   48
+  ],
+  "area_ratio": 3.2,
+  "compared": 720,
+  "uncovered": 0,
+  "hard": 199,
+  "cosmetic": 0,
+  "pct": 27.6,
+  "cats": {
+   "walk<->wall": 139,
+   "water": 60
+  },
+  "art": 28,
+  "art_kinds": {
+   "SOLID-LOOKING WALKABLE": 27,
+   "WATER MISMATCH": 1
+  },
+  "trusted": false,
+  "ambiguous": true,
+  "crystal_counts": {
+   "balls": 2,
+   "hidden": 0,
+   "trainers": 4,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 2,
+   "hidden": 0,
+   "trainers": 4,
+   "ledge_cells": 4
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 199,
+  "rival": 199
+ },
+ {
+  "ours": "UnionCave_B2F",
+  "crystal": "UnionCaveB2F",
+  "candidates": 1,
+  "kind": "cave/dungeon",
+  "conf": "exact",
+  "offset": [
+   18,
+   0
+  ],
+  "cdim": [
+   20,
+   36
+  ],
+  "odim": [
+   40,
+   50
+  ],
+  "area_ratio": 2.78,
+  "compared": 720,
+  "uncovered": 0,
+  "hard": 327,
+  "cosmetic": 0,
+  "pct": 45.4,
+  "cats": {
+   "walk<->wall": 138,
+   "path/ground": 1,
+   "water": 188
+  },
+  "art": 196,
+  "art_kinds": {
+   "SOLID-LOOKING WALKABLE": 193,
+   "WATER MISMATCH": 3
+  },
+  "trusted": false,
+  "ambiguous": true,
+  "crystal_counts": {
+   "balls": 2,
+   "hidden": 0,
+   "trainers": 3,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 3,
+   "hidden": 0,
+   "trainers": 3,
+   "ledge_cells": 0
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 326,
+  "rival": 326
+ },
+ {
+  "ours": "VioletCity",
+  "crystal": "VioletCity",
+  "candidates": 1,
+  "kind": "outdoor",
+  "conf": "exact",
+  "offset": [
+   5,
+   19
+  ],
+  "cdim": [
+   40,
+   36
+  ],
+  "odim": [
+   54,
+   55
+  ],
+  "area_ratio": 2.06,
+  "compared": 1440,
+  "uncovered": 0,
+  "hard": 566,
+  "cosmetic": 140,
+  "pct": 39.3,
+  "cats": {
+   "walk<->wall": 306,
+   "water": 191,
+   "path/ground": 66,
+   "ledge": 3
+  },
+  "art": 481,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 45,
+   "SOLID-LOOKING WALKABLE": 16,
+   "WATER MISMATCH": 37,
+   "TREE FRAGMENT": 383
+  },
+  "trusted": false,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 2,
+   "hidden": 1,
+   "trainers": 0,
+   "ledge_cells": 3
+  },
+  "our_counts": {
+   "balls": 3,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 500,
+  "rival": 560
+ },
+ {
+  "ours": "VioletCity_Gym",
+  "crystal": "VioletGym",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "high",
+  "offset": [
+   0,
+   4
+  ],
+  "cdim": [
+   10,
+   16
+  ],
+  "odim": [
+   19,
+   21
+  ],
+  "area_ratio": 2.49,
+  "compared": 160,
+  "uncovered": 0,
+  "hard": 53,
+  "cosmetic": 0,
+  "pct": 33.1,
+  "cats": {
+   "walk<->wall": 53
+  },
+  "art": 189,
+  "art_kinds": {
+   "WATER MISMATCH": 181,
+   "TREE FRAGMENT": 8
+  },
+  "trusted": false,
+  "ambiguous": true,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 2,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 2,
+   "ledge_cells": 0
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 53,
+  "rival": 55
+ },
+ {
+  "ours": "VioletCity_House1",
+  "crystal": "VioletKylesHouse",
+  "candidates": 2,
+  "kind": "interior",
+  "conf": "low",
+  "offset": [
+   2,
+   1
+  ],
+  "cdim": [
+   8,
+   8
+  ],
+  "odim": [
+   13,
+   10
+  ],
+  "area_ratio": 2.03,
+  "compared": 64,
+  "uncovered": 0,
+  "hard": 5,
+  "cosmetic": 1,
+  "pct": 7.8,
+  "cats": {
+   "walk<->wall": 5
+  },
+  "art": 16,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 6,
+   "WATER MISMATCH": 2,
+   "TREE FRAGMENT": 8
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "small",
+  "gameplay": [],
+  "cost": 5,
+  "rival": 23
+ },
+ {
+  "ours": "VioletCity_House2",
+  "crystal": "VioletKylesHouse",
+  "candidates": 2,
+  "kind": "interior",
+  "conf": "low",
+  "offset": [
+   3,
+   1
+  ],
+  "cdim": [
+   8,
+   8
+  ],
+  "odim": [
+   13,
+   10
+  ],
+  "area_ratio": 2.03,
+  "compared": 64,
+  "uncovered": 0,
+  "hard": 6,
+  "cosmetic": 2,
+  "pct": 9.4,
+  "cats": {
+   "walk<->wall": 6
+  },
+  "art": 10,
+  "art_kinds": {
+   "WATER MISMATCH": 2,
+   "TREE FRAGMENT": 8
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "small",
+  "gameplay": [],
+  "cost": 6,
+  "rival": 11
+ },
+ {
+  "ours": "VioletCity_Mart",
+  "crystal": "VioletMart",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "high",
+  "offset": [
+   2,
+   0
+  ],
+  "cdim": [
+   12,
+   8
+  ],
+  "odim": [
+   14,
+   9
+  ],
+  "area_ratio": 1.31,
+  "compared": 96,
+  "uncovered": 0,
+  "hard": 11,
+  "cosmetic": 1,
+  "pct": 11.5,
+  "cats": {
+   "walk<->wall": 11
+  },
+  "art": 38,
+  "art_kinds": {
+   "WALKABLE-LOOKING BLOCKED": 2,
+   "SOLID-LOOKING WALKABLE": 27,
+   "WATER MISMATCH": 1,
+   "TREE FRAGMENT": 8
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "small",
+  "gameplay": [],
+  "cost": 11,
+  "rival": null
+ },
+ {
+  "ours": "VioletCity_PokemonCenter",
+  "crystal": "VioletPokecenter1F",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "high",
+  "offset": [
+   4,
+   1
+  ],
+  "cdim": [
+   10,
+   8
+  ],
+  "odim": [
+   16,
+   10
+  ],
+  "area_ratio": 2.0,
+  "compared": 80,
+  "uncovered": 0,
+  "hard": 7,
+  "cosmetic": 0,
+  "pct": 8.8,
+  "cats": {
+   "walk<->wall": 7
+  },
+  "art": 10,
+  "art_kinds": {
+   "WATER MISMATCH": 2,
+   "TREE FRAGMENT": 8
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "small",
+  "gameplay": [],
+  "cost": 7,
+  "rival": 17
+ },
+ {
+  "ours": "VioletCity_TrainerSchool",
+  "crystal": "EarlsPokemonAcademy",
+  "candidates": 1,
+  "kind": "interior",
+  "conf": "high",
+  "offset": [
+   1,
+   2
+  ],
+  "cdim": [
+   8,
+   16
+  ],
+  "odim": [
+   10,
+   21
+  ],
+  "area_ratio": 1.64,
+  "compared": 128,
+  "uncovered": 0,
+  "hard": 25,
+  "cosmetic": 0,
+  "pct": 19.5,
+  "cats": {
+   "walk<->wall": 25
+  },
+  "art": 24,
+  "art_kinds": {
+   "TREE FRAGMENT": 8,
+   "SEAM": 16
+  },
+  "trusted": true,
+  "ambiguous": false,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "medium",
+  "gameplay": [],
+  "cost": 25,
+  "rival": 35
+ },
+ {
+  "ours": "WhirlIslands_1F",
+  "crystal": "WhirlIslandNE",
+  "candidates": 5,
+  "kind": "cave/dungeon",
+  "conf": "low",
+  "offset": [
+   0,
+   18
+  ],
+  "cdim": [
+   20,
+   18
+  ],
+  "odim": [
+   60,
+   60
+  ],
+  "area_ratio": 10.0,
+  "compared": 360,
+  "uncovered": 0,
+  "hard": 48,
+  "cosmetic": 0,
+  "pct": 13.3,
+  "cats": {
+   "walk<->wall": 48
+  },
+  "art": 0,
+  "art_kinds": {},
+  "trusted": false,
+  "ambiguous": true,
+  "crystal_counts": {
+   "balls": 1,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 4,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 5
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 48,
+  "rival": 48
+ },
+ {
+  "ours": "WhirlIslands_B1F",
+  "crystal": "WhirlIslandB1F",
+  "candidates": 1,
+  "kind": "cave/dungeon",
+  "conf": "low",
+  "offset": [
+   42,
+   20
+  ],
+  "cdim": [
+   40,
+   36
+  ],
+  "odim": [
+   86,
+   80
+  ],
+  "area_ratio": 4.78,
+  "compared": 1440,
+  "uncovered": 0,
+  "hard": 711,
+  "cosmetic": 0,
+  "pct": 49.4,
+  "cats": {
+   "water": 130,
+   "walk<->wall": 557,
+   "path/ground": 4,
+   "ledge": 20
+  },
+  "art": 63,
+  "art_kinds": {
+   "WATER MISMATCH": 63
+  },
+  "trusted": false,
+  "ambiguous": true,
+  "crystal_counts": {
+   "balls": 5,
+   "hidden": 3,
+   "trainers": 0,
+   "ledge_cells": 14
+  },
+  "our_counts": {
+   "balls": 5,
+   "hidden": 3,
+   "trainers": 0,
+   "ledge_cells": 29
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 707,
+  "rival": 718
+ },
+ {
+  "ours": "WhirlIslands_B2F",
+  "crystal": "WhirlIslandB2F",
+  "candidates": 1,
+  "kind": "cave/dungeon",
+  "conf": "low",
+  "offset": [
+   0,
+   -7
+  ],
+  "cdim": [
+   20,
+   36
+  ],
+  "odim": [
+   70,
+   27
+  ],
+  "area_ratio": 2.62,
+  "compared": 540,
+  "uncovered": 180,
+  "hard": 218,
+  "cosmetic": 0,
+  "pct": 40.4,
+  "cats": {
+   "water": 135,
+   "walk<->wall": 82,
+   "path/ground": 1
+  },
+  "art": 143,
+  "art_kinds": {
+   "WATER MISMATCH": 143
+  },
+  "trusted": false,
+  "ambiguous": true,
+  "crystal_counts": {
+   "balls": 3,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 2,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 397,
+  "rival": 398
+ },
+ {
+  "ours": "WhirlIslands_LugiaChamber",
+  "crystal": "WhirlIslandLugiaChamber",
+  "candidates": 1,
+  "kind": "cave/dungeon",
+  "conf": "med",
+  "offset": [
+   3,
+   4
+  ],
+  "cdim": [
+   20,
+   18
+  ],
+  "odim": [
+   59,
+   40
+  ],
+  "area_ratio": 6.56,
+  "compared": 360,
+  "uncovered": 0,
+  "hard": 105,
+  "cosmetic": 0,
+  "pct": 29.2,
+  "cats": {
+   "water": 105
+  },
+  "art": 134,
+  "art_kinds": {
+   "WATER MISMATCH": 134
+  },
+  "trusted": false,
+  "ambiguous": true,
+  "crystal_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "our_counts": {
+   "balls": 0,
+   "hidden": 0,
+   "trainers": 0,
+   "ledge_cells": 0
+  },
+  "band": "large",
+  "gameplay": [],
+  "cost": 105,
+  "rival": 105
+ }
+]

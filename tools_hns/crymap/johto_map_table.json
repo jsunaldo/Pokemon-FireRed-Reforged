@@ -1,0 +1,3428 @@
+{
+ "AzaleaTown": {
+  "aligned_crystal": "AzaleaTown",
+  "area_ratio": 3.1,
+  "conf": "exact",
+  "crystal": [
+   "AzaleaTown"
+  ],
+  "kind": "outdoor",
+  "map_type": "MAP_TYPE_TOWN",
+  "mismatch_pct": 39.9,
+  "offset": [
+   21,
+   0
+  ],
+  "trusted_alignment": false
+ },
+ "AzaleaTown_Gym": {
+  "aligned_crystal": "AzaleaGym",
+  "area_ratio": 9.0,
+  "conf": "high",
+  "crystal": [
+   "AzaleaGym"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 41.9,
+  "offset": [
+   6,
+   37
+  ],
+  "trusted_alignment": false
+ },
+ "AzaleaTown_House1": {
+  "aligned_crystal": "CharcoalKiln",
+  "area_ratio": 1.72,
+  "conf": "low",
+  "crystal": [
+   "CharcoalKiln"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 14.1,
+  "offset": [
+   1,
+   1
+  ],
+  "trusted_alignment": true
+ },
+ "AzaleaTown_KurtsHouse": {
+  "aligned_crystal": "KurtsHouse",
+  "area_ratio": 1.95,
+  "conf": "high",
+  "crystal": [
+   "KurtsHouse"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 9.4,
+  "offset": [
+   1,
+   0
+  ],
+  "trusted_alignment": true
+ },
+ "AzaleaTown_Mart": {
+  "aligned_crystal": "AzaleaMart",
+  "area_ratio": 1.31,
+  "conf": "high",
+  "crystal": [
+   "AzaleaMart"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 11.5,
+  "offset": [
+   2,
+   0
+  ],
+  "trusted_alignment": true
+ },
+ "AzaleaTown_PokemonCenter": {
+  "aligned_crystal": "AzaleaPokecenter1F",
+  "area_ratio": 2.0,
+  "conf": "high",
+  "crystal": [
+   "AzaleaPokecenter1F"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 8.8,
+  "offset": [
+   4,
+   1
+  ],
+  "trusted_alignment": true
+ },
+ "BellchimeTrail": {
+  "conf": "none",
+  "crystal": [],
+  "kind": "outdoor",
+  "map_type": "MAP_TYPE_ROUTE"
+ },
+ "BlackthornCity": {
+  "aligned_crystal": "BlackthornCity",
+  "area_ratio": 2.46,
+  "conf": "exact",
+  "crystal": [
+   "BlackthornCity"
+  ],
+  "kind": "outdoor",
+  "map_type": "MAP_TYPE_CITY",
+  "mismatch_pct": 42.2,
+  "offset": [
+   7,
+   15
+  ],
+  "trusted_alignment": false
+ },
+ "BlackthornCity_Gym": {
+  "aligned_crystal": "BlackthornGym1F",
+  "area_ratio": 13.67,
+  "conf": "high",
+  "crystal": [
+   "BlackthornGym1F",
+   "BlackthornGym2F"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 33.3,
+  "offset": [
+   15,
+   41
+  ],
+  "trusted_alignment": false
+ },
+ "BlackthornCity_House1": {
+  "aligned_crystal": "BlackthornDragonSpeechHouse",
+  "area_ratio": 2.03,
+  "conf": "low",
+  "crystal": [
+   "BlackthornDragonSpeechHouse",
+   "BlackthornEmysHouse",
+   "MoveDeletersHouse"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 12.5,
+  "offset": [
+   2,
+   1
+  ],
+  "trusted_alignment": true
+ },
+ "BlackthornCity_House2": {
+  "aligned_crystal": "BlackthornDragonSpeechHouse",
+  "area_ratio": 2.03,
+  "conf": "low",
+  "crystal": [
+   "BlackthornDragonSpeechHouse",
+   "BlackthornEmysHouse",
+   "MoveDeletersHouse"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 10.9,
+  "offset": [
+   3,
+   1
+  ],
+  "trusted_alignment": true
+ },
+ "BlackthornCity_House3": {
+  "aligned_crystal": "BlackthornDragonSpeechHouse",
+  "area_ratio": 2.03,
+  "conf": "low",
+  "crystal": [
+   "BlackthornDragonSpeechHouse",
+   "BlackthornEmysHouse",
+   "MoveDeletersHouse"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 12.5,
+  "offset": [
+   2,
+   1
+  ],
+  "trusted_alignment": true
+ },
+ "BlackthornCity_Mart": {
+  "aligned_crystal": "BlackthornMart",
+  "area_ratio": 1.31,
+  "conf": "high",
+  "crystal": [
+   "BlackthornMart"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 11.5,
+  "offset": [
+   2,
+   0
+  ],
+  "trusted_alignment": true
+ },
+ "BlackthornCity_PokemonCenter": {
+  "aligned_crystal": "BlackthornPokecenter1F",
+  "area_ratio": 2.0,
+  "conf": "high",
+  "crystal": [
+   "BlackthornPokecenter1F"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 8.8,
+  "offset": [
+   4,
+   1
+  ],
+  "trusted_alignment": true
+ },
+ "BurnedTower_1F": {
+  "aligned_crystal": "BurnedTower1F",
+  "area_ratio": 1.88,
+  "conf": "exact",
+  "crystal": [
+   "BurnedTower1F"
+  ],
+  "kind": "cave/dungeon",
+  "map_type": "MAP_TYPE_UNDERGROUND",
+  "mismatch_pct": 36.1,
+  "offset": [
+   0,
+   7
+  ],
+  "trusted_alignment": false
+ },
+ "BurnedTower_B1F": {
+  "aligned_crystal": "BurnedTowerB1F",
+  "area_ratio": 1.48,
+  "conf": "exact",
+  "crystal": [
+   "BurnedTowerB1F"
+  ],
+  "kind": "cave/dungeon",
+  "map_type": "MAP_TYPE_UNDERGROUND",
+  "mismatch_pct": 34.2,
+  "offset": [
+   0,
+   0
+  ],
+  "trusted_alignment": false
+ },
+ "CherrygroveCity": {
+  "aligned_crystal": "CherrygroveCity",
+  "area_ratio": 3.79,
+  "conf": "exact",
+  "crystal": [
+   "CherrygroveCity"
+  ],
+  "kind": "outdoor",
+  "map_type": "MAP_TYPE_CITY",
+  "mismatch_pct": 42.6,
+  "offset": [
+   10,
+   3
+  ],
+  "trusted_alignment": false
+ },
+ "CherrygroveCity_House1": {
+  "aligned_crystal": "GuideGentsHouse",
+  "area_ratio": 2.03,
+  "conf": "low",
+  "crystal": [
+   "GuideGentsHouse",
+   "CherrygroveGymSpeechHouse",
+   "CherrygroveEvolutionSpeechHouse"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 12.5,
+  "offset": [
+   2,
+   1
+  ],
+  "trusted_alignment": true
+ },
+ "CherrygroveCity_House2": {
+  "aligned_crystal": "GuideGentsHouse",
+  "area_ratio": 2.03,
+  "conf": "low",
+  "crystal": [
+   "GuideGentsHouse",
+   "CherrygroveGymSpeechHouse",
+   "CherrygroveEvolutionSpeechHouse"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 10.9,
+  "offset": [
+   3,
+   1
+  ],
+  "trusted_alignment": true
+ },
+ "CherrygroveCity_House3": {
+  "aligned_crystal": "GuideGentsHouse",
+  "area_ratio": 2.03,
+  "conf": "low",
+  "crystal": [
+   "GuideGentsHouse",
+   "CherrygroveGymSpeechHouse",
+   "CherrygroveEvolutionSpeechHouse"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 10.9,
+  "offset": [
+   3,
+   1
+  ],
+  "trusted_alignment": true
+ },
+ "CherrygroveCity_Mart": {
+  "aligned_crystal": "CherrygroveMart",
+  "area_ratio": 1.31,
+  "conf": "high",
+  "crystal": [
+   "CherrygroveMart"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 11.5,
+  "offset": [
+   2,
+   0
+  ],
+  "trusted_alignment": true
+ },
+ "CherrygroveCity_PokemonCenter": {
+  "aligned_crystal": "CherrygrovePokecenter1F",
+  "area_ratio": 2.0,
+  "conf": "high",
+  "crystal": [
+   "CherrygrovePokecenter1F"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 8.8,
+  "offset": [
+   4,
+   1
+  ],
+  "trusted_alignment": true
+ },
+ "CianwoodCity": {
+  "aligned_crystal": "CianwoodCity",
+  "area_ratio": 1.39,
+  "conf": "exact",
+  "crystal": [
+   "CianwoodCity"
+  ],
+  "kind": "outdoor",
+  "map_type": "MAP_TYPE_CITY",
+  "mismatch_pct": 21.1,
+  "offset": [
+   7,
+   6
+  ],
+  "trusted_alignment": true
+ },
+ "CianwoodGym": {
+  "aligned_crystal": "CianwoodGym",
+  "area_ratio": 1.98,
+  "conf": "exact",
+  "crystal": [
+   "CianwoodGym"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 42.9,
+  "offset": [
+   3,
+   0
+  ],
+  "trusted_alignment": false
+ },
+ "CianwoodHouse1": {
+  "aligned_crystal": "CianwoodLugiaSpeechHouse",
+  "area_ratio": 2.03,
+  "conf": "low",
+  "crystal": [
+   "CianwoodLugiaSpeechHouse",
+   "ManiasHouse",
+   "PokeSeersHouse",
+   "CianwoodPhotoStudio"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 12.5,
+  "offset": [
+   2,
+   1
+  ],
+  "trusted_alignment": true
+ },
+ "CianwoodHouse2": {
+  "aligned_crystal": "CianwoodLugiaSpeechHouse",
+  "area_ratio": 2.03,
+  "conf": "low",
+  "crystal": [
+   "CianwoodLugiaSpeechHouse",
+   "ManiasHouse",
+   "PokeSeersHouse",
+   "CianwoodPhotoStudio"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 10.9,
+  "offset": [
+   3,
+   1
+  ],
+  "trusted_alignment": true
+ },
+ "CianwoodHouse3": {
+  "aligned_crystal": "CianwoodLugiaSpeechHouse",
+  "area_ratio": 2.03,
+  "conf": "low",
+  "crystal": [
+   "CianwoodLugiaSpeechHouse",
+   "ManiasHouse",
+   "PokeSeersHouse",
+   "CianwoodPhotoStudio"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 12.5,
+  "offset": [
+   2,
+   1
+  ],
+  "trusted_alignment": true
+ },
+ "CianwoodPokecenter": {
+  "aligned_crystal": "CianwoodPokecenter1F",
+  "area_ratio": 2.0,
+  "conf": "high",
+  "crystal": [
+   "CianwoodPokecenter1F"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 8.8,
+  "offset": [
+   4,
+   1
+  ],
+  "trusted_alignment": true
+ },
+ "CianwoodShop": {
+  "aligned_crystal": "CianwoodPharmacy",
+  "area_ratio": 3.75,
+  "conf": "med",
+  "crystal": [
+   "CianwoodPharmacy"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 37.5,
+  "offset": [
+   4,
+   4
+  ],
+  "trusted_alignment": false
+ },
+ "CliffEdgeCave": {
+  "conf": "none",
+  "crystal": [],
+  "kind": "cave/dungeon",
+  "map_type": "MAP_TYPE_UNDERGROUND"
+ },
+ "CliffEdgeGate": {
+  "conf": "none",
+  "crystal": [],
+  "kind": "cave/dungeon",
+  "map_type": "MAP_TYPE_UNDERGROUND"
+ },
+ "DarkCave_NorthSide": {
+  "aligned_crystal": "DarkCaveVioletEntrance",
+  "area_ratio": 1.74,
+  "conf": "med",
+  "crystal": [
+   "DarkCaveVioletEntrance"
+  ],
+  "kind": "cave/dungeon",
+  "map_type": "MAP_TYPE_UNDERGROUND",
+  "mismatch_pct": 59.0,
+  "offset": [
+   4,
+   3
+  ],
+  "trusted_alignment": false
+ },
+ "DarkCave_SouthSide": {
+  "aligned_crystal": "DarkCaveBlackthornEntrance",
+  "area_ratio": 3.61,
+  "conf": "med",
+  "crystal": [
+   "DarkCaveBlackthornEntrance"
+  ],
+  "kind": "cave/dungeon",
+  "map_type": "MAP_TYPE_UNDERGROUND",
+  "mismatch_pct": 35.0,
+  "offset": [
+   4,
+   0
+  ],
+  "trusted_alignment": false
+ },
+ "DragonsDen_Cavern": {
+  "aligned_crystal": "DragonsDen1F",
+  "area_ratio": 18.0,
+  "conf": "low",
+  "crystal": [
+   "DragonsDen1F",
+   "DragonsDenB1F"
+  ],
+  "kind": "cave/dungeon",
+  "map_type": "MAP_TYPE_UNDERGROUND",
+  "mismatch_pct": 17.2,
+  "offset": [
+   0,
+   0
+  ],
+  "trusted_alignment": false
+ },
+ "DragonsDen_Entrance": {
+  "conf": "none",
+  "crystal": [],
+  "kind": "cave/dungeon",
+  "map_type": "MAP_TYPE_UNDERGROUND"
+ },
+ "DragonsDen_Shrine": {
+  "aligned_crystal": "DragonShrine",
+  "area_ratio": 2.52,
+  "conf": "med",
+  "crystal": [
+   "DragonShrine"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_UNDERGROUND",
+  "mismatch_pct": 15.0,
+  "offset": [
+   1,
+   7
+  ],
+  "trusted_alignment": true
+ },
+ "EcruteakCity": {
+  "aligned_crystal": "EcruteakCity",
+  "area_ratio": 2.57,
+  "conf": "exact",
+  "crystal": [
+   "EcruteakCity"
+  ],
+  "kind": "outdoor",
+  "map_type": "MAP_TYPE_CITY",
+  "mismatch_pct": 40.8,
+  "offset": [
+   6,
+   6
+  ],
+  "trusted_alignment": false
+ },
+ "EcruteakCity_Gym": {
+  "aligned_crystal": "EcruteakGym",
+  "area_ratio": 4.53,
+  "conf": "high",
+  "crystal": [
+   "EcruteakGym"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 49.4,
+  "offset": [
+   0,
+   3
+  ],
+  "trusted_alignment": false
+ },
+ "EcruteakCity_House1": {
+  "aligned_crystal": "EcruteakLugiaSpeechHouse",
+  "area_ratio": 2.03,
+  "conf": "low",
+  "crystal": [
+   "EcruteakLugiaSpeechHouse",
+   "EcruteakItemfinderHouse"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 7.8,
+  "offset": [
+   2,
+   1
+  ],
+  "trusted_alignment": true
+ },
+ "EcruteakCity_House2": {
+  "aligned_crystal": "EcruteakLugiaSpeechHouse",
+  "area_ratio": 2.03,
+  "conf": "low",
+  "crystal": [
+   "EcruteakLugiaSpeechHouse",
+   "EcruteakItemfinderHouse"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 9.4,
+  "offset": [
+   3,
+   1
+  ],
+  "trusted_alignment": true
+ },
+ "EcruteakCity_Mart": {
+  "aligned_crystal": "EcruteakMart",
+  "area_ratio": 1.31,
+  "conf": "high",
+  "crystal": [
+   "EcruteakMart"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 11.5,
+  "offset": [
+   2,
+   0
+  ],
+  "trusted_alignment": true
+ },
+ "EcruteakCity_PokemonCenter": {
+  "aligned_crystal": "EcruteakPokecenter1F",
+  "area_ratio": 2.0,
+  "conf": "high",
+  "crystal": [
+   "EcruteakPokecenter1F"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 8.8,
+  "offset": [
+   4,
+   1
+  ],
+  "trusted_alignment": true
+ },
+ "EcruteakCity_SageOffice1": {
+  "conf": "none",
+  "crystal": [],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR"
+ },
+ "EcruteakCity_SageOffice2": {
+  "conf": "none",
+  "crystal": [],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR"
+ },
+ "EcruteakCity_Theater": {
+  "aligned_crystal": "DanceTheater",
+  "area_ratio": 2.38,
+  "conf": "high",
+  "crystal": [
+   "DanceTheater"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 4.2,
+  "offset": [
+   4,
+   1
+  ],
+  "trusted_alignment": true
+ },
+ "EmbeddedTower": {
+  "conf": "none",
+  "crystal": [],
+  "kind": "cave/dungeon",
+  "map_type": "MAP_TYPE_UNDERGROUND"
+ },
+ "Gate_AzaleaTown_IlexForest": {
+  "aligned_crystal": "IlexForestAzaleaGate",
+  "area_ratio": 1.46,
+  "conf": "high",
+  "crystal": [
+   "IlexForestAzaleaGate"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 20.0,
+  "offset": [
+   1,
+   0
+  ],
+  "trusted_alignment": true
+ },
+ "Gate_EcruteakCity_Route38": {
+  "aligned_crystal": "Route38EcruteakGate",
+  "area_ratio": 1.46,
+  "conf": "high",
+  "crystal": [
+   "Route38EcruteakGate"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 20.0,
+  "offset": [
+   1,
+   0
+  ],
+  "trusted_alignment": true
+ },
+ "Gate_EcruteakCity_Route42": {
+  "aligned_crystal": "Route42EcruteakGate",
+  "area_ratio": 1.46,
+  "conf": "high",
+  "crystal": [
+   "Route42EcruteakGate"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 20.0,
+  "offset": [
+   1,
+   0
+  ],
+  "trusted_alignment": true
+ },
+ "Gate_GoldenrodCity_Route35": {
+  "aligned_crystal": "Route35GoldenrodGate",
+  "area_ratio": 2.25,
+  "conf": "high",
+  "crystal": [
+   "Route35GoldenrodGate"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 25.0,
+  "offset": [
+   2,
+   2
+  ],
+  "trusted_alignment": true
+ },
+ "Gate_IlexForest_Route34": {
+  "aligned_crystal": "Route34IlexForestGate",
+  "area_ratio": 2.25,
+  "conf": "high",
+  "crystal": [
+   "Route34IlexForestGate"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 25.0,
+  "offset": [
+   2,
+   2
+  ],
+  "trusted_alignment": true
+ },
+ "Gate_MahoganyTown_Route43": {
+  "aligned_crystal": "Route43MahoganyGate",
+  "area_ratio": 2.25,
+  "conf": "high",
+  "crystal": [
+   "Route43MahoganyGate"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 25.0,
+  "offset": [
+   2,
+   2
+  ],
+  "trusted_alignment": true
+ },
+ "Gate_NationalPark": {
+  "aligned_crystal": "Route35NationalParkGate",
+  "area_ratio": 14.06,
+  "conf": "med",
+  "crystal": [
+   "Route35NationalParkGate",
+   "Route36NationalParkGate"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 10.9,
+  "offset": [
+   1,
+   4
+  ],
+  "trusted_alignment": false
+ },
+ "Gate_Route29_Route46": {
+  "aligned_crystal": "Route29Route46Gate",
+  "area_ratio": 2.25,
+  "conf": "high",
+  "crystal": [
+   "Route29Route46Gate"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 25.0,
+  "offset": [
+   2,
+   2
+  ],
+  "trusted_alignment": true
+ },
+ "Gate_Route31_VioletCity": {
+  "aligned_crystal": "Route31VioletGate",
+  "area_ratio": 1.46,
+  "conf": "high",
+  "crystal": [
+   "Route31VioletGate"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 20.0,
+  "offset": [
+   1,
+   0
+  ],
+  "trusted_alignment": true
+ },
+ "Gate_Route40_TrainerHill_Courtyard": {
+  "conf": "none",
+  "crystal": [],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR"
+ },
+ "Gate_Route43": {
+  "aligned_crystal": "Route43Gate",
+  "area_ratio": 2.25,
+  "conf": "high",
+  "crystal": [
+   "Route43Gate"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 25.0,
+  "offset": [
+   2,
+   2
+  ],
+  "trusted_alignment": true
+ },
+ "Gate_RuinsOfAlph_Route32": {
+  "aligned_crystal": "Route32RuinsOfAlphGate",
+  "area_ratio": 1.46,
+  "conf": "high",
+  "crystal": [
+   "Route32RuinsOfAlphGate"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 20.0,
+  "offset": [
+   1,
+   0
+  ],
+  "trusted_alignment": true
+ },
+ "Gate_RuinsOfAlph_Route36": {
+  "aligned_crystal": "Route36RuinsOfAlphGate",
+  "area_ratio": 2.25,
+  "conf": "high",
+  "crystal": [
+   "Route36RuinsOfAlphGate"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 25.0,
+  "offset": [
+   2,
+   2
+  ],
+  "trusted_alignment": true
+ },
+ "GoldenrodCity": {
+  "aligned_crystal": "GoldenrodCity",
+  "area_ratio": 1.85,
+  "conf": "exact",
+  "crystal": [
+   "GoldenrodCity"
+  ],
+  "kind": "outdoor",
+  "map_type": "MAP_TYPE_CITY",
+  "mismatch_pct": 28.1,
+  "offset": [
+   14,
+   7
+  ],
+  "trusted_alignment": true
+ },
+ "GoldenrodCity_BikeShop": {
+  "aligned_crystal": "GoldenrodBikeShop",
+  "area_ratio": 1.72,
+  "conf": "high",
+  "crystal": [
+   "GoldenrodBikeShop"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 17.2,
+  "offset": [
+   2,
+   0
+  ],
+  "trusted_alignment": true
+ },
+ "GoldenrodCity_BillsHouse": {
+  "aligned_crystal": "BillsFamilysHouse",
+  "area_ratio": 2.03,
+  "conf": "high",
+  "crystal": [
+   "BillsFamilysHouse"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 10.9,
+  "offset": [
+   3,
+   1
+  ],
+  "trusted_alignment": true
+ },
+ "GoldenrodCity_DepartmentStoreBasement": {
+  "aligned_crystal": "GoldenrodDeptStoreB1F",
+  "area_ratio": 2.0,
+  "conf": "med",
+  "crystal": [
+   "GoldenrodDeptStoreB1F"
+  ],
+  "kind": "cave/dungeon",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 32.8,
+  "offset": [
+   10,
+   6
+  ],
+  "trusted_alignment": false
+ },
+ "GoldenrodCity_DepartmentStoreElevator": {
+  "aligned_crystal": "GoldenrodDeptStoreElevator",
+  "area_ratio": 2.19,
+  "conf": "med",
+  "crystal": [
+   "GoldenrodDeptStoreElevator"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 0.0,
+  "offset": [
+   0,
+   2
+  ],
+  "trusted_alignment": true
+ },
+ "GoldenrodCity_DepartmentStore_1F": {
+  "aligned_crystal": "GoldenrodDeptStore1F",
+  "area_ratio": 4.0,
+  "conf": "high",
+  "crystal": [
+   "GoldenrodDeptStore1F"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 16.4,
+  "offset": [
+   5,
+   4
+  ],
+  "trusted_alignment": false
+ },
+ "GoldenrodCity_DepartmentStore_2F": {
+  "aligned_crystal": "GoldenrodDeptStore2F",
+  "area_ratio": 4.75,
+  "conf": "high",
+  "crystal": [
+   "GoldenrodDeptStore2F"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 34.4,
+  "offset": [
+   14,
+   4
+  ],
+  "trusted_alignment": false
+ },
+ "GoldenrodCity_DepartmentStore_3F": {
+  "aligned_crystal": "GoldenrodDeptStore3F",
+  "area_ratio": 4.12,
+  "conf": "high",
+  "crystal": [
+   "GoldenrodDeptStore3F"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 32.8,
+  "offset": [
+   9,
+   4
+  ],
+  "trusted_alignment": false
+ },
+ "GoldenrodCity_DepartmentStore_4F": {
+  "aligned_crystal": "GoldenrodDeptStore4F",
+  "area_ratio": 4.75,
+  "conf": "high",
+  "crystal": [
+   "GoldenrodDeptStore4F"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 33.6,
+  "offset": [
+   7,
+   4
+  ],
+  "trusted_alignment": false
+ },
+ "GoldenrodCity_DepartmentStore_5F": {
+  "aligned_crystal": "GoldenrodDeptStore5F",
+  "area_ratio": 4.12,
+  "conf": "high",
+  "crystal": [
+   "GoldenrodDeptStore5F"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 26.6,
+  "offset": [
+   7,
+   4
+  ],
+  "trusted_alignment": false
+ },
+ "GoldenrodCity_DepartmentStore_6F": {
+  "aligned_crystal": "GoldenrodDeptStore6F",
+  "area_ratio": 4.75,
+  "conf": "high",
+  "crystal": [
+   "GoldenrodDeptStore6F"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 23.4,
+  "offset": [
+   4,
+   4
+  ],
+  "trusted_alignment": false
+ },
+ "GoldenrodCity_DepartmentStore_7F": {
+  "aligned_crystal": "GoldenrodDeptStoreRoof",
+  "area_ratio": 4.75,
+  "conf": "low",
+  "crystal": [
+   "GoldenrodDeptStoreRoof"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 22.7,
+  "offset": [
+   7,
+   5
+  ],
+  "trusted_alignment": false
+ },
+ "GoldenrodCity_FlowerShop": {
+  "aligned_crystal": "GoldenrodFlowerShop",
+  "area_ratio": 2.23,
+  "conf": "high",
+  "crystal": [
+   "GoldenrodFlowerShop"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 26.6,
+  "offset": [
+   3,
+   2
+  ],
+  "trusted_alignment": true
+ },
+ "GoldenrodCity_GameCorner": {
+  "aligned_crystal": "GoldenrodGameCorner",
+  "area_ratio": 1.23,
+  "conf": "high",
+  "crystal": [
+   "GoldenrodGameCorner"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 18.9,
+  "offset": [
+   0,
+   0
+  ],
+  "trusted_alignment": true
+ },
+ "GoldenrodCity_Gym": {
+  "aligned_crystal": "GoldenrodGym",
+  "area_ratio": 2.55,
+  "conf": "high",
+  "crystal": [
+   "GoldenrodGym"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 2.2,
+  "offset": [
+   7,
+   5
+  ],
+  "trusted_alignment": true
+ },
+ "GoldenrodCity_House1": {
+  "aligned_crystal": "GoldenrodHappinessRater",
+  "area_ratio": 2.03,
+  "conf": "low",
+  "crystal": [
+   "GoldenrodHappinessRater",
+   "GoldenrodPPSpeechHouse",
+   "GoldenrodNameRater"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 12.5,
+  "offset": [
+   2,
+   1
+  ],
+  "trusted_alignment": true
+ },
+ "GoldenrodCity_House2": {
+  "aligned_crystal": "GoldenrodHappinessRater",
+  "area_ratio": 2.03,
+  "conf": "low",
+  "crystal": [
+   "GoldenrodHappinessRater",
+   "GoldenrodPPSpeechHouse",
+   "GoldenrodNameRater"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 10.9,
+  "offset": [
+   3,
+   1
+  ],
+  "trusted_alignment": true
+ },
+ "GoldenrodCity_House3": {
+  "aligned_crystal": "GoldenrodHappinessRater",
+  "area_ratio": 2.03,
+  "conf": "low",
+  "crystal": [
+   "GoldenrodHappinessRater",
+   "GoldenrodPPSpeechHouse",
+   "GoldenrodNameRater"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 12.5,
+  "offset": [
+   2,
+   1
+  ],
+  "trusted_alignment": true
+ },
+ "GoldenrodCity_PokemonCenter": {
+  "aligned_crystal": "GoldenrodPokecenter1F",
+  "area_ratio": 2.0,
+  "conf": "high",
+  "crystal": [
+   "GoldenrodPokecenter1F"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 8.8,
+  "offset": [
+   4,
+   1
+  ],
+  "trusted_alignment": true
+ },
+ "GoldenrodCity_RadioTower_1F": {
+  "aligned_crystal": "RadioTower1F",
+  "area_ratio": 3.56,
+  "conf": "high",
+  "crystal": [
+   "RadioTower1F"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 9.0,
+  "offset": [
+   7,
+   4
+  ],
+  "trusted_alignment": false
+ },
+ "GoldenrodCity_RadioTower_2F": {
+  "aligned_crystal": "RadioTower2F",
+  "area_ratio": 3.56,
+  "conf": "high",
+  "crystal": [
+   "RadioTower2F"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 29.9,
+  "offset": [
+   14,
+   4
+  ],
+  "trusted_alignment": false
+ },
+ "GoldenrodCity_RadioTower_3F": {
+  "aligned_crystal": "RadioTower3F",
+  "area_ratio": 3.56,
+  "conf": "high",
+  "crystal": [
+   "RadioTower3F"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 22.2,
+  "offset": [
+   8,
+   6
+  ],
+  "trusted_alignment": false
+ },
+ "GoldenrodCity_RadioTower_4F": {
+  "aligned_crystal": "RadioTower4F",
+  "area_ratio": 3.56,
+  "conf": "high",
+  "crystal": [
+   "RadioTower4F"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 27.8,
+  "offset": [
+   13,
+   6
+  ],
+  "trusted_alignment": false
+ },
+ "GoldenrodCity_RadioTower_5F": {
+  "aligned_crystal": "RadioTower5F",
+  "area_ratio": 3.78,
+  "conf": "high",
+  "crystal": [
+   "RadioTower5F"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 34.0,
+  "offset": [
+   10,
+   7
+  ],
+  "trusted_alignment": false
+ },
+ "GoldenrodCity_TrainStation": {
+  "aligned_crystal": "GoldenrodMagnetTrainStation",
+  "area_ratio": 11.98,
+  "conf": "high",
+  "crystal": [
+   "GoldenrodMagnetTrainStation"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 27.8,
+  "offset": [
+   5,
+   10
+  ],
+  "trusted_alignment": false
+ },
+ "GoldenrodCity_UndergroundEntrance": {
+  "conf": "none",
+  "crystal": [],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR"
+ },
+ "GoldenrodCity_UndergroundStorage": {
+  "aligned_crystal": "GoldenrodUndergroundWarehouse",
+  "area_ratio": 1.58,
+  "conf": "med",
+  "crystal": [
+   "GoldenrodUndergroundWarehouse"
+  ],
+  "kind": "cave/dungeon",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 25.8,
+  "offset": [
+   1,
+   1
+  ],
+  "trusted_alignment": true
+ },
+ "GoldenrodCity_UndergroundSwitches": {
+  "aligned_crystal": "GoldenrodUndergroundSwitchRoomEntrances",
+  "area_ratio": 1.0,
+  "conf": "med",
+  "crystal": [
+   "GoldenrodUndergroundSwitchRoomEntrances"
+  ],
+  "kind": "cave/dungeon",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 15.4,
+  "offset": [
+   30,
+   -6
+  ],
+  "trusted_alignment": true
+ },
+ "GoldenrodCity_UndergroundTunnel": {
+  "aligned_crystal": "GoldenrodUnderground",
+  "area_ratio": 0.53,
+  "conf": "med",
+  "crystal": [
+   "GoldenrodUnderground"
+  ],
+  "kind": "cave/dungeon",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 16.0,
+  "offset": [
+   -1,
+   0
+  ],
+  "trusted_alignment": false
+ },
+ "IcePath_1F": {
+  "aligned_crystal": "IcePath1F",
+  "area_ratio": 1.29,
+  "conf": "exact",
+  "crystal": [
+   "IcePath1F"
+  ],
+  "kind": "cave/dungeon",
+  "map_type": "MAP_TYPE_UNDERGROUND",
+  "mismatch_pct": 41.9,
+  "offset": [
+   3,
+   0
+  ],
+  "trusted_alignment": false
+ },
+ "IcePath_B1F": {
+  "aligned_crystal": "IcePathB1F",
+  "area_ratio": 2.43,
+  "conf": "exact",
+  "crystal": [
+   "IcePathB1F"
+  ],
+  "kind": "cave/dungeon",
+  "map_type": "MAP_TYPE_UNDERGROUND",
+  "mismatch_pct": 32.5,
+  "offset": [
+   6,
+   7
+  ],
+  "trusted_alignment": false
+ },
+ "IcePath_B2F": {
+  "aligned_crystal": "IcePathB2FBlackthornSide",
+  "area_ratio": 5.29,
+  "conf": "low",
+  "crystal": [
+   "IcePathB2FMahoganySide",
+   "IcePathB2FBlackthornSide"
+  ],
+  "kind": "cave/dungeon",
+  "map_type": "MAP_TYPE_UNDERGROUND",
+  "mismatch_pct": 74.4,
+  "offset": [
+   7,
+   4
+  ],
+  "trusted_alignment": false
+ },
+ "IcePath_B3F": {
+  "aligned_crystal": "IcePathB3F",
+  "area_ratio": 2.02,
+  "conf": "exact",
+  "crystal": [
+   "IcePathB3F"
+  ],
+  "kind": "cave/dungeon",
+  "map_type": "MAP_TYPE_UNDERGROUND",
+  "mismatch_pct": 31.4,
+  "offset": [
+   6,
+   10
+  ],
+  "trusted_alignment": false
+ },
+ "IcePath_B4F": {
+  "aligned_crystal": "IcePathB2FBlackthornSide",
+  "area_ratio": 4.67,
+  "conf": "low",
+  "crystal": [
+   "IcePathB2FBlackthornSide"
+  ],
+  "kind": "cave/dungeon",
+  "map_type": "MAP_TYPE_UNDERGROUND",
+  "mismatch_pct": 76.1,
+  "offset": [
+   12,
+   6
+  ],
+  "trusted_alignment": false
+ },
+ "IlexForest": {
+  "aligned_crystal": "IlexForest",
+  "area_ratio": 3.7,
+  "conf": "exact",
+  "crystal": [
+   "IlexForest"
+  ],
+  "kind": "cave/dungeon",
+  "map_type": "MAP_TYPE_ROUTE",
+  "mismatch_pct": 29.4,
+  "offset": [
+   33,
+   15
+  ],
+  "trusted_alignment": false
+ },
+ "JohtoOutOfRegionStub": {
+  "conf": "none",
+  "crystal": [],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR"
+ },
+ "JohtoSafariGate": {
+  "conf": "none",
+  "crystal": [],
+  "kind": "outdoor",
+  "map_type": "MAP_TYPE_TOWN"
+ },
+ "JohtoSafariGate_Lobby": {
+  "conf": "none",
+  "crystal": [],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR"
+ },
+ "JohtoSafariGate_PokemonCenter": {
+  "conf": "none",
+  "crystal": [],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR"
+ },
+ "JohtoSafari_Entrance": {
+  "conf": "none",
+  "crystal": [],
+  "kind": "outdoor",
+  "map_type": "MAP_TYPE_ROUTE"
+ },
+ "JohtoSafari_Low_Left": {
+  "conf": "none",
+  "crystal": [],
+  "kind": "outdoor",
+  "map_type": "MAP_TYPE_ROUTE"
+ },
+ "JohtoSafari_Low_Mid": {
+  "conf": "none",
+  "crystal": [],
+  "kind": "outdoor",
+  "map_type": "MAP_TYPE_ROUTE"
+ },
+ "JohtoSafari_Low_Right": {
+  "conf": "none",
+  "crystal": [],
+  "kind": "outdoor",
+  "map_type": "MAP_TYPE_ROUTE"
+ },
+ "JohtoSafari_Top_Left": {
+  "conf": "none",
+  "crystal": [],
+  "kind": "outdoor",
+  "map_type": "MAP_TYPE_ROUTE"
+ },
+ "JohtoSafari_Top_Mid": {
+  "conf": "none",
+  "crystal": [],
+  "kind": "outdoor",
+  "map_type": "MAP_TYPE_ROUTE"
+ },
+ "JohtoSafari_Top_Right": {
+  "conf": "none",
+  "crystal": [],
+  "kind": "outdoor",
+  "map_type": "MAP_TYPE_ROUTE"
+ },
+ "LakeOfRage": {
+  "aligned_crystal": "LakeOfRage",
+  "area_ratio": 2.09,
+  "conf": "exact",
+  "crystal": [
+   "LakeOfRage"
+  ],
+  "kind": "outdoor",
+  "map_type": "MAP_TYPE_CITY",
+  "mismatch_pct": 41.5,
+  "offset": [
+   9,
+   11
+  ],
+  "trusted_alignment": false
+ },
+ "LakeOfRageLowTide": {
+  "conf": "none",
+  "crystal": [],
+  "kind": "outdoor",
+  "map_type": "MAP_TYPE_ROUTE"
+ },
+ "LakeOfRage_House1": {
+  "aligned_crystal": "LakeOfRageMagikarpHouse",
+  "area_ratio": 2.03,
+  "conf": "low",
+  "crystal": [
+   "LakeOfRageMagikarpHouse",
+   "LakeOfRageHiddenPowerHouse"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 12.5,
+  "offset": [
+   2,
+   1
+  ],
+  "trusted_alignment": true
+ },
+ "LakeOfRage_House2": {
+  "aligned_crystal": "LakeOfRageMagikarpHouse",
+  "area_ratio": 2.03,
+  "conf": "low",
+  "crystal": [
+   "LakeOfRageMagikarpHouse",
+   "LakeOfRageHiddenPowerHouse"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 10.9,
+  "offset": [
+   3,
+   1
+  ],
+  "trusted_alignment": true
+ },
+ "MahoganyHideout_B1F": {
+  "aligned_crystal": "TeamRocketBaseB1F",
+  "area_ratio": 4.03,
+  "conf": "med",
+  "crystal": [
+   "TeamRocketBaseB1F"
+  ],
+  "kind": "cave/dungeon",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 30.6,
+  "offset": [
+   18,
+   1
+  ],
+  "trusted_alignment": false
+ },
+ "MahoganyHideout_B2F": {
+  "aligned_crystal": "TeamRocketBaseB2F",
+  "area_ratio": 2.11,
+  "conf": "med",
+  "crystal": [
+   "TeamRocketBaseB2F"
+  ],
+  "kind": "cave/dungeon",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 29.1,
+  "offset": [
+   0,
+   7
+  ],
+  "trusted_alignment": true
+ },
+ "MahoganyHideout_B3F": {
+  "aligned_crystal": "TeamRocketBaseB3F",
+  "area_ratio": 1.47,
+  "conf": "med",
+  "crystal": [
+   "TeamRocketBaseB3F"
+  ],
+  "kind": "cave/dungeon",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 42.8,
+  "offset": [
+   6,
+   1
+  ],
+  "trusted_alignment": false
+ },
+ "MahoganyTown_Gym": {
+  "aligned_crystal": "MahoganyGym",
+  "area_ratio": 4.17,
+  "conf": "high",
+  "crystal": [
+   "MahoganyGym"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 18.3,
+  "offset": [
+   5,
+   0
+  ],
+  "trusted_alignment": false
+ },
+ "MahoganyTown_House1": {
+  "aligned_crystal": "MahoganyRedGyaradosSpeechHouse",
+  "area_ratio": 2.03,
+  "conf": "med",
+  "crystal": [
+   "MahoganyRedGyaradosSpeechHouse"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 12.5,
+  "offset": [
+   2,
+   1
+  ],
+  "trusted_alignment": true
+ },
+ "MahoganyTown_PokemonCenter": {
+  "aligned_crystal": "MahoganyPokecenter1F",
+  "area_ratio": 2.0,
+  "conf": "high",
+  "crystal": [
+   "MahoganyPokecenter1F"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 8.8,
+  "offset": [
+   4,
+   1
+  ],
+  "trusted_alignment": true
+ },
+ "MahoganyTown_Shop": {
+  "aligned_crystal": "MahoganyMart1F",
+  "area_ratio": 1.88,
+  "conf": "high",
+  "crystal": [
+   "MahoganyMart1F"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 15.6,
+  "offset": [
+   1,
+   2
+  ],
+  "trusted_alignment": true
+ },
+ "Mahoganytown": {
+  "aligned_crystal": "MahoganyTown",
+  "area_ratio": 3.42,
+  "conf": "high",
+  "crystal": [
+   "MahoganyTown"
+  ],
+  "kind": "outdoor",
+  "map_type": "MAP_TYPE_TOWN",
+  "mismatch_pct": 40.0,
+  "offset": [
+   24,
+   5
+  ],
+  "trusted_alignment": false
+ },
+ "MtMortar_1F_North": {
+  "aligned_crystal": "MountMortar1FOutside",
+  "area_ratio": 1.39,
+  "conf": "low",
+  "crystal": [
+   "MountMortar1FOutside"
+  ],
+  "kind": "cave/dungeon",
+  "map_type": "MAP_TYPE_UNDERGROUND",
+  "mismatch_pct": 52.0,
+  "offset": [
+   0,
+   0
+  ],
+  "trusted_alignment": false
+ },
+ "MtMortar_1F_South": {
+  "aligned_crystal": "MountMortar1FInside",
+  "area_ratio": 1.8,
+  "conf": "low",
+  "crystal": [
+   "MountMortar1FInside"
+  ],
+  "kind": "cave/dungeon",
+  "map_type": "MAP_TYPE_UNDERGROUND",
+  "mismatch_pct": 41.2,
+  "offset": [
+   32,
+   0
+  ],
+  "trusted_alignment": false
+ },
+ "MtMortar_2F": {
+  "aligned_crystal": "MountMortar2FInside",
+  "area_ratio": 1.11,
+  "conf": "med",
+  "crystal": [
+   "MountMortar2FInside"
+  ],
+  "kind": "cave/dungeon",
+  "map_type": "MAP_TYPE_UNDERGROUND",
+  "mismatch_pct": 9.2,
+  "offset": [
+   0,
+   4
+  ],
+  "trusted_alignment": true
+ },
+ "MtMortar_B1F": {
+  "aligned_crystal": "MountMortarB1F",
+  "area_ratio": 1.0,
+  "conf": "med",
+  "crystal": [
+   "MountMortarB1F"
+  ],
+  "kind": "cave/dungeon",
+  "map_type": "MAP_TYPE_UNDERGROUND",
+  "mismatch_pct": 4.7,
+  "offset": [
+   0,
+   0
+  ],
+  "trusted_alignment": true
+ },
+ "MtMortar_EnteiChamber": {
+  "conf": "none",
+  "crystal": [],
+  "kind": "outdoor",
+  "map_type": "MAP_TYPE_ROUTE"
+ },
+ "MtSilver_1F_ItemRoom": {
+  "aligned_crystal": "SilverCaveItemRooms",
+  "area_ratio": 1.11,
+  "conf": "low",
+  "crystal": [
+   "SilverCaveItemRooms"
+  ],
+  "kind": "cave/dungeon",
+  "map_type": "MAP_TYPE_UNDERGROUND",
+  "mismatch_pct": 23.3,
+  "offset": [
+   0,
+   0
+  ],
+  "trusted_alignment": true
+ },
+ "MtSilver_1F_MoltresRoom": {
+  "conf": "none",
+  "crystal": [],
+  "kind": "cave/dungeon",
+  "map_type": "MAP_TYPE_UNDERGROUND"
+ },
+ "MtSilver_1F_WaterfallRoom": {
+  "aligned_crystal": "SilverCaveRoom1",
+  "area_ratio": 4.17,
+  "conf": "low",
+  "crystal": [
+   "SilverCaveRoom1"
+  ],
+  "kind": "cave/dungeon",
+  "map_type": "MAP_TYPE_UNDERGROUND",
+  "mismatch_pct": 51.2,
+  "offset": [
+   34,
+   6
+  ],
+  "trusted_alignment": false
+ },
+ "MtSilver_2F": {
+  "aligned_crystal": "SilverCaveRoom2",
+  "area_ratio": 2.41,
+  "conf": "low",
+  "crystal": [
+   "SilverCaveRoom2"
+  ],
+  "kind": "cave/dungeon",
+  "map_type": "MAP_TYPE_UNDERGROUND",
+  "mismatch_pct": 43.5,
+  "offset": [
+   15,
+   11
+  ],
+  "trusted_alignment": false
+ },
+ "MtSilver_3F": {
+  "aligned_crystal": "SilverCaveRoom3",
+  "area_ratio": 1.91,
+  "conf": "low",
+  "crystal": [
+   "SilverCaveRoom3"
+  ],
+  "kind": "cave/dungeon",
+  "map_type": "MAP_TYPE_UNDERGROUND",
+  "mismatch_pct": 14.2,
+  "offset": [
+   23,
+   -1
+  ],
+  "trusted_alignment": true
+ },
+ "MtSilver_MountainSide": {
+  "conf": "none",
+  "crystal": [],
+  "kind": "outdoor",
+  "map_type": "MAP_TYPE_ROUTE"
+ },
+ "MtSilver_Outside": {
+  "aligned_crystal": "SilverCaveOutside",
+  "area_ratio": 1.1,
+  "conf": "high",
+  "crystal": [
+   "SilverCaveOutside"
+  ],
+  "kind": "outdoor",
+  "map_type": "MAP_TYPE_CITY",
+  "mismatch_pct": 41.7,
+  "offset": [
+   1,
+   0
+  ],
+  "trusted_alignment": false
+ },
+ "MtSilver_PokemonCenter": {
+  "aligned_crystal": "SilverCavePokecenter1F",
+  "area_ratio": 2.0,
+  "conf": "high",
+  "crystal": [
+   "SilverCavePokecenter1F"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 8.8,
+  "offset": [
+   4,
+   1
+  ],
+  "trusted_alignment": true
+ },
+ "MtSilver_Snow": {
+  "conf": "none",
+  "crystal": [],
+  "kind": "outdoor",
+  "map_type": "MAP_TYPE_ROUTE"
+ },
+ "MtSilver_SuicuneGrotto": {
+  "conf": "none",
+  "crystal": [],
+  "kind": "outdoor",
+  "map_type": "MAP_TYPE_ROUTE"
+ },
+ "MtSilver_SummitDay": {
+  "conf": "none",
+  "crystal": [],
+  "kind": "outdoor",
+  "map_type": "MAP_TYPE_ROUTE"
+ },
+ "NationalPark_BugContest": {
+  "aligned_crystal": "NationalParkBugContest",
+  "area_ratio": 1.24,
+  "conf": "high",
+  "crystal": [
+   "NationalParkBugContest"
+  ],
+  "kind": "outdoor",
+  "map_type": "MAP_TYPE_ROUTE",
+  "mismatch_pct": 23.1,
+  "offset": [
+   4,
+   2
+  ],
+  "trusted_alignment": true
+ },
+ "NationalPark_Normal": {
+  "aligned_crystal": "NationalPark",
+  "area_ratio": 1.24,
+  "conf": "high",
+  "crystal": [
+   "NationalPark"
+  ],
+  "kind": "outdoor",
+  "map_type": "MAP_TYPE_ROUTE",
+  "mismatch_pct": 25.0,
+  "offset": [
+   4,
+   2
+  ],
+  "trusted_alignment": true
+ },
+ "NewBarkTown": {
+  "aligned_crystal": "NewBarkTown",
+  "area_ratio": 3.25,
+  "conf": "exact",
+  "crystal": [
+   "NewBarkTown"
+  ],
+  "kind": "outdoor",
+  "map_type": "MAP_TYPE_TOWN",
+  "mismatch_pct": 58.9,
+  "offset": [
+   7,
+   5
+  ],
+  "trusted_alignment": false
+ },
+ "NewBarkTown_House1": {
+  "aligned_crystal": "PlayersNeighborsHouse",
+  "area_ratio": 2.03,
+  "conf": "med",
+  "crystal": [
+   "PlayersNeighborsHouse"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 10.9,
+  "offset": [
+   3,
+   1
+  ],
+  "trusted_alignment": true
+ },
+ "NewBarkTown_House2": {
+  "aligned_crystal": "ElmsHouse",
+  "area_ratio": 2.03,
+  "conf": "med",
+  "crystal": [
+   "ElmsHouse"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 7.8,
+  "offset": [
+   2,
+   1
+  ],
+  "trusted_alignment": true
+ },
+ "NewBarkTown_Lab": {
+  "aligned_crystal": "ElmsLab",
+  "area_ratio": 4.67,
+  "conf": "high",
+  "crystal": [
+   "ElmsLab"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_NONE",
+  "mismatch_pct": 20.0,
+  "offset": [
+   2,
+   1
+  ],
+  "trusted_alignment": false
+ },
+ "NewBarkTown_PlayersHouse_1F": {
+  "aligned_crystal": "PlayersHouse1F",
+  "area_ratio": 2.12,
+  "conf": "high",
+  "crystal": [
+   "PlayersHouse1F"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 11.2,
+  "offset": [
+   1,
+   1
+  ],
+  "trusted_alignment": true
+ },
+ "NewBarkTown_PlayersHouse_2F": {
+  "aligned_crystal": "PlayersHouse2F",
+  "area_ratio": 2.06,
+  "conf": "high",
+  "crystal": [
+   "PlayersHouse2F"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 16.7,
+  "offset": [
+   3,
+   2
+  ],
+  "trusted_alignment": true
+ },
+ "OlivineCity": {
+  "aligned_crystal": "OlivineCity",
+  "area_ratio": 2.6,
+  "conf": "exact",
+  "crystal": [
+   "OlivineCity"
+  ],
+  "kind": "outdoor",
+  "map_type": "MAP_TYPE_CITY",
+  "mismatch_pct": 34.6,
+  "offset": [
+   12,
+   31
+  ],
+  "trusted_alignment": false
+ },
+ "OlivineCity_Cafe": {
+  "aligned_crystal": "OlivineCafe",
+  "area_ratio": 1.25,
+  "conf": "high",
+  "crystal": [
+   "OlivineCafe"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 4.7,
+  "offset": [
+   0,
+   1
+  ],
+  "trusted_alignment": true
+ },
+ "OlivineCity_Gym": {
+  "aligned_crystal": "OlivineGym",
+  "area_ratio": 2.34,
+  "conf": "high",
+  "crystal": [
+   "OlivineGym"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 30.6,
+  "offset": [
+   3,
+   0
+  ],
+  "trusted_alignment": false
+ },
+ "OlivineCity_House1": {
+  "aligned_crystal": "OlivineTimsHouse",
+  "area_ratio": 2.03,
+  "conf": "low",
+  "crystal": [
+   "OlivineTimsHouse",
+   "OlivineGoodRodHouse",
+   "OlivinePunishmentSpeechHouse",
+   "OlivineHouseBeta"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 12.5,
+  "offset": [
+   2,
+   1
+  ],
+  "trusted_alignment": true
+ },
+ "OlivineCity_House2": {
+  "aligned_crystal": "OlivineTimsHouse",
+  "area_ratio": 2.03,
+  "conf": "low",
+  "crystal": [
+   "OlivineTimsHouse",
+   "OlivineGoodRodHouse",
+   "OlivinePunishmentSpeechHouse",
+   "OlivineHouseBeta"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 10.9,
+  "offset": [
+   3,
+   1
+  ],
+  "trusted_alignment": true
+ },
+ "OlivineCity_House3": {
+  "aligned_crystal": "OlivineTimsHouse",
+  "area_ratio": 2.03,
+  "conf": "low",
+  "crystal": [
+   "OlivineTimsHouse",
+   "OlivineGoodRodHouse",
+   "OlivinePunishmentSpeechHouse",
+   "OlivineHouseBeta"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 12.5,
+  "offset": [
+   2,
+   1
+  ],
+  "trusted_alignment": true
+ },
+ "OlivineCity_Lighthouse": {
+  "aligned_crystal": "OlivineLighthouse2F",
+  "area_ratio": 9.44,
+  "conf": "low",
+  "crystal": [
+   "OlivineLighthouse1F",
+   "OlivineLighthouse2F",
+   "OlivineLighthouse3F",
+   "OlivineLighthouse4F",
+   "OlivineLighthouse5F",
+   "OlivineLighthouse6F"
+  ],
+  "kind": "cave/dungeon",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 16.1,
+  "offset": [
+   33,
+   1
+  ],
+  "trusted_alignment": false
+ },
+ "OlivineCity_Mart": {
+  "aligned_crystal": "OlivineMart",
+  "area_ratio": 1.31,
+  "conf": "high",
+  "crystal": [
+   "OlivineMart"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 11.5,
+  "offset": [
+   2,
+   0
+  ],
+  "trusted_alignment": true
+ },
+ "OlivineCity_PokemonCenter": {
+  "aligned_crystal": "OlivinePokecenter1F",
+  "area_ratio": 2.0,
+  "conf": "high",
+  "crystal": [
+   "OlivinePokecenter1F"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 8.8,
+  "offset": [
+   4,
+   1
+  ],
+  "trusted_alignment": true
+ },
+ "OlivineCity_PortInside": {
+  "aligned_crystal": "OlivinePortPassage",
+  "area_ratio": 1.4,
+  "conf": "low",
+  "crystal": [
+   "OlivinePortPassage"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 34.6,
+  "offset": [
+   -2,
+   10
+  ],
+  "trusted_alignment": false
+ },
+ "OlivineCity_PortOutside": {
+  "aligned_crystal": "OlivinePort",
+  "area_ratio": 1.02,
+  "conf": "med",
+  "crystal": [
+   "OlivinePort"
+  ],
+  "kind": "outdoor",
+  "map_type": "MAP_TYPE_OCEAN_ROUTE",
+  "mismatch_pct": 38.9,
+  "offset": [
+   4,
+   0
+  ],
+  "trusted_alignment": false
+ },
+ "ReceptionGate": {
+  "conf": "none",
+  "crystal": [],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR"
+ },
+ "Route26": {
+  "aligned_crystal": "Route26",
+  "area_ratio": 1.46,
+  "conf": "exact",
+  "crystal": [
+   "Route26"
+  ],
+  "kind": "outdoor",
+  "map_type": "MAP_TYPE_ROUTE",
+  "mismatch_pct": 50.5,
+  "offset": [
+   0,
+   -27
+  ],
+  "trusted_alignment": false
+ },
+ "Route26North": {
+  "conf": "none",
+  "crystal": [],
+  "kind": "outdoor",
+  "map_type": "MAP_TYPE_ROUTE"
+ },
+ "Route26_House1": {
+  "aligned_crystal": "Route26HealHouse",
+  "area_ratio": 2.03,
+  "conf": "low",
+  "crystal": [
+   "Route26HealHouse"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 12.5,
+  "offset": [
+   2,
+   1
+  ],
+  "trusted_alignment": true
+ },
+ "Route26_House2": {
+  "aligned_crystal": "Route26HealHouse",
+  "area_ratio": 2.03,
+  "conf": "low",
+  "crystal": [
+   "Route26HealHouse"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 10.9,
+  "offset": [
+   3,
+   1
+  ],
+  "trusted_alignment": true
+ },
+ "Route27": {
+  "aligned_crystal": "Route27",
+  "area_ratio": 4.44,
+  "conf": "exact",
+  "crystal": [
+   "Route27"
+  ],
+  "kind": "outdoor",
+  "map_type": "MAP_TYPE_ROUTE",
+  "mismatch_pct": 44.6,
+  "offset": [
+   5,
+   15
+  ],
+  "trusted_alignment": false
+ },
+ "Route27_House": {
+  "aligned_crystal": "Route27SandstormHouse",
+  "area_ratio": 2.03,
+  "conf": "high",
+  "crystal": [
+   "Route27SandstormHouse"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 12.5,
+  "offset": [
+   2,
+   1
+  ],
+  "trusted_alignment": true
+ },
+ "Route28": {
+  "aligned_crystal": "Route28",
+  "area_ratio": 1.22,
+  "conf": "exact",
+  "crystal": [
+   "Route28"
+  ],
+  "kind": "outdoor",
+  "map_type": "MAP_TYPE_ROUTE",
+  "mismatch_pct": 4.3,
+  "offset": [
+   0,
+   4
+  ],
+  "trusted_alignment": true
+ },
+ "Route28_House": {
+  "aligned_crystal": "Route28SteelWingHouse",
+  "area_ratio": 2.03,
+  "conf": "high",
+  "crystal": [
+   "Route28SteelWingHouse"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 12.5,
+  "offset": [
+   2,
+   1
+  ],
+  "trusted_alignment": true
+ },
+ "Route29": {
+  "aligned_crystal": "Route29",
+  "area_ratio": 2.07,
+  "conf": "exact",
+  "crystal": [
+   "Route29"
+  ],
+  "kind": "outdoor",
+  "map_type": "MAP_TYPE_ROUTE",
+  "mismatch_pct": 51.2,
+  "offset": [
+   8,
+   10
+  ],
+  "trusted_alignment": false
+ },
+ "Route30": {
+  "aligned_crystal": "Route30",
+  "area_ratio": 3.11,
+  "conf": "exact",
+  "crystal": [
+   "Route30"
+  ],
+  "kind": "outdoor",
+  "map_type": "MAP_TYPE_ROUTE",
+  "mismatch_pct": 22.8,
+  "offset": [
+   18,
+   0
+  ],
+  "trusted_alignment": false
+ },
+ "Route30_House": {
+  "aligned_crystal": "Route30BerryHouse",
+  "area_ratio": 1.72,
+  "conf": "high",
+  "crystal": [
+   "Route30BerryHouse"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 12.5,
+  "offset": [
+   2,
+   1
+  ],
+  "trusted_alignment": true
+ },
+ "Route30_MrPokemonsHouse": {
+  "aligned_crystal": "MrPokemonsHouse",
+  "area_ratio": 2.03,
+  "conf": "high",
+  "crystal": [
+   "MrPokemonsHouse"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 15.6,
+  "offset": [
+   0,
+   0
+  ],
+  "trusted_alignment": true
+ },
+ "Route31": {
+  "aligned_crystal": "Route31",
+  "area_ratio": 1.92,
+  "conf": "exact",
+  "crystal": [
+   "Route31"
+  ],
+  "kind": "outdoor",
+  "map_type": "MAP_TYPE_ROUTE",
+  "mismatch_pct": 35.6,
+  "offset": [
+   0,
+   4
+  ],
+  "trusted_alignment": false
+ },
+ "Route32": {
+  "aligned_crystal": "Route32",
+  "area_ratio": 2.4,
+  "conf": "exact",
+  "crystal": [
+   "Route32"
+  ],
+  "kind": "outdoor",
+  "map_type": "MAP_TYPE_ROUTE",
+  "mismatch_pct": 53.1,
+  "offset": [
+   8,
+   1
+  ],
+  "trusted_alignment": false
+ },
+ "Route32_PokemonCenter": {
+  "aligned_crystal": "Route32Pokecenter1F",
+  "area_ratio": 2.0,
+  "conf": "high",
+  "crystal": [
+   "Route32Pokecenter1F"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 8.8,
+  "offset": [
+   4,
+   1
+  ],
+  "trusted_alignment": true
+ },
+ "Route33": {
+  "aligned_crystal": "Route33",
+  "area_ratio": 4.89,
+  "conf": "exact",
+  "crystal": [
+   "Route33"
+  ],
+  "kind": "outdoor",
+  "map_type": "MAP_TYPE_ROUTE",
+  "mismatch_pct": 40.0,
+  "offset": [
+   16,
+   8
+  ],
+  "trusted_alignment": false
+ },
+ "Route34": {
+  "aligned_crystal": "Route34",
+  "area_ratio": 5.0,
+  "conf": "exact",
+  "crystal": [
+   "Route34"
+  ],
+  "kind": "outdoor",
+  "map_type": "MAP_TYPE_ROUTE",
+  "mismatch_pct": 44.0,
+  "offset": [
+   16,
+   30
+  ],
+  "trusted_alignment": false
+ },
+ "Route34_DayCare": {
+  "aligned_crystal": "DayCare",
+  "area_ratio": 1.93,
+  "conf": "high",
+  "crystal": [
+   "DayCare"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 30.0,
+  "offset": [
+   2,
+   0
+  ],
+  "trusted_alignment": true
+ },
+ "Route35": {
+  "aligned_crystal": "Route35",
+  "area_ratio": 2.72,
+  "conf": "exact",
+  "crystal": [
+   "Route35"
+  ],
+  "kind": "outdoor",
+  "map_type": "MAP_TYPE_ROUTE",
+  "mismatch_pct": 39.6,
+  "offset": [
+   15,
+   0
+  ],
+  "trusted_alignment": false
+ },
+ "Route36": {
+  "aligned_crystal": "Route36",
+  "area_ratio": 1.83,
+  "conf": "exact",
+  "crystal": [
+   "Route36"
+  ],
+  "kind": "outdoor",
+  "map_type": "MAP_TYPE_ROUTE",
+  "mismatch_pct": 30.2,
+  "offset": [
+   6,
+   12
+  ],
+  "trusted_alignment": false
+ },
+ "Route37": {
+  "aligned_crystal": "Route37",
+  "area_ratio": 3.67,
+  "conf": "exact",
+  "crystal": [
+   "Route37"
+  ],
+  "kind": "outdoor",
+  "map_type": "MAP_TYPE_ROUTE",
+  "mismatch_pct": 50.0,
+  "offset": [
+   4,
+   4
+  ],
+  "trusted_alignment": false
+ },
+ "Route38": {
+  "aligned_crystal": "Route38",
+  "area_ratio": 3.61,
+  "conf": "exact",
+  "crystal": [
+   "Route38"
+  ],
+  "kind": "outdoor",
+  "map_type": "MAP_TYPE_ROUTE",
+  "mismatch_pct": 53.6,
+  "offset": [
+   12,
+   9
+  ],
+  "trusted_alignment": false
+ },
+ "Route39": {
+  "aligned_crystal": "Route39",
+  "area_ratio": 3.0,
+  "conf": "exact",
+  "crystal": [
+   "Route39"
+  ],
+  "kind": "outdoor",
+  "map_type": "MAP_TYPE_ROUTE",
+  "mismatch_pct": 50.3,
+  "offset": [
+   16,
+   12
+  ],
+  "trusted_alignment": false
+ },
+ "Route39_Barn": {
+  "aligned_crystal": "Route39Barn",
+  "area_ratio": 5.84,
+  "conf": "high",
+  "crystal": [
+   "Route39Barn"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 26.6,
+  "offset": [
+   7,
+   1
+  ],
+  "trusted_alignment": false
+ },
+ "Route39_FarmHouse": {
+  "aligned_crystal": "Route39Farmhouse",
+  "area_ratio": 2.03,
+  "conf": "high",
+  "crystal": [
+   "Route39Farmhouse"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 12.5,
+  "offset": [
+   2,
+   1
+  ],
+  "trusted_alignment": true
+ },
+ "Route40": {
+  "aligned_crystal": "Route40",
+  "area_ratio": 2.46,
+  "conf": "exact",
+  "crystal": [
+   "Route40"
+  ],
+  "kind": "outdoor",
+  "map_type": "MAP_TYPE_ROUTE",
+  "mismatch_pct": 6.4,
+  "offset": [
+   4,
+   9
+  ],
+  "trusted_alignment": true
+ },
+ "Route41": {
+  "aligned_crystal": "Route41",
+  "area_ratio": 2.36,
+  "conf": "exact",
+  "crystal": [
+   "Route41"
+  ],
+  "kind": "outdoor",
+  "map_type": "MAP_TYPE_ROUTE",
+  "mismatch_pct": 41.7,
+  "offset": [
+   24,
+   0
+  ],
+  "trusted_alignment": false
+ },
+ "Route42": {
+  "aligned_crystal": "Route42",
+  "area_ratio": 1.83,
+  "conf": "exact",
+  "crystal": [
+   "Route42"
+  ],
+  "kind": "outdoor",
+  "map_type": "MAP_TYPE_ROUTE",
+  "mismatch_pct": 41.5,
+  "offset": [
+   12,
+   2
+  ],
+  "trusted_alignment": false
+ },
+ "Route43": {
+  "aligned_crystal": "Route43",
+  "area_ratio": 1.67,
+  "conf": "exact",
+  "crystal": [
+   "Route43"
+  ],
+  "kind": "outdoor",
+  "map_type": "MAP_TYPE_ROUTE",
+  "mismatch_pct": 38.7,
+  "offset": [
+   2,
+   0
+  ],
+  "trusted_alignment": false
+ },
+ "Route43_StormPlateau": {
+  "conf": "none",
+  "crystal": [],
+  "kind": "outdoor",
+  "map_type": "MAP_TYPE_ROUTE"
+ },
+ "Route44": {
+  "aligned_crystal": "Route44",
+  "area_ratio": 2.6,
+  "conf": "exact",
+  "crystal": [
+   "Route44"
+  ],
+  "kind": "outdoor",
+  "map_type": "MAP_TYPE_ROUTE",
+  "mismatch_pct": 62.8,
+  "offset": [
+   3,
+   10
+  ],
+  "trusted_alignment": false
+ },
+ "Route45": {
+  "aligned_crystal": "Route45",
+  "area_ratio": 2.56,
+  "conf": "exact",
+  "crystal": [
+   "Route45"
+  ],
+  "kind": "outdoor",
+  "map_type": "MAP_TYPE_ROUTE",
+  "mismatch_pct": 51.8,
+  "offset": [
+   26,
+   6
+  ],
+  "trusted_alignment": false
+ },
+ "Route46": {
+  "aligned_crystal": "Route46",
+  "area_ratio": 1.73,
+  "conf": "exact",
+  "crystal": [
+   "Route46"
+  ],
+  "kind": "outdoor",
+  "map_type": "MAP_TYPE_ROUTE",
+  "mismatch_pct": 36.2,
+  "offset": [
+   2,
+   6
+  ],
+  "trusted_alignment": false
+ },
+ "Route47": {
+  "conf": "none",
+  "crystal": [],
+  "kind": "outdoor",
+  "map_type": "MAP_TYPE_ROUTE"
+ },
+ "Route48": {
+  "conf": "none",
+  "crystal": [],
+  "kind": "outdoor",
+  "map_type": "MAP_TYPE_ROUTE"
+ },
+ "RuinsOfAlph_B1F": {
+  "aligned_crystal": "RuinsOfAlphInnerChamber",
+  "area_ratio": 1.66,
+  "conf": "low",
+  "crystal": [
+   "RuinsOfAlphInnerChamber"
+  ],
+  "kind": "cave/dungeon",
+  "map_type": "MAP_TYPE_UNDERGROUND",
+  "mismatch_pct": 36.8,
+  "offset": [
+   5,
+   2
+  ],
+  "trusted_alignment": false
+ },
+ "RuinsOfAlph_Lab": {
+  "aligned_crystal": "RuinsOfAlphResearchCenter",
+  "area_ratio": 1.41,
+  "conf": "high",
+  "crystal": [
+   "RuinsOfAlphResearchCenter"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 14.1,
+  "offset": [
+   0,
+   0
+  ],
+  "trusted_alignment": true
+ },
+ "RuinsOfAlph_Outside": {
+  "aligned_crystal": "RuinsOfAlphOutside",
+  "area_ratio": 3.07,
+  "conf": "exact",
+  "crystal": [
+   "RuinsOfAlphOutside"
+  ],
+  "kind": "outdoor",
+  "map_type": "MAP_TYPE_ROUTE",
+  "mismatch_pct": 49.7,
+  "offset": [
+   22,
+   4
+  ],
+  "trusted_alignment": false
+ },
+ "RuinsOfAlph_PuzzleAndRewardChambers": {
+  "aligned_crystal": "RuinsOfAlphKabutoChamber",
+  "area_ratio": 22.1,
+  "conf": "low",
+  "crystal": [
+   "RuinsOfAlphKabutoChamber",
+   "RuinsOfAlphOmanyteChamber",
+   "RuinsOfAlphAerodactylChamber",
+   "RuinsOfAlphHoOhChamber"
+  ],
+  "kind": "cave/dungeon",
+  "map_type": "MAP_TYPE_UNDERGROUND",
+  "mismatch_pct": 25.0,
+  "offset": [
+   0,
+   1
+  ],
+  "trusted_alignment": false
+ },
+ "RuinsOfAlph_WordsRoom1": {
+  "aligned_crystal": "RuinsOfAlphKabutoWordRoom",
+  "area_ratio": 1.21,
+  "conf": "low",
+  "crystal": [
+   "RuinsOfAlphKabutoWordRoom"
+  ],
+  "kind": "cave/dungeon",
+  "map_type": "MAP_TYPE_UNDERGROUND",
+  "mismatch_pct": 13.2,
+  "offset": [
+   0,
+   1
+  ],
+  "trusted_alignment": true
+ },
+ "RuinsOfAlph_WordsRoom2": {
+  "aligned_crystal": "RuinsOfAlphOmanyteWordRoom",
+  "area_ratio": 0.81,
+  "conf": "low",
+  "crystal": [
+   "RuinsOfAlphOmanyteWordRoom"
+  ],
+  "kind": "cave/dungeon",
+  "map_type": "MAP_TYPE_UNDERGROUND",
+  "mismatch_pct": 14.2,
+  "offset": [
+   0,
+   0
+  ],
+  "trusted_alignment": true
+ },
+ "RuinsOfAlph_WordsRoom3": {
+  "aligned_crystal": "RuinsOfAlphAerodactylWordRoom",
+  "area_ratio": 0.93,
+  "conf": "low",
+  "crystal": [
+   "RuinsOfAlphAerodactylWordRoom"
+  ],
+  "kind": "cave/dungeon",
+  "map_type": "MAP_TYPE_UNDERGROUND",
+  "mismatch_pct": 7.7,
+  "offset": [
+   0,
+   0
+  ],
+  "trusted_alignment": true
+ },
+ "RuinsOfAlph_WordsRoom4": {
+  "aligned_crystal": "RuinsOfAlphHoOhWordRoom",
+  "area_ratio": 0.54,
+  "conf": "low",
+  "crystal": [
+   "RuinsOfAlphHoOhWordRoom"
+  ],
+  "kind": "cave/dungeon",
+  "map_type": "MAP_TYPE_UNDERGROUND",
+  "mismatch_pct": 14.2,
+  "offset": [
+   0,
+   0
+  ],
+  "trusted_alignment": false
+ },
+ "SlowpokeWell_B1F": {
+  "aligned_crystal": "SlowpokeWellB1F",
+  "area_ratio": 2.84,
+  "conf": "exact",
+  "crystal": [
+   "SlowpokeWellB1F"
+  ],
+  "kind": "cave/dungeon",
+  "map_type": "MAP_TYPE_UNDERGROUND",
+  "mismatch_pct": 42.5,
+  "offset": [
+   12,
+   14
+  ],
+  "trusted_alignment": false
+ },
+ "SlowpokeWell_B2F": {
+  "aligned_crystal": "SlowpokeWellB2F",
+  "area_ratio": 2.83,
+  "conf": "exact",
+  "crystal": [
+   "SlowpokeWellB2F"
+  ],
+  "kind": "cave/dungeon",
+  "map_type": "MAP_TYPE_UNDERGROUND",
+  "mismatch_pct": 22.2,
+  "offset": [
+   8,
+   5
+  ],
+  "trusted_alignment": true
+ },
+ "SproutTower_1F": {
+  "aligned_crystal": "SproutTower1F",
+  "area_ratio": 1.95,
+  "conf": "exact",
+  "crystal": [
+   "SproutTower1F"
+  ],
+  "kind": "cave/dungeon",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 25.0,
+  "offset": [
+   2,
+   1
+  ],
+  "trusted_alignment": true
+ },
+ "SproutTower_2F": {
+  "aligned_crystal": "SproutTower2F",
+  "area_ratio": 1.95,
+  "conf": "exact",
+  "crystal": [
+   "SproutTower2F"
+  ],
+  "kind": "cave/dungeon",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 16.9,
+  "offset": [
+   0,
+   1
+  ],
+  "trusted_alignment": true
+ },
+ "SproutTower_3F": {
+  "aligned_crystal": "SproutTower3F",
+  "area_ratio": 1.95,
+  "conf": "exact",
+  "crystal": [
+   "SproutTower3F"
+  ],
+  "kind": "cave/dungeon",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 15.6,
+  "offset": [
+   3,
+   2
+  ],
+  "trusted_alignment": true
+ },
+ "TinTower_1F": {
+  "aligned_crystal": "TinTower1F",
+  "area_ratio": 1.11,
+  "conf": "exact",
+  "crystal": [
+   "TinTower1F"
+  ],
+  "kind": "cave/dungeon",
+  "map_type": "MAP_TYPE_UNDERGROUND",
+  "mismatch_pct": 18.9,
+  "offset": [
+   0,
+   1
+  ],
+  "trusted_alignment": true
+ },
+ "TinTower_2F": {
+  "aligned_crystal": "TinTower2F",
+  "area_ratio": 1.16,
+  "conf": "exact",
+  "crystal": [
+   "TinTower2F"
+  ],
+  "kind": "cave/dungeon",
+  "map_type": "MAP_TYPE_UNDERGROUND",
+  "mismatch_pct": 17.5,
+  "offset": [
+   0,
+   1
+  ],
+  "trusted_alignment": true
+ },
+ "TinTower_3F": {
+  "aligned_crystal": "TinTower3F",
+  "area_ratio": 1.05,
+  "conf": "exact",
+  "crystal": [
+   "TinTower3F"
+  ],
+  "kind": "cave/dungeon",
+  "map_type": "MAP_TYPE_UNDERGROUND",
+  "mismatch_pct": 37.5,
+  "offset": [
+   0,
+   0
+  ],
+  "trusted_alignment": false
+ },
+ "TinTower_4F": {
+  "aligned_crystal": "TinTower4F",
+  "area_ratio": 1.1,
+  "conf": "exact",
+  "crystal": [
+   "TinTower4F"
+  ],
+  "kind": "cave/dungeon",
+  "map_type": "MAP_TYPE_UNDERGROUND",
+  "mismatch_pct": 41.9,
+  "offset": [
+   0,
+   0
+  ],
+  "trusted_alignment": false
+ },
+ "TinTower_5F": {
+  "aligned_crystal": "TinTower5F",
+  "area_ratio": 1.1,
+  "conf": "exact",
+  "crystal": [
+   "TinTower5F"
+  ],
+  "kind": "cave/dungeon",
+  "map_type": "MAP_TYPE_UNDERGROUND",
+  "mismatch_pct": 46.1,
+  "offset": [
+   1,
+   0
+  ],
+  "trusted_alignment": false
+ },
+ "TinTower_6F": {
+  "aligned_crystal": "TinTower6F",
+  "area_ratio": 1.1,
+  "conf": "exact",
+  "crystal": [
+   "TinTower6F"
+  ],
+  "kind": "cave/dungeon",
+  "map_type": "MAP_TYPE_UNDERGROUND",
+  "mismatch_pct": 30.6,
+  "offset": [
+   0,
+   0
+  ],
+  "trusted_alignment": false
+ },
+ "TinTower_7F": {
+  "aligned_crystal": "TinTower7F",
+  "area_ratio": 1.1,
+  "conf": "exact",
+  "crystal": [
+   "TinTower7F"
+  ],
+  "kind": "cave/dungeon",
+  "map_type": "MAP_TYPE_UNDERGROUND",
+  "mismatch_pct": 42.2,
+  "offset": [
+   0,
+   0
+  ],
+  "trusted_alignment": false
+ },
+ "TinTower_8F": {
+  "aligned_crystal": "TinTower8F",
+  "area_ratio": 1.1,
+  "conf": "exact",
+  "crystal": [
+   "TinTower8F"
+  ],
+  "kind": "cave/dungeon",
+  "map_type": "MAP_TYPE_UNDERGROUND",
+  "mismatch_pct": 40.0,
+  "offset": [
+   1,
+   0
+  ],
+  "trusted_alignment": false
+ },
+ "TinTower_9F": {
+  "aligned_crystal": "TinTower9F",
+  "area_ratio": 1.05,
+  "conf": "exact",
+  "crystal": [
+   "TinTower9F"
+  ],
+  "kind": "cave/dungeon",
+  "map_type": "MAP_TYPE_UNDERGROUND",
+  "mismatch_pct": 42.2,
+  "offset": [
+   0,
+   0
+  ],
+  "trusted_alignment": false
+ },
+ "TinTower_RoofDay": {
+  "aligned_crystal": "TinTowerRoof",
+  "area_ratio": 1.34,
+  "conf": "high",
+  "crystal": [
+   "TinTowerRoof"
+  ],
+  "kind": "outdoor",
+  "map_type": "MAP_TYPE_ROUTE",
+  "mismatch_pct": 5.3,
+  "offset": [
+   1,
+   2
+  ],
+  "trusted_alignment": true
+ },
+ "TohjoFalls_Cavern": {
+  "aligned_crystal": "TohjoFalls",
+  "area_ratio": 4.33,
+  "conf": "med",
+  "crystal": [
+   "TohjoFalls"
+  ],
+  "kind": "cave/dungeon",
+  "map_type": "MAP_TYPE_UNDERGROUND",
+  "mismatch_pct": 34.1,
+  "offset": [
+   11,
+   0
+  ],
+  "trusted_alignment": false
+ },
+ "TohjoFalls_GiovanniRoom": {
+  "conf": "none",
+  "crystal": [],
+  "kind": "cave/dungeon",
+  "map_type": "MAP_TYPE_UNDERGROUND"
+ },
+ "TrainerHill_1F": {
+  "conf": "none",
+  "crystal": [],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR"
+ },
+ "TrainerHill_2F": {
+  "conf": "none",
+  "crystal": [],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR"
+ },
+ "TrainerHill_3F": {
+  "conf": "none",
+  "crystal": [],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR"
+ },
+ "TrainerHill_4F": {
+  "conf": "none",
+  "crystal": [],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR"
+ },
+ "TrainerHill_Courtyard": {
+  "conf": "none",
+  "crystal": [],
+  "kind": "outdoor",
+  "map_type": "MAP_TYPE_ROUTE"
+ },
+ "TrainerHill_Elevator": {
+  "conf": "none",
+  "crystal": [],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR"
+ },
+ "TrainerHill_Entrance": {
+  "conf": "none",
+  "crystal": [],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR"
+ },
+ "TrainerHill_Roof": {
+  "conf": "none",
+  "crystal": [],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR"
+ },
+ "UnionCave_1F": {
+  "aligned_crystal": "UnionCave1F",
+  "area_ratio": 4.0,
+  "conf": "exact",
+  "crystal": [
+   "UnionCave1F"
+  ],
+  "kind": "cave/dungeon",
+  "map_type": "MAP_TYPE_UNDERGROUND",
+  "mismatch_pct": 41.9,
+  "offset": [
+   25,
+   15
+  ],
+  "trusted_alignment": false
+ },
+ "UnionCave_B1F": {
+  "aligned_crystal": "UnionCaveB1F",
+  "area_ratio": 3.2,
+  "conf": "exact",
+  "crystal": [
+   "UnionCaveB1F"
+  ],
+  "kind": "cave/dungeon",
+  "map_type": "MAP_TYPE_UNDERGROUND",
+  "mismatch_pct": 27.6,
+  "offset": [
+   24,
+   0
+  ],
+  "trusted_alignment": false
+ },
+ "UnionCave_B2F": {
+  "aligned_crystal": "UnionCaveB2F",
+  "area_ratio": 2.78,
+  "conf": "exact",
+  "crystal": [
+   "UnionCaveB2F"
+  ],
+  "kind": "cave/dungeon",
+  "map_type": "MAP_TYPE_UNDERGROUND",
+  "mismatch_pct": 45.4,
+  "offset": [
+   18,
+   0
+  ],
+  "trusted_alignment": false
+ },
+ "VioletCity": {
+  "aligned_crystal": "VioletCity",
+  "area_ratio": 2.06,
+  "conf": "exact",
+  "crystal": [
+   "VioletCity"
+  ],
+  "kind": "outdoor",
+  "map_type": "MAP_TYPE_CITY",
+  "mismatch_pct": 39.3,
+  "offset": [
+   5,
+   19
+  ],
+  "trusted_alignment": false
+ },
+ "VioletCity_Gym": {
+  "aligned_crystal": "VioletGym",
+  "area_ratio": 2.49,
+  "conf": "high",
+  "crystal": [
+   "VioletGym"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 33.1,
+  "offset": [
+   0,
+   4
+  ],
+  "trusted_alignment": false
+ },
+ "VioletCity_House1": {
+  "aligned_crystal": "VioletKylesHouse",
+  "area_ratio": 2.03,
+  "conf": "low",
+  "crystal": [
+   "VioletKylesHouse",
+   "VioletNicknameSpeechHouse"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 7.8,
+  "offset": [
+   2,
+   1
+  ],
+  "trusted_alignment": true
+ },
+ "VioletCity_House2": {
+  "aligned_crystal": "VioletKylesHouse",
+  "area_ratio": 2.03,
+  "conf": "low",
+  "crystal": [
+   "VioletKylesHouse",
+   "VioletNicknameSpeechHouse"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 9.4,
+  "offset": [
+   3,
+   1
+  ],
+  "trusted_alignment": true
+ },
+ "VioletCity_Mart": {
+  "aligned_crystal": "VioletMart",
+  "area_ratio": 1.31,
+  "conf": "high",
+  "crystal": [
+   "VioletMart"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 11.5,
+  "offset": [
+   2,
+   0
+  ],
+  "trusted_alignment": true
+ },
+ "VioletCity_PokemonCenter": {
+  "aligned_crystal": "VioletPokecenter1F",
+  "area_ratio": 2.0,
+  "conf": "high",
+  "crystal": [
+   "VioletPokecenter1F"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 8.8,
+  "offset": [
+   4,
+   1
+  ],
+  "trusted_alignment": true
+ },
+ "VioletCity_TrainerSchool": {
+  "aligned_crystal": "EarlsPokemonAcademy",
+  "area_ratio": 1.64,
+  "conf": "high",
+  "crystal": [
+   "EarlsPokemonAcademy"
+  ],
+  "kind": "interior",
+  "map_type": "MAP_TYPE_INDOOR",
+  "mismatch_pct": 19.5,
+  "offset": [
+   1,
+   2
+  ],
+  "trusted_alignment": true
+ },
+ "WhirlIslands_1F": {
+  "aligned_crystal": "WhirlIslandNE",
+  "area_ratio": 10.0,
+  "conf": "low",
+  "crystal": [
+   "WhirlIslandNW",
+   "WhirlIslandNE",
+   "WhirlIslandSW",
+   "WhirlIslandSE",
+   "WhirlIslandCave"
+  ],
+  "kind": "cave/dungeon",
+  "map_type": "MAP_TYPE_UNDERGROUND",
+  "mismatch_pct": 13.3,
+  "offset": [
+   0,
+   18
+  ],
+  "trusted_alignment": false
+ },
+ "WhirlIslands_B1F": {
+  "aligned_crystal": "WhirlIslandB1F",
+  "area_ratio": 4.78,
+  "conf": "low",
+  "crystal": [
+   "WhirlIslandB1F"
+  ],
+  "kind": "cave/dungeon",
+  "map_type": "MAP_TYPE_UNDERGROUND",
+  "mismatch_pct": 49.4,
+  "offset": [
+   42,
+   20
+  ],
+  "trusted_alignment": false
+ },
+ "WhirlIslands_B1F_Inner": {
+  "conf": "none",
+  "crystal": [],
+  "kind": "cave/dungeon",
+  "map_type": "MAP_TYPE_UNDERGROUND"
+ },
+ "WhirlIslands_B2F": {
+  "aligned_crystal": "WhirlIslandB2F",
+  "area_ratio": 2.62,
+  "conf": "low",
+  "crystal": [
+   "WhirlIslandB2F"
+  ],
+  "kind": "cave/dungeon",
+  "map_type": "MAP_TYPE_UNDERGROUND",
+  "mismatch_pct": 40.4,
+  "offset": [
+   0,
+   -7
+  ],
+  "trusted_alignment": false
+ },
+ "WhirlIslands_B3F": {
+  "conf": "none",
+  "crystal": [],
+  "kind": "cave/dungeon",
+  "map_type": "MAP_TYPE_UNDERGROUND"
+ },
+ "WhirlIslands_Descent": {
+  "conf": "none",
+  "crystal": [],
+  "kind": "cave/dungeon",
+  "map_type": "MAP_TYPE_UNDERGROUND"
+ },
+ "WhirlIslands_LugiaChamber": {
+  "aligned_crystal": "WhirlIslandLugiaChamber",
+  "area_ratio": 6.56,
+  "conf": "med",
+  "crystal": [
+   "WhirlIslandLugiaChamber"
+  ],
+  "kind": "cave/dungeon",
+  "map_type": "MAP_TYPE_UNDERGROUND",
+  "mismatch_pct": 29.2,
+  "offset": [
+   3,
+   4
+  ],
+  "trusted_alignment": false
+ }
+}
