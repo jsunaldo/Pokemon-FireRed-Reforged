@@ -134,6 +134,19 @@
       "trainer_sight_or_berry_tree_id": "0",
       "script": "JohtoItem_Find_PpUp",
       "flag": "FLAG_JITEM_VIOLETCITY_04"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_YOUNGSTER",
+      "x": 42,
+      "y": 48,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
+      "movement_range_x": 1,
+      "movement_range_y": 1,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "VioletCity_EventScript_FollowerYoungster",
+      "flag": "0"
     }
   ],
   "bg_events": [
