@@ -1766,6 +1766,7 @@
 #define FLAG_JITEM_VIOLETCITY_02                     FLAG_EXT_GENERAL(385)
 #define FLAG_JITEM_VIOLETCITY_03                     FLAG_EXT_GENERAL(386)
 #define FLAG_JITEM_VIOLETCITY_T1                     FLAG_EXT_GENERAL(387)
+#define FLAG_JITEM_VIOLETCITY_04                     FLAG_EXT_GENERAL(740)
 #define FLAG_JHID_AZALEATOWN_01                      FLAG_EXT_GENERAL(388)
 #define FLAG_JITEM_AZALEATOWN_T1                     FLAG_EXT_GENERAL(389)
 #define FLAG_JITEM_ECRUTEAKCITY_01                   FLAG_EXT_GENERAL(390)
