@@ -182,6 +182,7 @@ BlackthornCity_Gym_EventScript_BridgeDone::
 BlackthornCity_Gym_EventScript_Clair::
 	trainerbattle_single TRAINER_JOHTO_LEADER_CLAIR, BlackthornGym_Text_ClairIntroText, BlackthornGym_Text_ClairWinText, BlackthornCity_Gym_EventScript_Defeated, NO_MUSIC
 	goto_if_unset FLAG_JOHTO_GOT_TM_RISING, BlackthornCity_Gym_EventScript_GiveTM
+	goto_if_set FLAG_E4_ROUND2_CLEARED, JohtoRematch_EventScript_Clair
 	msgbox BlackthornGym_Text_ClairText_League
 	release
 	end

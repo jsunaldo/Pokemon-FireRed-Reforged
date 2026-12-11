@@ -4,6 +4,7 @@ OlivineCity_Gym_MapScripts::
 OlivineCity_Gym_EventScript_Jasmine::
 	trainerbattle_single TRAINER_JOHTO_LEADER_JASMINE, JohtoCore_Text_JasmineIntro, OlivineCity_Gym_Text_JasmineBetterTrainer, OlivineCity_Gym_EventScript_Defeated, NO_MUSIC
 	goto_if_unset FLAG_JOHTO_GOT_TM_MINERAL, OlivineCity_Gym_EventScript_GiveTM
+	goto_if_set FLAG_E4_ROUND2_CLEARED, JohtoRematch_EventScript_Jasmine
 	msgbox OlivineCity_Gym_Text_JasmineGoodLuck
 	release
 	end

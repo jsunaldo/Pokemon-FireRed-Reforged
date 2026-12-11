@@ -18,6 +18,7 @@ GoldenrodCity_Gym_EventScript_Whitney::
 	trainerbattle_single TRAINER_JOHTO_LEADER_WHITNEY, GoldenrodCity_Gym_Text_WhitneyBefore, GoldenrodCity_Gym_Text_WhitneyShouldntBeSoSerious, GoldenrodCity_Gym_EventScript_Defeated, NO_MUSIC
 	goto_if_set FLAG_WHITNEY_CRYING, GoldenrodCity_Gym_EventScript_WhitneyStoppedCrying
 	goto_if_unset FLAG_JOHTO_GOT_TM_PLAIN, GoldenrodCity_Gym_EventScript_GiveTM
+	goto_if_set FLAG_E4_ROUND2_CLEARED, JohtoRematch_EventScript_Whitney
 	msgbox GoldenrodCity_Gym_Text_WhitneyGoodCry
 	release
 	end

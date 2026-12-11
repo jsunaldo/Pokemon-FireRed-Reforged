@@ -18,6 +18,7 @@ MahoganyTown_Gym_OnTransition::
 MahoganyTown_Gym_EventScript_Pryce::
 	trainerbattle_single TRAINER_JOHTO_LEADER_PRYCE, MahoganyTown_Gym_Text_PryceIntro, MahoganyTown_Gym_Text_PryceImpressed, MahoganyTown_Gym_EventScript_Defeated, NO_MUSIC
 	goto_if_unset FLAG_JOHTO_GOT_TM_GLACIER, MahoganyTown_Gym_EventScript_GiveTM
+	goto_if_set FLAG_E4_ROUND2_CLEARED, JohtoRematch_EventScript_Pryce
 	msgbox MahoganyTown_Gym_Text_CherishPokemon
 	release
 	end

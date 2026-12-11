@@ -17,6 +17,7 @@ AzaleaTown_Gym_OnTransition::
 AzaleaTown_Gym_EventScript_Bugsy::
 	trainerbattle_single TRAINER_JOHTO_LEADER_BUGSY, AzaleaTown_Gym_Text_BugsyIntro, AzaleaTown_Gym_Text_BugsyBeaten, AzaleaTown_Gym_EventScript_Defeated, NO_MUSIC
 	goto_if_unset FLAG_JOHTO_GOT_TM_HIVE, AzaleaTown_Gym_EventScript_GiveTM
+	goto_if_set FLAG_E4_ROUND2_CLEARED, JohtoRematch_EventScript_Bugsy
 	msgbox AzaleaTown_Gym_Text_BugsyAdvice
 	release
 	end
