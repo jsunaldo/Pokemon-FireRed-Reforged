@@ -880,7 +880,8 @@
 #include "constants/opponents_hoenn_people.h"
 #include "constants/opponents_np1.h"
 #include "constants/opponents_np2.h"
-// ids 2523..2538 are RESERVED for rematches (padded empty in gTrainers until used); the fled-Rockets pack starts at 2539
+// ids 2523..2530: Johto gym leader rematches; 2531..2538 are still RESERVED for rematches (padded empty in gTrainers until used); the fled-Rockets pack starts at 2539
+#include "constants/opponents_johto_rematch.h"
 #include "constants/opponents_rocket2.h"
 // ids 2550..2557: Johto Trainer Hill
 #include "constants/opponents_thill.h"
