@@ -26,10 +26,9 @@ Edits (existing metatiles only, `tools_hns/alph_outside_fix.py`, idempotent):
 * T: (14,39),(15,39) gap in the terrace ledge line so the south Union Cave door can be walked to.
 
 * A (v3-alph2): Aerodactyl is Surf-only again.  The raised Omanyte yard / terrace hopped down the x=22 ledge column onto the pond's south shore and the bottom corridor.
-  x=22 y 38..41 is now a no-hop lip (new metatile 826 in the Alph secondary tileset = the east-hop lip 150 with behavior 0, same art) and the lip continues down x=22
-  through the corridor (y 43..44, y 45 = the walkable tree-skirt tile with the collision bit).  The west half of the corridor stays reachable by hopping
-  (row 42 ledges, (9,43), (8,44)); everything east of x=22 (south shore, Aerodactyl hut) needs Surf from the pond's north shore.  `check_reach.py` needs no ignore entry:
-  the Aerodactyl door is still reached (by Surf).  Foot check: Kabuto, Ho-Oh, Omanyte, Inner Chamber, Research Center and both Union Cave doors from the gates; Aerodactyl: no foot path.
+  A 2-wide stack of the map's own pine trees (x=22..23, y 38..45, the east-border 2x2 tree blocks, no new metatiles) now closes it.  The west half of the corridor stays
+  reachable by hopping (row 42 ledges, (9,43), (8,44)); everything east (south shore, Aerodactyl hut) needs Surf from the pond's north shore.  `check_reach.py` needs no
+  ignore entry (the door is still reached, by Surf).  Foot: Kabuto, Ho-Oh, Omanyte, Inner Chamber, Research Center and both Union Cave doors from the gates; Aerodactyl: none.
 
 ## B. `tools_hns/check_reach.py` (exit 1 on REAL, ignore file `tools_hns/reach_ignore.json`)
 
