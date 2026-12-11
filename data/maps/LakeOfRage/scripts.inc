@@ -296,11 +296,6 @@ LakeOfRage_Text_CooltrainerfLoisSeenPre:
 	.string "While I wait for it to show\n"
 	.string "up--let's battle!$"
 
-LakeOfRage_EventScript_Aaron::
-	trainerbattle_single TRAINER_JR_AARON, LakeOfRage_Text_CooltrainermAaronSeen, LakeOfRage_Text_CooltrainermAaronBeaten
-	msgbox LakeOfRage_Text_CooltrainermAaronAfter, MSGBOX_AUTOCLOSE
-	end
-
 LakeOfRage_Text_FisherAndreSeen:
 	.string "Let me battle with the POKéMON I\n"
 	.string "just caught!$"
@@ -339,14 +334,3 @@ LakeOfRage_Text_CooltrainerfLoisAfter:
 	.string "Come to think of it, I've seen a\n"
 	.string "pink BUTTERFREE.$"
 
-LakeOfRage_Text_CooltrainermAaronSeen:
-	.string "If a trainer spots another trainer,\n"
-	.string "he has to make a challenge.\p"
-	.string "That is our destiny.$"
-
-LakeOfRage_Text_CooltrainermAaronBeaten:
-	.string "Whew... Good battle.$"
-
-LakeOfRage_Text_CooltrainermAaronAfter:
-	.string "POKéMON and their trainer become\n"
-	.string "powerful through constant battling.$"

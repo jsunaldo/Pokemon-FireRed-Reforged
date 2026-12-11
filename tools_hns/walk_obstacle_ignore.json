@@ -15,8 +15,6 @@
     {"map": "BlackthornCity_Gym", "rect": [26, 29, 26, 29], "reason": "gym arrow floor strip, art is floor"},
     {"map": "NavelRock_Base", "reason": "unmodified vanilla FRLG map (black void cells beyond the visible area)"},
     {"map": "VermilionCity", "reason": "unmodified vanilla FRLG map"},
-    {"map": "FourIsland", "reason": "unmodified vanilla FRLG map"},
-    {"map": "LakeOfRage", "reason": "map is owned by another agent this round; findings reported to the owner, remove this rule after they fix it"},
-    {"map": "LakeOfRageLowTide", "reason": "same as LakeOfRage: owned by another agent this round"}
+    {"map": "FourIsland", "reason": "unmodified vanilla FRLG map"}
   ]
 }

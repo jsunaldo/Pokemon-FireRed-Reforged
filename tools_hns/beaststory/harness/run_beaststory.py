@@ -180,7 +180,7 @@ def body():
         if i < 4:
             check('kimono_%s_no_hint_until_all_five' % key, not has(cap, 'LAKE OF RAGE'), repr(cap[-1:]))
         else:
-            check('kimono_hint_raikou_after_all_five', has(cap, 'LAKE OF RAGE') and has(cap, 'ROUTE 43') and has(cap, 'RAIKOU'), repr(cap[-1:]))
+            check('kimono_hint_raikou_after_all_five', has(cap, 'LAKE OF RAGE') and has(cap, 'north shore') and has(cap, 'RAIKOU'), repr(cap[-1:]))
     # re-talk repeats the hint
     goto(THEATER, 7, 3, 'UP'); cap = []; talk(cap)
     check('kimono_hint_repeats', has(cap, 'LAKE OF RAGE'), repr(cap[-1:]))

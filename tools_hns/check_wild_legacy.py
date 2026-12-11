@@ -79,6 +79,8 @@ _j("WHIRL_ISLANDS_B3F", base="WHIRL_ISLAND_LUGIA_CHAMBER")
 # Johto maps with NO Legacy counterpart at all (HnS-only areas): everything kept.
 J_NOLEGACY = {
     "ROUTE43_STORM_PLATEAU": "HnS-only plateau (no Crystal Legacy map)",
+    "ROUTE43_STORM_CAVE_1F": "v3-only climb cave from Lake of Rage up to Raikou's plateau (no Crystal Legacy map; Johto cave species, Gen 1-2 only)",
+    "ROUTE43_STORM_CAVE_2F": "v3-only climb cave from Lake of Rage up to Raikou's plateau (no Crystal Legacy map; Johto cave species, Gen 1-2 only)",
     "ROUTE47": "HGSS Route 47 (not in Crystal Legacy)",
     "ROUTE48": "HGSS Route 48 (not in Crystal Legacy)",
     "CLIFF_EDGE_CAVE": "HGSS Cliff Edge Cave (not in Crystal Legacy)",
