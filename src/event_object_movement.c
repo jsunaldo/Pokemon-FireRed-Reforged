@@ -9852,6 +9852,8 @@ static const struct MapAce sMapAces[] = {
     {MAP_ROUTE39_BARN, 13, 5, ACE_SPECIES, SPECIES_MILTANK, 0xFF, 0},
     // the odd tree on Route 36 (the object is a placeholder Eevee redrawn as SUDOWOODO, standing still facing the approach from the south)
     {MAP_ROUTE36, 39, 19, ACE_SPECIES, SPECIES_SUDOWOODO, 0xFF, 0},
+    // Union Cave B2F: the LAPRAS in the lake (a placeholder Eevee object on the water, redrawn as LAPRAS)
+    {MAP_UNION_CAVE_B2F, 15, 35, ACE_SPECIES, SPECIES_LAPRAS, 0xFF, 0},
 };
 
 static u16 GetTrainerAceSpecies(u16 trainerNum, u8 slot)
