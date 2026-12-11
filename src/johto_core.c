@@ -106,6 +106,7 @@ u8 JohtoCoreScaleLevel(u16 trainerNum, u8 lvl)
 bool8 IsJohtoRouteScaledTrainer(u16 trainerNum)
 {
     return (trainerNum >= TRAINER_JOHTO_ROUTE_FIRST && trainerNum <= TRAINER_JOHTO_ROUTE_LAST)
+        || trainerNum == TRAINER_JR_TODD // Route 34 (moved out of the block: its old id 1024 was TRAINER_SECRET_BASE)
         || trainerNum == TRAINER_KARATE_KING_KIYO
         || (trainerNum >= TRAINER_ENTEI_GUARD_FIRST && trainerNum <= TRAINER_ENTEI_GUARD_LAST)
         || (trainerNum >= TRAINER_STORM_PLATEAU_FIRST && trainerNum <= TRAINER_STORM_PLATEAU_LAST)

@@ -23,7 +23,7 @@
 #define TRAINER_JR_ANTHONY                           1021
 #define TRAINER_JR_SAMUEL                            1022
 #define TRAINER_JR_BRANDON                           1023
-#define TRAINER_JR_TODD                              1024
+#define TRAINER_JR_TODD                              1200 // NOT 1024: 1024 == TRAINER_SECRET_BASE (0x400), which the battle code treats as a Secret Base trainer (no party, wrong intro, defeated flag never set). Outside the 1000-1151 block, so IsJohtoRouteScaledTrainer lists it explicitly. tools_hns/check_trainer_ids.py guards this.
 #define TRAINER_JR_IAN                               1025
 #define TRAINER_JR_JENN                              1026
 #define TRAINER_JR_IRENE                             1027
