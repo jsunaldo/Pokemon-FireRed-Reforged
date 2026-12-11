@@ -158,6 +158,24 @@
     ]
    ],
    "reason": "v7: the route sign moved from the tree-class cell (34,10) to (30,8) in Crystal coords (next to the gate apron, on walkable grass); the vacated cell is plain grass like the other removed gate-area trees"
+  },
+  {
+   "cells": [
+    [
+     7,
+     5
+    ]
+   ],
+   "reason": "user ruling: one ledge cell south of the house becomes plain grass so the player can walk back up to the house after dropping down the ledge (Crystal makes it one-way); the shortened ledge is re-capped with end pieces 177 and 176"
+  },
+  {
+   "cells": [
+    [
+     30,
+     9
+    ]
+   ],
+   "reason": "user ruling: route sign moved one row down to (30,13), in line with the ledges, filling the grass gap between the two ledge runs on that row"
   }
  ]
 }
