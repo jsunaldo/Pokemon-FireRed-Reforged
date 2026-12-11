@@ -25,7 +25,8 @@
       "trainer_type": "TRAINER_TYPE_NORMAL",
       "trainer_sight_or_berry_tree_id": "3",
       "script": "Rocket2_EventScript_WellGruntA",
-      "flag": "FLAG_HIDE_FLED_ROCKETS"
+      "flag": "FLAG_HIDE_FLED_WELL_GRUNT_A",
+      "local_id": "LOCALID_ROCKET2_WELL_GRUNT_A"
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_ROCKET_F",
@@ -38,7 +39,8 @@
       "trainer_type": "TRAINER_TYPE_NORMAL",
       "trainer_sight_or_berry_tree_id": "3",
       "script": "Rocket2_EventScript_WellGruntB",
-      "flag": "FLAG_HIDE_FLED_ROCKETS"
+      "flag": "FLAG_HIDE_FLED_WELL_GRUNT_B",
+      "local_id": "LOCALID_ROCKET2_WELL_GRUNT_B"
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_ROCKET_M",
@@ -51,7 +53,8 @@
       "trainer_type": "TRAINER_TYPE_NORMAL",
       "trainer_sight_or_berry_tree_id": "3",
       "script": "Rocket2_EventScript_WellGruntC",
-      "flag": "FLAG_HIDE_FLED_ROCKETS"
+      "flag": "FLAG_HIDE_FLED_WELL_GRUNT_C",
+      "local_id": "LOCALID_ROCKET2_WELL_GRUNT_C"
     }
   ],
   "bg_events": [],
