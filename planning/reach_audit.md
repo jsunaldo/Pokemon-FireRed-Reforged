@@ -42,6 +42,8 @@ engine elevation rule; Hoenn: strict FRLG warp-tile rule + gym puzzle states).  
   door (9,2), Regi / Trick House / Sky Pillar puzzles), and `reached only from an arrival nothing targets`.
 * Sanity: against the original Alph layout the tool reports Alph warps 2, 3, 7, 8 as MAYBE; after the fix none.
 
+Emulator (mGBA, scratchpad/alphout/shots): from the Gate 32 side every door except Aerodactyl was walked to and entered (Kabuto, Ho-Oh, Omanyte, Inner Chamber, Research Center, both Union Cave doors); Aerodactyl walked from the Omanyte yard (36 steps incl. ledge hops) and entered.
+
 Not owned by this branch and not touched: `RuinsOfAlph_PuzzleAndRewardChambers`, `Route28` (no REAL on either).
 
 ## C. Sudowoodo
