@@ -25,7 +25,8 @@
       "trainer_type": "TRAINER_TYPE_NORMAL",
       "trainer_sight_or_berry_tree_id": "3",
       "script": "Rocket2_EventScript_WellLeader",
-      "flag": "FLAG_HIDE_FLED_ROCKETS"
+      "flag": "FLAG_HIDE_FLED_WELL_LEADER",
+      "local_id": "LOCALID_ROCKET2_WELL_LEADER"
     }
   ],
   "bg_events": [],

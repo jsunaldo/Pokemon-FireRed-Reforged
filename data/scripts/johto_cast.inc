@@ -13,9 +13,15 @@ AzaleaTown_EventScript_Gold::
 	faceplayer
 	goto_if_set FLAG_CAST_GOLD_COOLDOWN, AzaleaTown_EventScript_GoldCooldown
 	goto_if_set FLAG_CAST_GOLD_MET, AzaleaTown_EventScript_GoldAgain
+	goto_if_defeated TRAINER_ROCKET2_WELL_LEADER, AzaleaTown_EventScript_GoldIntroCleared
 	goto_if_set FLAG_DEFEATED_ROCKETS_IN_WAREHOUSE, AzaleaTown_EventScript_GoldIntroLate
 	msgbox AzaleaTown_Text_GoldIntro, MSGBOX_YESNO
 AzaleaTown_EventScript_GoldIntroAsk::
+	goto_if_eq VAR_RESULT, NO, AzaleaTown_EventScript_GoldDecline
+	goto AzaleaTown_EventScript_GoldBattle
+
+AzaleaTown_EventScript_GoldIntroCleared::
+	msgbox AzaleaTown_Text_GoldIntroCleared, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, AzaleaTown_EventScript_GoldDecline
 	goto AzaleaTown_EventScript_GoldBattle
 
@@ -51,6 +57,16 @@ AzaleaTown_Text_GoldIntro:
 	.string "SLOWPOKE WELL. They were chopping\l"
 	.string "off SLOWPOKE TAILs. Can you\l"
 	.string "believe it?\p"
+	.string "And you're the CHAMPION of KANTO!\n"
+	.string "I've been dying to battle you.\p"
+	.string "All three starters PROF. ELM gives\n"
+	.string "out are with me. Ready?$"
+
+AzaleaTown_Text_GoldIntroCleared:
+	.string "I'm GOLD, from NEW BARK TOWN.\p"
+	.string "I chased TEAM ROCKET out of the\n"
+	.string "SLOWPOKE WELL once. I hear the last\l"
+	.string "of them are gone from there now!\p"
 	.string "And you're the CHAMPION of KANTO!\n"
 	.string "I've been dying to battle you.\p"
 	.string "All three starters PROF. ELM gives\n"

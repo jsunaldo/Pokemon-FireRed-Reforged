@@ -8,6 +8,9 @@ AzaleaTown_KurtsHouse_EventScript_Kurt::
 	faceplayer
 	call Legends_Kurt_GSBall
 	goto_if_eq VAR_RESULT, TRUE, AzaleaTown_KurtsHouse_EventScript_KurtDone
+	goto_if_set FLAG_KURT_THANKED_WELL, AzaleaTown_KurtsHouse_EventScript_KurtOld
+	goto_if_defeated TRAINER_ROCKET2_WELL_LEADER, AzaleaTown_KurtsHouse_EventScript_KurtWellCleared
+AzaleaTown_KurtsHouse_EventScript_KurtOld::
 	goto_if_set FLAG_KURT_TOLD_STORY, AzaleaTown_KurtsHouse_EventScript_KurtShopAgain
 	goto_if_set FLAG_DEFEATED_ROCKETS_IN_WAREHOUSE, AzaleaTown_KurtsHouse_EventScript_KurtStoryLate
 	msgbox AzaleaTown_KurtsHouse_Text_Kurt, MSGBOX_DEFAULT
@@ -18,6 +21,18 @@ AzaleaTown_KurtsHouse_EventScript_KurtStoryDone::
 AzaleaTown_KurtsHouse_EventScript_KurtStoryLate::
 	msgbox AzaleaTown_KurtsHouse_Text_KurtLate, MSGBOX_DEFAULT
 	goto AzaleaTown_KurtsHouse_EventScript_KurtStoryDone
+
+@ the fled Rockets were cleared out of the WELL: KURT thanks the player once (told-story players hear the short thanks, first-timers the whole story)
+AzaleaTown_KurtsHouse_EventScript_KurtWellCleared::
+	setflag FLAG_KURT_THANKED_WELL
+	goto_if_set FLAG_KURT_TOLD_STORY, AzaleaTown_KurtsHouse_EventScript_KurtThanks
+	msgbox AzaleaTown_KurtsHouse_Text_KurtClearedStory, MSGBOX_DEFAULT
+	goto AzaleaTown_KurtsHouse_EventScript_KurtStoryDone
+
+AzaleaTown_KurtsHouse_EventScript_KurtThanks::
+	msgbox AzaleaTown_KurtsHouse_Text_KurtThanks, MSGBOX_DEFAULT
+	message AzaleaTown_KurtsHouse_Text_KurtAgain
+	goto AzaleaTown_KurtsHouse_EventScript_KurtShop
 
 AzaleaTown_KurtsHouse_EventScript_KurtShopAgain::
 	message AzaleaTown_KurtsHouse_Text_KurtAgain
@@ -44,8 +59,14 @@ AzaleaTown_KurtsHouse_BallShop::
 AzaleaTown_KurtsHouse_EventScript_Girl::
 	lock
 	faceplayer
+	goto_if_defeated TRAINER_ROCKET2_WELL_LEADER, AzaleaTown_KurtsHouse_EventScript_GirlCleared
 	goto_if_set FLAG_DEFEATED_ROCKETS_IN_WAREHOUSE, AzaleaTown_KurtsHouse_EventScript_GirlLate
 	msgbox AzaleaTown_KurtsHouse_Text_Girl, MSGBOX_DEFAULT
+	release
+	end
+
+AzaleaTown_KurtsHouse_EventScript_GirlCleared::
+	msgbox AzaleaTown_KurtsHouse_Text_GirlCleared, MSGBOX_DEFAULT
 	release
 	end
 
@@ -53,6 +74,26 @@ AzaleaTown_KurtsHouse_EventScript_GirlLate::
 	msgbox AzaleaTown_KurtsHouse_Text_GirlLate, MSGBOX_DEFAULT
 	release
 	end
+
+AzaleaTown_KurtsHouse_Text_KurtThanks:
+	.string "KURT: Ah, it's you. I heard the\n"
+	.string "SLOWPOKE WELL is empty at last.\p"
+	.string "Not a ROCKET left down there, and\n"
+	.string "the SLOWPOKE are napping again.\p"
+	.string "That was your doing, lad. You have\n"
+	.string "my thanks.$"
+
+AzaleaTown_KurtsHouse_Text_KurtClearedStory:
+	.string "KURT: Hm? A customer? Business\n"
+	.string "has been slow lately.\p"
+	.string "TEAM ROCKET stormed into the\n"
+	.string "SLOWPOKE WELL and started cutting\l"
+	.string "off SLOWPOKE tails.\p"
+	.string "A young trainer named GOLD drove\n"
+	.string "them out. A few crept back down,\l"
+	.string "but now they are gone for good.\p"
+	.string "The WELL is quiet. You have my\n"
+	.string "thanks. I still owe GOLD a BALL.$"
 
 AzaleaTown_KurtsHouse_Text_KurtLate:
 	.string "KURT: Hm? A customer? Business\n"
@@ -90,6 +131,11 @@ AzaleaTown_KurtsHouse_Text_KurtAgain:
 
 AzaleaTown_KurtsHouse_Text_KurtBye:
 	.string "KURT: Use them well.$"
+
+AzaleaTown_KurtsHouse_Text_GirlCleared:
+	.string "The ROCKETs are all gone from the\n"
+	.string "WELL now. Grandpa is smiling again!\p"
+	.string "The SLOWPOKE are safe. Thank you!$"
 
 AzaleaTown_KurtsHouse_Text_GirlLate:
 	.string "Grandpa has been grumpy since the\n"
