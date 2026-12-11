@@ -1741,12 +1741,14 @@
 // (57..63 spare)
 
 // v3.0 Johto cast (branch v3-johto-cast). Uses FLAG_EXT_GENERAL(28) .. FLAG_EXT_GENERAL(39) of the Johto core block.
-#define FLAG_CAST_GOLD_MET          FLAG_EXT_GENERAL(28)  // beaten Gold at least once (changes his lines)
+#define FLAG_CAST_GOLD_MET          FLAG_EXT_GENERAL(28)  // beaten Gold at least once (v3-gold: he has left New Bark = hide flag there, and he stands in the Mt. Silver Pokemon Center)
 #define FLAG_CAST_SILVER_MET        FLAG_EXT_GENERAL(29)  // beaten Silver at least once
 #define FLAG_CAST_ELM_MET           FLAG_EXT_GENERAL(30)  // beaten Prof. Elm at least once
-#define FLAG_CAST_GOLD_COOLDOWN     FLAG_EXT_GENERAL(31)  // set after a win, cleared by the map's OnTransition (any re-entry)
+#define FLAG_CAST_GOLD_COOLDOWN     FLAG_EXT_GENERAL(31)  // unused since v3-gold (Gold has no cooldown any more); id kept, do not reuse
 #define FLAG_CAST_SILVER_COOLDOWN   FLAG_EXT_GENERAL(32)
 #define FLAG_CAST_ELM_COOLDOWN      FLAG_EXT_GENERAL(33)
+#define FLAG_CAST_GOLD_SILVER_HIDE  FLAG_EXT_GENERAL(34)  // v3-gold: hides Gold in the Mt. Silver Pokemon Center (MtSilver_PokemonCenter_OnTransition sets it until FLAG_CAST_GOLD_MET)
+#define FLAG_CAST_GOLD_SILVER_MET   FLAG_EXT_GENERAL(35)  // v3-gold: has talked to Gold at Mt. Silver and accepted a rematch (first-time vs later lines)
 
 // Special Flags (Stored in EWRAM (sSpecialFlags, not in the SaveBlock)
 #define SPECIAL_FLAGS_START           0x4000
