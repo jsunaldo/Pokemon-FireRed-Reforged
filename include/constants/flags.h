@@ -2235,6 +2235,7 @@
 #define FLAG_SOLVED_OMANYTE_PUZZLE                   FLAG_EXT_GENERAL(1891)
 #define FLAG_SOLVED_AERODACTYL_PUZZLE                FLAG_EXT_GENERAL(1892)
 #define FLAG_SOLVED_HOOH_PUZZLE                      FLAG_EXT_GENERAL(1893)
+#define FLAG_GOT_TM26_ROUTE26                        FLAG_EXT_GENERAL(2024) // Route 26 house resident gave TM26 Earthquake (one-time)
 
 // ---- v3-legend-scenes flags (FLAG_EXT_GENERAL 2000..2047): "this legendary's full entrance scene has played once"; later tries get the short version ----
 #define FLAG_LSCENE_RAIKOU                           FLAG_EXT_GENERAL(2000)
