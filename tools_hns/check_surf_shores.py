@@ -12,6 +12,7 @@ OR terrain==water).  Per pair:
          bumps or walks onto it instead of surfing
   REAL   a water body (4-connected water tiles) that has land next to it but no pair that works, and no map-edge connection
   (skipped on purpose: collision+elevation-0 water = fenced-off decoration; behaviour 0x1B = Cycling Road bridge water)
+  water bodies that touch one bridge deck (elevation 15, no collision) count as one body: a surfer swims under the deck (tested in mGBA)
   INFO   land next to water whose elevation is not 3 (bridges, ledges: engine says no - normal), land at elevation 0/15
 Usage: check_surf_shores.py [--maps GLOB] [-v] [--region johto|hoenn|kanto|all]
 Ignore file tools_hns/surf_shores_ignore.json {"ignore":[{"map","reason","x","y"(opt),"body"(opt)}]}; every entry needs a reason."""
@@ -135,26 +136,66 @@ def analyse(name, reached=None):
                 else:
                     bad[b] += 1
                     out.append(("REAL", x, y, "shore facing %s water (%d,%d): %s" % (dn, nx, ny, f)))
-    for b, tiles in enumerate(bodies):
+    # A surfer can glide under a bridge deck (walkable land at elevation 15, no collision; verified in mGBA on Route 26 / Route 47):
+    # water bodies that touch the same deck are ONE body for reachability.
+    par = list(range(len(bodies)))
+
+    def find(i):
+        while par[i] != i:
+            par[i] = par[par[i]]
+            i = par[i]
+        return i
+    deck_seen = set()
+    for y in range(H):
+        for x in range(W):
+            t = g[y][x]
+            if (x, y) in deck_seen or t.elev != 15 or t.col or is_water(t):
+                continue
+            q = deque([(x, y)])
+            deck_seen.add((x, y))
+            touch = set()
+            while q:
+                cx, cy = q.popleft()
+                for (dx, dy), _ in DIRS:
+                    nx, ny = cx + dx, cy + dy
+                    if not (0 <= nx < W and 0 <= ny < H):
+                        continue
+                    if (nx, ny) in seen_body:
+                        touch.add(seen_body[(nx, ny)])
+                    elif (nx, ny) not in deck_seen and g[ny][nx].elev == 15 and not g[ny][nx].col and not is_water(g[ny][nx]):
+                        deck_seen.add((nx, ny))
+                        q.append((nx, ny))
+            touch = sorted(touch)
+            for o in touch[1:]:
+                par[find(o)] = find(touch[0])
+    groups = {}
+    for b in range(len(bodies)):
+        groups.setdefault(find(b), []).append(b)
+    for root, members in groups.items():
+        tiles = [t for b in members for t in bodies[b]]
+        gd = sum(good[b] for b in members)
+        sc = sum(shorecount[b] for b in members)
+        eg = any(edge[b] for b in members)
+        first = min(tiles, key=lambda t: (t[1], t[0]))
         if reached is not None:
-            if len(tiles) >= 2 and not any(t in reached for t in tiles) and not edge[b]:
+            if len(tiles) >= 2 and not any(t in reached for t in tiles) and not eg:
                 xs = [t[0] for t in tiles]; ys = [t[1] for t in tiles]
                 near = any((tx + dx, ty + dy) in reached and (tx + dx, ty + dy) not in seen_body
                            for (tx, ty) in tiles for (dx, dy), _ in DIRS)
                 if not near:
-                    out.append(("INFO", tiles[0][0], tiles[0][1], "water body of %d tiles (x %d-%d, y %d-%d) lies in a region the reach BFS never walks (not a shore the player can stand on)"
+                    out.append(("INFO", first[0], first[1], "water body of %d tiles (x %d-%d, y %d-%d) lies in a region the reach BFS never walks (not a shore the player can stand on)"
                                 % (len(tiles), min(xs), max(xs), min(ys), max(ys))))
                     continue
-                out.append(("REAL", tiles[0][0], tiles[0][1], "water body of %d tiles (x %d-%d, y %d-%d, %d shore pairs, %d start Surf) is never surfed to by the reach BFS (pond never surfable)"
-                            % (len(tiles), min(xs), max(xs), min(ys), max(ys), shorecount[b], good[b])))
+                out.append(("REAL", first[0], first[1], "water body of %d tiles (x %d-%d, y %d-%d, %d shore pairs, %d start Surf) is never surfed to by the reach BFS (pond never surfable)"
+                            % (len(tiles), min(xs), max(xs), min(ys), max(ys), sc, gd)))
             continue
-        if shorecount[b] and not good[b] and not edge[b]:
+        if sc and not gd and not eg:
             xs = [t[0] for t in tiles]; ys = [t[1] for t in tiles]
-            out.append(("REAL", xs[0], ys[0], "water body of %d tiles (x %d-%d, y %d-%d) has %d shore pair(s) but none can start Surf"
-                        % (len(tiles), min(xs), max(xs), min(ys), max(ys), shorecount[b])))
-        elif not shorecount[b] and len(tiles) >= 6 and not edge[b]:
+            out.append(("REAL", first[0], first[1], "water body of %d tiles (x %d-%d, y %d-%d) has %d shore pair(s) but none can start Surf"
+                        % (len(tiles), min(xs), max(xs), min(ys), max(ys), sc)))
+        elif not sc and len(tiles) >= 6 and not eg:
             xs = [t[0] for t in tiles]; ys = [t[1] for t in tiles]
-            out.append(("INFO", xs[0], ys[0], "water body of %d tiles (x %d-%d, y %d-%d) has no walkable shore (decor / reached by warp or Surf)"
+            out.append(("INFO", first[0], first[1], "water body of %d tiles (x %d-%d, y %d-%d) has no walkable shore (decor / reached by warp or Surf)"
                         % (len(tiles), min(xs), max(xs), min(ys), max(ys))))
     return out, bodies, good, bad
 
