@@ -64,4 +64,14 @@ VioletCity_Text_Youngster:
 VioletCity_Text_Youngster_Pre:
 	.string "The wiggly tree up ahead is gone!\p"
 	.string "I guess it was a POKéMON all along.$"
+
+VioletCity_EventScript_FollowerYoungster::
+	msgbox VioletCity_Text_FollowerYoungster, MSGBOX_NPC
+	end
+
+VioletCity_Text_FollowerYoungster:
+	.string "Your POKéMON walks with you\n"
+	.string "everywhere, even inside buildings\p"
+	.string "and caves!\n"
+	.string "Mine never leaves my side.$"
 @ ---- v3-npc END ----
