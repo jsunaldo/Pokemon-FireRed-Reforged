@@ -370,7 +370,8 @@ def main():
         for _x, _t in _row.items(): out[_y * W + _x] = pack(_t)
     # v8 user rulings: (1) sign one cell lower, at (30,13), in the grass gap between the two ledge runs on row 13 (pairs 177|2 and 2|176 are unseen by design; (30,12) back to grass);
     # (2) one cell of the ledge south of the house, (7,9), becomes grass so the house can be walked back up to; the shortened run is re-capped with 177 (6,9) and 176 (8,9), the same cap pair as the row 13 ledge gap
-    V8 = {9: {6: 177, 7: 8, 8: 176}, 12: {30: 0}, 13: {30: 2}}
+    # v8 user ruling (gate right): the band over (38-39,4) turns into the wall right at the roof's end: a two-cell 179 diagonal at (38,5)-(38,6) under the 124 band (pairs 124|179, 179|179, 706|179, 179|113, 179 over 112 all proven), wall 112 from (38,7) down; was a plain 113 cell and one 179
+    V8 = {5: {38: 179}, 6: {38: 179}, 9: {6: 177, 7: 8, 8: 176}, 12: {30: 0}, 13: {30: 2}}
     for _y, _row in V8.items():
         for _x, _t in _row.items(): out[_y * W + _x] = pack(_t)
     (ROOT / "data/layouts/Route28/map.bin").write_bytes(struct.pack("<%dH" % (W * H), *out))
