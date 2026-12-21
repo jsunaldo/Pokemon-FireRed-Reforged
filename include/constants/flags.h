@@ -1556,6 +1556,17 @@
 #define FLAG_SEAM_LAYOUT_MIGRATED   FLAG_EXT_GENERAL(1690) // beta 65: save positions on Route 41 / Route 37 / Route 40 moved to the trimmed layouts (set on new game too)
 #define FLAG_ROUTE28_CRYSTAL_MIGRATED FLAG_EXT_GENERAL(1780) // v3 crymap: Route 28 rebuilt to Crystal's 40x18 layout; saves standing on old Route 28 move once to the matching new tile (set on new game too)
 #define FLAG_ROUTE38_39_CRYSTAL_MIGRATED FLAG_EXT_GENERAL(1864) // v3 crymap: Routes 38/39 rebuilt to Crystal (40x18 / 20x36); saves standing on the old maps continue once at the gate / farmhouse (set on new game too)
+// v3-jint: item balls (Burned Tower, Slowpoke Well, Radio Tower 5F). FLAG_EXT_GENERAL(1865..1874).
+#define FLAG_JITEM_BURNEDTOWER_1F_01                 FLAG_EXT_GENERAL(1865) // HpUp
+#define FLAG_JITEM_BURNEDTOWER_1F_02                 FLAG_EXT_GENERAL(1866) // Ether
+#define FLAG_JITEM_BURNEDTOWER_B1F_01                FLAG_EXT_GENERAL(1867) // UltraBall
+#define FLAG_JITEM_BURNEDTOWER_B1F_02                FLAG_EXT_GENERAL(1868) // MaxEther
+#define FLAG_JITEM_SLOWPOKEWELL_B1F_01               FLAG_EXT_GENERAL(1869) // SuperPotion
+#define FLAG_JITEM_SLOWPOKEWELL_B1F_02               FLAG_EXT_GENERAL(1870) // SuperPotion
+#define FLAG_JITEM_SLOWPOKEWELL_B1F_03               FLAG_EXT_GENERAL(1871) // GreatBall
+#define FLAG_JITEM_SLOWPOKEWELL_B1F_04               FLAG_EXT_GENERAL(1872) // FullHeal
+#define FLAG_JITEM_SLOWPOKEWELL_B2F_01               FLAG_EXT_GENERAL(1873) // KingsRock
+#define FLAG_JITEM_GOLDENRODCITY_RADIOTOWER_5F_01    FLAG_EXT_GENERAL(1874) // UltraBall
 #define FLAGS_EXT_GENERAL_END       (FLAGS_EXT_START + FLAGS_EXT_GENERAL_COUNT - 1) // 0x10FF
 #define TRAINER_FLAGS_EXT_START     (FLAGS_EXT_GENERAL_END + 1)           // 0x1100
 #define TRAINER_FLAGS_EXT_COUNT     1024
