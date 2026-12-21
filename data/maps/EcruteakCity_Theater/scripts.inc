@@ -181,13 +181,10 @@ EcruteakCity_Theater_EventScript_Granny::
 	end
 
 EcruteakCity_Theater_Text_Granny:
-	.string "That gentleman is always with his\n"
-	.string "PSYDUCK.\p"
-	.string "He says he wants a POKéMON that\n"
-	.string "can swim and dance.\p"
-	.string "Is he trying to make a POKéMON\n"
-	.string "that stars in synchronized\l"
-	.string "swimming?$"
+	.string "I come here every day to watch\n"
+	.string "the KIMONO GIRLS dance.\p"
+	.string "Their POKéMON keep perfect time\n"
+	.string "with every step.$"
 
 EcruteakCity_Theater_EventScript_Gramps::
 	msgbox EcruteakCity_Theater_Text_Gramps, MSGBOX_NPC
@@ -213,3 +210,11 @@ EcruteakCity_Theater_Text_Girl:
 	.string "sisters! I'll be like them one\l"
 	.string "day!$"
 @ ---- v3-npc END ----
+
+EcruteakCity_Theater_EventScript_FancyPanel::
+	msgbox EcruteakCity_Theater_Text_FancyPanel, MSGBOX_SIGN
+	end
+
+EcruteakCity_Theater_Text_FancyPanel:
+	.string "It's a fancy panel that's\n"
+	.string "decorated with flowers.$"

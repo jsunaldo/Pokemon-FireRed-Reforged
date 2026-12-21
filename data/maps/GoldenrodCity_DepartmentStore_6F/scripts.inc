@@ -29,11 +29,10 @@ GoldenrodCity_DepartmentStore_6F_EventScript_Lass::
 	end
 
 GoldenrodCity_DepartmentStore_6F_Text_Lass:
-	.string "Do you listen to LUCKY CHANNEL?\p"
-	.string "They say if you want to win,\n"
-	.string "you should trade POKéMON with\l"
-	.string "as many people as possible to\l"
-	.string "get different ID numbers.$"
+	.string "My friend says trading POKéMON\n"
+	.string "brings good luck.\p"
+	.string "A traded one does grow faster,\n"
+	.string "at least!$"
 
 GoldenrodCity_DepartmentStore_6F_EventScript_Sign::
 	msgbox GoldenrodCity_DepartmentStore_6F_Text_Sign, MSGBOX_SIGN

@@ -16,10 +16,10 @@ GoldenrodCity_GameCorner_EventScript_PokefanF::
 	end
 
 GoldenrodCity_GameCorner_Text_PokefanF:
-	.string "Roulette is my game.\p"
-	.string "I prefer it over the slots because\n"
-	.string "it's easier to figure the odds.\p"
-	.string "But the payout is much lower.$"
+	.string "The slots are my game.\p"
+	.string "They look like pure luck, but I\n"
+	.string "watch the reels closely.\p"
+	.string "One day I'll hit the jackpot!$"
 
 GoldenrodCity_GameCorner_EventScript_Gentleman::
 	msgbox GoldenrodCity_GameCorner_Text_Gentleman, MSGBOX_NPC
@@ -65,7 +65,8 @@ GoldenrodCity_GameCorner_Text_Hiker:
 @ ---- v3-jmisc: slot machines work exactly like CELADON's (same playslotmachine, COIN CASE gate, R = max bet in slot_machine.c) ----
 GoldenrodCity_GameCorner_EventScript_SlotMachine::
 	lockall
-	goto_if_unset FLAG_GOT_COIN_CASE, CeladonCity_GameCorner_EventScript_SlotMachineNoCoinCase
+	checkitem ITEM_COIN_CASE
+	goto_if_eq VAR_RESULT, FALSE, CeladonCity_GameCorner_EventScript_SlotMachineNoCoinCase
 	msgbox CeladonCity_GameCorner_Text_SlotMachineWantToPlay, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, CeladonCity_GameCorner_EventScript_DontPlaySlotMachine
 	setfieldeffectargument 0, LOCALID_PLAYER

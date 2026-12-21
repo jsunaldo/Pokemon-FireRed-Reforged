@@ -36,8 +36,8 @@ GoldenrodCity_DepartmentStore_1F_EventScript_Gentleman::
 GoldenrodCity_DepartmentStore_1F_Text_Gentleman:
 	.string "The DEPT.STORE has a decent\n"
 	.string "selection.\p"
-	.string "But some items are only available\n"
-	.string "as GAME CORNER prizes.$"
+	.string "But for a PORYGON, you have to go\n"
+	.string "to the GAME CORNER.$"
 @ ---- v3-npc END ----
 
 @ Floor directory sign (Crystal GoldenrodDeptStore1F), restored 2026-12-10

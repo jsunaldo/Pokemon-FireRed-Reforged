@@ -104,10 +104,9 @@ GoldenrodCity_DepartmentStore_5F_EventScript_TradeFan::
 	end
 
 GoldenrodCity_DepartmentStore_5F_Text_TradeFan:
-	.string "You can't rename a POKéMON you get\n"
-	.string "in a trade.\p"
-	.string "The name is a reflection of the\n"
-	.string "original trainer's feelings for it.$"
+	.string "The TM CORNER is right here on 5F.\p"
+	.string "I come to plan new moves for my\n"
+	.string "POKéMON.$"
 @ emptysweep END
 @ ---- v3-npc END ----
 

@@ -57,15 +57,17 @@ BlackthornCity_PokemonCenter_EventScript_CooltrainerM_Mid:
 	end
 
 BlackthornCity_PokemonCenter_Text_CooltrainerM_Low:
-	.string "You haven't tamed your POKéMON.\p"
-	.string "If you aren't nice, it'll pout.$"
+	.string "Your POKéMON still seems wary\n"
+	.string "of you.\p"
+	.string "Treat it kindly and that will\n"
+	.string "change.$"
 
 BlackthornCity_PokemonCenter_Text_CooltrainerM_Mid:
-	.string "POKéMON get more friendly if you\n"
-	.string "spend time with them.$"
+	.string "Your POKéMON is warming up to you.\n"
+	.string "Keep battling side by side.$"
 
 BlackthornCity_PokemonCenter_Text_CooltrainerM_High:
-	.string "Wow! You and your POKéMON are really\n"
-	.string "close!$"
+	.string "That POKéMON would follow you\n"
+	.string "anywhere. Anyone can see it!$"
 @ pcnpc END
 @ ---- v3-npc END ----

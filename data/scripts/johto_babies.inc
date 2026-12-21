@@ -128,7 +128,8 @@ GoldenrodCity_BillsHouse_Text_BillNews:
 GoldenrodCity_GameCorner_EventScript_PrizeClerk::
 	lock
 	faceplayer
-	goto_if_unset FLAG_GOT_COIN_CASE, GoldenrodCity_GameCorner_EventScript_NeedCoinCase
+	checkitem ITEM_COIN_CASE
+	goto_if_eq VAR_RESULT, FALSE, GoldenrodCity_GameCorner_EventScript_NeedCoinCase
 	showcoinsbox 0, 0
 	msgbox GoldenrodCity_GameCorner_Text_PrizeOffer, MSGBOX_DEFAULT
 	setvar VAR_0x8004, SPECIES_PORYGON

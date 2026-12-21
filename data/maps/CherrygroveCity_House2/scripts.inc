@@ -20,16 +20,17 @@ CherrygroveCity_House2_EventScript_Lass::
 	end
 
 CherrygroveCity_House2_Text_Lass:
-	.string "POKéMON change?\p"
-	.string "I would be shocked if one did that!$"
+	.string "Did that old man tell you about\n"
+	.string "his days as a hotshot trainer?\p"
+	.string "He tells everyone.$"
 
 CherrygroveCity_House2_EventScript_Youngster::
 	msgbox CherrygroveCity_House2_Text_Youngster, MSGBOX_NPC
 	end
 
 CherrygroveCity_House2_Text_Youngster:
-	.string "POKéMON gain experience in battle\n"
-	.string "and change their form.$"
+	.string "I'm going to catch lots of POKéMON,\n"
+	.string "just like he told me to!$"
 @ emptysweep END
 @ ---- v3-npc END ----
 
