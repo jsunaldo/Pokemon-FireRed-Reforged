@@ -81,3 +81,23 @@ EcruteakCity_House2_Text_ItemfinderGuy_NoRoomText:
 @ pcnpc END
 @ ---- v3-npc END ----
 
+EcruteakCity_House2_EventScript_Book::
+	lockall
+	msgbox EcruteakCity_House2_Text_Book, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, EcruteakCity_House2_EventScript_BookEnd
+	msgbox EcruteakCity_House2_Text_BookTowers, MSGBOX_DEFAULT
+
+EcruteakCity_House2_EventScript_BookEnd::
+	releaseall
+	end
+
+EcruteakCity_House2_Text_Book:
+	.string "HISTORY OF ECRUTEAK\p"
+	.string "Want to read it?$"
+
+EcruteakCity_House2_Text_BookTowers:
+	.string "In ECRUTEAK, there were two towers.\p"
+	.string "Each tower was the roost of\n"
+	.string "powerful flying POKéMON.\p"
+	.string "But one of the towers burned to\n"
+	.string "the ground.$"

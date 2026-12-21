@@ -28,3 +28,26 @@ NewBarkTown_PlayersHouse_1F_Text_MotherOfGold:
 	.string "Please, make yourself at home.$"
 @ emptysweep END
 @ ---- v3-npc END ----
+
+NewBarkTown_PlayersHouse_1F_EventScript_Sink::
+	msgbox NewBarkTown_PlayersHouse_1F_Text_Sink, MSGBOX_SIGN
+	end
+
+NewBarkTown_PlayersHouse_1F_Text_Sink:
+	.string "The sink is spotless.$"
+
+NewBarkTown_PlayersHouse_1F_EventScript_Stove::
+	msgbox NewBarkTown_PlayersHouse_1F_Text_Stove, MSGBOX_SIGN
+	end
+
+NewBarkTown_PlayersHouse_1F_Text_Stove:
+	.string "Something smells good on\n"
+	.string "the stove.$"
+
+NewBarkTown_PlayersHouse_1F_EventScript_Fridge::
+	msgbox NewBarkTown_PlayersHouse_1F_Text_Fridge, MSGBOX_SIGN
+	end
+
+NewBarkTown_PlayersHouse_1F_Text_Fridge:
+	.string "The fridge is full of food\n"
+	.string "for a growing TRAINER.$"

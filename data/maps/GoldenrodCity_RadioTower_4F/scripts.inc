@@ -90,3 +90,17 @@ GoldenrodCity_RadioTower_4F_Text_Meowth:
 	.string "MEOWTH: Meowth...$"
 @ emptysweep END
 @ ---- v3-npc END ----
+
+GoldenrodCity_RadioTower_4F_EventScript_ProductionSign::
+	msgbox GoldenrodCity_RadioTower_4F_Text_ProductionSign, MSGBOX_SIGN
+	end
+
+GoldenrodCity_RadioTower_4F_Text_ProductionSign:
+	.string "4F PRODUCTION$"
+
+GoldenrodCity_RadioTower_4F_EventScript_Studio2Sign::
+	msgbox GoldenrodCity_RadioTower_4F_Text_Studio2Sign, MSGBOX_SIGN
+	end
+
+GoldenrodCity_RadioTower_4F_Text_Studio2Sign:
+	.string "4F STUDIO 2$"

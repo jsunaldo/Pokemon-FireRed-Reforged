@@ -15,3 +15,13 @@ CliffEdgeGate_Text_IntroOpen:
 	.string "There is no reason not to go, right?\n"
 	.string "Just around the corner.$"
 @ ---- v3-npc END ----
+
+CliffEdgeGate_EventScript_CaveSign::
+	msgbox CliffEdgeGate_Text_CaveSign, MSGBOX_SIGN
+	end
+
+CliffEdgeGate_Text_CaveSign:
+	.string "Everything Is Thrilling!\n"
+	.string "Explore to Find Wild POKéMON!\l"
+	.string "Warden BAOBA's SAFARI ZONE\l"
+	.string "Up and Running!$"

@@ -149,3 +149,26 @@ AzaleaTown_KurtsHouse_Text_Girl:
 	.string "ROCKETs came to town.\p"
 	.string "But GOLD chased them away and the\n"
 	.string "SLOWPOKE are safe again!$"
+
+AzaleaTown_KurtsHouse_EventScript_Radio::
+	msgbox AzaleaTown_KurtsHouse_Text_Radio, MSGBOX_SIGN
+	end
+
+AzaleaTown_KurtsHouse_Text_Radio:
+	.string "It's KURT's old radio.\n"
+	.string "It's playing a quiet tune.$"
+
+AzaleaTown_KurtsHouse_EventScript_CelebiStatue::
+	msgbox AzaleaTown_KurtsHouse_Text_CelebiStatue, MSGBOX_SIGN
+	end
+
+AzaleaTown_KurtsHouse_Text_CelebiStatue:
+	.string "It's a statue of the forest's\n"
+	.string "protector.$"
+
+AzaleaTown_KurtsHouse_EventScript_OakPhoto::
+	msgbox AzaleaTown_KurtsHouse_Text_OakPhoto, MSGBOX_SIGN
+	end
+
+AzaleaTown_KurtsHouse_Text_OakPhoto:
+	.string "…A young PROF. OAK?$"

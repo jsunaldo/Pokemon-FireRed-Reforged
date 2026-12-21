@@ -56,3 +56,11 @@ Route26_House2_Text_ResidentDone:
 	.string "whenever you like.$"
 @ r26 gift END
 @ ---- v3-npc END ----
+
+Route26_House2_EventScript_Book::
+	msgbox Route26_House2_Text_Book, MSGBOX_SIGN
+	end
+
+Route26_House2_Text_Book:
+	.string "It's a notebook of tips for helping\n"
+	.string "TRAINERS who pass through.$"

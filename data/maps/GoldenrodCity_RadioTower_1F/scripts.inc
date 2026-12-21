@@ -56,3 +56,14 @@ GoldenrodCity_RadioTower_1F_Text_Youngster:
 	.string "though.$"
 @ emptysweep END
 @ ---- v3-npc END ----
+
+GoldenrodCity_RadioTower_1F_EventScript_Directory::
+	msgbox GoldenrodCity_RadioTower_1F_Text_Directory, MSGBOX_SIGN
+	end
+
+GoldenrodCity_RadioTower_1F_Text_Directory:
+	.string "1F RECEPTION\n"
+	.string "2F SALES\p"
+	.string "3F PERSONNEL\n"
+	.string "4F PRODUCTION\p"
+	.string "5F DIRECTOR'S OFFICE$"

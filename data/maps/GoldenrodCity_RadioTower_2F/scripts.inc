@@ -73,3 +73,18 @@ GoldenrodCity_RadioTower_2F_Text_Jigglypuff:
 	.string "JIGGLYPUFF: Jiggly...$"
 @ emptysweep END
 @ ---- v3-npc END ----
+
+GoldenrodCity_RadioTower_2F_EventScript_OakTalkSign::
+	msgbox GoldenrodCity_RadioTower_2F_Text_OakTalkSign, MSGBOX_SIGN
+	end
+
+GoldenrodCity_RadioTower_2F_Text_OakTalkSign:
+	.string "PROF.OAK'S POKéMON TALK\p"
+	.string "The Hottest Show on the Air!$"
+
+GoldenrodCity_RadioTower_2F_EventScript_SalesSign::
+	msgbox GoldenrodCity_RadioTower_2F_Text_SalesSign, MSGBOX_SIGN
+	end
+
+GoldenrodCity_RadioTower_2F_Text_SalesSign:
+	.string "2F SALES$"

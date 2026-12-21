@@ -21,3 +21,27 @@ RuinsOfAlph_Lab_Text_Scientist1:
 	.string "But it's not known why they were\n"
 	.string "built, or by whom.$"
 @ ---- v3-johto-items NPCs END ----
+
+RuinsOfAlph_Lab_EventScript_Machine::
+	msgbox RuinsOfAlph_Lab_Text_Machine, MSGBOX_SIGN
+	end
+
+RuinsOfAlph_Lab_Text_Machine:
+	.string "A machine for dating fragments\n"
+	.string "from the RUINS.$"
+
+RuinsOfAlph_Lab_EventScript_Printer::
+	msgbox RuinsOfAlph_Lab_Text_Printer, MSGBOX_SIGN
+	end
+
+RuinsOfAlph_Lab_Text_Printer:
+	.string "It's printing out copies of\n"
+	.string "UNOWN letters.$"
+
+RuinsOfAlph_Lab_EventScript_PC::
+	msgbox RuinsOfAlph_Lab_Text_PC, MSGBOX_SIGN
+	end
+
+RuinsOfAlph_Lab_Text_PC:
+	.string "Notes on the RUINS fill\n"
+	.string "the screen.$"

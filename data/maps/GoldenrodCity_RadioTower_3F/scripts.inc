@@ -84,3 +84,17 @@ GoldenrodCity_RadioTower_3F_Text_GymGuide:
 	.string "tried to control POKéMON.$"
 @ emptysweep END
 @ ---- v3-npc END ----
+
+GoldenrodCity_RadioTower_3F_EventScript_PersonnelSign::
+	msgbox GoldenrodCity_RadioTower_3F_Text_PersonnelSign, MSGBOX_SIGN
+	end
+
+GoldenrodCity_RadioTower_3F_Text_PersonnelSign:
+	.string "3F PERSONNEL$"
+
+GoldenrodCity_RadioTower_3F_EventScript_PokemonMusicSign::
+	msgbox GoldenrodCity_RadioTower_3F_Text_PokemonMusicSign, MSGBOX_SIGN
+	end
+
+GoldenrodCity_RadioTower_3F_Text_PokemonMusicSign:
+	.string "POKéMON MUSIC with Host DJ BEN$"
