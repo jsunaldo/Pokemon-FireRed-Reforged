@@ -154,6 +154,7 @@ void CB2_WhiteOut(void);
 void CB2_ReturnToFieldFromMultiplayer(void);
 void ApplyNewEncryptionKeyToGameStats(u32 newKey);
 void SetContinueGameWarpToDynamicWarp(int);
+void ShiftBeta88QuestLogMaps(void);
 
 void SetContinueGameWarpToHealLocation(u8 loc);
 

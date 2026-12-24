@@ -1741,6 +1741,54 @@ static void ContinueAtTile(u16 mapId, s16 x, s16 y)
     SetContinueGameWarpStatus();
 }
 
+// Beta 89 inserted Route34_OddEggHouse in the middle of its map group, so every map after it moved up by one number.
+// Saves from beta 88 or earlier still hold the old numbers. Beta 90 added FLAG_ROUTE38_39_CRYSTAL_MIGRATED, so a save
+// without that flag is old (this must run before MigrateRoutes38And39 sets it; new games start with it set).
+// Never insert or reorder maps again: tools_hns/check_save_compat.py fails the release if a number changes meaning.
+static bool32 IsBeta88MapNum(s32 mapGroup, s32 mapNum)
+{
+    return mapGroup == MAP_GROUP(MAP_ROUTE34_ODD_EGG_HOUSE) && mapNum >= MAP_NUM(MAP_ROUTE34_ODD_EGG_HOUSE);
+}
+
+static bool32 ShiftBeta88Warp(struct WarpData *warp)
+{
+    if (!IsBeta88MapNum(warp->mapGroup, warp->mapNum))
+        return FALSE;
+    warp->mapNum++;
+    return TRUE;
+}
+
+// The Quest Log ("previously on") scenes remember map numbers too.
+void ShiftBeta88QuestLogMaps(void)
+{
+    u32 i;
+
+    if (FlagGet(FLAG_ROUTE38_39_CRYSTAL_MIGRATED))
+        return;
+    for (i = 0; i < QUEST_LOG_SCENE_COUNT; i++)
+    {
+        struct QuestLogScene *scene = &gSaveBlock1Ptr->questLog[i];
+        if (scene->startType != 0 && IsBeta88MapNum(scene->mapGroup, scene->mapNum))
+            scene->mapNum++;
+    }
+}
+
+static void MigrateBeta88MapNumbers(void)
+{
+    struct WarpData *loc = &gSaveBlock1Ptr->location;
+
+    if (FlagGet(FLAG_ROUTE38_39_CRYSTAL_MIGRATED))
+        return;
+    ShiftBeta88QuestLogMaps();
+    ShiftBeta88Warp(&gSaveBlock1Ptr->continueGameWarp);
+    ShiftBeta88Warp(&gSaveBlock1Ptr->dynamicWarp);
+    ShiftBeta88Warp(&gSaveBlock1Ptr->escapeWarp);
+    // Re-enter at the same tile, so the right map's tiles and objects are loaded. A pending continue warp
+    // (already shifted above) wins: the game was going there anyway.
+    if (ShiftBeta88Warp(loc) && !UseContinueGameWarp())
+        ContinueAtTile((loc->mapGroup << 8) | loc->mapNum, gSaveBlock1Ptr->pos.x, gSaveBlock1Ptr->pos.y);
+}
+
 static void MigrateSeamLayouts(void)
 {
     struct WarpData *loc = &gSaveBlock1Ptr->location;
@@ -1816,6 +1864,7 @@ static void RepairSavedLocation(void)
 {
     struct WarpData *target = &gSaveBlock1Ptr->continueGameWarp;
 
+    MigrateBeta88MapNumbers();
     MigrateSeamLayouts();
     MigrateRoute28();
     MigrateRoutes38And39();

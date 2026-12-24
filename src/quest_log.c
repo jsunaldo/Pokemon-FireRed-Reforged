@@ -459,6 +459,7 @@ void TryStartQuestLogPlayback(u8 taskId)
 
     if (sNumScenes != 0)
     {
+        ShiftBeta88QuestLogMaps();   // playback only; the final scene re-reads the save and repairs it
         gHelpSystemEnabled = FALSE;
         Task_BeginQuestLogPlayback(taskId);
         DestroyTask(taskId);
