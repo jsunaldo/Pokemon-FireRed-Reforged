@@ -136,6 +136,30 @@ def unbreedable():
     return out
 
 
+# In-game lines that say where a species lives: (species, maps, who says it). Every map must still have it in the wild.
+HINTS = [
+    ("SPECIES_EEVEE", ["MAP_ROUTE21_NORTH", "MAP_ROUTE23"], "Bill in Goldenrod"),
+    ("SPECIES_FEEBAS", ["MAP_SAFARI_ZONE_NORTHWEST"], "the man in Safari Zone Northwest"),
+    ("SPECIES_SPOINK", ["MAP_ROUTE116"], "Rustboro school"),
+    ("SPECIES_SEEDOT", ["MAP_ROUTE103"], "Rustboro school"),
+    ("SPECIES_SHELLDER", ["MAP_OLIVINE_CITY_PORT_OUTSIDE"], "the Olivine port fisher"),
+    ("SPECIES_WAILMER", ["MAP_MOSSDEEP_CITY"], "Mossdeep City"),
+    ("SPECIES_LAPRAS", ["MAP_FOUR_ISLAND_ICEFALL_CAVE_BACK"], "the Fame Checker on Lorelei"),
+]
+
+
+def hint_errors():
+    where = {}
+    for g in json.loads(read("src/data/wild_encounters.json"))["wild_encounter_groups"]:
+        for e in g["encounters"]:
+            for v in e.values():
+                if isinstance(v, dict) and "mons" in v:
+                    for m in v["mons"]:
+                        where.setdefault(m["species"], set()).add(e.get("map"))
+    return ["%s says %s is on %s, but it is not in that wild table" % (who, sp, m)
+            for sp, maps, who in HINTS for m in maps if m not in where.get(sp, set())]
+
+
 def main():
     everything = species_list()
     evo, no_eggs, offers = evolutions(), unbreedable(), trades()
@@ -154,7 +178,7 @@ def main():
         if len(have) == n:
             break
 
-    errors = []
+    errors = hint_errors()
     if len(everything) != 386:
         errors.append("expected 386 species in species.h, found %d" % len(everything))
     for sp in everything:

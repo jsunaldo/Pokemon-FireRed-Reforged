@@ -119,10 +119,10 @@ GoldenrodCity_BillsHouse_Text_BillNews:
 	.string "Your BOXES work in both regions\n"
 	.string "now. Pretty neat, huh?\p"
 	.string "Here's a tip, too. Wild EEVEE\n"
-	.string "have been seen around ROUTE 37,\l"
-	.string "up near ECRUTEAK CITY.\p"
-	.string "That's the KIMONO GIRLS' town.\n"
-	.string "Keep an eye on the tall grass!$"
+	.string "have been seen in KANTO, on\l"
+	.string "ROUTE 21 and ROUTE 23.\p"
+	.string "They're rare, so keep an eye on\n"
+	.string "the tall grass!$"
 
 @ ---------------------------------------------------------------- Goldenrod Game Corner: Porygon prize
 GoldenrodCity_GameCorner_EventScript_PrizeClerk::
