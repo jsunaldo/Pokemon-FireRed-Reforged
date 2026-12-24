@@ -1613,6 +1613,15 @@ def esc(s):
     return str(s).replace("|", "\\|")
 
 
+def oversize_layouts():
+    """Layouts that do not fit the map buffer (the engine's own assert is compiled out by NDEBUG)."""
+    h = rd(ROOT / "include/fieldmap.h")
+    limit = int(re.search(r"#define\s+MAX_MAP_DATA_SIZE\s+(\w+)", h).group(1), 0)
+    used = [((l["width"] + 15) * (l["height"] + 14), l["id"])
+            for l in json.loads(rd(ROOT / "data/layouts/layouts.json"))["layouts"] if "width" in l]
+    return limit, max(used), [u for u in used if u[0] > limit]
+
+
 def main():
     a = sys.argv[1:]
     md = a[a.index("--md") + 1] if "--md" in a else None
@@ -1646,6 +1655,11 @@ def main():
         print("wrote", md)
     real = sum(1 for k in only for r in F[k] if r["conf"] == "REAL")
     maybe = sum(1 for k in only for r in F[k] if r["conf"] == "MAYBE")
+    limit, biggest, over = oversize_layouts()
+    print("map buffer: largest %s uses %d of %d blocks" % (biggest[1], biggest[0], limit))
+    for n, name in over:
+        print("  REAL map buffer | %s uses %d blocks, limit %d" % (name, n, limit))
+    real += len(over)
     print("TOTAL: %d REAL, %d MAYBE (warnings)" % (real, maybe))
     if real:
         for k in only:
