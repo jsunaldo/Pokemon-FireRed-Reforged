@@ -101,8 +101,8 @@ ShoalCave_LowTideEntranceRoom_Text_ExplainShellBell:
 	.string "It'll love it, that's for certain.\p"
 	.string "Why, the SHELL BELL's chime… It's\n"
 	.string "simply sublime!\p"
-	.string "You can get its ingredients every\n"
-	.string "day, so I can make you more.$"
+	.string "Treasure it. Ingredients like\n"
+	.string "those are hard to come by.$"
 
 ShoalCave_LowTideEntranceRoom_Text_NoSpaceInYourBag:
 	.string "You don't have space in your BAG\n"
@@ -126,5 +126,4 @@ ShoalCave_LowTideEntranceRoom_Text_BringMe4ShoalSaltAndShells:
 	.string "If you bring me four each of the\n"
 	.string "SHOAL SALT and SHOAL SHELLS,\l"
 	.string "I can make you a SHELL BELL…\p"
-	.string "You can get those ingredients\n"
-	.string "every day.$"
+	.string "Search the cave well for them.$"
