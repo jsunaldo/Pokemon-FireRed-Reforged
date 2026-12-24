@@ -1,3 +1,17 @@
+# Pokémon FireRed Reforged
+
+A free FireRed ROM hack: Kanto, Johto and Hoenn, all 386 Pokémon, and your lead Pokémon walking behind you.
+
+**[Download and install](https://jsunaldo.github.io/firered-reforged/getit.html)** · [Website, Pokédex and walkthrough](https://jsunaldo.github.io/firered-reforged/) · [All releases](https://github.com/jsunaldo/Pokemon-FireRed-Reforged/releases)
+
+- **v3.0 (beta)** is the current version and adds Johto and Hoenn. GitHub lists each beta as a pre-release.
+- **v2.50** is the last stable release: Kanto and the Sevii Islands.
+- You need your own Pokémon FireRed (USA) v1.0 ROM. The download is a patch, not a game.
+
+The v3.0 source is on the [`v3` branch](https://github.com/jsunaldo/Pokemon-FireRed-Reforged/tree/v3). Reforged is built on [pret's pokefirered decompilation](https://github.com/pret/pokefirered), whose README follows.
+
+---
+
 # Pokémon FireRed and LeafGreen
 
 This is a decompilation of English Pokémon FireRed and LeafGreen.
