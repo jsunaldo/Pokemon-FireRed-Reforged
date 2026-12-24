@@ -100,7 +100,7 @@ MtMortar_B1F_Text_KarateKingAfter:
 	.string "fighter if you train it right.$"
 
 @ ---------------------------------------------------------------- Goldenrod: Bill's house (v3: no gift, just news)
-@ Bill no longer gives an EEVEE (FLAG_JOHTO_GOT_EEVEE stays defined, unused); wild EEVEE live on Route 37.
+@ Bill no longer gives an EEVEE (FLAG_JOHTO_GOT_EEVEE stays defined, unused); wild EEVEE live on Routes 21 and 23.
 GoldenrodCity_BillsHouse_EventScript_Bill::
 	lock
 	faceplayer
