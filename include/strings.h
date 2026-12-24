@@ -484,6 +484,18 @@ extern const u8 gCreditsString_Nicola_Pratt_Barlow_Shellie_Dow_Anthony_Howitt_Na
 extern const u8 gCreditsString_Braille_Code_Check_4[];
 extern const u8 gCreditsString_The_Royal_New_Zealand_Foundation_of_the_Blind_Greg_Moran[];
 extern const u8 gCreditsString_Graphic_Designer[];
+extern const u8 gCreditsString_HnsTeam_Title[];
+extern const u8 gCreditsString_HnsTeam_Names[];
+extern const u8 gCreditsString_HnsArt_Title[];
+extern const u8 gCreditsString_HnsArt_Names[];
+extern const u8 gCreditsString_HnsMaps_Title[];
+extern const u8 gCreditsString_HnsMaps_Names[];
+extern const u8 gCreditsString_Legacy_Title[];
+extern const u8 gCreditsString_Legacy_Names[];
+extern const u8 gCreditsString_Artists_Title[];
+extern const u8 gCreditsString_Artists_Names[];
+extern const u8 gCreditsString_Sources_Title[];
+extern const u8 gCreditsString_Sources_Names[];
 extern const u8 gCreditsString_Akira_Kinashi[];
 
 // berry_pouch

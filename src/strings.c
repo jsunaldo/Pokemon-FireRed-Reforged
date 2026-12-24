@@ -1154,6 +1154,19 @@ ALIGNED(4) const u8 gCreditsString_Nicola_Pratt_Barlow_Shellie_Dow_Anthony_Howit
 ALIGNED(4) const u8 gCreditsString_Braille_Code_Check_4[] = _("\nBraille Code Check\n\n\n\n\n");
 ALIGNED(4) const u8 gCreditsString_The_Royal_New_Zealand_Foundation_of_the_Blind_Greg_Moran[] = _("\n\nThe Royal New Zealand\nFoundation of the Blind\nGreg Moran\n\n");
 ALIGNED(4) const u8 gCreditsString_Graphic_Designer[] = _("\n\nGraphic Designer\n\n\n\n");
+// Reforged: the hacks and artists this game builds on (CREDITS_HNS.md, CREDITS_HOENN.md, README). Spell names exactly.
+ALIGNED(4) const u8 gCreditsString_HnsTeam_Title[] = _("Pokémon Heart & Soul\n\n\n\n\n");
+ALIGNED(4) const u8 gCreditsString_HnsTeam_Names[] = _("\n\nLil Dill - Lead Developer\nTixoRebel   InfiniteBacon42\nExclsior   Phantonomy\nDaniRainbow");
+ALIGNED(4) const u8 gCreditsString_HnsArt_Title[] = _("Heart & Soul Art\n\n\n\n\n");
+ALIGNED(4) const u8 gCreditsString_HnsArt_Names[] = _("\n\nCesare_CBass   AveonTrainer\nPurpleZaffre   BatimaTheBat\nslawter666   wally-217\n");
+ALIGNED(4) const u8 gCreditsString_HnsMaps_Title[] = _("Heart & Soul Tiles and Maps\n\n\n\n\n");
+ALIGNED(4) const u8 gCreditsString_HnsMaps_Names[] = _("\nCrystal Advance - Kertra\nFire Gold - blackfragrant\nEkat99   TheDeadHeroAlistair\nJohto Redrawn Team\nSkidMarc25");
+ALIGNED(4) const u8 gCreditsString_Legacy_Title[] = _("Emerald Legacy\n\n\n\n\n");
+ALIGNED(4) const u8 gCreditsString_Legacy_Names[] = _("\nTheSmithPlays   cRz Shadows\nWeebra   Aerogod   Disq\nIsona   ZuperZACH\nKarlos   Regi\nYellow Legacy: TheSmithPlays team");
+ALIGNED(4) const u8 gCreditsString_Artists_Title[] = _("Sprite Artists\n\n\n\n\n");
+ALIGNED(4) const u8 gCreditsString_Artists_Names[] = _("\n\nnecrolichmon   FourLeafSunny\nginzhio   Sacredgbc123\n\n");
+ALIGNED(4) const u8 gCreditsString_Sources_Title[] = _("Built With\n\n\n\n\n");
+ALIGNED(4) const u8 gCreditsString_Sources_Names[] = _("\npret   pokeemerald-expansion\nModern Emerald - Resetes12\nCrystal Legacy - TheSmithPlays\nMusic: HGSS Music\n");
 ALIGNED(4) const u8 gCreditsString_Akira_Kinashi[] = _("\n\n\nAkira Kinashi\n\n\n");
 const u8 gJPText_MysteryGift[] = _("");
 const u8 gJPText_DecideStop[] = _("");
