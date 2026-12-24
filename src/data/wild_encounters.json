@@ -26652,13 +26652,13 @@
                 "species": "SPECIES_ARBOK"
               },
               {
-                "min_level": 5,
-                "max_level": 5,
+                "min_level": 40,
+                "max_level": 40,
                 "species": "SPECIES_RAPIDASH"
               },
               {
-                "min_level": 5,
-                "max_level": 5,
+                "min_level": 40,
+                "max_level": 40,
                 "species": "SPECIES_RAPIDASH"
               },
               {
@@ -26677,8 +26677,8 @@
                 "species": "SPECIES_DODRIO"
               },
               {
-                "min_level": 5,
-                "max_level": 5,
+                "min_level": 40,
+                "max_level": 40,
                 "species": "SPECIES_DODRIO"
               }
             ]
@@ -26836,13 +26836,13 @@
                 "species": "SPECIES_MURKROW"
               },
               {
-                "min_level": 5,
-                "max_level": 5,
+                "min_level": 40,
+                "max_level": 40,
                 "species": "SPECIES_DODRIO"
               },
               {
-                "min_level": 5,
-                "max_level": 5,
+                "min_level": 40,
+                "max_level": 40,
                 "species": "SPECIES_ARBOK"
               },
               {
@@ -26861,8 +26861,8 @@
                 "species": "SPECIES_ARBOK"
               },
               {
-                "min_level": 5,
-                "max_level": 5,
+                "min_level": 40,
+                "max_level": 40,
                 "species": "SPECIES_ARBOK"
               }
             ]
@@ -30326,8 +30326,8 @@
                 "species": "SPECIES_GYARADOS"
               },
               {
-                "min_level": 100,
-                "max_level": 100,
+                "min_level": 40,
+                "max_level": 40,
                 "species": "SPECIES_GYARADOS"
               }
             ]
@@ -32218,8 +32218,8 @@
                 "species": "SPECIES_MISDREAVUS"
               },
               {
-                "min_level": 35,
-                "max_level": 40,
+                "min_level": 64,
+                "max_level": 64,
                 "species": "SPECIES_MISDREAVUS"
               },
               {
@@ -32233,8 +32233,8 @@
                 "species": "SPECIES_PARASECT"
               },
               {
-                "min_level": 15,
-                "max_level": 20,
+                "min_level": 64,
+                "max_level": 64,
                 "species": "SPECIES_GOLBAT"
               },
               {
@@ -32372,8 +32372,8 @@
                 "species": "SPECIES_GRAVELER"
               },
               {
-                "min_level": 35,
-                "max_level": 40,
+                "min_level": 64,
+                "max_level": 64,
                 "species": "SPECIES_LARVITAR"
               },
               {
@@ -32526,8 +32526,8 @@
                 "species": "SPECIES_GOLBAT"
               },
               {
-                "min_level": 35,
-                "max_level": 40,
+                "min_level": 64,
+                "max_level": 64,
                 "species": "SPECIES_MACHOKE"
               },
               {
@@ -32541,8 +32541,8 @@
                 "species": "SPECIES_LARVITAR"
               },
               {
-                "min_level": 15,
-                "max_level": 20,
+                "min_level": 64,
+                "max_level": 64,
                 "species": "SPECIES_MISDREAVUS"
               },
               {
@@ -32680,8 +32680,8 @@
                 "species": "SPECIES_GOLBAT"
               },
               {
-                "min_level": 35,
-                "max_level": 40,
+                "min_level": 64,
+                "max_level": 64,
                 "species": "SPECIES_LARVITAR"
               },
               {
@@ -32834,8 +32834,8 @@
                 "species": "SPECIES_GOLBAT"
               },
               {
-                "min_level": 35,
-                "max_level": 40,
+                "min_level": 64,
+                "max_level": 64,
                 "species": "SPECIES_LARVITAR"
               },
               {
