@@ -443,6 +443,22 @@ def hoenn_field(em, m, lab, field, mons, before):
     return list(sp), None, "Emerald Legacy %s" % v["label"]
 
 # ----------------------------------------------------------------------------------------
+HOENN_GROUP_MARKERS = ("Route101", "JaggedPass", "MtPyre_1F", "HoennVictoryRoad_1F")
+
+def hoenn_missing(ex, encs):
+    """Hoenn maps where Emerald Legacy has a land table and we have no table at all."""
+    with open(os.path.join(ROOT, "data", "maps", "map_groups.json")) as f:
+        groups = json.load(f)
+    ids = {}
+    for g in groups["group_order"]:
+        if any(n in groups[g] for n in HOENN_GROUP_MARKERS):
+            for n in groups[g]:
+                with open(os.path.join(ROOT, "data", "maps", n, "map.json")) as f:
+                    ids[json.load(f)["id"][4:]] = n
+    have = set(e["map"][4:] for e in encs if "land_mons" in e)
+    return sorted(m for m in ids if m not in have and "land_mons" in (ex["emerald"].get(em_name(m)) or [{}])[-1])
+
+# ----------------------------------------------------------------------------------------
 def write_doc(path, changes, exceptions, notes):
     lines = []
     lines.append("# Wild encounters vs Legacy (Johto = Crystal Legacy, Hoenn = Emerald Legacy)\n")
@@ -485,6 +501,8 @@ def main(argv):
     ex, enc = load()
     encs = enc["wild_encounter_groups"][0]["encounters"]
     changes, exceptions, gaps, errors = process(ex, encs, apply_)
+    for m in hoenn_missing(ex, encs):
+        errors.append("%s: Emerald Legacy has wild Pokemon here, we have no table" % m)
     if apply_:
         with open(ENC_JSON, "w") as f:
             f.write(json.dumps(enc, indent=2, ensure_ascii=False) + "\n")
