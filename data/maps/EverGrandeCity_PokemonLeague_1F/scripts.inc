@@ -4,6 +4,8 @@ EverGrandeCity_PokemonLeague_1F_MapScripts::
 
 EverGrandeCity_PokemonLeague_1F_OnTransition:
 	setrespawn HEAL_LOCATION_HOENN_EVER_GRANDE_LEAGUE
+	@ Turned off after the Hall of Fame save without saving again: the League was never reset.
+	call_if_eq VAR_HLEAGUE_STATE, 6, HoennLeague_EventScript_Reset
 	call_if_unset FLAG_HLEAGUE_ENTERED, EverGrandeCity_PokemonLeague_1F_EventScript_GuardsBlockDoor
 	end
 

@@ -29,6 +29,7 @@ IndigoPlateau_PokemonCenter_1F_EventScript_DoorGuard::
 	goto_if_unset FLAG_SYS_GAME_CLEAR, IndigoPlateau_PokemonCenter_1F_EventScript_GoodLuck
 	special CheckE4Round2Era
 	goto_if_eq VAR_RESULT, FALSE, IndigoPlateau_PokemonCenter_1F_EventScript_NeedJohtoBadges
+	goto_if_set FLAG_HOENN_LEAGUE_CLEARED, IndigoPlateau_PokemonCenter_1F_EventScript_HoennDone
 	goto_if_set FLAG_E4_ROUND2_CLEARED, IndigoPlateau_PokemonCenter_1F_EventScript_AllRoundsDone
 	msgbox IndigoPlateau_PokemonCenter_1F_Text_Round2Open
 	release
@@ -40,12 +41,22 @@ IndigoPlateau_PokemonCenter_1F_EventScript_AllRoundsDone::
 	release
 	end
 
+IndigoPlateau_PokemonCenter_1F_EventScript_HoennDone::
+	msgbox IndigoPlateau_PokemonCenter_1F_Text_HoennDone
+	release
+	end
+
 IndigoPlateau_PokemonCenter_1F_EventScript_NeedJohtoBadges::
 	specialvar VAR_RESULT, JohtoBadgeCountSpecial
 	buffernumberstring STR_VAR_1, VAR_RESULT
 	msgbox IndigoPlateau_PokemonCenter_1F_Text_NeedJohtoBadges
+	call_if_unset FLAG_GOT_JOHTO_TICKET, IndigoPlateau_PokemonCenter_1F_EventScript_JohtoTicketHint
 	release
 	end
+
+IndigoPlateau_PokemonCenter_1F_EventScript_JohtoTicketHint::
+	msgbox IndigoPlateau_PokemonCenter_1F_Text_JohtoTicketHint
+	return
 
 IndigoPlateau_PokemonCenter_1F_EventScript_GoodLuck::
 	msgbox IndigoPlateau_PokemonCenter_1F_Text_FaceEliteFourGoodLuck

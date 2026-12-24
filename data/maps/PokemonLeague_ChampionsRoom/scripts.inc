@@ -295,8 +295,14 @@ PokemonLeague_ChampionsRoom_EventScript_LanceTalk::
 	faceplayer
 	special CheckE4Round2Era
 	goto_if_eq VAR_RESULT, FALSE, PokemonLeague_ChampionsRoom_EventScript_LanceTalkEnd
+	goto_if_set FLAG_HOENN_LEAGUE_CLEARED, PokemonLeague_ChampionsRoom_EventScript_LanceHoennDone
 	msgbox PokemonLeague_ChampionsRoom_Text_R2Cleared
 	call EventScript_GiveHoennTicket   @ retry: the R2 clear sets its flag before the ticket (no room / reset)
+	release
+	end
+
+PokemonLeague_ChampionsRoom_EventScript_LanceHoennDone::
+	msgbox PokemonLeague_ChampionsRoom_Text_R2HoennDone
 	release
 	end
 

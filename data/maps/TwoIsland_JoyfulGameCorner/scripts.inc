@@ -149,7 +149,8 @@ TwoIsland_JoyfulGameCorner_EventScript_LostellesDaddy::
 TwoIsland_JoyfulGameCorner_EventScript_GiveDaddyMeteorite::
 	goto_if_set FLAG_NO_ROOM_FOR_JOYFUL_GAME_CORNER_MOON_STONE, TwoIsland_JoyfulGameCorner_EventScript_ReceiveMoonStone
 	msgbox TwoIsland_JoyfulGameCorner_Text_ThisIsForMe
-	setvar VAR_MAP_SCENE_ONE_ISLAND_POKEMON_CENTER_1F, 2
+	@ Only raise 1 to 2: a save that is already further on must not be set back.
+	call_if_eq VAR_MAP_SCENE_ONE_ISLAND_POKEMON_CENTER_1F, 1, TwoIsland_JoyfulGameCorner_EventScript_SetMeteoriteDelivered
 	textcolor NPC_TEXT_COLOR_NEUTRAL
 	playfanfare MUS_OBTAIN_TMHM
 	message TwoIsland_JoyfulGameCorner_Text_HandedMeteoriteToLostellesDaddy
@@ -161,6 +162,10 @@ TwoIsland_JoyfulGameCorner_EventScript_GiveDaddyMeteorite::
 	msgbox TwoIsland_JoyfulGameCorner_Text_OhThisIsFromBill
 	goto TwoIsland_JoyfulGameCorner_EventScript_ReceiveMoonStone
 	end
+
+TwoIsland_JoyfulGameCorner_EventScript_SetMeteoriteDelivered::
+	setvar VAR_MAP_SCENE_ONE_ISLAND_POKEMON_CENTER_1F, 2
+	return
 
 TwoIsland_JoyfulGameCorner_EventScript_ReceiveMoonStone::
 	checkitemspace ITEM_MOON_STONE

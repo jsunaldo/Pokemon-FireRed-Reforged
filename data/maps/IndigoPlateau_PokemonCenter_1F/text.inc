@@ -38,6 +38,18 @@ IndigoPlateau_PokemonCenter_1F_Text_AllRoundsDone::
     .string "fight them again any time.\p"
     .string "Your next challenge lies in HOENN.$"
 
+IndigoPlateau_PokemonCenter_1F_Text_JohtoTicketHint::
+    .string "Need a way to JOHTO?\p"
+    .string "Help CELIO on ONE ISLAND finish\n"
+    .string "his machine. He can get you a\l"
+    .string "JOHTO TICKET.$"
+
+IndigoPlateau_PokemonCenter_1F_Text_HoennDone::
+    .string "You've beaten the revamped ELITE\n"
+    .string "FOUR, and HOENN's LEAGUE too.\p"
+    .string "The doors stay open. Walk in and\n"
+    .string "fight them again any time.$"
+
 IndigoPlateau_PokemonCenter_1F_Text_AgathaWhuppedUs::
     .string "AGATHA's GHOST-type POKéMON are\n"
     .string "horrifically terrifying in toughness.\p"

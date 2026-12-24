@@ -149,6 +149,10 @@ PokemonLeague_ChampionsRoom_Text_R2Farewell::
     .string "LANCE: Go. And remember, the road\n"
     .string "ahead is long.$"
 
+PokemonLeague_ChampionsRoom_Text_R2HoennDone::
+    .string "LANCE: HOENN has its CHAMPION now.\n"
+    .string "Come and battle us any time.$"
+
 PokemonLeague_ChampionsRoom_Text_R2Cleared::
     .string "LANCE: A ticket for HOENN is yours.\n"
     .string "I will be here when you return.$"
