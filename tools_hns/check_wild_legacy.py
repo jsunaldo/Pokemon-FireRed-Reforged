@@ -90,6 +90,12 @@ J_NOLEGACY = {
     "MAHOGANY_HIDEOUT_B1F": "Rocket hideout: Legacy has no wild table (scripted encounters only)",
     "WHIRL_ISLANDS_DESCENT": "HnS-only Whirl Islands descent to the Lugia chamber",
 }
+# Recorded exceptions: single slots that stay ours so the Dex can be completed (these were the
+# only sources in the game; see check_dex.py).  (table label, field) -> {slot index: species}
+KEEP_SLOTS = {
+    ("gHoennRoute134", "fishing_mons"): {8: "RELICANTH"},                      # Regi puzzle, Bagon trade
+    ("gHoennSafariZone_Northwest", "fishing_mons"): {7: "FEEBAS", 9: "FEEBAS"},  # NPC points to this lake
+}
 ROCK_ADD = ("ROUTE40", "DARK_CAVE_SOUTH_SIDE", "SLOWPOKE_WELL_B1F")   # CL RockMonMaps that lack our table
 JOHTO_SAFARI = "JOHTO_SAFARI_"       # prefix: new area, kept
 
@@ -347,6 +353,10 @@ def process(ex, encs, apply_=False):
             if result is None:
                 exceptions.append((m, lab, field, why))
                 continue
+            for slot, sp in KEEP_SLOTS.get((lab, field), {}).items():
+                result = list(result)
+                result[slot] = sp
+                exceptions.append((m, lab, field, "slot %d stays %s (only source in the game)" % (slot, sp.title())))
             bad = [s for s in result if s not in known]
             if bad:
                 errors.append("%s %s: species not in #1-386: %s" % (m, field, bad))
